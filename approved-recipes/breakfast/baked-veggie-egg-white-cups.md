@@ -7,8 +7,8 @@
 | **Category** | Breakfast |
 | **Servings** | 6 — 2 cups (1/6 of batch) |
 | **One serving is** | 1/6 of the whole batch (≈ 105 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent B (B3–B7) |
-| **Original source** | research/data/agent-B-recipes.json @ 98f13b7, branch arena/481f69e4-low-fat-foods |
+| **Proposed by** | Agent B (B3–B8) |
+| **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 12 large egg whites (396 g) (55%), 1/2 cup diced peppers (18%), 1/2 cup diced tomatoes (15%) |
 

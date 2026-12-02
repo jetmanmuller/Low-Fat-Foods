@@ -7,12 +7,13 @@ RECIPES = [
         category="breakfast", servings=1, serving_desc="1 portion (whole recipe)",
         origin="Agent C (C12, v4), C-G1", source_url="recipes/agent-C-v4-gap-fillers.json, branch arena/73aab475-low-fat-foods",
         ingredients=[
-            I("150 g couscous, cooked", "20029", 150, label="plain refined couscous cooked in water only (no oil, not a seasoned mix); weigh AFTER cooking"),
+            I("110 g plain couscous, weighed AFTER cooking in water (about 36 g dry) (110 g)", "20029", 110, label="plain refined couscous cooked in water only (no oil, not a seasoned mix); weigh AFTER cooking"),
             I("100 g pears, raw", "09252", 100),
             I("100 g milk, nonfat", "01085", 100, label="fat free / skim, 0 g total fat"),
             I("0.3 g cinnamon, ground", "02010", 0.3),
         ],
         steps=["Use plain REFINED wheat couscous, no whole-wheat or flavored/oiled mix. Cook in plain water according to package; weigh 150 g AFTER cooking. Weigh raw edible pear with skin, dice, and gently warm with skim milk and the measured cinnamon until pear is tender. Fold in the measured cooked couscous and serve warm. No extra sweetener or toppings."],
+        changes=["Cooked couscous 150 g → 110 g (auditor). On the dry-basis cross-check (USDA dry couscous 0.64 g/100 g ÷ SR28 yield 3.03 = 0.21 g per 100 g cooked, vs 0.16 for the cooked entry) 150 g gave 0.54 g."],
     ),
     Recipe(
         slug="apple-skim-semolina-porridge", title="Apple Skim-Milk Semolina Porridge",
@@ -72,7 +73,7 @@ RECIPES = [
         category="mains", servings=1, serving_desc="1 portion (whole recipe)",
         origin="Agent C (C12, v4), C-G6", source_url="recipes/agent-C-v4-gap-fillers.json, branch arena/73aab475-low-fat-foods",
         ingredients=[
-            I("100 g couscous, cooked", "20029", 100, label="plain refined couscous cooked in water only (no oil, not a seasoned mix); weigh AFTER cooking"),
+            I("70 g plain couscous, weighed AFTER cooking in water (about 23 g dry) (70 g)", "20029", 70, label="plain refined couscous cooked in water only (no oil, not a seasoned mix); weigh AFTER cooking"),
             I("150 g cabbage, raw", "11109", 150),
             I("60 g tomatoes, red", "11529", 60),
             I("20 g onions, raw", "11282", 20),
@@ -81,5 +82,6 @@ RECIPES = [
             I("100 g water, tap", "14411", 100),
         ],
         steps=["Use plain refined couscous cooked in water; weigh 100 g AFTER cooking. Weigh all vegetables RAW. Steam 150 g cabbage leaves until pliable, reserving any torn pieces for the filling. Water-soften chopped onion and garlic, add chopped tomato, then fold in couscous, torn cabbage and basil. Divide filling among the measured leaves, roll/tuck into parcels. Simmer covered with the remaining measured water about 10–15 minutes until tender. Eat all parcels and filling as ONE serving. No sauce or salt added."],
+        changes=["Cooked couscous 100 g → 70 g (auditor). On the dry-basis cross-check 100 g gave 0.52 g."],
     ),
 ]

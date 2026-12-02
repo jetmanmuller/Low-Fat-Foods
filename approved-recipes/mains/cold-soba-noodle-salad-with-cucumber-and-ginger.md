@@ -7,53 +7,46 @@
 | | |
 |---|---|
 | **Category** | Mains (Lunch & Dinner) |
-| **Servings** | 4 — ¼ of the batch |
+| **Servings** | 4 — ~1 1/4 cups (1/4 of batch) |
 | **One serving is** | 1/4 of the whole batch (≈ 117 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent B (B7) — auditor-revised |
-| **Original source** | `research/data/agent-B-recipes.json` (commit 98f13b7, branch `arena/481f69e4-low-fat-foods`) |
+| **Proposed by** | Agent B (B3–B8) |
+| **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 170 g DRY soba noodles (weighed dry (71%), 64 g (½ cup) julienned carrot (9%), 133 g (1 cup) julienned cucumber with peel (9%) |
+| **Biggest fat contributors** | 6 oz dry soba noodles (71%), 1/2 cup julienned carrots (9%), 1 cup julienned cucumber (9%) |
 
 ## Ingredients
 
-- 170 g DRY soba noodles (weighed dry, before cooking)
-- 133 g (1 cup) julienned cucumber with peel
-- 64 g (½ cup) julienned carrot
-- 25 g (¼ cup) sliced scallions
-- 32 g (2 Tbsp) low-sodium soy sauce
-- 30 g (2 Tbsp) cider vinegar
-- 8 g (2 tsp) granulated sugar
-- 6 g (1 Tbsp) grated fresh ginger
+- 6 oz dry soba noodles, japanese (170 g)
+- 1 cup julienned cucumber, with peel (133 g)
+- 1/2 cup julienned carrots, raw (64 g)
+- 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g)
+- 2 Tbsp low-sodium soy sauce (32 g)
+- 2 Tbsp vinegar, cider (30 g)
+- 2 tsp sugars, granulated (8 g)
+- 1 Tbsp grated ginger root, raw (6 g)
 
 ## Method
 
-1. Cook the soba in plenty of boiling water per the package, rinse under cold water and drain well.
-2. Whisk the soy sauce, vinegar, sugar and ginger. Toss with the noodles, cucumber, carrot and scallions.
-3. Divide every component evenly into 4 portions. Nothing else is added.
+1. Cook the soba, rinse it cold, and drain.
+2. Whisk the shoyu, vinegar, sugar and ginger together. Toss with the noodles, cucumber, carrot and scallions, then divide each component evenly.
+3. Fat is counted on the DRY weight using SR28 dry soba 20114 (0.71 g/100 g). This is more conservative than the cooked proxy 0.10 (per A27/D17). Choose a standard wheat-buckwheat soba and check its label: some brands are higher, and E rules on whole-grain buckwheat.
 
 ## Label checks (required when shopping)
 
-- **170 g DRY soba noodles (weighed dry** — plain wheat-buckwheat soba; 0 g fat on the label; no oil, no tempura bits or seasoning packet
-- **32 g (2 Tbsp) low-sodium soy sauce** — low-sodium soy sauce, 0 g fat, no sesame oil
-
-## Auditor changes vs. the submitted version
-
-- Audited on the **dry** soba weight with USDA 20114 (0.71 g/100 g) instead of cooked soba 20115 (0.10 g/100 g). The two USDA entries don't agree, so the higher one is used (A27/D17).
-- Soba 456 g cooked → 170 g dry (about 3½–4 cups cooked) so it passes on the dry basis.
-- Only plain wheat-buckwheat soba with a 0 g fat label. 100 % buckwheat soba was not audited.
+- **2 Tbsp low-sodium soy sauce (32 g)** — low-sodium soy sauce, 0 g fat, no sesame oil
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 170 g DRY soba noodles (weighed dry, before cooking) | 170.0 | Noodles, japanese, soba, dry (`20114`) | 0.71 | 1.207 |
-| 133 g (1 cup) julienned cucumber with peel | 133.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.146 |
-| 64 g (½ cup) julienned carrot | 64.0 | Carrots, raw (`11124`) | 0.24 | 0.154 |
-| 25 g (¼ cup) sliced scallions | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
-| 32 g (2 Tbsp) low-sodium soy sauce | 32.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.096 |
-| 30 g (2 Tbsp) cider vinegar | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 8 g (2 tsp) granulated sugar | 8.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 6 g (1 Tbsp) grated fresh ginger | 6.0 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 6 oz dry soba noodles, japanese (170 g) | 170.0 | Noodles, japanese, soba, dry (`20114`) | 0.71 | 1.207 |
+| 1 cup julienned cucumber, with peel (133 g) | 133.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.146 |
+| 1/2 cup julienned carrots, raw (64 g) | 64.0 | Carrots, raw (`11124`) | 0.24 | 0.154 |
+| 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
+| 2 Tbsp low-sodium soy sauce (32 g) | 32.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.096 |
+| 2 Tbsp vinegar, cider (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 2 tsp sugars, granulated (8 g) | 8.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 Tbsp grated ginger root, raw (6 g) | 6.0 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
 | **Whole batch** | **468** | | | **1.695** |
 | **Per serving (÷ 4)** | **≈ 117** | | | **0.424** |
 

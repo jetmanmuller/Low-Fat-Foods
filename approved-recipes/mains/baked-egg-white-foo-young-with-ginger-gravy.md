@@ -7,8 +7,8 @@
 | **Category** | Mains (Lunch & Dinner) |
 | **Servings** | 3 — 2 patties + 2 Tbsp gravy (1/3 of batch) |
 | **One serving is** | 1/3 of the whole batch (≈ 210 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent B (B3–B7) |
-| **Original source** | research/data/agent-B-recipes.json @ 98f13b7, branch arena/481f69e4-low-fat-foods |
+| **Proposed by** | Agent B (B3–B8) |
+| **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 8 large egg whites (264 g) (53%), 1 cup bean sprouts mung beans (22%), 1 cup shredded cabbage (11%) |
 

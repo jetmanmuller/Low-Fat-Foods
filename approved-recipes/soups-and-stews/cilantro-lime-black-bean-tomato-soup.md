@@ -2,6 +2,8 @@
 
 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.39 g total fat** per serving · saturated fat 0.08 g · cholesterol 0.0 mg
 
+> ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
+
 | | |
 |---|---|
 | **Category** | Soups & Stews |
@@ -56,5 +58,7 @@
 | 1/2 tsp (2.4 g) plain hot sauce (e.g. Tabasco) | 2.4 | Sauce, ready-to-serve, pepper, TABASCO (`06169`) | 0.76 | 0.018 |
 | **Whole batch** | **1294** | | | **1.541** |
 | **Per serving (÷ 4)** | **≈ 323** | | | **0.385** |
+
+**Dry-basis cross-check:** 0.406 g per serving when each cooked legume, couscous, soba or rice noodle is counted at the higher of its cooked USDA value or its dry USDA value ÷ cooking yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). USDA's cooked and dry entries don't always agree, so a recipe must pass on both bases.
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

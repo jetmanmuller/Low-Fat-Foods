@@ -7,8 +7,8 @@
 | **Category** | Breakfast |
 | **Servings** | 1 — 1 bowl |
 | **One serving is** | 1/1 of the whole batch (≈ 199 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent B (B3–B7) |
-| **Original source** | research/data/agent-B-recipes.json @ 98f13b7, branch arena/481f69e4-low-fat-foods |
+| **Proposed by** | Agent B (B3–B8) |
+| **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 1/3 cup nonfat cottage cheese (75 g) (84%), 1/2 cup peaches (14%), 1/8 tsp cinnamon (1%) |
 

@@ -150,6 +150,10 @@ def main():
         out.append(f"        origin={q(origin)}, source_url={q(a.source)},")
         out.append("        ingredients=[")
         for ndb, grams, house, desc in r["ings"]:
+            if ndb in m.get("grams", {}):
+                new = m["grams"][ndb]
+                house = m.get("household", {}).get(ndb, house)
+                grams = new
             proxy = PROXY.get(ndb)
             if proxy:
                 house = (house or desc) + f" — audited with USDA {proxy[0]} {proxy[1]} as a conservative proxy"

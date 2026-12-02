@@ -28,7 +28,8 @@ Under FDA rules ([21 CFR 101.9(c)(2)](https://www.ecfr.gov/current/title-21/chap
 8. **Counted portion only.** Anything served with a recipe but not listed in it (rice, potato, lettuce, dippers, toppings, larger portions) is extra fat that is not counted. Two approved dishes eaten together must be added up — 0.45 g + 0.30 g = 0.75 g.
 9. **Database zeros are not guarantees.** Where a USDA value is 0.00 for a food that normally has a trace (e.g. 01172 frozen pasteurized egg whites), recipes near the line are audited with the conservative fresh-food value instead (fresh whites 0.17 g/100 g).
 10. **One version per dish.** When an agent resubmits a dish, the collection keeps a single approved version (the one with the larger safety margin unless the new one fixes a real problem); superseded versions are noted in the audit log.
-11. **Fixing instead of only rejecting.** When a submission fails, the auditor publishes the numbers in [`REJECTION_LOG.md`](REJECTION_LOG.md) and, where possible, a corrected version (smaller portion, leaner swap, spice trimmed).
+11. **Dry-basis cross-check (E6).** USDA's cooked and dry entries for the same food are separate analyses and don't always agree (cooked adzuki 0.10 g/100 g, but dry 0.53 ÷ 2.4 cooking yield ≈ 0.22). Every cooked legume, couscous, soba and rice-noodle line is therefore also counted at *dry value ÷ cooking yield* (beans/lentils 2.4, couscous 3.03 from SR28, soba 2.0, rice noodles 2.4) and the recipe must pass on **both** bases. White rice, wild rice and Cream of Rice are not cross-checked because their cooked entries are already the higher figure.
+12. **Fixing instead of only rejecting.** When a submission fails, the auditor publishes the numbers in [`REJECTION_LOG.md`](REJECTION_LOG.md) and, where possible, a corrected version (smaller portion, leaner swap, spice trimmed).
 
 ## Things the audit taught us (rules of thumb)
 

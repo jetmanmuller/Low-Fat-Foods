@@ -9,8 +9,8 @@
 | **Category** | Soups & Stews |
 | **Servings** | 7 — ~1 1/4 cups (~280 g) |
 | **One serving is** | 1/7 of the whole batch (≈ 270 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent B (B3–B7) |
-| **Original source** | research/data/agent-B-recipes.json @ 98f13b7, branch arena/481f69e4-low-fat-foods |
+| **Proposed by** | Agent B (B3–B8) |
+| **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 1 1/2 cups cooked lentils (36%), 1 can (14.5 oz) (33%), 1 cup chopped carrots (10%) |
 
@@ -53,5 +53,7 @@
 | 1 Tbsp lemon juice, raw (15 g) | 15.0 | Lemon juice, raw (`09152`) | 0.24 | 0.036 |
 | **Whole batch** | **1888** | | | **3.132** |
 | **Per serving (÷ 7)** | **≈ 270** | | | **0.447** |
+
+**Dry-basis cross-check:** 0.474 g per serving when each cooked legume, couscous, soba or rice noodle is counted at the higher of its cooked USDA value or its dry USDA value ÷ cooking yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). USDA's cooked and dry entries don't always agree, so a recipe must pass on both bases.
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

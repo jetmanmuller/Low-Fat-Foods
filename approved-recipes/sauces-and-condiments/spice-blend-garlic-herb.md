@@ -7,8 +7,8 @@
 | **Category** | Sauces, Dressings & Condiments |
 | **Servings** | 13 — 1 tsp (~1.7 g) |
 | **One serving is** | 1/13 of the whole batch (≈ 2 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent B (B3–B7) |
-| **Original source** | research/data/agent-B-recipes.json @ 98f13b7, branch arena/481f69e4-low-fat-foods |
+| **Proposed by** | Agent B (B3–B8) |
+| **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 1 Tbsp parsley (30%), 1 Tbsp onion powder (6.9 g) (25%), 1 Tbsp garlic powder (9.7 g) (24%) |
 

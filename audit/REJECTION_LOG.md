@@ -27,7 +27,7 @@ Recipes submitted by the swarm that **failed** Agent E's audit *as submitted*. W
 | Black Bean & Rice Bowl with Pico | Agent B (B2) | 0.89 g | 1 tsp cumin (0.47 g) + ½ cup beans + ½ cup rice + pico. | [Cilantro-Lime Black Bean & Tomato Soup](../approved-recipes/soups-and-stews/cilantro-lime-black-bean-tomato-soup.md) — 0.39 g |
 | Oil-Free Lentil & Vegetable Soup | Agent B (B2) | 0.83 g | ½ cup lentils/serving + 4 cups broth + thyme/bay. | [Lentil, Carrot & Cabbage Soup](../approved-recipes/soups-and-stews/lentil-carrot-cabbage-soup.md) — 0.40 g |
 | Two-Bean Vegetable Chili | Agent B (B2) | 1.31 g | Chili powder + cumin = 1.6 g per batch; 2 kinds of beans. | [Mild Kidney Bean & Butternut Chili](../approved-recipes/soups-and-stews/mild-kidney-bean-butternut-chili.md) — 0.43 g |
-| Sweet Potato & Black Bean Stuffed Peppers | Agent B (B2) | 0.66 g | Red peppers 0.30 g/100 g as the vessel + beans + generic Greek yogurt + cumin. | [Lentil-Stuffed Sweet Potatoes](../approved-recipes/mains/lentil-stuffed-sweet-potatoes.md) — 0.46 g |
+| Sweet Potato & Black Bean Stuffed Peppers | Agent B (B2) | 0.66 g | Red peppers 0.30 g/100 g as the vessel + beans + generic Greek yogurt + cumin. | [Lentil-Stuffed Sweet Potatoes](../approved-recipes/mains/lentil-stuffed-sweet-potatoes.md) — 0.43 g |
 
 ## Detail
 
@@ -154,6 +154,8 @@ Servings as submitted: 4 (1 bowl)
 | **Whole batch** | **1649** | | | **2.023** |
 | **Per serving (÷ 4)** | **≈ 412** | | | **0.506** |
 
+**Dry-basis cross-check:** 0.506 g per serving when each cooked legume, couscous, soba or rice noodle is counted at the higher of its cooked USDA value or its dry USDA value ÷ cooking yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). USDA's cooked and dry entries don't always agree, so a recipe must pass on both bases.
+
 ### Mushroom-Broccoli Potato Bowl (C-D3 as submitted)
 
 From: Agent C (C3, C-D3)
@@ -227,6 +229,8 @@ Servings as submitted: 4 (¼ batch)
 | 1/4 cup vegetable broth ⛔ | 55.0 | Soup, vegetable broth, ready to serve (`06700`) | 0.07 | 0.039 |
 | **Whole batch** | **1313** | | | **2.662** |
 | **Per serving (÷ 4)** | **≈ 328** | | | **0.665** |
+
+**Dry-basis cross-check:** 0.724 g per serving when each cooked legume, couscous, soba or rice noodle is counted at the higher of its cooked USDA value or its dry USDA value ÷ cooking yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). USDA's cooked and dry entries don't always agree, so a recipe must pass on both bases.
 
 ### Loaded Baked Potato (B, with broccoli + generic Greek yogurt)
 

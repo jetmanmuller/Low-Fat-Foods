@@ -64,6 +64,18 @@ class FailClosed(unittest.TestCase):
             recipe([I("water", "14411", 5)], servings=0).verdict()
 
 
+class DryBasis(unittest.TestCase):
+    def test_adzuki_dry_basis_is_stricter(self):
+        r = recipe([I("adzuki", "16002", 220)])          # cooked basis 0.22 g; dry basis 220*0.53/100/2.4 = 0.486
+        self.assertAlmostEqual(r.totals()["fat"], 0.22, places=3)
+        self.assertAlmostEqual(r.legume_dry_basis_fat(), 220 * 0.53 / 100 / 2.4, places=3)
+        self.assertEqual(r.verdict(), "FAT-FREE")
+        self.assertEqual(recipe([I("adzuki", "16002", 230)]).verdict(), "REJECT")   # 0.508 on dry basis
+
+    def test_no_legumes_no_crosscheck(self):
+        self.assertIsNone(recipe([I("water", "14411", 100)]).legume_dry_basis_fat())
+
+
 class Bans(unittest.TestCase):
     def ban(self, ndb, label=""):
         return fa.auto_ban_reason(ndb, fa.usda()[ndb]["desc"], label)

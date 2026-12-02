@@ -370,7 +370,8 @@
   "slug": "baked-veggie-egg-white-cups"
  },
  "Cold Soba Noodle Salad with Cucumber & Ginger": {
-  "skip": "replaced by auditor-revised cold-soba-noodle-salad (batch07): B's version uses cooked soba 20115 = 0.10 g/100 g, but dry soba 20114 = 0.71 g/100 g (A27/D17); E re-audits on the DRY-weight basis"
+  "category": "mains",
+  "slug": "cold-soba-noodle-salad-with-cucumber-and-ginger"
  },
  "Rice-Noodle Vegetable Pho-Style Soup": {
   "category": "soups-and-stews",

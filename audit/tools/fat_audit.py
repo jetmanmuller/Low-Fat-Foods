@@ -119,6 +119,18 @@ _BAN_ALLOW = [
     "cheese, cottage, nonfat", "fruit butters", "mature seeds", "seeds, sprouted", "oil-free",
 ]
 # Explicit NDB rules: ndb -> (reason, words one of which must appear in the label condition to allow it)
+# Cooked legume NDB -> raw (dry) NDB, for the dry-basis cross-check (B8 / E6 ruling).
+# Cooked NDB -> (dry NDB, cooked grams per dry gram). USDA's cooked and dry entries are separate analyses that
+# don't always agree; a recipe must pass when each cooked item is counted at max(cooked, dry / yield).
+DRY_YIELD = 2.4   # legumes: USDA cooking-yield range for boiled dry beans/lentils is ~2.2–2.7
+LEGUME_DRY = {
+    "16002": ("16001", DRY_YIELD), "16070": ("16069", DRY_YIELD), "16050": ("16049", DRY_YIELD),
+    "16015": ("16014", DRY_YIELD), "16033": ("16032", DRY_YIELD), "16028": ("16027", DRY_YIELD),
+    "20029": ("20028", 3.03),   # couscous — SR28 household weight: 1 cup dry (173 g) yields 528 g cooked
+    "20115": ("20114", 2.0),    # soba — ~2 oz dry -> 1 cup (114 g) cooked (B8); conservative
+    "20134": ("20133", 2.4),    # rice noodles — no SR28 yield; 2.4 assumed (lower yield = more conservative)
+}
+
 CONDITIONAL_NDB = {
     "06971": ("standard Worcestershire sauce contains anchovies (fish)", ("fish-free", "vegan")),
     "06164": ("some jarred salsas contain oil", ("no oil", "0 g fat")),
@@ -248,15 +260,37 @@ class Recipe:
                 out.append((i.text, why))
         return out
 
+    def legume_dry_basis_fat(self):
+        """Per-serving fat if every cooked legume is counted at max(cooked value, dry value / DRY_YIELD).
+        USDA's cooked and dry legume entries are separate analyses that don't always agree (adzuki: cooked 0.10,
+        dry 0.53 ≈ 0.22 per 100 g cooked) — E5/E6 ruling: a recipe must pass on BOTH bases. None if no legumes."""
+        if not any(i.ndb in LEGUME_DRY for i in self.ingredients):
+            return None
+        fat = 0.0
+        for i in self.ingredients:
+            _, f, _, _ = i.row()
+            f = f or 0.0
+            if i.ndb in LEGUME_DRY:
+                dry_ndb, yld = LEGUME_DRY[i.ndb]
+                f = max(f, i.grams * usda()[dry_ndb]["fat"] / 100.0 / yld)
+            fat += f
+        return fat / float(self.servings)
+
+    def screened_fat(self):
+        t = self.totals()["fat"]
+        d = self.legume_dry_basis_fat()
+        return t if d is None else max(t, d)
+
     def verdict(self):
         if self.missing_fat():
             return "NO-DATA"
-        t = self.totals()
+        self.totals()
+        f = self.screened_fat()
         if self.banned():
             return "REJECT"
-        if t["fat"] < TRACE_LIMIT:
+        if f < TRACE_LIMIT:
             return "TRACE"
-        if t["fat"] < PASS_LIMIT:
+        if f < PASS_LIMIT:
             return "FAT-FREE"
         return "REJECT"
 
@@ -322,6 +356,12 @@ def ingredient_table(r: Recipe):
     lines.append(f"| **Whole batch** | **{g(t['batch_g'], 0)}** | | | **{g(t['batch_fat'], 3)}** |")
     lines.append(f"| **Per serving (÷ {g(r.servings, 0) if float(r.servings).is_integer() else r.servings})** "
                  f"| **≈ {g(t['g'], 0)}** | | | **{g(t['fat'], 3)}** |")
+    d = r.legume_dry_basis_fat()
+    if d is not None:
+        lines += ["", f"**Dry-basis cross-check:** {g(d, 3)} g per serving when each cooked legume, couscous, soba or "
+                      f"rice noodle is counted at the higher of its cooked USDA value or its dry USDA value ÷ cooking yield "
+                      f"(beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). USDA's cooked and dry entries "
+                      f"don't always agree, so a recipe must pass on both bases."]
     return "\n".join(lines)
 
 
@@ -357,7 +397,7 @@ def render_recipe(r: Recipe):
                f"· saturated fat {g(t['sat'], 2)} g · cholesterol "
                f"{(g(t['chol'], 1) + ' mg') if t['chol'] is not None else 'not listed in USDA for every ingredient'}")
     out.append("")
-    if t["fat"] >= NEAR_LIMIT and v != "REJECT":
+    if r.screened_fat() >= NEAR_LIMIT and v != "REJECT":
         out.append("> ⚠️ **Near the limit** — measure portions and do not add extras; "
                    "a bigger portion or an extra topping can push this over 0.5 g.")
         out.append("")
@@ -430,7 +470,7 @@ def render_index(approved):
             t = r.totals()
             v = r.verdict()
             tier = "🟢 TRACE" if v == "TRACE" else "🟡 FAT-FREE"
-            warn = " ⚠️" if t["fat"] >= NEAR_LIMIT else ""
+            warn = " ⚠️" if r.screened_fat() >= NEAR_LIMIT else ""
             out.append(f"| [{r.title}]({cat}/{r.slug}.md) | {tier} | {g(t['fat'])} g{warn} | "
                        f"{g(t['sat'])} g | {r.serving_desc} | {r.origin.split(' — ')[0]} |")
         out.append("")
@@ -454,6 +494,9 @@ def render_rejections(rejected, approved):
         reasons = list(r.reject_reasons)
         for txt, why in r.banned():
             reasons.append(f"⛔ {txt.split(',')[0]}: {why}")
+        if r.screened_fat() >= PASS_LIMIT and t["fat"] < PASS_LIMIT:
+            reasons.append(f"Dry-basis cross-check {g(r.screened_fat(), 3)} g/serving ≥ 0.50 g "
+                           f"(cooked basis {g(t['fat'], 3)} g)")
         if t["fat"] >= PASS_LIMIT:
             reasons.append(f"Computed {g(t['fat'])} g/serving ≥ 0.50 g "
                            f"(top: {top_contributors(r)})")

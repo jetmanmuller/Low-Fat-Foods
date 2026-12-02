@@ -1,22 +1,20 @@
 # Rice-Noodle Vegetable Pho-Style Soup
 
-🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.41 g total fat** per serving · saturated fat 0.07 g · cholesterol 0.0 mg
-
-> ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.39 g total fat** per serving · saturated fat 0.09 g · cholesterol 0.0 mg
 
 | | |
 |---|---|
 | **Category** | Soups & Stews |
 | **Servings** | 4 — ~2 cups (1/4 of batch) |
-| **One serving is** | 1/4 of the whole batch (≈ 571 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent B (B3–B7) |
-| **Original source** | research/data/agent-B-recipes.json @ 98f13b7, branch arena/481f69e4-low-fat-foods |
+| **One serving is** | 1/4 of the whole batch (≈ 512 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B3–B8) |
+| **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 2 cups cooked rice noodles (43%), 2 cups bok choy cabbage (17%), 1 cup bean sprouts mung beans (11%) |
+| **Biggest fat contributors** | 4 oz dry rice sticks (113 g) (40%), 2 cups bok choy cabbage (18%), 1 cup bean sprouts mung beans (12%) |
 
 ## Ingredients
 
-- 2 cups cooked rice noodles, cooked (352 g)
+- 4 oz dry rice sticks (113 g)
 - 6 cups water, tap (1420 g)
 - 1 cup sliced onions, raw (160 g)
 - 2 Tbsp sliced ginger root, raw (12 g)
@@ -32,7 +30,7 @@
 ## Method
 
 1. Simmer the water with the onion, ginger and cinnamon 20 min to make a quick broth. Add the shoyu and salt.
-2. Divide the cooked rice noodles, bok choy and bean sprouts among 4 bowls, then ladle the hot broth over them.
+2. Soak or boil the dry rice noodles per the package and drain. Divide them, the bok choy and bean sprouts among 4 bowls, then ladle the hot broth over them.
 3. Top with the scallions, cilantro and lime.
 
 ## Label checks (required when shopping)
@@ -43,7 +41,7 @@
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 2 cups cooked rice noodles, cooked (352 g) | 352.0 | Rice noodles, cooked (`20134`) | 0.20 | 0.704 |
+| 4 oz dry rice sticks (113 g) | 113.0 | Rice noodles, dry (`20133`) | 0.56 | 0.633 |
 | 6 cups water, tap (1420 g) | 1420.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 1 cup sliced onions, raw (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
 | 2 Tbsp sliced ginger root, raw (12 g) | 12.0 | Ginger root, raw (`11216`) | 0.75 | 0.090 |
@@ -55,7 +53,7 @@
 | 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
 | 1/2 cup coriander (cilantro) leaves, raw (8 g) | 8.0 | Coriander (cilantro) leaves, raw (`11165`) | 0.52 | 0.042 |
 | 2 Tbsp lime juice, raw (30 g) | 30.0 | Lime juice, raw (`09160`) | 0.07 | 0.021 |
-| **Whole batch** | **2285** | | | **1.635** |
-| **Per serving (÷ 4)** | **≈ 571** | | | **0.409** |
+| **Whole batch** | **2046** | | | **1.564** |
+| **Per serving (÷ 4)** | **≈ 512** | | | **0.391** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

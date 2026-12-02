@@ -76,7 +76,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.16 | 0.054 | Grapes, red or green (European type, such as Thompson seedless), raw | `09132` | 1 |
 | 0.16 | 0.021 | Cabbage, red, raw | `11112` | 1 |
 | 0.16 | 0.013 | Cucumber, peeled, raw | `11206` | 2 |
-| 0.16 | 0.029 | Couscous, cooked | `20029` | 5 |
+| 0.16 | 0.029 | Couscous, cooked | `20029` | 3 |
 | 0.17 | 0.000 | Egg, white, raw, fresh | `01124` | 20 |
 | 0.17 | 0.021 | Sauce, salsa, ready-to-serve | `06164` | 4 |
 | 0.17 | 0.028 | Apples, raw, with skin | `09003` | 13 |
@@ -98,7 +98,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.20 | 0.028 | Tomatoes, red, ripe, raw, year round average | `11529` | 19 |
 | 0.20 | 0.021 | Peppers, hot chili, green, raw | `11670` | 3 |
 | 0.20 | 0.056 | Candies, marshmallows | `19116` | 1 |
-| 0.20 | 0.023 | Rice noodles, cooked | `20134` | 4 |
+| 0.20 | 0.023 | Rice noodles, cooked | `20134` | 3 |
 | 0.22 | 0.050 | Beans, snap, green, raw | `11052` | 4 |
 | 0.24 | 0.145 | Yogurt, Greek, nonfat, plain, CHOBANI | `01314` | 2 |
 | 0.24 | 0.040 | Lemon juice, raw | `09152` | 26 |
@@ -141,7 +141,9 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.50 | 0.072 | Beans, kidney, red, mature seeds, cooked, boiled, without salt | `16033` | 4 |
 | 0.52 | 0.014 | Coriander (cilantro) leaves, raw | `11165` | 11 |
 | 0.54 | 0.139 | Beans, black, mature seeds, cooked, boiled, without salt | `16015` | 1 |
+| 0.56 | 0.153 | Rice noodles, dry | `20133` | 1 |
 | 0.64 | 0.041 | Basil, fresh | `02044` | 8 |
+| 0.64 | 0.117 | Couscous, dry | `20028` | 2 |
 | 0.65 | 0.019 | Raspberries, raw | `09302` | 1 |
 | 0.69 | 0.090 | Horseradish, prepared | `02055` | 1 |
 | 0.71 | 0.136 | Noodles, japanese, soba, dry | `20114` | 1 |

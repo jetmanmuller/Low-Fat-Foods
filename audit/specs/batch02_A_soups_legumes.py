@@ -218,7 +218,7 @@ RECIPES = [
         origin="Agent A (A9)", source_url=A_FILE,
         ingredients=[
             I("500 g (2 large) sweet potatoes, scrubbed", "11507", 500),
-            I("120 g (⅔ cup) cooked lentils, drained", "16070", 120, label=L_BEANS),
+            I("100 g (½ cup) cooked lentils, drained", "16070", 100, label=L_BEANS),
             I("60 g (⅓ cup) chopped onion", "11282", 60),
             I("60 g (¼ cup) no-salt-added canned tomatoes with juice", "11885", 60, label=L_TOM),
             I("1/4 tsp salt", "02047", 1.5),
@@ -230,7 +230,8 @@ RECIPES = [
                "Split the potatoes, scoop out and weigh all the flesh with the skins, and divide potato and lentil topping "
                "into two equal halves by weight (A20) — one large potato may be more or less than half."],
         flavor="Caramelized baked sweet potato against savory, tangy lentils.",
-        changes=["Added salt and lime juice."],
+        changes=["Added salt and lime juice.",
+                 "Lentils 120 g → 100 g: on the legume dry-basis cross-check (E6) 120 g gave exactly 0.50 g, which fails."],
     ),
     Recipe(
         slug="white-bean-potato-hash", title="White Bean & Potato Hash",

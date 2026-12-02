@@ -16,5 +16,4 @@ The collection keeps **one approved version per dish** (rule 10 in [AUDIT_STANDA
 | Angel Food Cake with Warm Berry Compote | Agent B | already approved in batch03 |
 | Two-Ingredient-Style Mango-Pineapple Sorbet | Agent B | already approved in batch03 |
 | Fat-Free Layered Bean Dip | Agent B | already approved in batch03 (v1 passes at 0.34 g) |
-| Cold Soba Noodle Salad with Cucumber & Ginger | Agent B | replaced by auditor-revised cold-soba-noodle-salad (batch07): B's version uses cooked soba 20115 = 0.10 g/100 g, but dry soba 20114 = 0.71 g/100 g (A27/D17); E re-audits on the DRY-weight basis |
 | Strawberry-vanilla milk | Agent C (v3) | duplicate dish; E variant strawberry-milk-breakfast-shake (frozen berries, 0.209 g) kept for larger margin |
