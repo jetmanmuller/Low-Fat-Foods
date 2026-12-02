@@ -9,7 +9,7 @@ guarantee, and not FDA claim certification. Dishes eaten together must be added 
 | Recipe | Serving | Fat g/serving | Sat fat g | Chol mg | Sodium mg | kcal | Auditor-E badge |
 |---|---|---|---|---|---|---|---|
 | [Cilantro-Lime White Rice](#cilantro-lime-white-rice) | ~1/2 cup (1/6 of batch) | 0.232 | 0.061 | 0 | 98 | 104 | FAT-FREE |
-| [Lemon-Mint Couscous with Peas](#lemon-mint-couscous-with-peas) | ~2/3 cup (1/6 of batch) | 0.197 | 0.036 | 0 | 117 | 106 | FAT-FREE |
+| [Lemon-Mint Couscous with Peas](#lemon-mint-couscous-with-peas) | ~2/3 cup (1/6 of batch) | 0.235 | 0.043 | 0 | 116 | 115 | FAT-FREE |
 | [Tomato-Green Chile Rice (Spanish-style, no oil)](#tomato-green-chile-rice-spanish-style-no-oil) | ~2/3 cup (1/6 of batch) | 0.277 | 0.073 | 0 | 191 | 117 | FAT-FREE |
 | [German-Style Cucumber-Onion Vinegar Salad](#german-style-cucumber-onion-vinegar-salad) | ~2/3 cup (1/6 of batch) | 0.131 | 0.043 | 0 | 100 | 30 | FAT-FREE |
 | [Creamy Skim-Yogurt Coleslaw](#creamy-skim-yogurt-coleslaw) | ~2/3 cup (1/6 of batch) | 0.122 | 0.048 | 0 | 131 | 36 | FAT-FREE |
@@ -24,11 +24,11 @@ guarantee, and not FDA claim certification. Dishes eaten together must be added 
 | [Peach-Cinnamon Nonfat Cottage Cheese Bowl](#peach-cinnamon-nonfat-cottage-cheese-bowl) | 1 bowl | 0.258 | 0.133 | 5 | 284 | 109 | FAT-FREE |
 | [Oven Hash Browns (no oil)](#oven-hash-browns-no-oil) | ~3/4 cup (1/2 of batch) | 0.183 | 0.061 | 0 | 302 | 167 | FAT-FREE |
 | [Baked Veggie Egg-White Cups](#baked-veggie-egg-white-cups) | 2 cups (1/6 of batch) | 0.205 | 0.013 | 0 | 212 | 45 | FAT-FREE |
-| [Cold Soba Noodle Salad with Cucumber & Ginger](#cold-soba-noodle-salad-with-cucumber-ginger) | ~1 1/2 cups (1/4 of batch) | 0.236 | 0.048 | 0 | 370 | 141 | FAT-FREE |
-| [Rice-Noodle Vegetable Pho-Style Soup](#rice-noodle-vegetable-pho-style-soup) | ~2 cups (1/4 of batch) | 0.409 | 0.071 | 0 | 489 | 135 | FAT-FREE |
+| [Cold Soba Noodle Salad with Cucumber & Ginger](#cold-soba-noodle-salad-with-cucumber-ginger) | ~1 1/4 cups (1/4 of batch) | 0.424 | 0.084 | 0 | 638 | 171 | FAT-FREE |
+| [Rice-Noodle Vegetable Pho-Style Soup](#rice-noodle-vegetable-pho-style-soup) | ~2 cups (1/4 of batch) | 0.391 | 0.094 | 0 | 524 | 143 | FAT-FREE |
 | [Baked Egg-White Foo Young with Ginger Gravy](#baked-egg-white-foo-young-with-ginger-gravy) | 2 patties + 2 Tbsp gravy (1/3 of batch) | 0.282 | 0.033 | 0 | 348 | 80 | FAT-FREE |
 | [Vegetable Shepherd's Pie with Skim Mashed Potato Top](#vegetable-shepherds-pie-with-skim-mashed-potato-top) | 1/6 of the pan | 0.400 | 0.099 | 0 | 288 | 152 | FAT-FREE |
-| [Couscous-Stuffed Bell Peppers](#couscous-stuffed-bell-peppers) | 1 pepper half (1/4 of batch) | 0.369 | 0.098 | 0 | 150 | 121 | FAT-FREE |
+| [Couscous-Stuffed Bell Peppers](#couscous-stuffed-bell-peppers) | 1 pepper half (1/4 of batch) | 0.408 | 0.105 | 0 | 148 | 130 | FAT-FREE |
 | [Mild Potato & Green Bean Curry](#mild-potato-green-bean-curry) | ~1 cup (1/6 of batch) | 0.334 | 0.091 | 0 | 419 | 112 | FAT-FREE |
 | [Pineapple-Lime 'Whip' (soft-serve style)](#pineapple-lime-whip-soft-serve-style) | ~1/2 cup (1/3 of batch) | 0.152 | 0.022 | 0 | 10 | 73 | FAT-FREE |
 | [Cantaloupe-Lime Sorbet](#cantaloupe-lime-sorbet) | ~1/2 cup (1/4 of batch) | 0.231 | 0.061 | 0 | 19 | 58 | FAT-FREE |
@@ -64,11 +64,11 @@ _Largest fat source: Rice, white, long-grain, regular, enriched, cooked (1.327 g
 
 ## Lemon-Mint Couscous with Peas
 
-Yield: 6 servings (~2/3 cup (1/6 of batch); batch ≈ 626 g before cooking losses). **Per serving: 0.197 g fat, 0.036 g sat fat, 0 mg cholesterol, 117 mg sodium, 106 kcal, 4.2 g protein, 2.2 g fiber. Badge: FAT-FREE.**
+Yield: 6 servings (~2/3 cup (1/6 of batch); batch ≈ 308 g before cooking losses). **Per serving: 0.235 g fat, 0.043 g sat fat, 0 mg cholesterol, 116 mg sodium, 115 kcal, 4.5 g protein, 2.3 g fiber. Badge: FAT-FREE.**
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---|---|---|
-| 3 cups cooked | 471 g | Couscous, cooked (20029) | 0.754 |
+| scant 1 cup dry couscous (≈3 cups cooked) | 154 g | Couscous, dry (20028) | 0.986 |
 | ~3/4 cup | 134 g | Peas, green, frozen, cooked, boiled, drained, without salt (11313) | 0.362 |
 | 1 Tbsp | 15 g | Lemon juice, raw (09152) | 0.036 |
 | 2 Tbsp chopped | 4 g | Spearmint, fresh (02065) | 0.029 |
@@ -76,12 +76,12 @@ Yield: 6 servings (~2/3 cup (1/6 of batch); batch ≈ 626 g before cooking losse
 
 **Method**
 
-1. Cook the couscous in water only, with no butter or oil, then fluff it.
+1. Cook the dry couscous in water only (about 1 1/4 cups boiling water, covered 5 min), with no butter or oil, then fluff it. The fat is counted on the DRY weight (0.64 g/100 g), which is more conservative than the cooked proxy (per A27).
 2. Fold in the hot peas, lemon juice, mint and salt.
 
 _Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
-_Largest fat source: Couscous, cooked (0.754 g of 1.181 g batch total)._
+_Largest fat source: Couscous, dry (0.986 g of 1.413 g batch total)._
 
 ## Tomato-Green Chile Rice (Spanish-style, no oil)
 
@@ -376,11 +376,11 @@ _Largest fat source: Egg, white, raw, fresh (0.673 g of 1.232 g batch total)._
 
 ## Cold Soba Noodle Salad with Cucumber & Ginger
 
-Yield: 4 servings (~1 1/2 cups (1/4 of batch); batch ≈ 754 g before cooking losses). **Per serving: 0.236 g fat, 0.048 g sat fat, 0 mg cholesterol, 370 mg sodium, 141 kcal, 7.0 g protein, 0.9 g fiber. Badge: FAT-FREE.**
+Yield: 4 servings (~1 1/4 cups (1/4 of batch); batch ≈ 468 g before cooking losses). **Per serving: 0.424 g fat, 0.084 g sat fat, 0 mg cholesterol, 638 mg sodium, 171 kcal, 7.3 g protein, 0.9 g fiber. Badge: FAT-FREE.**
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---|---|---|
-| 4 cups cooked | 456 g | Noodles, japanese, soba, cooked (20115) | 0.456 |
+| 6 oz dry soba | 170 g | Noodles, japanese, soba, dry (20114) | 1.207 |
 | 1 cup julienned | 133 g | Cucumber, with peel, raw (11205) | 0.146 |
 | 1/2 cup julienned | 64 g | Carrots, raw (11124) | 0.154 |
 | 1/4 cup | 25 g | Onions, spring or scallions (includes tops and bulb), raw (11291) | 0.048 |
@@ -393,19 +393,19 @@ Yield: 4 servings (~1 1/2 cups (1/4 of batch); batch ≈ 754 g before cooking lo
 
 1. Cook the soba, rinse it cold, and drain.
 2. Whisk the shoyu, vinegar, sugar and ginger together. Toss with the noodles, cucumber, carrot and scallions, then divide each component evenly.
-3. Use 100 % buckwheat or a buckwheat-wheat soba. SR28 cooked soba is 0.10 g/100 g, while regular pasta is 0.93.
+3. Fat is counted on the DRY weight using SR28 dry soba 20114 (0.71 g/100 g). This is more conservative than the cooked proxy 0.10 (per A27/D17). Choose a standard wheat-buckwheat soba and check its label: some brands are higher, and E rules on whole-grain buckwheat.
 
 _Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
-_Largest fat source: Noodles, japanese, soba, cooked (0.456 g of 0.944 g batch total)._
+_Largest fat source: Noodles, japanese, soba, dry (1.207 g of 1.695 g batch total)._
 
 ## Rice-Noodle Vegetable Pho-Style Soup
 
-Yield: 4 servings (~2 cups (1/4 of batch); batch ≈ 2285 g before cooking losses). **Per serving: 0.409 g fat, 0.071 g sat fat, 0 mg cholesterol, 489 mg sodium, 135 kcal, 4.3 g protein, 2.8 g fiber. Badge: FAT-FREE.**
+Yield: 4 servings (~2 cups (1/4 of batch); batch ≈ 2046 g before cooking losses). **Per serving: 0.391 g fat, 0.094 g sat fat, 0 mg cholesterol, 524 mg sodium, 143 kcal, 4.4 g protein, 2.4 g fiber. Badge: FAT-FREE.**
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---|---|---|
-| 2 cups cooked | 352 g | Rice noodles, cooked (20134) | 0.704 |
+| 4 oz dry rice sticks | 113 g | Rice noodles, dry (20133) | 0.633 |
 | 6 cups | 1420 g | Beverages, water, tap, municipal (14429) | 0.000 |
 | 1 cup sliced | 160 g | Onions, raw (11282) | 0.160 |
 | 2 Tbsp sliced | 12 g | Ginger root, raw (11216) | 0.090 |
@@ -421,12 +421,12 @@ Yield: 4 servings (~2 cups (1/4 of batch); batch ≈ 2285 g before cooking losse
 **Method**
 
 1. Simmer the water with the onion, ginger and cinnamon 20 min to make a quick broth. Add the shoyu and salt.
-2. Divide the cooked rice noodles, bok choy and bean sprouts among 4 bowls, then ladle the hot broth over them.
+2. Soak or boil the dry rice noodles per the package and drain. Divide them, the bok choy and bean sprouts among 4 bowls, then ladle the hot broth over them.
 3. Top with the scallions, cilantro and lime.
 
 _Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
-_Largest fat source: Rice noodles, cooked (0.704 g of 1.635 g batch total)._
+_Largest fat source: Rice noodles, dry (0.633 g of 1.564 g batch total)._
 
 ## Baked Egg-White Foo Young with Ginger Gravy
 
@@ -481,12 +481,12 @@ _Largest fat source: Potatoes, white, flesh and skin, raw (0.800 g of 2.398 g ba
 
 ## Couscous-Stuffed Bell Peppers
 
-Yield: 4 servings (1 pepper half (1/4 of batch); batch ≈ 928 g before cooking losses). **Per serving: 0.369 g fat, 0.098 g sat fat, 0 mg cholesterol, 150 mg sodium, 121 kcal, 4.3 g protein, 3.0 g fiber. Badge: FAT-FREE.**
+Yield: 4 servings (1 pepper half (1/4 of batch); batch ≈ 716 g before cooking losses). **Per serving: 0.408 g fat, 0.105 g sat fat, 0 mg cholesterol, 148 mg sodium, 130 kcal, 4.7 g protein, 3.2 g fiber. Badge: FAT-FREE.**
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---|---|---|
 | 2 large | 330 g | Peppers, sweet, green, raw (11333) | 0.561 |
-| 2 cups cooked | 314 g | Couscous, cooked (20029) | 0.502 |
+| 2/3 cup dry couscous (≈2 cups cooked) | 103 g | Couscous, dry (20028) | 0.659 |
 | 1/2 can | 141 g | Tomatoes, red, ripe, canned, with green chilies (11537) | 0.113 |
 | 1/2 cup | 80 g | Onions, raw (11282) | 0.080 |
 | 1/2 cup diced | 62 g | Squash, summer, zucchini, includes skin, raw (11477) | 0.198 |
@@ -494,12 +494,12 @@ Yield: 4 servings (1 pepper half (1/4 of batch); batch ≈ 928 g before cooking 
 
 **Method**
 
-1. Halve and seed the peppers. Mix the cooked couscous, tomatoes with green chilies, onion, zucchini and oregano.
+1. Halve and seed the peppers. Cook the dry couscous in water only. Mix it with the tomatoes with green chilies, onion, zucchini and oregano.
 2. Fill the pepper halves, cover, and bake at 375 °F for 35 min.
 
 _Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
-_Largest fat source: Peppers, sweet, green, raw (0.561 g of 1.476 g batch total)._
+_Largest fat source: Couscous, dry (0.659 g of 1.633 g batch total)._
 
 ## Mild Potato & Green Bean Curry
 
