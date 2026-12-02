@@ -9,7 +9,7 @@ SKIM = "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or ski
 SKIM_YOG = "Yogurt, plain, skim milk, 13 grams protein per 8 ounce"
 FF_SOUR = "Sour cream, fat free"
 EW = "Egg, white, raw, fresh"  # conservative (0.17 g/100 g); per C10 not the 0.00 frozen entry
-EGG_SUB = "Egg substitute, liquid or frozen, fat free"
+EGG_SUB = "Egg, white, raw, fresh"  # E4 ruling: fat-free egg substitute (01226) is audited with the fresh-white proxy 01124
 
 MORE = [
     # ------------------------------------------------------------ breakfasts
@@ -354,7 +354,7 @@ MORE = [
         ],
         "ingredients": [
             (SKIM, 488, "2 cups"),
-            (EGG_SUB, 61, "1/4 cup fat-free egg substitute"),
+            (EGG_SUB, 61, "1/4 cup fat-free egg substitute, e.g. Egg Beaters (audited as fresh egg white 01124, per E4)"),
             ("Sugars, granulated", 25, "2 Tbsp"),
             ("Vanilla extract", 4.2, "1 tsp"),
             ("Spices, cinnamon, ground", 0.3, "1/8 tsp"),
@@ -373,7 +373,7 @@ MORE = [
         ],
         "ingredients": [
             ("Pumpkin, canned, without salt", 425, "1 can (15 oz)"),
-            (EGG_SUB, 122, "1/2 cup fat-free egg substitute"),
+            (EGG_SUB, 122, "1/2 cup fat-free egg substitute (audited as fresh egg white 01124, per E4)"),
             ("Milk, canned, evaporated, nonfat, with added vitamin A and vitamin D", 354, "1 can (12 oz) evaporated skim"),
             ("Sugars, granulated", 100, "1/2 cup"),
             ("Spices, cinnamon, ground", 2.6, "1 tsp"),
@@ -424,7 +424,9 @@ MORE = [
         "serving": "1/2 cup ice cream + 1/4 cup sauce",
         "method": [
             "Simmer the crushed pineapple, brown sugar and grated ginger with the cornstarch slurry 3 min until glossy.",
-            "Spoon it warm over fat-free vanilla ice cream (SR28 19867 = 0.00 g; check your brand label).",
+            "Spoon it warm over the fat-free vanilla ice cream.",
+            "Ice cream condition (E4 ruling): the label must say 0 g fat, and the ingredients must start with skim/nonfat milk, with no cream, oil or mono-/diglycerides.",
+            "Proxy check: even counting the ice cream at 0.5 g/100 g, the total is 284 × 0.005 = 1.42 g, plus 0.22 g for the sauce, = 1.64 g / 4 ≈ 0.41 g per serving, so it still passes.",
         ],
         "ingredients": [
             ("Ice creams, vanilla, fat free", 284, "2 cups"),

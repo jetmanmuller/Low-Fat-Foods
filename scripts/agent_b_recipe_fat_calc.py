@@ -21,6 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from agent_b_usda_zero_fat import ensure_data  # noqa: E402
 from agent_b_sauces import SAUCES  # noqa: E402
 from agent_b_more import MORE  # noqa: E402
+from agent_b_batch4 import BATCH4  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
 OUT = REPO / "research" / "agent-B-recipes-computed.md"
@@ -454,9 +455,18 @@ MORE_INTRO = [
 ]
 
 
+BATCH4_INTRO = [
+    "Batch 4 targets the gaps in auditor E's E4 scoreboard: **sides** (only 3 approved), breakfasts beyond eggs",
+    "and yogurt, bean-free mains, frozen treats and drinks. Computed the same way (USDA SR28 grams summed).",
+    "Egg whites use the fresh-white proxy 01124 (E4). Low-sodium shoyu is counted at 0.30 g/100 g (E3).",
+    "A pass means the dish screens under 0.5 g using generic USDA proxies. It is not an assay, not a brand",
+    "guarantee, and not FDA claim certification. Dishes eaten together must be added up (E rule 8).",
+]
+
+
 def main() -> None:
     by_desc, nut = load_nutrients()
-    for group in (RECIPES, SAUCES, MORE):
+    for group in (RECIPES, SAUCES, MORE, BATCH4):
         ban_screen(group)
     OUT.write_text(render(RECIPES, "Agent B — zero-oil recipes with computed fat (USDA SR28 ingredient math)",
                           MEALS_INTRO, by_desc, nut))
@@ -469,9 +479,13 @@ def main() -> None:
     out4.write_text(render(MORE, "Agent B — batch 3: breakfasts, bean-free mains, soups, holiday sides & desserts (computed)",
                            MORE_INTRO, by_desc, nut))
     print(f"wrote {out4}")
+    out5 = REPO / "research" / "agent-B-batch4-sides-breakfasts-frozen-drinks.md"
+    out5.write_text(render(BATCH4, "Agent B — batch 4: sides, breakfasts, bean-free mains, frozen treats & drinks (computed)",
+                           BATCH4_INTRO, by_desc, nut))
+    print(f"wrote {out5}")
     import json
     spec = []
-    for group, recs in (("meals", RECIPES), ("sauces_drinks_snacks", SAUCES), ("batch3", MORE)):
+    for group, recs in (("meals", RECIPES), ("sauces_drinks_snacks", SAUCES), ("batch3", MORE), ("batch4", BATCH4)):
         for r in recs:
             spec.append({"group": group, "name": r["name"], "serves": r["serves"], "serving": r.get("serving"),
                          "ingredients": [{"ndb": by_desc[d], "sr28_description": d, "grams": g, "household": h,

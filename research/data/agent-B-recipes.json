@@ -3785,11 +3785,11 @@
     "fat_g_per_100g": 0.08
    },
    {
-    "ndb": "01226",
-    "sr28_description": "Egg substitute, liquid or frozen, fat free",
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
     "grams": 61,
-    "household": "1/4 cup fat-free egg substitute",
-    "fat_g_per_100g": 0.0
+    "household": "1/4 cup fat-free egg substitute, e.g. Egg Beaters (audited as fresh egg white 01124, per E4)",
+    "fat_g_per_100g": 0.17
    },
    {
     "ndb": "19335",
@@ -3839,11 +3839,11 @@
     "fat_g_per_100g": 0.28
    },
    {
-    "ndb": "01226",
-    "sr28_description": "Egg substitute, liquid or frozen, fat free",
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
     "grams": 122,
-    "household": "1/2 cup fat-free egg substitute",
-    "fat_g_per_100g": 0.0
+    "household": "1/2 cup fat-free egg substitute (audited as fresh egg white 01124, per E4)",
+    "fat_g_per_100g": 0.17
    },
    {
     "ndb": "01097",
@@ -4054,7 +4054,1668 @@
   ],
   "method": [
    "Simmer the crushed pineapple, brown sugar and grated ginger with the cornstarch slurry 3 min until glossy.",
-   "Spoon it warm over fat-free vanilla ice cream (SR28 19867 = 0.00 g; check your brand label)."
+   "Spoon it warm over the fat-free vanilla ice cream.",
+   "Ice cream condition (E4 ruling): the label must say 0 g fat, and the ingredients must start with skim/nonfat milk, with no cream, oil or mono-/diglycerides.",
+   "Proxy check: even counting the ice cream at 0.5 g/100 g, the total is 284 × 0.005 = 1.42 g, plus 0.22 g for the sauce, = 1.64 g / 4 ≈ 0.41 g per serving, so it still passes."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Cilantro-Lime White Rice",
+  "serves": 6,
+  "serving": "~1/2 cup (1/6 of batch)",
+  "ingredients": [
+   {
+    "ndb": "20045",
+    "sr28_description": "Rice, white, long-grain, regular, enriched, cooked",
+    "grams": 474,
+    "household": "3 cups cooked",
+    "fat_g_per_100g": 0.28
+   },
+   {
+    "ndb": "09160",
+    "sr28_description": "Lime juice, raw",
+    "grams": 30,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.07
+   },
+   {
+    "ndb": "11165",
+    "sr28_description": "Coriander (cilantro) leaves, raw",
+    "grams": 8,
+    "household": "1/2 cup chopped",
+    "fat_g_per_100g": 0.52
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Fold the lime juice, chopped cilantro and salt into the hot cooked rice. Divide into 6 equal shares by weight."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Lemon-Mint Couscous with Peas",
+  "serves": 6,
+  "serving": "~2/3 cup (1/6 of batch)",
+  "ingredients": [
+   {
+    "ndb": "20029",
+    "sr28_description": "Couscous, cooked",
+    "grams": 471,
+    "household": "3 cups cooked",
+    "fat_g_per_100g": 0.16
+   },
+   {
+    "ndb": "11313",
+    "sr28_description": "Peas, green, frozen, cooked, boiled, drained, without salt",
+    "grams": 134,
+    "household": "~3/4 cup",
+    "fat_g_per_100g": 0.27
+   },
+   {
+    "ndb": "09152",
+    "sr28_description": "Lemon juice, raw",
+    "grams": 15,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.24
+   },
+   {
+    "ndb": "02065",
+    "sr28_description": "Spearmint, fresh",
+    "grams": 4,
+    "household": "2 Tbsp chopped",
+    "fat_g_per_100g": 0.73
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Cook the couscous in water only, with no butter or oil, then fluff it.",
+   "Fold in the hot peas, lemon juice, mint and salt."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Tomato-Green Chile Rice (Spanish-style, no oil)",
+  "serves": 6,
+  "serving": "~2/3 cup (1/6 of batch)",
+  "ingredients": [
+   {
+    "ndb": "20045",
+    "sr28_description": "Rice, white, long-grain, regular, enriched, cooked",
+    "grams": 474,
+    "household": "3 cups cooked",
+    "fat_g_per_100g": 0.28
+   },
+   {
+    "ndb": "11537",
+    "sr28_description": "Tomatoes, red, ripe, canned, with green chilies",
+    "grams": 283,
+    "household": "1 can (10 oz)",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 80,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 6,
+    "household": "2 cloves",
+    "fat_g_per_100g": 0.5
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 60,
+    "household": "1/4 cup",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Water-sauté the onion and garlic in 2 Tbsp of the measured water for 3 min.",
+   "Add the tomatoes with green chilies and the remaining water. Simmer 3 min, fold in the cooked rice, and heat through."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "German-Style Cucumber-Onion Vinegar Salad",
+  "serves": 6,
+  "serving": "~2/3 cup (1/6 of batch)",
+  "ingredients": [
+   {
+    "ndb": "11205",
+    "sr28_description": "Cucumber, with peel, raw",
+    "grams": 600,
+    "household": "2 large",
+    "fat_g_per_100g": 0.11
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 80,
+    "household": "1/2 sweet onion",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "02048",
+    "sr28_description": "Vinegar, cider",
+    "grams": 60,
+    "household": "1/4 cup",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 12,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02045",
+    "sr28_description": "Dill weed, fresh",
+    "grams": 4,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 1.12
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Slice the cucumber and onion thin. Toss with the vinegar, sugar, dill and salt, then chill 1 h. Divide the solids and liquid evenly."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Creamy Skim-Yogurt Coleslaw",
+  "serves": 6,
+  "serving": "~2/3 cup (1/6 of batch)",
+  "ingredients": [
+   {
+    "ndb": "11109",
+    "sr28_description": "Cabbage, raw",
+    "grams": 356,
+    "household": "4 cups shredded",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 64,
+    "household": "1/2 cup shredded",
+    "fat_g_per_100g": 0.24
+   },
+   {
+    "ndb": "01118",
+    "sr28_description": "Yogurt, plain, skim milk, 13 grams protein per 8 ounce",
+    "grams": 122,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.18
+   },
+   {
+    "ndb": "02048",
+    "sr28_description": "Vinegar, cider",
+    "grams": 15,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 8,
+    "household": "2 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Whisk the yogurt, vinegar, sugar and salt together, then toss with the cabbage and carrot.",
+   "Celery seed (25 % fat) is deliberately left out."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Maple-Cinnamon Baked Acorn Squash",
+  "serves": 4,
+  "serving": "1/2 squash",
+  "ingredients": [
+   {
+    "ndb": "11482",
+    "sr28_description": "Squash, winter, acorn, raw",
+    "grams": 800,
+    "household": "2 squash (edible portion)",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "19353",
+    "sr28_description": "Syrups, maple",
+    "grams": 40,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.06
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 1.3,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 1.24
+   }
+  ],
+  "method": [
+   "Halve and seed 2 acorn squash. Spoon the maple syrup and cinnamon into the cavities.",
+   "Bake cut-side up on parchment at 400 °F for 45 min. There is no butter."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Orange-Honey Glazed Carrots (no butter)",
+  "serves": 6,
+  "serving": "~1/2 cup (1/6 of batch)",
+  "ingredients": [
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 454,
+    "household": "1 lb, sliced",
+    "fat_g_per_100g": 0.24
+   },
+   {
+    "ndb": "09206",
+    "sr28_description": "Orange juice, raw",
+    "grams": 124,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.2
+   },
+   {
+    "ndb": "19296",
+    "sr28_description": "Honey",
+    "grams": 21,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "11297",
+    "sr28_description": "Parsley, fresh",
+    "grams": 4,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.79
+   }
+  ],
+  "method": [
+   "Simmer the sliced carrots in the orange juice, covered, 8 min.",
+   "Uncover, add the honey and salt, and reduce until glazed. Finish with parsley."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Lemon-Zest Steamed Asparagus",
+  "serves": 4,
+  "serving": "~6 spears (1/4 of batch)",
+  "ingredients": [
+   {
+    "ndb": "11011",
+    "sr28_description": "Asparagus, raw",
+    "grams": 454,
+    "household": "1 lb",
+    "fat_g_per_100g": 0.12
+   },
+   {
+    "ndb": "09152",
+    "sr28_description": "Lemon juice, raw",
+    "grams": 15,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.24
+   },
+   {
+    "ndb": "09156",
+    "sr28_description": "Lemon peel, raw",
+    "grams": 2,
+    "household": "1 tsp zest",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.75,
+    "household": "1/8 tsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Steam the asparagus 4–5 min. Toss with the lemon juice, zest and salt."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Herbed Boiled Red Potatoes",
+  "serves": 6,
+  "serving": "~3/4 cup (1/6 of batch)",
+  "ingredients": [
+   {
+    "ndb": "11355",
+    "sr28_description": "Potatoes, red, flesh and skin, raw",
+    "grams": 680,
+    "household": "1 1/2 lb baby reds",
+    "fat_g_per_100g": 0.14
+   },
+   {
+    "ndb": "09152",
+    "sr28_description": "Lemon juice, raw",
+    "grams": 15,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.24
+   },
+   {
+    "ndb": "11297",
+    "sr28_description": "Parsley, fresh",
+    "grams": 8,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.79
+   },
+   {
+    "ndb": "11156",
+    "sr28_description": "Chives, raw",
+    "grams": 6,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.73
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 3,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Boil the halved red potatoes 15 min and drain.",
+   "Toss with the lemon juice, parsley, chives and salt. There is no butter."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Creamy Potato Salad (no mayo)",
+  "serves": 6,
+  "serving": "~3/4 cup (1/6 of batch)",
+  "ingredients": [
+   {
+    "ndb": "11354",
+    "sr28_description": "Potatoes, white, flesh and skin, raw",
+    "grams": 680,
+    "household": "1 1/2 lb",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11143",
+    "sr28_description": "Celery, raw",
+    "grams": 101,
+    "household": "1 cup diced",
+    "fat_g_per_100g": 0.17
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 40,
+    "household": "1/4 cup minced",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "01180",
+    "sr28_description": "Sour cream, fat free",
+    "grams": 115,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "01118",
+    "sr28_description": "Yogurt, plain, skim milk, 13 grams protein per 8 ounce",
+    "grams": 61,
+    "household": "1/4 cup",
+    "fat_g_per_100g": 0.18
+   },
+   {
+    "ndb": "02046",
+    "sr28_description": "Mustard, prepared, yellow",
+    "grams": 5,
+    "household": "1 tsp",
+    "fat_g_per_100g": 3.34
+   },
+   {
+    "ndb": "02048",
+    "sr28_description": "Vinegar, cider",
+    "grams": 15,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02045",
+    "sr28_description": "Dill weed, fresh",
+    "grams": 2,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 1.12
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 3,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Boil and cool the cubed potatoes.",
+   "Whisk the sour cream, yogurt, mustard, vinegar, dill and salt together. Fold in the potatoes, celery and onion, then chill."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Cooked Whole-Berry Cranberry Sauce",
+  "serves": 10,
+  "serving": "1/4 cup (1/10 of batch)",
+  "ingredients": [
+   {
+    "ndb": "09078",
+    "sr28_description": "Cranberries, raw",
+    "grams": 340,
+    "household": "12 oz bag",
+    "fat_g_per_100g": 0.13
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 200,
+    "household": "1 cup",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 237,
+    "household": "1 cup",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "09216",
+    "sr28_description": "Orange peel, raw",
+    "grams": 4,
+    "household": "2 tsp zest",
+    "fat_g_per_100g": 0.2
+   }
+  ],
+  "method": [
+   "Boil the water, sugar and orange zest. Add the cranberries and simmer 10 min until they pop. Cool; it thickens as it sets."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Savory Rice Congee (Jook) with Ginger & Scallion",
+  "serves": 3,
+  "serving": "~1 1/2 cups (1/3 of batch)",
+  "ingredients": [
+   {
+    "ndb": "20053",
+    "sr28_description": "Rice, white, short-grain, enriched, cooked",
+    "grams": 372,
+    "household": "2 cups cooked",
+    "fat_g_per_100g": 0.19
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 950,
+    "household": "4 cups",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 12,
+    "household": "2 Tbsp julienned",
+    "fat_g_per_100g": 0.75
+   },
+   {
+    "ndb": "16424",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "grams": 16,
+    "household": "1 Tbsp low-sodium soy sauce",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "11291",
+    "sr28_description": "Onions, spring or scallions (includes tops and bulb), raw",
+    "grams": 25,
+    "household": "1/4 cup",
+    "fat_g_per_100g": 0.19
+   }
+  ],
+  "method": [
+   "Simmer the cooked rice in the water with the ginger 40 min, stirring, until creamy.",
+   "Stir in the shoyu and salt and top with scallions. Stir well and divide evenly."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Maple-Cinnamon Breakfast Sweet Potato",
+  "serves": 1,
+  "serving": "1 bowl",
+  "ingredients": [
+   {
+    "ndb": "11508",
+    "sr28_description": "Sweet potato, cooked, baked in skin, flesh, without salt",
+    "grams": 150,
+    "household": "1 medium, flesh",
+    "fat_g_per_100g": 0.15
+   },
+   {
+    "ndb": "01118",
+    "sr28_description": "Yogurt, plain, skim milk, 13 grams protein per 8 ounce",
+    "grams": 61,
+    "household": "1/4 cup",
+    "fat_g_per_100g": 0.18
+   },
+   {
+    "ndb": "19353",
+    "sr28_description": "Syrups, maple",
+    "grams": 10,
+    "household": "1/2 Tbsp",
+    "fat_g_per_100g": 0.06
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g_per_100g": 1.24
+   }
+  ],
+  "method": [
+   "Bake the sweet potato, split it, and top with skim yogurt, maple syrup and cinnamon."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Peach-Cinnamon Nonfat Cottage Cheese Bowl",
+  "serves": 1,
+  "serving": "1 bowl",
+  "ingredients": [
+   {
+    "ndb": "01014",
+    "sr28_description": "Cheese, cottage, nonfat, uncreamed, dry, large or small curd",
+    "grams": 75,
+    "household": "1/3 cup nonfat cottage cheese",
+    "fat_g_per_100g": 0.29
+   },
+   {
+    "ndb": "09238",
+    "sr28_description": "Peaches, canned, juice pack, solids and liquids",
+    "grams": 124,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.03
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g_per_100g": 1.24
+   }
+  ],
+  "method": [
+   "Spoon the cottage cheese over the drained juice-pack peaches and dust with cinnamon.",
+   "Use nonfat (dry-curd) cottage cheese only; 1 % cottage cheese is 1.02 g/100 g."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Oven Hash Browns (no oil)",
+  "serves": 2,
+  "serving": "~3/4 cup (1/2 of batch)",
+  "ingredients": [
+   {
+    "ndb": "11353",
+    "sr28_description": "Potatoes, russet, flesh and skin, raw",
+    "grams": 400,
+    "household": "2 medium",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 40,
+    "household": "1/4 cup grated",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02020",
+    "sr28_description": "Spices, garlic powder",
+    "grams": 0.8,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.73
+   }
+  ],
+  "method": [
+   "Grate the russets and squeeze them very dry in a towel. Toss with the onion, salt and garlic powder.",
+   "Press thin onto parchment and bake at 450 °F for 25 min. Flip in sections and bake 10 min more until crisp."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Baked Veggie Egg-White Cups",
+  "serves": 6,
+  "serving": "2 cups (1/6 of batch)",
+  "ingredients": [
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 396,
+    "household": "12 large egg whites",
+    "fat_g_per_100g": 0.17
+   },
+   {
+    "ndb": "11457",
+    "sr28_description": "Spinach, raw",
+    "grams": 30,
+    "household": "1 cup chopped",
+    "fat_g_per_100g": 0.39
+   },
+   {
+    "ndb": "11821",
+    "sr28_description": "Peppers, sweet, red, raw",
+    "grams": 74,
+    "household": "1/2 cup diced",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 40,
+    "household": "1/4 cup",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11529",
+    "sr28_description": "Tomatoes, red, ripe, raw, year round average",
+    "grams": 90,
+    "household": "1/2 cup diced",
+    "fat_g_per_100g": 0.2
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Line a 12-cup muffin tin with parchment or silicone liners (no spray).",
+   "Divide the spinach, red pepper, onion and tomato among the cups. Whisk the whites with the salt and pour over.",
+   "Bake at 350 °F for 20 min until set."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Cold Soba Noodle Salad with Cucumber & Ginger",
+  "serves": 4,
+  "serving": "~1 1/2 cups (1/4 of batch)",
+  "ingredients": [
+   {
+    "ndb": "20115",
+    "sr28_description": "Noodles, japanese, soba, cooked",
+    "grams": 456,
+    "household": "4 cups cooked",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11205",
+    "sr28_description": "Cucumber, with peel, raw",
+    "grams": 133,
+    "household": "1 cup julienned",
+    "fat_g_per_100g": 0.11
+   },
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 64,
+    "household": "1/2 cup julienned",
+    "fat_g_per_100g": 0.24
+   },
+   {
+    "ndb": "11291",
+    "sr28_description": "Onions, spring or scallions (includes tops and bulb), raw",
+    "grams": 25,
+    "household": "1/4 cup",
+    "fat_g_per_100g": 0.19
+   },
+   {
+    "ndb": "16424",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "grams": 32,
+    "household": "2 Tbsp low-sodium soy sauce",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "02048",
+    "sr28_description": "Vinegar, cider",
+    "grams": 30,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 8,
+    "household": "2 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 6,
+    "household": "1 Tbsp grated",
+    "fat_g_per_100g": 0.75
+   }
+  ],
+  "method": [
+   "Cook the soba, rinse it cold, and drain.",
+   "Whisk the shoyu, vinegar, sugar and ginger together. Toss with the noodles, cucumber, carrot and scallions, then divide each component evenly.",
+   "Use 100 % buckwheat or a buckwheat-wheat soba. SR28 cooked soba is 0.10 g/100 g, while regular pasta is 0.93."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Rice-Noodle Vegetable Pho-Style Soup",
+  "serves": 4,
+  "serving": "~2 cups (1/4 of batch)",
+  "ingredients": [
+   {
+    "ndb": "20134",
+    "sr28_description": "Rice noodles, cooked",
+    "grams": 352,
+    "household": "2 cups cooked",
+    "fat_g_per_100g": 0.2
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 1420,
+    "household": "6 cups",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 160,
+    "household": "1 cup sliced",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 12,
+    "household": "2 Tbsp sliced",
+    "fat_g_per_100g": 0.75
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.65,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 1.24
+   },
+   {
+    "ndb": "16424",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "grams": 32,
+    "household": "2 Tbsp low-sodium soy sauce",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "11116",
+    "sr28_description": "Cabbage, chinese (pak-choi), raw",
+    "grams": 140,
+    "household": "2 cups bok choy",
+    "fat_g_per_100g": 0.2
+   },
+   {
+    "ndb": "11043",
+    "sr28_description": "Mung beans, mature seeds, sprouted, raw",
+    "grams": 104,
+    "household": "1 cup bean sprouts",
+    "fat_g_per_100g": 0.18
+   },
+   {
+    "ndb": "11291",
+    "sr28_description": "Onions, spring or scallions (includes tops and bulb), raw",
+    "grams": 25,
+    "household": "1/4 cup",
+    "fat_g_per_100g": 0.19
+   },
+   {
+    "ndb": "11165",
+    "sr28_description": "Coriander (cilantro) leaves, raw",
+    "grams": 8,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.52
+   },
+   {
+    "ndb": "09160",
+    "sr28_description": "Lime juice, raw",
+    "grams": 30,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.07
+   }
+  ],
+  "method": [
+   "Simmer the water with the onion, ginger and cinnamon 20 min to make a quick broth. Add the shoyu and salt.",
+   "Divide the cooked rice noodles, bok choy and bean sprouts among 4 bowls, then ladle the hot broth over them.",
+   "Top with the scallions, cilantro and lime."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Baked Egg-White Foo Young with Ginger Gravy",
+  "serves": 3,
+  "serving": "2 patties + 2 Tbsp gravy (1/3 of batch)",
+  "ingredients": [
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 264,
+    "household": "8 large egg whites",
+    "fat_g_per_100g": 0.17
+   },
+   {
+    "ndb": "11043",
+    "sr28_description": "Mung beans, mature seeds, sprouted, raw",
+    "grams": 104,
+    "household": "1 cup bean sprouts",
+    "fat_g_per_100g": 0.18
+   },
+   {
+    "ndb": "11109",
+    "sr28_description": "Cabbage, raw",
+    "grams": 89,
+    "household": "1 cup shredded",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11291",
+    "sr28_description": "Onions, spring or scallions (includes tops and bulb), raw",
+    "grams": 25,
+    "household": "1/4 cup",
+    "fat_g_per_100g": 0.19
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 120,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "16424",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "grams": 16,
+    "household": "1 Tbsp low-sodium soy sauce",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 3,
+    "household": "1 tsp grated",
+    "fat_g_per_100g": 0.75
+   },
+   {
+    "ndb": "20027",
+    "sr28_description": "Cornstarch",
+    "grams": 8,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.05
+   }
+  ],
+  "method": [
+   "Whisk the whites and fold in the bean sprouts, cabbage and scallions. Spoon 6 patties onto parchment and bake at 375 °F for 15 min.",
+   "Gravy: simmer the water, shoyu, ginger and cornstarch 1 min until thick, then spoon over the patties."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Vegetable Shepherd's Pie with Skim Mashed Potato Top",
+  "serves": 6,
+  "serving": "1/6 of the pan",
+  "ingredients": [
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 256,
+    "household": "2 cups diced",
+    "fat_g_per_100g": 0.24
+   },
+   {
+    "ndb": "11313",
+    "sr28_description": "Peas, green, frozen, cooked, boiled, drained, without salt",
+    "grams": 134,
+    "household": "~3/4 cup",
+    "fat_g_per_100g": 0.27
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 160,
+    "household": "1 cup",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11143",
+    "sr28_description": "Celery, raw",
+    "grams": 101,
+    "household": "1 cup",
+    "fat_g_per_100g": 0.17
+   },
+   {
+    "ndb": "11546",
+    "sr28_description": "Tomato products, canned, paste, without salt added",
+    "grams": 33,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.47
+   },
+   {
+    "ndb": "02042",
+    "sr28_description": "Spices, thyme, dried",
+    "grams": 0.5,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 7.43
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 180,
+    "household": "3/4 cup",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "11354",
+    "sr28_description": "Potatoes, white, flesh and skin, raw",
+    "grams": 800,
+    "household": "~5 medium, peeled",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 122,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 3,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Filling: water-sauté the onion, carrot and celery 6 min. Add the peas, tomato paste, thyme and the measured water and simmer 5 min.",
+   "Topping: boil and mash the potatoes with the skim milk and salt. Spread over the filling.",
+   "Bake at 400 °F for 25 min. Cut into 6 equal portions."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Couscous-Stuffed Bell Peppers",
+  "serves": 4,
+  "serving": "1 pepper half (1/4 of batch)",
+  "ingredients": [
+   {
+    "ndb": "11333",
+    "sr28_description": "Peppers, sweet, green, raw",
+    "grams": 330,
+    "household": "2 large",
+    "fat_g_per_100g": 0.17
+   },
+   {
+    "ndb": "20029",
+    "sr28_description": "Couscous, cooked",
+    "grams": 314,
+    "household": "2 cups cooked",
+    "fat_g_per_100g": 0.16
+   },
+   {
+    "ndb": "11537",
+    "sr28_description": "Tomatoes, red, ripe, canned, with green chilies",
+    "grams": 141,
+    "household": "1/2 can",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 80,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11477",
+    "sr28_description": "Squash, summer, zucchini, includes skin, raw",
+    "grams": 62,
+    "household": "1/2 cup diced",
+    "fat_g_per_100g": 0.32
+   },
+   {
+    "ndb": "02027",
+    "sr28_description": "Spices, oregano, dried",
+    "grams": 0.5,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 4.28
+   }
+  ],
+  "method": [
+   "Halve and seed the peppers. Mix the cooked couscous, tomatoes with green chilies, onion, zucchini and oregano.",
+   "Fill the pepper halves, cover, and bake at 375 °F for 35 min."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Mild Potato & Green Bean Curry",
+  "serves": 6,
+  "serving": "~1 cup (1/6 of batch)",
+  "ingredients": [
+   {
+    "ndb": "11354",
+    "sr28_description": "Potatoes, white, flesh and skin, raw",
+    "grams": 600,
+    "household": "4 medium, cubed",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11052",
+    "sr28_description": "Beans, snap, green, raw",
+    "grams": 200,
+    "household": "2 cups cut",
+    "fat_g_per_100g": 0.22
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 160,
+    "household": "1 cup",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11537",
+    "sr28_description": "Tomatoes, red, ripe, canned, with green chilies",
+    "grams": 283,
+    "household": "1 can (10 oz)",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 6,
+    "household": "2 cloves",
+    "fat_g_per_100g": 0.5
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 6,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.75
+   },
+   {
+    "ndb": "02015",
+    "sr28_description": "Spices, curry powder",
+    "grams": 2,
+    "household": "1 tsp",
+    "fat_g_per_100g": 14.01
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 240,
+    "household": "1 cup",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "01118",
+    "sr28_description": "Yogurt, plain, skim milk, 13 grams protein per 8 ounce",
+    "grams": 122,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.18
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 3,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Water-sauté the onion, garlic and ginger 4 min. Stir in the curry powder for 30 s.",
+   "Add the potatoes, green beans, tomatoes with green chilies, measured water and salt. Simmer covered 20 min.",
+   "Off the heat, stir in the skim yogurt. Curry powder is 14 % fat, so it is capped at 2 g."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Pineapple-Lime 'Whip' (soft-serve style)",
+  "serves": 3,
+  "serving": "~1/2 cup (1/3 of batch)",
+  "ingredients": [
+   {
+    "ndb": "09266",
+    "sr28_description": "Pineapple, raw, all varieties",
+    "grams": 330,
+    "household": "2 cups frozen chunks",
+    "fat_g_per_100g": 0.12
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 61,
+    "household": "1/4 cup",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "09160",
+    "sr28_description": "Lime juice, raw",
+    "grams": 15,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.07
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 8,
+    "household": "2 tsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Blend the frozen pineapple, skim milk, lime and sugar in a food processor until it looks like soft-serve. Serve immediately."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Cantaloupe-Lime Sorbet",
+  "serves": 4,
+  "serving": "~1/2 cup (1/4 of batch)",
+  "ingredients": [
+   {
+    "ndb": "09181",
+    "sr28_description": "Melons, cantaloupe, raw",
+    "grams": 480,
+    "household": "3 cups frozen cubes",
+    "fat_g_per_100g": 0.19
+   },
+   {
+    "ndb": "09160",
+    "sr28_description": "Lime juice, raw",
+    "grams": 15,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.07
+   },
+   {
+    "ndb": "19296",
+    "sr28_description": "Honey",
+    "grams": 21,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Blend the frozen cantaloupe, lime juice and honey until smooth. Freeze 1 h."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Orange 'Creamsicle' Yogurt Pops",
+  "serves": 6,
+  "serving": "1 pop (1/6 of batch)",
+  "ingredients": [
+   {
+    "ndb": "09206",
+    "sr28_description": "Orange juice, raw",
+    "grams": 248,
+    "household": "1 cup",
+    "fat_g_per_100g": 0.2
+   },
+   {
+    "ndb": "01118",
+    "sr28_description": "Yogurt, plain, skim milk, 13 grams protein per 8 ounce",
+    "grams": 122,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.18
+   },
+   {
+    "ndb": "19296",
+    "sr28_description": "Honey",
+    "grams": 14,
+    "household": "2 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02050",
+    "sr28_description": "Vanilla extract",
+    "grams": 2.1,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 0.06
+   }
+  ],
+  "method": [
+   "Whisk the orange juice, skim yogurt, honey and vanilla. Divide equally among 6 molds and freeze 6 h."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Coffee Granita",
+  "serves": 4,
+  "serving": "~3/4 cup (1/4 of batch)",
+  "ingredients": [
+   {
+    "ndb": "14209",
+    "sr28_description": "Beverages, coffee, brewed, prepared with tap water",
+    "grams": 474,
+    "household": "2 cups strong coffee",
+    "fat_g_per_100g": 0.02
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 50,
+    "household": "1/4 cup",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Dissolve the sugar in the hot coffee, cool, and pour into a metal pan. Freeze, scraping every 30 min for 3 h."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Strawberry Skim-Yogurt Freezer Bark",
+  "serves": 4,
+  "serving": "1/4 of the sheet",
+  "ingredients": [
+   {
+    "ndb": "01118",
+    "sr28_description": "Yogurt, plain, skim milk, 13 grams protein per 8 ounce",
+    "grams": 245,
+    "household": "1 cup",
+    "fat_g_per_100g": 0.18
+   },
+   {
+    "ndb": "19296",
+    "sr28_description": "Honey",
+    "grams": 21,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "09316",
+    "sr28_description": "Strawberries, raw",
+    "grams": 76,
+    "household": "1/2 cup sliced",
+    "fat_g_per_100g": 0.3
+   }
+  ],
+  "method": [
+   "Stir the honey into the yogurt and spread 1/4 inch thick on parchment. Scatter the sliced strawberries over it.",
+   "Freeze 3 h, then break into 4 equal portions by weight."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Hot Spiced Apple Cider",
+  "serves": 6,
+  "serving": "~2/3 cup (1/6 of batch)",
+  "ingredients": [
+   {
+    "ndb": "09016",
+    "sr28_description": "Apple juice, canned or bottled, unsweetened, without added ascorbic acid",
+    "grams": 948,
+    "household": "4 cups",
+    "fat_g_per_100g": 0.13
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.65,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 1.24
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 6,
+    "household": "4 thin slices",
+    "fat_g_per_100g": 0.75
+   },
+   {
+    "ndb": "09216",
+    "sr28_description": "Orange peel, raw",
+    "grams": 4,
+    "household": "2 strips zest",
+    "fat_g_per_100g": 0.2
+   }
+  ],
+  "method": [
+   "Simmer the apple juice with the cinnamon, ginger and orange zest 15 min. Strain out the ginger and zest, then serve hot."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Skim Masala Chai Latte",
+  "serves": 2,
+  "serving": "1 mug (1/2 of batch)",
+  "ingredients": [
+   {
+    "ndb": "14355",
+    "sr28_description": "Beverages, tea, black, brewed, prepared with tap water",
+    "grams": 237,
+    "household": "1 cup brewed tea (2 bags)",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 245,
+    "household": "1 cup",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 3,
+    "household": "1 tsp grated",
+    "fat_g_per_100g": 0.75
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.5,
+    "household": "scant 1/4 tsp",
+    "fat_g_per_100g": 1.24
+   },
+   {
+    "ndb": "02006",
+    "sr28_description": "Spices, cardamom",
+    "grams": 0.3,
+    "household": "pinch",
+    "fat_g_per_100g": 6.7
+   },
+   {
+    "ndb": "19296",
+    "sr28_description": "Honey",
+    "grams": 14,
+    "household": "2 tsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Simmer the water with the ginger, cinnamon and cardamom 5 min. Steep the tea bags in it 4 min, then remove them.",
+   "Add the skim milk and honey and heat to steaming. Cardamom is 6.7 % fat, so it is capped at 0.3 g."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Watermelon Agua Fresca",
+  "serves": 6,
+  "serving": "~1 cup (1/6 of batch)",
+  "ingredients": [
+   {
+    "ndb": "09326",
+    "sr28_description": "Watermelon, raw",
+    "grams": 600,
+    "household": "4 cups cubed",
+    "fat_g_per_100g": 0.15
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 474,
+    "household": "2 cups",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "09160",
+    "sr28_description": "Lime juice, raw",
+    "grams": 30,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.07
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 12,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Blend the watermelon with the water, lime and sugar, then strain. Serve over ice."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Cucumber-Mint-Lime Agua Fresca",
+  "serves": 5,
+  "serving": "~1 cup (1/5 of batch)",
+  "ingredients": [
+   {
+    "ndb": "11206",
+    "sr28_description": "Cucumber, peeled, raw",
+    "grams": 300,
+    "household": "2 medium, peeled",
+    "fat_g_per_100g": 0.16
+   },
+   {
+    "ndb": "02065",
+    "sr28_description": "Spearmint, fresh",
+    "grams": 4,
+    "household": "2 Tbsp leaves",
+    "fat_g_per_100g": 0.73
+   },
+   {
+    "ndb": "09160",
+    "sr28_description": "Lime juice, raw",
+    "grams": 45,
+    "household": "3 Tbsp",
+    "fat_g_per_100g": 0.07
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 25,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 710,
+    "household": "3 cups",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Blend the cucumber, mint, lime, sugar and water, then strain. Serve over ice."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Ginger-Maple Switchel",
+  "serves": 4,
+  "serving": "1 cup (1/4 of batch)",
+  "ingredients": [
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 948,
+    "household": "4 cups",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02048",
+    "sr28_description": "Vinegar, cider",
+    "grams": 30,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "19353",
+    "sr28_description": "Syrups, maple",
+    "grams": 40,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.06
+   },
+   {
+    "ndb": "09152",
+    "sr28_description": "Lemon juice, raw",
+    "grams": 30,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.24
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 12,
+    "household": "2 Tbsp grated",
+    "fat_g_per_100g": 0.75
+   }
+  ],
+  "method": [
+   "Stir the cider vinegar, maple syrup, lemon and grated ginger into the water. Chill 2 h, strain, and serve over ice."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Sparkling Cranberry-Lime Spritzer",
+  "serves": 4,
+  "serving": "~1 cup (1/4 of batch)",
+  "ingredients": [
+   {
+    "ndb": "43382",
+    "sr28_description": "Cranberry juice, unsweetened",
+    "grams": 253,
+    "household": "1 cup",
+    "fat_g_per_100g": 0.13
+   },
+   {
+    "ndb": "09160",
+    "sr28_description": "Lime juice, raw",
+    "grams": 15,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.07
+   },
+   {
+    "ndb": "14384",
+    "sr28_description": "Beverages, water, bottled, PERRIER",
+    "grams": 710,
+    "household": "3 cups sparkling water",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Combine the unsweetened cranberry juice and lime, then top with the sparkling water."
+  ]
+ },
+ {
+  "group": "batch4",
+  "name": "Fresh Strawberry Lemonade",
+  "serves": 6,
+  "serving": "~1 cup (1/6 of batch)",
+  "ingredients": [
+   {
+    "ndb": "09316",
+    "sr28_description": "Strawberries, raw",
+    "grams": 152,
+    "household": "1 cup",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "09152",
+    "sr28_description": "Lemon juice, raw",
+    "grams": 120,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.24
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 67,
+    "household": "1/3 cup",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 948,
+    "household": "4 cups",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Blend the strawberries with 1 cup of the measured water and strain.",
+   "Stir in the lemon juice, sugar and the remaining water, then serve over ice."
   ]
  }
 ]

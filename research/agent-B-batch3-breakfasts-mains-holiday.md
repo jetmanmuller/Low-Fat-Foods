@@ -26,8 +26,8 @@ not assays, and the recipes are untested in a kitchen.
 | [Lemon-Garlic Steamed Green Beans](#lemon-garlic-steamed-green-beans) | ~3/4 cup | 0.183 | 0.041 | 0 | 102 | 26 | FAT-FREE |
 | [Maple-Glazed Roasted Root Vegetables (no oil)](#maple-glazed-roasted-root-vegetables-no-oil) | ~3/4 cup | 0.294 | 0.059 | 0 | 157 | 118 | FAT-FREE |
 | [Bread-Free Wild Rice & Apple 'Stuffing'](#bread-free-wild-rice-apple-stuffing) | ~3/4 cup | 0.299 | 0.056 | 0 | 159 | 81 | FAT-FREE |
-| [Skim 'Eggnog' (yolk-free, cooked)](#skim-eggnog-yolk-free-cooked) | 1 cup | 0.235 | 0.163 | 5 | 164 | 153 | FAT-FREE |
-| [Crustless Pumpkin Pie (no yolk, no cream)](#crustless-pumpkin-pie-no-yolk-no-cream) | 1/8 pie | 0.251 | 0.137 | 2 | 157 | 110 | FAT-FREE |
+| [Skim 'Eggnog' (yolk-free, cooked)](#skim-eggnog-yolk-free-cooked) | 1 cup | 0.286 | 0.163 | 5 | 153 | 154 | FAT-FREE |
+| [Crustless Pumpkin Pie (no yolk, no cream)](#crustless-pumpkin-pie-no-yolk-no-cream) | 1/8 pie | 0.277 | 0.137 | 2 | 152 | 110 | FAT-FREE |
 | [Peach-Blueberry Crisp with Corn-Flake Topping (no butter)](#peach-blueberry-crisp-with-corn-flake-topping-no-butter) | ~2/3 cup | 0.138 | 0.017 | 0 | 48 | 109 | FAT-FREE |
 | [Lemon Yogurt Chiffon (sugar-free gelatin)](#lemon-yogurt-chiffon-sugar-free-gelatin) | 1/2 cup | 0.121 | 0.073 | 1 | 71 | 40 | FAT-FREE |
 | [Fat-Free Vanilla 'Sundae' with Warm Pineapple-Ginger Sauce](#fat-free-vanilla-sundae-with-warm-pineapple-ginger-sauce) | 1/2 cup ice cream + 1/4 cup sauce | 0.056 | 0.005 | 0 | 70 | 148 | TRACE |
@@ -448,12 +448,12 @@ _Largest fat source: Wild rice, cooked (1.673 g of 2.393 g batch total)._
 
 ## Skim 'Eggnog' (yolk-free, cooked)
 
-Yield: 2 servings (1 cup; batch ≈ 579 g before cooking losses). **Per serving: 0.235 g fat, 0.163 g sat fat, 5 mg cholesterol, 164 mg sodium, 153 kcal, 11.3 g protein, 0.1 g fiber. Badge: FAT-FREE.**
+Yield: 2 servings (1 cup; batch ≈ 579 g before cooking losses). **Per serving: 0.286 g fat, 0.163 g sat fat, 5 mg cholesterol, 153 mg sodium, 154 kcal, 11.6 g protein, 0.1 g fiber. Badge: FAT-FREE.**
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---|---|---|
 | 2 cups | 488 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.390 |
-| 1/4 cup fat-free egg substitute | 61 g | Egg substitute, liquid or frozen, fat free (01226) | 0.000 |
+| 1/4 cup fat-free egg substitute, e.g. Egg Beaters (audited as fresh egg white 01124, per E4) | 61 g | Egg, white, raw, fresh (01124) | 0.104 |
 | 2 Tbsp | 25 g | Sugars, granulated (19335) | 0.000 |
 | 1 tsp | 4.2 g | Vanilla extract (02050) | 0.003 |
 | 1/8 tsp | 0.3 g | Spices, cinnamon, ground (02010) | 0.004 |
@@ -466,16 +466,16 @@ Yield: 2 servings (1 cup; batch ≈ 579 g before cooking losses). **Per serving:
 
 _Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
-_Largest fat source: Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (0.390 g of 0.469 g batch total)._
+_Largest fat source: Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (0.390 g of 0.573 g batch total)._
 
 ## Crustless Pumpkin Pie (no yolk, no cream)
 
-Yield: 8 servings (1/8 pie; batch ≈ 1006 g before cooking losses). **Per serving: 0.251 g fat, 0.137 g sat fat, 2 mg cholesterol, 157 mg sodium, 110 kcal, 5.5 g protein, 1.7 g fiber. Badge: FAT-FREE.**
+Yield: 8 servings (1/8 pie; batch ≈ 1006 g before cooking losses). **Per serving: 0.277 g fat, 0.137 g sat fat, 2 mg cholesterol, 152 mg sodium, 110 kcal, 5.6 g protein, 1.7 g fiber. Badge: FAT-FREE.**
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---|---|---|
 | 1 can (15 oz) | 425 g | Pumpkin, canned, without salt (11424) | 1.190 |
-| 1/2 cup fat-free egg substitute | 122 g | Egg substitute, liquid or frozen, fat free (01226) | 0.000 |
+| 1/2 cup fat-free egg substitute (audited as fresh egg white 01124, per E4) | 122 g | Egg, white, raw, fresh (01124) | 0.207 |
 | 1 can (12 oz) evaporated skim | 354 g | Milk, canned, evaporated, nonfat, with added vitamin A and vitamin D (01097) | 0.708 |
 | 1/2 cup | 100 g | Sugars, granulated (19335) | 0.000 |
 | 1 tsp | 2.6 g | Spices, cinnamon, ground (02010) | 0.032 |
@@ -491,7 +491,7 @@ Yield: 8 servings (1/8 pie; batch ≈ 1006 g before cooking losses). **Per servi
 
 _Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
-_Largest fat source: Pumpkin, canned, without salt (1.190 g of 2.007 g batch total)._
+_Largest fat source: Pumpkin, canned, without salt (1.190 g of 2.215 g batch total)._
 
 ## Peach-Blueberry Crisp with Corn-Flake Topping (no butter)
 
@@ -554,7 +554,9 @@ Yield: 4 servings (1/2 cup ice cream + 1/4 cup sauce; batch ≈ 549 g before coo
 **Method**
 
 1. Simmer the crushed pineapple, brown sugar and grated ginger with the cornstarch slurry 3 min until glossy.
-2. Spoon it warm over fat-free vanilla ice cream (SR28 19867 = 0.00 g; check your brand label).
+2. Spoon it warm over the fat-free vanilla ice cream.
+3. Ice cream condition (E4 ruling): the label must say 0 g fat, and the ingredients must start with skim/nonfat milk, with no cream, oil or mono-/diglycerides.
+4. Proxy check: even counting the ice cream at 0.5 g/100 g, the total is 284 × 0.005 = 1.42 g, plus 0.22 g for the sauce, = 1.64 g / 4 ≈ 0.41 g per serving, so it still passes.
 
 _Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
