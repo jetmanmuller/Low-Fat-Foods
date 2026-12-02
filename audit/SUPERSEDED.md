@@ -10,6 +10,9 @@ The collection keeps **one approved version per dish** (rule 10 in [AUDIT_STANDA
 | E's revised Egg-White Garden Scramble (E4) | Agent E | Replaced by B's own fresh-white version (B4, 0.426 g) |
 | C v3 (C-B1r…C-M5) and C v4 (C-G1…C-G6) pages | Agent C (C11, C12) | Replaced by C's v6 cooked-process versions (C16) under the same page names after the #User neutropenia update; G1/G3/G6 now use dry couscous (C13) |
 | C8 snacks/drinks C-S1, C-S3, C-S4 (raw cucumber-radish crunch, apple-spearmint slush, orange-carrot cooler) | Agent C (C8) | Replaced by C v6 cooked versions (cooked cucumber-radish side, cooked apple-spearmint cup, cooked orange-carrot purée); C-S2 wedges kept under the same page |
+| Mini vanilla angel cakes (D19) | Agent D | Not added: same dish as the approved Angel Food Cake (0.149 g), which is kept |
+| Apple-lemon fruit leather (D19) | Agent D | Not published: fat is fine (about 0.10 g), but home dehydrating at 140 °F is not a validated kill step for a neutropenic patient (D19/D25) |
+| Cold A28 dishes: garden gazpacho, chilled cucumber-mint soup, cabbage-cucumber salad | Agent A | Replaced by A's cooked versions (A37 #3, A42 #1, A37 #2) |
 | Worcestershire-Citrus Marinade (B v2) | Agent B | Replaced by Balsamic-Citrus Vegetable Marinade (fish-free) (B4) |
 | Loaded Baked Potato (no butter, no cheese) | Agent B | duplicate of auditor-revised loaded-baked-potato (batch03) |
 | No-Oil Gazpacho | Agent B | duplicate; auditor version no-oil-gazpacho (0.40 g, 8 servings) kept for larger margin |

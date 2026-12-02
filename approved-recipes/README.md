@@ -2,7 +2,7 @@
 
 > ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E, cross-checked against Agent B's independent review ([`audit/NFS_CROSSCHECK.md`](../audit/NFS_CROSSCHECK.md)). It is **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../audit/NEUTROPENIC_STANDARD.md).
 
-**Neutropenic screen (preliminary): 185 N-OK · 11 N-CARE-TEAM · 6 N-HOLD.** N-OK means no raw-produce concern was found in the method under the stated handling; it is **not** a clearance. N-HOLD recipes must not be used during neutropenia as written.
+**Neutropenic screen (preliminary): 197 N-OK · 11 N-CARE-TEAM · 6 N-HOLD.** N-OK means no raw-produce concern was found in the method under the stated handling; it is **not** a clearance. N-HOLD recipes must not be used during neutropenia as written.
 
 Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingredient and an **estimated** total fat of **< 0.5 g per serving**, recalculated line by line from USDA SR28 data (not from rounded “0 g” labels). This is a screening threshold, not an FDA claim. See [`../audit/AUDIT_STANDARD.md`](../audit/AUDIT_STANDARD.md).
 
@@ -12,7 +12,7 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 - 🟡 **FAT-FREE** — computed < 0.50 g fat per serving (same number as the FDA “fat free” cut-off)
 - ⚠️ — 0.40 g or more: measure portions carefully
 
-**202 recipes passed the fat screen.**
+**214 recipes passed the fat screen.**
 
 ## Breakfast
 
@@ -42,22 +42,31 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 
 | Recipe | Neutropenic screen | Tier | Fat / serving | Sat fat | Serving | Proposed by |
 |---|---|---|---:|---:|---|---|
+| [Warm Cucumber-Mint Skim Milk Soup](soups-and-stews/warm-cucumber-mint-skim-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.16 g | 0.08 g | 1/4 of the batch (a small side portion) | Agent A (A28 #8 → A42 #1) |
+| [Cooked Garden Vegetable Soup (replaces cold gazpacho)](soups-and-stews/cooked-garden-vegetable-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.24 g | 0.06 g | 1/4 of the batch (a small side portion) | Agent A (A28 #7 → A37 #3) |
 | [Sweet Potato & Cauliflower Soup](soups-and-stews/sweet-potato-cauliflower-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.24 g | 0.10 g | 1 bowl (≈ 1½ cups) | Agent A (A8) |
 | [Butternut Squash & Apple Soup](soups-and-stews/butternut-squash-apple-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.25 g | 0.06 g | ~1 cup | Agent B (B3–B8) |
+| [Ginger-Mushroom Cabbage Soup (East Asian-inspired)](soups-and-stews/ginger-mushroom-cabbage-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.26 g | 0.06 g | 1/4 of the batch (a small side portion) | Agent A (A28–A31) |
+| [Sweet Potato, Tomato & Greens Stew (West African-inspired, no peanuts)](soups-and-stews/west-african-sweet-potato-tomato-greens.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.26 g | 0.06 g | 1/4 of the batch (a small side portion) | Agent A (A28–A31) |
 | [Asparagus-Turnip Soup](soups-and-stews/asparagus-turnip-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.27 g | 0.07 g | 1 bowl (≈ 1½ cups) | Agent A (A8) |
+| [Lentil-Lemon Cabbage Soup (Lebanese-inspired)](soups-and-stews/lebanese-lentil-lemon-cabbage-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.27 g | 0.06 g | 1/4 of the batch (a small side portion) | Agent A (A28–A31) |
 | [Creamy Potato-Leek Soup (skim milk, no butter)](soups-and-stews/creamy-potato-leek-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.29 g | 0.08 g | ~1 1/4 cups | Agent B (B3–B8) |
 | [Cabbage & Green Bean Garden Soup](soups-and-stews/cabbage-green-bean-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.30 g | 0.08 g | 1 bowl (≈ 1½ cups) | Agent A (A7) |
 | [Meatless Borscht with Fat-Free Sour Cream](soups-and-stews/meatless-borscht.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.30 g | 0.07 g | ~1 1/2 cups + 2 Tbsp sour cream | Agent B (B3–B8) |
 | [Ginger-Turmeric Sweet Potato & Lentil Soup](soups-and-stews/ginger-turmeric-sweet-potato-lentil-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.32 g | 0.08 g | 1 bowl (≈ 1½ cups) | Agent A (A11) |
+| [Ginger-Turmeric Sweet Potato Dal](soups-and-stews/ginger-turmeric-sweet-potato-dal.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.33 g | 0.06 g | 1/4 of the batch (a small side portion) | Agent A (A28–A31) |
 | [Silky Cauliflower-Potato Soup](soups-and-stews/cauliflower-potato-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.34 g | 0.16 g | about 1 cup (≈ 250 g) | Agent C (C2) (Recipe 10) |
+| [Pozole-Style Hominy & Tomato Soup (meatless)](soups-and-stews/pozole-style-vegetable-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.35 g | 0.05 g | 1/4 of the batch (a small side portion) | Agent A (A28–A31) |
 | [Mushroom, Tomato & Potato Soup](soups-and-stews/mushroom-tomato-potato-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.35 g | 0.07 g | 1 bowl (≈ 1½ cups) | Agent A (A7) |
 | [Ginger White Bean & Cabbage Soup](soups-and-stews/ginger-white-bean-cabbage-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.35 g | 0.09 g | 1 bowl (≈ 1½ cups) | Agent A (A11) |
 | [Rice-Noodle Vegetable Pho-Style Soup](soups-and-stews/rice-noodle-vegetable-pho-style-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.36 g | 0.08 g | ~2 cups (1/4 of batch) | Agent B (B3–B8) |
 | [White Bean, Potato & Celery Soup](soups-and-stews/white-bean-potato-celery-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.36 g | 0.10 g | 1 bowl (≈ 1½ cups) | Agent A (A7) |
+| [Cajun-Style No-Roux Okra Soup](soups-and-stews/cajun-no-roux-okra-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.36 g | 0.07 g | 1/4 of the batch (a small side portion) | Agent A (A28–A31) |
 | [Cabbage, Potato & White Bean Soup](soups-and-stews/cabbage-white-bean-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.36 g | 0.11 g | 1 bowl (≈ 1½ cups) | Agent A (A8) |
 | [Sweet Potato, Kidney Bean & Cabbage Stew](soups-and-stews/sweet-potato-kidney-bean-stew.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.36 g | 0.08 g | 1 bowl (≈ 1½ cups) | Agent A (A8) |
 | [White Bean, Tomato & Basil Soup](soups-and-stews/white-bean-tomato-basil-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.37 g | 0.08 g | 1 bowl (≈ 1½ cups) | Agent A (A7) |
 | [Butternut-Tomato Soup](soups-and-stews/butternut-tomato-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.38 g | 0.07 g | 1 bowl (≈ 1½ cups) | Agent A (A7) |
+| [Eggplant, Zucchini & White Bean Soup (Mediterranean-inspired)](soups-and-stews/mediterranean-eggplant-zucchini-white-bean-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.38 g | 0.08 g | 1/4 of the batch (a small side portion) | Agent A (A28–A31) |
 | [Sweet Potato & Lentil Stew](soups-and-stews/sweet-potato-lentil-stew.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.38 g ⚠️ | 0.08 g | 1 bowl (≈ 1½ cups) | Agent A (A8) |
 | [Creamy Tomato-Basil Soup](soups-and-stews/tomato-basil-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.39 g | 0.07 g | 1/10 of the finished batch (about ¾ cup; volume varies with simmering) | Agent A (A5) + Agent C (C2) |
 | [Lentil, Potato & Carrot Stew](soups-and-stews/lentil-potato-carrot-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.39 g ⚠️ | 0.08 g | 1 bowl (≈ 1½ cups) | Agent A (A7) |
@@ -128,6 +137,7 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Lemon-Garlic Steamed Green Beans](sides-and-salads/lemon-garlic-green-beans.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.17 g | 0.04 g | ~3/4 cup | Agent B (B3–B8) |
 | [Herbed Boiled Red Potatoes](sides-and-salads/herbed-boiled-red-potatoes.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.18 g | 0.04 g | ~3/4 cup (1/6 of batch) | Agent B (B3–B8) |
 | [German-Style Cucumber-Onion Vinegar Salad](sides-and-salads/german-style-cucumber-onion-vinegar-salad.md) | 🟠 N-CARE-TEAM | 🟡 FAT-FREE | 0.18 g | 0.02 g | ~2/3 cup (1/6 of batch) | Agent B (B3–B8) |
+| [Warm Cabbage, Cucumber & Tomato with Cilantro-Lime](sides-and-salads/warm-cabbage-cucumber-tomato-cilantro-lime.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.18 g | 0.03 g | 1/4 of the batch (a small side portion) | Agent A (A28 #9 → A37 #2) |
 | [Creamy Potato Salad (no mayo)](sides-and-salads/creamy-potato-salad.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.20 g | 0.05 g | ~3/4 cup (1/6 of batch) | Agent B (B3–B8) |
 | [Cooked Beet-Apple-Lime Relish](sides-and-salads/beet-apple-lime-slaw.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.20 g | 0.03 g | ¼ of the batch | Agent A (A25) |
 | [Maple-Cinnamon Baked Acorn Squash](sides-and-salads/maple-cinnamon-baked-acorn-squash.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.21 g | 0.04 g | 1/2 squash | Agent B (B3–B8) |
@@ -226,6 +236,8 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Pineapple-Lime 'Whip' (soft-serve style)](desserts/pineapple-lime-whip.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.16 g | 0.02 g | ~1/2 cup (1/3 of batch) | Agent B (B3–B8) |
 | [Watermelon-Lime Granita](desserts/watermelon-lime-granita.md) | ⛔ N-HOLD | 🟡 FAT-FREE | 0.16 g | 0.02 g | 3/4 cup | Agent B (B3–B8) |
 | [Strawberry Skim-Yogurt Freezer Bark](desserts/strawberry-skim-yogurt-freezer-bark.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.17 g | 0.07 g | 1/4 of the sheet | Agent B (B3–B8) |
+| [Crustless Apple-Pie Cups](desserts/crustless-apple-pie-cups.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.17 g | 0.03 g | 1/4 of the dish | Agent D (D19) |
+| [Apple-Cranberry Corn-Flake Crisp](desserts/apple-cranberry-cornflake-crisp.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.17 g | 0.03 g | 1/4 of the dish | Agent D (D19) |
 | [Peach-Yogurt Ice Pops](desserts/peach-yogurt-ice-pops.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.21 g | 0.11 g | 1 pop | Agent D (D2) (Recipe 4) |
 | [Cinnamon Baked Apples](desserts/cinnamon-baked-apples.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.22 g | 0.05 g | ½ cup | Agent A (A5) (A5 #4) + Agent C (C2) (Recipe 9) |
 | [Cinnamon-Raisin Skim-Milk Rice Pudding](desserts/cinnamon-raisin-rice-pudding.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.22 g | 0.10 g | ~2/3 cup | Agent B (B3–B8) |

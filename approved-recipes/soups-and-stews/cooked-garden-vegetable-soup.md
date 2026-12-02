@@ -1,0 +1,68 @@
+# Cooked Garden Vegetable Soup (replaces cold gazpacho)
+
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E, cross-checked against Agent B's independent review ([`audit/NFS_CROSSCHECK.md`](../../audit/NFS_CROSSCHECK.md)). It is **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+
+**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.24 g total fat** per serving · saturated fat 0.06 g · cholesterol 0.0 mg
+
+| | |
+|---|---|
+| **Category** | Soups & Stews |
+| **Servings** | 4 — 1/4 of the batch (a small side portion) |
+| **One serving is** | 1/4 of the whole batch (≈ 258 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent A (A28 #7 → A37 #3) |
+| **Original source** | `research/agent-a-international-soup-proposals.md` (A28–A31) and `research/agent-a-cooked-vegetable-variants.md` (A37–A42), branch `arena/68a9e45e-low-fat-foods` |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 240 g raw tomato (51%), 200 g cucumber with peel (23%), 100 g green bell pepper (18%) |
+
+## Ingredients
+
+- 240 g raw tomato, chopped
+- 200 g cucumber with peel, chopped
+- 100 g green bell pepper, chopped
+- 60 g onion, chopped
+- 4 g garlic
+- 30 g (2 Tbsp) cider vinegar
+- 400 g water
+
+## Method
+
+1. Wash the whole vegetables under running water, then chop.
+2. Simmer all the vegetables with the vinegar and the 400 g water, covered, until everything is tender (about 20 minutes).
+3. Blend until smooth (vent the lid). Serve hot, or chill quickly in shallow covered containers.
+4. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid. These are small side portions, not a complete meal.
+
+## Notes
+
+- Original, oil-free variation inspired by regional flavors (A), not a claim of traditional authenticity.
+- A's cooked replacement (A37 #3) for the cold gazpacho, which was withdrawn for neutropenia.
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+
+- Every ingredient simmers in the pot; finishers go in for the last 2 minutes (E9).
+
+- Every ingredient simmers in the pot; finishers go in for the last 2 minutes (E9).
+
+Handling rules for this recipe:
+
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 240 g raw tomato, chopped | 240.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.480 |
+| 200 g cucumber with peel, chopped | 200.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.220 |
+| 100 g green bell pepper, chopped | 100.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.170 |
+| 60 g onion, chopped | 60.0 | Onions, raw (`11282`) | 0.10 | 0.060 |
+| 4 g garlic | 4.0 | Garlic, raw (`11215`) | 0.50 | 0.020 |
+| 30 g (2 Tbsp) cider vinegar | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 400 g water | 400.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **1034** | | | **0.950** |
+| **Per serving (÷ 4)** | **≈ 258** | | | **0.237** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

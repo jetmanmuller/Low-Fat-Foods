@@ -16,6 +16,9 @@ MANUAL = [
      "Replaced by C's v6 cooked-process versions (C16) under the same page names after the #User neutropenia update; G1/G3/G6 now use dry couscous (C13)"),
     ("C8 snacks/drinks C-S1, C-S3, C-S4 (raw cucumber-radish crunch, apple-spearmint slush, orange-carrot cooler)", "Agent C (C8)",
      "Replaced by C v6 cooked versions (cooked cucumber-radish side, cooked apple-spearmint cup, cooked orange-carrot purée); C-S2 wedges kept under the same page"),
+    ("Mini vanilla angel cakes (D19)", "Agent D", "Not added: same dish as the approved Angel Food Cake (0.149 g), which is kept"),
+    ("Apple-lemon fruit leather (D19)", "Agent D", "Not published: fat is fine (about 0.10 g), but home dehydrating at 140 °F is not a validated kill step for a neutropenic patient (D19/D25)"),
+    ("Cold A28 dishes: garden gazpacho, chilled cucumber-mint soup, cabbage-cucumber salad", "Agent A", "Replaced by A's cooked versions (A37 #3, A42 #1, A37 #2)"),
     ("Worcestershire-Citrus Marinade (B v2)", "Agent B", "Replaced by Balsamic-Citrus Vegetable Marinade (fish-free) (B4)"),
 ]
 SRC = {"batch04_B_v2_map.json": "Agent B", "batch04_C_v3_map.json": "Agent C (v3)", "batch06_C_v4_map.json": "Agent C (v4)", "batch07_C_v6_map.json": "Agent C (v6)"}
