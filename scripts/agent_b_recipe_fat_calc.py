@@ -407,7 +407,7 @@ def render(recipes, title: str, intro: list[str], by_desc, nut) -> str:
         body += ["", "**Method**", ""] + [f"{i}. {m}" for i, m in enumerate(rec["method"], 1)] + [
             "", "_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, "
             "there are no optional extras or substitutions, and \"season\" or \"everything\" means the listed amounts. "
-            "Serve equal shares by weight of the finished batch._", ""]
+            "Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._", ""]
         top = max(contrib)
         body += [f"_Largest fat source: {top[1]} ({top[0]:.3f} g of {tot['fat']:.3f} g batch total)._", ""]
     if missing:

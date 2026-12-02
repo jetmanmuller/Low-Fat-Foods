@@ -102,6 +102,15 @@ Nutrition Facts** and the **USDA lab composition data**.
 
 The CSV has all 1,497 items with fat per household serving.
 
+**Data scope (per A23).**
+* **Source:** USDA SR28 (2016) plus its ADD/CHG update files, mirrored at grf/sr28.
+* **Filter:** ≤ 0.49 g fat/100 g, excluding fats & oils, poultry, fast food, restaurant foods and meals.
+
+This is a *discovery subset*, not an exhaustive list:
+* Foods above 0.49 g/100 g can still label as 0 g at small servings.
+* Being under 0.49 g/100 g does not guarantee that every large serving stays under 0.5 g.
+* Database zeros can be rounded, estimated or missing values, not chemical zero.
+
 ---
 
 ## 3. Brand-name products checked against their Nutrition Facts

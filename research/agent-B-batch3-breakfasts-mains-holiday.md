@@ -48,7 +48,7 @@ Yield: 1 servings (1 bowl; batch ≈ 374 g before cooking losses). **Per serving
 1. Cook the Malt-O-Meal with water per the box (3 Tbsp dry plus about 1 cup water gives 1 cup cooked).
 2. Top with the diced juice-pack pears, maple syrup and cinnamon.
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Cereals, MALT-O-MEAL, original, plain, prepared with water, without salt (0.216 g of 0.313 g batch total)._
 
@@ -72,7 +72,7 @@ Yield: 2 servings (~1 1/2 cups; batch ≈ 700 g before cooking losses). **Per se
 2. Add onion and pepper and cook 4 min. Pour in the egg whites and stir until set.
 3. Season with salt and smoked paprika.
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Egg, white, raw, fresh (0.337 g of 0.909 g batch total)._
 
@@ -97,7 +97,7 @@ Yield: 3 servings (2 crêpes + 1/3 cup berries; batch ≈ 476 g before cooking l
 3. Fill with sliced strawberries and dust with powdered sugar.
 4. White flour is 0.98 g/100 g. That is why bread and pancakes are hard: one slice of white bread is about 0.9 g.
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Wheat flour, white, all-purpose, enriched, bleached (0.608 g of 1.322 g batch total)._
 
@@ -121,7 +121,7 @@ Yield: 4 servings (1/2 cup; batch ≈ 649 g before cooking losses). **Per servin
 3. Temper the whites with 1/2 cup of the hot milk, stir them back in, and cook 2 min more to 160 °F. Off the heat, add the vanilla.
 4. Serve warm or chilled. Nothing else is added (any topping would need to be counted).
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (0.390 g of 0.513 g batch total)._
 
@@ -143,7 +143,7 @@ Yield: 6 servings (~2/3 cup; batch ≈ 1124 g before cooking losses). **Per serv
 1. Simmer cooked short-grain rice with skim milk and sugar, stirring often, 25 min until creamy.
 2. Stir in the raisins, cinnamon and vanilla. Serve warm or cold.
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (0.586 g of 1.340 g batch total)._
 
@@ -170,7 +170,7 @@ Yield: 6 servings (~1 cup; batch ≈ 1370 g before cooking losses). **Per servin
 2. Add the zucchini, tomatoes and thyme. Simmer uncovered 20 min until thick, then finish with basil and salt.
 3. Classic ratatouille uses 1/3 to 1/2 cup olive oil, so this version cuts at least 70 g of fat.
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (1.028 g of 2.762 g batch total)._
 
@@ -195,7 +195,7 @@ Yield: 5 servings (~1 1/4 cups; batch ≈ 1822 g before cooking losses). **Per s
 2. Purée half the soup and stir in the skim milk, then reheat without boiling.
 3. Season with salt and white pepper and top with chives.
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Potatoes, white, flesh and skin, raw (0.600 g of 1.464 g batch total)._
 
@@ -219,7 +219,7 @@ Yield: 6 servings (~1 cup; batch ≈ 2369 g before cooking losses). **Per servin
 1. Simmer the squash, apple and onion in the water with the ground ginger 25 min.
 2. Blend until smooth, then add cinnamon and salt. Top each bowl with 1 Tbsp fat-free sour cream (included in the count).
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Squash, winter, butternut, raw (1.000 g of 1.520 g batch total)._
 
@@ -247,7 +247,7 @@ Yield: 6 servings (~1 1/2 cups + 2 Tbsp sour cream; batch ≈ 2848 g before cook
 1. Simmer the beets, carrots, potato and onion in the water 20 min. Add the cabbage, tomato paste, sugar and vinegar and simmer 15 min more.
 2. Season, then top with fat-free sour cream and fresh dill.
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Beets, raw (0.680 g of 1.827 g batch total)._
 
@@ -274,7 +274,7 @@ Yield: 5 servings (~1 cup; batch ≈ 1007 g before cooking losses). **Per servin
 3. Fold in the egg and scallions.
 4. Low-sodium shoyu is counted at 0.30 g/100 g (allowed per E3).
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Rice, white, short-grain, enriched, cooked (0.901 g of 2.060 g batch total)._
 
@@ -302,7 +302,7 @@ Yield: 6 servings (2 small rolls with sauce; batch ≈ 1149 g before cooking los
 2. Roll about 1/4 cup of filling in each leaf and pack the rolls seam-down in a dish.
 3. Pour over the tomato sauce thinned with water and the vinegar, plus the brown sugar. Cover and bake at 350 °F for 45 min.
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Rice, white, long-grain, regular, enriched, cooked (0.885 g of 2.233 g batch total)._
 
@@ -326,7 +326,7 @@ Yield: 2 servings (~1 cup fries + 2 Tbsp ketchup; batch ≈ 461 g before cooking
 2. Bake on parchment at 425 °F for 35–40 min, flipping once, until crisp. There is no oil or spray.
 3. Serve with 2 Tbsp of B's quick homemade ketchup (its ingredients are prorated below).
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Potatoes, russet, flesh and skin, raw (0.320 g of 0.594 g batch total)._
 
@@ -349,7 +349,7 @@ Yield: 6 servings (~3/4 cup; batch ≈ 1100 g before cooking losses). **Per serv
 1. Boil the potatoes, cauliflower and garlic cloves together 18 min, then drain.
 2. Mash with hot skim milk and fat-free sour cream. Season with salt and chives.
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Cauliflower, raw (0.840 g of 1.626 g batch total)._
 
@@ -371,7 +371,7 @@ Yield: 8 servings (~1/2 cup; batch ≈ 942 g before cooking losses). **Per servi
 1. Boil the peeled sweet potatoes 20 min, then mash with the orange juice, brown sugar, cinnamon and salt.
 2. Spread in a dish, top with the marshmallows, and bake at 375 °F for 10 min until golden.
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Sweet potato, cooked, boiled, without skin (1.120 g of 1.360 g batch total)._
 
@@ -393,7 +393,7 @@ Yield: 6 servings (~3/4 cup; batch ≈ 520 g before cooking losses). **Per servi
 1. Steam the green beans 5 min. Toss them hot in a dry skillet with the garlic and 2 Tbsp water for 1 min.
 2. Off the heat, add the lemon juice, zest and salt. There is no butter and no almonds.
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Beans, snap, green, raw (0.990 g of 1.098 g batch total)._
 
@@ -417,7 +417,7 @@ Yield: 6 servings (~3/4 cup; batch ≈ 1006 g before cooking losses). **Per serv
 1. Cut the carrots, parsnips, sweet potato and red onion into chunks. Toss with the maple syrup, cider vinegar, thyme and salt.
 2. Roast on parchment at 425 °F for 35–40 min, stirring twice. Add a splash of water if it starts to scorch.
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Parsnips, raw (0.798 g of 1.763 g batch total)._
 
@@ -442,7 +442,7 @@ Yield: 8 servings (~3/4 cup; batch ≈ 1010 g before cooking losses). **Per serv
 2. Fold in the cooked wild rice, parsley and salt. Bake covered at 350 °F for 20 min.
 3. Regular bread stuffing runs 3–4 g of fat per 100 g even before butter, because bread itself is 3.3 %.
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Wild rice, cooked (1.673 g of 2.393 g batch total)._
 
@@ -464,7 +464,7 @@ Yield: 2 servings (1 cup; batch ≈ 579 g before cooking losses). **Per serving:
 1. Whisk the skim milk, fat-free egg substitute and sugar in a saucepan. Heat gently, stirring, to 160 °F (do not boil).
 2. Chill, then stir in the vanilla and cinnamon and finish with the pinch of nutmeg. Nutmeg is 36 % fat, so 0.2 g is the cap.
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (0.390 g of 0.469 g batch total)._
 
@@ -489,7 +489,7 @@ Yield: 8 servings (1/8 pie; batch ≈ 1006 g before cooking losses). **Per servi
 2. Bake 50–55 min until set. Cool, then chill.
 3. This spice mix replaces store pumpkin-pie spice, which is 12.6 % fat.
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Pumpkin, canned, without salt (1.190 g of 2.007 g batch total)._
 
@@ -514,7 +514,7 @@ Yield: 6 servings (~2/3 cup; batch ≈ 770 g before cooking losses). **Per servi
 2. Crush the corn flakes with the brown sugar and cinnamon, then moisten with the egg white so it clumps. Scatter it over the fruit.
 3. Bake at 375 °F for 30 min until bubbling.
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Blueberries, raw (0.488 g of 0.827 g batch total)._
 
@@ -535,7 +535,7 @@ Yield: 4 servings (1/2 cup; batch ≈ 509 g before cooking losses). **Per servin
 1. Dissolve the gelatin mix in the boiling water and add the lemon juice and zest. Chill until it is syrupy but not set, about 45 min.
 2. Whisk in the skim yogurt until frothy. Spoon into cups and chill 2 h.
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Yogurt, plain, skim milk, 13 grams protein per 8 ounce (0.441 g of 0.483 g batch total)._
 
@@ -556,6 +556,6 @@ Yield: 4 servings (1/2 cup ice cream + 1/4 cup sauce; batch ≈ 549 g before coo
 1. Simmer the crushed pineapple, brown sugar and grated ginger with the cornstarch slurry 3 min until glossy.
 2. Spoon it warm over fat-free vanilla ice cream (SR28 19867 = 0.00 g; check your brand label).
 
-_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch._
+_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
 _Largest fat source: Pineapple, canned, juice pack, solids and liquids (0.199 g of 0.224 g batch total)._
