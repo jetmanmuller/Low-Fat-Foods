@@ -11,8 +11,8 @@
 | **Category** | Sides & Salads |
 | **Servings** | 1 — 1 portion (whole recipe) |
 | **One serving is** | 1/1 of the whole batch (≈ 650 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent C (C6/C7, v3), C-M3 |
-| **Original source** | recipes/agent-C-v3-recipes.json @ 4c0f437, branch arena/73aab475-low-fat-foods |
+| **Proposed by** | Agent C (C16, v6 cooked), C-M3-N |
+| **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 400 g sweet potato (61%), 150 g milk (37%), 0.5 g cinnamon (2%) |
 
@@ -25,16 +25,24 @@
 
 ## Method
 
-1. Weigh sweet potato RAW. Peel if desired before weighing, dice, steam covered until tender, adding water as necessary. Warm the skim milk with the measured cinnamon until steaming, then mash it in. No butter, spray or toppings.
+1. Weigh sweet potato RAW. Dice and simmer in the water until fully tender. Add pasteurized skim milk and measured cinnamon, mash in the saucepan with clean equipment and continue heating the entire mixture thoroughly. No unheated milk or cinnamon added afterward.
 
 ## Label checks (required when shopping)
 
 - **150 g milk** — fat free / skim, 0 g total fat
 
+## Notes
+
+- Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.
+- One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.
+
 ## Neutropenic food-safety screen (preliminary)
 
 Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
+
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
 
 Handling rules for this recipe:
 

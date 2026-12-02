@@ -13,8 +13,8 @@
 | **Category** | Breakfast |
 | **Servings** | 1 — 1 portion (whole recipe) |
 | **One serving is** | 1/1 of the whole batch (≈ 330 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent C (C12, v4), C-G2 |
-| **Original source** | recipes/agent-C-v4-gap-fillers.json, branch arena/73aab475-low-fat-foods |
+| **Proposed by** | Agent C (C16, v6 cooked), C-G2-N |
+| **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 30 g semolina (65%), 50 g apples (18%), 100 g milk (17%) |
 
@@ -28,17 +28,25 @@
 
 ## Method
 
-1. Weigh enriched refined semolina DRY, not whole-wheat flour or a cereal blend. Dice the weighed raw apple. Simmer apple in the water until tender, add milk; whisk in semolina gradually and cook gently, stirring, until smooth and fully cooked (about 5–10 minutes; follow product directions). Whisk in the measured cinnamon and cook 1 more minute. No butter, syrup or extra seasonings.
+1. Weigh enriched refined semolina DRY and apple RAW. Simmer diced apple and measured cinnamon in the water until tender. Add pasteurized skim milk; whisk in semolina gradually and cook fully according to package, stirring (about 5–10 minutes, product dependent). No tasting uncooked flour/batter; no finishing cinnamon.
 
 ## Label checks (required when shopping)
 
 - **30 g semolina** — plain enriched (refined) semolina; weigh DRY
 - **100 g milk** — fat free / skim, 0 g total fat
 
+## Notes
+
+- Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.
+- One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.
+
 ## Neutropenic food-safety screen (preliminary)
 
 Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
+
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
 
 Handling rules for this recipe:
 

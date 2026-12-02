@@ -14,63 +14,6 @@ NO_DIP = "Eat as is — any dip, spread or topping is extra fat that is not coun
 RECIPES = [
     # ------------------------------------------------------------- Agent C (C8)
     Recipe(
-        slug="cucumber-radish-spearmint-crunch", title="Cucumber-Radish Spearmint Crunch",
-        category="snacks", servings=1, serving_desc="the whole portion (≈ 185 g)",
-        origin="Agent C (C8, C-S1)", source_url=C8_FILE,
-        ingredients=[
-            I("100 g cucumber with peel, thinly sliced", "11205", 100),
-            I("75 g radishes, thinly sliced", "11429", 75),
-            I("1 g fresh spearmint, minced (about 6 leaves)", "02065", 1),
-            I("10 g (2 tsp) lime juice", "09160", 10),
-        ],
-        steps=["Wash, then thinly slice the cucumber and radishes.", "Toss with minced spearmint and lime juice; chill.",
-               NO_DIP],
-        changes=["None — passed as submitted."],
-    ),
-    Recipe(
-        slug="rosemary-paprika-sweet-potato-wedges", title="Rosemary-Paprika Sweet-Potato Wedges (no oil)",
-        category="snacks", servings=1, serving_desc="the whole portion (200 g raw sweet potato)",
-        origin="Agent C (C8, C-S2)", source_url=C8_FILE,
-        ingredients=[
-            I("200 g raw sweet potato, cut into slim wedges", "11507", 200),
-            I("0.3 g (a pinch, about ⅛ tsp) dried rosemary, crushed", "02036", 0.3),
-            I("0.2 g (a small pinch) paprika", "02028", 0.2),
-            I("30 g (2 Tbsp) water for steaming", "14411", 30),
-        ],
-        steps=["Steam the wedges, covered, with the water until just tender.",
-               "Spread on parchment (no oil, no spray), sprinkle with the rosemary and paprika.",
-               "Bake at 400 °F for 15–25 minutes, turning once, until the edges dry. They will not be crisp like fries.",
-               "Dried rosemary (15 g fat/100 g) and paprika (13 g/100 g) are fatty — measure, don't shake."],
-        changes=["None — passed as submitted."],
-    ),
-    Recipe(
-        slug="apple-spearmint-lime-slush", title="Apple-Spearmint Lime Slush",
-        category="drinks", servings=1, serving_desc="the whole blend (≈ 1½ cups)",
-        origin="Agent C (C8, C-S3)", source_url=C8_FILE,
-        ingredients=[
-            I("100 g cored apple with skin, chopped", "09003", 100),
-            I("1 g fresh spearmint (about 6 leaves)", "02065", 1),
-            I("10 g (2 tsp) lime juice", "09160", 10),
-            I("150 g water, part frozen as ice cubes", "14411", 150),
-        ],
-        steps=["Blend everything until slushy. Drink it all without straining."],
-        changes=["None — passed as submitted."],
-    ),
-    Recipe(
-        slug="orange-carrot-ginger-cooler", title="Whole-Orange Carrot-Ginger Cooler",
-        category="drinks", servings=1, serving_desc="the whole blend (≈ 1½ cups)",
-        origin="Agent C (C8, C-S4)", source_url=C8_FILE,
-        ingredients=[
-            I("150 g peeled orange segments (1 large orange)", "09200", 150),
-            I("40 g scrubbed raw carrot, chopped", "11124", 40),
-            I("2 g peeled fresh ginger (a ½-inch coin)", "11216", 2),
-            I("150 g cold water", "14411", 150),
-        ],
-        steps=["Blend until smooth; serve cold without straining."],
-        changes=["None — passed as submitted."],
-    ),
-    # ------------------------------------------------------------- Agent D (D11)
-    Recipe(
         slug="apple-pineapple-bake", title="Apple-Pineapple Bake",
         category="desserts", servings=4, serving_desc="¼ of the batch (≈ 100 g)",
         origin="Agent D (D11)", source_url=D11_FILE,

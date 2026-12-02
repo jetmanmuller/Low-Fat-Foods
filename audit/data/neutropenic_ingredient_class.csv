@@ -178,3 +178,5 @@ ndb,usda_description,nfs_class,note
 20453,"Rice, white, short-grain, cooked, unenriched",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
 43382,"Cranberry juice, unsweetened",SHELF,
 09370,"Peaches, canned, heavy syrup, drained",SHELF,
+11252,"Lettuce, iceberg (includes crisphead types), raw",NEVER-RAW,
+11266,"Mushrooms, brown, italian, or crimini, raw",NEVER-RAW,

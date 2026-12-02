@@ -13,8 +13,8 @@
 | **Category** | Breakfast |
 | **Servings** | 1 — 1 portion (whole recipe) |
 | **One serving is** | 1/1 of the whole batch (≈ 302 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent C (C6/C7, v3), C-B1r |
-| **Original source** | recipes/agent-C-v3-recipes.json @ 4c0f437, branch arena/73aab475-low-fat-foods |
+| **Proposed by** | Agent C (C16, v6 cooked), C-B1r-N |
+| **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 120 g potatoes (35%), 80 g egg (30%), 60 g tomatoes (27%) |
 
@@ -30,16 +30,24 @@
 
 ## Method
 
-1. Weigh potato AFTER baking, other vegetables raw. Water-soften onion, add diced baked potato, tomato and garlic. Add the whites and pepper; stir until all egg reaches 160°F (71°C).
+1. Use 120 g potato weighed AFTER baking and other vegetables RAW. If potato is previously prepared, follow the care-team leftover/reheat rule. Simmer onion, diced baked potato, tomato, garlic and measured pepper in the water until all vegetables are tender. Add measured pasteurized egg whites; stir and cook until every part reaches at least 160°F (71°C). No raw garnish.
 
 ## Label checks (required when shopping)
 
 - **80 g egg** — 100% egg whites — never whole eggs or yolk
 
+## Notes
+
+- Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.
+- One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.
+
 ## Neutropenic food-safety screen (preliminary)
 
 Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
+
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
 
 Handling rules for this recipe:
 

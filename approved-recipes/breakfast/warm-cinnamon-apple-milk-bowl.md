@@ -10,9 +10,9 @@
 |---|---|
 | **Category** | Breakfast |
 | **Servings** | 1 — 1 portion (whole recipe) |
-| **One serving is** | 1/1 of the whole batch (≈ 261 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent C (C6/C7, v3), C-B2r |
-| **Original source** | recipes/agent-C-v3-recipes.json @ 4c0f437, branch arena/73aab475-low-fat-foods |
+| **One serving is** | 1/1 of the whole batch (≈ 311 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent C (C16, v6 cooked), C-B2r-N |
+| **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 100 g apples (56%), 150 g milk (40%), 1 g cinnamon (4%) |
 
@@ -20,29 +20,35 @@
 
 - 100 g apples, raw
 - 150 g milk, nonfat
-- 10 g honey
+- 10 g sugars, granulated
 - 1 g cinnamon, ground
+- 50 g water, tap
 
 ## Method
 
-1. Weigh apple before baking. Bake apple slices and cinnamon on parchment at 350°F about 25 minutes until tender; pour warm skim milk and honey over.
+1. Weigh apple RAW. Put sliced apple, cinnamon, measured sugar (replacing honey), pasteurized skim milk and 50 g water together in a small saucepan. Simmer gently, stirring, until the apple is fully tender and all ingredients are thoroughly heated. No merely warmed milk poured over afterward; no raw honey or garnish.
 
 ## Label checks (required when shopping)
 
 - **150 g milk** — fat free / skim, 0 g total fat
 
+## Notes
+
+- Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.
+- One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.
+
 ## Neutropenic food-safety screen (preliminary)
 
 Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
-- Honey must be commercially pasteurized.
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
 
-- Honey must be commercially pasteurized.
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
 
 Handling rules for this recipe:
 
-- **Honey:** commercially pasteurized honey only (check the label). Raw or unpasteurized honey is out.
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
@@ -52,9 +58,10 @@ Handling rules for this recipe:
 |---|---:|---|---:|---:|
 | 100 g apples, raw | 100.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.170 |
 | 150 g milk, nonfat | 150.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.120 |
-| 10 g honey | 10.0 | Honey (`19296`) | 0.00 | 0.000 |
+| 10 g sugars, granulated | 10.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 1 g cinnamon, ground | 1.0 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.012 |
-| **Whole batch** | **261** | | | **0.302** |
-| **Per serving (÷ 1)** | **≈ 261** | | | **0.302** |
+| 50 g water, tap | 50.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **311** | | | **0.302** |
+| **Per serving (÷ 1)** | **≈ 311** | | | **0.302** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

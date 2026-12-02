@@ -151,38 +151,5 @@
    ]
   ],
   "raw_ndbs": []
- },
- "potato-tomato-egg-white-hash": {
-  "step_edits": [
-   [
-    "Add whites; stir until all egg reaches 160°F (71°C). Add pepper.",
-    "Add the whites and pepper; stir until all egg reaches 160°F (71°C)."
-   ]
-  ],
-  "raw_ndbs": []
- },
- "warm-cinnamon-apple-milk-bowl": {
-  "raw_ndbs": [],
-  "notes": [
-   "Honey must be commercially pasteurized."
-  ]
- },
- "pear-cinnamon-breakfast-couscous": {
-  "raw_ndbs": [],
-  "step_edits": [
-   [
-    "weigh 150 g AFTER cooking",
-    "weigh 110 g AFTER cooking"
-   ]
-  ]
- },
- "apple-skim-semolina-porridge": {
-  "step_edits": [
-   [
-    "Add measured cinnamon.",
-    "Whisk in the measured cinnamon and cook 1 more minute."
-   ]
-  ],
-  "raw_ndbs": []
  }
 }

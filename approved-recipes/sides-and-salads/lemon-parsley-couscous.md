@@ -4,63 +4,65 @@
 
 **Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
 
-**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.38 g total fat** per serving · saturated fat 0.07 g · cholesterol 0.0 mg
-
-> ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
+**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.40 g total fat** per serving · saturated fat 0.07 g · cholesterol 0.0 mg
 
 | | |
 |---|---|
 | **Category** | Sides & Salads |
 | **Servings** | 1 — 1 portion (whole recipe) |
-| **One serving is** | 1/1 of the whole batch (≈ 215 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent C (C12, v4), C-G3 |
-| **Original source** | recipes/agent-C-v4-gap-fillers.json, branch arena/73aab475-low-fat-foods |
+| **One serving is** | 1/1 of the whole batch (≈ 205 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent C (C16, v6 cooked), C-G3-N |
+| **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 150 g couscous (63%), 50 g tomatoes (26%), 3 g parsley (6%) |
+| **Biggest fat contributors** | 40 g couscous (65%), 50 g tomatoes (25%), 3 g parsley (6%) |
 
 ## Ingredients
 
-- 150 g couscous, cooked
+- 40 g couscous, dry
 - 50 g tomatoes, red
 - 3 g parsley, fresh
 - 10 g bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed)
 - 2 g garlic, raw
+- 100 g water, tap
 
 ## Method
 
-1. Use plain refined couscous cooked in water, no oil; weigh 150 g AFTER cooking. Finely chop the garlic, parsley and tomato and simmer with the lemon juice and 2 Tbsp water for 3–4 minutes, until the tomato softens; fold into the hot couscous. Serve whole portion warm or cold; no extra dressing.
-
-## Label checks (required when shopping)
-
-- **150 g couscous** — plain refined couscous cooked in water only (no oil, not a seasoned mix); weigh AFTER cooking
+1. Weigh plain refined couscous DRY (40 g). Simmer chopped tomato, garlic, parsley and measured bottled lemon juice with the water until all produce/herbs are fully cooked. Add couscous and continue the package cooking process until the grain and whole dish are thoroughly cooked. No raw garnish; no cold salad assembly.
 
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “10 g lemon juice, raw” → bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (USDA `09153`); fat recomputed.
 
+## Notes
+
+- Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.
+- One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.
+
 ## Neutropenic food-safety screen (preliminary)
 
 Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
+
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
 
 Handling rules for this recipe:
 
 - **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
-- **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 150 g couscous, cooked | 150.0 | Couscous, cooked (`20029`) | 0.16 | 0.240 |
+| 40 g couscous, dry | 40.0 | Couscous, dry (`20028`) | 0.64 | 0.256 |
 | 50 g tomatoes, red | 50.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.100 |
 | 3 g parsley, fresh | 3.0 | Parsley, fresh (`11297`) | 0.79 | 0.024 |
 | 10 g bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
 | 2 g garlic, raw | 2.0 | Garlic, raw (`11215`) | 0.50 | 0.010 |
-| **Whole batch** | **215** | | | **0.381** |
-| **Per serving (÷ 1)** | **≈ 215** | | | **0.381** |
-
-**Dry-basis cross-check:** 0.458 g per serving when each cooked legume, couscous, soba or rice noodle is counted at the higher of its cooked USDA value or its dry USDA value ÷ cooking yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). USDA's cooked and dry entries don't always agree, so a recipe must pass on both bases.
+| 100 g water, tap | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **205** | | | **0.397** |
+| **Per serving (÷ 1)** | **≈ 205** | | | **0.397** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

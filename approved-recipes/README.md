@@ -2,7 +2,7 @@
 
 > ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E, cross-checked against Agent B's independent review ([`audit/NFS_CROSSCHECK.md`](../audit/NFS_CROSSCHECK.md)). It is **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../audit/NEUTROPENIC_STANDARD.md).
 
-**Neutropenic screen (preliminary): 177 N-OK · 13 N-CARE-TEAM · 6 N-HOLD.** N-OK means no raw-produce concern was found in the method under the stated handling; it is **not** a clearance. N-HOLD recipes must not be used during neutropenia as written.
+**Neutropenic screen (preliminary): 185 N-OK · 11 N-CARE-TEAM · 6 N-HOLD.** N-OK means no raw-produce concern was found in the method under the stated handling; it is **not** a clearance. N-HOLD recipes must not be used during neutropenia as written.
 
 Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingredient and an **estimated** total fat of **< 0.5 g per serving**, recalculated line by line from USDA SR28 data (not from rounded “0 g” labels). This is a screening threshold, not an FDA claim. See [`../audit/AUDIT_STANDARD.md`](../audit/AUDIT_STANDARD.md).
 
@@ -12,7 +12,7 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 - 🟡 **FAT-FREE** — computed < 0.50 g fat per serving (same number as the FDA “fat free” cut-off)
 - ⚠️ — 0.40 g or more: measure portions carefully
 
-**196 recipes passed the fat screen.**
+**202 recipes passed the fat screen.**
 
 ## Breakfast
 
@@ -22,20 +22,21 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Baked Veggie Egg-White Cups](breakfast/baked-veggie-egg-white-cups.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.21 g | 0.01 g | 2 cups (1/6 of batch) | Agent B (B3–B8) |
 | [Peach-Cinnamon Nonfat Cottage Cheese Bowl](breakfast/peach-cinnamon-nonfat-cottage-cheese-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.26 g | 0.13 g | 1 bowl | Agent B (B3–B8) |
 | [Savory Rice Congee (Jook) with Ginger & Scallion](breakfast/savory-rice-congee-with-ginger-and-scallion.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.30 g | 0.08 g | ~1 1/2 cups (1/3 of batch) | Agent B (B3–B8) |
-| [Warm Apple & Skim-Milk Bowl](breakfast/warm-cinnamon-apple-milk-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.30 g | 0.12 g | 1 portion (whole recipe) | Agent C (C6/C7, v3), C-B2r |
+| [Warm Apple & Skim-Milk Bowl](breakfast/warm-cinnamon-apple-milk-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.30 g | 0.12 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-B2r-N |
 | [Malt-O-Meal with Pears & Maple](breakfast/malt-o-meal-pears-maple.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.31 g | 0.03 g | 1 bowl | Agent B (B3–B8) |
 | [Maple-Cinnamon Breakfast Sweet Potato](breakfast/maple-cinnamon-breakfast-sweet-potato.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.34 g | 0.15 g | 1 bowl | Agent B (B3–B8) |
 | [Cream of Rice with Peaches & Cinnamon](breakfast/cream-of-rice-peach-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.37 g | 0.11 g | 1 bowl | Agent E (auditor) |
 | [Pineapple-Strawberry Yogurt Cup](breakfast/pineapple-strawberry-yogurt-cup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.38 g | 0.15 g | 1 cup / bowl | Agent C (C2) (Recipe 7) |
-| [Pear-Cinnamon Breakfast Couscous](breakfast/pear-cinnamon-breakfast-couscous.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.40 g ⚠️ | 0.11 g | 1 portion (whole recipe) | Agent C (C12, v4), C-G1 |
 | [Cream of Rice Apple-Cinnamon Bowl](breakfast/cream-of-rice-apple-cinnamon-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.41 g ⚠️ | 0.12 g | 1 bowl | Agent B (B3–B8) |
 | [Spinach-Tomato Egg White Scramble](breakfast/spinach-tomato-egg-white-scramble.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.42 g ⚠️ | 0.04 g | ½ of the pan (≈ 1 cup) | Agent C (C2) (Recipe 4) |
 | [Egg-White Garden Scramble](breakfast/egg-white-garden-scramble.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.43 g ⚠️ | 0.04 g | 1 plate (~240 g) | Agent B (B3–B8) |
 | [Egg-White Crêpes with Strawberries](breakfast/egg-white-crepes-strawberries.md) | 🟠 N-CARE-TEAM | 🟡 FAT-FREE | 0.44 g ⚠️ | 0.07 g | 2 crêpes + 1/3 cup berries | Agent B (B3–B8) |
-| [Potato-Tomato Egg-White Hash](breakfast/potato-tomato-egg-white-hash.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.45 g ⚠️ | 0.07 g | 1 portion (whole recipe) | Agent C (C6/C7, v3), C-B1r |
+| [Stovetop Potato & Egg-White Bowl](breakfast/stovetop-potato-egg-white-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.45 g ⚠️ | 0.08 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-Q1-N |
+| [Potato-Tomato Egg-White Hash](breakfast/potato-tomato-egg-white-hash.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.45 g ⚠️ | 0.07 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-B1r-N |
 | [Potato, Pepper & Egg-White Breakfast Hash](breakfast/potato-pepper-egg-white-breakfast-hash.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.45 g ⚠️ | 0.08 g | ~1 1/2 cups | Agent B (B3–B8) |
 | [Tomato-Nest Egg Whites (single serving)](breakfast/tomato-nest-egg-whites.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.47 g ⚠️ | 0.04 g | 1 plate | Agent D (D2) (Recipe 2) |
-| [Apple Skim-Milk Semolina Porridge](breakfast/apple-skim-semolina-porridge.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.48 g ⚠️ | 0.12 g | 1 portion (whole recipe) | Agent C (C12, v4), C-G2 |
+| [Pear-Cinnamon Breakfast Couscous](breakfast/pear-cinnamon-breakfast-couscous.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.48 g ⚠️ | 0.13 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-G1-N |
+| [Apple Skim-Milk Semolina Porridge](breakfast/apple-skim-semolina-porridge.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.48 g ⚠️ | 0.12 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-G2-N |
 
 ## Soups & Stews
 
@@ -65,23 +66,26 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Cooked Garden Gazpacho (no oil)](soups-and-stews/no-oil-gazpacho.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.40 g ⚠️ | 0.07 g | ¾ cup (≈ 210 g) | Agent B (B2) |
 | [Red (Adzuki) Bean & Green Chile Vegetable Chili](soups-and-stews/adzuki-green-chile-vegetable-chili.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.41 g ⚠️ | 0.08 g | ~1 1/4 cups (~300 g) | Agent B (B3–B8) |
 | [Turnip & Lentil Stew](soups-and-stews/turnip-lentil-stew.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.41 g ⚠️ | 0.06 g | 1 bowl (≈ 1½ cups) | Agent A (A8) |
-| [Single-Serve Potato-Cauliflower Soup](soups-and-stews/single-serve-potato-cauliflower-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.43 g ⚠️ | 0.19 g | 1 portion (whole recipe) | Agent C (C6/C7, v3), C-D2r |
+| [Single-Serve Potato-Cauliflower Soup](soups-and-stews/single-serve-potato-cauliflower-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.43 g ⚠️ | 0.19 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-D2r-N |
 | [Mild Kidney Bean & Butternut Chili](soups-and-stews/mild-kidney-bean-butternut-chili.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.44 g ⚠️ | 0.07 g | 1 bowl (≈ 1½ cups) | Agent A (A11) |
 | [Oil-Free Lentil & Vegetable Soup](soups-and-stews/lentil-vegetable-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.44 g ⚠️ | 0.07 g | ~1 1/4 cups (~280 g) | Agent B (B3–B8) |
 | [Kidney Bean, Butternut & Tomato Soup](soups-and-stews/kidney-bean-butternut-tomato-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.45 g ⚠️ | 0.08 g | 1 bowl (≈ 1½ cups) | Agent A (A7) |
 | [Silky Tomato Egg-Ribbon Soup (single serving)](soups-and-stews/tomato-egg-ribbon-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.47 g ⚠️ | 0.04 g | 1 bowl (≈ 1½ cups) | Agent D (D2) (Recipe 1) |
+| [Ginger Egg-Ribbon Glass-Noodle Soup](soups-and-stews/ginger-egg-ribbon-glass-noodle-soup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.49 g ⚠️ | 0.06 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-Q2-N |
 
 ## Mains (Lunch & Dinner)
 
 | Recipe | Neutropenic screen | Tier | Fat / serving | Sat fat | Serving | Proposed by |
 |---|---|---|---:|---:|---|---|
 | [Baked Egg-White Foo Young with Ginger Gravy](mains/baked-egg-white-foo-young-with-ginger-gravy.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.22 g | 0.02 g | 2 patties + 2 Tbsp gravy (1/3 of batch) | Agent B (B3–B8) |
+| [Cooked Lettuce Glass-Noodle Parcels](mains/cooked-lettuce-glass-noodle-parcels.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.31 g | 0.07 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-P2-N |
 | [Mild Potato & Green Bean Curry](mains/mild-potato-and-green-bean-curry.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.33 g | 0.09 g | ~1 cup (1/6 of batch) | Agent B (B3–B8) |
 | [Cellophane-Noodle Vegetable Stir-Fry (soy-free)](mains/cellophane-noodle-vegetable-stir-fry.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.34 g | 0.05 g | ~1 1/2 cups | Agent B (B3–B8) |
 | [Basil Tomatoes over White Rice](mains/basil-tomatoes-over-rice.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.36 g | 0.08 g | ≈ ½ cup tomatoes + ½ cup rice | Agent C (C2) (Recipe 3) |
 | [Rice & Adzuki Stuffed Cabbage Rolls](mains/rice-adzuki-stuffed-cabbage-rolls.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.37 g | 0.09 g | 2 small rolls with sauce | Agent B (B3–B8) |
 | [Sweet Potato & Adzuki Bean Stuffed Peppers](mains/sweet-potato-adzuki-stuffed-peppers.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.37 g ⚠️ | 0.12 g | 1 stuffed pepper half | Agent B (B3–B8) |
-| [Tomato-Basil Rice Noodles](mains/tomato-basil-rice-noodles.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.39 g ⚠️ | 0.05 g | 1 portion (whole recipe) | Agent C (C6/C7, v3), C-D5r |
+| [Warm Cucumber-Dill Skim-Milk Rice Noodles](mains/warm-cucumber-dill-skim-rice-noodles.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.39 g | 0.13 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-P3-N |
+| [Tomato-Basil Rice Noodles](mains/tomato-basil-rice-noodles.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.39 g ⚠️ | 0.05 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-D5r-N |
 | [Tomato-Basil 'Pasta' with Glass Noodles](mains/cellophane-noodle-tomato-basil-pasta.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.39 g | 0.06 g | ½ the batch (≈ 1½ cups) | Agent E (auditor) |
 | [Baked Potato with Tomato-Zucchini Salsa](mains/salsa-stuffed-baked-potato.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.39 g | 0.09 g | 1 small baked potato + ½ cup salsa | Agent C (C2) (Recipe 2) |
 | [Vegetable Shepherd's Pie with Skim Mashed Potato Top](mains/vegetable-shepherds-pie-with-skim-mashed-potato-top.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.40 g | 0.10 g | 1/6 of the pan | Agent B (B3–B8) |
@@ -89,22 +93,23 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Vegetable 'Fried' Rice with Egg Whites (no oil)](mains/vegetable-fried-rice-egg-whites.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.41 g ⚠️ | 0.08 g | ~1 cup | Agent B (B3–B8) |
 | [Rice-Noodle Vegetable Stir-Fry](mains/rice-noodle-vegetable-stir-fry.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.42 g ⚠️ | 0.06 g | ≈ ¾ cup noodles + vegetables | Agent B (B2) |
 | [Ginger-Soy Vegetable Rice Bowl](mains/ginger-soy-vegetable-rice-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.42 g ⚠️ | 0.09 g | ½ cup rice + ≈ 1 cup vegetables | Agent C (C2) (Recipe 5) |
-| [Couscous Cabbage Parcels (light main)](mains/couscous-cabbage-parcels.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.42 g ⚠️ | 0.10 g | 1 portion (whole recipe) | Agent C (C12, v4), C-G6 |
-| [Ginger-Lime Mushroom Potato Bowl](mains/ginger-lime-mushroom-potato-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.43 g ⚠️ | 0.07 g | 1 portion (whole recipe) | Agent C (C6/C7, v3), C-D3r |
-| [Spinach-Tomato Egg-White Skillet](mains/spinach-potato-egg-white-skillet.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.43 g ⚠️ | 0.06 g | 1 portion (whole recipe) | Agent C (C6/C7, v3), C-D4r |
+| [Ginger-Lime Mushroom Potato Bowl](mains/ginger-lime-mushroom-potato-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.43 g ⚠️ | 0.07 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-D3r-N |
+| [Spinach-Tomato Egg-White Skillet](mains/spinach-potato-egg-white-skillet.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.43 g ⚠️ | 0.06 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-D4r-N |
 | [Lentil-Stuffed Sweet Potatoes](mains/lentil-stuffed-sweet-potatoes.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.44 g ⚠️ | 0.10 g | ½ the batch by weight (≈ 1 potato's worth — potatoes vary) | Agent A (A9) |
+| [Creamy Crimini Couscous](mains/creamy-crimini-couscous.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.44 g ⚠️ | 0.13 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-Q3-N |
 | [Cold Soba Noodle Salad with Cucumber & Ginger](mains/cold-soba-noodle-salad-with-cucumber-and-ginger.md) | 🟠 N-CARE-TEAM | 🟡 FAT-FREE | 0.44 g ⚠️ | 0.08 g | ~1 1/4 cups (1/4 of batch) | Agent B (B3–B8) |
 | [Adzuki Bean & Rice Bowl with Pico de Gallo](mains/adzuki-bean-rice-bowl-pico.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.45 g ⚠️ | 0.11 g | 1/4 of batch: ~29 g (2 Tbsp) beans + 79 g (1/2 cup) rice + ~100 g pico; divide each component equally | Agent B (B3–B8) |
 | [Loaded Baked Potato (no butter, no cheese)](mains/loaded-baked-potato.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.45 g ⚠️ | 0.13 g | 1 medium potato | Agent B (B2) |
 | [Asparagus, White Bean & Potato Bowl](mains/asparagus-white-bean-potato-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.45 g ⚠️ | 0.13 g | ½ the batch | Agent A (A9) |
-| [Ginger-Lime Rice-Noodle Vegetable Bowl](mains/ginger-lime-rice-noodle-vegetable-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.08 g | 1 portion (whole recipe) | Agent C (C6/C7, v3), C-M5 |
-| [Sweet-Potato Egg-White Hash](mains/sweet-potato-egg-white-hash.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.08 g | 1 portion (whole recipe) | Agent C (C6/C7, v3), C-M1 |
-| [Tomato-Basil Rice (single serving)](mains/creamy-tomato-basil-rice.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.11 g | 1 portion (whole recipe) | Agent C (C6/C7, v3), C-D1r |
+| [Ginger-Lime Rice-Noodle Vegetable Bowl](mains/ginger-lime-rice-noodle-vegetable-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.08 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-M5-N |
+| [Sweet-Potato Egg-White Hash](mains/sweet-potato-egg-white-hash.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.08 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-M1-N |
+| [Tomato-Basil Rice (single serving)](mains/creamy-tomato-basil-rice.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.11 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-D1r-N |
 | [White Bean & Potato Hash](mains/white-bean-potato-hash.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.13 g | ½ the skillet (≈ 1½ cups) | Agent A (A9) |
 | [Oil-Free Ratatouille](mains/oil-free-ratatouille.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.10 g | ~1 cup | Agent B (B3–B8) |
 | [Sweet Potato–Butternut Mash with White Beans](mains/sweet-potato-butternut-white-bean-mash.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.13 g | ½ the batch | Agent A (A9) |
-| [Potato Egg-White Skillet](mains/potato-egg-white-skillet.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.08 g | 1 portion (whole recipe) | Agent C (C6/C7, v3), C-M4 |
-| [Ginger-Lime Glass Noodles with Egg-White Ribbons](mains/ginger-lime-glass-noodles-egg-white-ribbons.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.47 g ⚠️ | 0.09 g | 1 portion (whole recipe) | Agent C (C6/C7, v3), C-M2 |
+| [Potato Egg-White Skillet](mains/potato-egg-white-skillet.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.08 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-M4-N |
+| [Ginger-Lime Glass Noodles with Egg-White Ribbons](mains/ginger-lime-glass-noodles-egg-white-ribbons.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.47 g ⚠️ | 0.09 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-M2-N |
+| [Couscous Cabbage Parcels (light main)](mains/couscous-cabbage-parcels.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.47 g ⚠️ | 0.11 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-G6-N |
 | [Kidney Bean & Sweet Potato Bowl](mains/kidney-bean-sweet-potato-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.49 g ⚠️ | 0.11 g | ½ the batch | Agent A (A9) |
 
 ## Sides & Salads
@@ -128,6 +133,7 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Maple-Cinnamon Baked Acorn Squash](sides-and-salads/maple-cinnamon-baked-acorn-squash.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.21 g | 0.04 g | 1/2 squash | Agent B (B3–B8) |
 | [Butternut-Apple Cinnamon Bake](sides-and-salads/butternut-apple-cinnamon-bake.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.21 g | 0.04 g | ¼ of the batch | Agent A (A25) |
 | [Orange-Honey Glazed Carrots (no butter)](sides-and-salads/orange-honey-glazed-carrots.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.21 g | 0.03 g | ~1/2 cup (1/6 of batch) | Agent B (B3–B8) |
+| [Cooked Cucumber-Radish Spearmint Side](sides-and-salads/cooked-cucumber-radish-spearmint-side.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.22 g | 0.07 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-S1-N |
 | [Lemon-Mint Couscous with Peas](sides-and-salads/lemon-mint-couscous-with-peas.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.23 g | 0.04 g | ~2/3 cup (1/6 of batch) | Agent B (B3–B8) |
 | [Cilantro-Lime White Rice](sides-and-salads/cilantro-lime-white-rice.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.24 g | 0.06 g | ~1/2 cup (1/6 of batch) | Agent B (B3–B8) |
 | [Tomato-Garlic Green Beans](sides-and-salads/tomato-garlic-green-beans.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.24 g | 0.05 g | ¼ of the batch | Agent A (A25) |
@@ -138,11 +144,12 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Maple-Glazed Roasted Root Vegetables (no oil)](sides-and-salads/maple-roasted-root-vegetables.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.29 g | 0.06 g | ~3/4 cup | Agent B (B3–B8) |
 | [No-Oil Oven 'Fries' with Homemade Ketchup](sides-and-salads/no-oil-oven-fries-ketchup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.30 g | 0.08 g | ~1 cup fries + 2 Tbsp ketchup | Agent B (B3–B8) |
 | [Bread-Free Wild Rice & Apple 'Stuffing'](sides-and-salads/wild-rice-apple-stuffing.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.30 g | 0.06 g | ~3/4 cup | Agent B (B3–B8) |
-| [Sweet-Potato Cinnamon Mash (meal-size)](sides-and-salads/sweet-potato-cinnamon-mash.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.33 g | 0.16 g | 1 portion (whole recipe) | Agent C (C6/C7, v3), C-M3 |
-| [Orange-Thyme Beets](sides-and-salads/orange-thyme-beets.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.35 g | 0.05 g | 1 portion (whole recipe) | Agent C (C12, v4), C-G5 |
-| [Lemon-Parsley Couscous](sides-and-salads/lemon-parsley-couscous.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.38 g ⚠️ | 0.07 g | 1 portion (whole recipe) | Agent C (C12, v4), C-G3 |
-| [Apple-Balsamic Red Cabbage](sides-and-salads/apple-balsamic-red-cabbage.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.38 g | 0.06 g | 1 portion (whole recipe) | Agent C (C12, v4), C-G4 |
+| [Sweet-Potato Cinnamon Mash (meal-size)](sides-and-salads/sweet-potato-cinnamon-mash.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.33 g | 0.16 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-M3-N |
+| [Orange-Thyme Beets](sides-and-salads/orange-thyme-beets.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.35 g | 0.05 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-G5-N |
+| [Apple-Balsamic Red Cabbage](sides-and-salads/apple-balsamic-red-cabbage.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.38 g | 0.06 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-G4-N |
+| [Lemon-Parsley Couscous](sides-and-salads/lemon-parsley-couscous.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.40 g | 0.07 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-G3-N |
 | [Cucumber-Tomato Salad with Honey-Vinegar Dressing](sides-and-salads/cucumber-tomato-herb-salad.md) | 🟠 N-CARE-TEAM | 🟡 FAT-FREE | 0.41 g ⚠️ | 0.05 g | ≈ 1 cup | Agent C (C2) (Recipe 6) |
+| [Hot Citrus-Rice Celery Bowl](sides-and-salads/hot-citrus-rice-celery-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.43 g ⚠️ | 0.10 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-P1-N |
 
 ## Sauces, Dressings & Condiments
 
@@ -181,10 +188,11 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | Recipe | Neutropenic screen | Tier | Fat / serving | Sat fat | Serving | Proposed by |
 |---|---|---|---:|---:|---|---|
 | [Sugar-Free Gelatin Fruit Cup](snacks/sugar-free-gelatin-fruit-cup.md) | ✅ N-OK (prelim.) | 🟢 TRACE | 0.06 g | 0.00 g | 1/2 cup | Agent B (B3–B8) |
-| [Rosemary-Paprika Sweet-Potato Wedges (no oil)](snacks/rosemary-paprika-sweet-potato-wedges.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.17 g | 0.06 g | the whole portion (200 g raw sweet potato) | Agent C (C8, C-S2) |
+| [Rosemary-Paprika Sweet-Potato Wedges](snacks/rosemary-paprika-sweet-potato-wedges.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.17 g | 0.06 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-S2-N |
 | [Cinnamon Applesauce (no sugar added)](snacks/cinnamon-applesauce.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.18 g | 0.03 g | 1/2 cup (~120 g) | Agent B (B3–B8) |
 | [Cucumber 'Chips' with Skim Ranch](snacks/cucumber-chips-with-ranch.md) | 🟠 N-CARE-TEAM | 🟡 FAT-FREE | 0.20 g | 0.03 g | 1 cup cucumber + 2 Tbsp ranch | Agent B (B3–B8) |
-| [Cucumber-Radish Spearmint Crunch](snacks/cucumber-radish-spearmint-crunch.md) | 🟠 N-CARE-TEAM | 🟡 FAT-FREE | 0.27 g | 0.04 g | the whole portion (≈ 185 g) | Agent C (C8, C-S1) |
+| [Cooked Apple-Spearmint Lime Cup](snacks/cooked-apple-spearmint-lime-cup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.20 g | 0.03 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-S3-N |
+| [Cooked Orange-Carrot-Ginger Purée](snacks/cooked-orange-carrot-ginger-puree.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.29 g | 0.04 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-S4-N |
 | [Skim Yogurt Peach Parfait with Corn Flakes](snacks/skim-yogurt-peach-parfait-corn-flakes.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.31 g | 0.16 g | 1 parfait | Agent B (B3–B8) |
 | [Cinnamon Baked Apple Chips](snacks/cinnamon-baked-apple-chips.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.32 g | 0.05 g | ~1/2 cup chips (from 1 apple) | Agent B (B3–B8) |
 | [Layered Bean Dip](snacks/fat-free-layered-bean-dip.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.34 g | 0.07 g | ≈ ⅓ cup dip | Agent B (B2) |
@@ -239,14 +247,12 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Sparkling Cranberry-Lime Spritzer](drinks/sparkling-cranberry-lime-spritzer.md) | ✅ N-OK (prelim.) | 🟢 TRACE | 0.09 g | 0.01 g | ~1 cup (1/4 of batch) | Agent B (B3–B8) |
 | [Skim Masala Chai Latte](drinks/skim-masala-chai-latte.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.12 g | 0.08 g | 1 mug (1/2 of batch) | Agent B (B3–B8) |
 | [Cucumber-Mint-Lime Agua Fresca](drinks/cucumber-mint-lime-agua-fresca.md) | 🟠 N-CARE-TEAM | 🟡 FAT-FREE | 0.12 g | 0.01 g | ~1 cup (1/5 of batch) | Agent B (B3–B8) |
-| [Apple-Spearmint Lime Slush](drinks/apple-spearmint-lime-slush.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.13 g | 0.01 g | the whole blend (≈ 1½ cups) | Agent C (C8, C-S3) |
 | [Watermelon Agua Fresca](drinks/watermelon-agua-fresca.md) | ⛔ N-HOLD | 🟡 FAT-FREE | 0.16 g | 0.02 g | ~1 cup (1/6 of batch) | Agent B (B3–B8) |
 | [Skim 'Latte' Steamer with Cinnamon-Ginger Spice](drinks/skim-latte-steamer.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.18 g | 0.11 g | 1 mug (~300 ml) | Agent B (B3–B8) |
 | [Strawberry Milk Breakfast Shake](drinks/strawberry-milk-breakfast-shake.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.21 g | 0.09 g | ≈ 1 cup | Agent E variant of Agent C's C-B3 (C3, v2) |
 | [Hot Spiced Apple Cider](drinks/hot-spiced-apple-cider.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.22 g | 0.04 g | ~2/3 cup (1/6 of batch) | Agent B (B3–B8) |
 | [Peach-Milk Slush](drinks/peach-milk-slush.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.26 g | 0.14 g | ≈ 1½ cups | Agent D (D2) (Recipe 5) |
 | [Skim 'Eggnog' (yolk-free, cooked)](drinks/skim-eggnog.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.29 g | 0.16 g | 1 cup | Agent B (B3–B8) |
-| [Whole-Orange Carrot-Ginger Cooler](drinks/orange-carrot-ginger-cooler.md) | 🟠 N-CARE-TEAM | 🟡 FAT-FREE | 0.29 g | 0.04 g | the whole blend (≈ 1½ cups) | Agent C (C8, C-S4) |
 | [Skim Strawberry-Banana Smoothie](drinks/skim-strawberry-banana-smoothie.md) | 🟠 N-CARE-TEAM | 🟡 FAT-FREE | 0.41 g ⚠️ | 0.14 g | 1 1/4 cups | Agent B (B3–B8) |
 | [Summer Breeze Smoothie (NHLBI, recalculated)](drinks/summer-breeze-smoothie.md) | 🟠 N-CARE-TEAM | 🟡 FAT-FREE | 0.42 g ⚠️ | 0.15 g | ≈ 1 cup | Agent B (B2) |
 

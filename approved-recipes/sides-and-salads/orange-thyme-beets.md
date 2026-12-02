@@ -11,8 +11,8 @@
 | **Category** | Sides & Salads |
 | **Servings** | 1 — 1 portion (whole recipe) |
 | **One serving is** | 1/1 of the whole batch (≈ 330 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent C (C12, v4), C-G5 |
-| **Original source** | recipes/agent-C-v4-gap-fillers.json, branch arena/73aab475-low-fat-foods |
+| **Proposed by** | Agent C (C16, v6 cooked), C-G5-N |
+| **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 150 g beets (74%), 70 g oranges (24%), 0.1 g thyme (2%) |
 
@@ -26,12 +26,20 @@
 
 ## Method
 
-1. Weigh beets RAW after trimming/peeling; weigh peeled orange flesh separately. Dice beets and steam covered in the water until tender (20–30 minutes depending on size; add plain water as needed). Add the orange pieces, cider vinegar and the precisely weighed dried thyme to the hot beets and simmer 2 minutes. Eat the whole portion; no oil or uncounted zest.
+1. Weigh peeled beet RAW and peeled orange flesh separately. Dice beet and simmer covered in water until tender. Add orange flesh, measured dried thyme and cider vinegar; continue simmering until orange and all seasonings are thoroughly cooked. No raw orange/thyme tossed in afterward.
+
+## Notes
+
+- Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.
+- One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.
 
 ## Neutropenic food-safety screen (preliminary)
 
 Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
+
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
 
 Handling rules for this recipe:
 

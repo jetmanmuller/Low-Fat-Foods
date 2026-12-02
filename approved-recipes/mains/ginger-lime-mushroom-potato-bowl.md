@@ -13,8 +13,8 @@
 | **Category** | Mains (Lunch & Dinner) |
 | **Servings** | 1 — 1 portion (whole recipe) |
 | **One serving is** | 1/1 of the whole batch (≈ 231 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent C (C6/C7, v3), C-D3r |
-| **Original source** | recipes/agent-C-v3-recipes.json @ 4c0f437, branch arena/73aab475-low-fat-foods |
+| **Proposed by** | Agent C (C16, v6 cooked), C-D3r-N |
+| **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 40 g broccoli (35%), 100 g potatoes (30%), 20 g mushrooms (16%) |
 
@@ -26,26 +26,33 @@
 - 20 g carrots, raw
 - 3 g ginger root, raw
 - 5 g bottled lime juice (commercially pasteurized — not fresh-squeezed)
-- 5 g honey
+- 5 g sugars, granulated
 - 8 g vinegar, cider
 - 30 g water, tap
 
 ## Method
 
-1. Weigh potato AFTER baking, other vegetables raw. Steam broccoli and carrot until tender; water-soften mushrooms. Add the ginger, lime juice, honey and cider vinegar and simmer 1–2 minutes. Serve over split baked potato. Soy sauce is removed, not an optional addition.
+1. Weigh potato AFTER baking and all other vegetables RAW. Steam broccoli/carrot until thoroughly tender. Water-simmer mushrooms, ginger, measured bottled lime juice, cider vinegar and sugar (replacing honey) until cooked; combine with vegetables and the baked potato and heat the entire portion thoroughly. No uncooked sauce or finisher; apply clinical leftover rules if potato was previously cooked.
 
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “5 g lime juice, raw” → bottled lime juice (commercially pasteurized — not fresh-squeezed) (USDA `09161`); fat recomputed.
 
+## Notes
+
+- Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.
+- One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.
+
 ## Neutropenic food-safety screen (preliminary)
 
 Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
+
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
 
 Handling rules for this recipe:
 
-- **Honey:** commercially pasteurized honey only (check the label). Raw or unpasteurized honey is out.
 - **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
@@ -61,7 +68,7 @@ Handling rules for this recipe:
 | 20 g carrots, raw | 20.0 | Carrots, raw (`11124`) | 0.24 | 0.048 |
 | 3 g ginger root, raw | 3.0 | Ginger root, raw (`11216`) | 0.75 | 0.022 |
 | 5 g bottled lime juice (commercially pasteurized — not fresh-squeezed) | 5.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.012 |
-| 5 g honey | 5.0 | Honey (`19296`) | 0.00 | 0.000 |
+| 5 g sugars, granulated | 5.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 8 g vinegar, cider | 8.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 30 g water, tap | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **231** | | | **0.428** |

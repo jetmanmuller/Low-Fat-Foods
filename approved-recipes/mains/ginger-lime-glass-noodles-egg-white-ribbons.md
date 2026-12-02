@@ -13,8 +13,8 @@
 | **Category** | Mains (Lunch & Dinner) |
 | **Servings** | 1 — 1 portion (whole recipe) |
 | **One serving is** | 1/1 of the whole batch (≈ 728 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent C (C6/C7, v3), C-M2 |
-| **Original source** | recipes/agent-C-v3-recipes.json @ 4c0f437, branch arena/73aab475-low-fat-foods |
+| **Proposed by** | Agent C (C16, v6 cooked), C-M2-N |
+| **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 50 g carrots (26%), 60 g egg (22%), 100 g cabbage (21%) |
 
@@ -32,7 +32,7 @@
 
 ## Method
 
-1. Weigh pure mung-bean/cellophane noodles DRY (not cooked); no egg, soy, oil or mixed seasoning packet. Cook in water as package directs; drain. Weigh vegetables RAW; steam cabbage/carrot, water-soften onion, ginger and garlic. Add whites and cook to 160°F (71°C), then toss with noodles and lime. Cooking/draining water does not dilute the serving fat.
+1. Weigh plain mung-bean/cellophane noodles DRY; cook in potable water per package and drain using clean equipment. Weigh vegetables RAW. Simmer cabbage, carrot, onion, ginger, garlic and measured bottled lime juice in sufficient cooking water until thoroughly tender. Add pasteurized whites and cook to at least 160°F (71°C) throughout. Fold in all prepared noodles and heat the whole dish thoroughly. No raw lime/herb finish.
 
 ## Label checks (required when shopping)
 
@@ -43,10 +43,18 @@
 
 - Neutropenia: “10 g lime juice, raw” → bottled lime juice (commercially pasteurized — not fresh-squeezed) (USDA `09161`); fat recomputed.
 
+## Notes
+
+- Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.
+- One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.
+
 ## Neutropenic food-safety screen (preliminary)
 
 Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
+
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
 
 Handling rules for this recipe:
 

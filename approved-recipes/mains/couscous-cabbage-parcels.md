@@ -4,7 +4,7 @@
 
 **Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
 
-**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.42 g total fat** per serving · saturated fat 0.10 g · cholesterol 0.0 mg
+**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.47 g total fat** per serving · saturated fat 0.11 g · cholesterol 0.0 mg
 
 > ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
 
@@ -12,15 +12,15 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) |
 | **Servings** | 1 — 1 portion (whole recipe) |
-| **One serving is** | 1/1 of the whole batch (≈ 404 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent C (C12, v4), C-G6 |
-| **Original source** | recipes/agent-C-v4-gap-fillers.json, branch arena/73aab475-low-fat-foods |
+| **One serving is** | 1/1 of the whole batch (≈ 359 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent C (C16, v6 cooked), C-G6-N |
+| **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 150 g cabbage (35%), 60 g tomatoes (28%), 70 g plain couscous (26%) |
+| **Biggest fat contributors** | 25 g couscous (34%), 150 g cabbage (32%), 60 g tomatoes (25%) |
 
 ## Ingredients
 
-- 70 g plain couscous, weighed AFTER cooking in water (about 23 g dry) (70 g)
+- 25 g couscous, dry
 - 150 g cabbage, raw
 - 60 g tomatoes, red
 - 20 g onions, raw
@@ -30,24 +30,23 @@
 
 ## Method
 
-1. Use plain refined couscous cooked in water; weigh 70 g AFTER cooking. Weigh all vegetables RAW. Steam 150 g cabbage leaves until pliable, reserving any torn pieces for the filling. Water-soften chopped onion and garlic, add chopped tomato, then fold in couscous, torn cabbage and basil. Divide filling among the measured leaves, roll/tuck into parcels. Simmer covered with the remaining measured water about 10–15 minutes until tender. Eat all parcels and filling as ONE serving. No sauce or salt added.
+1. Weigh plain refined couscous DRY (25 g) and vegetables RAW. Cook the measured couscous fully in water. Steam cabbage leaves until tender. Simmer onion, garlic, tomato, basil and any torn cabbage pieces until thoroughly cooked. Mix all prepared couscous into the cooked filling, divide among the measured leaves, roll and simmer covered until filling and leaves are hot/tender throughout. No raw herbs in assembled parcels.
 
-## Label checks (required when shopping)
+## Notes
 
-- **70 g plain couscous** — plain refined couscous cooked in water only (no oil, not a seasoned mix); weigh AFTER cooking
-
-## Auditor changes vs. the submitted version
-
-- Cooked couscous 100 g → 70 g (auditor). On the dry-basis cross-check 100 g gave 0.52 g.
+- Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.
+- One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.
 
 ## Neutropenic food-safety screen (preliminary)
 
 Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
+
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
 
 Handling rules for this recipe:
 
-- **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
@@ -55,16 +54,14 @@ Handling rules for this recipe:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 70 g plain couscous, weighed AFTER cooking in water (about 23 g dry) (70 g) | 70.0 | Couscous, cooked (`20029`) | 0.16 | 0.112 |
+| 25 g couscous, dry | 25.0 | Couscous, dry (`20028`) | 0.64 | 0.160 |
 | 150 g cabbage, raw | 150.0 | Cabbage, raw (`11109`) | 0.10 | 0.150 |
 | 60 g tomatoes, red | 60.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.120 |
 | 20 g onions, raw | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
 | 2 g basil, fresh | 2.0 | Basil, fresh (`02044`) | 0.64 | 0.013 |
 | 2 g garlic, raw | 2.0 | Garlic, raw (`11215`) | 0.50 | 0.010 |
 | 100 g water, tap | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| **Whole batch** | **404** | | | **0.425** |
-| **Per serving (÷ 1)** | **≈ 404** | | | **0.425** |
-
-**Dry-basis cross-check:** 0.461 g per serving when each cooked legume, couscous, soba or rice noodle is counted at the higher of its cooked USDA value or its dry USDA value ÷ cooking yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). USDA's cooked and dry entries don't always agree, so a recipe must pass on both bases.
+| **Whole batch** | **359** | | | **0.473** |
+| **Per serving (÷ 1)** | **≈ 359** | | | **0.473** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

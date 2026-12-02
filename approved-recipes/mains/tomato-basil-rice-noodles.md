@@ -13,8 +13,8 @@
 | **Category** | Mains (Lunch & Dinner) |
 | **Servings** | 1 — 1 portion (whole recipe) |
 | **One serving is** | 1/1 of the whole batch (≈ 215 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent C (C6/C7, v3), C-D5r |
-| **Original source** | recipes/agent-C-v3-recipes.json @ 4c0f437, branch arena/73aab475-low-fat-foods |
+| **Proposed by** | Agent C (C16, v6 cooked), C-D5r-N |
+| **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 100 g rice noodles (51%), 80 g tomatoes (41%), 3 g basil (5%) |
 
@@ -28,12 +28,20 @@
 
 ## Method
 
-1. Use plain egg-free, soy-free rice noodles with no oil; weigh AFTER cooking. Simmer raw chopped tomato and garlic in water 5–8 minutes, add the basil for the last 2 minutes, then toss with the hot noodles over the heat. This replaces high-fat spaghetti, rather than changing its nutrient value.
+1. Weigh rice noodles AFTER cooking in water; use the specified cooked amount and its dry-basis check. Simmer tomato, garlic, basil and water until all produce and herbs are fully cooked. Add the measured freshly cooked noodles and heat the whole portion thoroughly. Do not toss in raw basil afterward.
+
+## Notes
+
+- Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.
+- One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.
 
 ## Neutropenic food-safety screen (preliminary)
 
 Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
+
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
 
 Handling rules for this recipe:
 

@@ -13,8 +13,8 @@
 | **Category** | Mains (Lunch & Dinner) |
 | **Servings** | 1 — 1 portion (whole recipe) |
 | **One serving is** | 1/1 of the whole batch (≈ 314 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent C (C6/C7, v3), C-M5 |
-| **Original source** | recipes/agent-C-v3-recipes.json @ 4c0f437, branch arena/73aab475-low-fat-foods |
+| **Proposed by** | Agent C (C16, v6 cooked), C-M5-N |
+| **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 130 g rice noodles (57%), 100 g cabbage (22%), 20 g carrots (11%) |
 
@@ -30,16 +30,24 @@
 
 ## Method
 
-1. Use plain egg-free, soy-free rice noodles with no oil; weigh AFTER cooking. Weigh vegetables RAW; steam cabbage/carrot until tender, water-soften garlic/ginger, then add the noodles and lime juice and toss over the heat until steaming. No soy sauce or added dressing.
+1. Weigh rice noodles AFTER cooking in water; apply the dry-basis cross-check, not just the lower cooked value. Weigh vegetables RAW. Simmer cabbage, carrot, garlic, ginger and measured bottled lime juice in water until fully tender. Add the measured freshly prepared noodles and heat the entire dish thoroughly. No raw lime finish.
 
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “10 g lime juice, raw” → bottled lime juice (commercially pasteurized — not fresh-squeezed) (USDA `09161`); fat recomputed.
 
+## Notes
+
+- Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.
+- One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.
+
 ## Neutropenic food-safety screen (preliminary)
 
 Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
+
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
 
 Handling rules for this recipe:
 

@@ -1,4 +1,4 @@
-# Rosemary-Paprika Sweet-Potato Wedges (no oil)
+# Rosemary-Paprika Sweet-Potato Wedges
 
 > ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E, cross-checked against Agent B's independent review ([`audit/NFS_CROSSCHECK.md`](../../audit/NFS_CROSSCHECK.md)). It is **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
 
@@ -9,35 +9,36 @@
 | | |
 |---|---|
 | **Category** | Snacks |
-| **Servings** | 1 — the whole portion (200 g raw sweet potato) |
+| **Servings** | 1 — 1 portion (whole recipe) |
 | **One serving is** | 1/1 of the whole batch (≈ 230 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent C (C8, C-S2) |
-| **Original source** | `recipes/agent-C-drinks-and-snacks.md` (commit 44265dd, branch `arena/73aab475-low-fat-foods`) |
+| **Proposed by** | Agent C (C16, v6 cooked), C-S2-N |
+| **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 200 g raw sweet potato (58%), 0.3 g (a pinch (27%), 0.2 g (a small pinch) paprika (15%) |
+| **Biggest fat contributors** | 200 g sweet potato (58%), 0.3 g rosemary (27%), 0.2 g paprika (15%) |
 
 ## Ingredients
 
-- 200 g raw sweet potato, cut into slim wedges
-- 0.3 g (a pinch, about ⅛ tsp) dried rosemary, crushed
-- 0.2 g (a small pinch) paprika
-- 30 g (2 Tbsp) water for steaming
+- 200 g sweet potato, raw
+- 0.3 g rosemary, dried
+- 0.2 g paprika
+- 30 g water, tap
 
 ## Method
 
-1. Steam the wedges, covered, with the water until just tender.
-2. Spread on parchment (no oil, no spray), sprinkle with the rosemary and paprika.
-3. Bake at 400 °F for 15–25 minutes, turning once, until the edges dry. They will not be crisp like fries.
-4. Dried rosemary (15 g fat/100 g) and paprika (13 g/100 g) are fatty — measure, don't shake.
+1. Weigh sweet potato RAW. Cut small wedges and steam in water until tender; distribute measured rosemary and paprika before baking, not afterward. Bake on clean parchment at 400°F until wedges are fully cooked and the spices have cooked with them. No raw spice dust after baking; timing/texture are untested.
 
-## Auditor changes vs. the submitted version
+## Notes
 
-- None — passed as submitted.
+- Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.
+- One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.
 
 ## Neutropenic food-safety screen (preliminary)
 
 Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
+
+- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
 
 Handling rules for this recipe:
 
@@ -49,10 +50,10 @@ Handling rules for this recipe:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 200 g raw sweet potato, cut into slim wedges | 200.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.100 |
-| 0.3 g (a pinch, about ⅛ tsp) dried rosemary, crushed | 0.3 | Spices, rosemary, dried (`02036`) | 15.22 | 0.046 |
-| 0.2 g (a small pinch) paprika | 0.2 | Spices, paprika (`02028`) | 12.89 | 0.026 |
-| 30 g (2 Tbsp) water for steaming | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 200 g sweet potato, raw | 200.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.100 |
+| 0.3 g rosemary, dried | 0.3 | Spices, rosemary, dried (`02036`) | 15.22 | 0.046 |
+| 0.2 g paprika | 0.2 | Spices, paprika (`02028`) | 12.89 | 0.026 |
+| 30 g water, tap | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **230** | | | **0.171** |
 | **Per serving (÷ 1)** | **≈ 230** | | | **0.171** |
 

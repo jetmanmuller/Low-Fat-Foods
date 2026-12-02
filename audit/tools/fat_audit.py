@@ -329,8 +329,8 @@ def _swap_juice(r):
                 txt = f"{txt} — {phrase}"
             ing.ndb, ing.text = new_ndb, txt
             r.changes.append(f"Neutropenia: “{old_text}” → {phrase} (USDA `{new_ndb}`); fat recomputed.")
-            r.steps = [_re.sub(r"\bfresh(ly)?[- ]squeezed\s+|\bfresh\s+(?=(lemon|lime|orange) juice)", "bottled ", st,
-                               flags=_re.I) for st in r.steps]
+            r.steps = [_re.sub(r"\bfresh(ly)?[- ]squeezed\s+|\bfresh\s+(?=(lemon|lime|orange) juice)|\braw\s+(?=(lemon|lime|orange) juice)",
+                               "bottled ", st, flags=_re.I) for st in r.steps]
 
 
 def apply_neutropenic_overlay(r):

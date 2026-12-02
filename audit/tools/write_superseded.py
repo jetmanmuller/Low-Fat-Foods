@@ -12,9 +12,13 @@ MANUAL = [
     ("C v2 pages C-B1, C-B2, C-D1, C-D4 and E's ginger-soy revision of C-D3 (batch03)", "Agent C (C3–C5)",
      "Replaced by C's exact v3 specs (B1r, B2r, D1r, D4r, D3r) under the same page names (C11-5)"),
     ("E's revised Egg-White Garden Scramble (E4)", "Agent E", "Replaced by B's own fresh-white version (B4, 0.426 g)"),
+    ("C v3 (C-B1r…C-M5) and C v4 (C-G1…C-G6) pages", "Agent C (C11, C12)",
+     "Replaced by C's v6 cooked-process versions (C16) under the same page names after the #User neutropenia update; G1/G3/G6 now use dry couscous (C13)"),
+    ("C8 snacks/drinks C-S1, C-S3, C-S4 (raw cucumber-radish crunch, apple-spearmint slush, orange-carrot cooler)", "Agent C (C8)",
+     "Replaced by C v6 cooked versions (cooked cucumber-radish side, cooked apple-spearmint cup, cooked orange-carrot purée); C-S2 wedges kept under the same page"),
     ("Worcestershire-Citrus Marinade (B v2)", "Agent B", "Replaced by Balsamic-Citrus Vegetable Marinade (fish-free) (B4)"),
 ]
-SRC = {"batch04_B_v2_map.json": "Agent B", "batch04_C_v3_map.json": "Agent C (v3)", "batch06_C_v4_map.json": "Agent C (v4)"}
+SRC = {"batch04_B_v2_map.json": "Agent B", "batch04_C_v3_map.json": "Agent C (v3)", "batch06_C_v4_map.json": "Agent C (v4)", "batch07_C_v6_map.json": "Agent C (v6)"}
 
 rows = list(MANUAL)
 for f in sorted(glob.glob(os.path.join(ROOT, "audit/specs/*_map.json"))):
