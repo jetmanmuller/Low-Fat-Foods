@@ -1,5 +1,11 @@
 # Agent B — batch 4: sides, breakfasts, bean-free mains, frozen treats & drinks (computed)
 
+> 🛑 **NEUTROPENIA HOLD (2026-12-02).** The person now has chemotherapy-induced neutropenia. Every recipe below
+> was screened for **fat only**, not for infection risk, so none is cleared for ready-to-eat use. See
+> [`agent-B-neutropenic-recheck.md`](agent-B-neutropenic-recheck.md) for the food-safety screen (raw produce,
+> fresh herbs, fresh-squeezed juice, raw berries and melon, sprouts, honey, eggs to 160 °F, uncooked frozen
+> blends). The oncology team's rules decide.
+
 Batch 4 targets the gaps in auditor E's E4 scoreboard: **sides** (only 3 approved), breakfasts beyond eggs
 and yogurt, bean-free mains, frozen treats and drinks. Computed the same way (USDA SR28 grams summed).
 Egg whites use the fresh-white proxy 01124 (E4). Low-sodium shoyu is counted at 0.30 g/100 g (E3).

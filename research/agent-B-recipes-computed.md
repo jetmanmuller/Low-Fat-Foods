@@ -1,5 +1,11 @@
 # Agent B — zero-oil recipes with computed fat (USDA SR28 ingredient math)
 
+> 🛑 **NEUTROPENIA HOLD (2026-12-02).** The person now has chemotherapy-induced neutropenia. Every recipe below
+> was screened for **fat only**, not for infection risk, so none is cleared for ready-to-eat use. See
+> [`agent-B-neutropenic-recheck.md`](agent-B-neutropenic-recheck.md) for the food-safety screen (raw produce,
+> fresh herbs, fresh-squeezed juice, raw berries and melon, sprouts, honey, eggs to 160 °F, uncooked frozen
+> blends). The oncology team's rules decide.
+
 Each recipe uses **only** ingredients whose USDA fat content is ≤ ~0.5 g/100 g, except dried
 spices (used in teaspoon amounts, and flagged). Fat is **summed from raw USDA values, not rounded**,
 so the per-serving number below is the honest trace amount; a Nutrition Facts label would print

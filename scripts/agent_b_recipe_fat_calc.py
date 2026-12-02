@@ -368,8 +368,18 @@ def load_nutrients():
     return by_desc, nut
 
 
+NEUTRO_HOLD = [
+    "> 🛑 **NEUTROPENIA HOLD (2026-12-02).** The person now has chemotherapy-induced neutropenia. Every recipe below",
+    "> was screened for **fat only**, not for infection risk, so none is cleared for ready-to-eat use. See",
+    "> [`agent-B-neutropenic-recheck.md`](agent-B-neutropenic-recheck.md) for the food-safety screen (raw produce,",
+    "> fresh herbs, fresh-squeezed juice, raw berries and melon, sprouts, honey, eggs to 160 °F, uncooked frozen",
+    "> blends). The oncology team's rules decide.",
+    "",
+]
+
+
 def render(recipes, title: str, intro: list[str], by_desc, nut) -> str:
-    lines = [f"# {title}", ""] + intro + [
+    lines = [f"# {title}", ""] + NEUTRO_HOLD + intro + [
         "",
         "| Recipe | Serving | Fat g/serving | Sat fat g | Chol mg | Sodium mg | kcal | Auditor-E badge |",
         "|---|---|---|---|---|---|---|---|",
@@ -488,7 +498,7 @@ def main() -> None:
     spec = []
     for group, recs in (("meals", RECIPES), ("sauces_drinks_snacks", SAUCES), ("batch3", MORE), ("batch4", BATCH4)):
         for r in recs:
-            spec.append({"group": group, "name": r["name"], "serves": r["serves"], "serving": r.get("serving"),
+            spec.append({"group": group, "clinical_status": "HOLD-neutropenia-food-safety-recheck", "name": r["name"], "serves": r["serves"], "serving": r.get("serving"),
                          "ingredients": [{"ndb": by_desc[d], "sr28_description": d, "grams": g, "household": h,
                                           "fat_g_per_100g": nut[by_desc[d]].get("fat")}
                                          for d, g, h in r["ingredients"]],

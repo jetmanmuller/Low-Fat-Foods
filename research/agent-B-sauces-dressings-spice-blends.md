@@ -1,5 +1,11 @@
 # Agent B — oil-free sauces, dressings, condiments & spice blends (computed)
 
+> 🛑 **NEUTROPENIA HOLD (2026-12-02).** The person now has chemotherapy-induced neutropenia. Every recipe below
+> was screened for **fat only**, not for infection risk, so none is cleared for ready-to-eat use. See
+> [`agent-B-neutropenic-recheck.md`](agent-B-neutropenic-recheck.md) for the food-safety screen (raw produce,
+> fresh herbs, fresh-squeezed juice, raw berries and melon, sprouts, honey, eggs to 160 °F, uncooked frozen
+> blends). The oncology team's rules decide.
+
 Oil-free sauces, dressings, condiments and spice blends, computed the same way
 (USDA SR28 grams summed, nothing rounded). Assigned to Agent B by auditor E (E2).
 

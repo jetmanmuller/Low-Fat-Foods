@@ -1,0 +1,6020 @@
+{
+ "source_ref": "origin/arena/e0ae4306-low-fat-foods",
+ "source_commit": "364697f",
+ "count": 196,
+ "schema": "E6 + extras",
+ "records": [
+  {
+   "slug": "apple-skim-semolina-porridge",
+   "raw_ndbs": [
+    "02010"
+   ],
+   "post_cook_additions": [
+    "02010"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "whisk the cinnamon in with the semolina so it cooks the full 5–10 min",
+   "nfs_after_fix": "N-OK",
+   "title": "Apple Skim-Milk Semolina Porridge",
+   "category": "breakfast",
+   "hold_reasons": [
+    "raw COOK: 02010 Spices, cinnamon, ground"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.482,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "baked-veggie-egg-white-cups",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Baked Veggie Egg-White Cups",
+   "category": "breakfast",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": "baked",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.205,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cream-of-rice-apple-cinnamon-bowl",
+   "raw_ndbs": [
+    "09003",
+    "01085",
+    "19353",
+    "02010"
+   ],
+   "post_cook_additions": [
+    "09003",
+    "01085",
+    "19353",
+    "02010"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the diced apple and cinnamon in the cereal water (or microwave with 1 Tbsp water 2 min until tender) before cooking the Cream of Rice; skim milk and maple added after are SHELF",
+   "nfs_after_fix": "N-OK",
+   "title": "Cream of Rice Apple-Cinnamon Bowl",
+   "category": "breakfast",
+   "hold_reasons": [
+    "raw COOK: 02010 Spices, cinnamon, ground"
+   ],
+   "care_team_items": [
+    "09003"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.414,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cream-of-rice-peach-bowl",
+   "raw_ndbs": [
+    "09237",
+    "01085",
+    "19334",
+    "02010"
+   ],
+   "post_cook_additions": [
+    "09237",
+    "01085",
+    "19334",
+    "02010"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "cook the cinnamon into the Cream of Rice; use brown sugar (drop the 'or honey' option, or require commercial pasteurized honey)",
+   "nfs_after_fix": "N-OK",
+   "title": "Cream of Rice with Peaches & Cinnamon",
+   "category": "breakfast",
+   "hold_reasons": [
+    "raw COOK: 02010 Spices, cinnamon, ground"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.37,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "egg-white-crepes-strawberries",
+   "raw_ndbs": [
+    "09316",
+    "19336"
+   ],
+   "post_cook_additions": [
+    "09316",
+    "19336"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the strawberries with the 1 tsp sugar and 2 Tbsp water 5 min into a compote, cool, then fill (or use canned fruit); cook each crêpe until no wet batter remains",
+   "nfs_after_fix": "N-OK",
+   "title": "Egg-White Crêpes with Strawberries",
+   "category": "breakfast",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09316 Strawberries, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": "baked",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.441,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "egg-white-garden-scramble",
+   "raw_ndbs": [
+    "11529",
+    "06164"
+   ],
+   "post_cook_additions": [
+    "11529",
+    "06164"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "cook whites until firm with no liquid left (160 °F); add the tomato with the spinach so it cooks; salsa must be shelf-stable jarred (or warm it in the pan 1 min)",
+   "nfs_after_fix": "N-OK",
+   "title": "Egg-White Garden Scramble",
+   "category": "breakfast",
+   "hold_reasons": [
+    "egg 160 °F not verified"
+   ],
+   "care_team_items": [
+    "11529"
+   ],
+   "egg_160": "unverified",
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "shelf-stable jarred salsa only (never refrigerated fresh/deli salsa); refrigerate after opening"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.426,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "malt-o-meal-pears-maple",
+   "raw_ndbs": [
+    "09254",
+    "19353",
+    "02010"
+   ],
+   "post_cook_additions": [
+    "09254",
+    "19353",
+    "02010"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "cook the cinnamon into the Malt-O-Meal",
+   "nfs_after_fix": "N-OK",
+   "title": "Malt-O-Meal with Pears & Maple",
+   "category": "breakfast",
+   "hold_reasons": [
+    "raw COOK: 02010 Spices, cinnamon, ground"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.313,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "maple-cinnamon-breakfast-sweet-potato",
+   "raw_ndbs": [
+    "01118",
+    "19353",
+    "02010"
+   ],
+   "post_cook_additions": [
+    "01118",
+    "19353",
+    "02010"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "split the potato, sprinkle the cinnamon on and return to the oven/microwave 2 min before adding yogurt and maple",
+   "nfs_after_fix": "N-OK",
+   "title": "Maple-Cinnamon Breakfast Sweet Potato",
+   "category": "breakfast",
+   "hold_reasons": [
+    "raw COOK: 02010 Spices, cinnamon, ground"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "pasteurized; live-culture policy per care team"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.345,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "oven-hash-browns",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Oven Hash Browns (no oil)",
+   "category": "breakfast",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.183,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "peach-cinnamon-nonfat-cottage-cheese-bowl",
+   "raw_ndbs": [
+    "01014",
+    "09238",
+    "02010"
+   ],
+   "post_cook_additions": [
+    "01014",
+    "09238",
+    "02010"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "microwave or simmer the peaches with the cinnamon 2 min, cool if wanted, then spoon over the cottage cheese",
+   "nfs_after_fix": "N-OK",
+   "title": "Peach-Cinnamon Nonfat Cottage Cheese Bowl",
+   "category": "breakfast",
+   "hold_reasons": [
+    "raw COOK: 02010 Spices, cinnamon, ground"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.258,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "pear-cinnamon-breakfast-couscous",
+   "raw_ndbs": [
+    "20029"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Pear-Cinnamon Breakfast Couscous",
+   "category": "breakfast",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "PAGE BUG for E: method still says 'weigh 150 g AFTER cooking' but the audited table is 110 g (150 g fails the dry-basis cross-check at 0.54 g). C13 also replaced this with 40 g DRY couscous.",
+   "fat_per_serving_now": 0.4,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.456,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "pineapple-strawberry-yogurt-cup",
+   "raw_ndbs": [
+    "01118",
+    "09266",
+    "09318",
+    "19296",
+    "02010",
+    "02050"
+   ],
+   "post_cook_additions": [
+    "01118",
+    "09266",
+    "09318",
+    "19296",
+    "02010",
+    "02050"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "swap fresh pineapple for canned pineapple in juice (09268); simmer the strawberries 5 min into a compote with the cinnamon, cool (or use canned peaches); label: commercial (heat-treated/pasteurized) honey only — never raw/unfiltered honey",
+   "nfs_after_fix": "N-OK",
+   "title": "Pineapple-Strawberry Yogurt Cup",
+   "category": "breakfast",
+   "hold_reasons": [
+    "raw COOK: 09266 Pineapple, raw, all varieties",
+    "raw NEVER-RAW: 09318 Strawberries, frozen, unsweetened",
+    "raw COOK: 02010 Spices, cinnamon, ground"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)",
+    "pasteurized; live-culture policy per care team"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.383,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "potato-pepper-egg-white-breakfast-hash",
+   "raw_ndbs": [
+    "02028",
+    "02047"
+   ],
+   "post_cook_additions": [
+    "02028",
+    "02047"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "add the smoked paprika with the onion and pepper in step 2; cook whites until firm (160 °F)",
+   "nfs_after_fix": "N-OK",
+   "title": "Potato, Pepper & Egg-White Breakfast Hash",
+   "category": "breakfast",
+   "hold_reasons": [
+    "egg 160 °F not verified",
+    "raw COOK: 02028 Spices, paprika"
+   ],
+   "care_team_items": [],
+   "egg_160": "unverified",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.454,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "potato-tomato-egg-white-hash",
+   "raw_ndbs": [
+    "02030"
+   ],
+   "post_cook_additions": [
+    "02030"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "add the pepper with the onion",
+   "nfs_after_fix": "N-OK",
+   "title": "Potato-Tomato Egg-White Hash",
+   "category": "breakfast",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [],
+   "egg_160": "stated",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.452,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "savory-rice-congee-with-ginger-and-scallion",
+   "raw_ndbs": [
+    "16424",
+    "02047",
+    "11291"
+   ],
+   "post_cook_additions": [
+    "16424",
+    "02047",
+    "11291"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the scallions in the congee for the last 2 min (shoyu/salt are SHELF)",
+   "nfs_after_fix": "N-OK",
+   "title": "Savory Rice Congee (Jook) with Ginger & Scallion",
+   "category": "breakfast",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11291 Onions, spring or scallions (includes tops and bulb), raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.297,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "spinach-tomato-egg-white-scramble",
+   "raw_ndbs": [
+    "09160",
+    "11165",
+    "02030",
+    "02047",
+    "06169"
+   ],
+   "post_cook_additions": [
+    "09160",
+    "11165",
+    "02030",
+    "02047",
+    "06169"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "add the cilantro and pepper with the spinach in step 2; use commercially pasteurized bottled lime juice (09161) instead of fresh-squeezed (or cook it in step 2)",
+   "nfs_after_fix": "N-OK",
+   "title": "Spinach-Tomato Egg White Scramble",
+   "category": "breakfast",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09160 Lime juice, raw",
+    "raw NEVER-RAW: 11165 Coriander (cilantro) leaves, raw",
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [],
+   "egg_160": "stated",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.412,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.012 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.424,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "tomato-nest-egg-whites",
+   "raw_ndbs": [
+    "02030"
+   ],
+   "post_cook_additions": [
+    "02030"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "add the pepper to the tomatoes while they simmer",
+   "nfs_after_fix": "N-OK",
+   "title": "Tomato-Nest Egg Whites (single serving)",
+   "category": "breakfast",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [],
+   "egg_160": "stated",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.475,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "warm-cinnamon-apple-milk-bowl",
+   "raw_ndbs": [
+    "19296"
+   ],
+   "post_cook_additions": [
+    "19296"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "label: commercial (heat-treated/pasteurized) honey only — never raw/unfiltered honey",
+   "nfs_after_fix": "N-OK",
+   "title": "Warm Apple & Skim-Milk Bowl",
+   "category": "breakfast",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.302,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "angel-food-cake",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Small Angel Food Cake (from scratch)",
+   "category": "desserts",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": "stated",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.149,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "apple-pineapple-bake",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Apple-Pineapple Bake",
+   "category": "desserts",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.137,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "banana-berry-nice-cream",
+   "raw_ndbs": [
+    "09040",
+    "01085",
+    "09318",
+    "02050"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "swap the strawberries for canned peaches/pears in juice (or a cooked, cooled compote); bananas washed then hand-peeled (PEEL); still a frozen-uncooked banana blend → care-team call",
+   "nfs_after_fix": "N-CARE-TEAM",
+   "title": "Banana-Strawberry 'Nice Cream'",
+   "category": "desserts",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09318 Strawberries, frozen, unsweetened",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [
+    "09040"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.309,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "boxed-angel-food-cake-berry-compote",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Angel Food Cake (boxed mix) with Warm Berry Compote",
+   "category": "desserts",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": "baked",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "cool the compote quickly and refrigerate",
+   "fat_per_serving_now": 0.276,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cantaloupe-lime-sorbet",
+   "raw_ndbs": [
+    "09181",
+    "09160",
+    "19296"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "no minimal fix (melon can't be cooked into a sorbet): withdraw for neutropenia; replace with a canned-fruit sorbet (drained canned peaches/pears + bottled lime)",
+   "nfs_after_fix": "WITHDRAW",
+   "title": "Cantaloupe-Lime Sorbet",
+   "category": "desserts",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09181 Melons, cantaloupe, raw",
+    "raw NEVER-RAW: 09160 Lime juice, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.231,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cinnamon-baked-apples",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Cinnamon Baked Apples",
+   "category": "desserts",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.222,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cinnamon-poached-pears",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Cinnamon-Poached Pears",
+   "category": "desserts",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.112,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cinnamon-raisin-rice-pudding",
+   "raw_ndbs": [
+    "09298",
+    "02010",
+    "02050"
+   ],
+   "post_cook_additions": [
+    "09298",
+    "02010",
+    "02050"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "add the raisins and cinnamon at the start of the 25-min simmer; vanilla off the heat is fine (SHELF)",
+   "nfs_after_fix": "N-OK",
+   "title": "Cinnamon-Raisin Skim-Milk Rice Pudding",
+   "category": "desserts",
+   "hold_reasons": [
+    "raw COOK: 09298 Raisins, seedless",
+    "raw COOK: 02010 Spices, cinnamon, ground"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.223,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "coffee-granita",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Coffee Granita",
+   "category": "desserts",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "coffee is brewed hot and sugar dissolved hot, then frozen: no raw input",
+   "fat_per_serving_now": 0.024,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "concord-grape-gelatin",
+   "raw_ndbs": [
+    "09130"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Concord Grape Gelatin",
+   "category": "desserts",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "bottled pasteurized juice added to hot gelatin",
+   "fat_per_serving_now": 0.084,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "concord-grape-granita",
+   "raw_ndbs": [
+    "09130",
+    "14411"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Concord Grape Granita",
+   "category": "desserts",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": true,
+   "label_conditions": [
+    "potable water; bottled/boiled water and commercial ice if the care team requires"
+   ],
+   "note": "frozen but every input is SHELF (pasteurized 100% juice + potable water); clean pan/fork",
+   "fat_per_serving_now": 0.082,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cranberry-orange-compote",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Cranberry-Orange Compote",
+   "category": "desserts",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.113,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "crustless-pumpkin-pie",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Crustless Pumpkin Pie (no yolk, no cream)",
+   "category": "desserts",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": "baked",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "bake until a knife comes out clean (centre ≥160 °F)",
+   "fat_per_serving_now": 0.277,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "fat-free-vanilla-sundae-pineapple-ginger",
+   "raw_ndbs": [
+    "19867"
+   ],
+   "post_cook_additions": [
+    "19867"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Fat-Free Vanilla 'Sundae' with Warm Pineapple-Ginger Sauce",
+   "category": "desserts",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "sealed commercial carton, not soft-serve"
+   ],
+   "note": "commercial FF ice cream from a sealed carton (no soft-serve machine)",
+   "fat_per_serving_now": 0.056,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "grape-lemon-layered-pops",
+   "raw_ndbs": [
+    "09130",
+    "09152",
+    "14411"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use commercially pasteurized bottled lemon juice (09153) instead of fresh-squeezed (= D23 #3; then every input is SHELF)",
+   "nfs_after_fix": "N-OK",
+   "title": "Grape-Lemon Layered Pops",
+   "category": "desserts",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09152 Lemon juice, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "potable water; bottled/boiled water and commercial ice if the care team requires"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.058,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.004 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.054,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "lemon-ice",
+   "raw_ndbs": [
+    "09152"
+   ],
+   "post_cook_additions": [
+    "09152"
+   ],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use commercially pasteurized bottled lemon juice (09153) instead of fresh-squeezed (then every input is SHELF), or add the juice to the warm syrup and bring it to a boil",
+   "nfs_after_fix": "N-OK",
+   "title": "Old-Fashioned Lemon Ice",
+   "category": "desserts",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09152 Lemon juice, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.024,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.017 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.007,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "lemon-meringue-kisses",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use pasteurized egg whites; bake until completely dry (internal >160 °F); oncology approval for meringue (D21)",
+   "nfs_after_fix": "N-CARE-TEAM",
+   "title": "Vanilla Meringue Kisses",
+   "category": "desserts",
+   "hold_reasons": [
+    "meringue: oncology approval (D21)"
+   ],
+   "care_team_items": [],
+   "egg_160": "meringue",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.019,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "lemon-yogurt-chiffon",
+   "raw_ndbs": [
+    "09152",
+    "09156",
+    "01118"
+   ],
+   "post_cook_additions": [
+    "09152",
+    "09156",
+    "01118"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use commercially pasteurized bottled lemon juice (09153) instead of fresh-squeezed; simmer the zest in the water 1 min before dissolving the gelatin (or omit the zest); yogurt is SHELF",
+   "nfs_after_fix": "N-OK",
+   "title": "Lemon Yogurt Chiffon (sugar-free gelatin)",
+   "category": "desserts",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09152 Lemon juice, raw",
+    "raw COOK: 09156 Lemon peel, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "pasteurized; live-culture policy per care team"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.121,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.006 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.115,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "mango-pineapple-sorbet",
+   "raw_ndbs": [
+    "09176",
+    "09266",
+    "09160",
+    "19296"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use canned mango and canned pineapple in juice, drained and frozen; use commercially pasteurized bottled lime juice (09161) instead of fresh-squeezed; label: commercial (heat-treated/pasteurized) honey only — never raw/unfiltered honey (then every input is SHELF)",
+   "nfs_after_fix": "N-OK",
+   "title": "Mango-Pineapple Sorbet",
+   "category": "desserts",
+   "hold_reasons": [
+    "raw COOK: 09176 Mangos, raw",
+    "raw COOK: 09266 Pineapple, raw, all varieties",
+    "raw NEVER-RAW: 09160 Lime juice, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.368,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.012 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.38,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "orange-creamsicle-yogurt-pops",
+   "raw_ndbs": [
+    "09206",
+    "01118",
+    "19296",
+    "02050"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use commercially pasteurized chilled orange juice (09209) instead of fresh-squeezed; label: commercial (heat-treated/pasteurized) honey only — never raw/unfiltered honey (then every input is SHELF)",
+   "nfs_after_fix": "N-OK",
+   "title": "Orange 'Creamsicle' Yogurt Pops",
+   "category": "desserts",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09206 Orange juice, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)",
+    "pasteurized; live-culture policy per care team"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.119,
+   "fix_juice_swaps": [
+    "09206→09209 (orange juice, chilled pasteurized) -0.033 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.086,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "peach-blueberry-crisp",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Peach-Blueberry Crisp with Corn-Flake Topping (no butter)",
+   "category": "desserts",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": "baked",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.138,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "peach-cinnamon-compote",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Peach-Cinnamon Compote",
+   "category": "desserts",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.033,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "peach-strawberry-ice",
+   "raw_ndbs": [
+    "09237",
+    "09316",
+    "14411"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "D23 #1: simmer the peaches, strawberries and water together ≥5 min, cool fast, then blend and freeze",
+   "nfs_after_fix": "N-OK",
+   "title": "Peach-Strawberry Ice",
+   "category": "desserts",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09316 Strawberries, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "potable water; bottled/boiled water and commercial ice if the care team requires"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.107,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "peach-yogurt-ice-pops",
+   "raw_ndbs": [
+    "01314",
+    "09237"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Peach-Yogurt Ice Pops",
+   "category": "desserts",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": true,
+   "label_conditions": [
+    "pasteurized; live-culture policy per care team"
+   ],
+   "note": "frozen but every input is SHELF (sealed canned fruit cup + pasteurized Greek yogurt)",
+   "fat_per_serving_now": 0.212,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "pineapple-lime-whip",
+   "raw_ndbs": [
+    "09266",
+    "01085",
+    "09160",
+    "19335"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use canned pineapple in juice, drained and frozen; use commercially pasteurized bottled lime juice (09161) instead of fresh-squeezed (then every input is SHELF)",
+   "nfs_after_fix": "N-OK",
+   "title": "Pineapple-Lime 'Whip' (soft-serve style)",
+   "category": "desserts",
+   "hold_reasons": [
+    "raw COOK: 09266 Pineapple, raw, all varieties",
+    "raw NEVER-RAW: 09160 Lime juice, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.152,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.008 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.16,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "skim-milk-tapioca-pudding",
+   "raw_ndbs": [
+    "02050"
+   ],
+   "post_cook_additions": [
+    "02050"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Stovetop Skim-Milk Tapioca Pudding (no yolk)",
+   "category": "desserts",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": "stated",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.128,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "skim-vanilla-pudding",
+   "raw_ndbs": [
+    "02050"
+   ],
+   "post_cook_additions": [
+    "02050"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Skim-Milk Vanilla Pudding",
+   "category": "desserts",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.101,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "strawberry-milk-gelatin",
+   "raw_ndbs": [
+    "09316",
+    "01085"
+   ],
+   "post_cook_additions": [
+    "09316",
+    "01085"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the chopped strawberries in the 60 g hot water 3–5 min, then dissolve the gelatin in it (or use canned fruit)",
+   "nfs_after_fix": "N-OK",
+   "title": "Strawberry Milk Gelatin",
+   "category": "desserts",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09316 Strawberries, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.149,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "strawberry-milk-pops",
+   "raw_ndbs": [
+    "01085",
+    "09316",
+    "19296"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "D23 #2: cook the strawberries with 30 g water, cool, blend with the milk; 20 g sugar replaces the honey",
+   "nfs_after_fix": "N-OK",
+   "title": "Strawberry-Milk Pops",
+   "category": "desserts",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09316 Strawberries, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.138,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "strawberry-skim-yogurt-freezer-bark",
+   "raw_ndbs": [
+    "01118",
+    "19296",
+    "09316"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "replace the raw strawberries with well-drained canned peaches or a cooked, cooled strawberry compote; label: commercial (heat-treated/pasteurized) honey only — never raw/unfiltered honey",
+   "nfs_after_fix": "N-OK",
+   "title": "Strawberry Skim-Yogurt Freezer Bark",
+   "category": "desserts",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09316 Strawberries, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)",
+    "pasteurized; live-culture policy per care team"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.167,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "watermelon-lime-granita",
+   "raw_ndbs": [
+    "09326",
+    "09160",
+    "19335"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "no minimal fix (raw melon): withdraw; replace with Concord-grape or bottled-juice granita",
+   "nfs_after_fix": "WITHDRAW",
+   "title": "Watermelon-Lime Granita",
+   "category": "desserts",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09326 Watermelon, raw",
+    "raw NEVER-RAW: 09160 Lime juice, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.153,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "watermelon-lime-ice",
+   "raw_ndbs": [
+    "09326",
+    "09160",
+    "14411"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "no minimal fix (raw melon): withdraw; replace with Concord-grape or bottled-juice granita",
+   "nfs_after_fix": "WITHDRAW",
+   "title": "Watermelon-Lime Ice",
+   "category": "desserts",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09326 Watermelon, raw",
+    "raw NEVER-RAW: 09160 Lime juice, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "potable water; bottled/boiled water and commercial ice if the care team requires"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.116,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "apple-spearmint-lime-slush",
+   "raw_ndbs": [
+    "09003",
+    "02065",
+    "09160",
+    "14411"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "replace the raw apple with unsweetened applesauce or bottled apple juice (SHELF); steep the mint in boiling water 2 min, strain, chill (or omit it); use commercially pasteurized bottled lime juice (09161) instead of fresh-squeezed; use commercially made ice or boiled-and-cooled water",
+   "nfs_after_fix": "N-OK",
+   "title": "Apple-Spearmint Lime Slush",
+   "category": "drinks",
+   "hold_reasons": [
+    "raw NEVER-RAW: 02065 Spearmint, fresh",
+    "raw NEVER-RAW: 09160 Lime juice, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [
+    "09003"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "potable water; bottled/boiled water and commercial ice if the care team requires"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.184,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.016 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.2,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cucumber-mint-lime-agua-fresca",
+   "raw_ndbs": [
+    "11206",
+    "02065",
+    "09160",
+    "19335",
+    "14429"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the mint with the sugar in 1 cup of the water 2 min, strain, cool; use commercially pasteurized bottled lime juice (09161) instead of fresh-squeezed; cucumber washed and peeled (WASHED-RAW → care team)",
+   "nfs_after_fix": "N-CARE-TEAM",
+   "title": "Cucumber-Mint-Lime Agua Fresca",
+   "category": "drinks",
+   "hold_reasons": [
+    "raw NEVER-RAW: 02065 Spearmint, fresh",
+    "raw NEVER-RAW: 09160 Lime juice, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [
+    "11206"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "potable water; bottled/boiled water and commercial ice if the care team requires"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.108,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.014 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.122,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "fresh-strawberry-lemonade",
+   "raw_ndbs": [
+    "09316",
+    "09152",
+    "19335",
+    "14429"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the strawberries with the sugar and 1 cup water 5 min, strain, cool; use commercially pasteurized bottled lemon juice (09153) instead of fresh-squeezed",
+   "nfs_after_fix": "N-OK",
+   "title": "Fresh Strawberry Lemonade",
+   "category": "drinks",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09316 Strawberries, raw",
+    "raw NEVER-RAW: 09152 Lemon juice, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "potable water; bottled/boiled water and commercial ice if the care team requires"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.124,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.034 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.09,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "ginger-maple-switchel",
+   "raw_ndbs": [
+    "14429",
+    "02048",
+    "19353",
+    "09152",
+    "11216"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the ginger in 1 cup of the water 5 min, strain, cool; use commercially pasteurized bottled lemon juice (09153) instead of fresh-squeezed",
+   "nfs_after_fix": "N-OK",
+   "title": "Ginger-Maple Switchel",
+   "category": "drinks",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09152 Lemon juice, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [
+    "11216"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "potable water; bottled/boiled water and commercial ice if the care team requires"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.046,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.013 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.033,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "hot-spiced-apple-cider",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Hot Spiced Apple Cider",
+   "category": "drinks",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "uses bottled pasteurized apple juice (09016), simmered",
+   "fat_per_serving_now": 0.216,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "iced-citrus-black-tea-cooler",
+   "raw_ndbs": [
+    "14355",
+    "09206",
+    "09152",
+    "19296"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use commercially pasteurized bottled lemon juice (09153) instead of fresh-squeezed; use commercially pasteurized chilled orange juice (09209) instead of fresh-squeezed; dissolve the honey in the hot tea; label: commercial (heat-treated/pasteurized) honey only — never raw/unfiltered honey",
+   "nfs_after_fix": "N-OK",
+   "title": "Iced Citrus Black-Tea Cooler",
+   "category": "drinks",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09206 Orange juice, raw",
+    "raw NEVER-RAW: 09152 Lemon juice, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.049,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.013 g/serving",
+    "09206→09209 (orange juice, chilled pasteurized) -0.012 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.024,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "orange-carrot-ginger-cooler",
+   "raw_ndbs": [
+    "09200",
+    "11124",
+    "11216",
+    "14411"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-CARE-TEAM",
+   "fix": "simmer the carrot and ginger in the water 10 min, cool, then blend; the hand-peeled orange stays PEEL (→ N-CARE-TEAM), or use pasteurized OJ for N-OK",
+   "nfs_after_fix": "N-CARE-TEAM",
+   "title": "Whole-Orange Carrot-Ginger Cooler",
+   "category": "drinks",
+   "hold_reasons": [],
+   "care_team_items": [
+    "09200",
+    "11124",
+    "11216"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "potable water; bottled/boiled water and commercial ice if the care team requires"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.291,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "peach-milk-slush",
+   "raw_ndbs": [
+    "09237",
+    "01085",
+    "14411"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Peach-Milk Slush",
+   "category": "drinks",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": true,
+   "label_conditions": [
+    "potable water; bottled/boiled water and commercial ice if the care team requires"
+   ],
+   "note": "every input is SHELF; use commercially made ice or ice from boiled water if the care team requires it",
+   "fat_per_serving_now": 0.26,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "skim-eggnog",
+   "raw_ndbs": [
+    "02050",
+    "02010",
+    "02025"
+   ],
+   "post_cook_additions": [
+    "02050",
+    "02010",
+    "02025"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "whisk the cinnamon and nutmeg into the milk before heating to 160 °F; vanilla after is fine",
+   "nfs_after_fix": "N-OK",
+   "title": "Skim 'Eggnog' (yolk-free, cooked)",
+   "category": "drinks",
+   "hold_reasons": [
+    "raw COOK: 02010 Spices, cinnamon, ground",
+    "raw COOK: 02025 Spices, nutmeg, ground"
+   ],
+   "care_team_items": [],
+   "egg_160": "stated",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.286,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "skim-latte-steamer",
+   "raw_ndbs": [
+    "19353",
+    "02010"
+   ],
+   "post_cook_additions": [
+    "19353",
+    "02010"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "heat the spice blend with the milk",
+   "nfs_after_fix": "N-OK",
+   "title": "Skim 'Latte' Steamer with Cinnamon-Ginger Spice",
+   "category": "drinks",
+   "hold_reasons": [
+    "raw COOK: 02010 Spices, cinnamon, ground"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.181,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "skim-masala-chai-latte",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "label: commercial (heat-treated/pasteurized) honey only — never raw/unfiltered honey",
+   "nfs_after_fix": "N-OK",
+   "title": "Skim Masala Chai Latte",
+   "category": "drinks",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.122,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "skim-strawberry-banana-smoothie",
+   "raw_ndbs": [
+    "01085",
+    "09316",
+    "09040",
+    "19296"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "replace the raw strawberries with a cooked, cooled compote or canned peaches; banana washed then peeled (PEEL); label: commercial (heat-treated/pasteurized) honey only — never raw/unfiltered honey; still a frozen-banana blend → care team",
+   "nfs_after_fix": "N-CARE-TEAM",
+   "title": "Skim Strawberry-Banana Smoothie",
+   "category": "drinks",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09316 Strawberries, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [
+    "09040"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.407,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "sparkling-cranberry-lime-spritzer",
+   "raw_ndbs": [
+    "43382",
+    "09160",
+    "14384"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use commercially pasteurized bottled lime juice (09161) instead of fresh-squeezed",
+   "nfs_after_fix": "N-OK",
+   "title": "Sparkling Cranberry-Lime Spritzer",
+   "category": "drinks",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.085,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.006 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.091,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "strawberry-milk-breakfast-shake",
+   "raw_ndbs": [
+    "09318",
+    "01085",
+    "19296",
+    "02050"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the strawberries 5 min with 2 Tbsp water, cool, then blend; label: commercial (heat-treated/pasteurized) honey only — never raw/unfiltered honey",
+   "nfs_after_fix": "N-OK",
+   "title": "Strawberry Milk Breakfast Shake",
+   "category": "drinks",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09318 Strawberries, frozen, unsweetened",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.209,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "strawberry-mint-sparkling-water",
+   "raw_ndbs": [
+    "09316",
+    "02065",
+    "14384"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the strawberries and mint in 1 cup water 5 min, strain, chill, then top with sparkling water",
+   "nfs_after_fix": "N-OK",
+   "title": "Strawberry-Mint Infused Sparkling Water (ADA-style)",
+   "category": "drinks",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09316 Strawberries, raw",
+    "raw NEVER-RAW: 02065 Spearmint, fresh",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.061,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "summer-breeze-smoothie",
+   "raw_ndbs": [
+    "01118",
+    "09316",
+    "09268",
+    "09040",
+    "02050",
+    "14411"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "replace the 6 raw strawberries with a cooked, cooled compote (or more canned pineapple); banana washed then peeled (PEEL); commercial ice",
+   "nfs_after_fix": "N-CARE-TEAM",
+   "title": "Summer Breeze Smoothie (NHLBI, recalculated)",
+   "category": "drinks",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09316 Strawberries, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [
+    "09040"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "pasteurized; live-culture policy per care team",
+    "potable water; bottled/boiled water and commercial ice if the care team requires"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.416,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "watermelon-agua-fresca",
+   "raw_ndbs": [
+    "09326",
+    "14429",
+    "09160",
+    "19335"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "no minimal fix (raw melon): withdraw for neutropenia",
+   "nfs_after_fix": "WITHDRAW",
+   "title": "Watermelon Agua Fresca",
+   "category": "drinks",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09326 Watermelon, raw",
+    "raw NEVER-RAW: 09160 Lime juice, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "potable water; bottled/boiled water and commercial ice if the care team requires"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.153,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "adzuki-bean-rice-bowl-pico",
+   "raw_ndbs": [
+    "11529",
+    "11282",
+    "11165",
+    "11979",
+    "09160"
+   ],
+   "post_cook_additions": [
+    "11529",
+    "11282",
+    "11165",
+    "11979",
+    "09160"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "cook the pico: simmer the tomato, onion, jalapeño and cilantro with bottled pasteurized lime juice (09161) 5–8 min",
+   "nfs_after_fix": "N-OK",
+   "title": "Adzuki Bean & Rice Bowl with Pico de Gallo",
+   "category": "mains",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11165 Coriander (cilantro) leaves, raw",
+    "raw NEVER-RAW: 11979 Peppers, jalapeno, raw",
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [
+    "11529",
+    "11282"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.434,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.012 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.446,
+   "dry_basis_now": 0.469,
+   "dry_basis_after_swaps": 0.481
+  },
+  {
+   "slug": "asparagus-white-bean-potato-bowl",
+   "raw_ndbs": [
+    "02047",
+    "09152"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "09152"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use commercially pasteurized bottled lemon juice (09153) instead of fresh-squeezed",
+   "nfs_after_fix": "N-OK",
+   "title": "Asparagus, White Bean & Potato Bowl",
+   "category": "mains",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09152 Lemon juice, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.464,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.013 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.451,
+   "dry_basis_now": 0.466,
+   "dry_basis_after_swaps": 0.453
+  },
+  {
+   "slug": "baked-egg-white-foo-young-with-ginger-gravy",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "remove the 104 g mung sprouts; replace with 104 g more shredded cabbage (fat recheck needed)",
+   "nfs_after_fix": "N-OK",
+   "title": "Baked Egg-White Foo Young with Ginger Gravy",
+   "category": "mains",
+   "hold_reasons": [
+    "sprouts are OUT even when cooked"
+   ],
+   "care_team_items": [],
+   "egg_160": "baked",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.282,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "basil-tomatoes-over-rice",
+   "raw_ndbs": [
+    "11529",
+    "11215",
+    "02003",
+    "02030",
+    "02047"
+   ],
+   "post_cook_additions": [
+    "11529",
+    "11215",
+    "02003",
+    "02030",
+    "02047"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the tomatoes, garlic, basil and pepper 5–8 min into a warm sauce instead of marinating at room temperature",
+   "nfs_after_fix": "N-OK",
+   "title": "Basil Tomatoes over White Rice",
+   "category": "mains",
+   "hold_reasons": [
+    "raw COOK: 02003 Spices, basil, dried",
+    "raw COOK: 02030 Spices, pepper, black",
+    "room-temperature standing of cut produce for 1 h"
+   ],
+   "care_team_items": [
+    "11529",
+    "11215"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.357,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cellophane-noodle-tomato-basil-pasta",
+   "raw_ndbs": [
+    "02044"
+   ],
+   "post_cook_additions": [
+    "02044"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "toss the basil in the pan for the last minute with the noodles",
+   "nfs_after_fix": "N-OK",
+   "title": "Tomato-Basil 'Pasta' with Glass Noodles",
+   "category": "mains",
+   "hold_reasons": [
+    "raw NEVER-RAW: 02044 Basil, fresh"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.392,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cellophane-noodle-vegetable-stir-fry",
+   "raw_ndbs": [
+    "11291"
+   ],
+   "post_cook_additions": [
+    "11291"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "stir-fry the scallions with the vegetables",
+   "nfs_after_fix": "N-OK",
+   "title": "Cellophane-Noodle Vegetable Stir-Fry (soy-free)",
+   "category": "mains",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11291 Onions, spring or scallions (includes tops and bulb), raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.341,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cold-soba-noodle-salad-with-cucumber-and-ginger",
+   "raw_ndbs": [
+    "11205",
+    "11124",
+    "11291",
+    "16424",
+    "02048",
+    "19335",
+    "11216"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the dressing (shoyu, vinegar, sugar, ginger) 1 min and cool; blanch the carrot and scallions with the noodles in the last minute; cucumber washed and peeled (WASHED-RAW → care team)",
+   "nfs_after_fix": "N-CARE-TEAM",
+   "title": "Cold Soba Noodle Salad with Cucumber & Ginger",
+   "category": "mains",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11291 Onions, spring or scallions (includes tops and bulb), raw"
+   ],
+   "care_team_items": [
+    "11205",
+    "11124",
+    "11216"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.424,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "couscous-cabbage-parcels",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Couscous Cabbage Parcels (light main)",
+   "category": "mains",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.425,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.461,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "couscous-stuffed-bell-peppers",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Couscous-Stuffed Bell Peppers",
+   "category": "mains",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.408,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "creamy-tomato-basil-rice",
+   "raw_ndbs": [
+    "02044"
+   ],
+   "post_cook_additions": [
+    "02044"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the basil in the sauce for 1 min before adding the milk",
+   "nfs_after_fix": "N-OK",
+   "title": "Tomato-Basil Rice (single serving)",
+   "category": "mains",
+   "hold_reasons": [
+    "raw NEVER-RAW: 02044 Basil, fresh"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.457,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "ginger-lime-glass-noodles-egg-white-ribbons",
+   "raw_ndbs": [
+    "09160"
+   ],
+   "post_cook_additions": [
+    "09160"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use commercially pasteurized bottled lime juice (09161) instead of fresh-squeezed (or toss it in the hot pan 1 min)",
+   "nfs_after_fix": "N-OK",
+   "title": "Ginger-Lime Glass Noodles with Egg-White Ribbons",
+   "category": "mains",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": "stated",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.454,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.016 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.47,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "ginger-lime-mushroom-potato-bowl",
+   "raw_ndbs": [
+    "11216",
+    "09160",
+    "19296",
+    "02048"
+   ],
+   "post_cook_additions": [
+    "11216",
+    "09160",
+    "19296",
+    "02048"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the ginger, bottled lime juice (09161), honey and vinegar with the mushrooms 1–2 min; label: commercial (heat-treated/pasteurized) honey only — never raw/unfiltered honey",
+   "nfs_after_fix": "N-OK",
+   "title": "Ginger-Lime Mushroom Potato Bowl",
+   "category": "mains",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [
+    "11216"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.42,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.008 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.428,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "ginger-lime-rice-noodle-vegetable-bowl",
+   "raw_ndbs": [
+    "09160",
+    "20134"
+   ],
+   "post_cook_additions": [
+    "09160"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "toss the noodles, vegetables and the fresh lime juice together in the hot pan 1–2 min until steaming (cooks the juice, fat unchanged)",
+   "nfs_after_fix": "N-OK",
+   "title": "Ginger-Lime Rice-Noodle Vegetable Bowl",
+   "category": "mains",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "do NOT swap to bottled lime 09161 here: dry-basis fat would rise 0.483 → 0.499",
+   "fat_per_serving_now": 0.44,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.483,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "ginger-soy-vegetable-rice-bowl",
+   "raw_ndbs": [
+    "11291"
+   ],
+   "post_cook_additions": [
+    "11291"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "add the scallions with the ginger and garlic in step 3; label: commercial (heat-treated/pasteurized) honey only — never raw/unfiltered honey",
+   "nfs_after_fix": "N-OK",
+   "title": "Ginger-Soy Vegetable Rice Bowl",
+   "category": "mains",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11291 Onions, spring or scallions (includes tops and bulb), raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.414,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "kidney-bean-sweet-potato-bowl",
+   "raw_ndbs": [
+    "09160",
+    "06169",
+    "02047"
+   ],
+   "post_cook_additions": [
+    "09160",
+    "06169",
+    "02047"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the fresh lime juice and hot sauce with the beans 1–2 min (cooks the juice, fat unchanged)",
+   "nfs_after_fix": "N-OK",
+   "title": "Kidney Bean & Sweet Potato Bowl",
+   "category": "mains",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "bottled lime 09161 would raise fat 0.480 → 0.492; cooking the fresh juice avoids that",
+   "fat_per_serving_now": 0.48,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.48,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "lentil-stuffed-sweet-potatoes",
+   "raw_ndbs": [
+    "02047",
+    "09160"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "09160"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use commercially pasteurized bottled lime juice (09161) instead of fresh-squeezed stirred into the simmering lentils",
+   "nfs_after_fix": "N-OK",
+   "title": "Lentil-Stuffed Sweet Potatoes",
+   "category": "mains",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.425,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.012 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.437,
+   "dry_basis_now": 0.456,
+   "dry_basis_after_swaps": 0.468
+  },
+  {
+   "slug": "loaded-baked-potato",
+   "raw_ndbs": [
+    "01118",
+    "06164",
+    "11291",
+    "02030"
+   ],
+   "post_cook_additions": [
+    "01118",
+    "06164",
+    "11291",
+    "02030"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "season the potato and microwave the scallions with 1 tsp water 30 s before topping; salsa shelf-stable jarred (or warmed); yogurt is SHELF",
+   "nfs_after_fix": "N-OK",
+   "title": "Loaded Baked Potato (no butter, no cheese)",
+   "category": "mains",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11291 Onions, spring or scallions (includes tops and bulb), raw",
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "pasteurized; live-culture policy per care team",
+    "shelf-stable jarred salsa only (never refrigerated fresh/deli salsa); refrigerate after opening"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.448,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "mild-potato-and-green-bean-curry",
+   "raw_ndbs": [
+    "01118"
+   ],
+   "post_cook_additions": [
+    "01118"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Mild Potato & Green Bean Curry",
+   "category": "mains",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "pasteurized; live-culture policy per care team"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.334,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "oil-free-ratatouille",
+   "raw_ndbs": [
+    "02044",
+    "02047"
+   ],
+   "post_cook_additions": [
+    "02044",
+    "02047"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the basil for the last 2 min",
+   "nfs_after_fix": "N-OK",
+   "title": "Oil-Free Ratatouille",
+   "category": "mains",
+   "hold_reasons": [
+    "raw NEVER-RAW: 02044 Basil, fresh"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.46,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "potato-egg-white-skillet",
+   "raw_ndbs": [
+    "02030"
+   ],
+   "post_cook_additions": [
+    "02030"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "add the pepper with the onion",
+   "nfs_after_fix": "N-OK",
+   "title": "Potato Egg-White Skillet",
+   "category": "mains",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [],
+   "egg_160": "stated",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.463,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "rice-adzuki-stuffed-cabbage-rolls",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Rice & Adzuki Stuffed Cabbage Rolls",
+   "category": "mains",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.372,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.395,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "rice-noodle-vegetable-stir-fry",
+   "raw_ndbs": [
+    "11291"
+   ],
+   "post_cook_additions": [
+    "11291"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "stir-fry the scallions with the vegetables",
+   "nfs_after_fix": "N-OK",
+   "title": "Rice-Noodle Vegetable Stir-Fry",
+   "category": "mains",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11291 Onions, spring or scallions (includes tops and bulb), raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.415,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.459,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "salsa-stuffed-baked-potato",
+   "raw_ndbs": [
+    "11529",
+    "11477",
+    "11282",
+    "11165",
+    "11979",
+    "11215",
+    "09160",
+    "02047",
+    "02030"
+   ],
+   "post_cook_additions": [
+    "11529",
+    "11477",
+    "11282",
+    "11165",
+    "11979",
+    "11215",
+    "09160",
+    "02047",
+    "02030"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "make it a cooked salsa: simmer the chopped vegetables, herbs and bottled pasteurized citrus juice 5–8 min, then cool quickly or serve warm",
+   "nfs_after_fix": "N-OK",
+   "title": "Baked Potato with Tomato-Zucchini Salsa",
+   "category": "mains",
+   "hold_reasons": [
+    "raw COOK: 11477 Squash, summer, zucchini, includes skin, raw",
+    "raw NEVER-RAW: 11165 Coriander (cilantro) leaves, raw",
+    "raw NEVER-RAW: 11979 Peppers, jalapeno, raw",
+    "raw NEVER-RAW: 09160 Lime juice, raw",
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [
+    "11529",
+    "11282",
+    "11215"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.382,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "spinach-potato-egg-white-skillet",
+   "raw_ndbs": [
+    "09152",
+    "02030"
+   ],
+   "post_cook_additions": [
+    "09152",
+    "02030"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use commercially pasteurized bottled lemon juice (09153) instead of fresh-squeezed; add the pepper with the onion",
+   "nfs_after_fix": "N-OK",
+   "title": "Spinach-Tomato Egg-White Skillet",
+   "category": "mains",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09152 Lemon juice, raw",
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [],
+   "egg_160": "stated",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.439,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.008 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.43,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "sweet-potato-adzuki-stuffed-peppers",
+   "raw_ndbs": [
+    "01118",
+    "11165"
+   ],
+   "post_cook_additions": [
+    "01118",
+    "11165"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "bake the cilantro into the filling; yogurt topping is SHELF",
+   "nfs_after_fix": "N-OK",
+   "title": "Sweet Potato & Adzuki Bean Stuffed Peppers",
+   "category": "mains",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11165 Coriander (cilantro) leaves, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "pasteurized; live-culture policy per care team"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.366,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.436,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "sweet-potato-butternut-white-bean-mash",
+   "raw_ndbs": [
+    "02010"
+   ],
+   "post_cook_additions": [
+    "02010"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "cook the cinnamon with the onions and beans",
+   "nfs_after_fix": "N-OK",
+   "title": "Sweet Potato–Butternut Mash with White Beans",
+   "category": "mains",
+   "hold_reasons": [
+    "raw COOK: 02010 Spices, cinnamon, ground"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.462,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.465,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "sweet-potato-egg-white-hash",
+   "raw_ndbs": [
+    "02030"
+   ],
+   "post_cook_additions": [
+    "02030"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "add the pepper with the onion",
+   "nfs_after_fix": "N-OK",
+   "title": "Sweet-Potato Egg-White Hash",
+   "category": "mains",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [],
+   "egg_160": "stated",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.457,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "tomato-basil-rice-noodles",
+   "raw_ndbs": [
+    "02044",
+    "20134"
+   ],
+   "post_cook_additions": [
+    "02044"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the basil with the tomato for the last minute",
+   "nfs_after_fix": "N-OK",
+   "title": "Tomato-Basil Rice Noodles",
+   "category": "mains",
+   "hold_reasons": [
+    "raw NEVER-RAW: 02044 Basil, fresh"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.389,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.423,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "vegetable-fried-rice-egg-whites",
+   "raw_ndbs": [
+    "11291"
+   ],
+   "post_cook_additions": [
+    "11291"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "scramble the whites until firm (160 °F); stir-fry the scallions with the carrots",
+   "nfs_after_fix": "N-OK",
+   "title": "Vegetable 'Fried' Rice with Egg Whites (no oil)",
+   "category": "mains",
+   "hold_reasons": [
+    "egg 160 °F not verified",
+    "raw NEVER-RAW: 11291 Onions, spring or scallions (includes tops and bulb), raw"
+   ],
+   "care_team_items": [],
+   "egg_160": "unverified",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.412,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "vegetable-shepherds-pie-with-skim-mashed-potato-top",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Vegetable Shepherd's Pie with Skim Mashed Potato Top",
+   "category": "mains",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.4,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "white-bean-potato-hash",
+   "raw_ndbs": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "add the pepper with the onion",
+   "nfs_after_fix": "N-OK",
+   "title": "White Bean & Potato Hash",
+   "category": "mains",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.46,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.462,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "ada-fruit-sweetened-bbq-sauce",
+   "raw_ndbs": [
+    "11935",
+    "09019",
+    "02048",
+    "02030",
+    "02028"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer all five ingredients 3–5 min, then cool",
+   "nfs_after_fix": "N-OK",
+   "title": "ADA Fruit-Sweetened BBQ Sauce (recalculated)",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black",
+    "raw COOK: 02028 Spices, paprika"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.073,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "balsamic-citrus-vegetable-marinade",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Balsamic-Citrus Vegetable Marinade (fish-free)",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)"
+   ],
+   "note": "marinade is cooked with the vegetables; discard leftover marinade; bottled juices are still preferred",
+   "fat_per_serving_now": 0.022,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "citrus-ginger-vinaigrette",
+   "raw_ndbs": [
+    "02048",
+    "09160",
+    "19296",
+    "11216",
+    "11215",
+    "02047"
+   ],
+   "post_cook_additions": [
+    "02048",
+    "09160",
+    "19296",
+    "11216",
+    "11215",
+    "02047"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "boil the lime juice, ginger and garlic with the orange juice; honey/vinegar/salt off the heat are fine; label: commercial (heat-treated/pasteurized) honey only — never raw/unfiltered honey",
+   "nfs_after_fix": "N-OK",
+   "title": "Citrus-Ginger Vinaigrette (oil-free, soy-free)",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [
+    "11216",
+    "11215"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.041,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cooked-whole-berry-cranberry-sauce",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Cooked Whole-Berry Cranberry Sauce",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.045,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cranberry-orange-relish",
+   "raw_ndbs": [
+    "09078",
+    "09200",
+    "09216",
+    "19335"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "no minimal fix (raw berries + raw peel): withdraw; use the Cooked Whole-Berry Cranberry Sauce",
+   "nfs_after_fix": "WITHDRAW",
+   "title": "Fresh Cranberry-Orange Relish",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09078 Cranberries, raw",
+    "raw COOK: 09216 Orange peel, raw"
+   ],
+   "care_team_items": [
+    "09200"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.064,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "green-chile-cucumber-salsa-verde",
+   "raw_ndbs": [
+    "11670",
+    "11206",
+    "11291",
+    "11165",
+    "09160",
+    "02047"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "make it a cooked salsa: simmer the chopped vegetables, herbs and bottled pasteurized citrus juice 5–8 min, then cool quickly or serve warm; cucumber washed and peeled added after cooling (WASHED-RAW → care team) or simmered too",
+   "nfs_after_fix": "N-CARE-TEAM",
+   "title": "Green Chile-Cucumber Salsa Verde",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11670 Peppers, hot chili, green, raw",
+    "raw NEVER-RAW: 11291 Onions, spring or scallions (includes tops and bulb), raw",
+    "raw NEVER-RAW: 11165 Coriander (cilantro) leaves, raw",
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [
+    "11206"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.078,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "homemade-ketchup",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Quick Homemade Ketchup (no oil, lower sugar)",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "shorten '3 weeks' storage to the care team's rule",
+   "fat_per_serving_now": 0.052,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "honey-mustard-yogurt-dressing",
+   "raw_ndbs": [
+    "01118",
+    "02046",
+    "19296",
+    "02048",
+    "02020",
+    "02047"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the garlic powder in the vinegar with 1 Tbsp water 1 min, cool, then whisk in; label: commercial (heat-treated/pasteurized) honey only — never raw/unfiltered honey",
+   "nfs_after_fix": "N-OK",
+   "title": "Creamy Honey-Mustard Dressing (yogurt base)",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw COOK: 02020 Spices, garlic powder"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)",
+    "pasteurized; live-culture policy per care team"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.102,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "horseradish-cream",
+   "raw_ndbs": [
+    "01180",
+    "02055",
+    "09152"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use commercially pasteurized bottled lemon juice (09153) instead of fresh-squeezed",
+   "nfs_after_fix": "N-OK",
+   "title": "Horseradish Cream (sour-cream base)",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09152 Lemon juice, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.014,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.001 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.013,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "lemon-dill-yogurt-dressing",
+   "raw_ndbs": [
+    "01118",
+    "01085",
+    "09152",
+    "02020",
+    "02045"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use commercially pasteurized bottled lemon juice (09153) instead of fresh-squeezed; simmer the dill and garlic powder in the lemon juice + 2 Tbsp water 1 min, cool; keep 2 days, not 4",
+   "nfs_after_fix": "N-OK",
+   "title": "Creamy Lemon-Dill Yogurt Dressing",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09152 Lemon juice, raw",
+    "raw COOK: 02020 Spices, garlic powder",
+    "raw NEVER-RAW: 02045 Dill weed, fresh"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "pasteurized; live-culture policy per care team"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.07,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.006 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.064,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "mango-pineapple-salsa",
+   "raw_ndbs": [
+    "09176",
+    "09266",
+    "11282",
+    "11821",
+    "11979",
+    "11165",
+    "09160"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use canned mango and canned pineapple; simmer the onion, peppers, jalapeño and cilantro with bottled lime (09161) 5 min, cool, then fold in",
+   "nfs_after_fix": "N-OK",
+   "title": "Mango-Pineapple Salsa",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw COOK: 09176 Mangos, raw",
+    "raw COOK: 09266 Pineapple, raw, all varieties",
+    "raw NEVER-RAW: 11821 Peppers, sweet, red, raw",
+    "raw NEVER-RAW: 11979 Peppers, jalapeno, raw",
+    "raw NEVER-RAW: 11165 Coriander (cilantro) leaves, raw",
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [
+    "11282"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.134,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.006 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.14,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "molasses-tomato-bbq-sauce",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Molasses-Tomato BBQ Sauce (big batch, no oil)",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "shorten '2 weeks' storage to the care team's rule",
+   "fat_per_serving_now": 0.072,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "oil-free-marinara",
+   "raw_ndbs": [
+    "02044"
+   ],
+   "post_cook_additions": [
+    "02044"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "add ALL the basil before the 20-min simmer (page mentions basil twice for one 5 g line)",
+   "nfs_after_fix": "N-OK",
+   "title": "Oil-Free Marinara",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw NEVER-RAW: 02044 Basil, fresh"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.322,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "pico-de-gallo",
+   "raw_ndbs": [
+    "11529",
+    "11282",
+    "11979",
+    "11165",
+    "09160",
+    "02047"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "make it a cooked salsa: simmer the chopped vegetables, herbs and bottled pasteurized citrus juice 5–8 min, then cool quickly or serve warm",
+   "nfs_after_fix": "N-OK",
+   "title": "Pico de Gallo",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11979 Peppers, jalapeno, raw",
+    "raw NEVER-RAW: 11165 Coriander (cilantro) leaves, raw",
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [
+    "11529",
+    "11282"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.112,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "pineapple-teriyaki-style-glaze",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Pineapple 'Teriyaki-Style' Glaze (soy-free)",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.038,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "raspberry-balsamic-vinaigrette",
+   "raw_ndbs": [
+    "02069",
+    "02046",
+    "02047"
+   ],
+   "post_cook_additions": [
+    "02069",
+    "02046",
+    "02047"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "label: commercial (heat-treated/pasteurized) honey only — never raw/unfiltered honey",
+   "nfs_after_fix": "N-OK",
+   "title": "Raspberry-Balsamic Oil-Free Vinaigrette",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.077,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "roasted-red-pepper-coulis",
+   "raw_ndbs": [
+    "09152"
+   ],
+   "post_cook_additions": [
+    "09152"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use commercially pasteurized bottled lemon juice (09153) instead of fresh-squeezed",
+   "nfs_after_fix": "N-OK",
+   "title": "Roasted Red Pepper Coulis (ADA, recalculated)",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09152 Lemon juice, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.183,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.003 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.18,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "skim-yogurt-ranch",
+   "raw_ndbs": [
+    "01118",
+    "01180",
+    "01085",
+    "09152",
+    "02053",
+    "02020",
+    "02026",
+    "11156",
+    "02045",
+    "11297",
+    "02047"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use commercially pasteurized bottled lemon juice (09153) instead of fresh-squeezed; simmer the garlic/onion powder, chives, dill and parsley in the lemon juice, vinegar and 2 Tbsp water 1 min, cool, then whisk in; keep 2 days, not 5",
+   "nfs_after_fix": "N-OK",
+   "title": "Skim-Yogurt Ranch Dressing / Dip",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09152 Lemon juice, raw",
+    "raw COOK: 02020 Spices, garlic powder",
+    "raw COOK: 02026 Spices, onion powder",
+    "raw NEVER-RAW: 11156 Chives, raw",
+    "raw NEVER-RAW: 02045 Dill weed, fresh",
+    "raw NEVER-RAW: 11297 Parsley, fresh"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "pasteurized; live-culture policy per care team"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.05,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.003 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.047,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "spice-blend-cinnamon-ginger",
+   "raw_ndbs": [
+    "02010",
+    "02021",
+    "02001"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "change the use note to 'cook into food only — add before or during cooking; never sprinkle on finished or uncooked food' (blend itself is fine as a dry pantry item)",
+   "nfs_after_fix": "N-OK",
+   "title": "Spice Blend: Cinnamon-Ginger 'Pumpkin Spice' (no nutmeg/cloves)",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw COOK: 02010 Spices, cinnamon, ground",
+    "raw COOK: 02021 Spices, ginger, ground",
+    "raw COOK: 02001 Spices, allspice, ground",
+    "blend use note includes uncooked foods"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.049,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "spice-blend-garlic-herb",
+   "raw_ndbs": [
+    "02020",
+    "02026",
+    "02029",
+    "02003",
+    "02032",
+    "09156"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "change the use note to 'cook into food only — add before or during cooking; never sprinkle on finished or uncooked food' (blend itself is fine as a dry pantry item)",
+   "nfs_after_fix": "N-OK",
+   "title": "Spice Blend: All-Purpose Garlic-Herb",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw COOK: 02020 Spices, garlic powder",
+    "raw COOK: 02026 Spices, onion powder",
+    "raw COOK: 02029 Spices, parsley, dried",
+    "raw COOK: 02003 Spices, basil, dried",
+    "raw COOK: 02032 Spices, pepper, white",
+    "raw COOK: 09156 Lemon peel, raw",
+    "blend use note does not require cooking"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.022,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "spice-blend-lemon-pepper",
+   "raw_ndbs": [
+    "09156",
+    "02030",
+    "02020"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "change the use note to 'cook into food only — add before or during cooking; never sprinkle on finished or uncooked food' (blend itself is fine as a dry pantry item)",
+   "nfs_after_fix": "N-OK",
+   "title": "Spice Blend: Lemon-Pepper (salt-free)",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw COOK: 09156 Lemon peel, raw",
+    "raw COOK: 02030 Spices, pepper, black",
+    "raw COOK: 02020 Spices, garlic powder",
+    "blend use note does not require cooking"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.019,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "spice-blend-taco",
+   "raw_ndbs": [
+    "02020",
+    "02026",
+    "02009",
+    "02027",
+    "02028",
+    "02047",
+    "19334"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "say 'simmer 2 tsp with each cup of beans ≥5 min'; change the use note to 'cook into food only — add before or during cooking; never sprinkle on finished or uncooked food' (blend itself is fine as a dry pantry item)",
+   "nfs_after_fix": "N-OK",
+   "title": "Spice Blend: Low-Fat Taco Seasoning",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw COOK: 02020 Spices, garlic powder",
+    "raw COOK: 02026 Spices, onion powder",
+    "raw COOK: 02009 Spices, chili powder",
+    "raw COOK: 02027 Spices, oregano, dried",
+    "raw COOK: 02028 Spices, paprika",
+    "use note does not say the beans are heated"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.091,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "sweet-and-sour-sauce",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Sweet-and-Sour Sauce (oil-free)",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.024,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "thousand-island-dressing",
+   "raw_ndbs": [
+    "01180",
+    "11935",
+    "11945",
+    "02048",
+    "02026"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the onion powder in the vinegar 1 min and cool (or omit it)",
+   "nfs_after_fix": "N-OK",
+   "title": "Thousand Island Dressing (oil-free)",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw COOK: 02026 Spices, onion powder"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.026,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "tomato-zucchini-salsa",
+   "raw_ndbs": [
+    "11529",
+    "11477",
+    "11282",
+    "11165",
+    "11979",
+    "11215",
+    "09160",
+    "02047",
+    "02030"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "make it a cooked salsa: simmer the chopped vegetables, herbs and bottled pasteurized citrus juice 5–8 min, then cool quickly or serve warm",
+   "nfs_after_fix": "N-OK",
+   "title": "Tomato-Zucchini Salsa",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw COOK: 11477 Squash, summer, zucchini, includes skin, raw",
+    "raw NEVER-RAW: 11165 Coriander (cilantro) leaves, raw",
+    "raw NEVER-RAW: 11979 Peppers, jalapeno, raw",
+    "raw NEVER-RAW: 09160 Lime juice, raw",
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [
+    "11529",
+    "11282",
+    "11215"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.202,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "tzatziki-style-cucumber-yogurt-sauce",
+   "raw_ndbs": [
+    "01118",
+    "11205",
+    "09152",
+    "11215",
+    "02045",
+    "02065",
+    "02047"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use commercially pasteurized bottled lemon juice (09153) instead of fresh-squeezed; simmer the dill, mint and garlic in the lemon juice 1 min, cool; cucumber washed and peeled (WASHED-RAW → care team)",
+   "nfs_after_fix": "N-CARE-TEAM",
+   "title": "Tzatziki-Style Cucumber Yogurt Sauce",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09152 Lemon juice, raw",
+    "raw NEVER-RAW: 02045 Dill weed, fresh",
+    "raw NEVER-RAW: 02065 Spearmint, fresh"
+   ],
+   "care_team_items": [
+    "11205",
+    "11215"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "pasteurized; live-culture policy per care team"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.087,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.003 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.084,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "watermelon-cucumber-mint-salsa",
+   "raw_ndbs": [
+    "09326",
+    "11205",
+    "11282",
+    "02065",
+    "09160"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "no minimal fix (raw melon): withdraw",
+   "nfs_after_fix": "WITHDRAW",
+   "title": "Watermelon-Cucumber-Mint Salsa",
+   "category": "sauces-and-condiments",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09326 Watermelon, raw",
+    "raw NEVER-RAW: 02065 Spearmint, fresh",
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [
+    "11205",
+    "11282"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.11,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "apple-balsamic-red-cabbage",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Apple-Balsamic Red Cabbage",
+   "category": "sides-and-salads",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.381,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "basil-tomatoes",
+   "raw_ndbs": [
+    "11529",
+    "11215",
+    "02003",
+    "02030",
+    "02047"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the tomatoes, garlic, basil and pepper 5–8 min (warm stewed tomatoes) instead of marinating at room temperature",
+   "nfs_after_fix": "N-OK",
+   "title": "Garlic-Basil Marinated Tomatoes",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw COOK: 02003 Spices, basil, dried",
+    "raw COOK: 02030 Spices, pepper, black",
+    "room-temperature standing of cut produce for 1 h"
+   ],
+   "care_team_items": [
+    "11529",
+    "11215"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.136,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "beet-apple-lime-slaw",
+   "raw_ndbs": [
+    "11080",
+    "09003",
+    "09160"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "A37 #1: simmer the diced beet and apple covered 25–40 min with 200 g water; add bottled lime (09161) for the last 2 min",
+   "nfs_after_fix": "N-OK",
+   "title": "Beet-Apple-Lime Slaw",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw COOK: 11080 Beets, raw",
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [
+    "09003"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.195,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.008 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.203,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "braised-cabbage-and-onion",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Braised Cabbage & Onion",
+   "category": "sides-and-salads",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.13,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "butternut-apple-cinnamon-bake",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Butternut-Apple Cinnamon Bake",
+   "category": "sides-and-salads",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.212,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cabbage-mushroom-parsley",
+   "raw_ndbs": [
+    "11297"
+   ],
+   "post_cook_additions": [
+    "11297"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "A37 #5: simmer the parsley 2 min with the vegetables",
+   "nfs_after_fix": "N-OK",
+   "title": "Cabbage & Mushrooms with Parsley",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11297 Parsley, fresh"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.26,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cilantro-lime-white-rice",
+   "raw_ndbs": [
+    "09160",
+    "11165",
+    "02047"
+   ],
+   "post_cook_additions": [
+    "09160",
+    "11165",
+    "02047"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "add the cilantro and bottled lime (09161) to the rice, cover and heat until steaming (stovetop or microwave 2 min)",
+   "nfs_after_fix": "N-OK",
+   "title": "Cilantro-Lime White Rice",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09160 Lime juice, raw",
+    "raw NEVER-RAW: 11165 Coriander (cilantro) leaves, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.232,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.008 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.24,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "creamy-potato-salad",
+   "raw_ndbs": [
+    "11143",
+    "11282",
+    "01180",
+    "01118",
+    "02046",
+    "02048",
+    "02045",
+    "02047"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the celery and onion with the potatoes for the last 3–4 min; omit the fresh dill (or blanch it); chill promptly",
+   "nfs_after_fix": "N-OK",
+   "title": "Creamy Potato Salad (no mayo)",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw COOK: 11143 Celery, raw",
+    "raw NEVER-RAW: 02045 Dill weed, fresh"
+   ],
+   "care_team_items": [
+    "11282"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "pasteurized; live-culture policy per care team"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.198,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "creamy-skim-yogurt-coleslaw",
+   "raw_ndbs": [
+    "11109",
+    "11124",
+    "01118",
+    "02048",
+    "19335",
+    "02047"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "steam the shredded cabbage and carrot 2–3 min, chill fast, then dress (warm or chilled cooked slaw)",
+   "nfs_after_fix": "N-OK",
+   "title": "Creamy Skim-Yogurt Coleslaw",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11109 Cabbage, raw"
+   ],
+   "care_team_items": [
+    "11124"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "pasteurized; live-culture policy per care team"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.122,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cucumber-tomato-herb-salad",
+   "raw_ndbs": [
+    "11205",
+    "11529",
+    "11282",
+    "02048",
+    "09152",
+    "19296",
+    "02047",
+    "02030",
+    "11297",
+    "02045"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "omit the fresh parsley and dill; use commercially pasteurized bottled lemon juice (09153) instead of fresh-squeezed; simmer the dressing with the pepper 1 min and cool; label: commercial (heat-treated/pasteurized) honey only — never raw/unfiltered honey; cucumber/tomato/onion washed (WASHED-RAW → care team)",
+   "nfs_after_fix": "N-CARE-TEAM",
+   "title": "Cucumber-Tomato Salad with Honey-Vinegar Dressing",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09152 Lemon juice, raw",
+    "raw COOK: 02030 Spices, pepper, black",
+    "raw NEVER-RAW: 11297 Parsley, fresh",
+    "raw NEVER-RAW: 02045 Dill weed, fresh"
+   ],
+   "care_team_items": [
+    "11205",
+    "11529",
+    "11282"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.342,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.006 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.336,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "garlic-potato-cauliflower-mash",
+   "raw_ndbs": [
+    "11156",
+    "02047"
+   ],
+   "post_cook_additions": [
+    "11156",
+    "02047"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "heat the chives in the skim milk before mashing",
+   "nfs_after_fix": "N-OK",
+   "title": "Garlic Potato-Cauliflower Mash (no butter)",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11156 Chives, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.271,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "german-style-cucumber-onion-vinegar-salad",
+   "raw_ndbs": [
+    "11205",
+    "11282",
+    "02048",
+    "19335",
+    "02045",
+    "02047"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "omit the fresh dill (or simmer it in the vinegar brine 1 min and cool); cucumber and onion washed (WASHED-RAW → care team)",
+   "nfs_after_fix": "N-CARE-TEAM",
+   "title": "German-Style Cucumber-Onion Vinegar Salad",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw NEVER-RAW: 02045 Dill weed, fresh"
+   ],
+   "care_team_items": [
+    "11205",
+    "11282"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.131,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "herbed-boiled-red-potatoes",
+   "raw_ndbs": [
+    "09152",
+    "11297",
+    "11156",
+    "02047"
+   ],
+   "post_cook_additions": [
+    "09152",
+    "11297",
+    "11156",
+    "02047"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "return the drained potatoes to the hot pot with the parsley, chives and bottled lemon (09153); toss over low heat 1–2 min",
+   "nfs_after_fix": "N-OK",
+   "title": "Herbed Boiled Red Potatoes",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09152 Lemon juice, raw",
+    "raw NEVER-RAW: 11297 Parsley, fresh",
+    "raw NEVER-RAW: 11156 Chives, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.183,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.004 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.179,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "holiday-mashed-sweet-potatoes-marshmallows",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Holiday Mashed Sweet Potatoes with Marshmallows (no butter)",
+   "category": "sides-and-salads",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "raw OJ is baked into the mash (still prefer pasteurized OJ)",
+   "fat_per_serving_now": 0.17,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "lemon-garlic-green-beans",
+   "raw_ndbs": [
+    "09152",
+    "09156",
+    "02047"
+   ],
+   "post_cook_additions": [
+    "09152",
+    "09156",
+    "02047"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use commercially pasteurized bottled lemon juice (09153) instead of fresh-squeezed; toss the zest in the skillet with the garlic (or omit it)",
+   "nfs_after_fix": "N-OK",
+   "title": "Lemon-Garlic Steamed Green Beans",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09152 Lemon juice, raw",
+    "raw COOK: 09156 Lemon peel, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.183,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.008 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.174,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "lemon-mint-couscous-with-peas",
+   "raw_ndbs": [
+    "09152",
+    "02065",
+    "02047"
+   ],
+   "post_cook_additions": [
+    "09152",
+    "02065",
+    "02047"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the mint with the peas 1 min; use commercially pasteurized bottled lemon juice (09153) instead of fresh-squeezed",
+   "nfs_after_fix": "N-OK",
+   "title": "Lemon-Mint Couscous with Peas",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09152 Lemon juice, raw",
+    "raw NEVER-RAW: 02065 Spearmint, fresh"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.235,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.004 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.231,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "lemon-parsley-couscous",
+   "raw_ndbs": [
+    "11529",
+    "11297",
+    "09152",
+    "11215",
+    "20029"
+   ],
+   "post_cook_additions": [
+    "11529",
+    "11297",
+    "09152",
+    "11215"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the garlic, tomato and parsley in 2 Tbsp water 2–3 min, then fold in; use commercially pasteurized bottled lemon juice (09153) instead of fresh-squeezed",
+   "nfs_after_fix": "N-OK",
+   "title": "Lemon-Parsley Couscous",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11297 Parsley, fresh",
+    "raw NEVER-RAW: 09152 Lemon juice, raw"
+   ],
+   "care_team_items": [
+    "11529",
+    "11215"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.398,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.017 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.381,
+   "dry_basis_now": 0.475,
+   "dry_basis_after_swaps": 0.458
+  },
+  {
+   "slug": "lemon-zest-steamed-asparagus",
+   "raw_ndbs": [
+    "09152",
+    "09156",
+    "02047"
+   ],
+   "post_cook_additions": [
+    "09152",
+    "09156",
+    "02047"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use commercially pasteurized bottled lemon juice (09153) instead of fresh-squeezed; steam the zest on the asparagus for the last minute",
+   "nfs_after_fix": "N-OK",
+   "title": "Lemon-Zest Steamed Asparagus",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09152 Lemon juice, raw",
+    "raw COOK: 09156 Lemon peel, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.147,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.006 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.141,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "lentil-carrot-lime-salad",
+   "raw_ndbs": [
+    "16070",
+    "11124",
+    "11282",
+    "09160"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the grated carrot and onion 5 min, drain, chill; bottled lime (09161)",
+   "nfs_after_fix": "N-OK",
+   "title": "Lentil, Carrot & Lime Salad",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [
+    "11124",
+    "11282"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.281,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.008 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.289,
+   "dry_basis_now": 0.304,
+   "dry_basis_after_swaps": 0.312
+  },
+  {
+   "slug": "maple-cinnamon-baked-acorn-squash",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Maple-Cinnamon Baked Acorn Squash",
+   "category": "sides-and-salads",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.21,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "maple-roasted-root-vegetables",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Maple-Glazed Roasted Root Vegetables (no oil)",
+   "category": "sides-and-salads",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.294,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "no-oil-oven-fries-ketchup",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "No-Oil Oven 'Fries' with Homemade Ketchup",
+   "category": "sides-and-salads",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "ketchup share is B's simmered homemade ketchup",
+   "fat_per_serving_now": 0.297,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "orange-honey-glazed-carrots",
+   "raw_ndbs": [
+    "11297"
+   ],
+   "post_cook_additions": [
+    "11297"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "add the parsley during the last minute of glazing; label: commercial (heat-treated/pasteurized) honey only — never raw/unfiltered honey",
+   "nfs_after_fix": "N-OK",
+   "title": "Orange-Honey Glazed Carrots (no butter)",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11297 Parsley, fresh"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.228,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "orange-thyme-beets",
+   "raw_ndbs": [
+    "09200",
+    "02042",
+    "02048"
+   ],
+   "post_cook_additions": [
+    "09200",
+    "02042",
+    "02048"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "steam the dried thyme with the beets; peeled orange stays PEEL (→ N-CARE-TEAM), or use canned mandarins 09219 for N-OK",
+   "nfs_after_fix": "N-CARE-TEAM",
+   "title": "Orange-Thyme Beets",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw COOK: 02042 Spices, thyme, dried"
+   ],
+   "care_team_items": [
+    "09200"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.346,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "radishes-with-dill-and-lemon",
+   "raw_ndbs": [
+    "02045",
+    "09152"
+   ],
+   "post_cook_additions": [
+    "02045",
+    "09152"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "A37 #4: simmer the dill and bottled lemon (09153) with the radishes for the last 2 min",
+   "nfs_after_fix": "N-OK",
+   "title": "Steamed Radishes with Dill & Lemon",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw NEVER-RAW: 02045 Dill weed, fresh",
+    "raw NEVER-RAW: 09152 Lemon juice, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.123,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.008 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.115,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "rosemary-garlic-turnips",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Rosemary-Garlic Roasted Turnips",
+   "category": "sides-and-salads",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.154,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "sweet-potato-cinnamon-mash",
+   "raw_ndbs": [
+    "02010"
+   ],
+   "post_cook_additions": [
+    "02010"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "heat the cinnamon in the skim milk before mashing",
+   "nfs_after_fix": "N-OK",
+   "title": "Sweet-Potato Cinnamon Mash (meal-size)",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw COOK: 02010 Spices, cinnamon, ground"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.326,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "sweet-potato-pepper-lime",
+   "raw_ndbs": [
+    "09160"
+   ],
+   "post_cook_additions": [
+    "09160"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use commercially pasteurized bottled lime juice (09161) instead of fresh-squeezed, stirred in over heat for 1 min",
+   "nfs_after_fix": "N-OK",
+   "title": "Sweet Potato with Peppers & Lime",
+   "category": "sides-and-salads",
+   "hold_reasons": [
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.101,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.008 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.109,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "tomato-garlic-green-beans",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Tomato-Garlic Green Beans",
+   "category": "sides-and-salads",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.245,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "tomato-green-chile-rice",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Tomato-Green Chile Rice (Spanish-style, no oil)",
+   "category": "sides-and-salads",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.277,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "turnip-apple-ginger-mash",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Turnip-Apple Ginger Mash",
+   "category": "sides-and-salads",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.146,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "wild-rice-apple-stuffing",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Bread-Free Wild Rice & Apple 'Stuffing'",
+   "category": "sides-and-salads",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.299,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cinnamon-applesauce",
+   "raw_ndbs": [
+    "02010"
+   ],
+   "post_cook_additions": [
+    "02010"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the cinnamon with the apples",
+   "nfs_after_fix": "N-OK",
+   "title": "Cinnamon Applesauce (no sugar added)",
+   "category": "snacks",
+   "hold_reasons": [
+    "raw COOK: 02010 Spices, cinnamon, ground"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.182,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cinnamon-baked-apple-chips",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Cinnamon Baked Apple Chips",
+   "category": "snacks",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.317,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cucumber-chips-with-ranch",
+   "raw_ndbs": [
+    "11205",
+    "01118",
+    "01180",
+    "02026"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "use the cooked-herb ranch fix; cucumber washed (WASHED-RAW → care team)",
+   "nfs_after_fix": "N-CARE-TEAM",
+   "title": "Cucumber 'Chips' with Skim Ranch",
+   "category": "snacks",
+   "hold_reasons": [
+    "raw COOK: 02026 Spices, onion powder"
+   ],
+   "care_team_items": [
+    "11205"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "pasteurized; live-culture policy per care team"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.148,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cucumber-radish-spearmint-crunch",
+   "raw_ndbs": [
+    "11205",
+    "11429",
+    "02065",
+    "09160"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "omit the fresh mint; use commercially pasteurized bottled lime juice (09161) instead of fresh-squeezed; radish is not on the WASHED-RAW list (E to rule) — otherwise steam the radishes",
+   "nfs_after_fix": "N-OK",
+   "title": "Cucumber-Radish Spearmint Crunch",
+   "category": "snacks",
+   "hold_reasons": [
+    "raw COOK: 11429 Radishes, raw",
+    "raw NEVER-RAW: 02065 Spearmint, fresh",
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [
+    "11205"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.199,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.016 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.215,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "fat-free-layered-bean-dip",
+   "raw_ndbs": [
+    "16172",
+    "06164",
+    "01256",
+    "11291",
+    "09160"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "heat the refried beans to 165 °F; use commercially pasteurized bottled lime juice (09161) instead of fresh-squeezed; microwave the scallions 30 s; shelf-stable jarred salsa; serve with cooked vegetables or none, not raw sticks",
+   "nfs_after_fix": "N-OK",
+   "title": "Layered Bean Dip",
+   "category": "snacks",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11291 Onions, spring or scallions (includes tops and bulb), raw",
+    "raw NEVER-RAW: 09160 Lime juice, raw",
+    "raw-vegetable dippers are recommended"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "pasteurized; live-culture policy per care team",
+    "shelf-stable jarred salsa only (never refrigerated fresh/deli salsa); refrigerate after opening"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.337,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.003 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.34,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "frozen-grapes-and-melon-cup",
+   "raw_ndbs": [
+    "09132",
+    "09184",
+    "09181"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": true,
+   "proposed_nfs": "N-HOLD",
+   "fix": "no minimal fix (raw melon + raw grapes): withdraw; use canned fruit cups",
+   "nfs_after_fix": "WITHDRAW",
+   "title": "Frozen Grapes & Melon Cup",
+   "category": "snacks",
+   "hold_reasons": [
+    "raw COOK: 09132 Grapes, red or green (European type, such as Thompson seedless), raw",
+    "raw NEVER-RAW: 09184 Melons, honeydew, raw",
+    "raw NEVER-RAW: 09181 Melons, cantaloupe, raw",
+    "frozen-uncooked blend with non-SHELF input"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.418,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "peach-ripple-yogurt-cup",
+   "raw_ndbs": [
+    "01314",
+    "09237"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Peach-Ripple Greek Yogurt Cup",
+   "category": "snacks",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "pasteurized; live-culture policy per care team"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.424,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "rosemary-paprika-sweet-potato-wedges",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Rosemary-Paprika Sweet-Potato Wedges (no oil)",
+   "category": "snacks",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.171,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "skim-yogurt-peach-parfait-corn-flakes",
+   "raw_ndbs": [
+    "01118",
+    "09238",
+    "08020",
+    "19296"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "label: commercial (heat-treated/pasteurized) honey only — never raw/unfiltered honey; delete the 'strawberries can replace the peaches' note",
+   "nfs_after_fix": "N-OK",
+   "title": "Skim Yogurt Peach Parfait with Corn Flakes",
+   "category": "snacks",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [
+    "commercial pasteurized honey only (raw/unfiltered honey is OUT)",
+    "pasteurized; live-culture policy per care team"
+   ],
+   "note": "",
+   "fat_per_serving_now": 0.313,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "sugar-free-gelatin-fruit-cup",
+   "raw_ndbs": [
+    "09238"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Sugar-Free Gelatin Fruit Cup",
+   "category": "snacks",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.009,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "adzuki-green-chile-vegetable-chili",
+   "raw_ndbs": [],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-OK",
+   "fix": "",
+   "nfs_after_fix": "N-OK",
+   "title": "Red (Adzuki) Bean & Green Chile Vegetable Chili",
+   "category": "soups-and-stews",
+   "hold_reasons": [],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.405,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.475,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "asparagus-turnip-soup",
+   "raw_ndbs": [
+    "02047",
+    "02030",
+    "09152"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02030",
+    "09152"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "add the pepper and bottled lemon (09153) for the last 2 min of simmering",
+   "nfs_after_fix": "N-OK",
+   "title": "Asparagus-Turnip Soup",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black",
+    "raw NEVER-RAW: 09152 Lemon juice, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.272,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.006 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.266,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "butternut-squash-apple-soup",
+   "raw_ndbs": [
+    "02010",
+    "02047",
+    "01180"
+   ],
+   "post_cook_additions": [
+    "02010",
+    "02047",
+    "01180"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the cinnamon with the ground ginger; sour cream topping is SHELF",
+   "nfs_after_fix": "N-OK",
+   "title": "Butternut Squash & Apple Soup",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02010 Spices, cinnamon, ground"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.253,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "butternut-tomato-soup",
+   "raw_ndbs": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "stir the salt, pepper and vinegar in for the last 2 min of simmering (salt/vinegar are SHELF; pepper is the hold)",
+   "nfs_after_fix": "N-OK",
+   "title": "Butternut-Tomato Soup",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.38,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cabbage-green-bean-soup",
+   "raw_ndbs": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "stir the salt, pepper and vinegar in for the last 2 min of simmering (salt/vinegar are SHELF; pepper is the hold)",
+   "nfs_after_fix": "N-OK",
+   "title": "Cabbage & Green Bean Garden Soup",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.297,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cabbage-white-bean-soup",
+   "raw_ndbs": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "stir the salt, pepper and vinegar in for the last 2 min of simmering (salt/vinegar are SHELF; pepper is the hold)",
+   "nfs_after_fix": "N-OK",
+   "title": "Cabbage, Potato & White Bean Soup",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.362,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.364,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cauliflower-potato-soup",
+   "raw_ndbs": [
+    "11156"
+   ],
+   "post_cook_additions": [
+    "11156"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the chives in the soup 2 min instead of a raw topping",
+   "nfs_after_fix": "N-OK",
+   "title": "Silky Cauliflower-Potato Soup",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11156 Chives, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.337,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "cilantro-lime-black-bean-tomato-soup",
+   "raw_ndbs": [
+    "02047",
+    "02030",
+    "06169",
+    "11165"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02030",
+    "06169",
+    "11165"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the cilantro and pepper for the last 2 min (lime is already simmered)",
+   "nfs_after_fix": "N-OK",
+   "title": "Cilantro-Lime Black Bean & Tomato Soup",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black",
+    "raw NEVER-RAW: 11165 Coriander (cilantro) leaves, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.385,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.406,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "creamy-potato-leek-soup",
+   "raw_ndbs": [
+    "02047",
+    "02032",
+    "11156"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02032",
+    "11156"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the white pepper and chives in the reheating step",
+   "nfs_after_fix": "N-OK",
+   "title": "Creamy Potato-Leek Soup (skim milk, no butter)",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02032 Spices, pepper, white",
+    "raw NEVER-RAW: 11156 Chives, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.293,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "ginger-turmeric-sweet-potato-lentil-soup",
+   "raw_ndbs": [
+    "02047",
+    "02030",
+    "09160"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02030",
+    "09160"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "add pepper and bottled pasteurized lime juice (09161) for the last 2 min of simmering",
+   "nfs_after_fix": "N-OK",
+   "title": "Ginger-Turmeric Sweet Potato & Lentil Soup",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black",
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.31,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.006 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.316,
+   "dry_basis_now": 0.338,
+   "dry_basis_after_swaps": 0.344
+  },
+  {
+   "slug": "ginger-white-bean-cabbage-soup",
+   "raw_ndbs": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "stir the salt, pepper and vinegar in for the last 2 min of simmering (salt/vinegar are SHELF; pepper is the hold)",
+   "nfs_after_fix": "N-OK",
+   "title": "Ginger White Bean & Cabbage Soup",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.354,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.355,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "kidney-bean-butternut-tomato-soup",
+   "raw_ndbs": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "stir the salt, pepper and vinegar in for the last 2 min of simmering (salt/vinegar are SHELF; pepper is the hold)",
+   "nfs_after_fix": "N-OK",
+   "title": "Kidney Bean, Butternut & Tomato Soup",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.455,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.455,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "lentil-carrot-cabbage-soup",
+   "raw_ndbs": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "stir the salt, pepper and vinegar in for the last 2 min of simmering (salt/vinegar are SHELF; pepper is the hold)",
+   "nfs_after_fix": "N-OK",
+   "title": "Lentil, Carrot & Cabbage Soup",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.402,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.433,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "lentil-potato-carrot-soup",
+   "raw_ndbs": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "stir the salt, pepper and vinegar in for the last 2 min of simmering (salt/vinegar are SHELF; pepper is the hold)",
+   "nfs_after_fix": "N-OK",
+   "title": "Lentil, Potato & Carrot Stew",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.394,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.419,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "lentil-vegetable-soup",
+   "raw_ndbs": [
+    "11457",
+    "09152"
+   ],
+   "post_cook_additions": [
+    "11457",
+    "09152"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the spinach and bottled lemon (09153) 2–3 min until the spinach is fully wilted",
+   "nfs_after_fix": "N-OK",
+   "title": "Oil-Free Lentil & Vegetable Soup",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11457 Spinach, raw",
+    "raw NEVER-RAW: 09152 Lemon juice, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.447,
+   "fix_juice_swaps": [
+    "09152→09153 (lemon juice, bottled) -0.004 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.443,
+   "dry_basis_now": 0.474,
+   "dry_basis_after_swaps": 0.47
+  },
+  {
+   "slug": "meatless-borscht",
+   "raw_ndbs": [
+    "01180",
+    "02045"
+   ],
+   "post_cook_additions": [
+    "01180",
+    "02045"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the dill in the soup 2 min (no raw dill garnish); sour cream is SHELF",
+   "nfs_after_fix": "N-OK",
+   "title": "Meatless Borscht with Fat-Free Sour Cream",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw NEVER-RAW: 02045 Dill weed, fresh"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.305,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "mild-kidney-bean-butternut-chili",
+   "raw_ndbs": [
+    "02047",
+    "02030",
+    "09160"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02030",
+    "09160"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "add pepper and bottled pasteurized lime juice (09161) for the last 2 min of simmering",
+   "nfs_after_fix": "N-OK",
+   "title": "Mild Kidney Bean & Butternut Chili",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black",
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.433,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.006 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.439,
+   "dry_basis_now": 0.433,
+   "dry_basis_after_swaps": 0.439
+  },
+  {
+   "slug": "mushroom-tomato-potato-soup",
+   "raw_ndbs": [
+    "02047",
+    "02030",
+    "02048",
+    "11297"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02030",
+    "02048",
+    "11297"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the parsley and pepper for the last 2 min",
+   "nfs_after_fix": "N-OK",
+   "title": "Mushroom, Tomato & Potato Soup",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black",
+    "raw NEVER-RAW: 11297 Parsley, fresh"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.352,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "no-oil-gazpacho",
+   "raw_ndbs": [
+    "11529",
+    "11205",
+    "11333",
+    "11282",
+    "11215",
+    "11886",
+    "02068",
+    "02047",
+    "02030"
+   ],
+   "post_cook_additions": [],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "A37 #3: simmer the chopped vegetables with the vinegar until tender, blend, chill fast (cooked garden soup)",
+   "nfs_after_fix": "N-OK",
+   "title": "No-Oil Gazpacho",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11333 Peppers, sweet, green, raw",
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [
+    "11529",
+    "11205",
+    "11282",
+    "11215"
+   ],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.404,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "rice-noodle-vegetable-pho-style-soup",
+   "raw_ndbs": [
+    "11116",
+    "11043",
+    "11291",
+    "11165",
+    "09160"
+   ],
+   "post_cook_additions": [
+    "11116",
+    "11043",
+    "11291",
+    "11165",
+    "09160"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "remove the bean sprouts (replace with more bok choy, fat recheck); simmer the bok choy, scallions and cilantro in the broth 2–3 min; bottled lime (09161)",
+   "nfs_after_fix": "N-OK",
+   "title": "Rice-Noodle Vegetable Pho-Style Soup",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11116 Cabbage, chinese (pak-choi), raw",
+    "raw OUT: 11043 Mung beans, mature seeds, sprouted, raw",
+    "raw NEVER-RAW: 11291 Onions, spring or scallions (includes tops and bulb), raw",
+    "raw NEVER-RAW: 11165 Coriander (cilantro) leaves, raw",
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.391,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.012 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.403,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "single-serve-potato-cauliflower-soup",
+   "raw_ndbs": [
+    "11297"
+   ],
+   "post_cook_additions": [
+    "11297"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the parsley with the milk before blending",
+   "nfs_after_fix": "N-OK",
+   "title": "Single-Serve Potato-Cauliflower Soup",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw NEVER-RAW: 11297 Parsley, fresh"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.429,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "sweet-potato-cauliflower-soup",
+   "raw_ndbs": [
+    "02047",
+    "02030",
+    "09160"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02030",
+    "09160"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "add pepper and bottled pasteurized lime juice (09161) for the last 2 min of simmering",
+   "nfs_after_fix": "N-OK",
+   "title": "Sweet Potato & Cauliflower Soup",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black",
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.235,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.006 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.241,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "sweet-potato-kidney-bean-stew",
+   "raw_ndbs": [
+    "02047",
+    "02030",
+    "09160"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02030",
+    "09160"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "add pepper and bottled pasteurized lime juice (09161) for the last 2 min of simmering",
+   "nfs_after_fix": "N-OK",
+   "title": "Sweet Potato, Kidney Bean & Cabbage Stew",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black",
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.358,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.006 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.364,
+   "dry_basis_now": 0.358,
+   "dry_basis_after_swaps": 0.364
+  },
+  {
+   "slug": "sweet-potato-lentil-stew",
+   "raw_ndbs": [
+    "02047",
+    "02030",
+    "09160"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02030",
+    "09160"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "add pepper and bottled pasteurized lime juice (09161) for the last 2 min of simmering",
+   "nfs_after_fix": "N-OK",
+   "title": "Sweet Potato & Lentil Stew",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black",
+    "raw NEVER-RAW: 09160 Lime juice, raw"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.379,
+   "fix_juice_swaps": [
+    "09160→09161 (lime juice, bottled) +0.006 g/serving"
+   ],
+   "fat_per_serving_after_swaps": 0.385,
+   "dry_basis_now": 0.41,
+   "dry_basis_after_swaps": 0.416
+  },
+  {
+   "slug": "tomato-basil-soup",
+   "raw_ndbs": [
+    "02044"
+   ],
+   "post_cook_additions": [
+    "02044"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "drop the raw 'garnish with minced basil' (basil is already simmered 5 min)",
+   "nfs_after_fix": "N-OK",
+   "title": "Creamy Tomato-Basil Soup",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw NEVER-RAW: 02044 Basil, fresh"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.39,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "tomato-egg-ribbon-soup",
+   "raw_ndbs": [
+    "02030"
+   ],
+   "post_cook_additions": [
+    "02030"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "add the pepper while simmering",
+   "nfs_after_fix": "N-OK",
+   "title": "Silky Tomato Egg-Ribbon Soup (single serving)",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [],
+   "egg_160": "stated",
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.475,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": null,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "turnip-lentil-stew",
+   "raw_ndbs": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "stir the salt, pepper and vinegar in for the last 2 min of simmering (salt/vinegar are SHELF; pepper is the hold)",
+   "nfs_after_fix": "N-OK",
+   "title": "Turnip & Lentil Stew",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.407,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.438,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "white-bean-potato-celery-soup",
+   "raw_ndbs": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02030",
+    "02048"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "stir the salt, pepper and vinegar in for the last 2 min of simmering (salt/vinegar are SHELF; pepper is the hold)",
+   "nfs_after_fix": "N-OK",
+   "title": "White Bean, Potato & Celery Soup",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.358,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.36,
+   "dry_basis_after_swaps": null
+  },
+  {
+   "slug": "white-bean-tomato-basil-soup",
+   "raw_ndbs": [
+    "02047",
+    "02030",
+    "02048",
+    "02044"
+   ],
+   "post_cook_additions": [
+    "02047",
+    "02030",
+    "02048",
+    "02044"
+   ],
+   "frozen_uncooked": false,
+   "proposed_nfs": "N-HOLD",
+   "fix": "simmer the basil and pepper for the last 2 min",
+   "nfs_after_fix": "N-OK",
+   "title": "White Bean, Tomato & Basil Soup",
+   "category": "soups-and-stews",
+   "hold_reasons": [
+    "raw COOK: 02030 Spices, pepper, black",
+    "raw NEVER-RAW: 02044 Basil, fresh"
+   ],
+   "care_team_items": [],
+   "egg_160": null,
+   "frozen_shelf_only": false,
+   "label_conditions": [],
+   "note": "",
+   "fat_per_serving_now": 0.374,
+   "fix_juice_swaps": [],
+   "fat_per_serving_after_swaps": null,
+   "dry_basis_now": 0.376,
+   "dry_basis_after_swaps": null
+  }
+ ]
+}

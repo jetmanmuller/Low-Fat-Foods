@@ -1,5 +1,20 @@
 # Agent B — Zero-fat ingredients & recipes (label + USDA verified)
 
+> 🛑 **NEUTROPENIA HOLD (2026-12-02).** The person now has chemotherapy-induced neutropenia. Everything
+> in this file was screened for **fat only**, not for infection risk. No recipe or ingredient here is
+> cleared for ready-to-eat use until it passes the food-safety recheck in
+> [`agent-B-neutropenic-recheck.md`](agent-B-neutropenic-recheck.md) and the oncology team approves it.
+> Things that need that recheck:
+> - raw produce, fresh herbs and garnishes
+> - fresh-squeezed citrus juice
+> - raw or frozen berries, and melon
+> - sprouts
+> - honey
+> - eggs (cook to 160 °F)
+> - live-culture yogurt
+> - uncooked frozen blends
+> - make-ahead storage notes
+
 **Goal:** list ingredients and recipes with no fat, or as close to none as the data allows,
 for someone with very high LDL cholesterol. I checked them two ways: the **back-of-package
 Nutrition Facts** and the **USDA lab composition data**.

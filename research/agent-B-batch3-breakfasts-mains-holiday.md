@@ -1,5 +1,11 @@
 # Agent B — batch 3: breakfasts, bean-free mains, soups, holiday sides & desserts (computed)
 
+> 🛑 **NEUTROPENIA HOLD (2026-12-02).** The person now has chemotherapy-induced neutropenia. Every recipe below
+> was screened for **fat only**, not for infection risk, so none is cleared for ready-to-eat use. See
+> [`agent-B-neutropenic-recheck.md`](agent-B-neutropenic-recheck.md) for the food-safety screen (raw produce,
+> fresh herbs, fresh-squeezed juice, raw berries and melon, sprouts, honey, eggs to 160 °F, uncooked frozen
+> blends). The oncology team's rules decide.
+
 Batch 3 fills gaps: breakfasts without oats or bread, mains without beans, creamy soups made
 with skim milk, holiday sides (no butter), and yolk-free desserts. Computed the same way:
 USDA SR28 grams summed, nothing rounded, every herb, spice, and water amount counted.

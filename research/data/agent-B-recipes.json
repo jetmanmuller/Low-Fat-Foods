@@ -1,6 +1,7 @@
 [
  {
   "group": "meals",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Egg-White Garden Scramble",
   "serves": 1,
   "serving": "1 plate (~240 g)",
@@ -57,6 +58,7 @@
  },
  {
   "group": "meals",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Adzuki Bean & Rice Bowl with Pico de Gallo",
   "serves": 4,
   "serving": "1/4 of batch: ~29 g (2 Tbsp) beans + 79 g (1/2 cup) rice + ~100 g pico; divide each component equally",
@@ -132,6 +134,7 @@
  },
  {
   "group": "meals",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Oil-Free Lentil & Vegetable Soup",
   "serves": 7,
   "serving": "~1 1/4 cups (~280 g)",
@@ -215,6 +218,7 @@
  },
  {
   "group": "meals",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Loaded Baked Potato (no butter, no cheese)",
   "serves": 1,
   "serving": "1 potato, topped",
@@ -262,6 +266,7 @@
  },
  {
   "group": "meals",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Cellophane-Noodle Vegetable Stir-Fry (oil-free, soy-free)",
   "serves": 4,
   "serving": "~1 1/2 cups",
@@ -374,6 +379,7 @@
  },
  {
   "group": "meals",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "No-Oil Gazpacho",
   "serves": 7,
   "serving": "~1 cup (240 g)",
@@ -435,6 +441,7 @@
  },
  {
   "group": "meals",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Summer Breeze Smoothie (NHLBI Keep the Beat recipe, recalculated)",
   "serves": 3,
   "serving": "1 cup",
@@ -481,6 +488,7 @@
  },
  {
   "group": "meals",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Meringue Kisses",
   "serves": 12,
   "serving": "3 kisses",
@@ -522,6 +530,7 @@
  },
  {
   "group": "meals",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Angel Food Cake with Warm Berry Compote",
   "serves": 12,
   "serving": "1/12 cake + ~1/3 cup compote",
@@ -569,6 +578,7 @@
  },
  {
   "group": "meals",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Two-Ingredient-Style Mango-Pineapple Sorbet",
   "serves": 4,
   "serving": "~1/2 cup",
@@ -609,6 +619,7 @@
  },
  {
   "group": "meals",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Fat-Free Layered Bean Dip",
   "serves": 8,
   "serving": "~1/3 cup (88 g), with raw veg dippers",
@@ -656,6 +667,7 @@
  },
  {
   "group": "meals",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Cream of Rice Apple-Cinnamon Bowl",
   "serves": 1,
   "serving": "1 bowl",
@@ -703,6 +715,7 @@
  },
  {
   "group": "meals",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Red Bean & Green Chile Vegetable Chili (oil-free)",
   "serves": 8,
   "serving": "~1 1/4 cups (~300 g)",
@@ -795,6 +808,7 @@
  },
  {
   "group": "meals",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Sweet Potato & Adzuki Bean Stuffed Peppers",
   "serves": 4,
   "serving": "1 stuffed pepper half",
@@ -864,6 +878,7 @@
  },
  {
   "group": "meals",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Creamy Lemon-Dill Yogurt Dressing (zero oil)",
   "serves": 8,
   "serving": "2 Tbsp (~33 g)",
@@ -910,6 +925,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Skim-Yogurt Ranch Dressing / Dip",
   "serves": 10,
   "serving": "2 Tbsp (~30 g)",
@@ -1001,6 +1017,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Raspberry-Balsamic Oil-Free Vinaigrette",
   "serves": 8,
   "serving": "2 Tbsp (~30 g)",
@@ -1071,6 +1088,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Citrus-Ginger Vinaigrette (oil-free, soy-free)",
   "serves": 8,
   "serving": "2 Tbsp (~30 g)",
@@ -1140,6 +1158,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Creamy Honey-Mustard Dressing (yogurt base)",
   "serves": 8,
   "serving": "2 Tbsp (~32 g)",
@@ -1194,6 +1213,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Tzatziki-Style Cucumber Yogurt Sauce",
   "serves": 8,
   "serving": "1/4 cup (~50 g)",
@@ -1256,6 +1276,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Walden-Style Thousand Island (oil-free)",
   "serves": 8,
   "serving": "2 Tbsp (~30 g)",
@@ -1302,6 +1323,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "ADA Fruit-Sweetened BBQ Sauce (recalculated)",
   "serves": 4,
   "serving": "2 Tbsp",
@@ -1350,6 +1372,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Molasses-Tomato BBQ Sauce (big batch, no oil)",
   "serves": 16,
   "serving": "2 Tbsp (~35 g)",
@@ -1439,6 +1462,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Roasted Red Pepper Coulis (ADA, recalculated)",
   "serves": 8,
   "serving": "1/4 cup",
@@ -1465,6 +1489,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Oil-Free Marinara",
   "serves": 8,
   "serving": "1/2 cup (~120 g)",
@@ -1541,6 +1566,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Pineapple 'Teriyaki-Style' Glaze (soy-free)",
   "serves": 8,
   "serving": "2 Tbsp (~35 g)",
@@ -1611,6 +1637,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Sweet-and-Sour Sauce (oil-free)",
   "serves": 8,
   "serving": "2 Tbsp (~33 g)",
@@ -1664,6 +1691,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Fresh Cranberry-Orange Relish",
   "serves": 10,
   "serving": "1/4 cup (~50 g)",
@@ -1704,6 +1732,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Cinnamon Applesauce (no sugar added)",
   "serves": 6,
   "serving": "1/2 cup (~120 g)",
@@ -1744,6 +1773,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Quick Homemade Ketchup (no oil, lower sugar)",
   "serves": 16,
   "serving": "1 Tbsp (~18 g)",
@@ -1812,6 +1842,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Horseradish Cream (sour-cream base)",
   "serves": 8,
   "serving": "1 Tbsp (~17 g)",
@@ -1844,6 +1875,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Balsamic-Citrus Vegetable Marinade (fish-free)",
   "serves": 6,
   "serving": "2 Tbsp (enough for ~1 cup vegetables)",
@@ -1899,6 +1931,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Pico de Gallo",
   "serves": 8,
   "serving": "1/4 cup (~55 g)",
@@ -1952,6 +1985,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Mango-Pineapple Salsa",
   "serves": 8,
   "serving": "1/4 cup (~50 g)",
@@ -2012,6 +2046,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Green Chile-Cucumber Salsa Verde",
   "serves": 6,
   "serving": "1/4 cup (~50 g)",
@@ -2065,6 +2100,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Watermelon-Cucumber-Mint Salsa",
   "serves": 8,
   "serving": "1/2 cup (~75 g)",
@@ -2111,6 +2147,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Spice Blend: All-Purpose Garlic-Herb (low-fat seasoning)",
   "serves": 13,
   "serving": "1 tsp (~1.7 g)",
@@ -2166,6 +2203,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Spice Blend: Low-Fat Taco Seasoning",
   "serves": 9,
   "serving": "1 tsp (~2.3 g)",
@@ -2228,6 +2266,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Spice Blend: Cinnamon-Ginger 'Pumpkin Spice' (low-fat)",
   "serves": 8,
   "serving": "1 tsp (~2.4 g)",
@@ -2261,6 +2300,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Spice Blend: Lemon-Pepper (salt-free)",
   "serves": 6,
   "serving": "1 tsp (~2 g)",
@@ -2294,6 +2334,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Strawberry-Mint Infused Sparkling Water (ADA-style)",
   "serves": 4,
   "serving": "1 1/2 cups",
@@ -2326,6 +2367,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Skim 'Latte' Steamer with Cinnamon-Ginger Spice",
   "serves": 1,
   "serving": "1 mug (~300 ml)",
@@ -2366,6 +2408,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Iced Citrus Black-Tea Cooler",
   "serves": 4,
   "serving": "1 cup",
@@ -2405,6 +2448,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Watermelon-Lime Granita",
   "serves": 6,
   "serving": "3/4 cup",
@@ -2438,6 +2482,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Skim Strawberry-Banana Smoothie",
   "serves": 2,
   "serving": "1 1/4 cups",
@@ -2477,6 +2522,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Snack: Cinnamon Baked Apple Chips",
   "serves": 2,
   "serving": "~1/2 cup chips (from 1 apple)",
@@ -2503,6 +2549,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Snack: Frozen Grapes & Melon Cup",
   "serves": 1,
   "serving": "1 1/2 cups",
@@ -2535,6 +2582,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Snack: Skim Yogurt Peach Parfait with Corn Flakes",
   "serves": 1,
   "serving": "1 parfait",
@@ -2576,6 +2624,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Snack: Cucumber 'Chips' with Ranch",
   "serves": 1,
   "serving": "1 cup cucumber + 2 Tbsp ranch",
@@ -2615,6 +2664,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Snack: Sugar-Free Gelatin Fruit Cup",
   "serves": 4,
   "serving": "1/2 cup",
@@ -2648,6 +2698,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Malt-O-Meal with Pears & Maple",
   "serves": 1,
   "serving": "1 bowl",
@@ -2688,6 +2739,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Potato, Pepper & Egg-White Breakfast Hash",
   "serves": 2,
   "serving": "~1 1/2 cups",
@@ -2750,6 +2802,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Egg-White Crêpes with Strawberries",
   "serves": 3,
   "serving": "2 crêpes + 1/3 cup berries",
@@ -2813,6 +2866,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Stovetop Skim-Milk Tapioca Pudding (no yolk)",
   "serves": 4,
   "serving": "1/2 cup",
@@ -2869,6 +2923,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Cinnamon-Raisin Skim-Milk Rice Pudding",
   "serves": 6,
   "serving": "~2/3 cup",
@@ -2923,6 +2978,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Oil-Free Ratatouille",
   "serves": 6,
   "serving": "~1 cup",
@@ -3006,6 +3062,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Creamy Potato-Leek Soup (skim milk, no butter)",
   "serves": 5,
   "serving": "~1 1/4 cups",
@@ -3075,6 +3132,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Butternut Squash & Apple Soup",
   "serves": 6,
   "serving": "~1 cup",
@@ -3143,6 +3201,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Meatless Borscht with Fat-Free Sour Cream",
   "serves": 6,
   "serving": "~1 1/2 cups + 2 Tbsp sour cream",
@@ -3239,6 +3298,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Oil-Free Vegetable 'Fried' Rice with Egg Whites",
   "serves": 5,
   "serving": "~1 cup",
@@ -3316,6 +3376,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Rice & Adzuki Stuffed Cabbage Rolls",
   "serves": 6,
   "serving": "2 small rolls with sauce",
@@ -3406,6 +3467,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "No-Oil Oven 'Fries' with Homemade Ketchup",
   "serves": 2,
   "serving": "~1 cup fries + 2 Tbsp ketchup",
@@ -3468,6 +3530,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Garlic Potato-Cauliflower Mash (no butter)",
   "serves": 6,
   "serving": "~3/4 cup",
@@ -3529,6 +3592,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Holiday Mashed Sweet Potatoes with Marshmallows (no butter)",
   "serves": 8,
   "serving": "~1/2 cup",
@@ -3583,6 +3647,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Lemon-Garlic Steamed Green Beans",
   "serves": 6,
   "serving": "~3/4 cup",
@@ -3637,6 +3702,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Maple-Glazed Roasted Root Vegetables (no oil)",
   "serves": 6,
   "serving": "~3/4 cup",
@@ -3705,6 +3771,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Bread-Free Wild Rice & Apple 'Stuffing'",
   "serves": 8,
   "serving": "~3/4 cup",
@@ -3774,6 +3841,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Skim 'Eggnog' (yolk-free, cooked)",
   "serves": 2,
   "serving": "1 cup",
@@ -3828,6 +3896,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Crustless Pumpkin Pie (no yolk, no cream)",
   "serves": 8,
   "serving": "1/8 pie",
@@ -3897,6 +3966,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Peach-Blueberry Crisp with Corn-Flake Topping (no butter)",
   "serves": 6,
   "serving": "~2/3 cup",
@@ -3966,6 +4036,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Lemon Yogurt Chiffon (sugar-free gelatin)",
   "serves": 4,
   "serving": "1/2 cup",
@@ -4013,6 +4084,7 @@
  },
  {
   "group": "batch3",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Fat-Free Vanilla 'Sundae' with Warm Pineapple-Ginger Sauce",
   "serves": 4,
   "serving": "1/2 cup ice cream + 1/4 cup sauce",
@@ -4062,6 +4134,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Cilantro-Lime White Rice",
   "serves": 6,
   "serving": "~1/2 cup (1/6 of batch)",
@@ -4101,6 +4174,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Lemon-Mint Couscous with Peas",
   "serves": 6,
   "serving": "~2/3 cup (1/6 of batch)",
@@ -4148,6 +4222,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Tomato-Green Chile Rice (Spanish-style, no oil)",
   "serves": 6,
   "serving": "~2/3 cup (1/6 of batch)",
@@ -4195,6 +4270,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "German-Style Cucumber-Onion Vinegar Salad",
   "serves": 6,
   "serving": "~2/3 cup (1/6 of batch)",
@@ -4248,6 +4324,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Creamy Skim-Yogurt Coleslaw",
   "serves": 6,
   "serving": "~2/3 cup (1/6 of batch)",
@@ -4302,6 +4379,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Maple-Cinnamon Baked Acorn Squash",
   "serves": 4,
   "serving": "1/2 squash",
@@ -4335,6 +4413,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Orange-Honey Glazed Carrots (no butter)",
   "serves": 6,
   "serving": "~1/2 cup (1/6 of batch)",
@@ -4382,6 +4461,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Lemon-Zest Steamed Asparagus",
   "serves": 4,
   "serving": "~6 spears (1/4 of batch)",
@@ -4421,6 +4501,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Herbed Boiled Red Potatoes",
   "serves": 6,
   "serving": "~3/4 cup (1/6 of batch)",
@@ -4468,6 +4549,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Creamy Potato Salad (no mayo)",
   "serves": 6,
   "serving": "~3/4 cup (1/6 of batch)",
@@ -4543,6 +4625,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Cooked Whole-Berry Cranberry Sauce",
   "serves": 10,
   "serving": "1/4 cup (1/10 of batch)",
@@ -4582,6 +4665,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Savory Rice Congee (Jook) with Ginger & Scallion",
   "serves": 3,
   "serving": "~1 1/2 cups (1/3 of batch)",
@@ -4636,6 +4720,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Maple-Cinnamon Breakfast Sweet Potato",
   "serves": 1,
   "serving": "1 bowl",
@@ -4675,6 +4760,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Peach-Cinnamon Nonfat Cottage Cheese Bowl",
   "serves": 1,
   "serving": "1 bowl",
@@ -4708,6 +4794,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Oven Hash Browns (no oil)",
   "serves": 2,
   "serving": "~3/4 cup (1/2 of batch)",
@@ -4748,6 +4835,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Baked Veggie Egg-White Cups",
   "serves": 6,
   "serving": "2 cups (1/6 of batch)",
@@ -4803,6 +4891,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Cold Soba Noodle Salad with Cucumber & Ginger",
   "serves": 4,
   "serving": "~1 1/4 cups (1/4 of batch)",
@@ -4872,6 +4961,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Rice-Noodle Vegetable Pho-Style Soup",
   "serves": 4,
   "serving": "~2 cups (1/4 of batch)",
@@ -4969,6 +5059,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Baked Egg-White Foo Young with Ginger Gravy",
   "serves": 3,
   "serving": "2 patties + 2 Tbsp gravy (1/3 of batch)",
@@ -5037,6 +5128,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Vegetable Shepherd's Pie with Skim Mashed Potato Top",
   "serves": 6,
   "serving": "1/6 of the pan",
@@ -5120,6 +5212,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Couscous-Stuffed Bell Peppers",
   "serves": 4,
   "serving": "1 pepper half (1/4 of batch)",
@@ -5174,6 +5267,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Mild Potato & Green Bean Curry",
   "serves": 6,
   "serving": "~1 cup (1/6 of batch)",
@@ -5257,6 +5351,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Pineapple-Lime 'Whip' (soft-serve style)",
   "serves": 3,
   "serving": "~1/2 cup (1/3 of batch)",
@@ -5296,6 +5391,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Cantaloupe-Lime Sorbet",
   "serves": 4,
   "serving": "~1/2 cup (1/4 of batch)",
@@ -5328,6 +5424,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Orange 'Creamsicle' Yogurt Pops",
   "serves": 6,
   "serving": "1 pop (1/6 of batch)",
@@ -5367,6 +5464,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Coffee Granita",
   "serves": 4,
   "serving": "~3/4 cup (1/4 of batch)",
@@ -5392,6 +5490,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Strawberry Skim-Yogurt Freezer Bark",
   "serves": 4,
   "serving": "1/4 of the sheet",
@@ -5425,6 +5524,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Hot Spiced Apple Cider",
   "serves": 6,
   "serving": "~2/3 cup (1/6 of batch)",
@@ -5464,6 +5564,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Skim Masala Chai Latte",
   "serves": 2,
   "serving": "1 mug (1/2 of batch)",
@@ -5518,6 +5619,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Watermelon Agua Fresca",
   "serves": 6,
   "serving": "~1 cup (1/6 of batch)",
@@ -5557,6 +5659,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Cucumber-Mint-Lime Agua Fresca",
   "serves": 5,
   "serving": "~1 cup (1/5 of batch)",
@@ -5603,6 +5706,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Ginger-Maple Switchel",
   "serves": 4,
   "serving": "1 cup (1/4 of batch)",
@@ -5649,6 +5753,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Sparkling Cranberry-Lime Spritzer",
   "serves": 4,
   "serving": "~1 cup (1/4 of batch)",
@@ -5681,6 +5786,7 @@
  },
  {
   "group": "batch4",
+  "clinical_status": "HOLD-neutropenia-food-safety-recheck",
   "name": "Fresh Strawberry Lemonade",
   "serves": 6,
   "serving": "~1 cup (1/6 of batch)",
