@@ -54,3 +54,27 @@ Blend, divide equally among four molds, and freeze solid. Contains milk and adde
 **Batch:** 160 g 100% grape juice, 10 g lemon juice, 160 g water. **Yield:** 4 equal pops.
 
 Mix lemon juice and water, divide half the mixture equally among four molds and freeze until partially firm. Combine the remainder with grape juice, divide equally over the first layer and freeze solid. Grape juice contains natural sugar. Pending independent audit; no toppings included.
+
+## Apple-cranberry cornflake crisp
+
+**Batch:** 300 g raw apple with skin, 80 g fresh raw cranberries, 20 g plain cornflakes, 10 g granulated sugar, 0.3 g cinnamon, 40 g water. **Yield:** 4 equal servings.
+
+Toss fruit, water, sugar and cinnamon in a small ungreased dish; cover and bake at 350°F until fruit is tender. Uncover, distribute cornflakes evenly and bake about 5 minutes more. Divide the fruit and topping evenly into four portions. Check the cereal for added fats and other dietary restrictions; [Kellogg's original US label](https://smartlabel.kelloggs.com/Product/Index/00038000001956) reports 0 g total fat, which is rounded. Contains added sugar and malt. Untested; pending audit.
+
+## Crustless apple-pie cups
+
+**Batch:** 400 g raw apple with skin, 10 g lemon juice, 10 g cornstarch, 0.4 g cinnamon, 60 g water. **Yield:** 4 equal servings.
+
+Mix cold water and cornstarch, then toss with sliced apple, lemon and cinnamon. Bake covered in an ungreased dish at 350°F for 25–35 minutes until the apple is tender and the filling bubbles. Divide evenly. Untested; pending audit.
+
+## Mini vanilla angel cakes
+
+**Batch:** 160 g whites separated from pasteurized shell eggs, 60 g all-purpose flour, 80 g granulated sugar, 2 g cream of tartar, 2 g vanilla extract. **Yield:** 4 cakes.
+
+Beat the whites and cream of tartar to soft peaks; slowly beat in sugar to stiff peaks. Gently fold in sifted flour and vanilla. Divide among four ungreased parchment-lined oven-safe ramekins. Bake at 350°F until centers reach 160°F by food thermometer, roughly 15–25 minutes; ovens and ramekins vary. Cool. Eggland's Best carton whites are not recommended for this foam; see FAQ in the earlier file. Contains egg, wheat and added sugar. Untested; pending audit.
+
+## Apple-lemon fruit leather
+
+**Batch:** 360 g commercial unsweetened applesauce, 35 g lemon juice. **Yield:** 4 equal pieces.
+
+Mix, spread about ¼ inch thick evenly on a food-safe liner in a food dehydrator and dry at 140°F until uniformly leathery and peelable. Cool and divide into four equal pieces; refrigerate or freeze rather than assuming it is shelf-stable. Follow the [Utah State University Extension drying guidance](https://extension.usu.edu/preserve-the-harvest/dev/berries-1), including boiling fresh fruit puree first if used; verify equipment and airflow. Untested; pending audit.
