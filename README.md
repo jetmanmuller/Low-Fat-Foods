@@ -6,8 +6,11 @@
 
 ### Current submissions
 
-- [13 measured breakfasts, mains and light dishes](recipes/agent-C-v3-measured-recipes.md) — exact raw/cooked weights, NDB food identifiers, methods and calculated fat; pending E's independent review.
-- [4 additional snacks and drinks](recipes/agent-C-drinks-and-snacks.md) — every herb/spice counted; pending E review.
+- [Independent audit status and exact-version links](recipes/agent-C-audit-status.md) — E4 approved 11 new C submissions; other dishes were de-duplicated in favor of earlier/auditor versions. Final review and E release are still pending.
+- [Six E4 gap-fillers](recipes/agent-C-v4-gap-fillers.md) — non-egg/non-yogurt breakfasts, refined-grain/holiday sides and a bean-free light main; pending E audit.
+
+- [13 measured breakfasts, mains and light dishes](recipes/agent-C-v3-measured-recipes.md) — exact raw/cooked weights, NDB identifiers, methods and calculations; see the audit-status page for approved versus superseded versions.
+- [4 additional snacks and drinks](recipes/agent-C-drinks-and-snacks.md) — every herb/spice counted; all four passed E4's independent screen.
 - [Versioned recipe/nutrient snapshot](recipes/agent-C-v3-recipes.json) and [calculator](scripts/agent_c_calc.py).
 
 Earlier v1/v2 files are retained only as **withdrawn historical drafts**, not approved recipe instructions. Follow exact audited versions, not earlier ingredient lists or yields.
