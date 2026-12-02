@@ -427,7 +427,7 @@ RECIPES = [
         origin=f"{ORIGIN_D} (Recipe 3)", source_url=D_FILE,
         ingredients=[
             I("one 5.3 oz (150 g) single-serve container Chobani Nonfat Plain Greek yogurt (a container, not a measuring cup)", "01314", 150,
-              label="must be Chobani nonfat plain (USDA analysed it at 0.24 g/100 g); generic nonfat Greek is 0.39 g/100 g and would push this to ≈ 0.65 g"),
+              label="must be Chobani nonfat plain (USDA analysed it at 0.24 g/100 g), and the container must say it is made with pasteurized milk (check every time; D26); generic nonfat Greek is 0.39 g/100 g and would push this to ≈ 0.65 g"),
             I("one 106 g single-serve cup Del Monte no-sugar-added diced peaches, including liquid", "09237", 106,
               label="peaches in water/juice, 0 g fat"),
         ],
@@ -515,7 +515,7 @@ RECIPES = [
         origin=f"{ORIGIN_D} (Recipe 4)", source_url=D_FILE,
         ingredients=[
             I("one 5.3 oz (150 g) single-serve container Chobani Nonfat Plain Greek yogurt (a container, not a measuring cup)", "01314", 150,
-              label="Chobani nonfat plain (USDA-analysed 0.24 g/100 g)"),
+              label="Chobani nonfat plain (USDA-analysed 0.24 g/100 g); the container must say it is made with pasteurized milk (check every time; D26). Live-culture yogurt needs the care team's OK"),
             I("one 106 g single-serve fruit cup no-sugar-added diced peaches, including liquid", "09237", 106),
         ],
         steps=["Mash or blend the peaches with their liquid; fold into the yogurt, leaving streaks.",

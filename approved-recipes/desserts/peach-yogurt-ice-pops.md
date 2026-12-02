@@ -28,7 +28,7 @@
 
 ## Label checks (required when shopping)
 
-- **one 5.3 oz (150 g) single-serve container Chobani Nonfat Plain Greek yogurt (a container** — Chobani nonfat plain (USDA-analysed 0.24 g/100 g)
+- **one 5.3 oz (150 g) single-serve container Chobani Nonfat Plain Greek yogurt (a container** — Chobani nonfat plain (USDA-analysed 0.24 g/100 g); the container must say it is made with pasteurized milk (check every time; D26). Live-culture yogurt needs the care team's OK
 
 ## Auditor changes vs. the submitted version
 

@@ -30,7 +30,7 @@
 
 ## Label checks (required when shopping)
 
-- **one 5.3 oz (150 g) single-serve container Chobani Nonfat Plain Greek yogurt (a container** — must be Chobani nonfat plain (USDA analysed it at 0.24 g/100 g); generic nonfat Greek is 0.39 g/100 g and would push this to ≈ 0.65 g
+- **one 5.3 oz (150 g) single-serve container Chobani Nonfat Plain Greek yogurt (a container** — must be Chobani nonfat plain (USDA analysed it at 0.24 g/100 g), and the container must say it is made with pasteurized milk (check every time; D26); generic nonfat Greek is 0.39 g/100 g and would push this to ≈ 0.65 g
 - **one 106 g single-serve cup Del Monte no-sugar-added diced peaches** — peaches in water/juice, 0 g fat
 
 ## Auditor changes vs. the submitted version
