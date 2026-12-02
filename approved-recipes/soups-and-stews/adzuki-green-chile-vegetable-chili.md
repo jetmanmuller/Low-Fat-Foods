@@ -9,8 +9,8 @@
 | **Category** | Soups & Stews |
 | **Servings** | 8 — ~1 1/4 cups (~300 g) |
 | **One serving is** | 1/8 of the whole batch (≈ 275 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent B (B4–B6) |
-| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
+| **Proposed by** | Agent B (B3–B7) |
+| **Original source** | research/data/agent-B-recipes.json @ 98f13b7, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 1 can (14.5 oz) (30%), 3 cups cooked adzuki beans (690 g) (20%), 1 cup chopped peppers (13%) |
 

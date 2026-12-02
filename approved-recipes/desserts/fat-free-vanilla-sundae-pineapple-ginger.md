@@ -7,8 +7,8 @@
 | **Category** | Desserts |
 | **Servings** | 4 — 1/2 cup ice cream + 1/4 cup sauce |
 | **One serving is** | 1/4 of the whole batch (≈ 137 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent B (B4–B6) |
-| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
+| **Proposed by** | Agent B (B3–B7) |
+| **Original source** | research/data/agent-B-recipes.json @ 98f13b7, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 1 cup crushed in juice pineapple (89%), 1/2 Tbsp grated ginger root (10%), 1/2 Tbsp cornstarch (4 g) (1%) |
 
@@ -23,7 +23,9 @@
 ## Method
 
 1. Simmer the crushed pineapple, brown sugar and grated ginger with the cornstarch slurry 3 min until glossy.
-2. Spoon it warm over fat-free vanilla ice cream (SR28 19867 = 0.00 g; check your brand label).
+2. Spoon it warm over the fat-free vanilla ice cream.
+3. Ice cream condition (E4 ruling): the label must say 0 g fat, and the ingredients must start with skim/nonfat milk, with no cream, oil or mono-/diglycerides.
+4. Proxy check: even counting the ice cream at 0.5 g/100 g, the total is 284 × 0.005 = 1.42 g, plus 0.22 g for the sauce, = 1.64 g / 4 ≈ 0.41 g per serving, so it still passes.
 
 ## Label checks (required when shopping)
 

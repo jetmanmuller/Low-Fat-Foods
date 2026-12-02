@@ -1,0 +1,44 @@
+# Tomato-Green Chile Rice (Spanish-style, no oil)
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.28 g total fat** per serving · saturated fat 0.07 g · cholesterol 0.0 mg
+
+| | |
+|---|---|
+| **Category** | Sides & Salads |
+| **Servings** | 6 — ~2/3 cup (1/6 of batch) |
+| **One serving is** | 1/6 of the whole batch (≈ 150 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B3–B7) |
+| **Original source** | research/data/agent-B-recipes.json @ 98f13b7, branch arena/481f69e4-low-fat-foods |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 3 cups cooked rice (80%), 1 can (10 oz) tomatoes (14%), 1/2 cup onions (5%) |
+
+## Ingredients
+
+- 3 cups cooked rice, white (474 g)
+- 1 can (10 oz) tomatoes, red (283 g)
+- 1/2 cup onions, raw (80 g)
+- 2 cloves garlic, raw (6 g)
+- 1/4 cup water, tap (60 g)
+
+## Method
+
+1. Water-sauté the onion and garlic in 2 Tbsp of the measured water for 3 min.
+2. Add the tomatoes with green chilies and the remaining water. Simmer 3 min, fold in the cooked rice, and heat through.
+
+## Label checks (required when shopping)
+
+- **1 can (10 oz) tomatoes** — canned tomatoes with green chilies, 0 g fat, no oil
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 3 cups cooked rice, white (474 g) | 474.0 | Rice, white, long-grain, regular, enriched, cooked (`20045`) | 0.28 | 1.327 |
+| 1 can (10 oz) tomatoes, red (283 g) | 283.0 | Tomatoes, red, ripe, canned, with green chilies (`11537`) | 0.08 | 0.226 |
+| 1/2 cup onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
+| 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1/4 cup water, tap (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| **Whole batch** | **903** | | | **1.664** |
+| **Per serving (÷ 6)** | **≈ 150** | | | **0.277** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

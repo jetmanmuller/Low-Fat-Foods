@@ -7,15 +7,15 @@
 | **Category** | Desserts |
 | **Servings** | 8 — 1/8 pie |
 | **One serving is** | 1/8 of the whole batch (≈ 126 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent B (B4–B6) |
-| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
+| **Proposed by** | Agent B (B3–B7) |
+| **Original source** | research/data/agent-B-recipes.json @ 98f13b7, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 1 can (15 oz) pumpkin (54%), 1 can (12 oz) evaporated skim milk (32%), 1/2 cup fat-free egg substitute — audited with USDA 01124 fresh egg white as a conservative proxy (122 g) (9%) |
+| **Biggest fat contributors** | 1 can (15 oz) pumpkin (54%), 1 can (12 oz) evaporated skim milk (32%), 1/2 cup fat-free egg substitute (audited as fresh egg white 01124 (9%) |
 
 ## Ingredients
 
 - 1 can (15 oz) pumpkin, canned (425 g)
-- 1/2 cup fat-free egg substitute — audited with USDA 01124 fresh egg white as a conservative proxy (122 g)
+- 1/2 cup fat-free egg substitute (audited as fresh egg white 01124, per E4) (122 g)
 - 1 can (12 oz) evaporated skim milk, canned (354 g)
 - 1/2 cup sugars, granulated (100 g)
 - 1 tsp cinnamon, ground (2.6 g)
@@ -31,7 +31,7 @@
 
 ## Label checks (required when shopping)
 
-- **1/2 cup fat-free egg substitute — audited with USDA 01124 fresh egg white as a conservative proxy (122 g)** — 100% egg whites — never whole eggs or yolk
+- **1/2 cup fat-free egg substitute (audited as fresh egg white 01124** — 100% egg whites — never whole eggs or yolk
 - **1 can (12 oz) evaporated skim milk** — evaporated FAT-FREE (skim) milk, 0 g fat
 
 ## Auditor changes vs. the submitted version
@@ -43,7 +43,7 @@
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 can (15 oz) pumpkin, canned (425 g) | 425.0 | Pumpkin, canned, without salt (`11424`) | 0.28 | 1.190 |
-| 1/2 cup fat-free egg substitute — audited with USDA 01124 fresh egg white as a conservative proxy (122 g) | 122.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.207 |
+| 1/2 cup fat-free egg substitute (audited as fresh egg white 01124, per E4) (122 g) | 122.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.207 |
 | 1 can (12 oz) evaporated skim milk, canned (354 g) | 354.0 | Milk, canned, evaporated, nonfat, with added vitamin A and vitamin D (`01097`) | 0.20 | 0.708 |
 | 1/2 cup sugars, granulated (100 g) | 100.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 1 tsp cinnamon, ground (2.6 g) | 2.6 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.032 |

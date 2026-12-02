@@ -7,8 +7,8 @@
 | **Category** | Drinks |
 | **Servings** | 1 — 1 mug (~300 ml) |
 | **One serving is** | 1/1 of the whole batch (≈ 313 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent B (B4–B6) |
-| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
+| **Proposed by** | Agent B (B3–B7) |
+| **Original source** | research/data/agent-B-recipes.json @ 98f13b7, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 3/4 cup skim milk (183 g) (81%), 1/2 cup brewed coffee (120 g) (13%), 1/2 Tbsp syrups (3%) |
 

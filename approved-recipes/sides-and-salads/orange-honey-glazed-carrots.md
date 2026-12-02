@@ -1,0 +1,40 @@
+# Orange-Honey Glazed Carrots (no butter)
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.23 g total fat** per serving · saturated fat 0.03 g · cholesterol 0.0 mg
+
+| | |
+|---|---|
+| **Category** | Sides & Salads |
+| **Servings** | 6 — ~1/2 cup (1/6 of batch) |
+| **One serving is** | 1/6 of the whole batch (≈ 101 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B3–B7) |
+| **Original source** | research/data/agent-B-recipes.json @ 98f13b7, branch arena/481f69e4-low-fat-foods |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 1 lb (80%), 1/2 cup orange juice (18%), 1 Tbsp parsley (2%) |
+
+## Ingredients
+
+- 1 lb, sliced carrots, raw (454 g)
+- 1/2 cup orange juice, raw (124 g)
+- 1 Tbsp honey (21 g)
+- 1/4 tsp salt, table (1.5 g)
+- 1 Tbsp parsley, fresh (4 g)
+
+## Method
+
+1. Simmer the sliced carrots in the orange juice, covered, 8 min.
+2. Uncover, add the honey and salt, and reduce until glazed. Finish with parsley.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 1 lb, sliced carrots, raw (454 g) | 454.0 | Carrots, raw (`11124`) | 0.24 | 1.090 |
+| 1/2 cup orange juice, raw (124 g) | 124.0 | Orange juice, raw (`09206`) | 0.20 | 0.248 |
+| 1 Tbsp honey (21 g) | 21.0 | Honey (`19296`) | 0.00 | 0.000 |
+| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 Tbsp parsley, fresh (4 g) | 4.0 | Parsley, fresh (`11297`) | 0.79 | 0.032 |
+| **Whole batch** | **604** | | | **1.369** |
+| **Per serving (÷ 6)** | **≈ 101** | | | **0.228** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

@@ -304,5 +304,141 @@
   "changes": [
    "Fat-free ice cream is conditional (E4): label 0 g fat, skim/nonfat milk first, no cream, oil or mono- and diglycerides. Stress test: counting the ice cream at 0.5 g/100 g instead of USDA 0.00 gives 0.41 g per serving — still passes."
   ]
+ },
+ "Cilantro-Lime White Rice": {
+  "category": "sides-and-salads",
+  "slug": "cilantro-lime-white-rice"
+ },
+ "Lemon-Mint Couscous with Peas": {
+  "category": "sides-and-salads",
+  "slug": "lemon-mint-couscous-with-peas"
+ },
+ "Tomato-Green Chile Rice (Spanish-style, no oil)": {
+  "category": "sides-and-salads",
+  "slug": "tomato-green-chile-rice"
+ },
+ "German-Style Cucumber-Onion Vinegar Salad": {
+  "category": "sides-and-salads",
+  "slug": "german-style-cucumber-onion-vinegar-salad"
+ },
+ "Creamy Skim-Yogurt Coleslaw": {
+  "category": "sides-and-salads",
+  "slug": "creamy-skim-yogurt-coleslaw"
+ },
+ "Maple-Cinnamon Baked Acorn Squash": {
+  "category": "sides-and-salads",
+  "slug": "maple-cinnamon-baked-acorn-squash"
+ },
+ "Orange-Honey Glazed Carrots (no butter)": {
+  "category": "sides-and-salads",
+  "slug": "orange-honey-glazed-carrots"
+ },
+ "Lemon-Zest Steamed Asparagus": {
+  "category": "sides-and-salads",
+  "slug": "lemon-zest-steamed-asparagus"
+ },
+ "Herbed Boiled Red Potatoes": {
+  "category": "sides-and-salads",
+  "slug": "herbed-boiled-red-potatoes"
+ },
+ "Creamy Potato Salad (no mayo)": {
+  "category": "sides-and-salads",
+  "slug": "creamy-potato-salad"
+ },
+ "Cooked Whole-Berry Cranberry Sauce": {
+  "category": "sauces-and-condiments",
+  "slug": "cooked-whole-berry-cranberry-sauce"
+ },
+ "Savory Rice Congee (Jook) with Ginger & Scallion": {
+  "category": "breakfast",
+  "slug": "savory-rice-congee-with-ginger-and-scallion"
+ },
+ "Maple-Cinnamon Breakfast Sweet Potato": {
+  "category": "breakfast",
+  "slug": "maple-cinnamon-breakfast-sweet-potato"
+ },
+ "Peach-Cinnamon Nonfat Cottage Cheese Bowl": {
+  "category": "breakfast",
+  "slug": "peach-cinnamon-nonfat-cottage-cheese-bowl"
+ },
+ "Oven Hash Browns (no oil)": {
+  "category": "breakfast",
+  "slug": "oven-hash-browns"
+ },
+ "Baked Veggie Egg-White Cups": {
+  "category": "breakfast",
+  "slug": "baked-veggie-egg-white-cups"
+ },
+ "Cold Soba Noodle Salad with Cucumber & Ginger": {
+  "category": "mains",
+  "slug": "cold-soba-noodle-salad-with-cucumber-and-ginger"
+ },
+ "Rice-Noodle Vegetable Pho-Style Soup": {
+  "category": "soups-and-stews",
+  "slug": "rice-noodle-vegetable-pho-style-soup"
+ },
+ "Baked Egg-White Foo Young with Ginger Gravy": {
+  "category": "mains",
+  "slug": "baked-egg-white-foo-young-with-ginger-gravy"
+ },
+ "Vegetable Shepherd's Pie with Skim Mashed Potato Top": {
+  "category": "mains",
+  "slug": "vegetable-shepherds-pie-with-skim-mashed-potato-top"
+ },
+ "Couscous-Stuffed Bell Peppers": {
+  "category": "mains",
+  "slug": "couscous-stuffed-bell-peppers"
+ },
+ "Mild Potato & Green Bean Curry": {
+  "category": "mains",
+  "slug": "mild-potato-and-green-bean-curry"
+ },
+ "Pineapple-Lime 'Whip' (soft-serve style)": {
+  "category": "desserts",
+  "slug": "pineapple-lime-whip"
+ },
+ "Cantaloupe-Lime Sorbet": {
+  "category": "desserts",
+  "slug": "cantaloupe-lime-sorbet"
+ },
+ "Orange 'Creamsicle' Yogurt Pops": {
+  "category": "desserts",
+  "slug": "orange-creamsicle-yogurt-pops"
+ },
+ "Coffee Granita": {
+  "category": "desserts",
+  "slug": "coffee-granita"
+ },
+ "Strawberry Skim-Yogurt Freezer Bark": {
+  "category": "desserts",
+  "slug": "strawberry-skim-yogurt-freezer-bark"
+ },
+ "Hot Spiced Apple Cider": {
+  "category": "drinks",
+  "slug": "hot-spiced-apple-cider"
+ },
+ "Skim Masala Chai Latte": {
+  "category": "drinks",
+  "slug": "skim-masala-chai-latte"
+ },
+ "Watermelon Agua Fresca": {
+  "category": "drinks",
+  "slug": "watermelon-agua-fresca"
+ },
+ "Cucumber-Mint-Lime Agua Fresca": {
+  "category": "drinks",
+  "slug": "cucumber-mint-lime-agua-fresca"
+ },
+ "Ginger-Maple Switchel": {
+  "category": "drinks",
+  "slug": "ginger-maple-switchel"
+ },
+ "Sparkling Cranberry-Lime Spritzer": {
+  "category": "drinks",
+  "slug": "sparkling-cranberry-lime-spritzer"
+ },
+ "Fresh Strawberry Lemonade": {
+  "category": "drinks",
+  "slug": "fresh-strawberry-lemonade"
  }
 }

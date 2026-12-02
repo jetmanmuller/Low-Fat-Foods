@@ -1,0 +1,56 @@
+# Mild Potato & Green Bean Curry
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.33 g total fat** per serving · saturated fat 0.09 g · cholesterol 0.4 mg
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) |
+| **Servings** | 6 — ~1 cup (1/6 of batch) |
+| **One serving is** | 1/6 of the whole batch (≈ 270 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B3–B7) |
+| **Original source** | research/data/agent-B-recipes.json @ 98f13b7, branch arena/481f69e4-low-fat-foods |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 4 medium (30%), 2 cups cut beans (22%), 1 tsp curry powder (2 g) (14%) |
+
+## Ingredients
+
+- 4 medium, cubed potatoes, white (600 g)
+- 2 cups cut beans, snap (200 g)
+- 1 cup onions, raw (160 g)
+- 1 can (10 oz) tomatoes, red (283 g)
+- 2 cloves garlic, raw (6 g)
+- 1 Tbsp ginger root, raw (6 g)
+- 1 tsp curry powder (2 g)
+- 1 cup water, tap (240 g)
+- 1/2 cup yogurt, plain (122 g)
+- 1/2 tsp salt, table (3 g)
+
+## Method
+
+1. Water-sauté the onion, garlic and ginger 4 min. Stir in the curry powder for 30 s.
+2. Add the potatoes, green beans, tomatoes with green chilies, measured water and salt. Simmer covered 20 min.
+3. Off the heat, stir in the skim yogurt. Curry powder is 14 % fat, so it is capped at 2 g.
+
+## Label checks (required when shopping)
+
+- **1 can (10 oz) tomatoes** — canned tomatoes with green chilies, 0 g fat, no oil
+- **1/2 cup yogurt** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 4 medium, cubed potatoes, white (600 g) | 600.0 | Potatoes, white, flesh and skin, raw (`11354`) | 0.10 | 0.600 |
+| 2 cups cut beans, snap (200 g) | 200.0 | Beans, snap, green, raw (`11052`) | 0.22 | 0.440 |
+| 1 cup onions, raw (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
+| 1 can (10 oz) tomatoes, red (283 g) | 283.0 | Tomatoes, red, ripe, canned, with green chilies (`11537`) | 0.08 | 0.226 |
+| 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1 Tbsp ginger root, raw (6 g) | 6.0 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 1 tsp curry powder (2 g) | 2.0 | Spices, curry powder (`02015`) | 14.01 | 0.280 |
+| 1 cup water, tap (240 g) | 240.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1/2 cup yogurt, plain (122 g) | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
+| 1/2 tsp salt, table (3 g) | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| **Whole batch** | **1622** | | | **2.001** |
+| **Per serving (÷ 6)** | **≈ 270** | | | **0.334** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

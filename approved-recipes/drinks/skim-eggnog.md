@@ -7,15 +7,15 @@
 | **Category** | Drinks |
 | **Servings** | 2 — 1 cup |
 | **One serving is** | 1/2 of the whole batch (≈ 289 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Proposed by** | Agent B (B4–B6) |
-| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
+| **Proposed by** | Agent B (B3–B7) |
+| **Original source** | research/data/agent-B-recipes.json @ 98f13b7, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 2 cups milk (68%), 1/4 cup fat-free egg substitute — audited with USDA 01124 fresh egg white as a conservative proxy (61 g) (18%), tiny pinch nutmeg (13%) |
+| **Biggest fat contributors** | 2 cups milk (68%), 1/4 cup fat-free egg substitute (18%), tiny pinch nutmeg (13%) |
 
 ## Ingredients
 
 - 2 cups milk, nonfat (488 g)
-- 1/4 cup fat-free egg substitute — audited with USDA 01124 fresh egg white as a conservative proxy (61 g)
+- 1/4 cup fat-free egg substitute, e.g. Egg Beaters (audited as fresh egg white 01124, per E4) (61 g)
 - 2 Tbsp sugars, granulated (25 g)
 - 1 tsp vanilla extract (4.2 g)
 - 1/8 tsp cinnamon, ground (0.3 g)
@@ -29,7 +29,7 @@
 ## Label checks (required when shopping)
 
 - **2 cups milk** — fat free / skim, 0 g total fat
-- **1/4 cup fat-free egg substitute — audited with USDA 01124 fresh egg white as a conservative proxy (61 g)** — 100% egg whites — never whole eggs or yolk
+- **1/4 cup fat-free egg substitute** — 100% egg whites — never whole eggs or yolk
 
 ## Auditor changes vs. the submitted version
 
@@ -40,7 +40,7 @@
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 2 cups milk, nonfat (488 g) | 488.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.390 |
-| 1/4 cup fat-free egg substitute — audited with USDA 01124 fresh egg white as a conservative proxy (61 g) | 61.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.104 |
+| 1/4 cup fat-free egg substitute, e.g. Egg Beaters (audited as fresh egg white 01124, per E4) (61 g) | 61.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.104 |
 | 2 Tbsp sugars, granulated (25 g) | 25.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 1 tsp vanilla extract (4.2 g) | 4.2 | Vanilla extract (`02050`) | 0.06 | 0.003 |
 | 1/8 tsp cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |

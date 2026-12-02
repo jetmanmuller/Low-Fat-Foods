@@ -1,0 +1,46 @@
+# Savory Rice Congee (Jook) with Ginger & Scallion
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.30 g total fat** per serving · saturated fat 0.08 g · cholesterol 0.0 mg
+
+| | |
+|---|---|
+| **Category** | Breakfast |
+| **Servings** | 3 — ~1 1/2 cups (1/3 of batch) |
+| **One serving is** | 1/3 of the whole batch (≈ 459 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B3–B7) |
+| **Original source** | research/data/agent-B-recipes.json @ 98f13b7, branch arena/481f69e4-low-fat-foods |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 2 cups cooked rice (79%), 2 Tbsp julienned ginger root (10%), 1 Tbsp low-sodium soy sauce (16 g) (5%) |
+
+## Ingredients
+
+- 2 cups cooked rice, white (372 g)
+- 4 cups water, tap (950 g)
+- 2 Tbsp julienned ginger root, raw (12 g)
+- 1 Tbsp low-sodium soy sauce (16 g)
+- 1/4 tsp salt, table (1.5 g)
+- 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g)
+
+## Method
+
+1. Simmer the cooked rice in the water with the ginger 40 min, stirring, until creamy.
+2. Stir in the shoyu and salt and top with scallions. Stir well and divide evenly.
+
+## Label checks (required when shopping)
+
+- **1 Tbsp low-sodium soy sauce (16 g)** — low-sodium soy sauce, 0 g fat, no sesame oil
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 2 cups cooked rice, white (372 g) | 372.0 | Rice, white, short-grain, enriched, cooked (`20053`) | 0.19 | 0.707 |
+| 4 cups water, tap (950 g) | 950.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 2 Tbsp julienned ginger root, raw (12 g) | 12.0 | Ginger root, raw (`11216`) | 0.75 | 0.090 |
+| 1 Tbsp low-sodium soy sauce (16 g) | 16.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.048 |
+| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
+| **Whole batch** | **1376** | | | **0.892** |
+| **Per serving (÷ 3)** | **≈ 459** | | | **0.297** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.
