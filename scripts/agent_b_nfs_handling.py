@@ -40,10 +40,12 @@ from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from agent_b_nfs_annotations import ANN  # noqa: E402
+from agent_b_nfs_annotations import ANN, E_FOLLOWUPS  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
-REF = sys.argv[1] if len(sys.argv) > 1 else "origin/arena/e0ae4306-low-fat-foods"
+# B's annotations were read from E's pages at 364697f (pre-NFS-edit text). XREF is E's later NFS-edited head.
+REF = sys.argv[1] if len(sys.argv) > 1 else "364697f"
+XREF = sys.argv[2] if len(sys.argv) > 2 else "origin/arena/e0ae4306-low-fat-foods"
 OUT_JSON = REPO / "research" / "data" / "agent-B-neutropenic-handling.json"
 OUT_MD = REPO / "research" / "agent-B-neutropenic-recheck.md"
 
@@ -212,8 +214,24 @@ def main() -> None:
         }
         records.append(rec)
 
+    # ---- cross-check against E's NFS-edited pages
+    xhead = git("rev-parse", "--short", XREF).strip()
+    xpages = {Path(p).stem: p for p in git("ls-tree", "-r", "--name-only", XREF, "approved-recipes").split()
+              if p.endswith(".md") and not p.endswith("README.md")}
+    xdiff = []
+    for r in records:
+        if r["slug"] not in xpages:
+            r["e_nfs"] = None
+            continue
+        xt = git("show", f"{XREF}:{xpages[r['slug']]}")
+        m = re.search(r"\*\*Neutropenic screen:\*\* \S+ \*\*(N-[A-Z-]+)", xt)
+        r["e_nfs"] = m[1] if m else None
+        mine_after = "N-HOLD" if r["nfs_after_fix"] == "WITHDRAW" else r["nfs_after_fix"]
+        if r["e_nfs"] != mine_after:
+            xdiff.append((r["slug"], r["e_nfs"], r["nfs_after_fix"]))
+
     OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
-    OUT_JSON.write_text(json.dumps({"source_ref": REF, "source_commit": head, "count": len(records),
+    OUT_JSON.write_text(json.dumps({"source_ref": REF, "source_commit": head, "crosscheck_commit": xhead, "count": len(records),
                                     "schema": "E6 + extras", "records": records}, indent=1, ensure_ascii=False))
 
     cnt = Counter(r["proposed_nfs"] for r in records)
@@ -272,8 +290,20 @@ def main() -> None:
     md += ["### Why recipes are held (count of recipes per reason)", "", "| Reason | Recipes |", "|---|---:|"]
     md += [f"| {k} | {v} |" for k, v in hr.most_common()] + [""]
 
-    md += ["### Page bugs / notes for E", ""]
-    md += [f"- **{r['slug']}**: {r['note']}" for r in records if r["note"].startswith("PAGE BUG")] + [""]
+    ecnt = Counter(r["e_nfs"] for r in records)
+    md += [f"### Cross-check against E's NFS-edited pages @ {xhead}", "",
+           f"E's final verdicts: " + ", ".join(f"{k} {v}" for k, v in sorted(ecnt.items(), key=lambda kv: str(kv[0]))) + ". "
+           f"B's after-fix estimate and E's verdict agree on **{len(records) - len(xdiff)} of {len(records)}** recipes.", "",
+           "| Recipe | E verdict | B after-fix | Comment |", "|---|---|---|---|"]
+    XC = {"lemon-meringue-kisses": "B: 160 °F not verified (D26) → care team",
+          "apple-spearmint-lime-slush": "E kept washed/peeled raw apple (care team); B proposed applesauce (N-OK). Both valid",
+          "cranberry-orange-relish": "E turned it into a cooked relish → N-OK accepted; storage '1 week' still needs the care-team rule",
+          "green-chile-cucumber-salsa-verde": "E simmers the cucumber too → N-OK accepted",
+          "orange-thyme-beets": "E simmers the orange 2 min → N-OK accepted",
+          "cucumber-radish-spearmint-crunch": "agree on care team; E treats radish as washed-raw"}
+    md += [f"| {s} | {e} | {b} | {XC.get(s, '')} |" for s, e, b in xdiff] + [""]
+    md += ["### Follow-ups for E (from reading the edited pages)", ""]
+    md += [f"- **{k}**: {v}" for k, v in E_FOLLOWUPS] + [""]
 
     for cat in sorted({r["category"] for r in records}):
         md += [f"## {cat}", "", "| Recipe | NFS now | Raw / post-cook items | Minimal fix | After fix | Fat now → after juice swap |",
@@ -314,7 +344,7 @@ def main() -> None:
            "Juice swaps (SR28 fat g/100 g): lemon raw 09152 0.24 → bottled 09153 0.07; lime raw 09160 0.07 → bottled 09161 0.23; "
            "orange raw 09206 0.20 → chilled pasteurized 09209 0.12.", ""]
     OUT_MD.write_text("\n".join(md))
-    print(json.dumps(dict(cnt)), "| after fix:", dict(aft), "| reasons:", dict(hr.most_common(10)))
+    print(json.dumps(dict(cnt)), "| after fix:", dict(aft), "| E:", dict(ecnt), "| disagreements:", xdiff)
 
 
 if __name__ == "__main__":

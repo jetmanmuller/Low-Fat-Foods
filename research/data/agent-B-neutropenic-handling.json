@@ -1,6 +1,7 @@
 {
- "source_ref": "origin/arena/e0ae4306-low-fat-foods",
+ "source_ref": "364697f",
  "source_commit": "364697f",
+ "crosscheck_commit": "ecb23cd",
  "count": 196,
  "schema": "E6 + extras",
  "records": [
@@ -30,7 +31,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "baked-veggie-egg-white-cups",
@@ -52,7 +54,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cream-of-rice-apple-cinnamon-bowl",
@@ -88,7 +91,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cream-of-rice-peach-bowl",
@@ -122,7 +126,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "egg-white-crepes-strawberries",
@@ -152,7 +157,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "egg-white-garden-scramble",
@@ -186,7 +192,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "malt-o-meal-pears-maple",
@@ -218,7 +225,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "maple-cinnamon-breakfast-sweet-potato",
@@ -252,7 +260,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "oven-hash-browns",
@@ -274,7 +283,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "peach-cinnamon-nonfat-cottage-cheese-bowl",
@@ -306,7 +316,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "pear-cinnamon-breakfast-couscous",
@@ -330,7 +341,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.456,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "pineapple-strawberry-yogurt-cup",
@@ -373,7 +385,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "potato-pepper-egg-white-breakfast-hash",
@@ -404,7 +417,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "potato-tomato-egg-white-hash",
@@ -432,7 +446,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "savory-rice-congee-with-ginger-and-scallion",
@@ -464,7 +479,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "spinach-tomato-egg-white-scramble",
@@ -504,7 +520,8 @@
    ],
    "fat_per_serving_after_swaps": 0.424,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "tomato-nest-egg-whites",
@@ -532,7 +549,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "warm-cinnamon-apple-milk-bowl",
@@ -560,7 +578,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "angel-food-cake",
@@ -582,7 +601,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "apple-pineapple-bake",
@@ -604,7 +624,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "banana-berry-nice-cream",
@@ -636,7 +657,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-CARE-TEAM"
   },
   {
    "slug": "boxed-angel-food-cake-berry-compote",
@@ -658,7 +680,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cantaloupe-lime-sorbet",
@@ -690,7 +713,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-HOLD"
   },
   {
    "slug": "cinnamon-baked-apples",
@@ -712,7 +736,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cinnamon-poached-pears",
@@ -734,7 +759,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cinnamon-raisin-rice-pudding",
@@ -767,7 +793,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "coffee-granita",
@@ -789,7 +816,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "concord-grape-gelatin",
@@ -813,7 +841,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "concord-grape-granita",
@@ -840,7 +869,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cranberry-orange-compote",
@@ -862,7 +892,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "crustless-pumpkin-pie",
@@ -884,7 +915,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "fat-free-vanilla-sundae-pineapple-ginger",
@@ -912,7 +944,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "grape-lemon-layered-pops",
@@ -945,7 +978,8 @@
    ],
    "fat_per_serving_after_swaps": 0.054,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "lemon-ice",
@@ -976,7 +1010,8 @@
    ],
    "fat_per_serving_after_swaps": 0.007,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "lemon-meringue-kisses",
@@ -1000,7 +1035,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "lemon-yogurt-chiffon",
@@ -1037,7 +1073,8 @@
    ],
    "fat_per_serving_after_swaps": 0.115,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "mango-pineapple-sorbet",
@@ -1073,7 +1110,8 @@
    ],
    "fat_per_serving_after_swaps": 0.38,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "orange-creamsicle-yogurt-pops",
@@ -1108,7 +1146,8 @@
    ],
    "fat_per_serving_after_swaps": 0.086,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "peach-blueberry-crisp",
@@ -1130,7 +1169,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "peach-cinnamon-compote",
@@ -1152,7 +1192,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "peach-strawberry-ice",
@@ -1183,7 +1224,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "peach-yogurt-ice-pops",
@@ -1210,7 +1252,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "pineapple-lime-whip",
@@ -1243,7 +1286,8 @@
    ],
    "fat_per_serving_after_swaps": 0.16,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "skim-milk-tapioca-pudding",
@@ -1269,7 +1313,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "skim-vanilla-pudding",
@@ -1295,7 +1340,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "strawberry-milk-gelatin",
@@ -1325,7 +1371,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "strawberry-milk-pops",
@@ -1356,7 +1403,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "strawberry-skim-yogurt-freezer-bark",
@@ -1388,7 +1436,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "watermelon-lime-granita",
@@ -1418,7 +1467,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-HOLD"
   },
   {
    "slug": "watermelon-lime-ice",
@@ -1450,7 +1500,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-HOLD"
   },
   {
    "slug": "apple-spearmint-lime-slush",
@@ -1487,7 +1538,8 @@
    ],
    "fat_per_serving_after_swaps": 0.2,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-CARE-TEAM"
   },
   {
    "slug": "cucumber-mint-lime-agua-fresca",
@@ -1525,7 +1577,8 @@
    ],
    "fat_per_serving_after_swaps": 0.122,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-CARE-TEAM"
   },
   {
    "slug": "fresh-strawberry-lemonade",
@@ -1560,7 +1613,8 @@
    ],
    "fat_per_serving_after_swaps": 0.09,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "ginger-maple-switchel",
@@ -1597,7 +1651,8 @@
    ],
    "fat_per_serving_after_swaps": 0.033,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "hot-spiced-apple-cider",
@@ -1619,7 +1674,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "iced-citrus-black-tea-cooler",
@@ -1655,7 +1711,8 @@
    ],
    "fat_per_serving_after_swaps": 0.024,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "orange-carrot-ginger-cooler",
@@ -1688,7 +1745,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-CARE-TEAM"
   },
   {
    "slug": "peach-milk-slush",
@@ -1716,7 +1774,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "skim-eggnog",
@@ -1749,7 +1808,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "skim-latte-steamer",
@@ -1779,7 +1839,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "skim-masala-chai-latte",
@@ -1803,7 +1864,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "skim-strawberry-banana-smoothie",
@@ -1837,7 +1899,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-CARE-TEAM"
   },
   {
    "slug": "sparkling-cranberry-lime-spritzer",
@@ -1867,7 +1930,8 @@
    ],
    "fat_per_serving_after_swaps": 0.091,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "strawberry-milk-breakfast-shake",
@@ -1899,7 +1963,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "strawberry-mint-sparkling-water",
@@ -1929,7 +1994,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "summer-breeze-smoothie",
@@ -1966,7 +2032,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-CARE-TEAM"
   },
   {
    "slug": "watermelon-agua-fresca",
@@ -1999,7 +2066,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-HOLD"
   },
   {
    "slug": "adzuki-bean-rice-bowl-pico",
@@ -2042,7 +2110,8 @@
    ],
    "fat_per_serving_after_swaps": 0.446,
    "dry_basis_now": 0.469,
-   "dry_basis_after_swaps": 0.481
+   "dry_basis_after_swaps": 0.481,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "asparagus-white-bean-potato-bowl",
@@ -2074,7 +2143,8 @@
    ],
    "fat_per_serving_after_swaps": 0.451,
    "dry_basis_now": 0.466,
-   "dry_basis_after_swaps": 0.453
+   "dry_basis_after_swaps": 0.453,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "baked-egg-white-foo-young-with-ginger-gravy",
@@ -2098,7 +2168,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "basil-tomatoes-over-rice",
@@ -2139,7 +2210,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cellophane-noodle-tomato-basil-pasta",
@@ -2167,7 +2239,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cellophane-noodle-vegetable-stir-fry",
@@ -2195,7 +2268,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cold-soba-noodle-salad-with-cucumber-and-ginger",
@@ -2231,7 +2305,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-CARE-TEAM"
   },
   {
    "slug": "couscous-cabbage-parcels",
@@ -2253,7 +2328,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.461,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "couscous-stuffed-bell-peppers",
@@ -2275,7 +2351,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "creamy-tomato-basil-rice",
@@ -2303,7 +2380,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "ginger-lime-glass-noodles-egg-white-ribbons",
@@ -2333,7 +2411,8 @@
    ],
    "fat_per_serving_after_swaps": 0.47,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "ginger-lime-mushroom-potato-bowl",
@@ -2373,7 +2452,8 @@
    ],
    "fat_per_serving_after_swaps": 0.428,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "ginger-lime-rice-noodle-vegetable-bowl",
@@ -2402,7 +2482,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.483,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "ginger-soy-vegetable-rice-bowl",
@@ -2432,7 +2513,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "kidney-bean-sweet-potato-bowl",
@@ -2464,7 +2546,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.48,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "lentil-stuffed-sweet-potatoes",
@@ -2496,7 +2579,8 @@
    ],
    "fat_per_serving_after_swaps": 0.437,
    "dry_basis_now": 0.456,
-   "dry_basis_after_swaps": 0.468
+   "dry_basis_after_swaps": 0.468,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "loaded-baked-potato",
@@ -2534,7 +2618,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "mild-potato-and-green-bean-curry",
@@ -2562,7 +2647,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "oil-free-ratatouille",
@@ -2592,7 +2678,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "potato-egg-white-skillet",
@@ -2620,7 +2707,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "rice-adzuki-stuffed-cabbage-rolls",
@@ -2642,7 +2730,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.395,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "rice-noodle-vegetable-stir-fry",
@@ -2670,7 +2759,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.459,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "salsa-stuffed-baked-potato",
@@ -2722,7 +2812,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "spinach-potato-egg-white-skillet",
@@ -2755,7 +2846,8 @@
    ],
    "fat_per_serving_after_swaps": 0.43,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "sweet-potato-adzuki-stuffed-peppers",
@@ -2787,7 +2879,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.436,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "sweet-potato-butternut-white-bean-mash",
@@ -2815,7 +2908,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.465,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "sweet-potato-egg-white-hash",
@@ -2843,7 +2937,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "tomato-basil-rice-noodles",
@@ -2872,7 +2967,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.423,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "vegetable-fried-rice-egg-whites",
@@ -2901,7 +2997,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "vegetable-shepherds-pie-with-skim-mashed-potato-top",
@@ -2923,7 +3020,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "white-bean-potato-hash",
@@ -2955,7 +3053,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.462,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "ada-fruit-sweetened-bbq-sauce",
@@ -2986,7 +3085,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "balsamic-citrus-vegetable-marinade",
@@ -3010,7 +3110,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "citrus-ginger-vinaigrette",
@@ -3053,7 +3154,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cooked-whole-berry-cranberry-sauce",
@@ -3075,7 +3177,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cranberry-orange-relish",
@@ -3107,7 +3210,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "green-chile-cucumber-salsa-verde",
@@ -3143,7 +3247,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "homemade-ketchup",
@@ -3165,7 +3270,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "honey-mustard-yogurt-dressing",
@@ -3199,7 +3305,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "horseradish-cream",
@@ -3229,7 +3336,8 @@
    ],
    "fat_per_serving_after_swaps": 0.013,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "lemon-dill-yogurt-dressing",
@@ -3265,7 +3373,8 @@
    ],
    "fat_per_serving_after_swaps": 0.064,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "mango-pineapple-salsa",
@@ -3306,7 +3415,8 @@
    ],
    "fat_per_serving_after_swaps": 0.14,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "molasses-tomato-bbq-sauce",
@@ -3328,7 +3438,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "oil-free-marinara",
@@ -3356,7 +3467,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "pico-de-gallo",
@@ -3392,7 +3504,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "pineapple-teriyaki-style-glaze",
@@ -3414,7 +3527,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "raspberry-balsamic-vinaigrette",
@@ -3446,7 +3560,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "roasted-red-pepper-coulis",
@@ -3476,7 +3591,8 @@
    ],
    "fat_per_serving_after_swaps": 0.18,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "skim-yogurt-ranch",
@@ -3521,7 +3637,8 @@
    ],
    "fat_per_serving_after_swaps": 0.047,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "spice-blend-cinnamon-ginger",
@@ -3552,7 +3669,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "spice-blend-garlic-herb",
@@ -3589,7 +3707,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "spice-blend-lemon-pepper",
@@ -3620,7 +3739,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "spice-blend-taco",
@@ -3657,7 +3777,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "sweet-and-sour-sauce",
@@ -3679,7 +3800,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "thousand-island-dressing",
@@ -3709,7 +3831,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "tomato-zucchini-salsa",
@@ -3751,7 +3874,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "tzatziki-style-cucumber-yogurt-sauce",
@@ -3792,7 +3916,8 @@
    ],
    "fat_per_serving_after_swaps": 0.084,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-CARE-TEAM"
   },
   {
    "slug": "watermelon-cucumber-mint-salsa",
@@ -3827,7 +3952,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-HOLD"
   },
   {
    "slug": "apple-balsamic-red-cabbage",
@@ -3849,7 +3975,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "basil-tomatoes",
@@ -3884,7 +4011,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "beet-apple-lime-slaw",
@@ -3917,7 +4045,8 @@
    ],
    "fat_per_serving_after_swaps": 0.203,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "braised-cabbage-and-onion",
@@ -3939,7 +4068,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "butternut-apple-cinnamon-bake",
@@ -3961,7 +4091,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cabbage-mushroom-parsley",
@@ -3989,7 +4120,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cilantro-lime-white-rice",
@@ -4024,7 +4156,8 @@
    ],
    "fat_per_serving_after_swaps": 0.24,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "creamy-potato-salad",
@@ -4062,7 +4195,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "creamy-skim-yogurt-coleslaw",
@@ -4097,7 +4231,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cucumber-tomato-herb-salad",
@@ -4143,7 +4278,8 @@
    ],
    "fat_per_serving_after_swaps": 0.336,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-CARE-TEAM"
   },
   {
    "slug": "garlic-potato-cauliflower-mash",
@@ -4173,7 +4309,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "german-style-cucumber-onion-vinegar-salad",
@@ -4207,7 +4344,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-CARE-TEAM"
   },
   {
    "slug": "herbed-boiled-red-potatoes",
@@ -4245,7 +4383,8 @@
    ],
    "fat_per_serving_after_swaps": 0.179,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "holiday-mashed-sweet-potatoes-marshmallows",
@@ -4267,7 +4406,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "lemon-garlic-green-beans",
@@ -4302,7 +4442,8 @@
    ],
    "fat_per_serving_after_swaps": 0.174,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "lemon-mint-couscous-with-peas",
@@ -4337,7 +4478,8 @@
    ],
    "fat_per_serving_after_swaps": 0.231,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "lemon-parsley-couscous",
@@ -4378,7 +4520,8 @@
    ],
    "fat_per_serving_after_swaps": 0.381,
    "dry_basis_now": 0.475,
-   "dry_basis_after_swaps": 0.458
+   "dry_basis_after_swaps": 0.458,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "lemon-zest-steamed-asparagus",
@@ -4413,7 +4556,8 @@
    ],
    "fat_per_serving_after_swaps": 0.141,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "lentil-carrot-lime-salad",
@@ -4447,7 +4591,8 @@
    ],
    "fat_per_serving_after_swaps": 0.289,
    "dry_basis_now": 0.304,
-   "dry_basis_after_swaps": 0.312
+   "dry_basis_after_swaps": 0.312,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "maple-cinnamon-baked-acorn-squash",
@@ -4469,7 +4614,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "maple-roasted-root-vegetables",
@@ -4491,7 +4637,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "no-oil-oven-fries-ketchup",
@@ -4513,7 +4660,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "orange-honey-glazed-carrots",
@@ -4543,7 +4691,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "orange-thyme-beets",
@@ -4577,7 +4726,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "radishes-with-dill-and-lemon",
@@ -4610,7 +4760,8 @@
    ],
    "fat_per_serving_after_swaps": 0.115,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "rosemary-garlic-turnips",
@@ -4632,7 +4783,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "sweet-potato-cinnamon-mash",
@@ -4660,7 +4812,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "sweet-potato-pepper-lime",
@@ -4690,7 +4843,8 @@
    ],
    "fat_per_serving_after_swaps": 0.109,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "tomato-garlic-green-beans",
@@ -4712,7 +4866,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "tomato-green-chile-rice",
@@ -4734,7 +4889,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "turnip-apple-ginger-mash",
@@ -4756,7 +4912,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "wild-rice-apple-stuffing",
@@ -4778,7 +4935,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cinnamon-applesauce",
@@ -4806,7 +4964,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cinnamon-baked-apple-chips",
@@ -4828,7 +4987,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cucumber-chips-with-ranch",
@@ -4861,7 +5021,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-CARE-TEAM"
   },
   {
    "slug": "cucumber-radish-spearmint-crunch",
@@ -4874,8 +5035,8 @@
    "post_cook_additions": [],
    "frozen_uncooked": false,
    "proposed_nfs": "N-HOLD",
-   "fix": "omit the fresh mint; use commercially pasteurized bottled lime juice (09161) instead of fresh-squeezed; radish is not on the WASHED-RAW list (E to rule) — otherwise steam the radishes",
-   "nfs_after_fix": "N-OK",
+   "fix": "omit the fresh mint (or simmer it in the lime juice 1 min); use commercially pasteurized bottled lime juice (09161) instead of fresh-squeezed; cucumber washed (WASHED-RAW → care team); radish is not on E6's WASHED-RAW list (E to rule), otherwise steam the radishes",
+   "nfs_after_fix": "N-CARE-TEAM",
    "title": "Cucumber-Radish Spearmint Crunch",
    "category": "snacks",
    "hold_reasons": [
@@ -4896,7 +5057,8 @@
    ],
    "fat_per_serving_after_swaps": 0.215,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-CARE-TEAM"
   },
   {
    "slug": "fat-free-layered-bean-dip",
@@ -4933,7 +5095,8 @@
    ],
    "fat_per_serving_after_swaps": 0.34,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "frozen-grapes-and-melon-cup",
@@ -4964,7 +5127,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-HOLD"
   },
   {
    "slug": "peach-ripple-yogurt-cup",
@@ -4991,7 +5155,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "rosemary-paprika-sweet-potato-wedges",
@@ -5013,7 +5178,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "skim-yogurt-peach-parfait-corn-flakes",
@@ -5043,7 +5209,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "sugar-free-gelatin-fruit-cup",
@@ -5067,7 +5234,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "adzuki-green-chile-vegetable-chili",
@@ -5089,7 +5257,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.475,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "asparagus-turnip-soup",
@@ -5124,7 +5293,8 @@
    ],
    "fat_per_serving_after_swaps": 0.266,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "butternut-squash-apple-soup",
@@ -5156,7 +5326,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "butternut-tomato-soup",
@@ -5188,7 +5359,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cabbage-green-bean-soup",
@@ -5220,7 +5392,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cabbage-white-bean-soup",
@@ -5252,7 +5425,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.364,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cauliflower-potato-soup",
@@ -5280,7 +5454,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cilantro-lime-black-bean-tomato-soup",
@@ -5315,7 +5490,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.406,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "creamy-potato-leek-soup",
@@ -5348,7 +5524,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "ginger-turmeric-sweet-potato-lentil-soup",
@@ -5383,7 +5560,8 @@
    ],
    "fat_per_serving_after_swaps": 0.316,
    "dry_basis_now": 0.338,
-   "dry_basis_after_swaps": 0.344
+   "dry_basis_after_swaps": 0.344,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "ginger-white-bean-cabbage-soup",
@@ -5415,7 +5593,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.355,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "kidney-bean-butternut-tomato-soup",
@@ -5447,7 +5626,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.455,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "lentil-carrot-cabbage-soup",
@@ -5479,7 +5659,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.433,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "lentil-potato-carrot-soup",
@@ -5511,7 +5692,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.419,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "lentil-vegetable-soup",
@@ -5544,7 +5726,8 @@
    ],
    "fat_per_serving_after_swaps": 0.443,
    "dry_basis_now": 0.474,
-   "dry_basis_after_swaps": 0.47
+   "dry_basis_after_swaps": 0.47,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "meatless-borscht",
@@ -5574,7 +5757,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "mild-kidney-bean-butternut-chili",
@@ -5609,7 +5793,8 @@
    ],
    "fat_per_serving_after_swaps": 0.439,
    "dry_basis_now": 0.433,
-   "dry_basis_after_swaps": 0.439
+   "dry_basis_after_swaps": 0.439,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "mushroom-tomato-potato-soup",
@@ -5644,7 +5829,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "no-oil-gazpacho",
@@ -5684,7 +5870,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "rice-noodle-vegetable-pho-style-soup",
@@ -5726,7 +5913,8 @@
    ],
    "fat_per_serving_after_swaps": 0.403,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "single-serve-potato-cauliflower-soup",
@@ -5754,7 +5942,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "sweet-potato-cauliflower-soup",
@@ -5789,7 +5978,8 @@
    ],
    "fat_per_serving_after_swaps": 0.241,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "sweet-potato-kidney-bean-stew",
@@ -5824,7 +6014,8 @@
    ],
    "fat_per_serving_after_swaps": 0.364,
    "dry_basis_now": 0.358,
-   "dry_basis_after_swaps": 0.364
+   "dry_basis_after_swaps": 0.364,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "sweet-potato-lentil-stew",
@@ -5859,7 +6050,8 @@
    ],
    "fat_per_serving_after_swaps": 0.385,
    "dry_basis_now": 0.41,
-   "dry_basis_after_swaps": 0.416
+   "dry_basis_after_swaps": 0.416,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "tomato-basil-soup",
@@ -5887,7 +6079,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "tomato-egg-ribbon-soup",
@@ -5915,7 +6108,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "turnip-lentil-stew",
@@ -5947,7 +6141,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.438,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "white-bean-potato-celery-soup",
@@ -5979,7 +6174,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.36,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   },
   {
    "slug": "white-bean-tomato-basil-soup",
@@ -6014,7 +6210,8 @@
    "fix_juice_swaps": [],
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": 0.376,
-   "dry_basis_after_swaps": null
+   "dry_basis_after_swaps": null,
+   "e_nfs": "N-OK"
   }
  ]
 }

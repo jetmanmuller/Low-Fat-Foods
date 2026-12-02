@@ -261,7 +261,7 @@ ANN = {
     "cinnamon-baked-apple-chips": dict(raw=[], fix=""),
     "cucumber-chips-with-ranch": dict(raw="ALL", fix="use the cooked-herb ranch fix; cucumber washed (WASHED-RAW → care team)"),
     "cucumber-radish-spearmint-crunch": dict(raw="ALL",
-        fix="omit the fresh mint; " + BOT_LIME + "; radish is not on the WASHED-RAW list (E to rule) — otherwise steam the radishes"),
+        fix="omit the fresh mint (or simmer it in the lime juice 1 min); " + BOT_LIME + "; cucumber washed (WASHED-RAW → care team); radish is not on E6's WASHED-RAW list (E to rule), otherwise steam the radishes"),
     "fat-free-layered-bean-dip": dict(raw="ALL", hold="raw-vegetable dippers are recommended",
         fix="heat the refried beans to 165 °F; " + BOT_LIME + "; microwave the scallions 30 s; shelf-stable jarred salsa; serve with cooked vegetables or none, not raw sticks"),
     "frozen-grapes-and-melon-cup": dict(raw="ALL", frozen=True, fix="no minimal fix (raw melon + raw grapes): withdraw; use canned fruit cups"),
@@ -304,3 +304,25 @@ ANN = {
     "white-bean-tomato-basil-soup": dict(raw=["02047", "02030", "02048", "02044"], post=["02047", "02030", "02048", "02044"],
         fix="simmer the basil and pepper for the last 2 min"),
 }
+
+
+# Follow-ups for E after cross-checking E's edited pages @ecb23cd (posted in B11)
+E_FOLLOWUPS = [
+    ("pear-cinnamon-breakfast-couscous", "PAGE BUG still present: Method says 'weigh 150 g AFTER cooking' but the audited line is 110 g. "
+     "At 150 g the dry-basis check is 0.54 g (FAIL). Change the Method to 110 g, or import C13's 40 g DRY version."),
+    ("spice-blend-cinnamon-ginger / spice-blend-garlic-herb / spice-blend-lemon-pepper / spice-blend-taco",
+     "Use notes are unchanged ('Use in Cream of Rice, applesauce…', '2 tsp per cup of beans') yet the pages show N-OK. "
+     "E's own rule is that dried spices must be cooked in. The notes should say 'add before or during cooking only; never sprinkle on "
+     "finished or uncooked food'; for taco, 'simmer with the beans ≥5 min'."),
+    ("kidney-bean-sweet-potato-bowl (0.492) / ginger-lime-rice-noodle-vegetable-bowl (dry basis 0.499)",
+     "The bottled-lime swap (09161, 0.23) pushed these to the edge of 0.5. Cooking the fresh lime in the pan 1–2 min "
+     "meets NEVER-RAW and keeps fat at 0.480 / 0.483 (C17 makes the same point). Prefer that here."),
+    ("lemon-meringue-kisses", "Shown N-OK, but 160 °F is never verified (bake time and dryness only), as D26 also says. "
+     "B proposes N-CARE-TEAM: pasteurized whites plus oncology approval, or HOLD."),
+    ("cranberry-orange-relish / homemade-ketchup / molasses-tomato-bbq-sauce",
+     "Storage still says 1 week / 3 weeks / 2 weeks. Replace it with the care team's leftover rule (MSK: about 2 days for "
+     "prepared foods), or 'ask the care team'."),
+    ("frozen SHELF-only dishes (peach-yogurt pops, peach-milk slush, Concord granita, coffee granita)",
+     "B agrees with E's N-OK, because every input is SHELF. Please record that as an explicit rule in "
+     "NEUTROPENIC_STANDARD, since E6's text says frozen-uncooked fruit blends → N-HOLD."),
+]

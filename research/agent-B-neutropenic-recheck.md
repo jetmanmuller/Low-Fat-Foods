@@ -1,6 +1,6 @@
 # Agent B: neutropenic food-safety recheck of all approved recipes (E6 task)
 
-Source: auditor E's `approved-recipes/` at `origin/arena/e0ae4306-low-fat-foods` @ **364697f** (196 pages). Machine-readable version: [`data/agent-B-neutropenic-handling.json`](data/agent-B-neutropenic-handling.json).
+Source: auditor E's `approved-recipes/` at `364697f` @ **364697f** (196 pages). Machine-readable version: [`data/agent-B-neutropenic-handling.json`](data/agent-B-neutropenic-handling.json).
 Generator: `scripts/agent_b_nfs_handling.py`. Hand annotations: `scripts/agent_b_nfs_annotations.py`.
 
 > ⚠️ **This is screening for the oncology team, not a safety clearance.** Neutropenic-diet rules differ between
@@ -37,8 +37,8 @@ pasteurized yogurt pops. Freezing adds no raw produce. E6's rule would hold thes
 
 | After fix | Recipes |
 |---|---:|
-| N-OK | 176 |
-| N-CARE-TEAM | 13 |
+| N-OK | 175 |
+| N-CARE-TEAM | 14 |
 | WITHDRAW | 7 |
 
 ### Why recipes are held (count of recipes per reason)
@@ -82,14 +82,31 @@ pasteurized yogurt pops. Freezing adds no raw produce. E6's rule would hold thes
 | raw COOK: Celery | 1 |
 | raw COOK: Radishes | 1 |
 | raw-vegetable dippers are recommended | 1 |
-| raw NEVER-RAW: Melons, honeydew | 1 |
 | raw COOK: Grapes | 1 |
+| raw NEVER-RAW: Melons, honeydew | 1 |
 | raw NEVER-RAW: Spinach | 1 |
 | raw OUT: Mung beans | 1 |
 
-### Page bugs / notes for E
+### Cross-check against E's NFS-edited pages @ ecb23cd
 
-- **pear-cinnamon-breakfast-couscous**: PAGE BUG for E: method still says 'weigh 150 g AFTER cooking' but the audited table is 110 g (150 g fails the dry-basis cross-check at 0.54 g). C13 also replaced this with 40 g DRY couscous.
+E's final verdicts: N-CARE-TEAM 12, N-HOLD 6, N-OK 178. B's after-fix estimate and E's verdict agree on **191 of 196** recipes.
+
+| Recipe | E verdict | B after-fix | Comment |
+|---|---|---|---|
+| lemon-meringue-kisses | N-OK | N-CARE-TEAM | B: 160 °F not verified (D26) → care team |
+| apple-spearmint-lime-slush | N-CARE-TEAM | N-OK | E kept washed/peeled raw apple (care team); B proposed applesauce (N-OK). Both valid |
+| cranberry-orange-relish | N-OK | WITHDRAW | E turned it into a cooked relish → N-OK accepted; storage '1 week' still needs the care-team rule |
+| green-chile-cucumber-salsa-verde | N-OK | N-CARE-TEAM | E simmers the cucumber too → N-OK accepted |
+| orange-thyme-beets | N-OK | N-CARE-TEAM | E simmers the orange 2 min → N-OK accepted |
+
+### Follow-ups for E (from reading the edited pages)
+
+- **pear-cinnamon-breakfast-couscous**: PAGE BUG still present: Method says 'weigh 150 g AFTER cooking' but the audited line is 110 g. At 150 g the dry-basis check is 0.54 g (FAIL). Change the Method to 110 g, or import C13's 40 g DRY version.
+- **spice-blend-cinnamon-ginger / spice-blend-garlic-herb / spice-blend-lemon-pepper / spice-blend-taco**: Use notes are unchanged ('Use in Cream of Rice, applesauce…', '2 tsp per cup of beans') yet the pages show N-OK. E's own rule is that dried spices must be cooked in. The notes should say 'add before or during cooking only; never sprinkle on finished or uncooked food'; for taco, 'simmer with the beans ≥5 min'.
+- **kidney-bean-sweet-potato-bowl (0.492) / ginger-lime-rice-noodle-vegetable-bowl (dry basis 0.499)**: The bottled-lime swap (09161, 0.23) pushed these to the edge of 0.5. Cooking the fresh lime in the pan 1–2 min meets NEVER-RAW and keeps fat at 0.480 / 0.483 (C17 makes the same point). Prefer that here.
+- **lemon-meringue-kisses**: Shown N-OK, but 160 °F is never verified (bake time and dryness only), as D26 also says. B proposes N-CARE-TEAM: pasteurized whites plus oncology approval, or HOLD.
+- **cranberry-orange-relish / homemade-ketchup / molasses-tomato-bbq-sauce**: Storage still says 1 week / 3 weeks / 2 weeks. Replace it with the care team's leftover rule (MSK: about 2 days for prepared foods), or 'ask the care team'.
+- **frozen SHELF-only dishes (peach-yogurt pops, peach-milk slush, Concord granita, coffee granita)**: B agrees with E's N-OK, because every input is SHELF. Please record that as an explicit rule in NEUTROPENIC_STANDARD, since E6's text says frozen-uncooked fruit blends → N-HOLD.
 
 ## breakfast
 
@@ -284,7 +301,7 @@ pasteurized yogurt pops. Freezing adds no raw produce. E6's rule would hold thes
 |---|---|---|---|---|---|
 | Cinnamon Applesauce (no sugar added) | **N-HOLD** | 02010 Spices (COOK, post) | simmer the cinnamon with the apples | N-OK | 0.182 |
 | Cucumber 'Chips' with Skim Ranch | **N-HOLD** | 11205 Cucumber (WASHED-RAW), 02026 Spices (COOK) | use the cooked-herb ranch fix; cucumber washed (WASHED-RAW → care team) · Label: pasteurized; live-culture policy per care team | N-CARE-TEAM | 0.148 |
-| Cucumber-Radish Spearmint Crunch | **N-HOLD** | 11205 Cucumber (WASHED-RAW), 11429 Radishes (COOK), 02065 Spearmint (NEVER-RAW), 09160 Lime juice (NEVER-RAW) | omit the fresh mint; use commercially pasteurized bottled lime juice (09161) instead of fresh-squeezed; radish is not on the WASHED-RAW list (E to rule) — otherwise steam the radishes | N-OK | 0.199 → 0.215 |
+| Cucumber-Radish Spearmint Crunch | **N-HOLD** | 11205 Cucumber (WASHED-RAW), 11429 Radishes (COOK), 02065 Spearmint (NEVER-RAW), 09160 Lime juice (NEVER-RAW) | omit the fresh mint (or simmer it in the lime juice 1 min); use commercially pasteurized bottled lime juice (09161) instead of fresh-squeezed; cucumber washed (WASHED-RAW → care team); radish is not on E6's WASHED-RAW list (E to rule), otherwise steam the radishes | N-CARE-TEAM | 0.199 → 0.215 |
 | Frozen Grapes & Melon Cup | **N-HOLD** | 09132 Grapes (COOK), 09184 Melons (NEVER-RAW), 09181 Melons (NEVER-RAW) · frozen-uncooked | no minimal fix (raw melon + raw grapes): withdraw; use canned fruit cups | WITHDRAW | 0.418 |
 | Layered Bean Dip | **N-HOLD** | 11291 Onions (NEVER-RAW), 09160 Lime juice (NEVER-RAW) | heat the refried beans to 165 °F; use commercially pasteurized bottled lime juice (09161) instead of fresh-squeezed; microwave the scallions 30 s; shelf-stable jarred salsa; serve with cooked vegetables or none, not raw sticks · Label: pasteurized; live-culture policy per care team; shelf-stable jarred salsa only (never refrigerated fresh/deli salsa); refrigerate after opening | N-OK | 0.337 → 0.340 |
 | Cinnamon Baked Apple Chips | **N-OK** | — | — | N-OK | 0.317 |
