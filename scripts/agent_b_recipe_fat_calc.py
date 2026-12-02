@@ -22,6 +22,7 @@ from agent_b_usda_zero_fat import ensure_data  # noqa: E402
 from agent_b_sauces import SAUCES  # noqa: E402
 from agent_b_more import MORE  # noqa: E402
 from agent_b_batch4 import BATCH4  # noqa: E402
+from agent_b_batch5 import BATCH5  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
 OUT = REPO / "research" / "agent-B-recipes-computed.md"
@@ -475,9 +476,75 @@ BATCH4_INTRO = [
 ]
 
 
+BATCH5_INTRO = [
+    "Batch 5 is B's first batch written **after** the neutropenia update. It is built to auditor E's",
+    "`audit/NEUTROPENIC_STANDARD.md` from the start, so it carries no HOLD-for-rewrite items. It fills E5's remaining gaps:",
+    "**fat-free gravies without broth**, **baked-potato toppings** and **savory no-oil snacks**, plus cooked",
+    "bean-free mains and sides (mushrooms, okra, daikon, kohlrabi, rutabaga, spaghetti squash, sauerkraut).",
+    "",
+    "NFS design rules used in every recipe:",
+    "- Every fresh vegetable, scallion, mushroom and egg white is heated in the method.",
+    "- Dried spices go in before or during the heat, never sprinkled on after.",
+    "- Citrus is bottled pasteurized only (09153).",
+    "- No honey, sprouts, raw berries, melon or frozen-uncooked fruit.",
+    "- Egg whites are pasteurized and cooked to 160 °F.",
+    "- Leftovers are chilled within 2 h and eaten within 2 days; soups and gravies are reheated to a boil, other dishes to 165 °F.",
+    "",
+    "The generator checks each proposed verdict mechanically: for N-OK, every ingredient listed as eaten",
+    "uncooked must be SHELF or COOKED-STATE in `agent_b_nfs_handling.CLASS`. Every weight is **as purchased**",
+    "(raw, frozen-unprepared, canned, or dry rice 20050). There are no cooked-weight proxies, so the computed number is the dry basis. These are USDA-average estimates,",
+    "not assays, and untested in a kitchen. The care team decides.",
+]
+
+
+def nfs_check(recipes, by_desc) -> None:
+    """Batch 5+: the proposed NFS verdict must agree with the ingredient classes of the raw-eaten items."""
+    from agent_b_nfs_handling import CLASS
+    bad = []
+    for r in recipes:
+        nfs = r.get("nfs")
+        if nfs is None:
+            bad.append((r["name"], "no nfs block"))
+            continue
+        cls = [CLASS.get(by_desc.get(d, "?"), "UNCLASSIFIED") for d in nfs["raw"]]
+        if any(c in ("NEVER-RAW", "OUT", "COOK", "UNCLASSIFIED") for c in cls):
+            want = "N-HOLD"
+        elif any(c in ("PEEL", "WASHED-RAW", "SHELF*") for c in cls):
+            want = "N-CARE-TEAM"
+        else:
+            want = "N-OK"
+        if want != nfs["verdict"]:
+            bad.append((r["name"], f"proposed {nfs['verdict']} but classes give {want}: {cls}"))
+        for d, _g, _h in r["ingredients"]:
+            n = by_desc.get(d)
+            if n is not None and n not in CLASS and not d.startswith(("Beverages, water", "Mustard,", "Vinegar,")):
+                bad.append((r["name"], f"ingredient not in CLASS registry: {n} {d}"))
+        # A45: any method water must be a listed ingredient, or the method must say it is poured off and not counted
+        meth = " ".join(r["method"]).lower()
+        has_water = any(d.startswith("Beverages, water") for d, _g, _h in r["ingredients"])
+        uses_cooking_water = any(k in meth for k in ("boil ", "boil the", "steam ", "steam over", " drain"))
+        if uses_cooking_water and not has_water and "not counted" not in meth:
+            bad.append((r["name"], "method uses cooking water that is neither listed nor stated as poured off (A45)"))
+        if ("drain" in meth or "steam over" in meth) and has_water and "not counted" not in meth and "drained" not in meth:
+            bad.append((r["name"], "method drains water but does not say whether the listed water is kept (A45)"))
+    if bad:
+        raise SystemExit("NFS check failed:\n" + "\n".join(map(str, bad)))
+
+
+def render_nfs(recipes, by_desc) -> list[str]:
+    from agent_b_nfs_handling import CLASS
+    out = ["", "## NFS summary (B's proposed verdicts, for E to rule on)", "",
+           "| Recipe | Proposed verdict | Eaten uncooked | Heat-treated classes in method |", "|---|---|---|---|"]
+    for r in recipes:
+        heat = sorted({CLASS.get(by_desc[d], "?") for d, _g, _h in r["ingredients"]
+                       if CLASS.get(by_desc[d]) in ("COOK", "NEVER-RAW", "WASHED-RAW")})
+        out.append(f"| {r['name']} | {r['nfs']['verdict']} | {', '.join(r['nfs']['raw']) or 'none'} | {', '.join(heat) or '—'} |")
+    return out
+
+
 def main() -> None:
     by_desc, nut = load_nutrients()
-    for group in (RECIPES, SAUCES, MORE, BATCH4):
+    for group in (RECIPES, SAUCES, MORE, BATCH4, BATCH5):
         ban_screen(group)
     OUT.write_text(render(RECIPES, "Agent B — zero-oil recipes with computed fat (USDA SR28 ingredient math)",
                           MEALS_INTRO, by_desc, nut))
@@ -494,11 +561,27 @@ def main() -> None:
     out5.write_text(render(BATCH4, "Agent B — batch 4: sides, breakfasts, bean-free mains, frozen treats & drinks (computed)",
                            BATCH4_INTRO, by_desc, nut))
     print(f"wrote {out5}")
+    nfs_check(BATCH5, by_desc)
+    out6 = REPO / "research" / "agent-B-batch5-gravies-potato-toppings-snacks-nfs.md"
+    txt = render(BATCH5, "Agent B — batch 5: gravies, baked-potato toppings, savory snacks & cooked mains (NFS-built, computed)",
+                 BATCH5_INTRO, by_desc, nut).replace("\n".join(NEUTRO_HOLD), "\n".join([
+                     "> ℹ️ **Neutropenia status:** built to E's NEUTROPENIC_STANDARD from the start. Each proposed verdict is in the",
+                     "> NFS summary at the end, pending E's ruling and the oncology team's rules.", ""]), 1)
+    from agent_b_nfs_handling import CLASS as _C
+    proxies = [(r["name"], d) for r in BATCH5 for d, _g, _h in r["ingredients"] if _C.get(by_desc[d]) == "COOKED-STATE"]
+    if proxies:
+        raise SystemExit(f"batch 5 must use as-purchased weights, found cooked-weight proxies: {proxies}")
+    if "FAIL (" in txt or "BANNED" in txt:
+        raise SystemExit("batch 5: a recipe is >= 0.5 g fat/serving or banned; fix before writing")
+    out6.write_text(txt + "\n".join(render_nfs(BATCH5, by_desc)) + "\n")
+    print(f"wrote {out6}")
     import json
     spec = []
-    for group, recs in (("meals", RECIPES), ("sauces_drinks_snacks", SAUCES), ("batch3", MORE), ("batch4", BATCH4)):
+    for group, recs in (("meals", RECIPES), ("sauces_drinks_snacks", SAUCES), ("batch3", MORE), ("batch4", BATCH4),
+                        ("batch5", BATCH5)):
         for r in recs:
-            spec.append({"group": group, "clinical_status": "HOLD-neutropenia-food-safety-recheck", "name": r["name"], "serves": r["serves"], "serving": r.get("serving"),
+            status = ("NFS-built-proposed-" + r["nfs"]["verdict"] + "-pending-E") if "nfs" in r else "HOLD-neutropenia-food-safety-recheck"
+            spec.append({"group": group, "clinical_status": status, "nfs_raw_eaten": (r.get("nfs") or {}).get("raw"), "name": r["name"], "serves": r["serves"], "serving": r.get("serving"),
                          "ingredients": [{"ndb": by_desc[d], "sr28_description": d, "grams": g, "household": h,
                                           "fat_g_per_100g": nut[by_desc[d]].get("fat")}
                                          for d, g, h in r["ingredients"]],

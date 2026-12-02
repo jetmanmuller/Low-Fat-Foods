@@ -82,19 +82,18 @@ pasteurized yogurt pops. Freezing adds no raw produce. E6's rule would hold thes
 | raw COOK: Celery | 1 |
 | raw COOK: Radishes | 1 |
 | raw-vegetable dippers are recommended | 1 |
-| raw COOK: Grapes | 1 |
 | raw NEVER-RAW: Melons, honeydew | 1 |
+| raw COOK: Grapes | 1 |
 | raw NEVER-RAW: Spinach | 1 |
 | raw OUT: Mung beans | 1 |
 
-### Cross-check against E's NFS-edited pages @ ecb23cd
+### Cross-check against E's NFS-edited pages @ a8e22c4
 
-E's final verdicts: N-CARE-TEAM 12, N-HOLD 6, N-OK 178. B's after-fix estimate and E's verdict agree on **191 of 196** recipes.
+E's final verdicts: N-CARE-TEAM 13, N-HOLD 6, N-OK 177. B's after-fix estimate and E's verdict agree on **192 of 196** recipes.
 
 | Recipe | E verdict | B after-fix | Comment |
 |---|---|---|---|
-| lemon-meringue-kisses | N-OK | N-CARE-TEAM | B: 160 °F not verified (D26) → care team |
-| apple-spearmint-lime-slush | N-CARE-TEAM | N-OK | E kept washed/peeled raw apple (care team); B proposed applesauce (N-OK). Both valid |
+| egg-white-crepes-strawberries | N-CARE-TEAM | N-OK | E @a8e22c4: thin crêpes can't be probed for 160 °F (A41) → care team. B accepts. The headline still says 'washed and peeled raw produce'; the real reason is the egg temperature (same point as D27 on the meringue) |
 | cranberry-orange-relish | N-OK | WITHDRAW | E turned it into a cooked relish → N-OK accepted; storage '1 week' still needs the care-team rule |
 | green-chile-cucumber-salsa-verde | N-OK | N-CARE-TEAM | E simmers the cucumber too → N-OK accepted |
 | orange-thyme-beets | N-OK | N-CARE-TEAM | E simmers the orange 2 min → N-OK accepted |

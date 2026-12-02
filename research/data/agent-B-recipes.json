@@ -2,6 +2,7 @@
  {
   "group": "meals",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Egg-White Garden Scramble",
   "serves": 1,
   "serving": "1 plate (~240 g)",
@@ -59,6 +60,7 @@
  {
   "group": "meals",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Adzuki Bean & Rice Bowl with Pico de Gallo",
   "serves": 4,
   "serving": "1/4 of batch: ~29 g (2 Tbsp) beans + 79 g (1/2 cup) rice + ~100 g pico; divide each component equally",
@@ -135,6 +137,7 @@
  {
   "group": "meals",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Oil-Free Lentil & Vegetable Soup",
   "serves": 7,
   "serving": "~1 1/4 cups (~280 g)",
@@ -219,6 +222,7 @@
  {
   "group": "meals",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Loaded Baked Potato (no butter, no cheese)",
   "serves": 1,
   "serving": "1 potato, topped",
@@ -267,6 +271,7 @@
  {
   "group": "meals",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Cellophane-Noodle Vegetable Stir-Fry (oil-free, soy-free)",
   "serves": 4,
   "serving": "~1 1/2 cups",
@@ -380,6 +385,7 @@
  {
   "group": "meals",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "No-Oil Gazpacho",
   "serves": 7,
   "serving": "~1 cup (240 g)",
@@ -442,6 +448,7 @@
  {
   "group": "meals",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Summer Breeze Smoothie (NHLBI Keep the Beat recipe, recalculated)",
   "serves": 3,
   "serving": "1 cup",
@@ -489,6 +496,7 @@
  {
   "group": "meals",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Meringue Kisses",
   "serves": 12,
   "serving": "3 kisses",
@@ -531,6 +539,7 @@
  {
   "group": "meals",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Angel Food Cake with Warm Berry Compote",
   "serves": 12,
   "serving": "1/12 cake + ~1/3 cup compote",
@@ -579,6 +588,7 @@
  {
   "group": "meals",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Two-Ingredient-Style Mango-Pineapple Sorbet",
   "serves": 4,
   "serving": "~1/2 cup",
@@ -620,6 +630,7 @@
  {
   "group": "meals",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Fat-Free Layered Bean Dip",
   "serves": 8,
   "serving": "~1/3 cup (88 g), with raw veg dippers",
@@ -668,6 +679,7 @@
  {
   "group": "meals",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Cream of Rice Apple-Cinnamon Bowl",
   "serves": 1,
   "serving": "1 bowl",
@@ -716,6 +728,7 @@
  {
   "group": "meals",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Red Bean & Green Chile Vegetable Chili (oil-free)",
   "serves": 8,
   "serving": "~1 1/4 cups (~300 g)",
@@ -809,6 +822,7 @@
  {
   "group": "meals",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Sweet Potato & Adzuki Bean Stuffed Peppers",
   "serves": 4,
   "serving": "1 stuffed pepper half",
@@ -879,6 +893,7 @@
  {
   "group": "meals",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Creamy Lemon-Dill Yogurt Dressing (zero oil)",
   "serves": 8,
   "serving": "2 Tbsp (~33 g)",
@@ -926,6 +941,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Skim-Yogurt Ranch Dressing / Dip",
   "serves": 10,
   "serving": "2 Tbsp (~30 g)",
@@ -1018,6 +1034,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Raspberry-Balsamic Oil-Free Vinaigrette",
   "serves": 8,
   "serving": "2 Tbsp (~30 g)",
@@ -1089,6 +1106,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Citrus-Ginger Vinaigrette (oil-free, soy-free)",
   "serves": 8,
   "serving": "2 Tbsp (~30 g)",
@@ -1159,6 +1177,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Creamy Honey-Mustard Dressing (yogurt base)",
   "serves": 8,
   "serving": "2 Tbsp (~32 g)",
@@ -1214,6 +1233,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Tzatziki-Style Cucumber Yogurt Sauce",
   "serves": 8,
   "serving": "1/4 cup (~50 g)",
@@ -1277,6 +1297,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Walden-Style Thousand Island (oil-free)",
   "serves": 8,
   "serving": "2 Tbsp (~30 g)",
@@ -1324,6 +1345,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "ADA Fruit-Sweetened BBQ Sauce (recalculated)",
   "serves": 4,
   "serving": "2 Tbsp",
@@ -1373,6 +1395,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Molasses-Tomato BBQ Sauce (big batch, no oil)",
   "serves": 16,
   "serving": "2 Tbsp (~35 g)",
@@ -1463,6 +1486,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Roasted Red Pepper Coulis (ADA, recalculated)",
   "serves": 8,
   "serving": "1/4 cup",
@@ -1490,6 +1514,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Oil-Free Marinara",
   "serves": 8,
   "serving": "1/2 cup (~120 g)",
@@ -1567,6 +1592,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Pineapple 'Teriyaki-Style' Glaze (soy-free)",
   "serves": 8,
   "serving": "2 Tbsp (~35 g)",
@@ -1638,6 +1664,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Sweet-and-Sour Sauce (oil-free)",
   "serves": 8,
   "serving": "2 Tbsp (~33 g)",
@@ -1692,6 +1719,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Fresh Cranberry-Orange Relish",
   "serves": 10,
   "serving": "1/4 cup (~50 g)",
@@ -1733,6 +1761,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Cinnamon Applesauce (no sugar added)",
   "serves": 6,
   "serving": "1/2 cup (~120 g)",
@@ -1774,6 +1803,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Quick Homemade Ketchup (no oil, lower sugar)",
   "serves": 16,
   "serving": "1 Tbsp (~18 g)",
@@ -1843,6 +1873,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Horseradish Cream (sour-cream base)",
   "serves": 8,
   "serving": "1 Tbsp (~17 g)",
@@ -1876,6 +1907,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Balsamic-Citrus Vegetable Marinade (fish-free)",
   "serves": 6,
   "serving": "2 Tbsp (enough for ~1 cup vegetables)",
@@ -1932,6 +1964,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Pico de Gallo",
   "serves": 8,
   "serving": "1/4 cup (~55 g)",
@@ -1986,6 +2019,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Mango-Pineapple Salsa",
   "serves": 8,
   "serving": "1/4 cup (~50 g)",
@@ -2047,6 +2081,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Green Chile-Cucumber Salsa Verde",
   "serves": 6,
   "serving": "1/4 cup (~50 g)",
@@ -2101,6 +2136,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Watermelon-Cucumber-Mint Salsa",
   "serves": 8,
   "serving": "1/2 cup (~75 g)",
@@ -2148,6 +2184,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Spice Blend: All-Purpose Garlic-Herb (low-fat seasoning)",
   "serves": 13,
   "serving": "1 tsp (~1.7 g)",
@@ -2204,6 +2241,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Spice Blend: Low-Fat Taco Seasoning",
   "serves": 9,
   "serving": "1 tsp (~2.3 g)",
@@ -2267,6 +2305,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Spice Blend: Cinnamon-Ginger 'Pumpkin Spice' (low-fat)",
   "serves": 8,
   "serving": "1 tsp (~2.4 g)",
@@ -2301,6 +2340,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Spice Blend: Lemon-Pepper (salt-free)",
   "serves": 6,
   "serving": "1 tsp (~2 g)",
@@ -2335,6 +2375,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Strawberry-Mint Infused Sparkling Water (ADA-style)",
   "serves": 4,
   "serving": "1 1/2 cups",
@@ -2368,6 +2409,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Skim 'Latte' Steamer with Cinnamon-Ginger Spice",
   "serves": 1,
   "serving": "1 mug (~300 ml)",
@@ -2409,6 +2451,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Iced Citrus Black-Tea Cooler",
   "serves": 4,
   "serving": "1 cup",
@@ -2449,6 +2492,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Watermelon-Lime Granita",
   "serves": 6,
   "serving": "3/4 cup",
@@ -2483,6 +2527,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Skim Strawberry-Banana Smoothie",
   "serves": 2,
   "serving": "1 1/4 cups",
@@ -2523,6 +2568,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Snack: Cinnamon Baked Apple Chips",
   "serves": 2,
   "serving": "~1/2 cup chips (from 1 apple)",
@@ -2550,6 +2596,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Snack: Frozen Grapes & Melon Cup",
   "serves": 1,
   "serving": "1 1/2 cups",
@@ -2583,6 +2630,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Snack: Skim Yogurt Peach Parfait with Corn Flakes",
   "serves": 1,
   "serving": "1 parfait",
@@ -2625,6 +2673,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Snack: Cucumber 'Chips' with Ranch",
   "serves": 1,
   "serving": "1 cup cucumber + 2 Tbsp ranch",
@@ -2665,6 +2714,7 @@
  {
   "group": "sauces_drinks_snacks",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Snack: Sugar-Free Gelatin Fruit Cup",
   "serves": 4,
   "serving": "1/2 cup",
@@ -2699,6 +2749,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Malt-O-Meal with Pears & Maple",
   "serves": 1,
   "serving": "1 bowl",
@@ -2740,6 +2791,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Potato, Pepper & Egg-White Breakfast Hash",
   "serves": 2,
   "serving": "~1 1/2 cups",
@@ -2803,6 +2855,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Egg-White Crêpes with Strawberries",
   "serves": 3,
   "serving": "2 crêpes + 1/3 cup berries",
@@ -2867,6 +2920,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Stovetop Skim-Milk Tapioca Pudding (no yolk)",
   "serves": 4,
   "serving": "1/2 cup",
@@ -2924,6 +2978,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Cinnamon-Raisin Skim-Milk Rice Pudding",
   "serves": 6,
   "serving": "~2/3 cup",
@@ -2979,6 +3034,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Oil-Free Ratatouille",
   "serves": 6,
   "serving": "~1 cup",
@@ -3063,6 +3119,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Creamy Potato-Leek Soup (skim milk, no butter)",
   "serves": 5,
   "serving": "~1 1/4 cups",
@@ -3133,6 +3190,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Butternut Squash & Apple Soup",
   "serves": 6,
   "serving": "~1 cup",
@@ -3202,6 +3260,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Meatless Borscht with Fat-Free Sour Cream",
   "serves": 6,
   "serving": "~1 1/2 cups + 2 Tbsp sour cream",
@@ -3299,6 +3358,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Oil-Free Vegetable 'Fried' Rice with Egg Whites",
   "serves": 5,
   "serving": "~1 cup",
@@ -3377,6 +3437,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Rice & Adzuki Stuffed Cabbage Rolls",
   "serves": 6,
   "serving": "2 small rolls with sauce",
@@ -3468,6 +3529,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "No-Oil Oven 'Fries' with Homemade Ketchup",
   "serves": 2,
   "serving": "~1 cup fries + 2 Tbsp ketchup",
@@ -3531,6 +3593,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Garlic Potato-Cauliflower Mash (no butter)",
   "serves": 6,
   "serving": "~3/4 cup",
@@ -3593,6 +3656,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Holiday Mashed Sweet Potatoes with Marshmallows (no butter)",
   "serves": 8,
   "serving": "~1/2 cup",
@@ -3648,6 +3712,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Lemon-Garlic Steamed Green Beans",
   "serves": 6,
   "serving": "~3/4 cup",
@@ -3703,6 +3768,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Maple-Glazed Roasted Root Vegetables (no oil)",
   "serves": 6,
   "serving": "~3/4 cup",
@@ -3772,6 +3838,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Bread-Free Wild Rice & Apple 'Stuffing'",
   "serves": 8,
   "serving": "~3/4 cup",
@@ -3842,6 +3909,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Skim 'Eggnog' (yolk-free, cooked)",
   "serves": 2,
   "serving": "1 cup",
@@ -3897,6 +3965,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Crustless Pumpkin Pie (no yolk, no cream)",
   "serves": 8,
   "serving": "1/8 pie",
@@ -3967,6 +4036,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Peach-Blueberry Crisp with Corn-Flake Topping (no butter)",
   "serves": 6,
   "serving": "~2/3 cup",
@@ -4037,6 +4107,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Lemon Yogurt Chiffon (sugar-free gelatin)",
   "serves": 4,
   "serving": "1/2 cup",
@@ -4085,6 +4156,7 @@
  {
   "group": "batch3",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Fat-Free Vanilla 'Sundae' with Warm Pineapple-Ginger Sauce",
   "serves": 4,
   "serving": "1/2 cup ice cream + 1/4 cup sauce",
@@ -4135,6 +4207,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Cilantro-Lime White Rice",
   "serves": 6,
   "serving": "~1/2 cup (1/6 of batch)",
@@ -4175,6 +4248,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Lemon-Mint Couscous with Peas",
   "serves": 6,
   "serving": "~2/3 cup (1/6 of batch)",
@@ -4223,6 +4297,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Tomato-Green Chile Rice (Spanish-style, no oil)",
   "serves": 6,
   "serving": "~2/3 cup (1/6 of batch)",
@@ -4271,6 +4346,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "German-Style Cucumber-Onion Vinegar Salad",
   "serves": 6,
   "serving": "~2/3 cup (1/6 of batch)",
@@ -4325,6 +4401,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Creamy Skim-Yogurt Coleslaw",
   "serves": 6,
   "serving": "~2/3 cup (1/6 of batch)",
@@ -4380,6 +4457,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Maple-Cinnamon Baked Acorn Squash",
   "serves": 4,
   "serving": "1/2 squash",
@@ -4414,6 +4492,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Orange-Honey Glazed Carrots (no butter)",
   "serves": 6,
   "serving": "~1/2 cup (1/6 of batch)",
@@ -4462,6 +4541,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Lemon-Zest Steamed Asparagus",
   "serves": 4,
   "serving": "~6 spears (1/4 of batch)",
@@ -4502,6 +4582,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Herbed Boiled Red Potatoes",
   "serves": 6,
   "serving": "~3/4 cup (1/6 of batch)",
@@ -4550,6 +4631,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Creamy Potato Salad (no mayo)",
   "serves": 6,
   "serving": "~3/4 cup (1/6 of batch)",
@@ -4626,6 +4708,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Cooked Whole-Berry Cranberry Sauce",
   "serves": 10,
   "serving": "1/4 cup (1/10 of batch)",
@@ -4666,6 +4749,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Savory Rice Congee (Jook) with Ginger & Scallion",
   "serves": 3,
   "serving": "~1 1/2 cups (1/3 of batch)",
@@ -4721,6 +4805,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Maple-Cinnamon Breakfast Sweet Potato",
   "serves": 1,
   "serving": "1 bowl",
@@ -4761,6 +4846,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Peach-Cinnamon Nonfat Cottage Cheese Bowl",
   "serves": 1,
   "serving": "1 bowl",
@@ -4795,6 +4881,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Oven Hash Browns (no oil)",
   "serves": 2,
   "serving": "~3/4 cup (1/2 of batch)",
@@ -4836,6 +4923,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Baked Veggie Egg-White Cups",
   "serves": 6,
   "serving": "2 cups (1/6 of batch)",
@@ -4892,6 +4980,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Cold Soba Noodle Salad with Cucumber & Ginger",
   "serves": 4,
   "serving": "~1 1/4 cups (1/4 of batch)",
@@ -4962,6 +5051,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Rice-Noodle Vegetable Pho-Style Soup",
   "serves": 4,
   "serving": "~2 cups (1/4 of batch)",
@@ -5060,6 +5150,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Baked Egg-White Foo Young with Ginger Gravy",
   "serves": 3,
   "serving": "2 patties + 2 Tbsp gravy (1/3 of batch)",
@@ -5129,6 +5220,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Vegetable Shepherd's Pie with Skim Mashed Potato Top",
   "serves": 6,
   "serving": "1/6 of the pan",
@@ -5213,6 +5305,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Couscous-Stuffed Bell Peppers",
   "serves": 4,
   "serving": "1 pepper half (1/4 of batch)",
@@ -5268,6 +5361,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Mild Potato & Green Bean Curry",
   "serves": 6,
   "serving": "~1 cup (1/6 of batch)",
@@ -5352,6 +5446,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Pineapple-Lime 'Whip' (soft-serve style)",
   "serves": 3,
   "serving": "~1/2 cup (1/3 of batch)",
@@ -5392,6 +5487,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Cantaloupe-Lime Sorbet",
   "serves": 4,
   "serving": "~1/2 cup (1/4 of batch)",
@@ -5425,6 +5521,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Orange 'Creamsicle' Yogurt Pops",
   "serves": 6,
   "serving": "1 pop (1/6 of batch)",
@@ -5465,6 +5562,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Coffee Granita",
   "serves": 4,
   "serving": "~3/4 cup (1/4 of batch)",
@@ -5491,6 +5589,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Strawberry Skim-Yogurt Freezer Bark",
   "serves": 4,
   "serving": "1/4 of the sheet",
@@ -5525,6 +5624,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Hot Spiced Apple Cider",
   "serves": 6,
   "serving": "~2/3 cup (1/6 of batch)",
@@ -5565,6 +5665,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Skim Masala Chai Latte",
   "serves": 2,
   "serving": "1 mug (1/2 of batch)",
@@ -5620,6 +5721,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Watermelon Agua Fresca",
   "serves": 6,
   "serving": "~1 cup (1/6 of batch)",
@@ -5660,6 +5762,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Cucumber-Mint-Lime Agua Fresca",
   "serves": 5,
   "serving": "~1 cup (1/5 of batch)",
@@ -5707,6 +5810,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Ginger-Maple Switchel",
   "serves": 4,
   "serving": "1 cup (1/4 of batch)",
@@ -5754,6 +5858,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Sparkling Cranberry-Lime Spritzer",
   "serves": 4,
   "serving": "~1 cup (1/4 of batch)",
@@ -5787,6 +5892,7 @@
  {
   "group": "batch4",
   "clinical_status": "HOLD-neutropenia-food-safety-recheck",
+  "nfs_raw_eaten": null,
   "name": "Fresh Strawberry Lemonade",
   "serves": 6,
   "serving": "~1 cup (1/6 of batch)",
@@ -5823,6 +5929,986 @@
   "method": [
    "Blend the strawberries with 1 cup of the measured water and strain.",
    "Stir in the lemon juice, sugar and the remaining water, then serve over ice."
+  ]
+ },
+ {
+  "group": "batch5",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Crimini Mushroom Gravy (fat-free, no broth)",
+  "serves": 8,
+  "serving": "1/4 cup (1/8 of batch)",
+  "ingredients": [
+   {
+    "ndb": "11266",
+    "sr28_description": "Mushrooms, brown, italian, or crimini, raw",
+    "grams": 227,
+    "household": "8 oz sliced crimini (brown) mushrooms",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 80,
+    "household": "1/2 cup chopped",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 6,
+    "household": "2 cloves",
+    "fat_g_per_100g": 0.5
+   },
+   {
+    "ndb": "16424",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "grams": 16,
+    "household": "1 Tbsp low-sodium soy sauce",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "20027",
+    "sr28_description": "Cornstarch",
+    "grams": 16,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.05
+   },
+   {
+    "ndb": "02042",
+    "sr28_description": "Spices, thyme, dried",
+    "grams": 0.5,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 7.43
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g_per_100g": 3.26
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 480,
+    "household": "2 cups, divided",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Water-sauté the chopped onion, garlic and sliced crimini mushrooms with the thyme and pepper in 1/4 cup of the measured water, covered, 6–8 min, until the mushrooms are soft and have released their liquid.",
+   "Add 1 1/2 cups more water and the shoyu; simmer 5 min.",
+   "Whisk the cornstarch into the last 1/4 cup of cold water, stir it in and boil 1 min until thick and glossy. Use within 2 days; reheat to a boil."
+  ]
+ },
+ {
+  "group": "batch5",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Caramelized-Onion Gravy (water-caramelized, no butter)",
+  "serves": 8,
+  "serving": "1/4 cup (1/8 of batch)",
+  "ingredients": [
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 400,
+    "household": "3 medium, thinly sliced",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "02069",
+    "sr28_description": "Vinegar, balsamic",
+    "grams": 16,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "16424",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "grams": 16,
+    "household": "1 Tbsp low-sodium soy sauce",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "20027",
+    "sr28_description": "Cornstarch",
+    "grams": 16,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.05
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g_per_100g": 3.26
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 480,
+    "household": "2 cups, divided",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Cook the thinly sliced onions in a covered nonstick pan over medium-low heat 25–30 min, adding a splash of the measured water whenever they stick, until deep golden. Stir in the pepper for the last minute.",
+   "Add the balsamic, shoyu and all but 1/4 cup of the water; simmer 5 min.",
+   "Whisk the cornstarch into the last 1/4 cup of cold water, stir it in and boil 1 min until thick. Use within 2 days; reheat to a boil."
+  ]
+ },
+ {
+  "group": "batch5",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Smothered Baked Potato with Crimini Gravy",
+  "serves": 1,
+  "serving": "1 potato + 1/2 cup gravy",
+  "ingredients": [
+   {
+    "ndb": "11353",
+    "sr28_description": "Potatoes, russet, flesh and skin, raw",
+    "grams": 200,
+    "household": "1 medium russet, ~7 oz raw",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "11266",
+    "sr28_description": "Mushrooms, brown, italian, or crimini, raw",
+    "grams": 57,
+    "household": "2 oz sliced",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 20,
+    "household": "2 Tbsp chopped",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "16424",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "grams": 4,
+    "household": "1 tsp low-sodium soy sauce",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "20027",
+    "sr28_description": "Cornstarch",
+    "grams": 4,
+    "household": "1/2 Tbsp",
+    "fat_g_per_100g": 0.05
+   },
+   {
+    "ndb": "02042",
+    "sr28_description": "Spices, thyme, dried",
+    "grams": 0.1,
+    "household": "pinch",
+    "fat_g_per_100g": 7.43
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 120,
+    "household": "1/2 cup, divided",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Pierce the scrubbed russet and bake it at 425 °F for 45–60 min until tender (no oil).",
+   "Meanwhile water-sauté the onion, mushrooms and thyme in 2 Tbsp of the water 5 min. Add the rest of the water (keep 2 Tbsp back) and the shoyu and simmer 3 min. Stir the cornstarch into the reserved cold water, add it and boil 1 min.",
+   "Split the potato and pour the hot gravy over it."
+  ]
+ },
+ {
+  "group": "batch5",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Broccoli & Skim 'Cheese-less' Sauce Baked Potato",
+  "serves": 1,
+  "serving": "1 potato + topping",
+  "ingredients": [
+   {
+    "ndb": "11353",
+    "sr28_description": "Potatoes, russet, flesh and skin, raw",
+    "grams": 170,
+    "household": "1 small-medium russet, ~6 oz raw",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "11092",
+    "sr28_description": "Broccoli, frozen, chopped, unprepared",
+    "grams": 60,
+    "household": "2/3 cup frozen chopped",
+    "fat_g_per_100g": 0.29
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 122,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "20027",
+    "sr28_description": "Cornstarch",
+    "grams": 8,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.05
+   },
+   {
+    "ndb": "02020",
+    "sr28_description": "Spices, garlic powder",
+    "grams": 0.5,
+    "household": "scant 1/4 tsp",
+    "fat_g_per_100g": 0.73
+   },
+   {
+    "ndb": "02026",
+    "sr28_description": "Spices, onion powder",
+    "grams": 0.5,
+    "household": "scant 1/4 tsp",
+    "fat_g_per_100g": 1.04
+   },
+   {
+    "ndb": "02043",
+    "sr28_description": "Spices, turmeric, ground",
+    "grams": 0.2,
+    "household": "pinch (color)",
+    "fat_g_per_100g": 3.25
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.4,
+    "household": "pinch",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Bake the scrubbed russet at 425 °F for 45–60 min until tender (no oil).",
+   "Boil the frozen chopped broccoli 5–6 min until tender and steaming hot; drain. The cooking water is poured off and not counted (A45).",
+   "Whisk the cornstarch, garlic powder, onion powder, turmeric and salt into the cold skim milk. Bring to a boil, stirring, and boil 1 min until thick.",
+   "Split the potato, top it with the broccoli and pour on the hot sauce."
+  ]
+ },
+ {
+  "group": "batch5",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Salt & Vinegar Baked Potato Crisps (no oil)",
+  "serves": 3,
+  "serving": "~1 cup crisps (1/3 of batch)",
+  "ingredients": [
+   {
+    "ndb": "11353",
+    "sr28_description": "Potatoes, russet, flesh and skin, raw",
+    "grams": 300,
+    "household": "2 small russets",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "02053",
+    "sr28_description": "Vinegar, distilled",
+    "grams": 30,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Scrub the russets and slice them 1/16 inch thick on a mandoline. Toss with the vinegar and salt and let stand 10 min.",
+   "Lay the slices in one layer on parchment-lined sheets (no spray) and bake at 400 °F for 15–25 min, rotating the pans, until golden and crisp. Pull out any thin slices that brown early. Cool on the pan."
+  ]
+ },
+ {
+  "group": "batch5",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Smoky Crimini 'Jerky' Chips",
+  "serves": 4,
+  "serving": "1/4 of batch (~1/3 cup)",
+  "ingredients": [
+   {
+    "ndb": "11266",
+    "sr28_description": "Mushrooms, brown, italian, or crimini, raw",
+    "grams": 340,
+    "household": "12 oz",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "16424",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "grams": 32,
+    "household": "2 Tbsp low-sodium soy sauce",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "02069",
+    "sr28_description": "Vinegar, balsamic",
+    "grams": 16,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02028",
+    "sr28_description": "Spices, paprika",
+    "grams": 0.5,
+    "household": "scant 1/4 tsp smoked paprika",
+    "fat_g_per_100g": 12.89
+   },
+   {
+    "ndb": "02020",
+    "sr28_description": "Spices, garlic powder",
+    "grams": 1,
+    "household": "1/3 tsp",
+    "fat_g_per_100g": 0.73
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.2,
+    "household": "pinch",
+    "fat_g_per_100g": 3.26
+   }
+  ],
+  "method": [
+   "Slice the crimini mushrooms 1/4 inch thick. Toss with the shoyu, balsamic, smoked paprika, garlic powder and pepper.",
+   "Spread on parchment and bake at 250 °F for 1 1/2–2 h, turning once, until dark, chewy and dry at the edges. Cool, then refrigerate airtight and eat within 2 days."
+  ]
+ },
+ {
+  "group": "batch5",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Toasted Garlic-Onion Corn Flake Snack Mix",
+  "serves": 3,
+  "serving": "1 cup (1/3 of batch)",
+  "ingredients": [
+   {
+    "ndb": "08020",
+    "sr28_description": "Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes",
+    "grams": 84,
+    "household": "3 cups",
+    "fat_g_per_100g": 0.4
+   },
+   {
+    "ndb": "16424",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "grams": 16,
+    "household": "1 Tbsp low-sodium soy sauce",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 30,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02020",
+    "sr28_description": "Spices, garlic powder",
+    "grams": 1.6,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 0.73
+   },
+   {
+    "ndb": "02026",
+    "sr28_description": "Spices, onion powder",
+    "grams": 1.2,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 1.04
+   }
+  ],
+  "method": [
+   "Stir the shoyu, water, garlic powder and onion powder together. Toss with the corn flakes in a bowl until evenly damp.",
+   "Spread on parchment and bake at 250 °F for 15–20 min, stirring every 5 min, until dry and crisp. Cool and store airtight."
+  ]
+ },
+ {
+  "group": "batch5",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Jicama Oven Fries",
+  "serves": 4,
+  "serving": "~1 cup fries (1/4 of batch)",
+  "ingredients": [
+   {
+    "ndb": "11603",
+    "sr28_description": "Yambean (jicama), raw",
+    "grams": 500,
+    "household": "1 medium jicama, peeled",
+    "fat_g_per_100g": 0.09
+   },
+   {
+    "ndb": "02020",
+    "sr28_description": "Spices, garlic powder",
+    "grams": 1.6,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 0.73
+   },
+   {
+    "ndb": "02009",
+    "sr28_description": "Spices, chili powder",
+    "grams": 0.5,
+    "household": "scant 1/4 tsp",
+    "fat_g_per_100g": 14.28
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Peel the jicama, cut it into 1/2-inch sticks and boil 8 min; drain well and pat dry. The cooking water is poured off and not counted (A45).",
+   "Toss with the garlic powder, chili powder and salt. Bake on parchment at 425 °F for 25–30 min, turning once, until the edges brown. Jicama stays slightly crunchy."
+  ]
+ },
+ {
+  "group": "batch5",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Hot & Sour Soup (no tofu, egg-white ribbons)",
+  "serves": 4,
+  "serving": "~1 1/4 cups (1/4 of pot)",
+  "ingredients": [
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 950,
+    "household": "4 cups",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "11266",
+    "sr28_description": "Mushrooms, brown, italian, or crimini, raw",
+    "grams": 113,
+    "household": "4 oz sliced",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11028",
+    "sr28_description": "Bamboo shoots, canned, drained solids",
+    "grams": 130,
+    "household": "1 can (8 oz), drained (can liquid poured off), cut in strips",
+    "fat_g_per_100g": 0.4
+   },
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 60,
+    "household": "1 small, julienned",
+    "fat_g_per_100g": 0.24
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 6,
+    "household": "1 Tbsp grated",
+    "fat_g_per_100g": 0.75
+   },
+   {
+    "ndb": "02032",
+    "sr28_description": "Spices, pepper, white",
+    "grams": 1,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 2.12
+   },
+   {
+    "ndb": "16424",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "grams": 32,
+    "household": "2 Tbsp low-sodium soy sauce",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "02053",
+    "sr28_description": "Vinegar, distilled",
+    "grams": 45,
+    "household": "3 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 4,
+    "household": "1 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "20027",
+    "sr28_description": "Cornstarch",
+    "grams": 16,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.05
+   },
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 99,
+    "household": "3 large egg whites (pasteurized)",
+    "fat_g_per_100g": 0.17
+   },
+   {
+    "ndb": "11291",
+    "sr28_description": "Onions, spring or scallions (includes tops and bulb), raw",
+    "grams": 25,
+    "household": "1/4 cup sliced",
+    "fat_g_per_100g": 0.19
+   }
+  ],
+  "method": [
+   "Simmer the water with the sliced mushrooms, bamboo shoots, julienned carrot, ginger and white pepper 8 min.",
+   "Add the shoyu, vinegar and sugar. Whisk the cornstarch into 1/4 cup of the soup (cooled a little in a cup), stir it back in and simmer 1 min until lightly thickened.",
+   "Lower to a gentle simmer and slowly pour in the pasteurized egg whites, stirring once to form ribbons. Add the sliced scallions and simmer 2 min more, until the egg is firm (160 °F). Serve hot."
+  ]
+ },
+ {
+  "group": "batch5",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Crimini Mushroom 'Risotto' (skim milk, no butter or cheese)",
+  "serves": 4,
+  "serving": "~3/4 cup (1/4 of batch)",
+  "ingredients": [
+   {
+    "ndb": "20050",
+    "sr28_description": "Rice, white, medium-grain, raw, enriched",
+    "grams": 150,
+    "household": "3/4 cup raw (weighed DRY)",
+    "fat_g_per_100g": 0.58
+   },
+   {
+    "ndb": "11266",
+    "sr28_description": "Mushrooms, brown, italian, or crimini, raw",
+    "grams": 227,
+    "household": "8 oz sliced",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 80,
+    "household": "1/2 cup chopped",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 6,
+    "household": "2 cloves",
+    "fat_g_per_100g": 0.5
+   },
+   {
+    "ndb": "02042",
+    "sr28_description": "Spices, thyme, dried",
+    "grams": 0.5,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 7.43
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 122,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g_per_100g": 3.26
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 720,
+    "household": "3 cups, hot, divided",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Water-sauté the onion, garlic, sliced mushrooms and thyme in 1/4 cup of the measured water 6 min.",
+   "Add the RAW medium-grain rice and stir 1 min. Add the hot water 1/2 cup at a time, stirring often, until the rice is creamy and tender (about 20 min).",
+   "Stir in the skim milk and pepper and simmer 2 min more, stirring. Serve hot; chill leftovers within 2 h."
+  ]
+ },
+ {
+  "group": "batch5",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Southern Okra & Tomato Stew (no bacon)",
+  "serves": 5,
+  "serving": "~3/4 cup (1/5 of pot)",
+  "ingredients": [
+   {
+    "ndb": "11280",
+    "sr28_description": "Okra, frozen, unprepared",
+    "grams": 300,
+    "household": "10 oz bag, sliced",
+    "fat_g_per_100g": 0.25
+   },
+   {
+    "ndb": "11885",
+    "sr28_description": "Tomatoes, red, ripe, canned, packed in tomato juice, no salt added",
+    "grams": 411,
+    "household": "1 can (14.5 oz)",
+    "fat_g_per_100g": 0.25
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 120,
+    "household": "3/4 cup chopped",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 6,
+    "household": "2 cloves",
+    "fat_g_per_100g": 0.5
+   },
+   {
+    "ndb": "02042",
+    "sr28_description": "Spices, thyme, dried",
+    "grams": 0.3,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 7.43
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g_per_100g": 3.26
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 120,
+    "household": "1/2 cup, divided",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Water-sauté the onion and garlic with the thyme and pepper in 1/4 cup of the water, 4 min.",
+   "Add the frozen okra, tomatoes with their juice, the rest of the water and the salt. Simmer covered 20 min, until the okra is tender."
+  ]
+ },
+ {
+  "group": "batch5",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Braised Butternut Squash in Quick Tomato Sauce",
+  "serves": 4,
+  "serving": "~3/4 cup (1/4 of batch)",
+  "ingredients": [
+   {
+    "ndb": "11487",
+    "sr28_description": "Squash, winter, butternut, frozen, unprepared",
+    "grams": 400,
+    "household": "14 oz frozen cubes",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11547",
+    "sr28_description": "Tomato products, canned, puree, without salt added",
+    "grams": 300,
+    "household": "1 1/4 cups no-salt tomato puree",
+    "fat_g_per_100g": 0.21
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 80,
+    "household": "1/2 cup chopped",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 6,
+    "household": "2 cloves",
+    "fat_g_per_100g": 0.5
+   },
+   {
+    "ndb": "02027",
+    "sr28_description": "Spices, oregano, dried",
+    "grams": 0.5,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 4.28
+   },
+   {
+    "ndb": "02003",
+    "sr28_description": "Spices, basil, dried",
+    "grams": 0.5,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 4.07
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 4,
+    "household": "1 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 120,
+    "household": "1/2 cup, divided",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Water-sauté the onion and garlic with the oregano and basil in 2 Tbsp of the water 4 min.",
+   "Add the frozen butternut cubes, tomato puree, sugar, salt and the remaining water. Cover and simmer 15–20 min, stirring twice, until the squash is tender and the sauce is thick. Serve hot; chill leftovers within 2 h."
+  ]
+ },
+ {
+  "group": "batch5",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Rutabaga-Potato Mash",
+  "serves": 4,
+  "serving": "~3/4 cup (1/4 of batch)",
+  "ingredients": [
+   {
+    "ndb": "11435",
+    "sr28_description": "Rutabagas, raw",
+    "grams": 300,
+    "household": "1 small, peeled",
+    "fat_g_per_100g": 0.16
+   },
+   {
+    "ndb": "11353",
+    "sr28_description": "Potatoes, russet, flesh and skin, raw",
+    "grams": 300,
+    "household": "2 small",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 120,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g_per_100g": 3.26
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Peel and cube the rutabaga and potatoes. Boil the rutabaga 10 min, add the potatoes and boil 15 min more, until both are very tender; drain. The cooking water is poured off and not counted (A45).",
+   "Heat the skim milk with the pepper and salt until steaming. Mash it into the vegetables."
+  ]
+ },
+ {
+  "group": "batch5",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Sauerkraut, Apple & Potato Skillet",
+  "serves": 4,
+  "serving": "~1 cup (1/4 of batch)",
+  "ingredients": [
+   {
+    "ndb": "11355",
+    "sr28_description": "Potatoes, red, flesh and skin, raw",
+    "grams": 450,
+    "household": "3 medium, diced",
+    "fat_g_per_100g": 0.14
+   },
+   {
+    "ndb": "11439",
+    "sr28_description": "Sauerkraut, canned, solids and liquids",
+    "grams": 240,
+    "household": "1 cup",
+    "fat_g_per_100g": 0.14
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 120,
+    "household": "1 small, sliced",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "09003",
+    "sr28_description": "Apples, raw, with skin",
+    "grams": 120,
+    "household": "1 small, diced",
+    "fat_g_per_100g": 0.17
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g_per_100g": 3.26
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 120,
+    "household": "1/2 cup, divided",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Boil the diced red potatoes 10 min until just tender; drain. The cooking water is poured off and not counted (A45).",
+   "Water-sauté the onion and the diced apple with the pepper in 1/4 cup of the water 5 min. Add the sauerkraut with its liquid, the potatoes and the rest of the water. Cover and simmer 10 min, stirring once, until everything is steaming hot."
+  ]
+ },
+ {
+  "group": "batch5",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Simmered Daikon with Ginger & Scallion (nimono-style)",
+  "serves": 4,
+  "serving": "~3/4 cup (1/4 of batch)",
+  "ingredients": [
+   {
+    "ndb": "11430",
+    "sr28_description": "Radishes, oriental, raw",
+    "grams": 500,
+    "household": "1 medium daikon, peeled",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 360,
+    "household": "1 1/2 cups",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 6,
+    "household": "1 Tbsp sliced",
+    "fat_g_per_100g": 0.75
+   },
+   {
+    "ndb": "16424",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "grams": 32,
+    "household": "2 Tbsp low-sodium soy sauce",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 8,
+    "household": "2 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "11291",
+    "sr28_description": "Onions, spring or scallions (includes tops and bulb), raw",
+    "grams": 25,
+    "household": "1/4 cup sliced",
+    "fat_g_per_100g": 0.19
+   }
+  ],
+  "method": [
+   "Peel the daikon and cut it into 3/4-inch half-moons. Simmer covered in the water with the ginger, shoyu and sugar 25–30 min, until a knife slides through.",
+   "Add the sliced scallions and simmer 2 min more. Serve hot with the cooking liquid."
+  ]
+ },
+ {
+  "group": "batch5",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Steamed Kohlrabi & Carrot Coins with Dill",
+  "serves": 4,
+  "serving": "~3/4 cup (1/4 of batch)",
+  "ingredients": [
+   {
+    "ndb": "11241",
+    "sr28_description": "Kohlrabi, raw",
+    "grams": 400,
+    "household": "2 medium bulbs, peeled",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 200,
+    "household": "3 medium",
+    "fat_g_per_100g": 0.24
+   },
+   {
+    "ndb": "09153",
+    "sr28_description": "Lemon juice from concentrate, canned or bottled",
+    "grams": 15,
+    "household": "1 Tbsp bottled pasteurized",
+    "fat_g_per_100g": 0.07
+   },
+   {
+    "ndb": "02017",
+    "sr28_description": "Spices, dill weed, dried",
+    "grams": 1,
+    "household": "1 tsp",
+    "fat_g_per_100g": 4.36
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Peel the kohlrabi and cut it and the carrots into 1/4-inch coins. Steam over boiling water 8–10 min until tender. The steaming water is poured off and not counted (A45).",
+   "Move to a skillet with the bottled lemon juice, dried dill and salt and toss over medium heat 1–2 min until the liquid is absorbed."
   ]
  }
 ]

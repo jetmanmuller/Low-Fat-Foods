@@ -1,7 +1,7 @@
 {
  "source_ref": "364697f",
  "source_commit": "364697f",
- "crosscheck_commit": "ecb23cd",
+ "crosscheck_commit": "a8e22c4",
  "count": 196,
  "schema": "E6 + extras",
  "records": [
@@ -158,7 +158,7 @@
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
    "dry_basis_after_swaps": null,
-   "e_nfs": "N-OK"
+   "e_nfs": "N-CARE-TEAM"
   },
   {
    "slug": "egg-white-garden-scramble",
@@ -1036,7 +1036,7 @@
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
    "dry_basis_after_swaps": null,
-   "e_nfs": "N-OK"
+   "e_nfs": "N-CARE-TEAM"
   },
   {
    "slug": "lemon-yogurt-chiffon",
@@ -1539,7 +1539,7 @@
    "fat_per_serving_after_swaps": 0.2,
    "dry_basis_now": null,
    "dry_basis_after_swaps": null,
-   "e_nfs": "N-CARE-TEAM"
+   "e_nfs": "N-OK"
   },
   {
    "slug": "cucumber-mint-lime-agua-fresca",

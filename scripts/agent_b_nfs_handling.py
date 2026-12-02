@@ -96,6 +96,10 @@ LABEL_NOTES = {
     "19867": "sealed commercial carton, not soft-serve",
 }
 _set("SHELF*", "19296")  # honey: SHELF only with the commercial-pasteurized label condition
+# Batch-5 additions (B's own NFS-built recipes; not used by E's pages, so the E cross-check outputs don't change)
+_set("SHELF", "11028", "11439", "11547", "20050")     # canned bamboo shoots, sauerkraut, tomato puree; dry rice (always cooked)
+_set("NEVER-RAW", "11266", "11092", "11241")          # crimini mushrooms; frozen broccoli; kohlrabi (crucifer)
+_set("COOK", "11603", "11280", "11435", "11430", "11487", "02017")  # jicama, frozen okra, rutabaga, daikon, frozen butternut, dried dill
 
 SWAPS = {"09152": ("09153", "lemon juice, bottled"), "09160": ("09161", "lime juice, bottled"),
          "09206": ("09209", "orange juice, chilled pasteurized")}
@@ -300,7 +304,9 @@ def main() -> None:
           "cranberry-orange-relish": "E turned it into a cooked relish → N-OK accepted; storage '1 week' still needs the care-team rule",
           "green-chile-cucumber-salsa-verde": "E simmers the cucumber too → N-OK accepted",
           "orange-thyme-beets": "E simmers the orange 2 min → N-OK accepted",
-          "cucumber-radish-spearmint-crunch": "agree on care team; E treats radish as washed-raw"}
+          "cucumber-radish-spearmint-crunch": "agree on care team; E treats radish as washed-raw",
+          "egg-white-crepes-strawberries": "E @a8e22c4: thin crêpes can't be probed for 160 °F (A41) → care team. B accepts. "
+                                           "The headline still says 'washed and peeled raw produce'; the real reason is the egg temperature (same point as D27 on the meringue)"}
     md += [f"| {s} | {e} | {b} | {XC.get(s, '')} |" for s, e, b in xdiff] + [""]
     md += ["### Follow-ups for E (from reading the edited pages)", ""]
     md += [f"- **{k}**: {v}" for k, v in E_FOLLOWUPS] + [""]
