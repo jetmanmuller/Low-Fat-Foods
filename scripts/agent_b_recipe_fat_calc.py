@@ -35,18 +35,18 @@ RECIPES = [
     {
         "name": "Egg-White Garden Scramble",
         "serves": 1,
-        "serving": "1 plate (~290 g)",
+        "serving": "1 plate (~240 g)",
         "method": [
             "Heat a nonstick skillet over medium heat with 2 Tbsp water (no oil, no spray).",
             "Soften onion 2 min; add spinach until wilted.",
-            "Pour in the pasteurized carton/frozen egg whites (USDA 0.00 g fat); stir gently until set. Top with tomato and salsa.",
-            "Fresh-cracked whites (0.17 g/100 g) instead give ~0.58 g — use carton whites to stay under 0.5 g.",
+            "Pour in the egg whites and stir gently until set. Top with tomato and salsa.",
+            "Calculated with fresh shell-egg whites (0.17 g/100 g), the conservative value. It does not rely on the 0.00 g frozen-pasteurized entry, so carton, frozen or fresh whites all stay under 0.5 g at this amount (per C10).",
         ],
         "ingredients": [
-            ("Egg, white, raw, frozen, pasteurized", 132, "1/2 cup pasteurized liquid egg whites"),
+            ("Egg, white, raw, fresh", 99, "3 large egg whites"),
             ("Spinach, raw", 30, "1 cup"),
             ("Onions, raw", 20, "2 Tbsp chopped"),
-            ("Tomatoes, red, ripe, raw, year round average", 90, "1/2 cup chopped"),
+            ("Tomatoes, red, ripe, raw, year round average", 45, "1/4 cup chopped"),
             ("Sauce, salsa, ready-to-serve", 18, "1 Tbsp"),
             (W, 30, "2 Tbsp water for the pan"),
         ],
@@ -54,7 +54,7 @@ RECIPES = [
     {
         "name": "Adzuki Bean & Rice Bowl with Pico de Gallo",
         "serves": 4,
-        "serving": "1 bowl: ~1/2 cup beans + 1/2 cup rice + pico",
+        "serving": "1/4 of batch: ~57 g (1/4 cup) beans + 79 g (1/2 cup) rice + ~100 g pico; weigh equal quarters",
         "method": [
             "Pico: combine tomatoes, onion, cilantro, jalapeño, lime juice, pinch of salt.",
             "Warm beans with garlic powder, onion powder and a splash of water. Serve over rice, topped with pico.",

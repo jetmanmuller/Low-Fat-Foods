@@ -8,7 +8,7 @@ W = "Beverages, water, tap, municipal"
 SKIM = "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)"
 SKIM_YOG = "Yogurt, plain, skim milk, 13 grams protein per 8 ounce"
 FF_SOUR = "Sour cream, fat free"
-EW = "Egg, white, raw, frozen, pasteurized"
+EW = "Egg, white, raw, fresh"  # conservative (0.17 g/100 g); per C10 not the 0.00 frozen entry
 EGG_SUB = "Egg substitute, liquid or frozen, fat free"
 
 MORE = [
@@ -34,14 +34,14 @@ MORE = [
         "serving": "~1 1/2 cups",
         "method": [
             "Dice boiled potatoes (leftovers work). Brown them in a hot nonstick skillet with 2–3 Tbsp water, adding splashes as it evaporates, 8 min.",
-            "Add onion and pepper and cook 4 min. Pour in the pasteurized whites and stir until set.",
+            "Add onion and pepper and cook 4 min. Pour in the egg whites and stir until set.",
             "Season with salt and smoked paprika.",
         ],
         "ingredients": [
             ("Potatoes, boiled, cooked in skin, flesh, without salt", 300, "2 medium, diced"),
             ("Onions, raw", 80, "1/2 cup chopped"),
-            ("Peppers, sweet, green, raw", 149, "1 cup chopped"),
-            (EW, 264, "1 cup pasteurized liquid egg whites"),
+            ("Peppers, sweet, green, raw", 75, "1/2 cup chopped"),
+            (EW, 198, "6 large egg whites"),
             ("Spices, paprika", 0.5, "scant 1/4 tsp smoked paprika"),
             ("Salt, table", 1.5, "1/4 tsp"),
             (W, 45, "3 Tbsp water for the pan"),
@@ -60,7 +60,7 @@ MORE = [
         "ingredients": [
             ("Wheat flour, white, all-purpose, enriched, bleached", 62, "1/2 cup"),
             (SKIM, 183, "3/4 cup"),
-            (EW, 66, "1/4 cup pasteurized egg whites"),
+            (EW, 66, "2 large egg whites"),
             ("Sugars, granulated", 4, "1 tsp"),
             ("Salt, table", 0.75, "1/8 tsp"),
             ("Strawberries, raw", 152, "1 cup sliced"),
@@ -74,14 +74,14 @@ MORE = [
         "method": [
             "Soak the small pearl tapioca in the skim milk 30 min. Add the sugar and salt and bring to a gentle boil, stirring.",
             "Simmer 10 min until the pearls are clear.",
-            "Temper the pasteurized whites with 1/2 cup of the hot milk, stir them back in, and cook 2 min more to 160 °F. Off the heat, add the vanilla.",
+            "Temper the whites with 1/2 cup of the hot milk, stir them back in, and cook 2 min more to 160 °F. Off the heat, add the vanilla.",
             "Serve warm or chilled, with berries if you like (count them separately).",
         ],
         "ingredients": [
             ("Tapioca, pearl, dry", 40, "1/4 cup small pearl tapioca"),
             (SKIM, 488, "2 cups"),
             ("Sugars, granulated", 50, "1/4 cup"),
-            (EW, 66, "1/4 cup pasteurized egg whites"),
+            (EW, 66, "2 large egg whites"),
             ("Salt, table", 0.4, "pinch"),
             ("Vanilla extract", 4.2, "1 tsp"),
         ],
@@ -193,14 +193,14 @@ MORE = [
         "serves": 5,
         "serving": "~1 cup",
         "method": [
-            "Use cold, day-old short-grain rice. Scramble the pasteurized whites in a dry nonstick wok and set aside.",
+            "Use cold, day-old short-grain rice. Scramble the whites in a dry nonstick wok and set aside.",
             "Stir-fry the carrots, peas, garlic and ginger with splashes of water 3 min. Add the rice and low-sodium shoyu and toss until hot.",
             "Fold in the egg and scallions.",
-            "Shoyu is counted at 0.30 g/100 g per E3. Swap it for 2 Tbsp Worcestershire to go soy-free.",
+            "Shoyu is counted at 0.30 g/100 g per E3. For a soy-free version, use 1 Tbsp cider vinegar + 1/4 tsp salt instead (Worcestershire contains anchovy, so it is not used).",
         ],
         "ingredients": [
             ("Rice, white, short-grain, enriched, cooked", 474, "3 cups cooked"),
-            (EW, 132, "1/2 cup pasteurized egg whites"),
+            (EW, 132, "4 large egg whites"),
             ("Peas, green, frozen, cooked, boiled, drained, without salt", 134, "~3/4 cup"),
             ("Carrots, raw", 128, "1 cup diced"),
             ("Onions, spring or scallions (includes tops and bulb), raw", 50, "1/2 cup"),
@@ -388,7 +388,7 @@ MORE = [
         "serving": "~2/3 cup",
         "method": [
             "Toss the peaches, blueberries, cornstarch and half the sugar in an 8-inch dish.",
-            "Crush the corn flakes with the brown sugar and cinnamon, then moisten with the pasteurized egg white so it clumps. Scatter it over the fruit.",
+            "Crush the corn flakes with the brown sugar and cinnamon, then moisten with the egg white so it clumps. Scatter it over the fruit.",
             "Bake at 375 °F for 30 min until bubbling.",
         ],
         "ingredients": [
@@ -399,7 +399,7 @@ MORE = [
             ("Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes", 28, "1 cup flakes, crushed"),
             ("Sugars, brown", 27, "2 Tbsp"),
             ("Spices, cinnamon, ground", 1.3, "1/2 tsp"),
-            (EW, 33, "2 Tbsp pasteurized egg white"),
+            (EW, 33, "1 large egg white"),
         ],
     },
     {

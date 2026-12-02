@@ -18,16 +18,16 @@ Dried seed spices (cumin 22 %, mustard seed 36 %, nutmeg 36 %, celery seed 25 %,
 | [Tzatziki-Style Cucumber Yogurt Sauce](#tzatziki-style-cucumber-yogurt-sauce) | 1/4 cup (~50 g) | 0.087 | 0.044 | 1 | 97 | 21 | TRACE |
 | [Walden-Style Thousand Island (oil-free)](#walden-style-thousand-island-oil-free) | 2 Tbsp (~30 g) | 0.026 | 0.003 | 1 | 109 | 23 | TRACE |
 | [ADA Fruit-Sweetened BBQ Sauce (recalculated)](#ada-fruit-sweetened-bbq-sauce-recalculated) | 2 Tbsp | 0.073 | 0.013 | 0 | 137 | 22 | TRACE |
-| [Molasses-Tomato BBQ Sauce (big batch, no oil)](#molasses-tomato-bbq-sauce-big-batch-no-oil) | 2 Tbsp (~35 g) | 0.072 | 0.014 | 0 | 55 | 29 | TRACE |
+| [Molasses-Tomato BBQ Sauce (big batch, no oil)](#molasses-tomato-bbq-sauce-big-batch-no-oil) | 2 Tbsp (~35 g) | 0.072 | 0.014 | 0 | 45 | 29 | TRACE |
 | [Roasted Red Pepper Coulis (ADA, recalculated)](#roasted-red-pepper-coulis-ada-recalculated) | 1/4 cup | 0.183 | 0.017 | 0 | 2 | 19 | FAT-FREE |
 | [Oil-Free Marinara](#oil-free-marinara) | 1/2 cup (~120 g) | 0.322 | 0.051 | 0 | 261 | 43 | FAT-FREE |
-| [Pineapple 'Teriyaki-Style' Glaze (soy-free)](#pineapple-teriyaki-style-glaze-soy-free) | 2 Tbsp (~35 g) | 0.038 | 0.004 | 0 | 95 | 33 | TRACE |
+| [Pineapple 'Teriyaki-Style' Glaze (soy-free)](#pineapple-teriyaki-style-glaze-soy-free) | 2 Tbsp (~35 g) | 0.038 | 0.004 | 0 | 75 | 33 | TRACE |
 | [Sweet-and-Sour Sauce (oil-free)](#sweet-and-sour-sauce-oil-free) | 2 Tbsp (~33 g) | 0.024 | 0.002 | 0 | 41 | 36 | TRACE |
 | [Fresh Cranberry-Orange Relish](#fresh-cranberry-orange-relish) | 1/4 cup (~50 g) | 0.064 | 0.005 | 0 | 1 | 62 | TRACE |
 | [Cinnamon Applesauce (no sugar added)](#cinnamon-applesauce-no-sugar-added) | 1/2 cup (~120 g) | 0.182 | 0.030 | 0 | 1 | 65 | FAT-FREE |
 | [Quick Homemade Ketchup (no oil, lower sugar)](#quick-homemade-ketchup-no-oil-lower-sugar) | 1 Tbsp (~18 g) | 0.052 | 0.011 | 0 | 43 | 14 | TRACE |
 | [Horseradish Cream (sour-cream base)](#horseradish-cream-sour-cream-base) | 1 Tbsp (~17 g) | 0.014 | 0.002 | 1 | 28 | 12 | TRACE |
-| [Worcestershire-Citrus Vegetable Marinade](#worcestershire-citrus-vegetable-marinade) | 2 Tbsp (enough for ~1 cup vegetables) | 0.017 | 0.003 | 0 | 56 | 13 | TRACE |
+| [Balsamic-Citrus Vegetable Marinade (fish-free)](#balsamic-citrus-vegetable-marinade-fish-free) | 2 Tbsp (enough for ~1 cup vegetables) | 0.022 | 0.003 | 0 | 50 | 12 | TRACE |
 | [Pico de Gallo](#pico-de-gallo) | 1/4 cup (~55 g) | 0.112 | 0.019 | 0 | 76 | 14 | FAT-FREE |
 | [Mango-Pineapple Salsa](#mango-pineapple-salsa) | 1/4 cup (~50 g) | 0.134 | 0.026 | 0 | 1 | 28 | FAT-FREE |
 | [Green Chile-Cucumber Salsa Verde](#green-chile-cucumber-salsa-verde) | 1/4 cup (~50 g) | 0.078 | 0.008 | 0 | 100 | 11 | TRACE |
@@ -203,7 +203,7 @@ _Largest fat source: Spices, paprika (0.148 g of 0.292 g batch total)._
 
 ## Molasses-Tomato BBQ Sauce (big batch, no oil)
 
-Yield: 16 servings (2 Tbsp (~35 g); batch ≈ 564 g before cooking losses). **Per serving: 0.072 g fat, 0.014 g sat fat, 0 mg cholesterol, 55 mg sodium, 29 kcal, 0.5 g protein, 0.6 g fiber. Badge: TRACE.**
+Yield: 16 servings (2 Tbsp (~35 g); batch ≈ 563 g before cooking losses). **Per serving: 0.072 g fat, 0.014 g sat fat, 0 mg cholesterol, 45 mg sodium, 29 kcal, 0.5 g protein, 0.6 g fiber. Badge: TRACE.**
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---|---|---|
@@ -212,7 +212,7 @@ Yield: 16 servings (2 Tbsp (~35 g); batch ≈ 564 g before cooking losses). **Pe
 | 1/4 cup | 60 g | Vinegar, cider (02048) | 0.000 |
 | 2 Tbsp | 40 g | Molasses (19304) | 0.040 |
 | 2 Tbsp packed | 27 g | Sugars, brown (19334) | 0.000 |
-| 1 Tbsp | 17 g | Sauce, worcestershire (06971) | 0.000 |
+| 1 Tbsp balsamic (replaces Worcestershire, which contains anchovy) | 16 g | Vinegar, balsamic (02069) | 0.000 |
 | 1 tsp | 3.1 g | Spices, garlic powder (02020) | 0.023 |
 | 1 tsp | 2.4 g | Spices, onion powder (02026) | 0.025 |
 | 1/2 tsp smoked paprika | 1.15 g | Spices, paprika (02028) | 0.148 ⚠️ fatty spice |
@@ -268,14 +268,14 @@ _Largest fat source: Tomatoes, crushed, canned (2.223 g of 2.578 g batch total).
 
 ## Pineapple 'Teriyaki-Style' Glaze (soy-free)
 
-Yield: 8 servings (2 Tbsp (~35 g); batch ≈ 282 g before cooking losses). **Per serving: 0.038 g fat, 0.004 g sat fat, 0 mg cholesterol, 95 mg sodium, 33 kcal, 0.2 g protein, 0.1 g fiber. Badge: TRACE.**
+Yield: 8 servings (2 Tbsp (~35 g); batch ≈ 280 g before cooking losses). **Per serving: 0.038 g fat, 0.004 g sat fat, 0 mg cholesterol, 75 mg sodium, 33 kcal, 0.2 g protein, 0.1 g fiber. Badge: TRACE.**
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---|---|---|
 | 3/4 cup | 186 g | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (09273) | 0.223 |
 | 2 Tbsp packed | 27 g | Sugars, brown (19334) | 0.000 |
 | 2 Tbsp (or rice vinegar) | 30 g | Vinegar, cider (02048) | 0.000 |
-| 1 Tbsp | 17 g | Sauce, worcestershire (06971) | 0.000 |
+| 1 Tbsp | 16 g | Vinegar, balsamic (02069) | 0.000 |
 | 1 Tbsp grated | 6 g | Ginger root, raw (11216) | 0.045 |
 | 2 cloves | 6 g | Garlic, raw (11215) | 0.030 |
 | 1 Tbsp | 8 g | Cornstarch (20027) | 0.004 |
@@ -285,7 +285,7 @@ Yield: 8 servings (2 Tbsp (~35 g); batch ≈ 282 g before cooking losses). **Per
 
 1. Whisk the cornstarch into the cold pineapple juice. Add the remaining ingredients.
 2. Bring to a boil and stir 1–2 min until glossy and thick.
-3. For a salty-umami note without soy, Worcestershire (0 g) is used. It contains anchovy, so leave it out for a vegan version.
+3. Balsamic vinegar gives the depth here. Worcestershire is not used because it contains anchovy (fish, an E1 hard ban; per D13).
 4. Use it to glaze roasted vegetables, cellophane-noodle stir-fry, or baked sweet potato.
 
 _Largest fat source: Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (0.223 g of 0.302 g batch total)._
@@ -383,25 +383,26 @@ Yield: 8 servings (1 Tbsp (~17 g); batch ≈ 135 g before cooking losses). **Per
 
 _Largest fat source: Horseradish, prepared (0.103 g of 0.115 g batch total)._
 
-## Worcestershire-Citrus Vegetable Marinade
+## Balsamic-Citrus Vegetable Marinade (fish-free)
 
-Yield: 6 servings (2 Tbsp (enough for ~1 cup vegetables); batch ≈ 93 g before cooking losses). **Per serving: 0.017 g fat, 0.003 g sat fat, 0 mg cholesterol, 56 mg sodium, 13 kcal, 0.1 g protein, 0.0 g fiber. Badge: TRACE.**
+Yield: 6 servings (2 Tbsp (enough for ~1 cup vegetables); batch ≈ 91 g before cooking losses). **Per serving: 0.022 g fat, 0.003 g sat fat, 0 mg cholesterol, 50 mg sodium, 12 kcal, 0.1 g protein, 0.0 g fiber. Badge: TRACE.**
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---|---|---|
-| 2 Tbsp | 34 g | Sauce, worcestershire (06971) | 0.000 |
+| 2 Tbsp | 32 g | Vinegar, balsamic (02069) | 0.000 |
 | 2 Tbsp | 30 g | Lemon juice, raw (09152) | 0.072 |
-| 1 Tbsp | 16 g | Vinegar, balsamic (02069) | 0.000 |
+| 1 Tbsp | 15 g | Orange juice, raw (09206) | 0.030 |
 | 1 tsp | 7 g | Honey (19296) | 0.000 |
 | 2 cloves | 6 g | Garlic, raw (11215) | 0.030 |
+| 1/8 tsp | 0.75 g | Salt, table (02047) | 0.000 |
 
 **Method**
 
 1. Whisk the ingredients. Marinate sliced zucchini, peppers, onion or eggplant for 30 min.
 2. Then grill or roast on parchment with no oil.
-3. Worcestershire contains anchovy (a trace of fish). Swap in 1 Tbsp balsamic for a strict vegan version.
+3. Replaces the earlier Worcestershire version, because Worcestershire contains anchovy (D13).
 
-_Largest fat source: Lemon juice, raw (0.072 g of 0.102 g batch total)._
+_Largest fat source: Lemon juice, raw (0.072 g of 0.132 g batch total)._
 
 ## Pico de Gallo
 

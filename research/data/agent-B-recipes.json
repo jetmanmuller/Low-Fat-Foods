@@ -3,14 +3,14 @@
   "group": "meals",
   "name": "Egg-White Garden Scramble",
   "serves": 1,
-  "serving": "1 plate (~290 g)",
+  "serving": "1 plate (~240 g)",
   "ingredients": [
    {
-    "ndb": "01172",
-    "sr28_description": "Egg, white, raw, frozen, pasteurized",
-    "grams": 132,
-    "household": "1/2 cup pasteurized liquid egg whites",
-    "fat_g_per_100g": 0.0
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 99,
+    "household": "3 large egg whites",
+    "fat_g_per_100g": 0.17
    },
    {
     "ndb": "11457",
@@ -29,8 +29,8 @@
    {
     "ndb": "11529",
     "sr28_description": "Tomatoes, red, ripe, raw, year round average",
-    "grams": 90,
-    "household": "1/2 cup chopped",
+    "grams": 45,
+    "household": "1/4 cup chopped",
     "fat_g_per_100g": 0.2
    },
    {
@@ -51,15 +51,15 @@
   "method": [
    "Heat a nonstick skillet over medium heat with 2 Tbsp water (no oil, no spray).",
    "Soften onion 2 min; add spinach until wilted.",
-   "Pour in the pasteurized carton/frozen egg whites (USDA 0.00 g fat); stir gently until set. Top with tomato and salsa.",
-   "Fresh-cracked whites (0.17 g/100 g) instead give ~0.58 g — use carton whites to stay under 0.5 g."
+   "Pour in the egg whites and stir gently until set. Top with tomato and salsa.",
+   "Calculated with fresh shell-egg whites (0.17 g/100 g), the conservative value. It does not rely on the 0.00 g frozen-pasteurized entry, so carton, frozen or fresh whites all stay under 0.5 g at this amount (per C10)."
   ]
  },
  {
   "group": "meals",
   "name": "Adzuki Bean & Rice Bowl with Pico de Gallo",
   "serves": 4,
-  "serving": "1 bowl: ~1/2 cup beans + 1/2 cup rice + pico",
+  "serving": "1/4 of batch: ~57 g (1/4 cup) beans + 79 g (1/2 cup) rice + ~100 g pico; weigh equal quarters",
   "ingredients": [
    {
     "ndb": "16002",
@@ -1391,10 +1391,10 @@
     "fat_g_per_100g": 0.0
    },
    {
-    "ndb": "06971",
-    "sr28_description": "Sauce, worcestershire",
-    "grams": 17,
-    "household": "1 Tbsp",
+    "ndb": "02069",
+    "sr28_description": "Vinegar, balsamic",
+    "grams": 16,
+    "household": "1 Tbsp balsamic (replaces Worcestershire, which contains anchovy)",
     "fat_g_per_100g": 0.0
    },
    {
@@ -1568,9 +1568,9 @@
     "fat_g_per_100g": 0.0
    },
    {
-    "ndb": "06971",
-    "sr28_description": "Sauce, worcestershire",
-    "grams": 17,
+    "ndb": "02069",
+    "sr28_description": "Vinegar, balsamic",
+    "grams": 16,
     "household": "1 Tbsp",
     "fat_g_per_100g": 0.0
    },
@@ -1606,7 +1606,7 @@
   "method": [
    "Whisk the cornstarch into the cold pineapple juice. Add the remaining ingredients.",
    "Bring to a boil and stir 1–2 min until glossy and thick.",
-   "For a salty-umami note without soy, Worcestershire (0 g) is used. It contains anchovy, so leave it out for a vegan version.",
+   "Balsamic vinegar gives the depth here. Worcestershire is not used because it contains anchovy (fish, an E1 hard ban; per D13).",
    "Use it to glaze roasted vegetables, cellophane-noodle stir-fry, or baked sweet potato."
   ]
  },
@@ -1845,14 +1845,14 @@
  },
  {
   "group": "sauces_drinks_snacks",
-  "name": "Worcestershire-Citrus Vegetable Marinade",
+  "name": "Balsamic-Citrus Vegetable Marinade (fish-free)",
   "serves": 6,
   "serving": "2 Tbsp (enough for ~1 cup vegetables)",
   "ingredients": [
    {
-    "ndb": "06971",
-    "sr28_description": "Sauce, worcestershire",
-    "grams": 34,
+    "ndb": "02069",
+    "sr28_description": "Vinegar, balsamic",
+    "grams": 32,
     "household": "2 Tbsp",
     "fat_g_per_100g": 0.0
    },
@@ -1864,11 +1864,11 @@
     "fat_g_per_100g": 0.24
    },
    {
-    "ndb": "02069",
-    "sr28_description": "Vinegar, balsamic",
-    "grams": 16,
+    "ndb": "09206",
+    "sr28_description": "Orange juice, raw",
+    "grams": 15,
     "household": "1 Tbsp",
-    "fat_g_per_100g": 0.0
+    "fat_g_per_100g": 0.2
    },
    {
     "ndb": "19296",
@@ -1883,12 +1883,19 @@
     "grams": 6,
     "household": "2 cloves",
     "fat_g_per_100g": 0.5
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.75,
+    "household": "1/8 tsp",
+    "fat_g_per_100g": 0.0
    }
   ],
   "method": [
    "Whisk the ingredients. Marinate sliced zucchini, peppers, onion or eggplant for 30 min.",
    "Then grill or roast on parchment with no oil.",
-   "Worcestershire contains anchovy (a trace of fish). Swap in 1 Tbsp balsamic for a strict vegan version."
+   "Replaces the earlier Worcestershire version, because Worcestershire contains anchovy (D13)."
   ]
  },
  {
@@ -2703,16 +2710,16 @@
    {
     "ndb": "11333",
     "sr28_description": "Peppers, sweet, green, raw",
-    "grams": 149,
-    "household": "1 cup chopped",
+    "grams": 75,
+    "household": "1/2 cup chopped",
     "fat_g_per_100g": 0.17
    },
    {
-    "ndb": "01172",
-    "sr28_description": "Egg, white, raw, frozen, pasteurized",
-    "grams": 264,
-    "household": "1 cup pasteurized liquid egg whites",
-    "fat_g_per_100g": 0.0
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 198,
+    "household": "6 large egg whites",
+    "fat_g_per_100g": 0.17
    },
    {
     "ndb": "02028",
@@ -2738,7 +2745,7 @@
   ],
   "method": [
    "Dice boiled potatoes (leftovers work). Brown them in a hot nonstick skillet with 2–3 Tbsp water, adding splashes as it evaporates, 8 min.",
-   "Add onion and pepper and cook 4 min. Pour in the pasteurized whites and stir until set.",
+   "Add onion and pepper and cook 4 min. Pour in the egg whites and stir until set.",
    "Season with salt and smoked paprika."
   ]
  },
@@ -2763,11 +2770,11 @@
     "fat_g_per_100g": 0.08
    },
    {
-    "ndb": "01172",
-    "sr28_description": "Egg, white, raw, frozen, pasteurized",
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
     "grams": 66,
-    "household": "1/4 cup pasteurized egg whites",
-    "fat_g_per_100g": 0.0
+    "household": "2 large egg whites",
+    "fat_g_per_100g": 0.17
    },
    {
     "ndb": "19335",
@@ -2833,11 +2840,11 @@
     "fat_g_per_100g": 0.0
    },
    {
-    "ndb": "01172",
-    "sr28_description": "Egg, white, raw, frozen, pasteurized",
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
     "grams": 66,
-    "household": "1/4 cup pasteurized egg whites",
-    "fat_g_per_100g": 0.0
+    "household": "2 large egg whites",
+    "fat_g_per_100g": 0.17
    },
    {
     "ndb": "02047",
@@ -2857,7 +2864,7 @@
   "method": [
    "Soak the small pearl tapioca in the skim milk 30 min. Add the sugar and salt and bring to a gentle boil, stirring.",
    "Simmer 10 min until the pearls are clear.",
-   "Temper the pasteurized whites with 1/2 cup of the hot milk, stir them back in, and cook 2 min more to 160 °F. Off the heat, add the vanilla.",
+   "Temper the whites with 1/2 cup of the hot milk, stir them back in, and cook 2 min more to 160 °F. Off the heat, add the vanilla.",
    "Serve warm or chilled, with berries if you like (count them separately)."
   ]
  },
@@ -3245,11 +3252,11 @@
     "fat_g_per_100g": 0.19
    },
    {
-    "ndb": "01172",
-    "sr28_description": "Egg, white, raw, frozen, pasteurized",
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
     "grams": 132,
-    "household": "1/2 cup pasteurized egg whites",
-    "fat_g_per_100g": 0.0
+    "household": "4 large egg whites",
+    "fat_g_per_100g": 0.17
    },
    {
     "ndb": "11313",
@@ -3302,10 +3309,10 @@
    }
   ],
   "method": [
-   "Use cold, day-old short-grain rice. Scramble the pasteurized whites in a dry nonstick wok and set aside.",
+   "Use cold, day-old short-grain rice. Scramble the whites in a dry nonstick wok and set aside.",
    "Stir-fry the carrots, peas, garlic and ginger with splashes of water 3 min. Add the rice and low-sodium shoyu and toss until hot.",
    "Fold in the egg and scallions.",
-   "Shoyu is counted at 0.30 g/100 g per E3. Swap it for 2 Tbsp Worcestershire to go soy-free."
+   "Shoyu is counted at 0.30 g/100 g per E3. For a soy-free version, use 1 Tbsp cider vinegar + 1/4 tsp salt instead (Worcestershire contains anchovy, so it is not used)."
   ]
  },
  {
@@ -3945,16 +3952,16 @@
     "fat_g_per_100g": 1.24
    },
    {
-    "ndb": "01172",
-    "sr28_description": "Egg, white, raw, frozen, pasteurized",
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
     "grams": 33,
-    "household": "2 Tbsp pasteurized egg white",
-    "fat_g_per_100g": 0.0
+    "household": "1 large egg white",
+    "fat_g_per_100g": 0.17
    }
   ],
   "method": [
    "Toss the peaches, blueberries, cornstarch and half the sugar in an 8-inch dish.",
-   "Crush the corn flakes with the brown sugar and cinnamon, then moisten with the pasteurized egg white so it clumps. Scatter it over the fruit.",
+   "Crush the corn flakes with the brown sugar and cinnamon, then moisten with the egg white so it clumps. Scatter it over the fruit.",
    "Bake at 375 °F for 30 min until bubbling."
   ]
  },

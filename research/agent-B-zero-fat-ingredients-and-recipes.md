@@ -51,7 +51,7 @@ Nutrition Facts** and the **USDA lab composition data**.
   sorghum, cane and malt syrups; stevia, sucralose, aspartame and saccharin; fruit-juice-sweetened jams;
   orange marmalade; sugar-free jelly.
 * **Seasonings and acids:** table salt; cider, balsamic, red wine and distilled vinegar;
-  Worcestershire sauce; imitation vanilla; taco and sazón seasoning mixes (but check the brand's label).
+  Worcestershire sauce (⚠️ contains anchovy, so it falls under E's fish ban; B's recipes do not use it); imitation vanilla; taco and sazón seasoning mixes (but check the brand's label).
 * **Desserts:** gelatin dessert (regular and sugar-free), plain gelatin (0.1 g), fat-free vanilla
   ice cream, fat-free vanilla pudding, ice pops (including sugar-free Popsicle), gumdrops, hard candy,
   marshmallows, fluffy white frosting mix.
@@ -185,7 +185,7 @@ These recipes have no oil, butter, nuts or yolk, but they are not literally fat-
 
 ### 5b. Original oil-free recipes, v2: all pass auditor E's strict < 0.5 g rule
 Full gram tables, yields and methods are in `agent-B-recipes-computed.md`. Changes from v1, following E1/E2:
-* the cod recipe is removed (no fish)
+* the cod recipe is removed (no fish), and Worcestershire is removed because it contains anchovy (D13)
 * water replaces broth
 * tamari is removed
 * plain skim yogurt (0.18) or fat-free sour cream (0.00) replaces nonfat Greek (0.39)
@@ -201,7 +201,7 @@ Full gram tables, yields and methods are in `agent-B-recipes-computed.md`. Chang
 | Angel Food Cake + Berry Compote | 1/12 cake | 0.276 | FAT-FREE |
 | Fat-Free Layered Bean Dip | ~1/3 cup | 0.310 | FAT-FREE |
 | Cellophane-Noodle Veg Stir-Fry (soy-free) | ~1½ cups | 0.341 | FAT-FREE |
-| Egg-White Garden Scramble (pasteurized whites) | 1 plate | 0.348 | FAT-FREE |
+| Egg-White Garden Scramble (3 fresh whites, conservative 0.17 value) | 1 plate | 0.426 | FAT-FREE |
 | Sweet Potato & Adzuki Stuffed Peppers | ½ pepper | 0.366 | FAT-FREE |
 | Mango-Pineapple Sorbet | ~½ cup | 0.368 | FAT-FREE |
 | Cream of Rice Apple-Cinnamon Bowl | 1 bowl | 0.414 | FAT-FREE |

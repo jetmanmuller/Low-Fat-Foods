@@ -12,8 +12,8 @@ Cholesterol note: cod carries dietary cholesterol (~61 mg/100 g) and is banned u
 
 | Recipe | Serving | Fat g/serving | Sat fat g | Chol mg | Sodium mg | kcal | Auditor-E badge |
 |---|---|---|---|---|---|---|---|
-| [Egg-White Garden Scramble](#egg-white-garden-scramble) | 1 plate (~290 g) | 0.348 | 0.056 | 0 | 381 | 100 | FAT-FREE |
-| [Adzuki Bean & Rice Bowl with Pico de Gallo](#adzuki-bean-rice-bowl-with-pico-de-gallo) | 1 bowl: ~1/2 cup beans + 1/2 cup rice + pico | 0.463 | 0.114 | 0 | 11 | 202 | FAT-FREE |
+| [Egg-White Garden Scramble](#egg-white-garden-scramble) | 1 plate (~240 g) | 0.426 | 0.044 | 0 | 320 | 80 | FAT-FREE |
+| [Adzuki Bean & Rice Bowl with Pico de Gallo](#adzuki-bean-rice-bowl-with-pico-de-gallo) | 1/4 of batch: ~57 g (1/4 cup) beans + 79 g (1/2 cup) rice + ~100 g pico; weigh equal quarters | 0.463 | 0.114 | 0 | 11 | 202 | FAT-FREE |
 | [Oil-Free Lentil & Vegetable Soup](#oil-free-lentil-vegetable-soup) | ~1 1/4 cups (~280 g) | 0.447 | 0.074 | 0 | 42 | 81 | FAT-FREE |
 | [Loaded Baked Potato (no butter, no cheese)](#loaded-baked-potato-no-butter-no-cheese) | 1 potato, topped | 0.439 | 0.103 | 5 | 567 | 241 | FAT-FREE |
 | [Cellophane-Noodle Vegetable Stir-Fry (oil-free, soy-free)](#cellophane-noodle-vegetable-stir-fry-oil-free-soy-free) | ~1 1/2 cups | 0.341 | 0.049 | 0 | 199 | 171 | FAT-FREE |
@@ -30,14 +30,14 @@ Cholesterol note: cod carries dietary cholesterol (~61 mg/100 g) and is banned u
 
 ## Egg-White Garden Scramble
 
-Yield: 1 servings (1 plate (~290 g); batch ≈ 320 g before cooking losses). **Per serving: 0.348 g fat, 0.056 g sat fat, 0 mg cholesterol, 381 mg sodium, 100 kcal, 15.6 g protein, 2.4 g fiber. Badge: FAT-FREE.**
+Yield: 1 servings (1 plate (~240 g); batch ≈ 242 g before cooking losses). **Per serving: 0.426 g fat, 0.044 g sat fat, 0 mg cholesterol, 320 mg sodium, 80 kcal, 12.5 g protein, 1.9 g fiber. Badge: FAT-FREE.**
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---|---|---|
-| 1/2 cup pasteurized liquid egg whites | 132 g | Egg, white, raw, frozen, pasteurized (01172) | 0.000 |
+| 3 large egg whites | 99 g | Egg, white, raw, fresh (01124) | 0.168 |
 | 1 cup | 30 g | Spinach, raw (11457) | 0.117 |
 | 2 Tbsp chopped | 20 g | Onions, raw (11282) | 0.020 |
-| 1/2 cup chopped | 90 g | Tomatoes, red, ripe, raw, year round average (11529) | 0.180 |
+| 1/4 cup chopped | 45 g | Tomatoes, red, ripe, raw, year round average (11529) | 0.090 |
 | 1 Tbsp | 18 g | Sauce, salsa, ready-to-serve (06164) | 0.031 |
 | 2 Tbsp water for the pan | 30 g | Beverages, water, tap, municipal (14429) | 0.000 |
 
@@ -45,14 +45,14 @@ Yield: 1 servings (1 plate (~290 g); batch ≈ 320 g before cooking losses). **P
 
 1. Heat a nonstick skillet over medium heat with 2 Tbsp water (no oil, no spray).
 2. Soften onion 2 min; add spinach until wilted.
-3. Pour in the pasteurized carton/frozen egg whites (USDA 0.00 g fat); stir gently until set. Top with tomato and salsa.
-4. Fresh-cracked whites (0.17 g/100 g) instead give ~0.58 g — use carton whites to stay under 0.5 g.
+3. Pour in the egg whites and stir gently until set. Top with tomato and salsa.
+4. Calculated with fresh shell-egg whites (0.17 g/100 g), the conservative value. It does not rely on the 0.00 g frozen-pasteurized entry, so carton, frozen or fresh whites all stay under 0.5 g at this amount (per C10).
 
-_Largest fat source: Tomatoes, red, ripe, raw, year round average (0.180 g of 0.348 g batch total)._
+_Largest fat source: Egg, white, raw, fresh (0.168 g of 0.426 g batch total)._
 
 ## Adzuki Bean & Rice Bowl with Pico de Gallo
 
-Yield: 4 servings (1 bowl: ~1/2 cup beans + 1/2 cup rice + pico; batch ≈ 947 g before cooking losses). **Per serving: 0.463 g fat, 0.114 g sat fat, 0 mg cholesterol, 11 mg sodium, 202 kcal, 7.4 g protein, 5.9 g fiber. Badge: FAT-FREE.**
+Yield: 4 servings (1/4 of batch: ~57 g (1/4 cup) beans + 79 g (1/2 cup) rice + ~100 g pico; weigh equal quarters; batch ≈ 947 g before cooking losses). **Per serving: 0.463 g fat, 0.114 g sat fat, 0 mg cholesterol, 11 mg sodium, 202 kcal, 7.4 g protein, 5.9 g fiber. Badge: FAT-FREE.**
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---|---|---|

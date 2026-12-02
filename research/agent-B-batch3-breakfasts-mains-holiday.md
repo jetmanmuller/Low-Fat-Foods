@@ -10,15 +10,15 @@ not assays, and the recipes are untested in a kitchen.
 | Recipe | Serving | Fat g/serving | Sat fat g | Chol mg | Sodium mg | kcal | Auditor-E badge |
 |---|---|---|---|---|---|---|---|
 | [Malt-O-Meal with Pears & Maple](#malt-o-meal-with-pears-maple) | 1 bowl | 0.313 | 0.031 | 0 | 6 | 204 | FAT-FREE |
-| [Potato, Pepper & Egg-White Breakfast Hash](#potato-pepper-egg-white-breakfast-hash) | ~1 1/2 cups | 0.349 | 0.104 | 0 | 524 | 225 | FAT-FREE |
-| [Egg-White Crêpes with Strawberries](#egg-white-crêpes-with-strawberries) | 2 crêpes + 1/3 cup berries | 0.403 | 0.074 | 1 | 161 | 138 | FAT-FREE |
-| [Stovetop Skim-Milk Tapioca Pudding (no yolk)](#stovetop-skim-milk-tapioca-pudding-no-yolk) | 1/2 cup | 0.100 | 0.069 | 2 | 118 | 137 | FAT-FREE |
+| [Potato, Pepper & Egg-White Breakfast Hash](#potato-pepper-egg-white-breakfast-hash) | ~1 1/2 cups | 0.454 | 0.083 | 0 | 465 | 206 | FAT-FREE |
+| [Egg-White Crêpes with Strawberries](#egg-white-crêpes-with-strawberries) | 2 crêpes + 1/3 cup berries | 0.441 | 0.074 | 1 | 160 | 139 | FAT-FREE |
+| [Stovetop Skim-Milk Tapioca Pudding (no yolk)](#stovetop-skim-milk-tapioca-pudding-no-yolk) | 1/2 cup | 0.128 | 0.069 | 2 | 118 | 137 | FAT-FREE |
 | [Cinnamon-Raisin Skim-Milk Rice Pudding](#cinnamon-raisin-skim-milk-rice-pudding) | ~2/3 cup | 0.223 | 0.098 | 2 | 52 | 159 | FAT-FREE |
 | [Oil-Free Ratatouille](#oil-free-ratatouille) | ~1 cup | 0.460 | 0.096 | 0 | 109 | 52 | FAT-FREE |
 | [Creamy Potato-Leek Soup (skim milk, no butter)](#creamy-potato-leek-soup-skim-milk-no-butter) | ~1 1/4 cups | 0.293 | 0.082 | 1 | 284 | 128 | FAT-FREE |
 | [Butternut Squash & Apple Soup](#butternut-squash-apple-soup) | ~1 cup | 0.253 | 0.059 | 1 | 224 | 111 | FAT-FREE |
 | [Meatless Borscht with Fat-Free Sour Cream](#meatless-borscht-with-fat-free-sour-cream) | ~1 1/2 cups + 2 Tbsp sour cream | 0.305 | 0.068 | 3 | 426 | 116 | FAT-FREE |
-| [Oil-Free Vegetable 'Fried' Rice with Egg Whites](#oil-free-vegetable-fried-rice-with-egg-whites) | ~1 cup | 0.367 | 0.080 | 0 | 314 | 177 | FAT-FREE |
+| [Oil-Free Vegetable 'Fried' Rice with Egg Whites](#oil-free-vegetable-fried-rice-with-egg-whites) | ~1 cup | 0.412 | 0.080 | 0 | 313 | 178 | FAT-FREE |
 | [Rice & Adzuki Stuffed Cabbage Rolls](#rice-adzuki-stuffed-cabbage-rolls) | 2 small rolls with sauce | 0.372 | 0.088 | 0 | 302 | 126 | FAT-FREE |
 | [No-Oil Oven 'Fries' with Homemade Ketchup](#no-oil-oven-fries-with-homemade-ketchup) | ~1 cup fries + 2 Tbsp ketchup | 0.297 | 0.080 | 0 | 315 | 188 | FAT-FREE |
 | [Garlic Potato-Cauliflower Mash (no butter)](#garlic-potato-cauliflower-mash-no-butter) | ~3/4 cup | 0.271 | 0.105 | 1 | 248 | 98 | FAT-FREE |
@@ -28,7 +28,7 @@ not assays, and the recipes are untested in a kitchen.
 | [Bread-Free Wild Rice & Apple 'Stuffing'](#bread-free-wild-rice-apple-stuffing) | ~3/4 cup | 0.299 | 0.056 | 0 | 159 | 81 | FAT-FREE |
 | [Skim 'Eggnog' (yolk-free, cooked)](#skim-eggnog-yolk-free-cooked) | 1 cup | 0.235 | 0.163 | 5 | 164 | 153 | FAT-FREE |
 | [Crustless Pumpkin Pie (no yolk, no cream)](#crustless-pumpkin-pie-no-yolk-no-cream) | 1/8 pie | 0.251 | 0.137 | 2 | 157 | 110 | FAT-FREE |
-| [Peach-Blueberry Crisp with Corn-Flake Topping (no butter)](#peach-blueberry-crisp-with-corn-flake-topping-no-butter) | ~2/3 cup | 0.128 | 0.017 | 0 | 48 | 109 | FAT-FREE |
+| [Peach-Blueberry Crisp with Corn-Flake Topping (no butter)](#peach-blueberry-crisp-with-corn-flake-topping-no-butter) | ~2/3 cup | 0.138 | 0.017 | 0 | 48 | 109 | FAT-FREE |
 | [Lemon Yogurt Chiffon (sugar-free gelatin)](#lemon-yogurt-chiffon-sugar-free-gelatin) | 1/2 cup | 0.121 | 0.073 | 1 | 71 | 40 | FAT-FREE |
 | [Fat-Free Vanilla 'Sundae' with Warm Pineapple-Ginger Sauce](#fat-free-vanilla-sundae-with-warm-pineapple-ginger-sauce) | 1/2 cup ice cream + 1/4 cup sauce | 0.056 | 0.005 | 0 | 70 | 148 | TRACE |
 
@@ -52,14 +52,14 @@ _Largest fat source: Cereals, MALT-O-MEAL, original, plain, prepared with water,
 
 ## Potato, Pepper & Egg-White Breakfast Hash
 
-Yield: 2 servings (~1 1/2 cups; batch ≈ 840 g before cooking losses). **Per serving: 0.349 g fat, 0.104 g sat fat, 0 mg cholesterol, 524 mg sodium, 225 kcal, 17.4 g protein, 4.7 g fiber. Badge: FAT-FREE.**
+Yield: 2 servings (~1 1/2 cups; batch ≈ 700 g before cooking losses). **Per serving: 0.454 g fat, 0.083 g sat fat, 0 mg cholesterol, 465 mg sodium, 206 kcal, 14.4 g protein, 4.1 g fiber. Badge: FAT-FREE.**
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---|---|---|
 | 2 medium, diced | 300 g | Potatoes, boiled, cooked in skin, flesh, without salt (11365) | 0.300 |
 | 1/2 cup chopped | 80 g | Onions, raw (11282) | 0.080 |
-| 1 cup chopped | 149 g | Peppers, sweet, green, raw (11333) | 0.253 |
-| 1 cup pasteurized liquid egg whites | 264 g | Egg, white, raw, frozen, pasteurized (01172) | 0.000 |
+| 1/2 cup chopped | 75 g | Peppers, sweet, green, raw (11333) | 0.128 |
+| 6 large egg whites | 198 g | Egg, white, raw, fresh (01124) | 0.337 |
 | scant 1/4 tsp smoked paprika | 0.5 g | Spices, paprika (02028) | 0.064 ⚠️ fatty spice |
 | 1/4 tsp | 1.5 g | Salt, table (02047) | 0.000 |
 | 3 Tbsp water for the pan | 45 g | Beverages, water, tap, municipal (14429) | 0.000 |
@@ -67,20 +67,20 @@ Yield: 2 servings (~1 1/2 cups; batch ≈ 840 g before cooking losses). **Per se
 **Method**
 
 1. Dice boiled potatoes (leftovers work). Brown them in a hot nonstick skillet with 2–3 Tbsp water, adding splashes as it evaporates, 8 min.
-2. Add onion and pepper and cook 4 min. Pour in the pasteurized whites and stir until set.
+2. Add onion and pepper and cook 4 min. Pour in the egg whites and stir until set.
 3. Season with salt and smoked paprika.
 
-_Largest fat source: Potatoes, boiled, cooked in skin, flesh, without salt (0.300 g of 0.698 g batch total)._
+_Largest fat source: Egg, white, raw, fresh (0.337 g of 0.909 g batch total)._
 
 ## Egg-White Crêpes with Strawberries
 
-Yield: 3 servings (2 crêpes + 1/3 cup berries; batch ≈ 476 g before cooking losses). **Per serving: 0.403 g fat, 0.074 g sat fat, 1 mg cholesterol, 161 mg sodium, 138 kcal, 6.8 g protein, 1.6 g fiber. Badge: FAT-FREE.**
+Yield: 3 servings (2 crêpes + 1/3 cup berries; batch ≈ 476 g before cooking losses). **Per serving: 0.441 g fat, 0.074 g sat fat, 1 mg cholesterol, 160 mg sodium, 139 kcal, 6.9 g protein, 1.6 g fiber. Badge: FAT-FREE.**
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---|---|---|
 | 1/2 cup | 62 g | Wheat flour, white, all-purpose, enriched, bleached (20081) | 0.608 |
 | 3/4 cup | 183 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.146 |
-| 1/4 cup pasteurized egg whites | 66 g | Egg, white, raw, frozen, pasteurized (01172) | 0.000 |
+| 2 large egg whites | 66 g | Egg, white, raw, fresh (01124) | 0.112 |
 | 1 tsp | 4 g | Sugars, granulated (19335) | 0.000 |
 | 1/8 tsp | 0.75 g | Salt, table (02047) | 0.000 |
 | 1 cup sliced | 152 g | Strawberries, raw (09316) | 0.456 |
@@ -93,18 +93,18 @@ Yield: 3 servings (2 crêpes + 1/3 cup berries; batch ≈ 476 g before cooking l
 3. Fill with sliced strawberries and dust with powdered sugar.
 4. White flour is 0.98 g/100 g. That is why bread and pancakes are hard: one slice of white bread is about 0.9 g.
 
-_Largest fat source: Wheat flour, white, all-purpose, enriched, bleached (0.608 g of 1.210 g batch total)._
+_Largest fat source: Wheat flour, white, all-purpose, enriched, bleached (0.608 g of 1.322 g batch total)._
 
 ## Stovetop Skim-Milk Tapioca Pudding (no yolk)
 
-Yield: 4 servings (1/2 cup; batch ≈ 649 g before cooking losses). **Per serving: 0.100 g fat, 0.069 g sat fat, 2 mg cholesterol, 118 mg sodium, 137 kcal, 5.8 g protein, 0.1 g fiber. Badge: FAT-FREE.**
+Yield: 4 servings (1/2 cup; batch ≈ 649 g before cooking losses). **Per serving: 0.128 g fat, 0.069 g sat fat, 2 mg cholesterol, 118 mg sodium, 137 kcal, 5.9 g protein, 0.1 g fiber. Badge: FAT-FREE.**
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---|---|---|
 | 1/4 cup small pearl tapioca | 40 g | Tapioca, pearl, dry (20068) | 0.008 |
 | 2 cups | 488 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.390 |
 | 1/4 cup | 50 g | Sugars, granulated (19335) | 0.000 |
-| 1/4 cup pasteurized egg whites | 66 g | Egg, white, raw, frozen, pasteurized (01172) | 0.000 |
+| 2 large egg whites | 66 g | Egg, white, raw, fresh (01124) | 0.112 |
 | pinch | 0.4 g | Salt, table (02047) | 0.000 |
 | 1 tsp | 4.2 g | Vanilla extract (02050) | 0.003 |
 
@@ -112,10 +112,10 @@ Yield: 4 servings (1/2 cup; batch ≈ 649 g before cooking losses). **Per servin
 
 1. Soak the small pearl tapioca in the skim milk 30 min. Add the sugar and salt and bring to a gentle boil, stirring.
 2. Simmer 10 min until the pearls are clear.
-3. Temper the pasteurized whites with 1/2 cup of the hot milk, stir them back in, and cook 2 min more to 160 °F. Off the heat, add the vanilla.
+3. Temper the whites with 1/2 cup of the hot milk, stir them back in, and cook 2 min more to 160 °F. Off the heat, add the vanilla.
 4. Serve warm or chilled, with berries if you like (count them separately).
 
-_Largest fat source: Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (0.390 g of 0.401 g batch total)._
+_Largest fat source: Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (0.390 g of 0.513 g batch total)._
 
 ## Cinnamon-Raisin Skim-Milk Rice Pudding
 
@@ -235,12 +235,12 @@ _Largest fat source: Beets, raw (0.680 g of 1.827 g batch total)._
 
 ## Oil-Free Vegetable 'Fried' Rice with Egg Whites
 
-Yield: 5 servings (~1 cup; batch ≈ 1007 g before cooking losses). **Per serving: 0.367 g fat, 0.080 g sat fat, 0 mg cholesterol, 314 mg sodium, 177 kcal, 7.4 g protein, 2.3 g fiber. Badge: FAT-FREE.**
+Yield: 5 servings (~1 cup; batch ≈ 1007 g before cooking losses). **Per serving: 0.412 g fat, 0.080 g sat fat, 0 mg cholesterol, 313 mg sodium, 178 kcal, 7.6 g protein, 2.3 g fiber. Badge: FAT-FREE.**
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---|---|---|
 | 3 cups cooked | 474 g | Rice, white, short-grain, enriched, cooked (20053) | 0.901 |
-| 1/2 cup pasteurized egg whites | 132 g | Egg, white, raw, frozen, pasteurized (01172) | 0.000 |
+| 4 large egg whites | 132 g | Egg, white, raw, fresh (01124) | 0.224 |
 | ~3/4 cup | 134 g | Peas, green, frozen, cooked, boiled, drained, without salt (11313) | 0.362 |
 | 1 cup diced | 128 g | Carrots, raw (11124) | 0.307 |
 | 1/2 cup | 50 g | Onions, spring or scallions (includes tops and bulb), raw (11291) | 0.095 |
@@ -251,12 +251,12 @@ Yield: 5 servings (~1 cup; batch ≈ 1007 g before cooking losses). **Per servin
 
 **Method**
 
-1. Use cold, day-old short-grain rice. Scramble the pasteurized whites in a dry nonstick wok and set aside.
+1. Use cold, day-old short-grain rice. Scramble the whites in a dry nonstick wok and set aside.
 2. Stir-fry the carrots, peas, garlic and ginger with splashes of water 3 min. Add the rice and low-sodium shoyu and toss until hot.
 3. Fold in the egg and scallions.
-4. Shoyu is counted at 0.30 g/100 g per E3. Swap it for 2 Tbsp Worcestershire to go soy-free.
+4. Shoyu is counted at 0.30 g/100 g per E3. For a soy-free version, use 1 Tbsp cider vinegar + 1/4 tsp salt instead (Worcestershire contains anchovy, so it is not used).
 
-_Largest fat source: Rice, white, short-grain, enriched, cooked (0.901 g of 1.836 g batch total)._
+_Largest fat source: Rice, white, short-grain, enriched, cooked (0.901 g of 2.060 g batch total)._
 
 ## Rice & Adzuki Stuffed Cabbage Rolls
 
@@ -457,7 +457,7 @@ _Largest fat source: Pumpkin, canned, without salt (1.190 g of 2.007 g batch tot
 
 ## Peach-Blueberry Crisp with Corn-Flake Topping (no butter)
 
-Yield: 6 servings (~2/3 cup; batch ≈ 770 g before cooking losses). **Per serving: 0.128 g fat, 0.017 g sat fat, 0 mg cholesterol, 48 mg sodium, 109 kcal, 1.6 g protein, 2.0 g fiber. Badge: FAT-FREE.**
+Yield: 6 servings (~2/3 cup; batch ≈ 770 g before cooking losses). **Per serving: 0.138 g fat, 0.017 g sat fat, 0 mg cholesterol, 48 mg sodium, 109 kcal, 1.7 g protein, 2.0 g fiber. Badge: FAT-FREE.**
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---|---|---|
@@ -468,15 +468,15 @@ Yield: 6 servings (~2/3 cup; batch ≈ 770 g before cooking losses). **Per servi
 | 1 cup flakes, crushed | 28 g | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (08020) | 0.112 |
 | 2 Tbsp | 27 g | Sugars, brown (19334) | 0.000 |
 | 1/2 tsp | 1.3 g | Spices, cinnamon, ground (02010) | 0.016 |
-| 2 Tbsp pasteurized egg white | 33 g | Egg, white, raw, frozen, pasteurized (01172) | 0.000 |
+| 1 large egg white | 33 g | Egg, white, raw, fresh (01124) | 0.056 |
 
 **Method**
 
 1. Toss the peaches, blueberries, cornstarch and half the sugar in an 8-inch dish.
-2. Crush the corn flakes with the brown sugar and cinnamon, then moisten with the pasteurized egg white so it clumps. Scatter it over the fruit.
+2. Crush the corn flakes with the brown sugar and cinnamon, then moisten with the egg white so it clumps. Scatter it over the fruit.
 3. Bake at 375 °F for 30 min until bubbling.
 
-_Largest fat source: Blueberries, raw (0.488 g of 0.771 g batch total)._
+_Largest fat source: Blueberries, raw (0.488 g of 0.827 g batch total)._
 
 ## Lemon Yogurt Chiffon (sugar-free gelatin)
 
