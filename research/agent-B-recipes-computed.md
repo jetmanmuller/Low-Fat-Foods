@@ -15,7 +15,7 @@ Cholesterol note: cod carries dietary cholesterol (~61 mg/100 g) and is banned u
 | Recipe | Serving | Fat g/serving | Sat fat g | Chol mg | Sodium mg | kcal | Auditor-E badge |
 |---|---|---|---|---|---|---|---|
 | [Egg-White Garden Scramble](#egg-white-garden-scramble) | 1 plate (~240 g) | 0.426 | 0.044 | 0 | 320 | 80 | FAT-FREE |
-| [Adzuki Bean & Rice Bowl with Pico de Gallo](#adzuki-bean-rice-bowl-with-pico-de-gallo) | 1/4 of batch: ~57 g (1/4 cup) beans + 79 g (1/2 cup) rice + ~100 g pico; weigh equal quarters | 0.463 | 0.114 | 0 | 11 | 202 | FAT-FREE |
+| [Adzuki Bean & Rice Bowl with Pico de Gallo](#adzuki-bean-rice-bowl-with-pico-de-gallo) | 1/4 of batch: ~29 g (2 Tbsp) beans + 79 g (1/2 cup) rice + ~100 g pico; divide each component equally | 0.434 | 0.104 | 0 | 8 | 165 | FAT-FREE |
 | [Oil-Free Lentil & Vegetable Soup](#oil-free-lentil-vegetable-soup) | ~1 1/4 cups (~280 g) | 0.447 | 0.074 | 0 | 42 | 81 | FAT-FREE |
 | [Loaded Baked Potato (no butter, no cheese)](#loaded-baked-potato-no-butter-no-cheese) | 1 potato, topped | 0.439 | 0.103 | 5 | 567 | 241 | FAT-FREE |
 | [Cellophane-Noodle Vegetable Stir-Fry (oil-free, soy-free)](#cellophane-noodle-vegetable-stir-fry-oil-free-soy-free) | ~1 1/2 cups | 0.341 | 0.049 | 0 | 199 | 171 | FAT-FREE |
@@ -26,7 +26,7 @@ Cholesterol note: cod carries dietary cholesterol (~61 mg/100 g) and is banned u
 | [Two-Ingredient-Style Mango-Pineapple Sorbet](#two-ingredient-style-mango-pineapple-sorbet) | ~1/2 cup | 0.368 | 0.080 | 0 | 2 | 88 | FAT-FREE |
 | [Fat-Free Layered Bean Dip](#fat-free-layered-bean-dip) | ~1/3 cup (88 g), with raw veg dippers | 0.310 | 0.073 | 0 | 371 | 58 | FAT-FREE |
 | [Cream of Rice Apple-Cinnamon Bowl](#cream-of-rice-apple-cinnamon-bowl) | 1 bowl | 0.414 | 0.121 | 1 | 30 | 208 | FAT-FREE |
-| [Red Bean & Green Chile Vegetable Chili (oil-free)](#red-bean-green-chile-vegetable-chili-oil-free) | ~1 1/4 cups (~300 g) | 0.434 | 0.092 | 0 | 168 | 144 | FAT-FREE |
+| [Red Bean & Green Chile Vegetable Chili (oil-free)](#red-bean-green-chile-vegetable-chili-oil-free) | ~1 1/4 cups (~300 g) | 0.405 | 0.081 | 0 | 166 | 107 | FAT-FREE |
 | [Sweet Potato & Adzuki Bean Stuffed Peppers](#sweet-potato-adzuki-bean-stuffed-peppers) | 1 stuffed pepper half | 0.366 | 0.121 | 0 | 269 | 156 | FAT-FREE |
 | [Creamy Lemon-Dill Yogurt Dressing (zero oil)](#creamy-lemon-dill-yogurt-dressing-zero-oil) | 2 Tbsp (~33 g) | 0.070 | 0.037 | 1 | 24 | 19 | TRACE |
 
@@ -56,11 +56,11 @@ _Largest fat source: Egg, white, raw, fresh (0.168 g of 0.426 g batch total)._
 
 ## Adzuki Bean & Rice Bowl with Pico de Gallo
 
-Yield: 4 servings (1/4 of batch: ~57 g (1/4 cup) beans + 79 g (1/2 cup) rice + ~100 g pico; weigh equal quarters; batch ≈ 947 g before cooking losses). **Per serving: 0.463 g fat, 0.114 g sat fat, 0 mg cholesterol, 11 mg sodium, 202 kcal, 7.4 g protein, 5.9 g fiber. Badge: FAT-FREE.**
+Yield: 4 servings (1/4 of batch: ~29 g (2 Tbsp) beans + 79 g (1/2 cup) rice + ~100 g pico; divide each component equally; batch ≈ 832 g before cooking losses). **Per serving: 0.434 g fat, 0.104 g sat fat, 0 mg cholesterol, 8 mg sodium, 165 kcal, 5.3 g protein, 3.8 g fiber. Badge: FAT-FREE.**
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---|---|---|
-| 1 cup cooked adzuki beans | 230 g | Beans, adzuki, mature seeds, cooked, boiled, without salt (16002) | 0.230 |
+| 1/2 cup cooked, drained adzuki beans | 115 g | Beans, adzuki, mature seeds, cooked, boiled, without salt (16002) | 0.115 |
 | 2 cups cooked | 316 g | Rice, white, long-grain, regular, unenriched, cooked without salt (20445) | 0.885 |
 | 1 1/2 cups chopped | 270 g | Tomatoes, red, ripe, raw, year round average (11529) | 0.540 |
 | 1/2 cup chopped | 80 g | Onions, raw (11282) | 0.080 |
@@ -77,7 +77,7 @@ Yield: 4 servings (1/4 of batch: ~57 g (1/4 cup) beans + 79 g (1/2 cup) rice + ~
 
 _Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
-_Largest fat source: Rice, white, long-grain, regular, unenriched, cooked without salt (0.885 g of 1.853 g batch total)._
+_Largest fat source: Rice, white, long-grain, regular, unenriched, cooked without salt (0.885 g of 1.738 g batch total)._
 
 ## Oil-Free Lentil & Vegetable Soup
 
@@ -308,11 +308,11 @@ _Largest fat source: Cereals, CREAM OF RICE, cooked with water, without salt (0.
 
 ## Red Bean & Green Chile Vegetable Chili (oil-free)
 
-Yield: 8 servings (~1 1/4 cups (~300 g); batch ≈ 2199 g before cooking losses). **Per serving: 0.434 g fat, 0.092 g sat fat, 0 mg cholesterol, 168 mg sodium, 144 kcal, 7.9 g protein, 8.4 g fiber. Badge: FAT-FREE.**
+Yield: 8 servings (~1 1/4 cups (~300 g); batch ≈ 1969 g before cooking losses). **Per serving: 0.405 g fat, 0.081 g sat fat, 0 mg cholesterol, 166 mg sodium, 107 kcal, 5.7 g protein, 6.3 g fiber. Badge: FAT-FREE.**
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---|---|---|
-| 3 cups cooked adzuki beans | 690 g | Beans, adzuki, mature seeds, cooked, boiled, without salt (16002) | 0.690 |
+| 2 cups cooked, drained adzuki beans | 460 g | Beans, adzuki, mature seeds, cooked, boiled, without salt (16002) | 0.460 |
 | 1 can (14.5 oz), no salt added | 411 g | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (11885) | 1.028 |
 | 1 can (10 oz) tomatoes & green chilies | 283 g | Tomatoes, red, ripe, canned, with green chilies (11537) | 0.226 |
 | 1 cup chopped | 160 g | Onions, raw (11282) | 0.160 |
@@ -328,12 +328,13 @@ Yield: 8 servings (~1 1/4 cups (~300 g); batch ≈ 2199 g before cooking losses)
 
 1. Water-sauté onion, pepper, zucchini, jalapeño and garlic in 1/4 cup of the measured water, 5 min.
 2. Add the chili powder, oregano, beans, both cans of tomatoes and the remaining water; simmer 30 min.
-3. Fat levers: adzuki/small red beans (0.10 g/100 g) replace black (0.35) and pinto (0.65) beans.
-4. One can is tomatoes-with-green-chilies (Ro-Tel style, 0.08 g/100 g), and the only seed spice is 1 tsp chili powder (14 % fat); cumin (22 %) is left out.
+3. Fat levers: adzuki beans (0.10 g/100 g cooked) replace black (0.35) and pinto (0.65) beans.
+4. Bean amount is sized to pass on cooked weight (0.10) AND on the dry-bean basis (0.53 g/100 g dry; ~171 g dry gives 460 g cooked) (per B8/A27).
+5. One can is tomatoes-with-green-chilies (Ro-Tel style, 0.08 g/100 g), and the only seed spice is 1 tsp chili powder (14 % fat); cumin (22 %) is left out.
 
 _Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, there are no optional extras or substitutions, and "season" or "everything" means the listed amounts. Serve equal shares by weight of the finished batch. Stir soups and stews well and split solids and liquid evenly; for assembled bowls, divide each component equally._
 
-_Largest fat source: Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (1.028 g of 3.473 g batch total)._
+_Largest fat source: Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (1.028 g of 3.243 g batch total)._
 
 ## Sweet Potato & Adzuki Bean Stuffed Peppers
 

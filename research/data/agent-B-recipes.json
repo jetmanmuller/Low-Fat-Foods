@@ -59,13 +59,13 @@
   "group": "meals",
   "name": "Adzuki Bean & Rice Bowl with Pico de Gallo",
   "serves": 4,
-  "serving": "1/4 of batch: ~57 g (1/4 cup) beans + 79 g (1/2 cup) rice + ~100 g pico; weigh equal quarters",
+  "serving": "1/4 of batch: ~29 g (2 Tbsp) beans + 79 g (1/2 cup) rice + ~100 g pico; divide each component equally",
   "ingredients": [
    {
     "ndb": "16002",
     "sr28_description": "Beans, adzuki, mature seeds, cooked, boiled, without salt",
-    "grams": 230,
-    "household": "1 cup cooked adzuki beans",
+    "grams": 115,
+    "household": "1/2 cup cooked, drained adzuki beans",
     "fat_g_per_100g": 0.1
    },
    {
@@ -710,8 +710,8 @@
    {
     "ndb": "16002",
     "sr28_description": "Beans, adzuki, mature seeds, cooked, boiled, without salt",
-    "grams": 690,
-    "household": "3 cups cooked adzuki beans",
+    "grams": 460,
+    "household": "2 cups cooked, drained adzuki beans",
     "fat_g_per_100g": 0.1
    },
    {
@@ -788,7 +788,8 @@
   "method": [
    "Water-sauté onion, pepper, zucchini, jalapeño and garlic in 1/4 cup of the measured water, 5 min.",
    "Add the chili powder, oregano, beans, both cans of tomatoes and the remaining water; simmer 30 min.",
-   "Fat levers: adzuki/small red beans (0.10 g/100 g) replace black (0.35) and pinto (0.65) beans.",
+   "Fat levers: adzuki beans (0.10 g/100 g cooked) replace black (0.35) and pinto (0.65) beans.",
+   "Bean amount is sized to pass on cooked weight (0.10) AND on the dry-bean basis (0.53 g/100 g dry; ~171 g dry gives 460 g cooked) (per B8/A27).",
    "One can is tomatoes-with-green-chilies (Ro-Tel style, 0.08 g/100 g), and the only seed spice is 1 tsp chili powder (14 % fat); cumin (22 %) is left out."
   ]
  },

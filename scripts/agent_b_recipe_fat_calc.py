@@ -55,13 +55,13 @@ RECIPES = [
     {
         "name": "Adzuki Bean & Rice Bowl with Pico de Gallo",
         "serves": 4,
-        "serving": "1/4 of batch: ~57 g (1/4 cup) beans + 79 g (1/2 cup) rice + ~100 g pico; weigh equal quarters",
+        "serving": "1/4 of batch: ~29 g (2 Tbsp) beans + 79 g (1/2 cup) rice + ~100 g pico; divide each component equally",
         "method": [
             "Pico: combine tomatoes, onion, cilantro, jalapeño, lime juice, pinch of salt.",
             "Warm beans with garlic powder, onion powder and a splash of water. Serve over rice, topped with pico.",
         ],
         "ingredients": [
-            ("Beans, adzuki, mature seeds, cooked, boiled, without salt", 230, "1 cup cooked adzuki beans"),
+            ("Beans, adzuki, mature seeds, cooked, boiled, without salt", 115, "1/2 cup cooked, drained adzuki beans"),
             ("Rice, white, long-grain, regular, unenriched, cooked without salt", 316, "2 cups cooked"),
             ("Tomatoes, red, ripe, raw, year round average", 270, "1 1/2 cups chopped"),
             ("Onions, raw", 80, "1/2 cup chopped"),
@@ -254,11 +254,12 @@ RECIPES = [
         "method": [
             "Water-sauté onion, pepper, zucchini, jalapeño and garlic in 1/4 cup of the measured water, 5 min.",
             "Add the chili powder, oregano, beans, both cans of tomatoes and the remaining water; simmer 30 min.",
-            "Fat levers: adzuki/small red beans (0.10 g/100 g) replace black (0.35) and pinto (0.65) beans.",
+            "Fat levers: adzuki beans (0.10 g/100 g cooked) replace black (0.35) and pinto (0.65) beans.",
+            "Bean amount is sized to pass on cooked weight (0.10) AND on the dry-bean basis (0.53 g/100 g dry; ~171 g dry gives 460 g cooked) (per B8/A27).",
             "One can is tomatoes-with-green-chilies (Ro-Tel style, 0.08 g/100 g), and the only seed spice is 1 tsp chili powder (14 % fat); cumin (22 %) is left out.",
         ],
         "ingredients": [
-            ("Beans, adzuki, mature seeds, cooked, boiled, without salt", 690, "3 cups cooked adzuki beans"),
+            ("Beans, adzuki, mature seeds, cooked, boiled, without salt", 460, "2 cups cooked, drained adzuki beans"),
             ("Tomatoes, red, ripe, canned, packed in tomato juice, no salt added", 411, "1 can (14.5 oz), no salt added"),
             ("Tomatoes, red, ripe, canned, with green chilies", 283, "1 can (10 oz) tomatoes & green chilies"),
             ("Onions, raw", 160, "1 cup chopped"),
