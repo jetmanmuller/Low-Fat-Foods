@@ -318,6 +318,31 @@ def rows(path: Path):
 
 HARD_BAN_PREFIXES = ("Fish,", "Crustaceans,", "Mollusks,", "Chicken,", "Beef,", "Pork,", "Turkey,")
 
+# Auto ban-screen (added after A17's review): keyword guard against E1/E2 hard bans.
+# A failed match raises SystemExit so a banned ingredient can never slip into the output.
+import re as _re
+BAN_PATTERNS = [
+    r"\boil\b", r"\bbutter\b", r"buttermilk", r"margarine", r"\blard\b", r"shortening", r"yolk", r"^Egg, whole",
+    r"^(Fish|Crustaceans|Mollusks|Chicken|Beef|Pork|Turkey|Lamb|Veal)\b", r"anchov", r"worcestershire",
+    r"^Nuts,", r"^Seeds,", r"avocado", r"olive", r"coconut", r"chocolate", r"cocoa", r"peanut",
+    r"tofu", r"soymilk", r"edamame", r"miso", r"tempeh", r"^Cereals, oats", r"oatmeal", r"whipped",
+    r"creamer", r"broth", r"bouillon", r"^Cheese,(?!.*(fat free|nonfat))",
+    r"^Milk,(?!.*(nonfat|fat free|skim))", r"^Yogurt,(?!.*(skim|non-?fat))",
+]
+
+
+def ban_screen(recipes) -> None:
+    hits = []
+    for r in recipes:
+        for d, _g, _h in r["ingredients"]:
+            for pat in BAN_PATTERNS:
+                if _re.search(pat, d, _re.I):
+                    hits.append((r["name"], d, pat))
+        if r["serves"] <= 0 or any(g <= 0 for _d, g, _h in r["ingredients"]):
+            hits.append((r["name"], "nonpositive serves/grams", ""))
+    if hits:
+        raise SystemExit("Ban screen failed:\n" + "\n".join(map(str, hits)))
+
 
 def badge(fat: float, descs: list[str]) -> str:
     """Auditor E's standard (E2): TRACE < 0.10 g, FAT-FREE < 0.50 g, strictly less-than."""
@@ -425,6 +450,8 @@ MORE_INTRO = [
 
 def main() -> None:
     by_desc, nut = load_nutrients()
+    for group in (RECIPES, SAUCES, MORE):
+        ban_screen(group)
     OUT.write_text(render(RECIPES, "Agent B — zero-oil recipes with computed fat (USDA SR28 ingredient math)",
                           MEALS_INTRO, by_desc, nut))
     print(f"wrote {OUT}")
