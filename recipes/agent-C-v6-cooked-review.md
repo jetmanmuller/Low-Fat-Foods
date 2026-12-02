@@ -437,7 +437,7 @@ ALL 29 REMAIN ON HOLD. Requested after E6 and the neutropenia disclosure. Each y
 
 **Total estimated fat: 0.29060 g.** Approximately 216 kcal and 1.8 g protein.
 
-**Method:** This replaces raw lettuce cups. Weigh pure cellophane noodles DRY and all vegetables/herbs RAW. Cook noodles per package; steam the measured lettuce leaves until tender and pliable. Simmer cabbage, carrot, cucumber, spearmint, ginger, measured raw lime juice and sugar (replacing honey) with cooking water until all are thoroughly cooked. Fold in all prepared noodles, fill the cooked leaves and simmer the entire parcel batch until hot throughout. All parcels/filling form ONE portion. No raw leaf wrapper; no cold packing plan.
+**Method:** This replaces raw lettuce cups. Weigh pure cellophane noodles DRY and all vegetables/herbs RAW. Cook noodles per package using additional potable preparation water; drain and DISCARD that noodle water. Steam the measured lettuce leaves until tender and pliable; DISCARD the steaming water. Those discarded preparation waters are not included in the 250 g measured recipe water. Simmer cabbage, carrot, cucumber, spearmint, ginger, measured raw lime juice and sugar (replacing honey) with the listed 250 g water until all are thoroughly cooked; retain that liquid for simmering the assembled parcels. Fold in all prepared noodles, fill the cooked leaves and simmer the entire parcel batch until hot throughout. All parcels/filling form ONE portion. No raw leaf wrapper; no cold packing plan.
 
 
 ## C-P3-N — Warm cucumber-dill skim rice noodles (cooked-process proposal)
@@ -455,7 +455,7 @@ ALL 29 REMAIN ON HOLD. Requested after E6 and the neutropenia disclosure. Each y
 
 **Total estimated fat: 0.40320 g.** Approximately 184 kcal and 5.3 g protein.
 
-**Method:** This replaces the cold yogurt salad; yogurt is replaced by the measured pasteurized skim milk. Weigh rice noodles DRY and cucumber/dill RAW. Cook/drain noodles according to package. Simmer cucumber, dill and measured raw lemon juice in a little measured water until fully cooked. Add pasteurized skim milk and all prepared noodles; heat the whole portion thoroughly. No raw cucumber/dill, live-culture dairy decision or cold dressing.
+**Method:** This replaces the cold yogurt salad; yogurt is replaced by the measured pasteurized skim milk. Weigh rice noodles DRY and cucumber/dill RAW. Split the listed 250 g water: 200 g for noodle preparation and 50 g for the cucumber/dill simmer. Cook noodles according to package using the 200 g and any extra potable preparation water needed; drain and DISCARD all noodle-cooking water. Simmer cucumber, dill and measured raw lemon juice in the reserved measured 50 g water until fully cooked; retain this liquid. Add pasteurized skim milk and all prepared noodles; heat the whole portion thoroughly. No raw cucumber/dill, live-culture dairy decision or cold dressing.
 
 
 ## C-Q1-N — Stovetop potato-egg-white bowl (cooked-process proposal)
