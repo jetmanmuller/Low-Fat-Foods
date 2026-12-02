@@ -1158,22 +1158,7 @@ RECIPES = [
         ],
         steps=["Line a 12-cup muffin tin with parchment or silicone liners (no spray).", "Divide the spinach, red pepper, onion and tomato among the cups. Whisk the whites with the salt and pour over.", "Bake at 350 °F for 20 min until set."],
     ),
-    Recipe(
-        slug="cold-soba-noodle-salad-with-cucumber-and-ginger", title="Cold Soba Noodle Salad with Cucumber & Ginger",
-        category="mains", servings=4, serving_desc="~1 1/2 cups (1/4 of batch)",
-        origin="Agent B (B3–B7)", source_url="research/data/agent-B-recipes.json @ 98f13b7, branch arena/481f69e4-low-fat-foods",
-        ingredients=[
-            I("4 cups cooked noodles, japanese (456 g)", "20115", 456, label="plain soba noodles, 0 g fat on the label; cooked in water only"),
-            I("1 cup julienned cucumber, with peel (133 g)", "11205", 133),
-            I("1/2 cup julienned carrots, raw (64 g)", "11124", 64),
-            I("1/4 cup onions, spring or scallions (includes tops and bulb) (25 g)", "11291", 25),
-            I("2 Tbsp low-sodium soy sauce (32 g)", "16424", 32, label="low-sodium soy sauce, 0 g fat, no sesame oil"),
-            I("2 Tbsp vinegar, cider (30 g)", "02048", 30),
-            I("2 tsp sugars, granulated (8 g)", "19335", 8),
-            I("1 Tbsp grated ginger root, raw (6 g)", "11216", 6),
-        ],
-        steps=["Cook the soba, rinse it cold, and drain.", "Whisk the shoyu, vinegar, sugar and ginger together. Toss with the noodles, cucumber, carrot and scallions, then divide each component evenly.", "Use 100 % buckwheat or a buckwheat-wheat soba. SR28 cooked soba is 0.10 g/100 g, while regular pasta is 0.93."],
-    ),
+    # SKIPPED "Cold Soba Noodle Salad with Cucumber & Ginger": replaced by auditor-revised cold-soba-noodle-salad (batch07): B's version uses cooked soba 20115 = 0.10 g/100 g, but dry soba 20114 = 0.71 g/100 g (A27/D17); E re-audits on the DRY-weight basis
     Recipe(
         slug="rice-noodle-vegetable-pho-style-soup", title="Rice-Noodle Vegetable Pho-Style Soup",
         category="soups-and-stews", servings=4, serving_desc="~2 cups (1/4 of batch)",

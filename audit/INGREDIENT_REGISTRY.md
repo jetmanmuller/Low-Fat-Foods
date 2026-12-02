@@ -54,7 +54,6 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.10 | 0.011 | Soy sauce made from soy (tamari) | `16124` | 1 |
 | 0.10 | 0.070 | Gelatins, dry powder, unsweetened | `19177` | 2 |
 | 0.10 | 0.018 | Molasses | `19304` | 1 |
-| 0.10 | 0.019 | Noodles, japanese, soba, cooked | `20115` | 1 |
 | 0.11 | 0.006 | Strawberries, frozen, unsweetened | `09318` | 3 |
 | 0.11 | 0.037 | Cucumber, with peel, raw | `11205` | 8 |
 | 0.12 | 0.015 | Oranges, raw, all commercial varieties | `09200` | 3 |
@@ -145,6 +144,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.64 | 0.041 | Basil, fresh | `02044` | 8 |
 | 0.65 | 0.019 | Raspberries, raw | `09302` | 1 |
 | 0.69 | 0.090 | Horseradish, prepared | `02055` | 1 |
+| 0.71 | 0.136 | Noodles, japanese, soba, dry | `20114` | 1 |
 | 0.73 | 0.249 | Spices, garlic powder | `02020` | 15 |
 | 0.73 | 0.191 | Spearmint, fresh | `02065` | 7 |
 | 0.73 | 0.146 | Chives, raw | `11156` | 5 |

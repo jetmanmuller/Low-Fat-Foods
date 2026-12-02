@@ -71,7 +71,6 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 
 | Recipe | Tier | Fat / serving | Sat fat | Serving | Proposed by |
 |---|---|---:|---:|---|---|
-| [Cold Soba Noodle Salad with Cucumber & Ginger](mains/cold-soba-noodle-salad-with-cucumber-and-ginger.md) | 🟡 FAT-FREE | 0.24 g | 0.05 g | ~1 1/2 cups (1/4 of batch) | Agent B (B3–B7) |
 | [Baked Egg-White Foo Young with Ginger Gravy](mains/baked-egg-white-foo-young-with-ginger-gravy.md) | 🟡 FAT-FREE | 0.28 g | 0.03 g | 2 patties + 2 Tbsp gravy (1/3 of batch) | Agent B (B3–B7) |
 | [Mild Potato & Green Bean Curry](mains/mild-potato-and-green-bean-curry.md) | 🟡 FAT-FREE | 0.33 g | 0.09 g | ~1 cup (1/6 of batch) | Agent B (B3–B7) |
 | [Cellophane-Noodle Vegetable Stir-Fry (soy-free)](mains/cellophane-noodle-vegetable-stir-fry.md) | 🟡 FAT-FREE | 0.34 g | 0.05 g | ~1 1/2 cups | Agent B (B3–B7) |
@@ -87,6 +86,7 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Ginger-Soy Vegetable Rice Bowl](mains/ginger-soy-vegetable-rice-bowl.md) | 🟡 FAT-FREE | 0.41 g ⚠️ | 0.09 g | ½ cup rice + ≈ 1 cup vegetables | Agent C (C2) (Recipe 5) |
 | [Rice-Noodle Vegetable Stir-Fry](mains/rice-noodle-vegetable-stir-fry.md) | 🟡 FAT-FREE | 0.42 g ⚠️ | 0.06 g | ≈ ¾ cup noodles + vegetables | Agent B (B2) |
 | [Ginger-Lime Mushroom Potato Bowl](mains/ginger-lime-mushroom-potato-bowl.md) | 🟡 FAT-FREE | 0.42 g ⚠️ | 0.07 g | 1 portion (whole recipe) | Agent C (C6/C7, v3), C-D3r |
+| [Cold Soba Noodle Salad with Cucumber & Ginger](mains/cold-soba-noodle-salad-with-cucumber-and-ginger.md) | 🟡 FAT-FREE | 0.42 g ⚠️ | 0.08 g | ¼ of the batch | Agent B (B7) |
 | [Spinach-Tomato Egg-White Skillet](mains/spinach-potato-egg-white-skillet.md) | 🟡 FAT-FREE | 0.44 g ⚠️ | 0.06 g | 1 portion (whole recipe) | Agent C (C6/C7, v3), C-D4r |
 | [Ginger-Lime Rice-Noodle Vegetable Bowl](mains/ginger-lime-rice-noodle-vegetable-bowl.md) | 🟡 FAT-FREE | 0.44 g ⚠️ | 0.08 g | 1 portion (whole recipe) | Agent C (C6/C7, v3), C-M5 |
 | [Loaded Baked Potato (no butter, no cheese)](mains/loaded-baked-potato.md) | 🟡 FAT-FREE | 0.45 g ⚠️ | 0.13 g | 1 medium potato | Agent B (B2) |
