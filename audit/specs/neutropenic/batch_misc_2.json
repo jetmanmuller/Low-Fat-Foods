@@ -516,25 +516,33 @@
   "step_edits": [
    [
     "Blend everything until slushy.",
-    "Simmer the spearmint in 50 g of the water for 2 minutes and cool. Wash, peel and core the apple, then blend everything until slushy."
+    "Simmer the spearmint in 50 g of the water for 2 minutes and cool. Blend everything until slushy."
    ]
   ],
-  "raw_ndbs": [
-   "09003"
-  ],
+  "swap": {
+   "09003": [
+    "09019",
+    "100 g unsweetened applesauce (sealed jar or cup)"
+   ]
+  },
+  "raw_ndbs": [],
+  "change": "Raw apple replaced with sealed unsweetened applesauce (B's NFS fix), so nothing fresh is eaten raw.",
   "notes": [
-   "Made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water)."
+   "Made only from sealed pasteurized/canned ingredients plus cooked mint; use clean equipment, and ice made from water your care team approves."
   ]
  },
  "orange-carrot-ginger-cooler": {
-  "step_edits": [],
+  "step_edits": [
+   [
+    "Blend until smooth; serve cold without straining.",
+    "Simmer the carrot and ginger in the water, covered, for 10 minutes; cool and chill. Wash the orange, hand-peel it, and blend everything until smooth; serve cold without straining."
+   ]
+  ],
   "raw_ndbs": [
-   "09200",
-   "11124",
-   "11216"
+   "09200"
   ],
   "notes": [
-   "Raw washed/peeled orange, carrot and ginger. Care-team dependent; citrus can sting mouth sores. A fully cooked version would simmer the carrot and ginger first."
+   "Carrot and ginger are now cooked (B's NFS fix). The washed, hand-peeled orange stays raw (PEEL), so this is care-team dependent; citrus can sting mouth sores."
   ]
  },
  "apple-pineapple-bake": {
@@ -687,7 +695,12 @@
   "raw_ndbs": []
  },
  "couscous-cabbage-parcels": {
-  "step_edits": [],
+  "step_edits": [
+   [
+    "weigh 100 g AFTER cooking",
+    "weigh 70 g AFTER cooking"
+   ]
+  ],
   "raw_ndbs": []
  }
 }

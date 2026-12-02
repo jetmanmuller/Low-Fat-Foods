@@ -1,8 +1,8 @@
 # Approved Fat-Free Recipes
 
-> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E (Agent B's independent cross-check is pending), **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../audit/NEUTROPENIC_STANDARD.md).
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E, cross-checked against Agent B's independent review ([`audit/NFS_CROSSCHECK.md`](../audit/NFS_CROSSCHECK.md)). It is **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../audit/NEUTROPENIC_STANDARD.md).
 
-**Neutropenic screen (preliminary): 176 N-OK · 14 N-CARE-TEAM · 6 N-HOLD.** N-OK means no raw-produce concern was found in the method under the stated handling; it is **not** a clearance. N-HOLD recipes must not be used during neutropenia as written.
+**Neutropenic screen (preliminary): 177 N-OK · 13 N-CARE-TEAM · 6 N-HOLD.** N-OK means no raw-produce concern was found in the method under the stated handling; it is **not** a clearance. N-HOLD recipes must not be used during neutropenia as written.
 
 Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingredient and an **estimated** total fat of **< 0.5 g per serving**, recalculated line by line from USDA SR28 data (not from rounded “0 g” labels). This is a screening threshold, not an FDA claim. See [`../audit/AUDIT_STANDARD.md`](../audit/AUDIT_STANDARD.md).
 
@@ -239,9 +239,9 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Sparkling Cranberry-Lime Spritzer](drinks/sparkling-cranberry-lime-spritzer.md) | ✅ N-OK (prelim.) | 🟢 TRACE | 0.09 g | 0.01 g | ~1 cup (1/4 of batch) | Agent B (B3–B8) |
 | [Skim Masala Chai Latte](drinks/skim-masala-chai-latte.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.12 g | 0.08 g | 1 mug (1/2 of batch) | Agent B (B3–B8) |
 | [Cucumber-Mint-Lime Agua Fresca](drinks/cucumber-mint-lime-agua-fresca.md) | 🟠 N-CARE-TEAM | 🟡 FAT-FREE | 0.12 g | 0.01 g | ~1 cup (1/5 of batch) | Agent B (B3–B8) |
+| [Apple-Spearmint Lime Slush](drinks/apple-spearmint-lime-slush.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.13 g | 0.01 g | the whole blend (≈ 1½ cups) | Agent C (C8, C-S3) |
 | [Watermelon Agua Fresca](drinks/watermelon-agua-fresca.md) | ⛔ N-HOLD | 🟡 FAT-FREE | 0.16 g | 0.02 g | ~1 cup (1/6 of batch) | Agent B (B3–B8) |
 | [Skim 'Latte' Steamer with Cinnamon-Ginger Spice](drinks/skim-latte-steamer.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.18 g | 0.11 g | 1 mug (~300 ml) | Agent B (B3–B8) |
-| [Apple-Spearmint Lime Slush](drinks/apple-spearmint-lime-slush.md) | 🟠 N-CARE-TEAM | 🟡 FAT-FREE | 0.20 g | 0.03 g | the whole blend (≈ 1½ cups) | Agent C (C8, C-S3) |
 | [Strawberry Milk Breakfast Shake](drinks/strawberry-milk-breakfast-shake.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.21 g | 0.09 g | ≈ 1 cup | Agent E variant of Agent C's C-B3 (C3, v2) |
 | [Hot Spiced Apple Cider](drinks/hot-spiced-apple-cider.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.22 g | 0.04 g | ~2/3 cup (1/6 of batch) | Agent B (B3–B8) |
 | [Peach-Milk Slush](drinks/peach-milk-slush.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.26 g | 0.14 g | ≈ 1½ cups | Agent D (D2) (Recipe 5) |

@@ -1,6 +1,6 @@
 # Whole-Orange Carrot-Ginger Cooler
 
-> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E (Agent B's independent cross-check is pending), **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E, cross-checked against Agent B's independent review ([`audit/NFS_CROSSCHECK.md`](../../audit/NFS_CROSSCHECK.md)). It is **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
 
 **Neutropenic screen:** 🟠 **N-CARE-TEAM** — contains washed and peeled raw produce; only if the care team allows raw produce. *(source: manual (E))*
 
@@ -25,7 +25,7 @@
 
 ## Method
 
-1. Blend until smooth; serve cold without straining.
+1. Simmer the carrot and ginger in the water, covered, for 10 minutes; cool and chill. Wash the orange, hand-peel it, and blend everything until smooth; serve cold without straining.
 
 ## Auditor changes vs. the submitted version
 
@@ -38,12 +38,10 @@ Verdict: 🟠 **N-CARE-TEAM** — contains washed and peeled raw produce; only i
 Items eaten without being cooked in this recipe:
 
 - 150 g peeled orange segments (1 large orange) — class **PEEL**; orange: wash, hand-peel; care-team dependent raw; citrus can irritate mouth sores
-- 40 g scrubbed raw carrot, chopped — class **WASHED-RAW**
-- 2 g peeled fresh ginger (a ½-inch coin) — class **WASHED-RAW**
 
-- Raw washed/peeled orange, carrot and ginger. Care-team dependent; citrus can sting mouth sores. A fully cooked version would simmer the carrot and ginger first.
+- Carrot and ginger are now cooked (B's NFS fix). The washed, hand-peeled orange stays raw (PEEL), so this is care-team dependent; citrus can sting mouth sores.
 
-- Raw washed/peeled orange, carrot and ginger. Care-team dependent; citrus can sting mouth sores. A fully cooked version would simmer the carrot and ginger first.
+- Carrot and ginger are now cooked (B's NFS fix). The washed, hand-peeled orange stays raw (PEEL), so this is care-team dependent; citrus can sting mouth sores.
 
 Handling rules for this recipe:
 

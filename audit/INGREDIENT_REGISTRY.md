@@ -40,7 +40,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.09 | 0.010 | Cereals, MALT-O-MEAL, original, plain, prepared with water, without salt | `08511` | 1 |
 | 0.09 | 0.025 | Potatoes, flesh and skin, raw | `11352` | 10 |
 | 0.10 | 0.027 | Cereals, CREAM OF RICE, cooked with water, without salt | `08101` | 2 |
-| 0.10 | 0.008 | Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity) | `09019` | 2 |
+| 0.10 | 0.008 | Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity) | `09019` | 3 |
 | 0.10 | 0.034 | Cabbage, raw | `11109` | 16 |
 | 0.10 | 0.042 | Onions, raw | `11282` | 63 |
 | 0.10 | 0.026 | Potatoes, white, flesh and skin, raw | `11354` | 6 |
@@ -80,7 +80,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.16 | 0.029 | Couscous, cooked | `20029` | 3 |
 | 0.17 | 0.000 | Egg, white, raw, fresh | `01124` | 20 |
 | 0.17 | 0.021 | Sauce, salsa, ready-to-serve | `06164` | 4 |
-| 0.17 | 0.028 | Apples, raw, with skin | `09003` | 13 |
+| 0.17 | 0.028 | Apples, raw, with skin | `09003` | 12 |
 | 0.17 | 0.027 | Beets, raw | `11080` | 3 |
 | 0.17 | 0.042 | Celery, raw | `11143` | 5 |
 | 0.17 | 0.058 | Peppers, sweet, green, raw | `11333` | 6 |

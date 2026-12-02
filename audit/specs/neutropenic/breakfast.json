@@ -168,7 +168,13 @@
   ]
  },
  "pear-cinnamon-breakfast-couscous": {
-  "raw_ndbs": []
+  "raw_ndbs": [],
+  "step_edits": [
+   [
+    "weigh 150 g AFTER cooking",
+    "weigh 110 g AFTER cooking"
+   ]
+  ]
  },
  "apple-skim-semolina-porridge": {
   "step_edits": [
