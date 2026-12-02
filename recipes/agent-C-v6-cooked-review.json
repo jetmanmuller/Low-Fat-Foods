@@ -1,0 +1,2066 @@
+{
+  "title": "Agent C v6 \u2014 29 cooked-process proposals for joint review",
+  "intro": "ALL 29 REMAIN ON HOLD. Requested after E6 and the neutropenia disclosure. Each yields ONE entire portion. Proposed N-OK labels are C\u2019s review requests, NOT E/B results or patient-specific clearance. Every ingredient is included in the cooking step; no raw garnish, cold lunchbox, no-cook assembly or raw/frozen-raw fruit blend survives this version. All honey is replaced gram-for-gram with measured white sugar; P3 yogurt is replaced by the same weight of pasteurized skim milk. Fresh raw citrus may remain only because it is explicitly cooked in the complete recipe; no bottled-pasteurization equivalence is assumed. Weigh vegetables/fruits RAW unless an exact cooked state is listed. Dairy must be verified pasteurized; egg-white products must be verified and then fully cooked, never eaten raw. Grains/noodles must be fully cooked, not merely moistened. Review preparation instructions and oncology restrictions before any use. C food-safety review links MSK/FDA/NCI sources. This is not a clinical food-safety clearance, literal-zero-fat guarantee or complete daily diet. Wash hands, surfaces and utensils; wash unblemished whole produce under running water before peeling/cutting; no deli/pre-cut produce or raw sprouts, and prevent raw-egg cross-contamination. Serve freshly cooked; any cooling, transport, leftovers or reheating requires the treating center\u2019s handling rules. No new short cooking-time promise is made.",
+  "source": "USDA SR28, May 2016 update; github.com/grf/sr28, downloaded 2026-12-02 via Agent B loader",
+  "snapshot": "agent-C-v6-cooked-review.json",
+  "check_command": "python3 scripts/agent_c_calc.py --check --data recipes/agent-C-v6-cooked-review.json --output recipes/agent-C-v6-cooked-review.md",
+  "recipes": [
+    {
+      "id": "C-B1r-N",
+      "name": "Potato-tomato egg-white hash (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11674",
+          "grams": 120,
+          "description": "Potatoes, baked, flesh and skin, without salt",
+          "fat_g_per_100g": 0.13,
+          "kcal_per_100g": 93.0,
+          "protein_g_per_100g": 2.5,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "01124",
+          "grams": 80,
+          "description": "Egg, white, raw, fresh",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 10.9,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11529",
+          "grams": 60,
+          "description": "Tomatoes, red, ripe, raw, year round average",
+          "fat_g_per_100g": 0.2,
+          "kcal_per_100g": 18.0,
+          "protein_g_per_100g": 0.88,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 20,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11215",
+          "grams": 2,
+          "description": "Garlic, raw",
+          "fat_g_per_100g": 0.5,
+          "kcal_per_100g": 149.0,
+          "protein_g_per_100g": 6.36,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02030",
+          "grams": 0.3,
+          "description": "Spices, pepper, black",
+          "fat_g_per_100g": 3.26,
+          "kcal_per_100g": 251.0,
+          "protein_g_per_100g": 10.39,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 20,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "Use 120 g potato weighed AFTER baking and other vegetables RAW. If potato is previously prepared, follow the care-team leftover/reheat rule. Simmer onion, diced baked potato, tomato, garlic and measured pepper in the water until all vegetables are tender. Add measured pasteurized egg whites; stir and cook until every part reaches at least 160\u00b0F (71\u00b0C). No raw garnish.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-B1r",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-B2r-N",
+      "name": "Warm apple-skim-milk bowl (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "09003",
+          "grams": 100,
+          "description": "Apples, raw, with skin",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 0.26,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "01085",
+          "grams": 150,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "kcal_per_100g": 34.0,
+          "protein_g_per_100g": 3.37,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "19335",
+          "grams": 10,
+          "description": "Sugars, granulated",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 387.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02010",
+          "grams": 1,
+          "description": "Spices, cinnamon, ground",
+          "fat_g_per_100g": 1.24,
+          "kcal_per_100g": 247.0,
+          "protein_g_per_100g": 3.99,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 50,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Weigh apple RAW. Put sliced apple, cinnamon, measured sugar (replacing honey), pasteurized skim milk and 50 g water together in a small saucepan. Simmer gently, stirring, until the apple is fully tender and all ingredients are thoroughly heated. No merely warmed milk poured over afterward; no raw honey or garnish.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-B2r",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-B3r-N",
+      "name": "Cooked strawberry-vanilla skim cup (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "09316",
+          "grams": 80,
+          "description": "Strawberries, raw",
+          "fat_g_per_100g": 0.3,
+          "kcal_per_100g": 32.0,
+          "protein_g_per_100g": 0.67,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "01085",
+          "grams": 150,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "kcal_per_100g": 34.0,
+          "protein_g_per_100g": 3.37,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "19335",
+          "grams": 10,
+          "description": "Sugars, granulated",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 387.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02050",
+          "grams": 1,
+          "description": "Vanilla extract",
+          "fat_g_per_100g": 0.06,
+          "kcal_per_100g": 288.0,
+          "protein_g_per_100g": 0.06,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 30,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Weigh strawberries RAW after washing/hulling. Simmer the berries with 30 g water until thoroughly cooked and tender, about 5 minutes after reaching a boil. Mash in the pan with a clean utensil. Add pasteurized skim milk, measured sugar (replacing honey) and vanilla, then heat the entire mixture thoroughly before serving warm. No raw or frozen-uncooked berries, no cold blend.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-B3r",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-D1r-N",
+      "name": "Tomato-basil rice (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20445",
+          "grams": 70,
+          "description": "Rice, white, long-grain, regular, unenriched, cooked without salt",
+          "fat_g_per_100g": 0.28,
+          "kcal_per_100g": 130.0,
+          "protein_g_per_100g": 2.69,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11885",
+          "grams": 80,
+          "description": "Tomatoes, red, ripe, canned, packed in tomato juice, no salt added",
+          "fat_g_per_100g": 0.25,
+          "kcal_per_100g": 16.0,
+          "protein_g_per_100g": 0.79,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "01085",
+          "grams": 40,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "kcal_per_100g": 34.0,
+          "protein_g_per_100g": 3.37,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02044",
+          "grams": 3,
+          "description": "Basil, fresh",
+          "fat_g_per_100g": 0.64,
+          "kcal_per_100g": 23.0,
+          "protein_g_per_100g": 3.15,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02020",
+          "grams": 0.5,
+          "description": "Spices, garlic powder",
+          "fat_g_per_100g": 0.73,
+          "kcal_per_100g": 331.0,
+          "protein_g_per_100g": 16.55,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02030",
+          "grams": 0.2,
+          "description": "Spices, pepper, black",
+          "fat_g_per_100g": 3.26,
+          "kcal_per_100g": 251.0,
+          "protein_g_per_100g": 10.39,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 50,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "Weigh rice AFTER water-cooking; use freshly prepared rice, not unrefrigerated leftovers. Put canned tomatoes, water, minced basil, garlic powder and measured pepper in a saucepan and simmer until basil is fully cooked. Stir in pasteurized skim milk, heat thoroughly without hard boiling, and fold in the measured hot rice. Continue heating the entire dish thoroughly; no fresh basil added afterward.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-D1r",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-D2r-N",
+      "name": "Potato-cauliflower soup (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11352",
+          "grams": 100,
+          "description": "Potatoes, flesh and skin, raw",
+          "fat_g_per_100g": 0.09,
+          "kcal_per_100g": 77.0,
+          "protein_g_per_100g": 2.05,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11135",
+          "grams": 70,
+          "description": "Cauliflower, raw",
+          "fat_g_per_100g": 0.28,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 1.92,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "01085",
+          "grams": 100,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "kcal_per_100g": 34.0,
+          "protein_g_per_100g": 3.37,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 20,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11215",
+          "grams": 2,
+          "description": "Garlic, raw",
+          "fat_g_per_100g": 0.5,
+          "kcal_per_100g": 149.0,
+          "protein_g_per_100g": 6.36,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11297",
+          "grams": 3,
+          "description": "Parsley, fresh",
+          "fat_g_per_100g": 0.79,
+          "kcal_per_100g": 36.0,
+          "protein_g_per_100g": 2.97,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02030",
+          "grams": 0.3,
+          "description": "Spices, pepper, black",
+          "fat_g_per_100g": 3.26,
+          "kcal_per_100g": 251.0,
+          "protein_g_per_100g": 10.39,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 100,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "Weigh all vegetables RAW. Dice potato, cauliflower, onion and garlic; simmer in water until tender. Add measured parsley and pepper during cooking, not as garnish. Add pasteurized skim milk and continue cooking until the whole soup is thoroughly heated. Mash in the pan with clean equipment; no raw finishing ingredient.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-D2r",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-D3r-N",
+      "name": "Ginger-lime mushroom potato bowl (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11674",
+          "grams": 100,
+          "description": "Potatoes, baked, flesh and skin, without salt",
+          "fat_g_per_100g": 0.13,
+          "kcal_per_100g": 93.0,
+          "protein_g_per_100g": 2.5,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11090",
+          "grams": 40,
+          "description": "Broccoli, raw",
+          "fat_g_per_100g": 0.37,
+          "kcal_per_100g": 34.0,
+          "protein_g_per_100g": 2.82,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11260",
+          "grams": 20,
+          "description": "Mushrooms, white, raw",
+          "fat_g_per_100g": 0.34,
+          "kcal_per_100g": 22.0,
+          "protein_g_per_100g": 3.09,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11124",
+          "grams": 20,
+          "description": "Carrots, raw",
+          "fat_g_per_100g": 0.24,
+          "kcal_per_100g": 41.0,
+          "protein_g_per_100g": 0.93,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11216",
+          "grams": 3,
+          "description": "Ginger root, raw",
+          "fat_g_per_100g": 0.75,
+          "kcal_per_100g": 80.0,
+          "protein_g_per_100g": 1.82,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "09160",
+          "grams": 5,
+          "description": "Lime juice, raw",
+          "fat_g_per_100g": 0.07,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 0.42,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "19335",
+          "grams": 5,
+          "description": "Sugars, granulated",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 387.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02048",
+          "grams": 8,
+          "description": "Vinegar, cider",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 21.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 30,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "Weigh potato AFTER baking and all other vegetables RAW. Steam broccoli/carrot until thoroughly tender. Water-simmer mushrooms, ginger, measured raw lime juice, cider vinegar and sugar (replacing honey) until cooked; combine with vegetables and the baked potato and heat the entire portion thoroughly. No uncooked sauce or finisher; apply clinical leftover rules if potato was previously cooked.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-D3r",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-D4r-N",
+      "name": "Spinach-tomato egg-white skillet (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "01124",
+          "grams": 80,
+          "description": "Egg, white, raw, fresh",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 10.9,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11457",
+          "grams": 30,
+          "description": "Spinach, raw",
+          "fat_g_per_100g": 0.39,
+          "kcal_per_100g": 23.0,
+          "protein_g_per_100g": 2.86,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11529",
+          "grams": 50,
+          "description": "Tomatoes, red, ripe, raw, year round average",
+          "fat_g_per_100g": 0.2,
+          "kcal_per_100g": 18.0,
+          "protein_g_per_100g": 0.88,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11352",
+          "grams": 60,
+          "description": "Potatoes, flesh and skin, raw",
+          "fat_g_per_100g": 0.09,
+          "kcal_per_100g": 77.0,
+          "protein_g_per_100g": 2.05,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 10,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "09152",
+          "grams": 5,
+          "description": "Lemon juice, raw",
+          "fat_g_per_100g": 0.24,
+          "kcal_per_100g": 22.0,
+          "protein_g_per_100g": 0.35,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02030",
+          "grams": 0.3,
+          "description": "Spices, pepper, black",
+          "fat_g_per_100g": 3.26,
+          "kcal_per_100g": 251.0,
+          "protein_g_per_100g": 10.39,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 40,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "Weigh all vegetables including potato RAW. Dice potato and onion small and simmer covered in water until fully tender. Add tomato, spinach, measured raw lemon juice and pepper; cook all vegetables and finishers thoroughly. Add pasteurized whites and stir until all egg reaches at least 160\u00b0F (71\u00b0C). No lemon or pepper afterward.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-D4r",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-D5r-N",
+      "name": "Tomato-basil rice noodles (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20134",
+          "grams": 100,
+          "description": "Rice noodles, cooked",
+          "fat_g_per_100g": 0.2,
+          "kcal_per_100g": 108.0,
+          "protein_g_per_100g": 1.79,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition.",
+          "crosscheck_dry_fat_g_per_100g": 0.56,
+          "cooked_per_dry_yield": 2.4
+        },
+        {
+          "ndb_no": "11529",
+          "grams": 80,
+          "description": "Tomatoes, red, ripe, raw, year round average",
+          "fat_g_per_100g": 0.2,
+          "kcal_per_100g": 18.0,
+          "protein_g_per_100g": 0.88,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02044",
+          "grams": 3,
+          "description": "Basil, fresh",
+          "fat_g_per_100g": 0.64,
+          "kcal_per_100g": 23.0,
+          "protein_g_per_100g": 3.15,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11215",
+          "grams": 2,
+          "description": "Garlic, raw",
+          "fat_g_per_100g": 0.5,
+          "kcal_per_100g": 149.0,
+          "protein_g_per_100g": 6.36,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 30,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "Weigh rice noodles AFTER cooking in water; use the specified cooked amount and its dry-basis check. Simmer tomato, garlic, basil and water until all produce and herbs are fully cooked. Add the measured freshly cooked noodles and heat the whole portion thoroughly. Do not toss in raw basil afterward.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-D5r",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-M1-N",
+      "name": "Sweet-potato egg-white hash (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11507",
+          "grams": 300,
+          "description": "Sweet potato, raw, unprepared",
+          "fat_g_per_100g": 0.05,
+          "kcal_per_100g": 86.0,
+          "protein_g_per_100g": 1.57,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "01124",
+          "grams": 120,
+          "description": "Egg, white, raw, fresh",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 10.9,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 40,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11529",
+          "grams": 30,
+          "description": "Tomatoes, red, ripe, raw, year round average",
+          "fat_g_per_100g": 0.2,
+          "kcal_per_100g": 18.0,
+          "protein_g_per_100g": 0.88,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02030",
+          "grams": 0.1,
+          "description": "Spices, pepper, black",
+          "fat_g_per_100g": 3.26,
+          "kcal_per_100g": 251.0,
+          "protein_g_per_100g": 10.39,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 80,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "Weigh sweet potato and vegetables RAW. Dice sweet potato and simmer covered in water until tender. Add onion, tomato and measured pepper and cook all produce thoroughly. Add pasteurized whites and stir until all egg reaches at least 160\u00b0F (71\u00b0C). Nothing is sprinkled on afterward.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-M1",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-M2-N",
+      "name": "Ginger-lime glass noodles with egg-white ribbons (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "16082",
+          "grams": 70,
+          "description": "Noodles, chinese, cellophane or long rice (mung beans), dehydrated",
+          "fat_g_per_100g": 0.06,
+          "kcal_per_100g": 351.0,
+          "protein_g_per_100g": 0.16,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11109",
+          "grams": 100,
+          "description": "Cabbage, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 1.28,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11124",
+          "grams": 50,
+          "description": "Carrots, raw",
+          "fat_g_per_100g": 0.24,
+          "kcal_per_100g": 41.0,
+          "protein_g_per_100g": 0.93,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 30,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11216",
+          "grams": 5,
+          "description": "Ginger root, raw",
+          "fat_g_per_100g": 0.75,
+          "kcal_per_100g": 80.0,
+          "protein_g_per_100g": 1.82,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11215",
+          "grams": 3,
+          "description": "Garlic, raw",
+          "fat_g_per_100g": 0.5,
+          "kcal_per_100g": 149.0,
+          "protein_g_per_100g": 6.36,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "09160",
+          "grams": 10,
+          "description": "Lime juice, raw",
+          "fat_g_per_100g": 0.07,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 0.42,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "01124",
+          "grams": 60,
+          "description": "Egg, white, raw, fresh",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 10.9,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 400,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "Weigh plain mung-bean/cellophane noodles DRY; cook in potable water per package and drain using clean equipment. Weigh vegetables RAW. Simmer cabbage, carrot, onion, ginger, garlic and measured raw lime juice in sufficient cooking water until thoroughly tender. Add pasteurized whites and cook to at least 160\u00b0F (71\u00b0C) throughout. Fold in all prepared noodles and heat the whole dish thoroughly. No raw lime/herb finish.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-M2",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-M3-N",
+      "name": "Sweet-potato cinnamon mash (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11507",
+          "grams": 400,
+          "description": "Sweet potato, raw, unprepared",
+          "fat_g_per_100g": 0.05,
+          "kcal_per_100g": 86.0,
+          "protein_g_per_100g": 1.57,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "01085",
+          "grams": 150,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "kcal_per_100g": 34.0,
+          "protein_g_per_100g": 3.37,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02010",
+          "grams": 0.5,
+          "description": "Spices, cinnamon, ground",
+          "fat_g_per_100g": 1.24,
+          "kcal_per_100g": 247.0,
+          "protein_g_per_100g": 3.99,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 100,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "Weigh sweet potato RAW. Dice and simmer in the water until fully tender. Add pasteurized skim milk and measured cinnamon, mash in the saucepan with clean equipment and continue heating the entire mixture thoroughly. No unheated milk or cinnamon added afterward.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-M3",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-M4-N",
+      "name": "Potato egg-white skillet (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11352",
+          "grams": 300,
+          "description": "Potatoes, flesh and skin, raw",
+          "fat_g_per_100g": 0.09,
+          "kcal_per_100g": 77.0,
+          "protein_g_per_100g": 2.05,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "01124",
+          "grams": 100,
+          "description": "Egg, white, raw, fresh",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 10.9,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 20,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02030",
+          "grams": 0.1,
+          "description": "Spices, pepper, black",
+          "fat_g_per_100g": 3.26,
+          "kcal_per_100g": 251.0,
+          "protein_g_per_100g": 10.39,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 100,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "Weigh potato/onion RAW. Dice potato small and simmer covered with onion, water and measured pepper until thoroughly tender. Add pasteurized whites, stir and cook until all egg reaches at least 160\u00b0F (71\u00b0C). No finishing pepper or raw garnish.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-M4",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-M5-N",
+      "name": "Ginger-lime rice-noodle vegetable bowl (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20134",
+          "grams": 130,
+          "description": "Rice noodles, cooked",
+          "fat_g_per_100g": 0.2,
+          "kcal_per_100g": 108.0,
+          "protein_g_per_100g": 1.79,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition.",
+          "crosscheck_dry_fat_g_per_100g": 0.56,
+          "cooked_per_dry_yield": 2.4
+        },
+        {
+          "ndb_no": "11109",
+          "grams": 100,
+          "description": "Cabbage, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 1.28,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11124",
+          "grams": 20,
+          "description": "Carrots, raw",
+          "fat_g_per_100g": 0.24,
+          "kcal_per_100g": 41.0,
+          "protein_g_per_100g": 0.93,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11216",
+          "grams": 2,
+          "description": "Ginger root, raw",
+          "fat_g_per_100g": 0.75,
+          "kcal_per_100g": 80.0,
+          "protein_g_per_100g": 1.82,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11215",
+          "grams": 2,
+          "description": "Garlic, raw",
+          "fat_g_per_100g": 0.5,
+          "kcal_per_100g": 149.0,
+          "protein_g_per_100g": 6.36,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "09160",
+          "grams": 10,
+          "description": "Lime juice, raw",
+          "fat_g_per_100g": 0.07,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 0.42,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 50,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "Weigh rice noodles AFTER cooking in water; apply the dry-basis cross-check, not just the lower cooked value. Weigh vegetables RAW. Simmer cabbage, carrot, garlic, ginger and measured raw lime juice in water until fully tender. Add the measured freshly prepared noodles and heat the entire dish thoroughly. No raw lime finish.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-M5",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-G1-N",
+      "name": "Pear-cinnamon breakfast couscous (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20028",
+          "grams": 40,
+          "description": "Couscous, dry",
+          "fat_g_per_100g": 0.64,
+          "kcal_per_100g": 376.0,
+          "protein_g_per_100g": 12.76,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "09252",
+          "grams": 100,
+          "description": "Pears, raw",
+          "fat_g_per_100g": 0.14,
+          "kcal_per_100g": 57.0,
+          "protein_g_per_100g": 0.36,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "01085",
+          "grams": 100,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "kcal_per_100g": 34.0,
+          "protein_g_per_100g": 3.37,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02010",
+          "grams": 0.3,
+          "description": "Spices, cinnamon, ground",
+          "fat_g_per_100g": 1.24,
+          "kcal_per_100g": 247.0,
+          "protein_g_per_100g": 3.99,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 100,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0,
+          "kcal_per_100g": 0,
+          "protein_g_per_100g": 0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "Use plain REFINED couscous weighed DRY (40 g); prepare the entire measured amount in water according to package. Weigh pear RAW. Simmer pear, measured cinnamon and pasteurized skim milk until pear is fully tender. Fold in all prepared couscous and continue cooking the whole mixture thoroughly. No raw fruit, cinnamon or milk added after cooking.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-G1",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-G2-N",
+      "name": "Apple-skim semolina porridge (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20066",
+          "grams": 30,
+          "description": "Semolina, enriched",
+          "fat_g_per_100g": 1.05,
+          "kcal_per_100g": 360.0,
+          "protein_g_per_100g": 12.68,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "01085",
+          "grams": 100,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "kcal_per_100g": 34.0,
+          "protein_g_per_100g": 3.37,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "09003",
+          "grams": 50,
+          "description": "Apples, raw, with skin",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 0.26,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02010",
+          "grams": 0.2,
+          "description": "Spices, cinnamon, ground",
+          "fat_g_per_100g": 1.24,
+          "kcal_per_100g": 247.0,
+          "protein_g_per_100g": 3.99,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 150,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "Weigh enriched refined semolina DRY and apple RAW. Simmer diced apple and measured cinnamon in the water until tender. Add pasteurized skim milk; whisk in semolina gradually and cook fully according to package, stirring (about 5\u201310 minutes, product dependent). No tasting uncooked flour/batter; no finishing cinnamon.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-G2",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-G3-N",
+      "name": "Lemon-parsley couscous side (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20028",
+          "grams": 40,
+          "description": "Couscous, dry",
+          "fat_g_per_100g": 0.64,
+          "kcal_per_100g": 376.0,
+          "protein_g_per_100g": 12.76,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11529",
+          "grams": 50,
+          "description": "Tomatoes, red, ripe, raw, year round average",
+          "fat_g_per_100g": 0.2,
+          "kcal_per_100g": 18.0,
+          "protein_g_per_100g": 0.88,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11297",
+          "grams": 3,
+          "description": "Parsley, fresh",
+          "fat_g_per_100g": 0.79,
+          "kcal_per_100g": 36.0,
+          "protein_g_per_100g": 2.97,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "09152",
+          "grams": 10,
+          "description": "Lemon juice, raw",
+          "fat_g_per_100g": 0.24,
+          "kcal_per_100g": 22.0,
+          "protein_g_per_100g": 0.35,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11215",
+          "grams": 2,
+          "description": "Garlic, raw",
+          "fat_g_per_100g": 0.5,
+          "kcal_per_100g": 149.0,
+          "protein_g_per_100g": 6.36,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 100,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0,
+          "kcal_per_100g": 0,
+          "protein_g_per_100g": 0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "Weigh plain refined couscous DRY (40 g). Simmer chopped tomato, garlic, parsley and measured raw lemon juice with the water until all produce/herbs are fully cooked. Add couscous and continue the package cooking process until the grain and whole dish are thoroughly cooked. No raw garnish; no cold salad assembly.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-G3",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-G4-N",
+      "name": "Apple-balsamic red cabbage (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11112",
+          "grams": 150,
+          "description": "Cabbage, red, raw",
+          "fat_g_per_100g": 0.16,
+          "kcal_per_100g": 31.0,
+          "protein_g_per_100g": 1.43,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "09003",
+          "grams": 70,
+          "description": "Apples, raw, with skin",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 0.26,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 20,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02069",
+          "grams": 10,
+          "description": "Vinegar, balsamic",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 88.0,
+          "protein_g_per_100g": 0.49,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02010",
+          "grams": 0.2,
+          "description": "Spices, cinnamon, ground",
+          "fat_g_per_100g": 1.24,
+          "kcal_per_100g": 247.0,
+          "protein_g_per_100g": 3.99,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 60,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "Weigh cabbage, apple and onion RAW. Shred/slice and simmer covered with balsamic vinegar, cinnamon and water until every vegetable and fruit piece is thoroughly tender (about 20\u201330 minutes). Nothing is added after completed cooking.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-G4",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-G5-N",
+      "name": "Orange-thyme beet side (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11080",
+          "grams": 150,
+          "description": "Beets, raw",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 43.0,
+          "protein_g_per_100g": 1.61,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "09200",
+          "grams": 70,
+          "description": "Oranges, raw, all commercial varieties",
+          "fat_g_per_100g": 0.12,
+          "kcal_per_100g": 47.0,
+          "protein_g_per_100g": 0.94,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02042",
+          "grams": 0.1,
+          "description": "Spices, thyme, dried",
+          "fat_g_per_100g": 7.43,
+          "kcal_per_100g": 276.0,
+          "protein_g_per_100g": 9.11,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02048",
+          "grams": 10,
+          "description": "Vinegar, cider",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 21.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 100,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "Weigh peeled beet RAW and peeled orange flesh separately. Dice beet and simmer covered in water until tender. Add orange flesh, measured dried thyme and cider vinegar; continue simmering until orange and all seasonings are thoroughly cooked. No raw orange/thyme tossed in afterward.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-G5",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-G6-N",
+      "name": "Bean-free couscous cabbage parcels (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20028",
+          "grams": 25,
+          "description": "Couscous, dry",
+          "fat_g_per_100g": 0.64,
+          "kcal_per_100g": 376.0,
+          "protein_g_per_100g": 12.76,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11109",
+          "grams": 150,
+          "description": "Cabbage, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 1.28,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11529",
+          "grams": 60,
+          "description": "Tomatoes, red, ripe, raw, year round average",
+          "fat_g_per_100g": 0.2,
+          "kcal_per_100g": 18.0,
+          "protein_g_per_100g": 0.88,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 20,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02044",
+          "grams": 2,
+          "description": "Basil, fresh",
+          "fat_g_per_100g": 0.64,
+          "kcal_per_100g": 23.0,
+          "protein_g_per_100g": 3.15,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11215",
+          "grams": 2,
+          "description": "Garlic, raw",
+          "fat_g_per_100g": 0.5,
+          "kcal_per_100g": 149.0,
+          "protein_g_per_100g": 6.36,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 100,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "Weigh plain refined couscous DRY (25 g) and vegetables RAW. Cook the measured couscous fully in water. Steam cabbage leaves until tender. Simmer onion, garlic, tomato, basil and any torn cabbage pieces until thoroughly cooked. Mix all prepared couscous into the cooked filling, divide among the measured leaves, roll and simmer covered until filling and leaves are hot/tender throughout. No raw herbs in assembled parcels.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-G6",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-P1-N",
+      "name": "Hot citrus-rice celery bowl (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20445",
+          "grams": 90,
+          "description": "Rice, white, long-grain, regular, unenriched, cooked without salt",
+          "fat_g_per_100g": 0.28,
+          "kcal_per_100g": 130.0,
+          "protein_g_per_100g": 2.69,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "09200",
+          "grams": 100,
+          "description": "Oranges, raw, all commercial varieties",
+          "fat_g_per_100g": 0.12,
+          "kcal_per_100g": 47.0,
+          "protein_g_per_100g": 0.94,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11143",
+          "grams": 30,
+          "description": "Celery, raw",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 16.0,
+          "protein_g_per_100g": 0.69,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02065",
+          "grams": 1,
+          "description": "Spearmint, fresh",
+          "fat_g_per_100g": 0.73,
+          "kcal_per_100g": 44.0,
+          "protein_g_per_100g": 3.29,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02048",
+          "grams": 10,
+          "description": "Vinegar, cider",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 21.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 50,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "This replaces the cold lunchbox, not a no-cook or transport clearance. Weigh rice AFTER water-cooking, orange flesh peeled, celery and spearmint RAW. Simmer orange, finely chopped celery, spearmint and cider vinegar with 50 g water until all produce/herbs are fully cooked. Stir in measured freshly cooked rice and heat the entire dish thoroughly. Serve hot; no raw salad or cold mint.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-P1",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-P2-N",
+      "name": "Cooked lettuce glass-noodle parcels (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "16082",
+          "grams": 45,
+          "description": "Noodles, chinese, cellophane or long rice (mung beans), dehydrated",
+          "fat_g_per_100g": 0.06,
+          "kcal_per_100g": 351.0,
+          "protein_g_per_100g": 0.16,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11252",
+          "grams": 60,
+          "description": "Lettuce, iceberg (includes crisphead types), raw",
+          "fat_g_per_100g": 0.14,
+          "kcal_per_100g": 14.0,
+          "protein_g_per_100g": 0.9,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11109",
+          "grams": 40,
+          "description": "Cabbage, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 1.28,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11124",
+          "grams": 20,
+          "description": "Carrots, raw",
+          "fat_g_per_100g": 0.24,
+          "kcal_per_100g": 41.0,
+          "protein_g_per_100g": 0.93,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11205",
+          "grams": 50,
+          "description": "Cucumber, with peel, raw",
+          "fat_g_per_100g": 0.11,
+          "kcal_per_100g": 15.0,
+          "protein_g_per_100g": 0.65,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02065",
+          "grams": 2,
+          "description": "Spearmint, fresh",
+          "fat_g_per_100g": 0.73,
+          "kcal_per_100g": 44.0,
+          "protein_g_per_100g": 3.29,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "09160",
+          "grams": 10,
+          "description": "Lime juice, raw",
+          "fat_g_per_100g": 0.07,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 0.42,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "19335",
+          "grams": 5,
+          "description": "Sugars, granulated",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 387.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11216",
+          "grams": 2,
+          "description": "Ginger root, raw",
+          "fat_g_per_100g": 0.75,
+          "kcal_per_100g": 80.0,
+          "protein_g_per_100g": 1.82,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 250,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "This replaces raw lettuce cups. Weigh pure cellophane noodles DRY and all vegetables/herbs RAW. Cook noodles per package; steam the measured lettuce leaves until tender and pliable. Simmer cabbage, carrot, cucumber, spearmint, ginger, measured raw lime juice and sugar (replacing honey) with cooking water until all are thoroughly cooked. Fold in all prepared noodles, fill the cooked leaves and simmer the entire parcel batch until hot throughout. All parcels/filling form ONE portion. No raw leaf wrapper; no cold packing plan.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-P2",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-P3-N",
+      "name": "Warm cucumber-dill skim rice noodles (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20133",
+          "grams": 40,
+          "description": "Rice noodles, dry",
+          "fat_g_per_100g": 0.56,
+          "kcal_per_100g": 364.0,
+          "protein_g_per_100g": 5.95,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "01085",
+          "grams": 70,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "kcal_per_100g": 34.0,
+          "protein_g_per_100g": 3.37,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11205",
+          "grams": 80,
+          "description": "Cucumber, with peel, raw",
+          "fat_g_per_100g": 0.11,
+          "kcal_per_100g": 15.0,
+          "protein_g_per_100g": 0.65,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02045",
+          "grams": 1,
+          "description": "Dill weed, fresh",
+          "fat_g_per_100g": 1.12,
+          "kcal_per_100g": 43.0,
+          "protein_g_per_100g": 3.46,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "09152",
+          "grams": 10,
+          "description": "Lemon juice, raw",
+          "fat_g_per_100g": 0.24,
+          "kcal_per_100g": 22.0,
+          "protein_g_per_100g": 0.35,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 250,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "This replaces the cold yogurt salad; yogurt is replaced by the measured pasteurized skim milk. Weigh rice noodles DRY and cucumber/dill RAW. Cook/drain noodles according to package. Simmer cucumber, dill and measured raw lemon juice in a little measured water until fully cooked. Add pasteurized skim milk and all prepared noodles; heat the whole portion thoroughly. No raw cucumber/dill, live-culture dairy decision or cold dressing.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-P3",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-Q1-N",
+      "name": "Stovetop potato-egg-white bowl (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11352",
+          "grams": 250,
+          "description": "Potatoes, flesh and skin, raw",
+          "fat_g_per_100g": 0.09,
+          "kcal_per_100g": 77.0,
+          "protein_g_per_100g": 2.05,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "01124",
+          "grams": 100,
+          "description": "Egg, white, raw, fresh",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 10.9,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11109",
+          "grams": 30,
+          "description": "Cabbage, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 1.28,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 20,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02030",
+          "grams": 0.1,
+          "description": "Spices, pepper, black",
+          "fat_g_per_100g": 3.26,
+          "kcal_per_100g": 251.0,
+          "protein_g_per_100g": 10.39,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 100,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "The old ten-minute microwave claim is withdrawn. Use a saucepan/nonstick skillet instead of relying on microwave timing. Weigh potato, cabbage and onion RAW; dice finely and simmer covered with 100 g water and measured pepper until all vegetables are fully tender. Add pasteurized whites and stir until every part of the egg reaches at least 160\u00b0F (71\u00b0C). Nothing raw is added afterward. Actual cooking may exceed ten minutes.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-Q1",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-Q2-N",
+      "name": "Cooked ginger egg-ribbon noodle soup (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "16082",
+          "grams": 60,
+          "description": "Noodles, chinese, cellophane or long rice (mung beans), dehydrated",
+          "fat_g_per_100g": 0.06,
+          "kcal_per_100g": 351.0,
+          "protein_g_per_100g": 0.16,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11116",
+          "grams": 100,
+          "description": "Cabbage, chinese (pak-choi), raw",
+          "fat_g_per_100g": 0.2,
+          "kcal_per_100g": 13.0,
+          "protein_g_per_100g": 1.5,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11124",
+          "grams": 30,
+          "description": "Carrots, raw",
+          "fat_g_per_100g": 0.24,
+          "kcal_per_100g": 41.0,
+          "protein_g_per_100g": 0.93,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "01124",
+          "grams": 80,
+          "description": "Egg, white, raw, fresh",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 10.9,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11216",
+          "grams": 2,
+          "description": "Ginger root, raw",
+          "fat_g_per_100g": 0.75,
+          "kcal_per_100g": 80.0,
+          "protein_g_per_100g": 1.82,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11215",
+          "grams": 2,
+          "description": "Garlic, raw",
+          "fat_g_per_100g": 0.5,
+          "kcal_per_100g": 149.0,
+          "protein_g_per_100g": 6.36,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "09160",
+          "grams": 10,
+          "description": "Lime juice, raw",
+          "fat_g_per_100g": 0.07,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 0.42,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 400,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "Weigh plain mung-bean/cellophane noodles DRY and vegetables RAW. Bring water, carrot, ginger, garlic and measured raw lime juice to a boil, then simmer until carrot is tender. Add sliced pak-choi and noodles; cook per package until noodles and all vegetables are thoroughly cooked. Pour in pasteurized whites, stir and continue cooking until all egg reaches at least 160\u00b0F (71\u00b0C). No lime after cooking; time target does not override temperature.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-Q2",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-Q3-N",
+      "name": "Fully cooked crimini couscous (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20028",
+          "grams": 40,
+          "description": "Couscous, dry",
+          "fat_g_per_100g": 0.64,
+          "kcal_per_100g": 376.0,
+          "protein_g_per_100g": 12.76,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11266",
+          "grams": 40,
+          "description": "Mushrooms, brown, italian, or crimini, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 22.0,
+          "protein_g_per_100g": 2.5,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11215",
+          "grams": 3,
+          "description": "Garlic, raw",
+          "fat_g_per_100g": 0.5,
+          "kcal_per_100g": 149.0,
+          "protein_g_per_100g": 6.36,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11297",
+          "grams": 2,
+          "description": "Parsley, fresh",
+          "fat_g_per_100g": 0.79,
+          "kcal_per_100g": 36.0,
+          "protein_g_per_100g": 2.97,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 30,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "01085",
+          "grams": 100,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "kcal_per_100g": 34.0,
+          "protein_g_per_100g": 3.37,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02030",
+          "grams": 0.1,
+          "description": "Spices, pepper, black",
+          "fat_g_per_100g": 3.26,
+          "kcal_per_100g": 251.0,
+          "protein_g_per_100g": 10.39,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 70,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "method": "Weigh plain refined couscous DRY and specified CRIMINI mushrooms/onion/garlic/parsley RAW. Simmer mushrooms, onion, garlic, parsley and measured pepper in water until fully cooked. Add pasteurized skim milk and dry couscous; follow the package cooking directions and continue gentle heating as needed until the whole grain/dairy mixture is thoroughly cooked and hot. No raw parsley/pepper sprinkled afterward, no white-mushroom substitution, no ten-minute guarantee.",
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "replaces_recipe_id": "C-Q3",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-S1-N",
+      "name": "Cooked cucumber-radish spearmint side (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11205",
+          "grams": 100,
+          "description": "Cucumber, with peel, raw",
+          "fat_g_per_100g": 0.11,
+          "kcal_per_100g": 15.0,
+          "protein_g_per_100g": 0.65,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11429",
+          "grams": 75,
+          "description": "Radishes, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 16.0,
+          "protein_g_per_100g": 0.68,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02065",
+          "grams": 1,
+          "description": "Spearmint, fresh",
+          "fat_g_per_100g": 0.73,
+          "kcal_per_100g": 44.0,
+          "protein_g_per_100g": 3.29,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "09160",
+          "grams": 10,
+          "description": "Lime juice, raw",
+          "fat_g_per_100g": 0.07,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 0.42,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 100,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "replaces_recipe_id": "C-S1",
+      "method": "Weigh cucumber, radish and spearmint RAW. Slice finely and simmer together with the measured raw lime juice and water until all vegetables and the herb are fully tender/cooked. Serve hot as a cooked side, not a raw crunchy salad. No raw herb garnish.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-S2-N",
+      "name": "Rosemary-paprika sweet-potato wedges (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11507",
+          "grams": 200,
+          "description": "Sweet potato, raw, unprepared",
+          "fat_g_per_100g": 0.05,
+          "kcal_per_100g": 86.0,
+          "protein_g_per_100g": 1.57,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02036",
+          "grams": 0.3,
+          "description": "Spices, rosemary, dried",
+          "fat_g_per_100g": 15.22,
+          "kcal_per_100g": 331.0,
+          "protein_g_per_100g": 4.88,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02028",
+          "grams": 0.2,
+          "description": "Spices, paprika",
+          "fat_g_per_100g": 12.89,
+          "kcal_per_100g": 282.0,
+          "protein_g_per_100g": 14.14,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 30,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "replaces_recipe_id": "C-S2",
+      "method": "Weigh sweet potato RAW. Cut small wedges and steam in water until tender; distribute measured rosemary and paprika before baking, not afterward. Bake on clean parchment at 400\u00b0F until wedges are fully cooked and the spices have cooked with them. No raw spice dust after baking; timing/texture are untested.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-S3-N",
+      "name": "Cooked apple-spearmint lime cup (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "09003",
+          "grams": 100,
+          "description": "Apples, raw, with skin",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 0.26,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "02065",
+          "grams": 1,
+          "description": "Spearmint, fresh",
+          "fat_g_per_100g": 0.73,
+          "kcal_per_100g": 44.0,
+          "protein_g_per_100g": 3.29,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "09160",
+          "grams": 10,
+          "description": "Lime juice, raw",
+          "fat_g_per_100g": 0.07,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 0.42,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 150,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "replaces_recipe_id": "C-S3",
+      "method": "Weigh apple and spearmint RAW. Dice apple and simmer together with spearmint, measured raw lime juice and water until apple/herb are thoroughly cooked and tender. Mash with clean utensils and serve warm. This is a cooked fruit cup, not raw slush; do not use freezing as a kill step.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    },
+    {
+      "id": "C-S4-N",
+      "name": "Cooked orange-carrot ginger puree (cooked-process proposal)",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "09200",
+          "grams": 150,
+          "description": "Oranges, raw, all commercial varieties",
+          "fat_g_per_100g": 0.12,
+          "kcal_per_100g": 47.0,
+          "protein_g_per_100g": 0.94,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11124",
+          "grams": 40,
+          "description": "Carrots, raw",
+          "fat_g_per_100g": 0.24,
+          "kcal_per_100g": 41.0,
+          "protein_g_per_100g": 0.93,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "11216",
+          "grams": 2,
+          "description": "Ginger root, raw",
+          "fat_g_per_100g": 0.75,
+          "kcal_per_100g": 80.0,
+          "protein_g_per_100g": 1.82,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 150,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0,
+          "handling": "Heat in the complete recipe; verify pasteurized product if dairy/egg; no post-cook addition."
+        }
+      ],
+      "note": "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.",
+      "replaces_recipe_id": "C-S4",
+      "method": "Wash orange before peeling; weigh only peeled flesh. Weigh carrot/ginger RAW, dice finely. Simmer all orange, carrot, ginger and water until every piece is thoroughly cooked and tender. Mash in the pan using a clean utensil and serve warm as a puree. No uncooked juice or raw ginger added afterward.",
+      "clinical_status": "HOLD: proposed N-OK process under E6; NOT independently cleared and NOT oncology-team clearance",
+      "proposed_nfs": "N-OK",
+      "raw_ndbs": [],
+      "post_cook_additions": [],
+      "frozen_uncooked": false
+    }
+  ],
+  "clinical_status": "HOLD \u2014 joint B/E fat+NFS review and treating oncology team guidance required"
+}

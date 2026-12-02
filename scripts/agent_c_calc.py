@@ -19,6 +19,7 @@ def build(data):
         '**Medical note:** Very high cholesterol needs clinician follow-up. A long-term fat-elimination diet is not standard LDL treatment and risks essential-fatty-acid and fat-soluble-vitamin deficiencies. Discuss dietary limits with a registered dietitian; this is not a nutritionally complete daily plan.', '',
         '## Method and restrictions', '',
         '- Sum `ingredient grams × USDA fat g/100 g ÷ 100`, then divide by yield. No rounding until display; threshold is strictly less than 0.50 g.',
+        *(['- Dry-basis cross-check is applied to cooked rice noodles: count the higher of 0.20 g/100 g cooked or 0.56 ÷ 2.4 = 0.23333… g/100 g. Cross-checked rows show that higher fat contribution; quantities/yields are review assumptions, not product assays.'] if any('crosscheck_dry_fat_g_per_100g' in i for r in data['recipes'] for i in r['ingredients']) else []),
         '- Source: ' + data['source'] + '. Exact NDB identifiers, food states and snapshot values appear below and in `' + data.get('snapshot', 'agent-C-v3-recipes.json') + '`.',
         '- Raw and cooked weights are NOT interchangeable. Use precisely the state listed. All milk is ordinary skim milk (01085), not solids-added or protein-fortified versions.',
         '- No oil, spray, butter, yolks, meat, fish, nuts, seeds, soy sauce/soy ingredients, cocoa, whipped topping, broth or unspecified garnish. Read current ingredient labels for added fats; generic nutrient values do not establish brand composition.',
@@ -34,12 +35,18 @@ def build(data):
         assert r['id'] not in seen
         seen.add(r['id'])
         assert r['servings'] > 0
-        fat=kcal=protein=Decimal('0')
+        fat=base_fat=kcal=protein=Decimal('0')
         rows=[]
         for i in r['ingredients']:
             g=Decimal(str(i['grams'])); f=Decimal(str(i['fat_g_per_100g']))
             assert g >= 0 and f >= 0
             term=g*f/100
+            base_fat+=term
+            if 'crosscheck_dry_fat_g_per_100g' in i:
+                dry_fat=Decimal(str(i['crosscheck_dry_fat_g_per_100g']))
+                cooking_yield=Decimal(str(i['cooked_per_dry_yield']))
+                assert dry_fat >= 0 and cooking_yield > 0
+                term=max(term,g*dry_fat/100/cooking_yield)
             fat+=term
             kcal+=g*Decimal(str(i['kcal_per_100g']))/100
             protein+=g*Decimal(str(i['protein_g_per_100g']))/100
@@ -52,7 +59,7 @@ def build(data):
         details += ['',f"## {r['id']} — {r['name']}",'', '**Yield:** 1 entire portion. ' + r['note'], '',
             '| NDB | Ingredient / state | Grams | Fat g/100 g | Fat contribution (g) |',
             '|---|---|---:|---:|---:|',*rows,'',
-            f'**Total estimated fat: {fat:.5f} g.** Approximately {kcal:.0f} kcal and {protein:.1f} g protein.', '', '**Method:** ' + r['method'], '']
+            (f'**Total estimated screening fat: {fat:.5f} g** (higher of cooked and dry-proxy contributions; base ingredient sum {base_fat/yield_:.5f} g). Approximately {kcal:.0f} kcal and {protein:.1f} g protein.' if any('crosscheck_dry_fat_g_per_100g' in i for i in r['ingredients']) else f'**Total estimated fat: {fat:.5f} g.** Approximately {kcal:.0f} kcal and {protein:.1f} g protein.'), '', '**Method:** ' + r['method'], '']
     lines+=details+['## Research synthesis and corrections', '',
         '- Agent A supplied the no-oil tomato/basil approach and water-based soup direction; Agent B supplied SR28 ingredient screening, cooked rice/rice-noodle/mung-bean-noodle alternatives and the warning that rounded zeros add up.',
         '- C-B1 uses baked potato 0.13 rather than 0.10 g/100 g. C-B2 uses raw apple 0.17. Garlic is 0.50, pepper 3.26, cinnamon 1.24, vanilla 0.06 g/100 g; each is counted.',

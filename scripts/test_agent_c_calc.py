@@ -28,6 +28,27 @@ class RecipeReportTests(unittest.TestCase):
         self.assertEqual(build(data), report)
         self.assertEqual(len(data['recipes']), 6)
 
+    def test_v6_report_and_holds(self):
+        data = json.loads((ROOT / 'recipes/agent-C-v6-cooked-review.json').read_text())
+        report = (ROOT / 'recipes/agent-C-v6-cooked-review.md').read_text()
+        self.assertEqual(build(data), report)
+        self.assertEqual(len(data['recipes']), 29)
+        self.assertTrue(report.startswith('> **NEUTROPENIA HOLD'))
+        for recipe in data['recipes']:
+            self.assertIn('HOLD', recipe['clinical_status'])
+            self.assertEqual(recipe['raw_ndbs'], [])
+            self.assertEqual(recipe['post_cook_additions'], [])
+            self.assertFalse(recipe['frozen_uncooked'])
+
+    def test_dry_crosscheck_can_fail_cooked_pass(self):
+        data = copy.deepcopy(self.data)
+        ingredient = dict(ndb_no='TEST', description='cooked starch', grams=100,
+            fat_g_per_100g=0.2, kcal_per_100g=1, protein_g_per_100g=0,
+            crosscheck_dry_fat_g_per_100g=1.2, cooked_per_dry_yield=2)
+        data['recipes'][0]['ingredients'] = [ingredient]
+        with self.assertRaises(AssertionError):
+            build(data)
+
     def test_half_gram_fails(self):
         data = copy.deepcopy(self.data)
         data['recipes'][0]['ingredients'] = [dict(ndb_no='TEST', description='boundary', grams=100, fat_g_per_100g=0.50, kcal_per_100g=1, protein_g_per_100g=0)]
