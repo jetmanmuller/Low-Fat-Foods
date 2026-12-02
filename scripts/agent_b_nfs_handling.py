@@ -104,6 +104,9 @@ _set("COOK", "11603", "11280", "11435", "11430", "11487", "02017")  # jicama, fr
 _set("SHELF", "20030")                                # canned hominy
 _set("NEVER-RAW", "11252")                            # iceberg lettuce (leafy green)
 _set("COOK", "11278")                                 # okra, raw
+# Batch-6 additions
+_set("SHELF", "08100", "08489", "08172", "09525", "09072", "09024")  # dry hot cereals (always cooked); canned cranberry sauce, cherries, apricots
+_set("COOK", "09291", "09032")                        # dried prunes, dried apricots (dried fruit = COOK)
 
 SWAPS = {"09152": ("09153", "lemon juice, bottled"), "09160": ("09161", "lime juice, bottled"),
          "09206": ("09209", "orange juice, chilled pasteurized")}

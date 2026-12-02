@@ -23,6 +23,7 @@ from agent_b_sauces import SAUCES  # noqa: E402
 from agent_b_more import MORE  # noqa: E402
 from agent_b_batch4 import BATCH4  # noqa: E402
 from agent_b_batch5 import BATCH5  # noqa: E402
+from agent_b_batch6 import BATCH6  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
 OUT = REPO / "research" / "agent-B-recipes-computed.md"
@@ -497,6 +498,19 @@ BATCH5_INTRO = [
 ]
 
 
+BATCH6_INTRO = [
+    "Batch 6 fills two gaps E keeps naming: **warm breakfasts** (no oats, no bread) and **cooked desserts**.",
+    "It follows the same NFS-built rules and automated checks as batch 5:",
+    "- Every weight is as purchased (dry cereal and rice, canned fruit with its juice), so the number shown is the dry basis.",
+    "- Every fresh or dried fruit and every dried spice is heated.",
+    "- The only items eaten uncooked are SHELF products (pasteurized skim yogurt, maple syrup); each is listed and class-checked.",
+    "- No eggs, honey, nutmeg (36 % fat), whipped topping, oats or bread.",
+    "",
+    "Yogurt: the label must say pasteurized; ask the care team about live cultures. Leftovers: chill within 2 h and eat",
+    "within 2 days. These are USDA-average estimates, not assays, and untested in a kitchen. The care team decides.",
+]
+
+
 def nfs_check(recipes, by_desc) -> None:
     """Batch 5+: the proposed NFS verdict must agree with the ingredient classes of the raw-eaten items."""
     from agent_b_nfs_handling import CLASS
@@ -544,7 +558,7 @@ def render_nfs(recipes, by_desc) -> list[str]:
 
 def main() -> None:
     by_desc, nut = load_nutrients()
-    for group in (RECIPES, SAUCES, MORE, BATCH4, BATCH5):
+    for group in (RECIPES, SAUCES, MORE, BATCH4, BATCH5, BATCH6):
         ban_screen(group)
     OUT.write_text(render(RECIPES, "Agent B — zero-oil recipes with computed fat (USDA SR28 ingredient math)",
                           MEALS_INTRO, by_desc, nut))
@@ -561,24 +575,28 @@ def main() -> None:
     out5.write_text(render(BATCH4, "Agent B — batch 4: sides, breakfasts, bean-free mains, frozen treats & drinks (computed)",
                            BATCH4_INTRO, by_desc, nut))
     print(f"wrote {out5}")
-    nfs_check(BATCH5, by_desc)
-    out6 = REPO / "research" / "agent-B-batch5-gravies-potato-toppings-snacks-nfs.md"
-    txt = render(BATCH5, "Agent B — batch 5: gravies, baked-potato toppings, savory snacks & cooked mains (NFS-built, computed)",
-                 BATCH5_INTRO, by_desc, nut).replace("\n".join(NEUTRO_HOLD), "\n".join([
-                     "> ℹ️ **Neutropenia status:** built to E's NEUTROPENIC_STANDARD from the start. Each proposed verdict is in the",
-                     "> NFS summary at the end, pending E's ruling and the oncology team's rules.", ""]), 1)
     from agent_b_nfs_handling import CLASS as _C
-    proxies = [(r["name"], d) for r in BATCH5 for d, _g, _h in r["ingredients"] if _C.get(by_desc[d]) == "COOKED-STATE"]
-    if proxies:
-        raise SystemExit(f"batch 5 must use as-purchased weights, found cooked-weight proxies: {proxies}")
-    if "FAIL (" in txt or "BANNED" in txt:
-        raise SystemExit("batch 5: a recipe is >= 0.5 g fat/serving or banned; fix before writing")
-    out6.write_text(txt + "\n".join(render_nfs(BATCH5, by_desc)) + "\n")
-    print(f"wrote {out6}")
+    for recs, fname, title, intro in (
+            (BATCH5, "agent-B-batch5-gravies-potato-toppings-snacks-nfs.md",
+             "Agent B — batch 5: gravies, baked-potato toppings, savory snacks & cooked mains (NFS-built, computed)", BATCH5_INTRO),
+            (BATCH6, "agent-B-batch6-warm-breakfasts-cooked-desserts-nfs.md",
+             "Agent B — batch 6: warm breakfasts & cooked desserts (NFS-built, computed)", BATCH6_INTRO)):
+        nfs_check(recs, by_desc)
+        txt = render(recs, title, intro, by_desc, nut).replace("\n".join(NEUTRO_HOLD), "\n".join([
+            "> ℹ️ **Neutropenia status:** built to E's NEUTROPENIC_STANDARD from the start. Each proposed verdict is in the",
+            "> NFS summary at the end, pending E's ruling and the oncology team's rules.", ""]), 1)
+        proxies = [(r["name"], d) for r in recs for d, _g, _h in r["ingredients"] if _C.get(by_desc[d]) == "COOKED-STATE"]
+        if proxies:
+            raise SystemExit(f"{fname}: must use as-purchased weights, found cooked-weight proxies: {proxies}")
+        if "FAIL (" in txt or "BANNED" in txt:
+            raise SystemExit(f"{fname}: a recipe is >= 0.5 g fat/serving or banned; fix before writing")
+        out = REPO / "research" / fname
+        out.write_text(txt + "\n".join(render_nfs(recs, by_desc)) + "\n")
+        print(f"wrote {out}")
     import json
     spec = []
     for group, recs in (("meals", RECIPES), ("sauces_drinks_snacks", SAUCES), ("batch3", MORE), ("batch4", BATCH4),
-                        ("batch5", BATCH5)):
+                        ("batch5", BATCH5), ("batch6", BATCH6)):
         for r in recs:
             status = ("NFS-built-proposed-" + r["nfs"]["verdict"] + "-pending-E") if "nfs" in r else "HOLD-neutropenia-food-safety-recheck"
             spec.append({"group": group, "clinical_status": status, "nfs_raw_eaten": (r.get("nfs") or {}).get("raw"), "name": r["name"], "serves": r["serves"], "serving": r.get("serving"),

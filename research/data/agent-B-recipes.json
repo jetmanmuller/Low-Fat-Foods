@@ -6910,5 +6910,641 @@
    "Peel the kohlrabi and cut it and the carrots into 1/4-inch coins. Steam over boiling water 8–10 min until tender. The steaming water is poured off and not counted (A45).",
    "Move to a skillet with the bottled lemon juice, dried dill and salt and toss over medium heat 1–2 min until the liquid is absorbed."
   ]
+ },
+ {
+  "group": "batch6",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Cream of Rice with Stewed Prunes",
+  "serves": 1,
+  "serving": "1 bowl (~1 1/4 cups)",
+  "ingredients": [
+   {
+    "ndb": "08100",
+    "sr28_description": "Cereals, CREAM OF RICE, dry",
+    "grams": 40,
+    "household": "1/4 cup dry",
+    "fat_g_per_100g": 0.5
+   },
+   {
+    "ndb": "09291",
+    "sr28_description": "Plums, dried (prunes), uncooked",
+    "grams": 20,
+    "household": "2 prunes, chopped",
+    "fat_g_per_100g": 0.38
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 180,
+    "household": "3/4 cup, divided",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 60,
+    "household": "1/4 cup",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.3,
+    "household": "pinch",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Simmer the chopped prunes in 1/4 cup of the water, covered, 5 min until plump.",
+   "In a second pot, bring the rest of the water, the skim milk and the salt to a boil. Whisk in the dry Cream of Rice, lower the heat and simmer, stirring, 1–2 min until thick.",
+   "Spoon the hot prunes and their liquid on top. Eat right away."
+  ]
+ },
+ {
+  "group": "batch6",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Maple-Brown-Sugar Hot Wheat Cereal with Warm Cinnamon Pears",
+  "serves": 1,
+  "serving": "1 bowl (~1 1/2 cups)",
+  "ingredients": [
+   {
+    "ndb": "08489",
+    "sr28_description": "Cereals, MALT-O-MEAL, Maple & Brown Sugar Hot Wheat Cereal, dry",
+    "grams": 35,
+    "household": "3 Tbsp dry",
+    "fat_g_per_100g": 0.47
+   },
+   {
+    "ndb": "09254",
+    "sr28_description": "Pears, canned, juice pack, solids and liquids",
+    "grams": 120,
+    "household": "1/2 cup, diced, with juice",
+    "fat_g_per_100g": 0.07
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g_per_100g": 1.24
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 180,
+    "household": "3/4 cup",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 60,
+    "household": "1/4 cup",
+    "fat_g_per_100g": 0.08
+   }
+  ],
+  "method": [
+   "Heat the diced canned pears and their juice with the cinnamon in a small pan until bubbling, 2–3 min.",
+   "Bring the water and skim milk to a boil, whisk in the dry Malt-O-Meal Maple & Brown Sugar, and simmer, stirring, 1–2 min until thick.",
+   "Top with the hot pears. Eat right away."
+  ]
+ },
+ {
+  "group": "batch6",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Pumpkin-Pie Farina",
+  "serves": 1,
+  "serving": "1 bowl (~1 1/4 cups)",
+  "ingredients": [
+   {
+    "ndb": "08172",
+    "sr28_description": "Cereals, farina, unenriched, dry",
+    "grams": 35,
+    "household": "3 Tbsp dry",
+    "fat_g_per_100g": 0.5
+   },
+   {
+    "ndb": "11424",
+    "sr28_description": "Pumpkin, canned, without salt",
+    "grams": 40,
+    "household": "2 1/2 Tbsp",
+    "fat_g_per_100g": 0.28
+   },
+   {
+    "ndb": "19334",
+    "sr28_description": "Sugars, brown",
+    "grams": 8,
+    "household": "2 tsp packed",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g_per_100g": 1.24
+   },
+   {
+    "ndb": "02021",
+    "sr28_description": "Spices, ginger, ground",
+    "grams": 0.2,
+    "household": "pinch",
+    "fat_g_per_100g": 4.24
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.3,
+    "household": "pinch",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 120,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 60,
+    "household": "1/4 cup",
+    "fat_g_per_100g": 0.08
+   }
+  ],
+  "method": [
+   "Whisk the canned pumpkin, brown sugar, cinnamon, ground ginger and salt into the water and skim milk in a saucepan. Bring to a boil.",
+   "Whisk in the dry farina and simmer, stirring, 2–3 min until thick and steaming. Eat right away."
+  ]
+ },
+ {
+  "group": "batch6",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Ginger-Scallion Congee (plain rice porridge)",
+  "serves": 1,
+  "serving": "1 large bowl (~2 cups)",
+  "ingredients": [
+   {
+    "ndb": "20050",
+    "sr28_description": "Rice, white, medium-grain, raw, enriched",
+    "grams": 50,
+    "household": "1/4 cup raw (weighed DRY)",
+    "fat_g_per_100g": 0.58
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 720,
+    "household": "3 cups",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 6,
+    "household": "1 Tbsp thin slices",
+    "fat_g_per_100g": 0.75
+   },
+   {
+    "ndb": "16424",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "grams": 6,
+    "household": "1 tsp low-sodium soy sauce",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "11291",
+    "sr28_description": "Onions, spring or scallions (includes tops and bulb), raw",
+    "grams": 15,
+    "household": "2 Tbsp sliced",
+    "fat_g_per_100g": 0.19
+   }
+  ],
+  "method": [
+   "Rinse the RAW rice. Simmer it with the water and the sliced ginger, partly covered, 45–60 min, stirring now and then, until the grains break down into a thick porridge. Add a splash more water from the kettle only if you must; it is not counted.",
+   "Stir in the shoyu and sliced scallion and simmer 2 min more. Eat hot."
+  ]
+ },
+ {
+  "group": "batch6",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [
+   "Yogurt, plain, skim milk, 13 grams protein per 8 ounce",
+   "Syrups, maple"
+  ],
+  "name": "Maple-Cinnamon Baked Sweet Potato Breakfast Bowl",
+  "serves": 1,
+  "serving": "1 sweet potato + 1/4 cup yogurt",
+  "ingredients": [
+   {
+    "ndb": "11507",
+    "sr28_description": "Sweet potato, raw, unprepared",
+    "grams": 200,
+    "household": "1 medium (~7 oz raw)",
+    "fat_g_per_100g": 0.05
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g_per_100g": 1.24
+   },
+   {
+    "ndb": "01118",
+    "sr28_description": "Yogurt, plain, skim milk, 13 grams protein per 8 ounce",
+    "grams": 60,
+    "household": "1/4 cup plain skim yogurt (pasteurized)",
+    "fat_g_per_100g": 0.18
+   },
+   {
+    "ndb": "19353",
+    "sr28_description": "Syrups, maple",
+    "grams": 15,
+    "household": "1 Tbsp pure maple syrup",
+    "fat_g_per_100g": 0.06
+   }
+  ],
+  "method": [
+   "Scrub the sweet potato, pierce it and bake at 400 °F for 45–55 min until very soft (no oil).",
+   "Split it open, sprinkle the cinnamon into the flesh and return it to the oven for 5 min, so the spice is heated.",
+   "Top with the cold pasteurized skim yogurt and drizzle with the maple syrup."
+  ]
+ },
+ {
+  "group": "batch6",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Warm Skim-Milk Rice Pudding with Raisins",
+  "serves": 2,
+  "serving": "~3/4 cup (1/2 of batch)",
+  "ingredients": [
+   {
+    "ndb": "20050",
+    "sr28_description": "Rice, white, medium-grain, raw, enriched",
+    "grams": 50,
+    "household": "1/4 cup raw (weighed DRY)",
+    "fat_g_per_100g": 0.58
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 120,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 360,
+    "household": "1 1/2 cups",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 25,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "09298",
+    "sr28_description": "Raisins, seedless",
+    "grams": 20,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.46
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g_per_100g": 1.24
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.3,
+    "household": "pinch",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02050",
+    "sr28_description": "Vanilla extract",
+    "grams": 2,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 0.06
+   }
+  ],
+  "method": [
+   "Simmer the RAW rice in the water, covered, 10 min until the water is absorbed.",
+   "Add the skim milk, sugar, raisins, cinnamon and salt. Simmer gently, uncovered, stirring often, 20–25 min until creamy and the rice is very soft.",
+   "Stir in the vanilla. Eat warm, or chill within 2 h and eat within 2 days."
+  ]
+ },
+ {
+  "group": "batch6",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Warm Pineapple Tapioca",
+  "serves": 4,
+  "serving": "~1/2 cup (1/4 of batch)",
+  "ingredients": [
+   {
+    "ndb": "20068",
+    "sr28_description": "Tapioca, pearl, dry",
+    "grams": 40,
+    "household": "1/4 cup small pearl",
+    "fat_g_per_100g": 0.02
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 360,
+    "household": "1 1/2 cups",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "09268",
+    "sr28_description": "Pineapple, canned, juice pack, solids and liquids",
+    "grams": 225,
+    "household": "1 can (8 oz) crushed, with juice",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 30,
+    "household": "2 1/2 Tbsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Soak the small pearl tapioca in the water for 30 min (the water is kept and counted).",
+   "Bring it to a boil, then simmer, stirring often, 12–15 min until the pearls are clear.",
+   "Stir in the crushed canned pineapple with its juice and the sugar and simmer 3 min more. Eat warm, or chill within 2 h and eat within 2 days."
+  ]
+ },
+ {
+  "group": "batch6",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Stewed Prune & Apricot Compote",
+  "serves": 4,
+  "serving": "~1/3 cup (1/4 of batch)",
+  "ingredients": [
+   {
+    "ndb": "09291",
+    "sr28_description": "Plums, dried (prunes), uncooked",
+    "grams": 60,
+    "household": "6 prunes",
+    "fat_g_per_100g": 0.38
+   },
+   {
+    "ndb": "09032",
+    "sr28_description": "Apricots, dried, sulfured, uncooked",
+    "grams": 60,
+    "household": "8 halves",
+    "fat_g_per_100g": 0.51
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 240,
+    "household": "1 cup",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 12,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g_per_100g": 1.24
+   },
+   {
+    "ndb": "09153",
+    "sr28_description": "Lemon juice from concentrate, canned or bottled",
+    "grams": 5,
+    "household": "1 tsp bottled",
+    "fat_g_per_100g": 0.07
+   }
+  ],
+  "method": [
+   "Simmer the prunes, dried apricots, water, sugar and cinnamon, covered, 15 min until plump and syrupy.",
+   "Add the bottled lemon juice and simmer 2 min more. Eat warm, or chill within 2 h and eat within 2 days."
+  ]
+ },
+ {
+  "group": "batch6",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Cranberry-Glazed Baked Pears",
+  "serves": 4,
+  "serving": "1/2 pear + glaze",
+  "ingredients": [
+   {
+    "ndb": "09252",
+    "sr28_description": "Pears, raw",
+    "grams": 360,
+    "household": "2 medium",
+    "fat_g_per_100g": 0.14
+   },
+   {
+    "ndb": "09525",
+    "sr28_description": "Cranberry sauce, whole, canned, OCEAN SPRAY",
+    "grams": 140,
+    "household": "1/2 cup whole-berry sauce",
+    "fat_g_per_100g": 0.05
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 1.24
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 30,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Wash the pears under running water, then halve and core them on a clean board. Put them cut-side up in an ungreased dish.",
+   "Stir the whole-berry cranberry sauce with the cinnamon and water and spoon it over the pears.",
+   "Cover and bake at 375 °F for 30–40 min until the pears are tender and the glaze bubbles. Eat warm, or chill within 2 h and eat within 2 days."
+  ]
+ },
+ {
+  "group": "batch6",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Sweet Cherry Kissel (cornstarch fruit pudding)",
+  "serves": 4,
+  "serving": "~1/2 cup (1/4 of batch)",
+  "ingredients": [
+   {
+    "ndb": "09072",
+    "sr28_description": "Cherries, sweet, canned, juice pack, solids and liquids",
+    "grams": 425,
+    "household": "1 can (15 oz), pitted, with juice",
+    "fat_g_per_100g": 0.02
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 25,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "20027",
+    "sr28_description": "Cornstarch",
+    "grams": 24,
+    "household": "3 Tbsp",
+    "fat_g_per_100g": 0.05
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 180,
+    "household": "3/4 cup, divided",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "09153",
+    "sr28_description": "Lemon juice from concentrate, canned or bottled",
+    "grams": 5,
+    "household": "1 tsp bottled",
+    "fat_g_per_100g": 0.07
+   }
+  ],
+  "method": [
+   "Bring the canned cherries with their juice, the sugar and 1/2 cup of the water to a boil.",
+   "Whisk the cornstarch into the remaining 1/4 cup of cold water and stir it in. Boil 1 min, stirring, until thick and glossy, then stir in the bottled lemon juice.",
+   "Pour into 4 cups. Eat warm, or chill within 2 h and eat within 2 days."
+  ]
+ },
+ {
+  "group": "batch6",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [
+   "Yogurt, plain, skim milk, 13 grams protein per 8 ounce"
+  ],
+  "name": "Apricot-Yogurt Fool (cooked apricot, cold yogurt)",
+  "serves": 4,
+  "serving": "~2/3 cup (1/4 of batch)",
+  "ingredients": [
+   {
+    "ndb": "09024",
+    "sr28_description": "Apricots, canned, juice pack, with skin, solids and liquids",
+    "grams": 400,
+    "household": "1 can (15 oz) with juice",
+    "fat_g_per_100g": 0.04
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 25,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "20027",
+    "sr28_description": "Cornstarch",
+    "grams": 8,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.05
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 30,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "01118",
+    "sr28_description": "Yogurt, plain, skim milk, 13 grams protein per 8 ounce",
+    "grams": 227,
+    "household": "1 cup plain skim yogurt (pasteurized)",
+    "fat_g_per_100g": 0.18
+   }
+  ],
+  "method": [
+   "Simmer the canned apricots with their juice and the sugar 5 min. Whisk the cornstarch into the cold water, stir it in and boil 1 min until thick. Mash smooth.",
+   "Chill the cooked apricot in a shallow covered container (within 2 h), then fold in the cold pasteurized skim yogurt. Eat within 2 days."
+  ]
+ },
+ {
+  "group": "batch6",
+  "clinical_status": "NFS-built-proposed-N-OK-pending-E",
+  "nfs_raw_eaten": [],
+  "name": "Cinnamon-Molasses Baked Apples",
+  "serves": 4,
+  "serving": "1 apple + syrup",
+  "ingredients": [
+   {
+    "ndb": "09003",
+    "sr28_description": "Apples, raw, with skin",
+    "grams": 720,
+    "household": "4 medium",
+    "fat_g_per_100g": 0.17
+   },
+   {
+    "ndb": "19304",
+    "sr28_description": "Molasses",
+    "grams": 20,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "19334",
+    "sr28_description": "Sugars, brown",
+    "grams": 18,
+    "household": "1 1/2 Tbsp packed",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 1,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 1.24
+   },
+   {
+    "ndb": "02021",
+    "sr28_description": "Spices, ginger, ground",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g_per_100g": 4.24
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 120,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Wash the apples under running water and core them on a clean board. Stand them in an ungreased dish.",
+   "Stir the molasses, brown sugar, cinnamon, ground ginger and water together and pour some into each apple and the rest around them.",
+   "Cover and bake at 375 °F for 40–50 min, basting once, until tender. Eat warm, or chill within 2 h and eat within 2 days."
+  ]
  }
 ]
