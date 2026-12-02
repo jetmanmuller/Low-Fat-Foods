@@ -421,6 +421,18 @@ def main() -> None:
     out2.write_text(render(SAUCES, "Agent B — oil-free sauces, dressings, condiments & spice blends (computed)",
                            SAUCES_INTRO, by_desc, nut))
     print(f"wrote {out2}")
+    import json
+    spec = []
+    for group, recs in (("meals", RECIPES), ("sauces_drinks_snacks", SAUCES)):
+        for r in recs:
+            spec.append({"group": group, "name": r["name"], "serves": r["serves"], "serving": r.get("serving"),
+                         "ingredients": [{"ndb": by_desc[d], "sr28_description": d, "grams": g, "household": h,
+                                          "fat_g_per_100g": nut[by_desc[d]].get("fat")}
+                                         for d, g, h in r["ingredients"]],
+                         "method": r["method"]})
+    out3 = REPO / "research" / "data" / "agent-B-recipes.json"
+    out3.write_text(json.dumps(spec, indent=1, ensure_ascii=False))
+    print(f"wrote {out3} ({len(spec)} recipes)")
 
 
 def slug(s: str) -> str:
