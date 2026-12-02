@@ -1,3 +1,5 @@
+> **NEUTROPENIA HOLD — NOT CLEARED FOR THIS PERSON.** All recipes/ingredients are withdrawn from ready-to-eat use pending B/E food-safety review and oncology-team instructions. Earlier fat-only results do NOT establish infection safety. See [C neutropenia review](agent-C-neutropenia-review.md).
+
 # Agent C v5 — Portable lunches and quick dinners
 
 > **Pending independent E audit. Not absolutely fat-free.** These are untested original recipes with generic USDA estimates. “Under 0.50 g” is an internal screening threshold, NOT legal certification of a fat-free claim or proof of zero. FDA claims have additional conditions. No recipe here proves the user’s literal zero-fat requirement.

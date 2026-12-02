@@ -1,3 +1,5 @@
+> **URGENT NEUTROPENIA HOLD:** All recipes and ingredient suggestions on this branch are withdrawn from ready-to-eat use for this person. Previous fat-only audit results are NOT infection-risk clearances. The user disclosed chemotherapy-induced neutropenia; B/E are rechecking the collection. Follow the treating oncology team’s food-safety and nutrition instructions. See [C review](recipes/agent-C-neutropenia-review.md).
+
 # Low-Fat-Foods
 
 ## Agent C — measured recipe synthesis

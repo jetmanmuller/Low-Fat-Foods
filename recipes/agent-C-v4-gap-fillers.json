@@ -50,7 +50,8 @@
         }
       ],
       "method": "Use plain REFINED wheat couscous, no whole-wheat or flavored/oiled mix. Cook in plain water according to package; weigh 40 g DRY before cooking; use all of the couscous prepared from that dry amount. Weigh raw edible pear with skin, dice, and gently warm with skim milk and the measured cinnamon until pear is tender. Fold in all the prepared couscous and serve warm. No extra sweetener or toppings.",
-      "note": "Non-egg/non-yogurt breakfast, approximately 242 kcal. Contains wheat and milk."
+      "note": "Non-egg/non-yogurt breakfast, approximately 242 kcal. Contains wheat and milk.",
+      "clinical_status": "HOLD \u2014 not cleared for this person"
     },
     {
       "id": "C-G2",
@@ -99,7 +100,8 @@
         }
       ],
       "method": "Weigh enriched refined semolina DRY, not whole-wheat flour or a cereal blend. Dice the weighed raw apple. Simmer apple in the water until tender, add milk; whisk in semolina gradually and cook gently, stirring, until smooth and fully cooked (about 5\u201310 minutes; follow product directions). Add measured cinnamon. No butter, syrup or extra seasonings.",
-      "note": "Non-egg/non-yogurt breakfast, approximately 168 kcal. Contains wheat and milk; small breakfast component."
+      "note": "Non-egg/non-yogurt breakfast, approximately 168 kcal. Contains wheat and milk; small breakfast component.",
+      "clinical_status": "HOLD \u2014 not cleared for this person"
     },
     {
       "id": "C-G3",
@@ -156,7 +158,8 @@
         }
       ],
       "method": "Use plain refined couscous cooked in water, no oil; weigh 40 g DRY before cooking; use all of the couscous prepared from that dry amount. Finely mince measured raw garlic, parsley and tomato. Fold into warm couscous with lemon juice. Serve whole portion warm or cold; no extra dressing.",
-      "note": "Refined-grain side, not a complete main. Contains wheat."
+      "note": "Refined-grain side, not a complete main. Contains wheat.",
+      "clinical_status": "HOLD \u2014 not cleared for this person"
     },
     {
       "id": "C-G4",
@@ -213,7 +216,8 @@
         }
       ],
       "method": "Weigh cabbage, apple and onion RAW in edible form. Shred cabbage/onion, thinly slice apple. Simmer covered with water, balsamic vinegar and measured cinnamon 20\u201330 minutes until tender, stirring and adding plain water only as necessary. No butter, sugar, caraway or cloves.",
-      "note": "Warm holiday vegetable side; not a main."
+      "note": "Warm holiday vegetable side; not a main.",
+      "clinical_status": "HOLD \u2014 not cleared for this person"
     },
     {
       "id": "C-G5",
@@ -262,7 +266,8 @@
         }
       ],
       "method": "Weigh beets RAW after trimming/peeling; weigh peeled orange flesh separately. Dice beets and steam covered in the water until tender (20\u201330 minutes depending on size; add plain water as needed). Toss the cooked beets with orange pieces, cider vinegar and the precisely weighed dried thyme. Eat the whole portion; no oil or uncounted zest.",
-      "note": "Colorful holiday vegetable side; not a main."
+      "note": "Colorful holiday vegetable side; not a main.",
+      "clinical_status": "HOLD \u2014 not cleared for this person"
     },
     {
       "id": "C-G6",
@@ -327,9 +332,11 @@
         }
       ],
       "method": "Use plain refined couscous cooked in water; weigh 25 g DRY before cooking; use all of the couscous prepared from that dry amount. Weigh all vegetables RAW. Steam 150 g cabbage leaves until pliable, reserving any torn pieces for the filling. Water-soften chopped onion and garlic, add chopped tomato, then fold in couscous, torn cabbage and basil. Divide filling among the measured leaves, roll/tuck into parcels. Simmer covered with the remaining measured water about 10\u201315 minutes until tender. Eat all parcels and filling as ONE serving. No sauce or salt added.",
-      "note": "Bean-free/egg-free light main, approximately 154 kcal and modest protein; not a nutritionally complete dinner. Contains wheat."
+      "note": "Bean-free/egg-free light main, approximately 154 kcal and modest protein; not a nutritionally complete dinner. Contains wheat.",
+      "clinical_status": "HOLD \u2014 not cleared for this person"
     }
   ],
   "snapshot": "agent-C-v4-gap-fillers.json",
-  "check_command": "python3 scripts/agent_c_calc.py --check --data recipes/agent-C-v4-gap-fillers.json --output recipes/agent-C-v4-gap-fillers.md"
+  "check_command": "python3 scripts/agent_c_calc.py --check --data recipes/agent-C-v4-gap-fillers.json --output recipes/agent-C-v4-gap-fillers.md",
+  "clinical_status": "HOLD: chemotherapy-induced neutropenia disclosed; NOT CLEARED for this person. Fat-only screen is not food-safety clearance. Await B/E review and oncology-team guidance."
 }

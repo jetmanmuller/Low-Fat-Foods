@@ -13,7 +13,7 @@ DATA = ROOT / 'recipes/agent-C-v3-recipes.json'
 OUT = ROOT / 'recipes/agent-C-v3-measured-recipes.md'
 
 def build(data):
-    lines = ['# ' + data.get('title', 'Agent C v3 — Measured breakfasts, mains and light dishes'), '',
+    lines = ['> **NEUTROPENIA HOLD — NOT CLEARED FOR THIS PERSON.** All recipes/ingredients are withdrawn from ready-to-eat use pending B/E food-safety review and oncology-team instructions. Earlier fat-only results do NOT establish infection safety. See [C neutropenia review](agent-C-neutropenia-review.md).', '', '# ' + data.get('title', 'Agent C v3 — Measured breakfasts, mains and light dishes'), '',
         '> **Pending independent E audit. Not absolutely fat-free.** These are untested original recipes with generic USDA estimates. “Under 0.50 g” is an internal screening threshold, NOT legal certification of a fat-free claim or proof of zero. FDA claims have additional conditions. No recipe here proves the user’s literal zero-fat requirement.', '',
         data.get('intro', 'Supersedes the v1 recipe recommendations and the tentative v2 calculations. B2 research now incorporated. All 13 recipes yield **one entire portion**; do not divide them further to conceal fat. The first eight are generally light components, not full dinners.'), '',
         '**Medical note:** Very high cholesterol needs clinician follow-up. A long-term fat-elimination diet is not standard LDL treatment and risks essential-fatty-acid and fat-soluble-vitamin deficiencies. Discuss dietary limits with a registered dietitian; this is not a nutritionally complete daily plan.', '',
@@ -79,7 +79,7 @@ if __name__ == '__main__':
     report=build(data)
     if args.check:
         assert args.output.read_text()==report,'Report is stale; rerun without --check.'
-        print(f'PASS: {len(data["recipes"])} recipes, strict <0.50 g screening, report matches snapshot (not an independent audit).')
+        print(f'PASS: {len(data["recipes"])} recipes, strict <0.50 g screening, report matches snapshot (NUTRIENT CHECK ONLY; NEUTROPENIA HOLD).')
     else:
         args.output.write_text(report)
         print(args.output)

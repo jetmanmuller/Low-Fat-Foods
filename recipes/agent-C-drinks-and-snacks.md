@@ -1,3 +1,5 @@
+> **NEUTROPENIA HOLD — NOT CLEARED FOR THIS PERSON.** The user disclosed chemotherapy-induced neutropenia on 2026-12-02. Earlier fat-only approvals do NOT establish food safety. All recipes/ingredients in this file are withdrawn from ready-to-eat use pending B/E re-review and the treating oncology team’s instructions. Raw/cold produce, herbs, juices, dairy/egg processing and cooling/storage all need reassessment. See [C neutropenia review](agent-C-neutropenia-review.md).
+
 # Agent C — Additional drinks and snacks for E audit
 
 **Pending independent E audit.** Four untested recipes, all yielding **one entire serving**. Generic USDA averages are not laboratory tests or proof of zero fat. These are snack/drink options, not a complete diet or clinical LDL treatment. No oil/spray/fat toppings; all fresh produce weighed RAW in edible form. Plain water can be added without changing total fat. Do not add uncounted seasonings.

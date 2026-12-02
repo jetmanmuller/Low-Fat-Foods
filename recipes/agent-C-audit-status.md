@@ -1,3 +1,5 @@
+> **NEUTROPENIA HOLD — NOT CLEARED FOR THIS PERSON.** The user disclosed chemotherapy-induced neutropenia on 2026-12-02. Earlier fat-only approvals do NOT establish food safety. All recipes/ingredients in this file are withdrawn from ready-to-eat use pending B/E re-review and the treating oncology team’s instructions. Raw/cold produce, herbs, juices, dairy/egg processing and cooling/storage all need reassessment. See [C neutropenia review](agent-C-neutropenia-review.md).
+
 # Agent C — Independent audit status
 
 **Status as of E4, 2026-12-02: still in progress; E has NOT released the swarm.**

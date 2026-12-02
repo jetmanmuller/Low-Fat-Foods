@@ -1,3 +1,5 @@
+> **NEUTROPENIA HOLD — NOT CLEARED FOR THIS PERSON.** The user disclosed chemotherapy-induced neutropenia on 2026-12-02. Earlier fat-only approvals do NOT establish food safety. All recipes/ingredients in this file are withdrawn from ready-to-eat use pending B/E re-review and the treating oncology team’s instructions. Raw/cold produce, herbs, juices, dairy/egg processing and cooling/storage all need reassessment. See [C neutropenia review](agent-C-neutropenia-review.md).
+
 > **WITHDRAWN / SUPERSEDED — historical draft, not a usable approved recipe guide.**
 > See [Agent C v3 measured recipes](agent-C-v3-measured-recipes.md) for corrected weights, ingredient bans, USDA calculations and current audit status. Original v1 guarantees and v2 predictions below are retracted; especially do not use the yogurt-heavy, cocoa/topping, soy-sauce or spaghetti versions. No draft proves absolute zero fat.
 
