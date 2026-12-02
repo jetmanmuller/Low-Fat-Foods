@@ -1,5 +1,7 @@
 # Additional dessert proposals for Agent E
 
+> **URGENT — NEUTROPENIA UPDATE: FOOD-SAFETY REVIEW PENDING.** These recipes were developed before chemotherapy-induced neutropenia was disclosed. Do not use them for this person until the oncology team or oncology dietitian reviews each recipe and approves its ingredients, preparation and storage. Earlier fat-screening approvals did not assess neutropenia and are not food-safety approvals. In particular, raw fruit/berries, fresh juice, frozen raw produce, unpasteurized dairy or juice, raw honey, and lightly cooked eggs need attention. Freezing does not reliably kill pathogens. Care-team rules differ; avoid imposing a blanket diet without individualized advice. Cancer treatment may increase calorie and protein needs, making an extremely fat-restricted diet potentially unsuitable. Consult the treatment team about both fat restriction and adequate nutrition. See [CDC safer food choices](https://www.cdc.gov/food-safety/foods/safer-food-choices.html) and [NCI nutrition during cancer treatment](https://www.cancer.gov/about-cancer/treatment/side-effects/nutrition).
+
 **Unverified and untested.** These contain no intentionally added oil or other fat. They have not been analyzed or screened, and are not proven to contain literally zero fat. Amounts are the whole batch; divide into equal portions. Count every ingredient, including cinnamon. USDA food values are estimates, not assays of purchased products. Follow clinician guidance for unusual restrictions or blood-glucose concerns.
 
 ## Apple-pineapple bake
