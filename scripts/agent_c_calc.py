@@ -13,13 +13,13 @@ DATA = ROOT / 'recipes/agent-C-v3-recipes.json'
 OUT = ROOT / 'recipes/agent-C-v3-measured-recipes.md'
 
 def build(data):
-    lines = ['# Agent C v3 — Measured breakfasts, mains and light dishes', '',
+    lines = ['# ' + data.get('title', 'Agent C v3 — Measured breakfasts, mains and light dishes'), '',
         '> **Pending independent E audit. Not absolutely fat-free.** These are untested original recipes with generic USDA estimates. “Under 0.50 g” is an internal screening threshold, NOT legal certification of a fat-free claim or proof of zero. FDA claims have additional conditions. No recipe here proves the user’s literal zero-fat requirement.', '',
-        'Supersedes the v1 recipe recommendations and the tentative v2 calculations. B2 research now incorporated. All 13 recipes yield **one entire portion**; do not divide them further to conceal fat. The first eight are generally light components, not full dinners.', '',
+        data.get('intro', 'Supersedes the v1 recipe recommendations and the tentative v2 calculations. B2 research now incorporated. All 13 recipes yield **one entire portion**; do not divide them further to conceal fat. The first eight are generally light components, not full dinners.'), '',
         '**Medical note:** Very high cholesterol needs clinician follow-up. A long-term fat-elimination diet is not standard LDL treatment and risks essential-fatty-acid and fat-soluble-vitamin deficiencies. Discuss dietary limits with a registered dietitian; this is not a nutritionally complete daily plan.', '',
         '## Method and restrictions', '',
         '- Sum `ingredient grams × USDA fat g/100 g ÷ 100`, then divide by yield. No rounding until display; threshold is strictly less than 0.50 g.',
-        '- Source: ' + data['source'] + '. Exact NDB identifiers, food states and snapshot values appear below and in `agent-C-v3-recipes.json`.',
+        '- Source: ' + data['source'] + '. Exact NDB identifiers, food states and snapshot values appear below and in `' + data.get('snapshot', 'agent-C-v3-recipes.json') + '`.',
         '- Raw and cooked weights are NOT interchangeable. Use precisely the state listed. All milk is ordinary skim milk (01085), not solids-added or protein-fortified versions.',
         '- No oil, spray, butter, yolks, meat, fish, nuts, seeds, soy sauce/soy ingredients, cocoa, whipped topping, broth or unspecified garnish. Read current ingredient labels for added fats; generic nutrient values do not establish brand composition.',
         '- Plain water may be added as necessary; this changes texture, not fat per whole recipe. Do not add uncounted sauces, spices, garnishes or side dishes.',
@@ -67,15 +67,19 @@ def build(data):
         '- FDA label rounding: https://www.ecfr.gov/current/title-21/section-101.9 ; nutrient claims: https://www.ecfr.gov/current/title-21/section-101.62',
         '- AHA dietary fats: https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/fats-in-foods',
         '- USDA egg safety: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table', '',
-        '**Reproduce:** `python3 scripts/agent_c_calc.py --check` verifies this report against the small versioned nutrient snapshot. It does not independently verify USDA source accuracy, current product labels, laboratory composition or culinary outcomes.', '']
+        '**Reproduce:** `' + data.get('check_command', 'python3 scripts/agent_c_calc.py --check') + '` verifies this report against the small versioned nutrient snapshot. It does not independently verify USDA source accuracy, current product labels, laboratory composition or culinary outcomes.', '']
     return '\n'.join(lines)
 
 if __name__ == '__main__':
-    parser=argparse.ArgumentParser();parser.add_argument('--check',action='store_true');args=parser.parse_args()
-    report=build(json.loads(DATA.read_text()))
+    parser=argparse.ArgumentParser();parser.add_argument('--check',action='store_true')
+    parser.add_argument('--data', type=Path, default=DATA)
+    parser.add_argument('--output', type=Path, default=OUT)
+    args=parser.parse_args()
+    data=json.loads(args.data.read_text())
+    report=build(data)
     if args.check:
-        assert OUT.read_text()==report,'Report is stale; rerun without --check.'
-        print('PASS: 13 recipes, strict <0.50 g screening, report matches snapshot (not an independent audit).')
+        assert args.output.read_text()==report,'Report is stale; rerun without --check.'
+        print(f'PASS: {len(data["recipes"])} recipes, strict <0.50 g screening, report matches snapshot (not an independent audit).')
     else:
-        OUT.write_text(report)
-        print(OUT)
+        args.output.write_text(report)
+        print(args.output)

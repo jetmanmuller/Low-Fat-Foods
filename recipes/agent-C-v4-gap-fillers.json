@@ -1,0 +1,319 @@
+{
+  "title": "Agent C v4 \u2014 Breakfast, refined-grain and holiday-side gaps",
+  "intro": "Six additional untested recipes requested after E4: two non-egg/non-yogurt breakfasts, three sides and one bean-free light main. All yield one entire portion. They supplement, not replace, C v3 and require a separate independent E verdict. Gram weights and food states are authoritative. No extra sauces, spices or substitutions.",
+  "source": "USDA SR28, May 2016 update; github.com/grf/sr28, downloaded 2026-12-02 via Agent B loader",
+  "recipes": [
+    {
+      "id": "C-G1",
+      "name": "Pear-cinnamon breakfast couscous",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20029",
+          "grams": 150,
+          "description": "Couscous, cooked",
+          "fat_g_per_100g": 0.16,
+          "kcal_per_100g": 112.0,
+          "protein_g_per_100g": 3.79
+        },
+        {
+          "ndb_no": "09252",
+          "grams": 100,
+          "description": "Pears, raw",
+          "fat_g_per_100g": 0.14,
+          "kcal_per_100g": 57.0,
+          "protein_g_per_100g": 0.36
+        },
+        {
+          "ndb_no": "01085",
+          "grams": 100,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "kcal_per_100g": 34.0,
+          "protein_g_per_100g": 3.37
+        },
+        {
+          "ndb_no": "02010",
+          "grams": 0.3,
+          "description": "Spices, cinnamon, ground",
+          "fat_g_per_100g": 1.24,
+          "kcal_per_100g": 247.0,
+          "protein_g_per_100g": 3.99
+        }
+      ],
+      "method": "Use plain REFINED wheat couscous, no whole-wheat or flavored/oiled mix. Cook in plain water according to package; weigh 150 g AFTER cooking. Weigh raw edible pear with skin, dice, and gently warm with skim milk and the measured cinnamon until pear is tender. Fold in the measured cooked couscous and serve warm. No extra sweetener or toppings.",
+      "note": "Non-egg/non-yogurt breakfast, approximately 260 kcal. Contains wheat and milk."
+    },
+    {
+      "id": "C-G2",
+      "name": "Apple-skim semolina porridge",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20066",
+          "grams": 30,
+          "description": "Semolina, enriched",
+          "fat_g_per_100g": 1.05,
+          "kcal_per_100g": 360.0,
+          "protein_g_per_100g": 12.68
+        },
+        {
+          "ndb_no": "01085",
+          "grams": 100,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "kcal_per_100g": 34.0,
+          "protein_g_per_100g": 3.37
+        },
+        {
+          "ndb_no": "09003",
+          "grams": 50,
+          "description": "Apples, raw, with skin",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 0.26
+        },
+        {
+          "ndb_no": "02010",
+          "grams": 0.2,
+          "description": "Spices, cinnamon, ground",
+          "fat_g_per_100g": 1.24,
+          "kcal_per_100g": 247.0,
+          "protein_g_per_100g": 3.99
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 150,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Weigh enriched refined semolina DRY, not whole-wheat flour or a cereal blend. Dice the weighed raw apple. Simmer apple in the water until tender, add milk; whisk in semolina gradually and cook gently, stirring, until smooth and fully cooked (about 5\u201310 minutes; follow product directions). Add measured cinnamon. No butter, syrup or extra seasonings.",
+      "note": "Non-egg/non-yogurt breakfast, approximately 168 kcal. Contains wheat and milk; small breakfast component."
+    },
+    {
+      "id": "C-G3",
+      "name": "Lemon-parsley couscous side",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20029",
+          "grams": 150,
+          "description": "Couscous, cooked",
+          "fat_g_per_100g": 0.16,
+          "kcal_per_100g": 112.0,
+          "protein_g_per_100g": 3.79
+        },
+        {
+          "ndb_no": "11529",
+          "grams": 50,
+          "description": "Tomatoes, red, ripe, raw, year round average",
+          "fat_g_per_100g": 0.2,
+          "kcal_per_100g": 18.0,
+          "protein_g_per_100g": 0.88
+        },
+        {
+          "ndb_no": "11297",
+          "grams": 3,
+          "description": "Parsley, fresh",
+          "fat_g_per_100g": 0.79,
+          "kcal_per_100g": 36.0,
+          "protein_g_per_100g": 2.97
+        },
+        {
+          "ndb_no": "09152",
+          "grams": 10,
+          "description": "Lemon juice, raw",
+          "fat_g_per_100g": 0.24,
+          "kcal_per_100g": 22.0,
+          "protein_g_per_100g": 0.35
+        },
+        {
+          "ndb_no": "11215",
+          "grams": 2,
+          "description": "Garlic, raw",
+          "fat_g_per_100g": 0.5,
+          "kcal_per_100g": 149.0,
+          "protein_g_per_100g": 6.36
+        }
+      ],
+      "method": "Use plain refined couscous cooked in water, no oil; weigh 150 g AFTER cooking. Finely mince measured raw garlic, parsley and tomato. Fold into warm couscous with lemon juice. Serve whole portion warm or cold; no extra dressing.",
+      "note": "Refined-grain side, not a complete main. Contains wheat."
+    },
+    {
+      "id": "C-G4",
+      "name": "Apple-balsamic red cabbage",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11112",
+          "grams": 150,
+          "description": "Cabbage, red, raw",
+          "fat_g_per_100g": 0.16,
+          "kcal_per_100g": 31.0,
+          "protein_g_per_100g": 1.43
+        },
+        {
+          "ndb_no": "09003",
+          "grams": 70,
+          "description": "Apples, raw, with skin",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 0.26
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 20,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1
+        },
+        {
+          "ndb_no": "02069",
+          "grams": 10,
+          "description": "Vinegar, balsamic",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 88.0,
+          "protein_g_per_100g": 0.49
+        },
+        {
+          "ndb_no": "02010",
+          "grams": 0.2,
+          "description": "Spices, cinnamon, ground",
+          "fat_g_per_100g": 1.24,
+          "kcal_per_100g": 247.0,
+          "protein_g_per_100g": 3.99
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 60,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Weigh cabbage, apple and onion RAW in edible form. Shred cabbage/onion, thinly slice apple. Simmer covered with water, balsamic vinegar and measured cinnamon 20\u201330 minutes until tender, stirring and adding plain water only as necessary. No butter, sugar, caraway or cloves.",
+      "note": "Warm holiday vegetable side; not a main."
+    },
+    {
+      "id": "C-G5",
+      "name": "Orange-thyme beet side",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11080",
+          "grams": 150,
+          "description": "Beets, raw",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 43.0,
+          "protein_g_per_100g": 1.61
+        },
+        {
+          "ndb_no": "09200",
+          "grams": 70,
+          "description": "Oranges, raw, all commercial varieties",
+          "fat_g_per_100g": 0.12,
+          "kcal_per_100g": 47.0,
+          "protein_g_per_100g": 0.94
+        },
+        {
+          "ndb_no": "02042",
+          "grams": 0.1,
+          "description": "Spices, thyme, dried",
+          "fat_g_per_100g": 7.43,
+          "kcal_per_100g": 276.0,
+          "protein_g_per_100g": 9.11
+        },
+        {
+          "ndb_no": "02048",
+          "grams": 10,
+          "description": "Vinegar, cider",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 21.0,
+          "protein_g_per_100g": 0.0
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 100,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Weigh beets RAW after trimming/peeling; weigh peeled orange flesh separately. Dice beets and steam covered in the water until tender (20\u201330 minutes depending on size; add plain water as needed). Toss the cooked beets with orange pieces, cider vinegar and the precisely weighed dried thyme. Eat the whole portion; no oil or uncounted zest.",
+      "note": "Colorful holiday vegetable side; not a main."
+    },
+    {
+      "id": "C-G6",
+      "name": "Bean-free couscous cabbage parcels",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20029",
+          "grams": 100,
+          "description": "Couscous, cooked",
+          "fat_g_per_100g": 0.16,
+          "kcal_per_100g": 112.0,
+          "protein_g_per_100g": 3.79
+        },
+        {
+          "ndb_no": "11109",
+          "grams": 150,
+          "description": "Cabbage, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 1.28
+        },
+        {
+          "ndb_no": "11529",
+          "grams": 60,
+          "description": "Tomatoes, red, ripe, raw, year round average",
+          "fat_g_per_100g": 0.2,
+          "kcal_per_100g": 18.0,
+          "protein_g_per_100g": 0.88
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 20,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1
+        },
+        {
+          "ndb_no": "02044",
+          "grams": 2,
+          "description": "Basil, fresh",
+          "fat_g_per_100g": 0.64,
+          "kcal_per_100g": 23.0,
+          "protein_g_per_100g": 3.15
+        },
+        {
+          "ndb_no": "11215",
+          "grams": 2,
+          "description": "Garlic, raw",
+          "fat_g_per_100g": 0.5,
+          "kcal_per_100g": 149.0,
+          "protein_g_per_100g": 6.36
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 100,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Use plain refined couscous cooked in water; weigh 100 g AFTER cooking. Weigh all vegetables RAW. Steam 150 g cabbage leaves until pliable, reserving any torn pieces for the filling. Water-soften chopped onion and garlic, add chopped tomato, then fold in couscous, torn cabbage and basil. Divide filling among the measured leaves, roll/tuck into parcels. Simmer covered with the remaining measured water about 10\u201315 minutes until tender. Eat all parcels and filling as ONE serving. No sauce or salt added.",
+      "note": "Bean-free/egg-free light main, approximately 172 kcal and modest protein; not a nutritionally complete dinner. Contains wheat."
+    }
+  ],
+  "snapshot": "agent-C-v4-gap-fillers.json",
+  "check_command": "python3 scripts/agent_c_calc.py --check --data recipes/agent-C-v4-gap-fillers.json --output recipes/agent-C-v4-gap-fillers.md"
+}
