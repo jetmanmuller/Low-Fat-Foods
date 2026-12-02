@@ -1,0 +1,1498 @@
+tier,food_group,ndb_no,description,fat_g_per_100g,satfat_g_per_100g,cholesterol_mg_per_100g,kcal_per_100g,protein_g_per_100g,fiber_g_per_100g,household_serving,serving_g,fat_g_per_serving
+Z,Baked Products,28319,"Bagels, whole grain white",0.00,0.000,0,255,9.3,4.7,0.5 piece bagel 1 serving,43,0.00
+Z,Baked Products,28316,"Bread, wheat, sprouted",0.00,0.000,0,188,13.2,5.3,1 slice 1 serving,38,0.00
+Z,Baked Products,28317,"Bread, wheat, sprouted, toasted",0.00,0.000,0,205,14.3,5.7,1 slice 1 serving,38,0.00
+L,Baked Products,18087,"Cake, angelfood, dry mix",0.27,0.039,0,366,6.4,0.5,1 serving,38,0.10
+L,Baked Products,18088,"Cake, angelfood, dry mix, prepared",0.30,0.043,0,257,6.1,0.2,"1 piece (1/12 of 10"" dia)",50,0.15
+L,Baked Products,28162,"KELLOGG'S, Corn Flakes Crumbs",0.40,0.100,0,367,7.5,1.2,6 tbsp,33,0.13
+Z,Beverages,14021,"Beverages,  Energy drink, Citrus",0.00,0.000,0,45,0.0,0.0,8 fl oz,240,0.00
+Z,Beverages,14250,"Beverages, AMBER, hard cider",0.00,0.000,0,56,0.0,0.0,12 fl oz,355,0.00
+Z,Beverages,14475,"Beverages, ARIZONA, tea, ready-to-drink, lemon",0.00,0.000,0,39,0.0,0.0,1 fl oz,30.6,0.00
+Z,Beverages,14090,"Beverages, Coconut water, ready-to-drink, unsweetened",0.00,0.000,0,18,0.2,0.0,1 cup,245,0.00
+Z,Beverages,14060,"Beverages, Energy Drink with carbonated water and high fructose corn syrup",0.00,0.000,0,62,0.4,0.0,8 fl oz,240,0.00
+Z,Beverages,14627,"Beverages, Energy Drink, Monster, fortified with vitamins C, B2, B3, B6, B12",0.00,0.000,0,47,0.5,0.0,1 serving,240,0.00
+Z,Beverages,14061,"Beverages, Energy Drink, sugar free",0.00,0.000,0,4,0.4,0.0,8 fl oz,240,0.00
+Z,Beverages,14628,"Beverages, Energy drink, AMP, sugar free",0.00,0.000,0,2,0.0,0.0,8 fl oz,240,0.00
+Z,Beverages,14154,"Beverages, Energy drink, RED BULL",0.00,0.000,0,43,0.5,0.0,1 can 8.4 fl oz,258,0.00
+Z,Beverages,14640,"Beverages, Energy drink, VAULT, citrus flavor",0.00,0.000,0,49,0.0,0.0,1 oz,31,0.00
+Z,Beverages,14646,"Beverages, Fruit flavored drink containing less than 3% fruit juice, with high vitamin C",0.00,0.000,0,27,0.0,0.0,1 cup (8 fl oz),238,0.00
+Z,Beverages,14645,"Beverages, Fruit flavored drink, less than 3% juice, not fortified with vitamin C",0.00,0.000,0,64,0.0,0.0,1 cup (8 fl oz),238,0.00
+Z,Beverages,14268,"Beverages, Fruit punch drink, frozen concentrate",0.00,0.003,0,162,0.2,0.4,1 fl oz,34.8,0.00
+Z,Beverages,14269,"Beverages, Fruit punch drink, frozen concentrate, prepared with water",0.00,0.001,0,46,0.1,0.1,1 fl oz,30.9,0.00
+Z,Beverages,14267,"Beverages, Fruit punch drink, with added nutrients, canned",0.00,0.000,0,47,0.0,0.2,1 fl oz,31,0.00
+Z,Beverages,14082,"Beverages, GEROLSTEINER BRUNNEN GmbH & Co. KG (Gerolsteiner), naturally sparkling, mineral bottled water",0.00,0.000,0,0,0.0,0.0,,,
+Z,Beverages,14075,"Beverages, GEROLSTEINER BRUNNEN GmbH & Co. KG,Gerolsteiner naturally sparkling mineral water,",0.00,0.000,0,0,0.0,0.0,8 fl oz,240,0.00
+Z,Beverages,14076,"Beverages, ICELANDIC, Glacial Natural spring water",0.00,0.000,0,0,0.0,0.0,1 serving,100,0.00
+Z,Beverages,14161,"Beverages, Kiwi Strawberry Juice Drink",0.00,0.000,0,47,0.0,0.0,16 fl oz,473,0.00
+Z,Beverages,14476,"Beverages, LIPTON BRISK, tea, black, ready-to-drink, lemon",0.00,0.000,0,35,0.0,0.0,1 fl oz,30.6,0.00
+Z,Beverages,14174,"Beverages, Lemonade fruit juice drink light, fortified with vitamin E and C",0.00,0.000,0,21,0.0,0.0,8 fl oz,240,0.00
+Z,Beverages,14095,"Beverages, MINUTE MAID, Lemonada, Limeade",0.00,0.000,0,50,0.0,0.0,8 fl oz,240,0.00
+Z,Beverages,14022,"Beverages, MONSTER energy drink, low carb",0.00,0.000,0,5,0.0,0.0,8 fl oz,240,0.00
+Z,Beverages,14252,"Beverages, Malt liquor beverage",0.00,0.000,0,40,0.3,0.0,1 bottle,1184,0.00
+Z,Beverages,14137,"Beverages, NESTEA, tea, black, ready-to-drink, lemon",0.00,,,36,0.0,0.0,1 fl oz,30.6,0.00
+Z,Beverages,14256,"Beverages, OCEAN SPRAY, Cran Cherry",0.00,0.001,0,46,0.2,0.6,8 fl oz,248,0.00
+Z,Beverages,14217,"Beverages, OCEAN SPRAY, Cran Grape",0.00,0.001,1,54,0.2,0.6,8 fl oz,240,0.00
+Z,Beverages,14234,"Beverages, OCEAN SPRAY, Cran Lemonade",0.00,0.001,0,45,0.1,0.6,8 fl oz,247,0.00
+Z,Beverages,14233,"Beverages, OCEAN SPRAY, Cran Raspberry Juice Drink",0.00,0.001,0,49,0.3,0.6,8 fl oz,248,0.00
+Z,Beverages,14038,"Beverages, OCEAN SPRAY, Cran-Energy, Cranberry Energy Juice Drink",0.00,0.000,0,15,0.0,0.0,1 can,250,0.00
+Z,Beverages,14220,"Beverages, OCEAN SPRAY, Cranberry-Apple Juice Drink, bottled",0.00,0.001,0,56,0.3,0.6,8 fl oz,249,0.00
+Z,Beverages,14235,"Beverages, OCEAN SPRAY, Diet Cran Cherry",0.00,0.001,0,4,0.2,0.6,8 fl oz,237,0.00
+Z,Beverages,14221,"Beverages, OCEAN SPRAY, Diet Cranberry Juice",0.00,0.001,0,4,0.1,0.6,8 fl oz,237,0.00
+Z,Beverages,14226,"Beverages, OCEAN SPRAY, Light Cranberry and Raspberry Flavored Juice",0.00,0.001,0,26,0.7,0.7,8 fl oz,242,0.00
+Z,Beverages,14309,"Beverages, OVALTINE, Classic Malt powder",0.00,0.000,0,372,0.0,0.0,1 serving (4 tbsp or 1 envelope),21,0.00
+Z,Beverages,14315,"Beverages, OVALTINE, chocolate malt powder",0.00,0.000,0,372,0.0,0.0,1 cup,78,0.00
+Z,Beverages,14426,"Beverages, Orange drink, breakfast type, with juice and pulp, frozen concentrate",0.00,0.002,0,153,0.4,0.1,1 fl oz,36.3,0.00
+Z,Beverages,14427,"Beverages, Orange drink, breakfast type, with juice and pulp, frozen concentrate, prepared with water",0.00,0.001,0,45,0.1,0.0,1 fl oz,31.3,0.00
+Z,Beverages,42270,"Beverages, Orange juice drink",0.00,0.000,0,54,0.2,0.2,1 cup,249,0.00
+Z,Beverages,14064,"Beverages, Orange juice, light, No pulp",0.00,0.000,0,21,0.2,0.0,8 fl oz,240,0.00
+Z,Beverages,14409,"Beverages, Orange-flavor drink, breakfast type, low calorie, powder",0.00,0.000,0,217,3.6,3.8,"1 portion, amount of dry mix to make 8 fl oz prepared",2.5,0.00
+Z,Beverages,14460,"Beverages, PEPSICO QUAKER, Gatorade, G performance O 2, ready-to-drink.",0.00,0.000,0,26,0.0,0.0,1 fl oz,30.5,0.00
+Z,Beverages,14167,"Beverages, POWERADE, Zero, Mixed Berry",0.00,0.000,0,0,0.0,0.0,12 fl oz,360,0.00
+Z,Beverages,14599,"Beverages, Powerade Zero Ion4, calorie-free, assorted flavors",0.00,0.000,0,0,0.0,0.0,8 fl oz,237,0.00
+Z,Beverages,14462,"Beverages, Propel Zero, fruit-flavored, non-carbonated",0.00,0.000,0,5,0.0,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14294,"Beverages, SNAPPLE, tea, black and green, ready to drink, lemon, diet",0.00,0.000,0,2,0.1,0.0,,,
+Z,Beverages,14291,"Beverages, SNAPPLE, tea, black and green, ready to drink, peach, diet",0.00,0.000,0,2,0.1,0.0,,,
+Z,Beverages,14026,"Beverages, THE COCA-COLA COMPANY, NOS Zero, energy drink, sugar-free with guarana, fortified with vitamins B6 and B12",0.00,0.000,0,4,0.0,0.0,16 fl oz,480,0.00
+Z,Beverages,14030,"Beverages, THE COCA-COLA COMPANY, NOS energy drink, Original, grape, loaded cherry, charged citrus, fortified with vitamins B6 and B12",0.00,0.000,0,44,0.0,0.0,16 fl oz,480,0.00
+Z,Beverages,14434,"Beverages, The COCA-COLA company, DASANI, water, bottled, non-carbonated",0.00,,,0,0.0,,1 fl oz,29.6,0.00
+Z,Beverages,14093,"Beverages, The COCA-COLA company, Glaceau Vitamin Water, Revive Fruit Punch, fortified",0.00,0.000,0,0,0.0,0.0,20 fl oz,591,0.00
+Z,Beverages,14065,"Beverages, The COCA-COLA company, Hi-C Flashin' Fruit Punch",0.00,0.000,0,45,0.0,0.0,6.75 fl oz,200,0.00
+Z,Beverages,14189,"Beverages, The COCA-COLA company, Minute Maid, Lemonade",0.00,0.000,0,46,0.0,0.0,8 fl oz,240,0.00
+Z,Beverages,14276,"Beverages, Tropical Punch, ready-to-drink",0.00,0.000,0,10,0.0,0.0,1 NLEA Serving,210,0.00
+Z,Beverages,14611,"Beverages, V8 SPLASH Juice Drinks, Berry Blend",0.00,,,29,0.0,,1 serving 8 oz,243,0.00
+Z,Beverages,14607,"Beverages, V8 SPLASH Juice Drinks, Diet Berry Blend",0.00,,,4,0.0,,8 fl oz,243,0.00
+Z,Beverages,14608,"Beverages, V8 SPLASH Juice Drinks, Diet Fruit Medley",0.00,,,4,0.0,,1 serving 8 oz,238,0.00
+Z,Beverages,14609,"Beverages, V8 SPLASH Juice Drinks, Diet Strawberry Kiwi",0.00,,,4,0.0,,1 serving,238,0.00
+Z,Beverages,14610,"Beverages, V8 SPLASH Juice Drinks, Diet Tropical Blend",0.00,,,4,0.0,,1 serving 8 oz,238,0.00
+Z,Beverages,14612,"Beverages, V8 SPLASH Juice Drinks, Fruit Medley",0.00,,,33,0.0,,1 serving 8 oz,243,0.00
+Z,Beverages,14613,"Beverages, V8 SPLASH Juice Drinks, Guava Passion Fruit",0.00,,,33,0.0,,1 serving 8 oz,243,0.00
+Z,Beverages,14614,"Beverages, V8 SPLASH Juice Drinks, Mango Peach",0.00,,,33,0.0,,1 serving 8 oz,243,0.00
+Z,Beverages,14615,"Beverages, V8 SPLASH Juice Drinks, Orange Pineapple",0.00,,,29,0.0,,1 serving 8 oz,243,0.00
+Z,Beverages,14616,"Beverages, V8 SPLASH Juice Drinks, Orchard Blend",0.00,,,33,0.0,,1 serving 8 oz,243,0.00
+Z,Beverages,14617,"Beverages, V8 SPLASH Juice Drinks, Strawberry Banana",0.00,,,29,0.0,,1 serving 8 oz,243,0.00
+Z,Beverages,14618,"Beverages, V8 SPLASH Juice Drinks, Strawberry Kiwi",0.00,,,29,0.0,,1 serving 8 oz,243,0.00
+Z,Beverages,14619,"Beverages, V8 SPLASH Juice Drinks, Tropical Blend",0.00,,,29,0.0,,1 serving 8 oz,243,0.00
+Z,Beverages,14086,"Beverages, V8 SPLASH Smoothies, Peach Mango",0.00,0.000,0,37,1.2,0.0,1 serving 8 oz,245,0.00
+Z,Beverages,14087,"Beverages, V8 SPLASH Smoothies, Strawberry Banana",0.00,0.000,0,37,1.2,0.0,1 serving 8 oz,245,0.00
+Z,Beverages,14088,"Beverages, V8 SPLASH Smoothies, Tropical Colada",0.00,0.000,0,41,1.2,0.4,1 serving 8 oz,246,0.00
+Z,Beverages,14623,"Beverages, V8 V- FUSION Juices, Acai Berry",0.00,0.000,0,45,0.0,0.0,1 serving 8 oz,246,0.00
+Z,Beverages,14620,"Beverages, V8 V-FUSION Juices, Peach Mango",0.00,,,49,0.4,0.0,1 serving 8 oz,246,0.00
+Z,Beverages,14621,"Beverages, V8 V-FUSION Juices, Strawberry Banana",0.00,,,49,0.4,0.0,1 serving 8 oz,246,0.00
+Z,Beverages,14622,"Beverages, V8 V-FUSION Juices, Tropical",0.00,,,49,0.4,0.0,1 serving 8 oz,246,0.00
+Z,Beverages,14633,"Beverages, Vegetable and fruit juice drink, reduced calorie, with low-calorie sweetener, added vitamin C",0.00,0.000,0,4,0.0,0.0,1 serving,238,0.00
+Z,Beverages,14601,"Beverages, WENDY'S, tea, ready-to-drink, unsweetened",0.00,0.000,,1,0.2,,1 fl oz,29.6,0.00
+Z,Beverages,14605,"Beverages, Water with added vitamins and minerals, bottles, sweetened, assorted fruit flavors",0.00,0.000,0,22,0.0,0.0,8 fl oz (1 NLEA serving),237,0.00
+Z,Beverages,14073,"Beverages, ZEVIA, cola",0.00,0.000,0,0,0.0,0.0,1 can,355,0.00
+Z,Beverages,14074,"Beverages, ZEVIA, cola, caffeine free",0.00,0.000,0,0,0.0,0.0,1 can,355,0.00
+Z,Beverages,14216,"Beverages, aloe vera juice drink, fortified with Vitamin C",0.00,0.000,0,15,0.0,0.0,8 fl oz,240,0.00
+Z,Beverages,14121,"Beverages, carbonated, club soda",0.00,0.000,0,0,0.0,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14147,"Beverages, carbonated, cola, without caffeine",0.00,0.000,0,41,0.0,0.0,1 fl oz,30.7,0.00
+Z,Beverages,14136,"Beverages, carbonated, ginger ale",0.00,0.000,0,34,0.0,0.0,1 fl oz,30.5,0.00
+Z,Beverages,14142,"Beverages, carbonated, grape soda",0.00,0.000,0,43,0.0,0.0,1 fl oz,31,0.00
+Z,Beverages,14144,"Beverages, carbonated, lemon-lime soda, no caffeine",0.00,0.000,0,41,0.1,0.0,1 fl oz,30.8,0.00
+Z,Beverages,14146,"Beverages, carbonated, low calorie, cola or pepper-type, with aspartame, without caffeine",0.00,0.000,0,1,0.1,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14166,"Beverages, carbonated, low calorie, cola or pepper-types, with sodium saccharin, contains caffeine",0.00,0.000,0,0,0.0,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14143,"Beverages, carbonated, low calorie, other than cola or pepper,  without caffeine",0.00,0.000,0,0,0.1,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14151,"Beverages, carbonated, low calorie, other than cola or pepper, with aspartame, contains caffeine",0.00,0.000,0,0,0.1,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14150,"Beverages, carbonated, orange",0.00,0.000,0,48,0.0,0.0,1 fl oz,31,0.00
+Z,Beverages,14149,"Beverages, carbonated, reduced sugar, cola, contains caffeine and sweeteners",0.00,0.000,0,20,0.0,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14155,"Beverages, carbonated, tonic water",0.00,0.000,0,34,0.0,0.0,1 fl oz,30.5,0.00
+Z,Beverages,14180,"Beverages, coffee, brewed, breakfast blend",0.00,0.000,0,2,0.3,0.0,1 cup,248,0.00
+Z,Beverages,14201,"Beverages, coffee, brewed, prepared with tap water, decaffeinated",0.00,0.002,0,0,0.1,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14223,"Beverages, coffee, instant, chicory",0.00,0.001,0,3,0.1,0.0,1 fl oz,29.9,0.00
+Z,Beverages,14219,"Beverages, coffee, instant, decaffeinated, prepared with water",0.00,0.001,0,2,0.1,0.0,1 fl oz,29.9,0.00
+Z,Beverages,14215,"Beverages, coffee, instant, regular, prepared with water",0.00,0.002,0,2,0.1,0.0,1 fl oz,29.8,0.00
+Z,Beverages,43404,"Beverages, cranberry-apple juice drink, low calorie, with vitamin C added",0.00,0.000,0,19,0.1,0.1,1 cup (8 fl oz),240,0.00
+Z,Beverages,14240,"Beverages, cranberry-apricot juice drink, bottled",0.00,0.000,0,64,0.2,0.1,1 fl oz,30.6,0.00
+Z,Beverages,14648,"Beverages, fruit juice drink, greater than 3% fruit juice, high vitamin C and added thiamin",0.00,0.000,0,54,0.1,0.1,8 fl oz,237,0.00
+Z,Beverages,14264,"Beverages, fruit punch drink, without added nutrients, canned",0.00,0.000,0,48,0.0,0.0,6.75 fl oz,210,0.00
+Z,Beverages,14277,"Beverages, grape drink, canned",0.00,0.000,0,61,0.0,0.0,1 fl oz,31.3,0.00
+Z,Beverages,14282,"Beverages, grape juice drink, canned",0.00,0.000,0,57,0.0,0.1,1 fl oz,31.3,0.00
+Z,Beverages,14436,"Beverages, orange breakfast drink, ready-to-drink, with added nutrients",0.00,0.000,0,53,0.0,0.1,1 fl oz,31.6,0.00
+Z,Beverages,14407,"Beverages, orange-flavor drink, breakfast type, powder",0.00,0.000,0,386,0.0,0.4,1 serving 2 tbsp,26,0.00
+Z,Beverages,14408,"Beverages, orange-flavor drink, breakfast type, powder, prepared with water",0.00,0.000,0,49,0.0,0.1,1 fl oz,33.9,0.00
+Z,Beverages,14341,"Beverages, pineapple and orange juice drink, canned",0.00,0.000,0,50,1.3,0.1,1 fl oz,31.3,0.00
+Z,Beverages,14080,"Beverages, rich chocolate, powder",0.00,0.000,0,372,0.0,0.0,2 tbsp,11,0.00
+Z,Beverages,14185,"Beverages, tea, Oolong, brewed",0.00,0.000,0,1,0.0,0.0,,,
+Z,Beverages,14355,"Beverages, tea, black, brewed, prepared with tap water",0.00,0.002,0,1,0.0,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14352,"Beverages, tea, black, brewed, prepared with tap water, decaffeinated",0.00,0.002,0,1,0.0,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14247,"Beverages, tea, black, ready to drink",0.00,0.000,0,0,0.0,0.0,16 fl oz,473,0.00
+Z,Beverages,14281,"Beverages, tea, black, ready to drink, decaffeinated",0.00,0.000,0,38,0.0,0.0,1 cup,240,0.00
+Z,Beverages,14280,"Beverages, tea, black, ready to drink, decaffeinated, diet",0.00,0.000,0,0,0.0,0.0,1 cup,240,0.00
+Z,Beverages,14211,"Beverages, tea, black, ready-to-drink, lemon, diet",0.00,0.000,0,1,0.0,0.0,1 cup,265,0.00
+Z,Beverages,14279,"Beverages, tea, black, ready-to-drink, peach, diet",0.00,0.000,0,1,0.0,0.0,1 cup,268,0.00
+Z,Beverages,14260,"Beverages, tea, green, brewed, decaffeinated",0.00,0.000,0,0,0.0,0.0,240 ml,240,0.00
+Z,Beverages,14278,"Beverages, tea, green, brewed, regular",0.00,0.000,0,1,0.2,0.0,1 cup,245,0.00
+Z,Beverages,14246,"Beverages, tea, green, instant, decaffeinated, lemon, unsweetened, fortified with vitamin C",0.00,0.000,0,378,0.0,0.0,2 tbsp,4.5,0.00
+Z,Beverages,14261,"Beverages, tea, green, ready to drink, unsweetened",0.00,0.000,0,0,0.0,0.0,16 fl oz,473,0.00
+Z,Beverages,14191,"Beverages, tea, green, ready-to-drink, citrus, diet, fortified with vitamin C",0.00,0.000,0,1,0.0,0.0,1 cup,265,0.00
+Z,Beverages,14190,"Beverages, tea, green, ready-to-drink, diet",0.00,0.000,0,0,0.0,0.0,1 cup,269,0.00
+Z,Beverages,14545,"Beverages, tea, herb, brewed, chamomile",0.00,0.002,0,1,0.0,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14381,"Beverages, tea, herb, other than chamomile, brewed",0.00,0.002,0,1,0.0,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14649,"Beverages, tea, hibiscus, brewed",0.00,0.000,0,0,0.0,0.0,8 fl oz,237,0.00
+Z,Beverages,14353,"Beverages, tea, instant, decaffeinated, unsweetened",0.00,0.000,0,315,20.2,8.5,1 serving 2 tsp,0.7,0.00
+Z,Beverages,14376,"Beverages, tea, instant, lemon, diet",0.00,0.000,0,2,0.0,0.0,1 fl oz,29.8,0.00
+Z,Beverages,14366,"Beverages, tea, instant, unsweetened, powder",0.00,0.000,0,315,20.2,8.5,1 serving 1 tsp,0.7,0.00
+Z,Beverages,14367,"Beverages, tea, instant, unsweetened, prepared with water",0.00,0.000,0,1,0.1,0.0,1 fl oz,29.7,0.00
+Z,Beverages,14207,"Beverages, tea, ready-to-drink, lemon, diet",0.00,0.000,0,2,0.0,0.0,1 cup,266,0.00
+Z,Beverages,14384,"Beverages, water, bottled, PERRIER",0.00,0.000,0,0,0.0,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14385,"Beverages, water, bottled, POLAND SPRING",0.00,0.000,0,0,0.0,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14437,"Beverages, water, bottled, non-carbonated, CALISTOGA",0.00,,,0,0.0,,1 fl oz,29.6,0.00
+Z,Beverages,14438,"Beverages, water, bottled, non-carbonated, CRYSTAL GEYSER",0.00,,,0,0.0,,1 fl oz,29.6,0.00
+Z,Beverages,14432,"Beverages, water, bottled, non-carbonated, DANNON",0.00,,,0,0.0,,1 fl oz,29.6,0.00
+Z,Beverages,14440,"Beverages, water, bottled, non-carbonated, DANNON Fluoride To Go",0.00,,,0,0.0,,1 fl oz,29.6,0.00
+Z,Beverages,14559,"Beverages, water, bottled, non-carbonated, EVIAN",0.00,,,0,0.0,,1 fl oz,29.6,0.00
+Z,Beverages,14433,"Beverages, water, bottled, non-carbonated, PEPSI, AQUAFINA",0.00,,,0,0.0,,1 fl oz,29.6,0.00
+Z,Beverages,14031,"Beverages, water, bottled, yumberry, pomegranate with anti-oxidants, zero calories",0.00,0.000,0,5,0.0,0.0,8 fl oz,240,0.00
+Z,Beverages,14411,"Beverages, water, tap, drinking",0.00,0.000,0,0,0.0,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14429,"Beverages, water, tap, municipal",0.00,0.000,0,0,0.0,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14412,"Beverages, water, tap, well",0.00,,,0,0.0,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14079,"Beverages, yellow green colored citrus soft drink with caffeine",0.00,0.000,0,49,0.0,0.0,16 fl oz,473,0.00
+Z,Beverages,14552,"Carbonated beverage, chocolate-flavored soda",0.00,0.000,0,42,0.0,0.0,1 fl oz,31,0.00
+Z,Beverages,14130,"Carbonated beverage, cream soda",0.00,0.000,0,51,0.0,0.0,1 fl oz,30.9,0.00
+Z,Beverages,14537,"Carbonated beverage, low calorie, other than cola or pepper, with sodium saccharin, without caffeine",0.00,0.000,0,0,0.0,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14430,"Cranberry juice cocktail, frozen concentrate",0.00,0.000,0,201,0.1,0.2,1 fl oz,36.2,0.00
+Z,Beverages,14431,"Cranberry juice cocktail, frozen concentrate, prepared with water",0.00,0.000,0,47,0.0,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14303,"Limeade, frozen concentrate, prepared with water",0.00,0.000,0,52,0.0,0.0,1 fl oz,30.9,0.00
+Z,Beverages,14555,"Water, bottled, generic",0.00,0.000,0,0,0.0,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14439,"Water, bottled, non-carbonated, NAYA",0.00,,,0,0.0,,1 fl oz,29.6,0.00
+Z,Beverages,14604,"Water, non-carbonated, bottles, natural fruit flavors, sweetened with low calorie sweetener",0.00,0.000,0,1,0.0,0.0,1 fl oz,29.6,0.00
+Z,Beverages,14637,"Water, with corn syrup and/or sugar and low calorie sweetener, fruit flavored",0.00,0.000,0,18,0.0,0.0,1 pouch,200,0.00
+T,Beverages,14119,"Beverages, Mixed vegetable and fruit juice drink, with added nutrients",0.01,0.000,0,29,0.0,0.0,8 fl oz,247,0.02
+T,Beverages,14255,"Beverages, OCEAN SPRAY, Cran Pomegranate",0.01,0.001,0,47,0.1,0.6,8 fl oz,248,0.02
+T,Beverages,14257,"Beverages, OCEAN SPRAY, Light Cranberry",0.01,0.004,0,19,0.2,0.7,8 fl oz,248,0.02
+T,Beverages,14285,"Beverages, OCEAN SPRAY, Ruby Red cranberry",0.01,0.003,0,45,0.1,0.6,8 fl oz,227,0.02
+T,Beverages,14258,"Beverages, OCEAN SPRAY, White Cranberry Peach",0.01,0.002,0,45,0.1,0.6,8 fl oz,247,0.02
+T,Beverages,14227,"Beverages, OCEAN SPRAY, White Cranberry Strawberry Flavored Juice Drink",0.01,0.001,0,49,0.2,0.6,8 fl oz,247,0.02
+T,Beverages,14644,"Beverages, PEPSICO QUAKER, Gatorade G2, low calorie",0.01,0.000,0,8,0.1,0.0,8 fl oz,237,0.02
+T,Beverages,14541,"Beverages, fruit punch-flavor drink, powder, without added sodium, prepared with water",0.01,0.006,0,37,0.0,0.0,1 fl oz,32.7,0.00
+T,Beverages,14635,"Beverages, vegetable and fruit juice blend, 100% juice, with added vitamins A, C, E",0.01,0.000,0,46,0.3,0.0,1 serving 8 oz,246,0.02
+T,Beverages,14243,"Cranberry juice cocktail, bottled, low calorie, with calcium, saccharin and corn sweetener",0.01,0.000,0,19,0.0,0.0,1 fl oz,29.6,0.00
+T,Beverages,14259,"Beverages, OCEAN SPRAY, Light Cranberry, Concord Grape",0.02,0.006,0,23,0.4,0.7,8 fl oz,248,0.05
+T,Beverages,14145,"Beverages, carbonated, SPRITE, lemon-lime, without caffeine",0.02,0.000,0,40,0.1,0.0,1 fl oz,30.8,0.01
+T,Beverages,14400,"Beverages, carbonated, cola, fast-food cola",0.02,0.000,0,37,0.1,0.0,"1 serving child 12 fl oz, without ice",258,0.05
+T,Beverages,14209,"Beverages, coffee, brewed, prepared with tap water",0.02,0.002,0,1,0.1,0.0,1 fl oz,29.6,0.01
+T,Beverages,14416,"Beverages, carbonated, low calorie, cola or pepper-type, with aspartame, contains caffeine",0.03,0.000,0,2,0.1,0.0,1 fl oz,29.6,0.01
+T,Beverages,14263,"Beverages, citrus fruit juice drink, frozen concentrate, prepared with water",0.03,0.002,0,46,0.3,0.1,1 fl oz,31,0.01
+T,Beverages,14237,"Beverages, coffee substitute, cereal grain beverage, prepared with water",0.04,0.010,0,6,0.1,0.4,1 fl oz,30.1,0.01
+T,Beverages,42055,"Beverages, fruit-flavored drink, dry powdered mix, low calorie, with aspartame",0.04,0.000,0,218,0.5,0.1,1 tsp,8,0.00
+T,Beverages,14293,"Lemonade, frozen concentrate, white, prepared with water",0.04,0.006,0,40,0.1,0.0,1 fl oz,30.9,0.01
+T,Beverages,14288,"Lemonade, powder, prepared with water",0.04,0.000,0,14,0.0,0.0,1 fl oz,33,0.01
+T,Beverages,14461,"Beverages, COCA-COLA, POWERADE, lemon-lime flavored, ready-to-drink",0.05,0.008,0,32,0.0,0.0,1 fl oz,30.5,0.02
+T,Beverages,14048,"Beverages, FUZE, orange mango, fortified with vitamins A, C, E, B6",0.06,0.007,0,38,0.7,0.2,1 bottle,500,0.30
+T,Beverages,14371,"Beverages, tea, instant, lemon, sweetened, prepared with water",0.06,0.008,0,35,0.0,0.1,1 cup (8 fl oz),259,0.16
+T,Beverages,14636,"Beverages, fruit juice drink, reduced sugar, with vitamin E added",0.07,0.008,0,39,0.0,0.0,1 container,209,0.15
+T,Beverages,14297,"Beverages, lemonade-flavor drink, powder, prepared with water",0.07,0.000,0,27,0.0,0.0,1 fl oz,31.8,0.02
+T,Beverages,14323,"Beverages, orange drink, canned, with added vitamin C",0.07,0.002,0,49,0.0,0.0,1 fl oz,31,0.02
+T,Beverages,14625,"Beverages, Energy drink, AMP",0.08,0.000,0,46,0.2,0.0,1 serving,240,0.19
+T,Beverages,14626,"Beverages, Energy drink, FULL THROTTLE",0.08,0.000,0,46,0.2,0.0,1 serving 8 fluid oz,240,0.19
+T,Beverages,14156,"Beverages, Energy drink, RED BULL, sugar free, with added caffeine, niacin, pantothenic acid, vitamins B6 and B12",0.08,0.000,0,5,0.2,0.0,1 serving 8.3 fl oz can,250,0.20
+T,Beverages,14630,"Beverages, Energy drink, ROCKSTAR, sugar free",0.08,0.000,0,4,0.2,0.0,8 fl oz,240,0.19
+T,Beverages,14641,"Beverages, Energy drink, VAULT Zero, sugar-free, citrus flavor",0.08,0.000,0,1,0.2,0.0,1 serving (8 fl oz),246,0.20
+T,Beverages,14162,"Beverages, Apple juice drink, light, fortified with vitamin C",0.10,0.000,0,22,0.0,0.0,8 fl oz,240,0.24
+T,Beverages,14286,"Beverages, MOTTS, Apple juice light, fortified with vitamin C",0.10,0.000,0,22,0.0,0.0,,,
+T,Beverages,14153,"Beverages, carbonated, pepper-type, contains caffeine",0.10,0.070,0,41,0.0,0.0,1 fl oz,30.7,0.03
+T,Beverages,14262,"Beverages, citrus fruit juice drink, frozen concentrate",0.10,0.007,0,162,1.2,0.2,1 fl oz,35.2,0.04
+T,Beverages,14241,"Beverages, cranberry-grape juice drink, bottled",0.10,0.033,0,56,0.2,0.1,1 fl oz,30.6,0.03
+T,Beverages,14327,"Beverages, orange and apricot juice drink, canned",0.10,0.010,0,51,0.3,0.1,1 fl oz,31.2,0.03
+T,Beverages,14334,"Beverages, pineapple and grapefruit juice drink, canned",0.10,0.006,0,47,0.2,0.1,1 fl oz,31.3,0.03
+T,Beverages,14242,"Cranberry juice cocktail, bottled",0.10,0.009,0,54,0.0,0.0,1 fl oz,31.6,0.03
+T,Beverages,14165,"Beverages, carbonated, limeade, high caffeine",0.11,0.000,0,18,0.0,0.0,1 cup,253,0.28
+T,Beverages,14238,"Beverages, cranberry-apple juice drink, bottled",0.11,0.013,0,63,0.0,0.0,1 fl oz,30.6,0.03
+T,Beverages,14651,"Beverages, fruit juice drink, greater than 3% juice, high vitamin C",0.11,0.017,0,46,0.1,0.1,1 cup (8 fl oz),238,0.26
+T,Beverages,14425,"Beverages, Orange-flavor drink, breakfast type, with pulp, frozen concentrate, prepared with water",0.14,0.022,0,49,0.0,0.0,1 fl oz,31,0.04
+T,Beverages,14543,"Beverages, lemonade, frozen concentrate, pink, prepared with water",0.15,0.006,0,43,0.1,0.1,1 fl oz,30.9,0.05
+T,Beverages,43345,"Beverages, fruit-flavored drink, powder, with high vitamin C with other added vitamins, low calorie",0.16,0.010,0,227,0.2,2.2,1 tsp,2,0.00
+T,Beverages,14083,"Beverages, chocolate malt, powder, prepared with fat free milk",0.17,0.112,2,49,3.2,0.0,1 serving,256,0.44
+T,Beverages,14406,"Beverages, fruit punch juice drink, frozen concentrate, prepared with water",0.17,0.021,0,42,0.1,0.0,1 fl oz,29.3,0.05
+T,Beverages,14210,"Beverages, coffee, brewed, espresso, restaurant-prepared",0.18,0.092,0,9,0.1,0.0,1 fl oz,29.6,0.05
+T,Beverages,14202,"Beverages, coffee, brewed, espresso, restaurant-prepared, decaffeinated",0.18,0.092,0,9,0.1,0.0,1 fl oz,29.6,0.05
+T,Beverages,14188,"Beverages, tea, green, ready to drink, ginseng and honey, sweetened",0.18,0.000,0,30,0.0,0.0,1 cup,260,0.47
+T,Beverages,14368,"Beverages, tea, instant, lemon, unsweetened",0.18,0.047,0,345,7.4,5.0,"1 tsp, rounded",1.4,0.00
+T,Beverages,14168,"Beverages, Carob-flavor beverage mix, powder",0.20,0.030,0,372,1.8,8.0,1 tbsp,12,0.02
+T,Beverages,14187,"Beverages, Clam and tomato juice, canned",0.20,0.000,0,48,0.6,0.4,1 fl oz,30.2,0.06
+T,Beverages,14218,"Beverages, coffee, instant, decaffeinated, powder",0.20,0.101,0,351,11.6,0.0,1 tsp rounded,1.8,0.00
+T,Beverages,14222,"Beverages, coffee, instant, with chicory",0.20,0.071,0,355,9.3,0.5,"1 tsp, rounded",1.8,0.00
+T,Beverages,14350,"Strawberry-flavor beverage mix, powder",0.20,0.000,0,389,0.1,0.0,1 serving (2-3 heaping tsp),22,0.04
+L,Beverages,14629,"Beverages, Energy drink, ROCKSTAR",0.22,0.000,0,58,0.3,0.0,1 fl oz,31,0.07
+L,Beverages,14199,"Beverages, tea, black, ready-to-drink, lemon, sweetened",0.22,0.000,0,45,0.0,0.0,1 cup,271,0.60
+L,Beverages,14206,"Beverages, tea, green, ready-to-drink, sweetened",0.22,0.000,0,27,0.0,0.0,1 cup,270,0.59
+L,Beverages,14390,"Beverages, cocoa mix, with aspartame, powder, prepared with water",0.23,0.139,0,29,1.2,0.6,1 fl oz,32.1,0.07
+L,Beverages,14423,"Beverages, dairy drink mix, chocolate, reduced calorie, with aspartame, powder, prepared with water and ice",0.23,0.164,2,29,2.2,0.8,1 serving,243,0.56
+L,Beverages,14148,"Beverages, carbonated, cola, regular",0.25,0.000,0,42,0.0,0.0,1 fl oz,30.7,0.08
+L,Beverages,14548,"Beverages, tea, instant, lemon, with added ascorbic acid",0.30,0.037,0,385,0.6,0.0,1 serving (3 heaping tsp),23,0.07
+L,Beverages,14284,"Beverages, Cranberry juice cocktail",0.34,,,52,0.0,,1 cup,271,0.92
+L,Beverages,14647,"Beverages, Fruit flavored drink, reduced sugar, greater than 3% fruit juice, high vitamin C, added calcium",0.37,0.000,0,29,0.0,0.0,8 fl oz,240,0.89
+L,Beverages,43369,"Beverages, Chocolate-flavored drink, whey and milk based",0.40,0.310,0,49,0.6,0.6,1 cup,244,0.98
+T,Breakfast Cereals,08511,"Cereals, MALT-O-MEAL, original, plain, prepared with water, without salt",0.09,0.010,0,48,1.7,0.3,1 serving (3 T dry cereal plus 1 cup water),268,0.24
+T,Breakfast Cereals,08168,"Cereals, CREAM OF RICE, cooked with water, with salt",0.10,0.020,0,52,0.9,0.1,1 cup,244,0.24
+T,Breakfast Cereals,08101,"Cereals, CREAM OF RICE, cooked with water, without salt",0.10,0.027,0,52,0.9,0.1,1 cup,244,0.24
+T,Breakfast Cereals,08512,"Cereals, MALT-O-MEAL, chocolate, prepared with water, without salt",0.10,0.030,0,47,1.4,0.4,1 serving (3 T dry cereal plus 1 cup water),268,0.27
+T,Breakfast Cereals,08574,"Cereals, CREAM OF WHEAT, 2 1/2 minute cook time, cooked with water, stove-top, without salt",0.20,0.051,,56,1.4,0.7,1 cup,244,0.49
+L,Breakfast Cereals,08169,"Cereals, CREAM OF WHEAT, regular (10 minute), cooked with water, with salt",0.21,0.033,0,50,1.5,0.5,1 cup (1 serving),251,0.53
+L,Breakfast Cereals,08103,"Cereals, CREAM OF WHEAT, regular (10 minute), cooked with water, without salt",0.21,0.033,0,50,1.4,0.5,1 cup (1 serving),251,0.53
+L,Breakfast Cereals,08107,"Cereals, CREAM OF WHEAT, instant, prepared with water, without salt",0.24,0.038,0,62,1.8,0.6,1 cup,241,0.58
+L,Breakfast Cereals,08105,"Cereals, farina, enriched, assorted brands including CREAM OF WHEAT, quick (1-3 minutes), cooked with water, without salt",0.34,0.066,0,55,1.8,0.8,1 cup,240,0.82
+L,Breakfast Cereals,08173,"Cereals, farina, enriched, cooked with water, with salt",0.34,0.066,0,53,1.8,0.8,1 cup,233,0.79
+L,Breakfast Cereals,08113,"Cereals, farina, enriched, cooked with water, without salt",0.34,0.066,0,53,1.8,0.8,1 cup,240,0.82
+L,Breakfast Cereals,08083,"Cereals ready-to-eat, MALT-O-MEAL, CORN BURSTS",0.35,0.093,0,385,3.3,1.9,1 cup (1 NLEA serving),31,0.11
+L,Breakfast Cereals,08578,"Cereals, CREAM OF WHEAT, 1 minute cook time, cooked with water, microwaved, without salt",0.37,0.094,,55,1.9,1.5,1 cup,237,0.88
+L,Breakfast Cereals,08575,"Cereals, CREAM OF WHEAT, 2 1/2 minute cook time, cooked with water, microwaved, without salt",0.37,0.099,,52,1.9,0.7,1 cup,231,0.85
+L,Breakfast Cereals,08164,"Cereals, corn grits, yellow, regular and quick, enriched, cooked with water, without salt",0.39,0.060,0,65,1.2,0.7,1 cup,233,0.91
+L,Breakfast Cereals,08165,"Cereals, corn grits, yellow, regular, quick, enriched, cooked with water, with salt",0.39,0.060,0,65,1.2,0.7,1 cup,233,0.91
+L,Breakfast Cereals,08469,"Cereals ready-to-eat, KELLOGG'S, Reduced Sugar Frosted Flakes Cereal",0.40,0.100,0,357,5.6,10.1,0.75 cup (1 NLEA serving),30,0.12
+L,Breakfast Cereals,08020,"Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes",0.40,0.116,0,357,7.5,3.3,1 cup (1 NLEA serving),28,0.11
+L,Breakfast Cereals,08032,"Cereals ready-to-eat, KELLOGG, KELLOGG'S FROSTED RICE KRISPIES",0.40,0.100,0,384,4.3,0.5,0.75 cup (1 NLEA serving),30,0.12
+L,Breakfast Cereals,08183,"Cereals, whole wheat hot natural cereal, cooked with water, with salt",0.40,0.060,0,62,2.0,1.6,1 cup,242,0.97
+L,Breakfast Cereals,08145,"Cereals, whole wheat hot natural cereal, cooked with water, without salt",0.40,0.060,0,62,2.0,1.6,1 cup,242,0.97
+L,Breakfast Cereals,08577,"Cereals, CREAM OF WHEAT, 1 minute cook time, cooked with water, stove-top, without salt",0.42,0.106,,56,1.6,0.4,1 cup,245,1.03
+L,Breakfast Cereals,08182,"Cereals, WHEATENA, cooked with water, with salt",0.45,0.091,0,59,2.0,2.0,1 cup,243,1.09
+L,Breakfast Cereals,08161,"Cereals, corn grits, white, regular and quick, enriched, cooked with water, with salt",0.46,0.066,0,71,1.7,0.8,1 cup,257,1.18
+L,Breakfast Cereals,08091,"Cereals, corn grits, white, regular and quick, enriched, cooked with water, without salt",0.46,0.066,0,71,1.7,0.8,1 cup,257,1.18
+L,Breakfast Cereals,08489,"Cereals, MALT-O-MEAL, Maple & Brown Sugar Hot Wheat Cereal, dry",0.47,0.090,0,368,8.8,1.8,0.25 cup (1 NLEA serving),45,0.21
+L,Breakfast Cereals,08249,"Cereals, QUAKER, QUAKER MultiGrain Oatmeal, prepared with water, no salt",0.47,0.096,0,61,2.1,2.2,,,
+L,Breakfast Cereals,08252,"Cereals, QUAKER, QUAKER MultiGrain Oatmeal, prepared with water, salt",0.47,0.095,0,61,2.1,2.2,,,
+L,Breakfast Cereals,08488,"Cereals, MALT-O-MEAL, Farina Hot Wheat Cereal, dry",0.49,0.070,0,365,10.5,2.9,3 tbsp (1 NLEA serving),35,0.17
+L,Breakfast Cereals,08093,"Cereals, QUAKER, corn grits, instant, plain, prepared (microwaved or boiling water added), without salt",0.49,0.076,,74,1.6,1.1,1 cup,219,1.07
+T,Cereal Grains and Pasta,20068,"Tapioca, pearl, dry",0.02,0.005,0,358,0.2,0.9,1 cup,152,0.03
+T,Cereal Grains and Pasta,20027,Cornstarch,0.05,0.009,0,381,0.3,0.9,1 cup,128,0.06
+T,Cereal Grains and Pasta,20003,Arrowroot flour,0.10,0.019,0,357,0.3,3.4,1 cup,128,0.13
+T,Cereal Grains and Pasta,20115,"Noodles, japanese, soba, cooked",0.10,0.019,0,99,5.1,,1 cup,114,0.11
+T,Cereal Grains and Pasta,20106,"Macaroni, vegetable, enriched, cooked",0.11,0.016,0,128,4.5,4.3,1 cup spiral shaped,134,0.15
+T,Cereal Grains and Pasta,20029,"Couscous, cooked",0.16,0.029,0,112,3.8,1.4,"1 cup, cooked",157,0.25
+T,Cereal Grains and Pasta,20117,"Noodles, japanese, somen, cooked",0.18,0.025,0,131,4.0,,1 cup,176,0.32
+T,Cereal Grains and Pasta,20055,"Rice, white, glutinous, unenriched, cooked",0.19,0.039,0,97,2.0,1.0,1 cup,174,0.33
+T,Cereal Grains and Pasta,20453,"Rice, white, short-grain, cooked, unenriched",0.19,0.051,0,130,2.4,,1 cup,205,0.39
+T,Cereal Grains and Pasta,20053,"Rice, white, short-grain, enriched, cooked",0.19,0.051,0,130,2.4,,1 cup,186,0.35
+T,Cereal Grains and Pasta,20134,"Rice noodles, cooked",0.20,0.023,0,108,1.8,1.0,1 cup,176,0.35
+L,Cereal Grains and Pasta,20451,"Rice, white, medium-grain, cooked, unenriched",0.21,0.057,0,130,2.4,,1 cup,186,0.39
+L,Cereal Grains and Pasta,20051,"Rice, white, medium-grain, enriched, cooked",0.21,0.057,0,130,2.4,0.3,1 cup,186,0.39
+L,Cereal Grains and Pasta,20523,"Spaghetti, protein-fortified, cooked, enriched (n x 6.25)",0.21,0.032,0,164,8.9,2.0,1 cup,140,0.29
+L,Cereal Grains and Pasta,20013,"Bulgur, cooked",0.24,0.042,0,83,3.1,4.5,1 cup,182,0.44
+L,Cereal Grains and Pasta,20058,"Rice, white, steamed, Chinese restaurant",0.27,,,151,3.2,0.9,"1 cup, loosely packed",132,0.36
+L,Cereal Grains and Pasta,20345,"Rice, white, long-grain, regular, cooked, enriched, with salt",0.28,0.077,0,130,2.7,0.4,1 cup,158,0.44
+L,Cereal Grains and Pasta,20545,"Rice, white, long-grain, regular, cooked, unenriched, with salt",0.28,0.077,0,130,2.7,0.4,1 cup,158,0.44
+L,Cereal Grains and Pasta,20045,"Rice, white, long-grain, regular, enriched, cooked",0.28,0.077,0,130,2.7,0.4,1 cup,158,0.44
+L,Cereal Grains and Pasta,20445,"Rice, white, long-grain, regular, unenriched, cooked without salt",0.28,0.077,0,130,2.7,0.4,1 cup,158,0.44
+L,Cereal Grains and Pasta,20089,"Wild rice, cooked",0.34,0.049,0,101,4.0,1.8,1 cup,164,0.56
+L,Cereal Grains and Pasta,20047,"Rice, white, long-grain, parboiled, enriched, cooked",0.37,0.074,0,123,2.9,0.9,1 cup,158,0.58
+L,Cereal Grains and Pasta,20447,"Rice, white, long-grain, parboiled, unenriched, cooked",0.37,0.074,0,123,2.9,0.9,1 cup,158,0.58
+L,Cereal Grains and Pasta,20006,"Barley, pearled, cooked",0.44,0.093,0,123,2.3,3.8,1 cup,157,0.69
+Z,Dairy and Egg Products,01061,"Cheese, American, nonfat or fat free",0.00,0.000,26,126,21.1,0.0,1 serving,19,0.00
+Z,Dairy and Egg Products,01266,"Cheese, Swiss, nonfat or fat free",0.00,0.000,18,127,28.4,0.0,1 serving,28,0.00
+Z,Dairy and Egg Products,01265,"Cheese, cheddar, nonfat or fat free",0.00,0.000,18,157,32.1,0.0,1 serving,28,0.00
+Z,Dairy and Egg Products,42304,"Cheese, mozzarella, nonfat",0.00,0.000,18,141,31.7,1.8,"1 cup, shredded",113,0.00
+Z,Dairy and Egg Products,01226,"Egg substitute, liquid or frozen, fat free",0.00,0.000,0,48,10.0,0.0,0.25 cup,60,0.00
+Z,Dairy and Egg Products,01173,"Egg, white, dried",0.00,0.000,0,382,81.1,0.0,1 oz,28,0.00
+Z,Dairy and Egg Products,01172,"Egg, white, raw, frozen, pasteurized",0.00,0.000,0,48,10.2,0.0,1 oz,28,0.00
+Z,Dairy and Egg Products,01243,"Fat free ice cream, no sugar added, flavors other than chocolate",0.00,0.000,0,129,4.4,7.4,0.5 cup,68,0.00
+Z,Dairy and Egg Products,01292,"Milk, chocolate, fat free, with added vitamin A and vitamin D",0.00,0.000,2,67,3.4,0.0,,,
+Z,Dairy and Egg Products,01180,"Sour cream, fat free",0.00,0.000,9,74,3.1,0.0,1 tablespoon,12,0.00
+Z,Dairy and Egg Products,01187,"Yogurt, chocolate, nonfat milk",0.00,0.000,1,112,3.5,1.2,1 container (6 oz),170,0.00
+Z,Dairy and Egg Products,01222,"Yogurt, chocolate, nonfat milk, fortified with vitamin D",0.00,0.000,1,112,3.5,1.2,1 container (6 oz),170,0.00
+Z,Dairy and Egg Products,01295,"Yogurt, vanilla, non-fat",0.00,0.000,3,78,2.9,0.0,1 cup (8 fl oz),245,0.00
+T,Dairy and Egg Products,01135,"Egg, white, dried, flakes, stabilized, glucose reduced",0.04,0.000,0,351,76.9,0.0,1 oz,28.35,0.01
+T,Dairy and Egg Products,01136,"Egg, white, dried, powder, stabilized, glucose reduced",0.04,0.000,0,376,82.4,0.0,"1 cup, sifted",107,0.04
+T,Dairy and Egg Products,01085,"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",0.08,0.056,2,34,3.4,0.0,1 cup,245,0.20
+T,Dairy and Egg Products,01151,"Milk, nonfat, fluid, without added vitamin A and vitamin D (fat free or skim)",0.08,0.051,2,34,3.4,0.0,1 cup,245,0.20
+T,Dairy and Egg Products,01112,"Whey, acid, fluid",0.09,0.057,1,24,0.8,0.0,1 cup,246,0.22
+T,Dairy and Egg Products,01281,"Yogurt, Greek, nonfat, strawberry, CHOBANI",0.12,0.103,,80,8.0,0.7,5.3 oz,150,0.18
+T,Dairy and Egg Products,01278,"Yogurt, Greek, nonfat, vanilla, DANNON OIKOS",0.14,0.090,,85,8.1,0.5,5.3 oz,150,0.21
+T,Dairy and Egg Products,01285,"Yogurt, Greek, strawberry, nonfat",0.15,0.105,4,82,8.1,0.6,1 container (5.3 oz),150,0.23
+T,Dairy and Egg Products,01124,"Egg, white, raw, fresh",0.17,0.000,0,52,10.9,0.0,1 large,33,0.06
+T,Dairy and Egg Products,42290,"Milk, fluid, nonfat, calcium fortified (fat free or skim)",0.18,0.117,2,35,3.4,0.0,1 cup,247,0.44
+T,Dairy and Egg Products,01286,"Yogurt, Greek, vanilla, nonfat",0.18,0.133,3,78,8.6,0.5,1 container (5.3 oz),150,0.27
+T,Dairy and Egg Products,01118,"Yogurt, plain, skim milk, 13 grams protein per 8 ounce",0.18,0.116,2,56,5.7,0.0,1 container (6 oz),170,0.31
+T,Dairy and Egg Products,01184,"Yogurt, vanilla or lemon flavor, nonfat milk, sweetened with low-calorie sweetener",0.18,0.116,2,43,3.9,0.0,1 container (6 oz),170,0.31
+T,Dairy and Egg Products,01221,"Yogurt, vanilla or lemon flavor, nonfat milk, sweetened with low-calorie sweetener, fortified with vitamin D",0.18,0.116,2,43,3.9,0.0,1 container (6 oz),170,0.31
+T,Dairy and Egg Products,01097,"Milk, canned, evaporated, nonfat, with added vitamin A and vitamin D",0.20,0.121,4,78,7.5,0.0,1 fl oz,31.9,0.06
+T,Dairy and Egg Products,01093,"Milk, dry, nonfat, calcium reduced",0.20,0.124,2,354,35.5,0.0,1 oz,28.35,0.06
+T,Dairy and Egg Products,43261,"Yogurt, fruit variety, nonfat",0.20,0.119,2,95,4.4,0.0,1 container (6 oz),170,0.34
+T,Dairy and Egg Products,01218,"Yogurt, fruit variety, nonfat, fortified with vitamin D",0.20,0.119,2,95,4.4,0.0,1 container (6 oz),170,0.34
+L,Dairy and Egg Products,01280,"Yogurt, Greek, nonfat, strawberry, DANNON OIKOS",0.22,0.110,,84,8.0,0.4,5.3 oz,150,0.33
+L,Dairy and Egg Products,01275,"Yogurt, Greek, nonfat, vanilla, CHOBANI",0.22,0.178,,71,9.1,0.3,5.3 oz,150,0.33
+L,Dairy and Egg Products,01087,"Milk, nonfat, fluid, protein fortified, with added vitamin A and vitamin D (fat free and skim)",0.25,0.162,2,41,4.0,0.0,1 cup,246,0.61
+L,Dairy and Egg Products,01086,"Milk, nonfat, fluid, with added nonfat milk solids, vitamin A and vitamin D (fat free or skim)",0.25,0.162,2,37,3.6,0.0,1 cup,245,0.61
+L,Dairy and Egg Products,01014,"Cheese, cottage, nonfat, uncreamed, dry, large or small curd",0.29,0.169,7,72,10.3,0.0,1 cup (not packed),145,0.42
+L,Dairy and Egg Products,01258,"Egg, white, dried, stabilized, glucose reduced",0.32,0.118,0,357,84.1,0.0,"1 cup, sifted",107,0.34
+L,Dairy and Egg Products,01114,"Whey, sweet, fluid",0.36,0.230,2,27,0.8,0.0,1 cup,246,0.89
+L,Dairy and Egg Products,01256,"Yogurt, Greek, plain, nonfat",0.39,0.117,5,59,10.2,0.0,1 container,170,0.66
+T,Finfish and Shellfish Products,15162,"Mollusks, clam, mixed species, canned, liquid",0.02,0.002,3,2,0.4,0.0,3 oz,85,0.02
+T,Finfish and Shellfish Products,15266,"Fish, pollock, Alaska, raw (not previously frozen)",0.19,0.039,61,70,17.2,,3 oz,85,0.16
+T,Finfish and Shellfish Products,15268,"Fish, cod, Pacific, raw (not previously frozen)",0.20,0.039,46,72,17.5,,3 oz,85,0.17
+L,Finfish and Shellfish Products,15269,"Fish, cod, Pacific, cooked (not previously frozen)",0.25,0.048,61,84,20.4,,3 oz,85,0.21
+L,Finfish and Shellfish Products,15267,"Fish, pollock, Alaska, cooked (not previously frozen)",0.26,0.053,74,80,19.4,,3 oz,85,0.22
+L,Finfish and Shellfish Products,15271,"Crustaceans, shrimp, cooked (not previously frozen)",0.28,0.056,189,99,24.0,,3 oz,85,0.24
+L,Finfish and Shellfish Products,80200,"Frog legs, raw",0.30,0.076,50,73,16.4,0.0,1 leg,45,0.14
+L,Finfish and Shellfish Products,15177,"Mollusks, whelk, unspecified, raw",0.40,0.031,65,137,23.8,0.0,3 oz,85,0.34
+L,Finfish and Shellfish Products,15019,"Fish, cod, Pacific, raw (may have been previously frozen)",0.41,0.085,47,69,15.3,0.0,1 fillet,116,0.48
+L,Finfish and Shellfish Products,15066,"Fish, pollock, Alaska, raw (may have been previously frozen)",0.41,0.124,46,56,12.2,0.0,1 fillet,77,0.32
+L,Finfish and Shellfish Products,15174,"Mollusks, scallop, mixed species, imitation, made from surimi",0.41,0.080,22,99,12.8,0.0,3 oz,85,0.35
+L,Finfish and Shellfish Products,15033,"Fish, haddock, raw",0.45,0.091,54,74,16.3,0.0,3 oz,85,0.38
+L,Finfish and Shellfish Products,15138,"Crustaceans, crab, alaska king, imitation, made from surimi",0.46,0.216,20,95,7.6,0.5,3 oz,85,0.39
+L,Finfish and Shellfish Products,15127,"Fish, tuna, fresh, yellowfin, raw",0.49,0.172,39,109,24.4,0.0,"1 oz, boneless",28.35,0.14
+L,Finfish and Shellfish Products,15172,"Mollusks, scallop, mixed species, raw",0.49,0.128,24,69,12.1,0.0,1 unit 2 large or 5 small,30,0.15
+Z,Fruits and Fruit Juices,09511,"Fruit juice smoothie, NAKED JUICE, BLUE MACHINE",0.00,0.000,0,71,0.4,2.9,8 fl oz,240,0.00
+Z,Fruits and Fruit Juices,09507,"Fruit juice smoothie, NAKED JUICE, MIGHTY MANGO",0.00,0.000,0,63,0.4,0.0,8 fl oz,240,0.00
+T,Fruits and Fruit Juices,09097,"Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, juice pack, solids and liquids",0.01,0.001,0,46,0.5,1.0,1 cup,237,0.02
+T,Fruits and Fruit Juices,09408,"Pear nectar, canned, with added ascorbic acid",0.01,0.001,0,60,0.1,0.6,1 cup,250,0.03
+T,Fruits and Fruit Juices,09262,"Pear nectar, canned, without added ascorbic acid",0.01,0.001,0,60,0.1,0.6,1 cup,250,0.03
+T,Fruits and Fruit Juices,09281,"Plums, canned, purple, water pack, solids and liquids",0.01,0.001,0,41,0.4,0.9,"1 cup, pitted",249,0.02
+T,Fruits and Fruit Juices,09072,"Cherries, sweet, canned, juice pack, solids and liquids",0.02,0.004,0,54,0.9,1.5,"1 cup, pitted",250,0.05
+T,Fruits and Fruit Juices,09514,"Fruit juice smoothie, BOLTHOUSE FARMS, BERRY BOOST",0.02,0.003,0,46,0.6,0.0,1 cup,252,0.05
+T,Fruits and Fruit Juices,09407,"Peach nectar, canned, with added ascorbic acid",0.02,0.002,0,54,0.3,0.6,1 cup,249,0.05
+T,Fruits and Fruit Juices,09251,"Peach nectar, canned, without added ascorbic acid",0.02,0.002,0,54,0.3,0.6,1 cup,249,0.05
+T,Fruits and Fruit Juices,09282,"Plums, canned, purple, juice pack, solids and liquids",0.02,0.002,0,58,0.5,0.9,"1 cup, pitted",252,0.05
+T,Fruits and Fruit Juices,09023,"Apricots, canned, water pack, without skin, solids and liquids",0.03,0.002,0,22,0.7,1.1,"1 cup, whole, without pits",227,0.07
+T,Fruits and Fruit Juices,09103,"Fruit salad, (peach and pear and apricot and pineapple and cherry), canned, juice pack, solids and liquids",0.03,0.004,0,50,0.5,1.0,1 cup,249,0.07
+T,Fruits and Fruit Juices,09242,"Peaches, canned, extra heavy syrup pack, solids and liquids",0.03,0.003,0,96,0.5,1.0,"1 cup, halves or slices",262,0.08
+T,Fruits and Fruit Juices,09238,"Peaches, canned, juice pack, solids and liquids",0.03,0.004,0,44,0.6,1.3,1 cup,250,0.07
+T,Fruits and Fruit Juices,09240,"Peaches, canned, light syrup pack, solids and liquids",0.03,0.003,0,54,0.5,1.3,"1 cup, halves or slices",251,0.08
+T,Fruits and Fruit Juices,09256,"Pears, canned, light syrup pack, solids and liquids",0.03,0.002,0,57,0.2,1.6,"1 cup, halves",251,0.08
+T,Fruits and Fruit Juices,09253,"Pears, canned, water pack, solids and liquids",0.03,0.002,0,29,0.2,1.6,"1 cup, halves",244,0.07
+T,Fruits and Fruit Juices,09275,"Pineapple juice, frozen concentrate, unsweetened, diluted with 3 volume water",0.03,0.002,0,51,0.4,0.2,1 cup,250,0.07
+T,Fruits and Fruit Juices,09294,"Prune juice, canned",0.03,0.003,0,71,0.6,1.0,1 cup,256,0.08
+T,Fruits and Fruit Juices,09219,"Tangerines, (mandarin oranges), canned, juice pack",0.03,0.003,0,37,0.6,0.7,1 cup,249,0.07
+T,Fruits and Fruit Juices,09029,"Apricots, canned, extra heavy syrup pack, without skin, solids and liquids",0.04,0.003,0,96,0.6,1.6,"1 cup, whole, without pits",246,0.10
+T,Fruits and Fruit Juices,09024,"Apricots, canned, juice pack, with skin, solids and liquids",0.04,0.003,0,48,0.6,1.6,"1 cup, halves",244,0.10
+T,Fruits and Fruit Juices,09526,"Cranberry sauce, jellied, canned, OCEAN SPRAY",0.04,0.007,0,160,1.1,1.0,0.25 cup,70,0.03
+T,Fruits and Fruit Juices,09295,"Pummelo, raw",0.04,,0,38,0.8,1.0,"1 cup, sections",190,0.08
+T,Fruits and Fruit Juices,09383,"Tangerines, (mandarin oranges), canned, juice pack, drained",0.04,0.004,0,38,0.8,1.2,1 cup,189,0.08
+T,Fruits and Fruit Juices,09026,"Apricots, canned, light syrup pack, with skin, solids and liquids",0.05,0.003,0,63,0.5,1.6,"1 cup, halves",253,0.13
+T,Fruits and Fruit Juices,09525,"Cranberry sauce, whole, canned, OCEAN SPRAY",0.05,0.007,0,158,0.8,1.2,0.25 cup,70,0.04
+T,Fruits and Fruit Juices,09096,"Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, water pack, solids and liquids",0.05,0.006,0,32,0.4,1.0,1 cup,237,0.12
+T,Fruits and Fruit Juices,09232,"Passion-fruit juice, purple, raw",0.05,0.004,0,51,0.4,0.2,1 cup,247,0.12
+T,Fruits and Fruit Juices,09310,"Rhubarb, frozen, cooked, with sugar",0.05,0.014,0,116,0.4,2.0,1 cup,240,0.12
+T,Fruits and Fruit Juices,09106,"Fruit salad, (peach and pear and apricot and pineapple and cherry), canned, extra heavy syrup, solids and liquids",0.06,0.009,0,88,0.3,1.0,1 cup,259,0.16
+T,Fruits and Fruit Juices,09435,"Guava nectar, canned, with added ascorbic acid",0.06,0.020,0,63,0.1,1.0,1 cup,251,0.15
+T,Fruits and Fruit Juices,09436,"Mango nectar, canned",0.06,0.014,0,51,0.1,0.3,1 cup,251,0.15
+T,Fruits and Fruit Juices,09215,"Orange juice, frozen concentrate, unsweetened, diluted with 3 volume water",0.06,0.015,0,37,0.6,0.2,1 cup,249,0.15
+T,Fruits and Fruit Juices,09212,"Orange juice, frozen concentrate, unsweetened, diluted with 3 volume water, with added calcium",0.06,0.015,0,37,0.6,0.2,1 cup,249,0.15
+T,Fruits and Fruit Juices,09237,"Peaches, canned, water pack, solids and liquids",0.06,0.006,0,24,0.4,1.3,"1 cup, halves or slices",244,0.15
+T,Fruits and Fruit Juices,09013,"Apples, dried, sulfured, stewed, with added sugar",0.07,0.011,0,83,0.2,1.9,1 cup,280,0.20
+T,Fruits and Fruit Juices,09012,"Apples, dried, sulfured, stewed, without added sugar",0.07,0.012,0,57,0.2,2.0,1 cup,255,0.18
+T,Fruits and Fruit Juices,09426,Candied fruit,0.07,0.010,0,322,0.3,1.6,,,
+T,Fruits and Fruit Juices,09101,"Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, extra heavy syrup, solids and liquids",0.07,0.010,0,88,0.4,1.1,0.5 cup,130,0.09
+T,Fruits and Fruit Juices,09098,"Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, extra light syrup, solids and liquids",0.07,0.010,0,45,0.4,1.1,0.5 cup,123,0.09
+T,Fruits and Fruit Juices,09100,"Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, heavy syrup, solids and liquids",0.07,0.010,0,73,0.4,1.0,1 cup,248,0.17
+T,Fruits and Fruit Juices,09099,"Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, light syrup, solids and liquids",0.07,0.010,0,57,0.4,1.0,1 cup,242,0.17
+T,Fruits and Fruit Juices,09105,"Fruit salad, (peach and pear and apricot and pineapple and cherry), canned, heavy syrup, solids and liquids",0.07,0.010,0,73,0.3,1.0,1 cup,255,0.18
+T,Fruits and Fruit Juices,09104,"Fruit salad, (peach and pear and apricot and pineapple and cherry), canned, light syrup, solids and liquids",0.07,0.009,0,58,0.3,1.0,1 cup,252,0.18
+T,Fruits and Fruit Juices,09102,"Fruit salad, (peach and pear and apricot and pineapple and cherry), canned, water pack, solids and liquids",0.07,0.009,0,30,0.3,1.0,1 cup,245,0.17
+T,Fruits and Fruit Juices,09519,"Guava nectar, with sucralose, canned",0.07,0.023,0,48,0.3,1.2,11.3 fl oz,335,0.23
+T,Fruits and Fruit Juices,09523,"Lemon juice from concentrate, bottled, CONCORD",0.07,,,24,0.4,,1 tbsp,15,0.01
+T,Fruits and Fruit Juices,09524,"Lemon juice from concentrate, bottled, REAL LEMON",0.07,0.027,,17,0.5,0.7,1 tbsp,15,0.01
+T,Fruits and Fruit Juices,09153,"Lemon juice from concentrate, canned or bottled",0.07,0.027,0,17,0.5,0.7,1 tbsp,15,0.01
+T,Fruits and Fruit Juices,09160,"Lime juice, raw",0.07,0.008,0,25,0.4,0.4,1 cup,242,0.17
+T,Fruits and Fruit Juices,09254,"Pears, canned, juice pack, solids and liquids",0.07,0.004,0,50,0.3,1.6,"1 cup, halves",248,0.17
+T,Fruits and Fruit Juices,09027,"Apricots, canned, heavy syrup pack, with skin, solids and liquids",0.08,0.005,0,83,0.5,1.6,"1 cup, halves",258,0.21
+T,Fruits and Fruit Juices,09452,Orange Pineapple Juice Blend,0.08,0.011,0,51,0.4,0.2,8 fl oz,246,0.20
+T,Fruits and Fruit Juices,09268,"Pineapple, canned, juice pack, solids and liquids",0.08,0.006,0,60,0.4,0.8,"1 cup, crushed, sliced, or chunks",249,0.20
+T,Fruits and Fruit Juices,09432,"USDA Commodity, mixed fruit (peaches, pears, grapes), canned, light syrup, solids and liquids",0.08,0.010,0,55,0.4,1.2,,,
+T,Fruits and Fruit Juices,09403,"Apricot nectar, canned, with added ascorbic acid",0.09,0.006,0,56,0.4,0.6,1 cup,251,0.23
+T,Fruits and Fruit Juices,09036,"Apricot nectar, canned, without added ascorbic acid",0.09,0.006,0,56,0.4,0.6,1 cup,251,0.23
+T,Fruits and Fruit Juices,09028,"Apricots, canned, heavy syrup pack, without skin, solids and liquids",0.09,0.006,0,83,0.5,1.6,"1 cup, whole, without pits",258,0.23
+T,Fruits and Fruit Juices,09067,"Cherries, sour, red, canned, extra heavy syrup pack, solids and liquids",0.09,0.021,0,114,0.7,0.8,1 cup,261,0.23
+T,Fruits and Fruit Juices,09124,"Grapefruit juice, white, canned, sweetened",0.09,0.012,0,46,0.6,0.1,1 cup,250,0.23
+T,Fruits and Fruit Juices,09120,"Grapefruit, sections, canned, juice pack, solids and liquids",0.09,0.012,0,37,0.7,0.4,1 cup,249,0.22
+T,Fruits and Fruit Juices,09414,"Pears, raw, bosc",0.09,,,67,0.4,3.1,"1 cup, sliced",140,0.13
+T,Fruits and Fruit Juices,09267,"Pineapple, canned, water pack, solids and liquids",0.09,0.006,0,32,0.4,0.8,"1 cup, crushed, sliced, or chunks",246,0.22
+T,Fruits and Fruit Juices,09427,"Abiyuch, raw",0.10,0.014,,69,1.5,5.3,0.5 cup,114,0.11
+T,Fruits and Fruit Juices,09018,"Apple juice, frozen concentrate, unsweetened, diluted with 3 volume water without added ascorbic acid",0.10,0.018,0,47,0.1,0.1,1 cup,239,0.24
+T,Fruits and Fruit Juices,09411,"Apple juice, frozen concentrate, unsweetened, diluted with 3 volume water, with added ascorbic acid",0.10,0.018,0,47,0.1,0.1,1 cup,239,0.24
+T,Fruits and Fruit Juices,09401,"Applesauce, canned, unsweetened, with added ascorbic acid",0.10,0.008,0,42,0.2,1.1,1 cup,244,0.24
+T,Fruits and Fruit Juices,09019,"Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity)",0.10,0.008,0,42,0.2,1.1,1 cup,244,0.24
+T,Fruits and Fruit Juices,09025,"Apricots, canned, extra light syrup pack, with skin, solids and liquids",0.10,0.007,0,49,0.6,1.6,"1 cup, halves",247,0.25
+T,Fruits and Fruit Juices,09035,"Apricots, frozen, sweetened",0.10,0.007,0,98,0.7,2.2,1 cup,242,0.24
+T,Fruits and Fruit Juices,09066,"Cherries, sour, red, canned, heavy syrup pack, solids and liquids",0.10,0.021,0,91,0.7,1.1,1 cup,256,0.26
+T,Fruits and Fruit Juices,09065,"Cherries, sour, red, canned, light syrup pack, solids and liquids",0.10,0.022,0,75,0.7,0.8,1 cup,252,0.25
+T,Fruits and Fruit Juices,09064,"Cherries, sour, red, canned, water pack, solids and liquids (includes USDA commodity red tart cherries, canned)",0.10,0.023,0,36,0.8,1.1,1 cup,244,0.24
+T,Fruits and Fruit Juices,09082,"Cranberry-orange relish, canned",0.10,0.012,0,178,0.3,0.0,1 cup,275,0.28
+T,Fruits and Fruit Juices,09093,"Figs, canned, extra heavy syrup pack, solids and liquids",0.10,0.020,0,107,0.4,,1 cup,261,0.26
+T,Fruits and Fruit Juices,09092,"Figs, canned, heavy syrup pack, solids and liquids",0.10,0.020,0,88,0.4,2.2,1 cup,259,0.26
+T,Fruits and Fruit Juices,09091,"Figs, canned, light syrup pack, solids and liquids",0.10,0.020,0,69,0.4,1.8,1 cup,252,0.25
+T,Fruits and Fruit Juices,09090,"Figs, canned, water pack, solids and liquids",0.10,0.020,0,53,0.4,2.2,1 cup,248,0.25
+T,Fruits and Fruit Juices,09351,"Fruit cocktail, canned, heavy syrup, drained",0.10,0.014,0,70,0.5,1.7,1 cup,214,0.21
+T,Fruits and Fruit Juices,09325,"Fruit salad, (pineapple and papaya and banana and guava), tropical, canned, heavy syrup, solids and liquids",0.10,0.019,0,86,0.4,1.3,1 cup,257,0.26
+T,Fruits and Fruit Juices,09127,"Grapefruit juice, pink or red, with added calcium",0.10,0.014,0,38,0.5,0.0,8 fl oz,240,0.24
+T,Fruits and Fruit Juices,09404,"Grapefruit juice, pink, raw",0.10,0.014,0,39,0.5,,1 cup,247,0.25
+T,Fruits and Fruit Juices,09416,"Grapefruit juice, white, bottled, unsweetened, OCEAN SPRAY",0.10,0.008,0,34,0.6,0.8,1 cup,247,0.25
+T,Fruits and Fruit Juices,09123,"Grapefruit juice, white, canned or bottled, unsweetened",0.10,0.009,0,34,0.6,0.8,1 cup,247,0.25
+T,Fruits and Fruit Juices,09128,"Grapefruit juice, white, raw",0.10,0.014,0,39,0.5,0.1,1 cup,247,0.25
+T,Fruits and Fruit Juices,09111,"Grapefruit, raw, pink and red and white, all areas",0.10,0.014,0,32,0.6,1.1,"1 cup sections, with juice",230,0.23
+T,Fruits and Fruit Juices,09113,"Grapefruit, raw, pink and red, California and Arizona",0.10,0.014,0,37,0.5,,"1 cup sections, with juice",230,0.23
+T,Fruits and Fruit Juices,09114,"Grapefruit, raw, pink and red, Florida",0.10,0.014,0,30,0.6,1.1,"1 cup sections, with juice",230,0.23
+T,Fruits and Fruit Juices,09117,"Grapefruit, raw, white, California",0.10,0.014,0,37,0.9,,"1 cup sections, with juice",230,0.23
+T,Fruits and Fruit Juices,09118,"Grapefruit, raw, white, Florida",0.10,0.014,0,32,0.6,,"1 cup sections, with juice",230,0.23
+T,Fruits and Fruit Juices,09116,"Grapefruit, raw, white, all areas",0.10,0.014,0,33,0.7,1.1,"1 cup sections, with juice",230,0.23
+T,Fruits and Fruit Juices,09121,"Grapefruit, sections, canned, light syrup pack, solids and liquids",0.10,0.014,0,60,0.6,0.4,1 cup,254,0.25
+T,Fruits and Fruit Juices,09119,"Grapefruit, sections, canned, water pack, solids and liquids",0.10,0.014,0,36,0.6,0.4,1 cup,244,0.24
+T,Fruits and Fruit Juices,09134,"Grapes, canned, thompson seedless, heavy syrup pack, solids and liquids",0.10,0.033,0,76,0.5,0.6,1 cup,256,0.26
+T,Fruits and Fruit Juices,09172,"Longans, raw",0.10,,0,60,1.3,1.1,1 fruit without refuse,3.2,0.00
+T,Fruits and Fruit Juices,09183,"Melons, casaba, raw",0.10,0.025,0,28,1.1,0.9,"1 cup, cubes",170,0.17
+T,Fruits and Fruit Juices,09217,"Orange-grapefruit juice, canned or bottled, unsweetened",0.10,0.011,0,43,0.6,0.1,1 cup,247,0.25
+T,Fruits and Fruit Juices,09239,"Peaches, canned, extra light syrup, solids and liquids",0.10,0.011,0,42,0.4,1.0,"1 cup, halves or slices",247,0.25
+T,Fruits and Fruit Juices,09241,"Peaches, canned, heavy syrup pack, solids and liquids",0.10,0.010,0,74,0.5,1.3,1 cup,262,0.26
+T,Fruits and Fruit Juices,09243,"Peaches, spiced, canned, heavy syrup pack, solids and liquids",0.10,0.011,0,75,0.4,1.3,"1 cup, whole",242,0.24
+T,Fruits and Fruit Juices,09255,"Pears, canned, extra light syrup pack, solids and liquids",0.10,0.006,0,47,0.3,1.6,"1 cup, halves",247,0.25
+T,Fruits and Fruit Juices,09415,"Pears, raw, green anjou",0.10,,,66,0.4,3.1,"1 cup, sliced",140,0.14
+T,Fruits and Fruit Juices,09274,"Pineapple juice, frozen concentrate, unsweetened, undiluted",0.10,0.007,0,179,1.3,0.7,1 can (6 fl oz),216,0.22
+T,Fruits and Fruit Juices,09272,"Pineapple, frozen, chunks, sweetened",0.10,0.007,0,86,0.4,1.1,"1 cup, chunks",245,0.24
+T,Fruits and Fruit Juices,09285,"Plums, canned, purple, extra heavy syrup pack, solids and liquids",0.10,0.008,0,101,0.4,1.0,"1 cup, pitted",261,0.26
+T,Fruits and Fruit Juices,09284,"Plums, canned, purple, heavy syrup pack, solids and liquids",0.10,0.008,0,89,0.4,0.9,"1 cup, pitted",258,0.26
+T,Fruits and Fruit Juices,09283,"Plums, canned, purple, light syrup pack, solids and liquids",0.10,0.008,0,63,0.4,0.9,"1 cup, pitted",252,0.25
+T,Fruits and Fruit Juices,09296,"Quinces, raw",0.10,0.010,0,57,0.4,1.9,1 fruit without refuse,92,0.09
+T,Fruits and Fruit Juices,09528,"Ruby Red grapefruit juice blend (grapefruit, grape, apple), OCEAN SPRAY, bottled, with added vitamin C",0.10,0.008,0,44,0.5,0.2,8 fl oz,248,0.25
+T,Fruits and Fruit Juices,09220,"Tangerines, (mandarin oranges), canned, light syrup pack",0.10,0.012,0,61,0.5,0.7,1 cup,252,0.25
+T,Fruits and Fruit Juices,09431,"USDA Commodity, mixed fruit (peaches, pears, grapes), canned, light syrup, drained",0.10,0.010,0,57,0.5,1.6,,,
+T,Fruits and Fruit Juices,09357,"Apricots, canned, heavy syrup, drained",0.11,0.007,0,83,0.6,2.7,"1 cup, halves",219,0.24
+T,Fruits and Fruit Juices,09133,"Grapes, canned, thompson seedless, water pack, solids and liquids",0.11,0.035,0,40,0.5,0.6,1 cup,245,0.27
+T,Fruits and Fruit Juices,09271,"Pineapple, canned, extra heavy syrup pack, solids and liquids",0.11,0.009,0,83,0.3,0.8,"1 cup, crushed, sliced, or chunks",260,0.29
+T,Fruits and Fruit Juices,09270,"Pineapple, canned, heavy syrup pack, solids and liquids",0.11,0.009,0,78,0.3,0.8,"1 cup, crushed, sliced, or chunks",254,0.28
+T,Fruits and Fruit Juices,09354,"Pineapple, canned, juice pack, drained",0.11,0.008,0,60,0.5,1.3,"1 cup, chunks",181,0.20
+T,Fruits and Fruit Juices,09430,"Pineapple, raw, extra sweet variety",0.11,,,51,0.5,1.4,"1 cup, chunks",165,0.18
+T,Fruits and Fruit Juices,09309,"Rhubarb, frozen, uncooked",0.11,0.029,0,21,0.6,1.8,"1 cup, diced",137,0.15
+T,Fruits and Fruit Juices,09318,"Strawberries, frozen, unsweetened",0.11,0.006,0,35,0.4,2.1,"1 cup, thawed",221,0.24
+T,Fruits and Fruit Juices,09010,"Apples, dehydrated (low moisture), sulfured, stewed",0.12,0.020,0,74,0.3,2.6,1 cup,193,0.23
+T,Fruits and Fruit Juices,09503,"Apples, raw, gala, with skin",0.12,,,57,0.2,2.3,"1 cup, sliced",109,0.13
+T,Fruits and Fruit Juices,09056,"Boysenberries, canned, heavy syrup",0.12,0.004,0,88,1.0,2.6,1 cup,256,0.31
+T,Fruits and Fruit Juices,09522,"Cranberry juice blend, 100% juice, bottled, with added vitamin C and calcium",0.12,0.002,0,45,0.3,0.1,6.75 fl oz,200,0.24
+T,Fruits and Fruit Juices,09443,"Juice, apple and grape blend, with added ascorbic acid",0.12,0.023,0,50,0.2,0.2,8 fl oz,250,0.30
+T,Fruits and Fruit Juices,09444,"Juice, apple, grape and pear blend, with added ascorbic acid and calcium",0.12,0.021,0,52,0.2,0.2,8 fl oz,250,0.30
+T,Fruits and Fruit Juices,09209,"Orange juice, chilled, includes from concentrate",0.12,0.014,0,49,0.7,0.3,1 cup,249,0.30
+T,Fruits and Fruit Juices,09211,"Orange juice, chilled, includes from concentrate, with added calcium",0.12,0.014,0,47,0.7,0.3,1 cup,249,0.30
+T,Fruits and Fruit Juices,09210,"Orange juice, chilled, includes from concentrate, with added calcium and vitamin D",0.12,0.014,0,47,0.7,0.3,1 cup,249,0.30
+T,Fruits and Fruit Juices,09506,"Orange juice, chilled, includes from concentrate, with added calcium and vitamins A, D, E",0.12,0.014,0,49,0.7,0.3,1 cup,249,0.30
+T,Fruits and Fruit Juices,09200,"Oranges, raw, all commercial varieties",0.12,0.015,0,47,0.9,2.4,"1 cup, sections",180,0.22
+T,Fruits and Fruit Juices,09409,"Pineapple juice, canned or bottled, unsweetened, with added ascorbic acid",0.12,0.008,0,53,0.4,0.2,1 cup,250,0.30
+T,Fruits and Fruit Juices,09273,"Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid",0.12,0.008,0,53,0.4,0.2,1 cup,250,0.30
+T,Fruits and Fruit Juices,09269,"Pineapple, canned, light syrup pack, solids and liquids",0.12,0.009,0,52,0.4,0.8,"1 cup, crushed, sliced, or chunks",252,0.30
+T,Fruits and Fruit Juices,09266,"Pineapple, raw, all varieties",0.12,0.009,0,50,0.5,1.4,"1 cup, chunks",165,0.20
+T,Fruits and Fruit Juices,09304,"Raspberries, canned, red, heavy syrup pack, solids and liquids",0.12,0.005,0,91,0.8,3.3,1 cup,256,0.31
+T,Fruits and Fruit Juices,09437,"Tamarind nectar, canned",0.12,,0,57,0.1,0.5,1 cup,251,0.30
+T,Fruits and Fruit Juices,09400,"Apple juice, canned or bottled, unsweetened, with added ascorbic acid",0.13,0.022,0,46,0.1,0.2,1 cup,248,0.32
+T,Fruits and Fruit Juices,09016,"Apple juice, canned or bottled, unsweetened, without added ascorbic acid",0.13,0.022,0,46,0.1,0.2,1 cup,248,0.32
+T,Fruits and Fruit Juices,09004,"Apples, raw, without skin",0.13,0.021,0,48,0.3,1.3,1 cup slices,110,0.14
+T,Fruits and Fruit Juices,09055,"Blueberries, frozen, sweetened",0.13,0.011,0,85,0.4,2.2,"1 cup, thawed",230,0.30
+T,Fruits and Fruit Juices,09071,"Cherries, sweet, canned, water pack, solids and liquids",0.13,0.028,0,46,0.8,1.5,"1 cup, pitted",248,0.32
+T,Fruits and Fruit Juices,09076,"Cherries, sweet, frozen, sweetened",0.13,0.030,0,89,1.1,2.1,"1 cup, thawed",259,0.34
+T,Fruits and Fruit Juices,09078,"Cranberries, raw",0.13,0.008,0,46,0.5,3.6,"1 cup, chopped",110,0.14
+T,Fruits and Fruit Juices,43382,"Cranberry juice, unsweetened",0.13,0.010,0,46,0.4,0.1,1 cup,253,0.33
+T,Fruits and Fruit Juices,09130,"Grape juice, canned or bottled, unsweetened, with added ascorbic acid",0.13,0.025,0,60,0.4,0.2,1 cup,253,0.33
+T,Fruits and Fruit Juices,09512,"Grape juice, canned or bottled, unsweetened, with added ascorbic acid and calcium",0.13,0.025,0,62,0.4,0.2,1 cup,253,0.33
+T,Fruits and Fruit Juices,09135,"Grape juice, canned or bottled, unsweetened, without added ascorbic acid",0.13,0.025,0,60,0.4,0.2,1 cup,253,0.33
+T,Fruits and Fruit Juices,09126,"Grapefruit juice, white, frozen concentrate, unsweetened, diluted with 3 volume water",0.13,0.019,0,41,0.6,0.1,1 cup,247,0.32
+T,Fruits and Fruit Juices,09250,"Peaches, frozen, sliced, sweetened",0.13,0.014,0,94,0.6,1.8,"1 cup, thawed",250,0.33
+T,Fruits and Fruit Juices,09258,"Pears, canned, extra heavy syrup pack, solids and liquids",0.13,0.007,0,97,0.2,1.6,"1 cup, halves",266,0.35
+T,Fruits and Fruit Juices,09257,"Pears, canned, heavy syrup pack, solids and liquids",0.13,0.007,0,74,0.2,1.6,1 cup,266,0.35
+T,Fruits and Fruit Juices,09429,"Pineapple, raw, traditional varieties",0.13,,,45,0.6,,"1 cup, chunks",165,0.21
+T,Fruits and Fruit Juices,09320,"Strawberries, frozen, sweetened, sliced",0.13,0.007,0,96,0.5,1.9,"1 cup, thawed",255,0.33
+T,Fruits and Fruit Juices,09046,"Blackberries, canned, heavy syrup, solids and liquids",0.14,0.005,0,92,1.3,3.4,1 cup,256,0.36
+T,Fruits and Fruit Juices,09112,"Grapefruit, raw, pink and red, all areas",0.14,0.021,0,42,0.8,1.6,"1 cup sections, with juice",230,0.32
+T,Fruits and Fruit Juices,09143,"Guava sauce, cooked",0.14,0.040,0,36,0.3,3.6,1 cup,238,0.33
+T,Fruits and Fruit Juices,09420,"Jackfruit, canned, syrup pack",0.14,,0,92,0.4,0.9,"1 cup, drained",178,0.25
+T,Fruits and Fruit Juices,09184,"Melons, honeydew, raw",0.14,0.038,0,36,0.5,0.8,"1 cup, diced (approx 20 pieces per cup)",170,0.24
+T,Fruits and Fruit Juices,09252,"Pears, raw",0.14,0.022,0,57,0.4,3.1,"1 cup, slices",140,0.20
+T,Fruits and Fruit Juices,09413,"Pears, raw, red anjou",0.14,,,62,0.3,3.0,1 small,126,0.18
+T,Fruits and Fruit Juices,09510,"Pineapple juice, canned, not from concentrate, unsweetened, with added vitamins A, C and E",0.14,0.000,0,50,0.4,0.2,1 cup,250,0.35
+T,Fruits and Fruit Juices,09379,"Plums, canned, heavy syrup, drained",0.14,0.011,0,89,0.4,1.5,"1 cup, with pits, yields",183,0.26
+T,Fruits and Fruit Juices,09319,"Strawberries, frozen, sweetened, whole",0.14,0.007,0,78,0.5,1.9,"1 cup, thawed",255,0.36
+T,Fruits and Fruit Juices,09501,"Apples, raw, golden delicious, with skin",0.15,,,57,0.3,2.4,"1 cup, sliced",109,0.16
+T,Fruits and Fruit Juices,09034,"Apricots, dried, sulfured, stewed, with added sugar",0.15,0.010,0,113,1.2,4.1,"1 cup, halves",270,0.41
+T,Fruits and Fruit Juices,09075,"Cherries, sweet, canned, extra heavy syrup pack, solids and liquids",0.15,0.033,0,102,0.6,1.5,"1 cup, pitted",261,0.39
+T,Fruits and Fruit Juices,09073,"Cherries, sweet, canned, light syrup pack, solids and liquids",0.15,0.034,0,67,0.6,1.5,"1 cup, pitted",252,0.38
+T,Fruits and Fruit Juices,09074,"Cherries, sweet, canned, pitted, heavy syrup pack, solids and liquids",0.15,0.034,0,83,0.6,1.4,1 cup,253,0.38
+T,Fruits and Fruit Juices,09433,"Clementines, raw",0.15,,,47,0.8,1.7,1 fruit,74,0.11
+T,Fruits and Fruit Juices,09081,"Cranberry sauce, canned, sweetened",0.15,0.007,0,159,0.9,1.1,1 cup,277,0.42
+T,Fruits and Fruit Juices,09421,"Dates, medjool",0.15,,,277,1.8,6.7,"1 date, pitted",24,0.04
+T,Fruits and Fruit Juices,09207,"Orange juice, canned, unsweetened",0.15,0.018,0,47,0.7,0.3,1 cup,249,0.37
+T,Fruits and Fruit Juices,09202,"Oranges, raw, navels",0.15,0.017,0,49,0.9,2.2,"1 cup sections, without membranes",165,0.25
+T,Fruits and Fruit Juices,09229,"Papaya nectar, canned",0.15,0.047,0,57,0.2,0.6,1 cup,250,0.38
+T,Fruits and Fruit Juices,09438,"USDA Commodity peaches, canned, light syrup, drained",0.15,,,61,0.6,0.7,,,
+T,Fruits and Fruit Juices,09440,"USDA Commodity pears, canned, light syrup, drained",0.15,,,62,0.3,1.6,,,
+T,Fruits and Fruit Juices,09326,"Watermelon, raw",0.15,0.016,0,30,0.6,0.4,"1 cup, balls",154,0.23
+T,Fruits and Fruit Juices,09022,"Apricots, canned, water pack, with skin, solids and liquids",0.16,0.011,0,27,0.7,1.6,"1 cup, halves",243,0.39
+T,Fruits and Fruit Juices,09053,"Blueberries, wild, frozen",0.16,0.030,0,57,0.0,4.4,"1 cup, frozen",140,0.22
+T,Fruits and Fruit Juices,09132,"Grapes, red or green (European type, such as Thompson seedless), raw",0.16,0.054,0,69,0.7,0.9,1 cup,151,0.24
+T,Fruits and Fruit Juices,09412,"Pears, raw, bartlett",0.16,,,63,0.4,3.1,"1 cup, sliced",140,0.22
+T,Fruits and Fruit Juices,09292,"Plums, dried (prunes), stewed, without added sugar",0.16,0.010,0,107,1.0,3.1,"1 cup, pitted",248,0.40
+T,Fruits and Fruit Juices,09306,"Raspberries, frozen, red, sweetened",0.16,0.005,0,103,0.7,4.4,"1 cup, thawed",250,0.40
+T,Fruits and Fruit Juices,09517,"Apple juice, canned or bottled, unsweetened, with added ascorbic acid, calcium, and potassium",0.17,0.029,0,48,0.1,0.3,6 fl oz,177,0.30
+T,Fruits and Fruit Juices,09003,"Apples, raw, with skin",0.17,0.028,0,52,0.3,2.4,"1 cup, quartered or chopped",125,0.21
+T,Fruits and Fruit Juices,09020,"Applesauce, canned, sweetened, without salt (includes USDA commodity)",0.17,0.030,0,68,0.2,1.2,1 cup,246,0.42
+T,Fruits and Fruit Juices,09434,"Guanabana nectar, canned",0.17,0.029,0,59,0.1,0.1,1 cup,251,0.43
+T,Fruits and Fruit Juices,09504,"Apples, raw, fuji, with skin",0.18,,,63,0.2,2.1,"1 cup, sliced",109,0.20
+T,Fruits and Fruit Juices,09402,"Applesauce, canned, sweetened, with salt",0.18,0.030,0,76,0.2,1.2,1 cup,255,0.46
+T,Fruits and Fruit Juices,09033,"Apricots, dried, sulfured, stewed, without added sugar",0.18,0.006,0,85,1.2,2.6,"1 cup, halves",250,0.45
+T,Fruits and Fruit Juices,09233,"Passion-fruit juice, yellow, raw",0.18,0.015,0,60,0.7,0.2,1 cup,247,0.44
+T,Fruits and Fruit Juices,09370,"Peaches, canned, heavy syrup, drained",0.18,0.013,0,72,0.5,1.2,1 cup,222,0.40
+T,Fruits and Fruit Juices,09374,"Pears, canned, heavy syrup, drained",0.18,0.010,0,74,0.2,2.7,1 cup,201,0.36
+T,Fruits and Fruit Juices,09278,"Plantains, cooked",0.18,0.069,0,116,0.8,2.3,"1 cup, mashed",200,0.36
+T,Fruits and Fruit Juices,09502,"Apples, raw, granny smith, with skin",0.19,,,58,0.4,2.8,"1 cup, sliced",109,0.21
+T,Fruits and Fruit Juices,09181,"Melons, cantaloupe, raw",0.19,0.051,0,34,0.8,0.9,"1 cup, balls",177,0.34
+T,Fruits and Fruit Juices,09263,"Persimmons, japanese, raw",0.19,0.020,0,70,0.6,3.6,"1 fruit (2-1/2"" dia)",168,0.32
+T,Fruits and Fruit Juices,09439,"USDA Commodity pears, canned, juice pack, drained",0.19,,,51,0.3,2.2,,,
+T,Fruits and Fruit Juices,09500,"Apples, raw, red delicious, with skin",0.20,,,59,0.3,2.3,"1 cup, sliced",109,0.22
+T,Fruits and Fruit Juices,09070,"Cherries, sweet, raw",0.20,0.038,0,63,1.1,2.1,"1 cup, with pits, yields",138,0.28
+T,Fruits and Fruit Juices,09084,"Currants, red and white, raw",0.20,0.017,0,56,1.4,4.3,1 cup,112,0.22
+T,Fruits and Fruit Juices,09109,"Gooseberries, canned, light syrup pack, solids and liquids",0.20,0.013,0,73,0.7,2.4,1 cup,252,0.50
+T,Fruits and Fruit Juices,09146,"Jujube, raw",0.20,,0,79,1.2,,,,
+T,Fruits and Fruit Juices,09159,"Limes, raw",0.20,0.022,0,30,0.7,2.8,"1 fruit (2"" dia)",67,0.13
+T,Fruits and Fruit Juices,09174,"Loquats, raw",0.20,0.040,0,47,0.4,1.7,"1 cup, cubed",149,0.30
+T,Fruits and Fruit Juices,09206,"Orange juice, raw",0.20,0.024,0,45,0.7,0.2,1 cup,248,0.50
+T,Fruits and Fruit Juices,09216,"Orange peel, raw",0.20,0.024,0,97,1.5,10.6,1 tbsp,6,0.01
+T,Fruits and Fruit Juices,09423,Prune puree,0.20,0.016,0,257,2.1,3.3,2 tbsp,36,0.07
+T,Fruits and Fruit Juices,09288,"Prunes, canned, heavy syrup pack, solids and liquids",0.20,0.016,0,105,0.9,3.8,1 cup,234,0.47
+T,Fruits and Fruit Juices,09307,"Rhubarb, raw",0.20,0.053,0,21,0.9,1.8,"1 cup, diced",122,0.24
+T,Fruits and Fruit Juices,09223,"Tangerine juice, canned, sweetened",0.20,0.013,0,50,0.5,0.2,1 cup,249,0.50
+T,Fruits and Fruit Juices,09221,"Tangerine juice, raw",0.20,0.024,0,43,0.5,0.2,1 cup,247,0.49
+L,Fruits and Fruit Juices,09362,"Cherries, sour, canned, water pack, drained",0.21,,,42,0.7,1.2,1 cup,168,0.35
+L,Fruits and Fruit Juices,09367,"Cherries, sweet, canned, pitted, heavy syrup, drained",0.21,0.041,0,83,0.7,2.3,1 cup,179,0.38
+L,Fruits and Fruit Juices,09328,"Maraschino cherries, canned, drained",0.21,0.039,0,165,0.2,3.2,1 cherry (NLEA serving),5,0.01
+L,Fruits and Fruit Juices,09203,"Oranges, raw, Florida",0.21,0.025,0,46,0.7,2.4,"1 cup sections, without membranes",185,0.39
+L,Fruits and Fruit Juices,09301,"Rambutan, canned, syrup pack",0.21,,0,82,0.7,0.9,"1 cup, drained",150,0.32
+L,Fruits and Fruit Juices,09450,"Naranjilla (lulo) pulp, frozen, unsweetened",0.22,,,25,0.4,1.1,1 cup thawed,120,0.26
+L,Fruits and Fruit Juices,09192,"Oheloberries, raw",0.22,,0,28,0.4,,1 cup,140,0.31
+L,Fruits and Fruit Juices,09248,"Peaches, dried, sulfured, stewed, with added sugar",0.22,0.024,0,103,1.1,2.4,1 cup,270,0.59
+L,Fruits and Fruit Juices,09293,"Plums, dried (prunes), stewed, with added sugar",0.22,0.017,0,124,1.1,3.8,"1 cup, pitted",248,0.55
+L,Fruits and Fruit Juices,09059,"Breadfruit, raw",0.23,0.048,0,103,1.1,4.9,1 cup,220,0.51
+L,Fruits and Fruit Juices,09145,"Java-plum, (jambolan), raw",0.23,,0,60,0.7,,1 cup,135,0.31
+L,Fruits and Fruit Juices,09161,"Lime juice, canned or bottled, unsweetened",0.23,0.026,0,21,0.2,0.4,1 cup,246,0.57
+L,Fruits and Fruit Juices,09340,"Pears, asian, raw",0.23,0.012,0,42,0.5,3.6,"1 fruit 2-1/4"" high x 2-1/2"" dia",122,0.28
+L,Fruits and Fruit Juices,09031,"Apricots, dehydrated (low-moisture), sulfured, stewed",0.24,0.017,0,126,1.9,,1 cup,249,0.60
+L,Fruits and Fruit Juices,09152,"Lemon juice, raw",0.24,0.040,0,22,0.3,0.3,1 cup,244,0.59
+L,Fruits and Fruit Juices,09290,"Prunes, dehydrated (low-moisture), stewed",0.24,0.020,0,113,1.2,,1 cup,280,0.67
+L,Fruits and Fruit Juices,09185,"Melon balls, frozen",0.25,0.064,0,33,0.8,0.7,"1 cup, unthawed",173,0.43
+L,Fruits and Fruit Juices,09214,"Orange juice, frozen concentrate, unsweetened, undiluted",0.25,0.059,0,148,2.4,1.0,1 cup,262,0.66
+L,Fruits and Fruit Juices,09213,"Orange juice, frozen concentrate, unsweetened, undiluted, with added calcium",0.25,0.059,0,147,2.4,1.0,1 cup,262,0.66
+L,Fruits and Fruit Juices,09247,"Peaches, dried, sulfured, stewed, without added sugar",0.25,0.026,0,77,1.2,2.7,1 cup,258,0.65
+L,Fruits and Fruit Juices,09236,"Peaches, yellow, raw",0.25,0.019,0,39,0.9,1.5,1 cup slices,154,0.39
+L,Fruits and Fruit Juices,09057,"Boysenberries, frozen, unsweetened",0.26,0.009,0,50,1.1,5.3,"1 cup, unthawed",132,0.34
+L,Fruits and Fruit Juices,09508,"Fruit juice smoothie, NAKED JUICE, GREEN MACHINE",0.26,0.053,0,53,0.6,0.7,1 cup,275,0.71
+L,Fruits and Fruit Juices,09226,"Papayas, raw",0.26,0.081,0,43,0.5,1.7,"1 cup 1"" pieces",145,0.38
+L,Fruits and Fruit Juices,09317,"Strawberries, canned, heavy syrup pack, solids and liquids",0.26,0.014,0,92,0.6,1.7,1 cup,254,0.66
+L,Fruits and Fruit Juices,09085,"Currants, zante, dried",0.27,0.028,0,283,4.1,6.8,1 cup,144,0.39
+L,Fruits and Fruit Juices,09531,"Fruit juice smoothie, NAKED JUICE, strawberry banana",0.27,0.092,0,50,0.5,0.6,1 cup,228,0.62
+L,Fruits and Fruit Juices,09520,"Kiwifruit, ZESPRI SunGold, raw",0.28,0.065,0,63,1.0,1.4,1 fruit,81,0.23
+L,Fruits and Fruit Juices,09279,"Plums, raw",0.28,0.017,0,46,0.7,1.4,"1 cup, sliced",165,0.46
+L,Fruits and Fruit Juices,09261,"Pears, dried, sulfured, stewed, with added sugar",0.29,0.016,0,140,0.9,5.8,"1 cup, halves",280,0.81
+L,Fruits and Fruit Juices,09442,"Pomegranate juice, bottled",0.29,0.077,0,54,0.1,0.1,1 cup,249,0.72
+L,Fruits and Fruit Juices,09321,"Sugar-apples, (sweetsop), raw",0.29,0.048,0,94,2.1,4.4,"1 cup, pulp",250,0.72
+L,Fruits and Fruit Juices,09002,"Acerola juice, raw",0.30,0.068,0,23,0.4,0.3,1 cup,242,0.73
+L,Fruits and Fruit Juices,09001,"Acerola, (west indian cherry), raw",0.30,0.068,0,32,0.4,1.1,1 cup,98,0.29
+L,Fruits and Fruit Juices,09063,"Cherries, sour, red, raw",0.30,0.068,0,50,1.0,1.6,"1 cup, without pits",155,0.47
+L,Fruits and Fruit Juices,09077,"Crabapples, raw",0.30,0.048,0,76,0.4,,1 cup slices,110,0.33
+L,Fruits and Fruit Juices,09089,"Figs, raw",0.30,0.060,0,74,0.8,2.9,"1 large (2-1/2"" dia)",64,0.19
+L,Fruits and Fruit Juices,09516,"Fruit juice smoothie, BOLTHOUSE FARMS, strawberry banana",0.30,0.129,0,52,0.4,0.6,1 cup,233,0.70
+L,Fruits and Fruit Juices,09156,"Lemon peel, raw",0.30,0.039,0,47,1.5,10.6,1 tbsp,6,0.02
+L,Fruits and Fruit Juices,09150,"Lemons, raw, without peel",0.30,0.039,0,29,1.1,2.8,"1 cup, sections",212,0.64
+L,Fruits and Fruit Juices,09201,"Oranges, raw, California, valencias",0.30,0.035,0,49,1.0,2.5,"1 cup sections, without membranes",180,0.54
+L,Fruits and Fruit Juices,09205,"Oranges, raw, with peel",0.30,0.035,0,63,1.3,4.5,1 cup,170,0.51
+L,Fruits and Fruit Juices,09312,"Rose-apples, raw",0.30,,0,25,0.6,,,,
+L,Fruits and Fruit Juices,09315,"Soursop, raw",0.30,0.051,0,66,1.0,3.3,"1 cup, pulp",225,0.68
+L,Fruits and Fruit Juices,09316,"Strawberries, raw",0.30,0.015,0,32,0.7,2.0,"1 cup, halves",152,0.46
+L,Fruits and Fruit Juices,09167,"Loganberries, frozen",0.31,0.011,0,55,1.5,5.3,"1 cup, unthawed",147,0.46
+L,Fruits and Fruit Juices,09260,"Pears, dried, sulfured, stewed, without added sugar",0.31,0.017,0,127,0.9,6.4,"1 cup, halves",255,0.79
+L,Fruits and Fruit Juices,09218,"Tangerines, (mandarin oranges), raw",0.31,0.039,0,53,0.8,1.8,"1 cup, sections",195,0.60
+L,Fruits and Fruit Juices,09011,"Apples, dried, sulfured, uncooked",0.32,0.052,0,243,0.9,8.7,1 cup,86,0.28
+L,Fruits and Fruit Juices,09014,"Apples, frozen, unsweetened, unheated",0.32,0.053,0,48,0.3,1.3,1 cup slices,173,0.55
+L,Fruits and Fruit Juices,09530,"Fruit juice smoothie, ODWALLA, strawberry banana",0.32,0.120,0,48,0.5,0.6,1 cup,233,0.75
+L,Fruits and Fruit Juices,09154,"Lemon juice, frozen, unsweetened, single strength",0.32,0.043,0,22,0.5,0.4,1 cup,244,0.78
+L,Fruits and Fruit Juices,09191,"Nectarines, raw",0.32,0.025,0,44,1.1,1.7,1 cup slices,143,0.46
+L,Fruits and Fruit Juices,09015,"Apples, frozen, unsweetened, heated",0.33,0.053,0,47,0.3,1.3,1 cup slices,206,0.68
+L,Fruits and Fruit Juices,09040,"Bananas, raw",0.33,0.112,0,89,1.1,2.6,"1 cup, mashed",225,0.74
+L,Fruits and Fruit Juices,09052,"Blueberries, canned, heavy syrup, solids and liquids",0.33,0.027,0,88,0.7,1.6,1 cup,256,0.84
+L,Fruits and Fruit Juices,09050,"Blueberries, raw",0.33,0.028,0,57,0.7,2.4,1 cup,148,0.49
+L,Fruits and Fruit Juices,09060,"Carambola, (starfruit), raw",0.33,0.019,0,31,1.0,2.8,"1 cup, cubes",132,0.44
+L,Fruits and Fruit Juices,09515,"Fruit juice smoothie, BOLTHOUSE FARMS, GREEN GOODNESS",0.33,0.068,0,56,0.6,0.6,1 cup,230,0.76
+L,Fruits and Fruit Juices,09353,"Blueberries, wild, canned, heavy syrup, drained",0.34,,,107,0.6,4.9,1 cup,319,1.08
+L,Fruits and Fruit Juices,09131,"Grapes, american type (slip skin), raw",0.35,0.114,0,67,0.6,0.9,1 cup,92,0.32
+L,Fruits and Fruit Juices,09005,"Apples, raw, without skin, cooked, boiled",0.36,0.058,0,53,0.3,2.4,1 cup slices,171,0.62
+L,Fruits and Fruit Juices,09513,"Fruit juice smoothie, ODWALLA, ORIGINAL SUPERFOOD",0.36,0.105,0,50,0.6,0.6,1 cup,227,0.82
+L,Fruits and Fruit Juices,09410,"Apple juice, frozen concentrate, unsweetened, undiluted, with added ascorbic acid",0.37,0.060,0,166,0.5,,1 can (6 fl oz),211,0.78
+L,Fruits and Fruit Juices,09017,"Apple juice, frozen concentrate, unsweetened, undiluted, without added ascorbic acid",0.37,0.060,0,166,0.5,0.4,1 can (6 fl oz),211,0.78
+L,Fruits and Fruit Juices,09277,"Plantains, raw",0.37,0.143,0,122,1.3,2.3,"1 cup, sliced",148,0.55
+L,Fruits and Fruit Juices,09176,"Mangos, raw",0.38,0.092,0,60,0.8,1.6,1 cup pieces,165,0.63
+L,Fruits and Fruit Juices,09291,"Plums, dried (prunes), uncooked",0.38,0.088,0,240,2.2,7.1,"1 cup, pitted",174,0.66
+L,Fruits and Fruit Juices,09021,"Apricots, raw",0.39,0.027,0,48,1.4,2.0,"1 cup, halves",155,0.60
+L,Fruits and Fruit Juices,09087,"Dates, deglet noor",0.39,0.032,0,282,2.5,8.0,"1 cup, chopped",147,0.57
+L,Fruits and Fruit Juices,09110,"Goji berries, dried",0.39,0.000,0,349,14.3,13.0,5 tbsp,28,0.11
+L,Fruits and Fruit Juices,09190,"Mulberries, raw",0.39,0.027,0,43,1.4,1.7,1 cup,140,0.55
+L,Fruits and Fruit Juices,09352,"Blueberries, canned, light syrup, drained",0.40,0.028,0,88,1.0,2.6,1 cup,244,0.98
+L,Fruits and Fruit Juices,09095,"Figs, dried, stewed",0.40,0.062,0,107,1.4,4.2,1 cup,259,1.04
+L,Fruits and Fruit Juices,09173,"Longans, dried",0.40,,0,286,4.9,,1 fruit,1.7,0.01
+L,Fruits and Fruit Juices,09265,"Persimmons, native, raw",0.40,,0,127,0.8,,1 fruit without refuse,25,0.10
+L,Fruits and Fruit Juices,09276,"Pitanga, (surinam-cherry), raw",0.40,,0,33,0.8,,1 cup,173,0.69
+L,Fruits and Fruit Juices,09083,"Currants, european black, raw",0.41,0.034,0,63,1.4,,1 cup,112,0.46
+L,Fruits and Fruit Juices,09006,"Apples, raw, without skin, cooked, microwave",0.42,0.068,0,56,0.3,2.8,1 cup slices,170,0.71
+L,Fruits and Fruit Juices,09334,"Feijoa, raw",0.42,0.104,0,61,0.7,6.4,"1 cup, pureed",243,1.02
+L,Fruits and Fruit Juices,09245,"Peaches, dehydrated (low-moisture), sulfured, stewed",0.42,0.045,0,133,2.0,,1 cup,242,1.02
+L,Fruits and Fruit Juices,09008,"Apples, canned, sweetened, sliced, drained, heated",0.43,0.070,0,67,0.2,2.0,1 cup slices,204,0.88
+L,Fruits and Fruit Juices,09048,"Blackberries, frozen, unsweetened",0.43,0.015,0,64,1.2,5.0,"1 cup, unthawed",151,0.65
+L,Fruits and Fruit Juices,09068,"Cherries, sour, red, frozen, unsweetened",0.44,0.100,0,46,0.9,1.6,"1 cup, unthawed",155,0.68
+L,Fruits and Fruit Juices,09164,"Litchis, raw",0.44,0.099,0,66,0.8,1.3,1 cup,190,0.84
+L,Fruits and Fruit Juices,09297,"Raisins, golden seedless",0.46,0.151,0,302,3.4,4.0,"1 cup, packed",165,0.76
+L,Fruits and Fruit Juices,09298,"Raisins, seedless",0.46,0.058,0,299,3.1,3.7,"1 cup, packed",165,0.76
+L,Fruits and Fruit Juices,09314,"Sapote, mamey, raw",0.46,0.169,0,124,1.4,5.4,"1 cup 1"" pieces",175,0.81
+L,Fruits and Fruit Juices,09129,"Grapes, muscadine, raw",0.47,,,57,0.8,3.9,1 grape,6,0.03
+L,Fruits and Fruit Juices,09125,"Grapefruit juice, white, frozen concentrate, unsweetened, undiluted",0.48,0.064,0,146,2.0,0.4,1 can (6 fl oz),207,0.99
+L,Fruits and Fruit Juices,09007,"Apples, canned, sweetened, sliced, drained, unheated",0.49,0.080,0,67,0.2,1.7,1 cup slices,204,1.00
+L,Fruits and Fruit Juices,09042,"Blackberries, raw",0.49,0.014,0,43,1.4,5.3,1 cup,144,0.71
+Z,Legumes and Legume Products,16203,"PACE, Salsa Refried Beans",0.00,0.000,0,60,3.3,3.3,0.5 cup,120,0.00
+Z,Legumes and Legume Products,16204,"PACE, Spicy Jalapeno Refried Beans",0.00,0.000,0,63,4.2,4.2,0.5 cup,120,0.00
+Z,Legumes and Legume Products,16202,"PACE, Traditional Refried Beans",0.00,0.000,0,67,4.2,4.2,0.5 cup,120,0.00
+T,Legumes and Legume Products,16003,"Beans, adzuki, mature seeds, canned, sweetened",0.03,0.011,0,237,3.8,,1 cup,296,0.09
+T,Legumes and Legume Products,16230,"Soymilk (all flavors), nonfat, with added calcium, vitamins A and D",0.04,0.000,0,28,2.5,0.2,1 cup,243,0.10
+T,Legumes and Legume Products,16231,"Soymilk, chocolate, nonfat, with added calcium, vitamins A and D",0.04,0.000,0,44,2.5,0.2,1 cup,243,0.10
+T,Legumes and Legume Products,16082,"Noodles, chinese, cellophane or long rice (mung beans), dehydrated",0.06,0.017,0,351,0.2,0.5,1 cup,140,0.08
+T,Legumes and Legume Products,16331,"Beans, kidney, california red, mature seeds, cooked, boiled, with salt",0.09,0.014,0,124,9.1,9.3,1 cup,177,0.16
+T,Legumes and Legume Products,16031,"Beans, kidney, california red, mature seeds, cooked, boiled, without salt",0.09,0.014,0,124,9.1,9.3,1 cup,177,0.16
+T,Legumes and Legume Products,16302,"Beans, adzuki, mature seed, cooked, boiled, with salt",0.10,0.036,0,128,7.5,7.3,1 cup,230,0.23
+T,Legumes and Legume Products,16002,"Beans, adzuki, mature seeds, cooked, boiled, without salt",0.10,0.036,0,128,7.5,7.3,1 cup,230,0.23
+T,Legumes and Legume Products,16124,Soy sauce made from soy (tamari),0.10,0.011,0,60,10.5,0.8,1 tbsp,18,0.02
+T,Legumes and Legume Products,43114,"Vermicelli, made from soy",0.10,0.014,0,331,0.1,3.9,1 cup,140,0.14
+T,Legumes and Legume Products,16004,"Yokan, prepared from adzuki beans and sugar",0.12,0.043,0,260,3.3,,1 slice,14,0.02
+T,Legumes and Legume Products,16336,"Beans, kidney, royal red, mature seeds, cooked, boiled with salt",0.17,0.024,0,123,9.5,9.3,1 cup,177,0.30
+T,Legumes and Legume Products,16036,"Beans, kidney, royal red, mature seeds, cooked, boiled, without salt",0.17,0.024,0,123,9.5,9.3,1 cup,177,0.30
+T,Legumes and Legume Products,16073,"Lima beans, large, mature seeds, canned",0.17,0.039,0,79,4.9,4.8,1 cup,241,0.41
+L,Legumes and Legume Products,16054,"Broadbeans (fava beans), mature seeds, canned",0.22,0.037,0,71,5.5,3.7,1 cup,256,0.56
+L,Legumes and Legume Products,16030,"Beans, kidney, california red, mature seeds, raw",0.25,0.036,0,330,24.4,24.9,1 cup,184,0.46
+L,Legumes and Legume Products,16021,"Beans, cranberry (roman), mature seeds, canned",0.28,0.072,0,83,5.5,6.3,1 cup,260,0.73
+L,Legumes and Legume Products,16018,"Beans, black turtle, mature seeds, canned",0.29,0.075,0,91,6.0,6.9,1 cup,240,0.70
+L,Legumes and Legume Products,16316,"Beans, black, mature seeds, canned, low sodium",0.29,0.075,0,91,6.0,6.9,1 cup,240,0.70
+L,Legumes and Legume Products,16051,"Beans, white, mature seeds, canned",0.29,0.074,0,114,7.3,4.8,1 cup,262,0.76
+L,Legumes and Legume Products,16424,"Soy sauce made from soy and wheat (shoyu), low sodium",0.30,0.035,0,57,9.1,0.7,1 tbsp,14.2,0.04
+L,Legumes and Legume Products,16425,"Soy sauce, reduced sodium, made from hydrolyzed vegetable protein",0.31,0.020,0,90,8.2,0.3,1 tbsp,15,0.05
+L,Legumes and Legume Products,16317,"Beans, black turtle, mature seeds, cooked, boiled, with salt",0.35,0.089,0,130,8.2,8.3,1 cup,185,0.65
+L,Legumes and Legume Products,16017,"Beans, black turtle, mature seeds, cooked, boiled, without salt",0.35,0.089,0,130,8.2,8.3,1 cup,185,0.65
+L,Legumes and Legume Products,16350,"Beans, white, mature seeds, cooked, boiled, with salt",0.35,0.091,0,139,9.7,6.3,1 cup,179,0.63
+L,Legumes and Legume Products,16050,"Beans, white, mature seeds, cooked, boiled, without salt",0.35,0.091,0,139,9.7,6.3,1 cup,179,0.63
+L,Legumes and Legume Products,16337,"Beans, kidney, red, mature seeds, canned, solids and liquid, low sodium",0.36,0.125,0,81,5.2,5.3,1 cup,256,0.92
+L,Legumes and Legume Products,16034,"Beans, kidney, red, mature seeds, canned, solids and liquids",0.36,0.125,0,81,5.2,4.3,1 cup,256,0.92
+L,Legumes and Legume Products,16006,"Beans, baked, canned, plain or vegetarian",0.37,0.071,0,94,4.8,4.1,1 cup,254,0.94
+L,Legumes and Legume Products,16370,"Lentils, mature seeds, cooked, boiled, with salt",0.38,0.053,0,114,9.0,7.9,1 cup,198,0.75
+L,Legumes and Legume Products,16070,"Lentils, mature seeds, cooked, boiled, without salt",0.38,0.053,0,116,9.0,7.9,1 cup,198,0.75
+L,Legumes and Legume Products,16372,"Lima beans, large, mature seeds, cooked, boiled, with salt",0.38,0.089,0,115,7.8,7.0,1 cup,188,0.71
+L,Legumes and Legume Products,16072,"Lima beans, large, mature seeds, cooked, boiled, without salt",0.38,0.089,0,115,7.8,7.0,1 cup,188,0.71
+L,Legumes and Legume Products,16375,"Lima beans, thin seeded (baby), mature seeds, cooked, boiled, with salt",0.38,0.088,0,126,8.0,7.7,1 cup,182,0.69
+L,Legumes and Legume Products,16075,"Lima beans, thin seeded (baby), mature seeds, cooked, boiled, without salt",0.38,0.088,0,126,8.0,7.7,1 cup,182,0.69
+L,Legumes and Legume Products,16381,"Mung beans, mature seeds, cooked, boiled, with salt",0.38,0.116,0,105,7.0,7.6,1 cup,202,0.77
+L,Legumes and Legume Products,16081,"Mung beans, mature seeds, cooked, boiled, without salt",0.38,0.116,0,105,7.0,7.6,1 cup,202,0.77
+L,Legumes and Legume Products,16402,"Pigeon peas (red gram), mature seeds, cooked, boiled, with salt",0.38,0.083,0,121,6.8,6.7,1 cup,168,0.64
+L,Legumes and Legume Products,16102,"Pigeon peas (red gram), mature seeds, cooked, boiled, without salt",0.38,0.083,0,121,6.8,6.7,1 cup,168,0.64
+L,Legumes and Legume Products,16026,"Beans, great northern, mature seeds, canned",0.39,0.120,0,114,7.4,4.9,1 cup,262,1.02
+L,Legumes and Legume Products,16326,"Beans, great northern, mature seeds, canned, low sodium",0.39,0.120,0,114,7.4,4.9,1 cup,262,1.02
+L,Legumes and Legume Products,16386,"Peas, split, mature seeds, cooked, boiled, with salt",0.39,0.054,0,116,8.3,8.3,1 cup,196,0.76
+L,Legumes and Legume Products,16086,"Peas, split, mature seeds, cooked, boiled, without salt",0.39,0.054,0,118,8.3,8.3,1 cup,196,0.76
+L,Legumes and Legume Products,43449,"Beans, baked, canned, no salt added",0.40,0.103,0,105,4.8,5.5,1 cup,253,1.01
+L,Legumes and Legume Products,16353,"Broadbeans (fava beans), mature seeds, cooked, boiled, with salt",0.40,0.066,0,110,7.6,5.4,1 cup,170,0.68
+L,Legumes and Legume Products,16053,"Broadbeans (fava beans), mature seeds, cooked, boiled, without salt",0.40,0.066,0,110,7.6,5.4,1 cup,170,0.68
+L,Legumes and Legume Products,16039,"Beans, navy, mature seeds, canned",0.43,0.112,0,113,7.5,5.1,1 cup,262,1.13
+L,Legumes and Legume Products,16325,"Beans, great northern, mature seeds, cooked, boiled, with salt",0.45,0.140,0,118,8.3,7.0,1 cup,177,0.80
+L,Legumes and Legume Products,16025,"Beans, great northern, mature seeds, cooked, boiled, without salt",0.45,0.140,0,118,8.3,7.0,1 cup,177,0.80
+L,Legumes and Legume Products,16035,"Beans, kidney, royal red, mature seeds, raw",0.45,0.065,0,329,25.3,24.9,1 cup,184,0.83
+L,Legumes and Legume Products,16172,"Refried beans, canned, fat-free",0.45,0.093,0,79,5.3,4.7,1 cup,231,1.04
+L,Legumes and Legume Products,16434,"Yardlong beans, mature seeds, cooked, boiled, with salt",0.45,0.116,0,118,8.3,3.8,1 cup,171,0.77
+L,Legumes and Legume Products,16134,"Yardlong beans, mature seeds, cooked, boiled, without salt",0.45,0.116,0,118,8.3,3.8,1 cup,171,0.77
+L,Legumes and Legume Products,16320,"Beans, cranberry (roman), mature seeds, cooked, boiled, with salt",0.46,0.119,0,136,9.3,8.6,1 cup,177,0.81
+L,Legumes and Legume Products,16020,"Beans, cranberry (roman), mature seeds, cooked, boiled, without salt",0.46,0.119,0,136,9.3,8.6,1 cup,177,0.81
+L,Legumes and Legume Products,16420,"Soy protein concentrate, produced by acid wash",0.46,0.052,0,328,63.6,5.5,1 oz,28.35,0.13
+L,Legumes and Legume Products,16121,"Soy protein concentrate, produced by alcohol extraction",0.46,0.052,0,328,63.6,5.5,1 oz,28.35,0.13
+L,Legumes and Legume Products,16341,"Beans, pink, mature seeds, cooked, boiled, with salt",0.49,0.126,0,149,9.1,5.3,1 cup,169,0.83
+L,Legumes and Legume Products,16041,"Beans, pink, mature seeds, cooked, boiled, without salt",0.49,0.126,0,149,9.1,5.3,1 cup,169,0.83
+L,"Meals, Entrees, and Side Dishes",22932,"SPAGHETTIOS, SpaghettiOs  A to Z's",0.40,0.198,2,67,2.4,1.2,1 cup (1 serving),252,1.01
+L,"Meals, Entrees, and Side Dishes",22931,"SPAGHETTIOS, SpaghettiOs Original",0.40,0.198,2,67,2.4,1.2,1 cup (1 serving),252,1.01
+L,"Meals, Entrees, and Side Dishes",22938,"SPAGHETTIOS, SpaghettiOs plus Calcium",0.40,0.198,2,67,2.4,1.2,1 cup (1 serving),252,1.01
+L,"Meals, Entrees, and Side Dishes",22914,"Pasta with tomato sauce, no meat, canned",0.44,0.136,1,70,2.2,0.9,1 serving (1 NLEA serving),252,1.11
+L,"Meals, Entrees, and Side Dishes",22965,"SPAGHETTIOS, SpaghettiOs Original, easy open",0.47,0.235,2,70,2.4,1.4,1 can (1 serving),213,1.00
+T,Nut and Seed Products,12203,"Nuts, chestnuts, japanese, boiled and steamed",0.19,0.028,0,56,0.8,,1 oz,28.35,0.05
+T,Nut and Seed Products,12119,"Nuts, coconut water (liquid from coconuts)",0.20,0.176,0,19,0.7,1.1,1 cup,240,0.48
+L,Sausages and Luncheon Meats,07932,"Chicken breast, fat-free, mesquite flavor, sliced",0.39,0.130,36,80,16.8,0.0,1 serving 2 slices,42,0.16
+L,Sausages and Luncheon Meats,07933,"Chicken breast, oven-roasted, fat-free, sliced",0.39,0.130,36,79,16.8,0.0,1 serving 2 slices,42,0.16
+Z,Snacks,19272,"Snacks, FARLEY CANDY, FARLEY Fruit Snacks, with vitamins A, C, and E",0.00,,,341,4.4,,1 pouch,26,0.00
+Z,"Soups, Sauces, and Gravies",06504,"CAMPBELL'S Red and White - Microwaveable Bowls, Tomato Soup",0.00,0.000,0,44,1.2,1.2,1 cup,245,0.00
+Z,"Soups, Sauces, and Gravies",06213,"CAMPBELL'S Red and White, 25% Less Sodium Tomato Soup, condensed",0.00,0.000,,73,1.6,0.8,1 serving 1/2 cup,124,0.00
+Z,"Soups, Sauces, and Gravies",06091,"CAMPBELL'S Red and White, Beef Broth, condensed",0.00,0.000,0,12,2.4,0.0,1 serving 1/2 cup,124,0.00
+Z,"Soups, Sauces, and Gravies",06097,"CAMPBELL'S Red and White, Beef Consomme, condensed",0.00,0.000,0,16,3.2,0.0,1 serving 1/2 cup,124,0.00
+Z,"Soups, Sauces, and Gravies",27023,"CAMPBELL'S Soup on the Go, HEALTHY REQUEST Classic Tomato Soup",0.00,0.000,0,39,1.0,0.7,1 container,305,0.00
+Z,"Soups, Sauces, and Gravies",06996,"Gravy, CAMPBELL'S, au jus",0.00,0.000,0,8,1.7,,0.25 cup,59,0.00
+Z,"Soups, Sauces, and Gravies",06317,"Gravy, CAMPBELL'S, beef, fat free",0.00,0.000,0,25,1.7,0.0,0.25 cup,59,0.00
+Z,"Soups, Sauces, and Gravies",06320,"Gravy, CAMPBELL'S, chicken, fat free",0.00,0.000,8,25,1.7,,0.25 cup,59,0.00
+Z,"Soups, Sauces, and Gravies",06323,"Gravy, CAMPBELL'S, turkey, fat free",0.00,0.000,8,33,1.7,,0.25 cup,60,0.00
+Z,"Soups, Sauces, and Gravies",06327,"Gravy, FRANCO-AMERICAN, beef, slow roast, fat free",0.00,0.000,8,34,1.7,,0.25 cup,59,0.00
+Z,"Soups, Sauces, and Gravies",06328,"Gravy, FRANCO-AMERICAN, chicken, slow roast, fat free",0.00,0.000,8,34,1.7,,0.25 cup,59,0.00
+Z,"Soups, Sauces, and Gravies",06597,"PACE, Chipotle Chunky Salsa",0.00,0.000,0,25,0.0,3.1,1 serving,32,0.00
+Z,"Soups, Sauces, and Gravies",06598,"PACE, Cilantro Chunky Salsa",0.00,0.000,0,25,0.0,3.1,1 serving,32,0.00
+Z,"Soups, Sauces, and Gravies",06599,"PACE, Enchilada Sauce",0.00,0.000,0,40,1.7,1.7,0.25 cup,60,0.00
+Z,"Soups, Sauces, and Gravies",06600,"PACE, Green Taco Sauce",0.00,0.000,0,25,0.0,,1 serving,16,0.00
+Z,"Soups, Sauces, and Gravies",06601,"PACE, Lime & Garlic Chunky Salsa",0.00,0.000,0,38,0.0,3.1,1 serving,32,0.00
+Z,"Soups, Sauces, and Gravies",06602,"PACE, Organic Picante Sauce",0.00,0.000,0,25,0.0,3.1,1 serving,32,0.00
+Z,"Soups, Sauces, and Gravies",06603,"PACE, Picante Sauce",0.00,,0,25,0.0,3.1,1 serving,32,0.00
+Z,"Soups, Sauces, and Gravies",27027,"PACE, Pico De Gallo",0.00,0.000,0,31,0.0,,1 serving,32,0.00
+Z,"Soups, Sauces, and Gravies",06604,"PACE, Red Taco Sauce",0.00,0.000,0,50,0.0,0.0,1 tbsp,16,0.00
+Z,"Soups, Sauces, and Gravies",06605,"PACE, Thick & Chunky Salsa",0.00,0.000,0,25,0.0,3.1,1 serving,32,0.00
+Z,"Soups, Sauces, and Gravies",27030,"PACE, Triple Pepper Salsa",0.00,0.000,0,47,3.1,3.1,1 serving,32,0.00
+Z,"Soups, Sauces, and Gravies",06609,"SWANSON BROTH, Certified Organic Vegetable Broth",0.00,0.000,0,5,0.0,0.0,1 cup,235,0.00
+Z,"Soups, Sauces, and Gravies",06971,"Sauce, worcestershire",0.00,0.000,0,78,0.0,0.0,1 tbsp,17,0.00
+Z,"Soups, Sauces, and Gravies",06032,"Soup, beef broth bouillon and consomme, canned, condensed",0.00,0.000,0,11,2.5,0.0,0.5 cup,124,0.00
+Z,"Soups, Sauces, and Gravies",06432,"Soup, beef broth, bouillon, consomme, prepared with equal volume water",0.00,0.000,0,12,2.2,0.0,1 cup (8 fl oz),241,0.00
+Z,"Soups, Sauces, and Gravies",06183,"Soup, chicken broth, less/reduced sodium, ready to serve",0.00,0.000,0,7,1.4,0.0,1 cup,240,0.00
+T,"Soups, Sauces, and Gravies",06179,"Sauce, fish, ready-to-serve",0.01,0.003,0,35,5.1,0.0,1 tbsp,18,0.00
+T,"Soups, Sauces, and Gravies",06494,"Soup, onion, dry, mix, prepared with water",0.01,0.004,0,12,0.3,0.3,1 serving 1 cup,230,0.02
+T,"Soups, Sauces, and Gravies",27050,"Sauce, sweet and sour, ready-to-serve",0.02,0.000,0,150,0.3,0.1,2 Tbsp,35,0.01
+T,"Soups, Sauces, and Gravies",06112,"Sauce, teriyaki, ready-to-serve",0.02,0.000,0,89,5.9,0.1,1 tbsp,18,0.00
+T,"Soups, Sauces, and Gravies",06189,"Sauce, teriyaki, ready-to-serve, reduced sodium",0.02,0.000,0,89,5.9,0.1,2 Tbsp,36,0.01
+T,"Soups, Sauces, and Gravies",06615,"Soup, SWANSON, vegetable broth",0.07,0.031,0,6,0.2,0.0,1 cup,220,0.15
+T,"Soups, Sauces, and Gravies",06188,"Soup, beef broth, less/reduced sodium, ready to serve",0.07,0.042,0,6,1.1,0.0,1 cup,219,0.15
+T,"Soups, Sauces, and Gravies",06700,"Soup, vegetable broth, ready to serve",0.07,0.028,0,5,0.2,0.0,1 cup,221,0.15
+T,"Soups, Sauces, and Gravies",06611,"Soup, SWANSON, beef broth, lower sodium",0.08,0.030,0,6,1.2,,1 cup,213,0.17
+T,"Soups, Sauces, and Gravies",06475,"Soup, beef broth or bouillon, powder, prepared with water",0.08,0.040,0,3,0.2,0.0,1 serving 1 cup,240,0.19
+T,"Soups, Sauces, and Gravies",06476,"Soup, beef broth, cubed, prepared with water",0.08,0.040,0,3,0.2,0.0,1 serving 1 cup,240,0.19
+T,"Soups, Sauces, and Gravies",06170,"Soup, stock, beef, home-prepared",0.09,0.035,0,13,2.0,0.0,1 cup,240,0.22
+T,"Soups, Sauces, and Gravies",06962,"Sauce, chili, peppers, hot, immature green, canned",0.10,0.013,0,20,0.7,1.9,1 tbsp,15,0.01
+T,"Soups, Sauces, and Gravies",06481,"Soup, chicken broth cubes, dry, prepared with water",0.12,0.030,0,5,0.4,,1 cup (8 fl oz),243,0.29
+T,"Soups, Sauces, and Gravies",27046,"Sauce, duck, ready-to-serve",0.13,0.051,0,245,0.4,0.6,2 Tbsp,33,0.04
+T,"Soups, Sauces, and Gravies",06588,"CAMPBELL'S Soup on the Go, Classic Tomato Soup",0.16,0.000,0,46,1.0,0.7,1 container,305,0.49
+T,"Soups, Sauces, and Gravies",06585,"CAMPBELL'S Soup on the Go, Vegetable with Mini Round Noodles Soup",0.16,0.000,2,33,0.7,0.3,1 container,305,0.49
+T,"Soups, Sauces, and Gravies",06164,"Sauce, salsa, ready-to-serve",0.17,0.021,0,29,1.5,1.9,2 tbsp,36,0.06
+T,"Soups, Sauces, and Gravies",06984,"Soup, SWANSON Chicken Broth 99% Fat Free",0.17,0.000,0,4,0.5,0.0,1 serving 1 cup 8 oz,227,0.39
+T,"Soups, Sauces, and Gravies",06580,CAMPBELL'S Homestyle Vegetable Medley Soup,0.20,0.000,0,37,1.2,1.2,1 cup,245,0.49
+T,"Soups, Sauces, and Gravies",06505,"CAMPBELL'S Red and White - Microwaveable Bowls, Vegetable Beef Soup",0.20,0.204,4,34,2.0,1.2,1 cup,245,0.49
+T,"Soups, Sauces, and Gravies",06114,"Gravy, au jus, canned",0.20,0.100,0,16,1.2,0.0,0.25 cup,59,0.12
+T,"Soups, Sauces, and Gravies",06178,"USDA Commodity, salsa",0.20,0.029,0,36,1.5,1.4,,,
+L,"Soups, Sauces, and Gravies",06316,"Soup, HEALTHY CHOICE Garden Vegetable Soup, canned",0.21,0.050,1,51,2.1,1.9,1 serving 1 cup,246,0.52
+L,"Soups, Sauces, and Gravies",06194,"Soup, chicken broth, ready-to-serve",0.21,0.013,2,6,0.6,0.0,1 cup,249,0.52
+L,"Soups, Sauces, and Gravies",06559,"Soup, tomato, canned, prepared with equal volume water, commercial",0.21,0.056,0,32,0.7,0.5,1 serving 1 cup,248,0.52
+L,"Soups, Sauces, and Gravies",06008,"Soup, beef broth or bouillon canned, ready-to-serve",0.22,0.110,0,7,1.1,0.0,1 cup,240,0.53
+L,"Soups, Sauces, and Gravies",27048,"Sauce, steak, tomato based",0.23,0.000,0,95,1.2,1.5,2 Tbsp,34,0.08
+L,"Soups, Sauces, and Gravies",06480,"Soup, chicken broth or bouillon, dry, prepared with water",0.23,0.057,0,4,0.3,0.0,1 cup 8 fl oz,241,0.55
+L,"Soups, Sauces, and Gravies",06176,"Sauce, oyster, ready-to-serve",0.25,0.043,0,51,1.4,0.3,1 tbsp,18,0.04
+L,"Soups, Sauces, and Gravies",06375,"CAMPBELL'S, Vegetable Beef Soup, condensed",0.26,0.090,3,65,3.8,2.1,0.5 cup condensed,126,0.33
+L,"Soups, Sauces, and Gravies",27002,"Soup, wonton, Chinese restaurant",0.26,0.062,4,32,2.1,0.2,1 cup,223,0.58
+L,"Soups, Sauces, and Gravies",06964,"Soup, tomato, low sodium, with water",0.28,0.076,0,30,0.8,0.6,1 serving 1 cup,248,0.69
+L,"Soups, Sauces, and Gravies",06972,"Sauce, tomato chili sauce, bottled, with salt",0.30,0.045,0,92,2.5,2.4,1 packet,6,0.02
+L,"Soups, Sauces, and Gravies",06595,"CAMPBELL'S Soup on the Go, Vegetable Beef Soup",0.33,0.164,2,20,1.0,0.3,1 container,305,1.01
+L,"Soups, Sauces, and Gravies",06470,"CAMPBELL'S Low Sodium Soups, Chicken Broth",0.34,0.168,2,10,1.0,0.0,1 serving 1 container,298,1.01
+L,"Soups, Sauces, and Gravies",06094,"Soup, onion, dry, mix",0.34,0.089,0,293,7.5,6.6,1 serving 1 tbsp,7.5,0.03
+L,"Soups, Sauces, and Gravies",06067,"Soup, chunky vegetable, canned, ready-to-serve",0.36,0.045,0,39,1.1,1.1,1 cup,230,0.83
+L,"Soups, Sauces, and Gravies",06168,"Sauce, ready-to-serve, pepper or hot",0.37,0.052,0,11,0.5,0.3,1 tsp,4.7,0.02
+L,"Soups, Sauces, and Gravies",06364,"CAMPBELL'S Red and White, Manhattan Clam Chowder, condensed",0.40,0.397,0,48,1.6,1.6,1 serving 1/2 cup,126,0.50
+L,"Soups, Sauces, and Gravies",06374,"CAMPBELL'S Red and White, Vegetable Soup, condensed",0.40,0.397,4,79,3.2,2.4,1 serving 1/2 cup,126,0.50
+L,"Soups, Sauces, and Gravies",06373,"CAMPBELL'S Red and White, Vegetarian Vegetable Soup, condensed",0.40,0.000,0,71,2.4,1.6,1 serving 1/2 cup,126,0.50
+L,"Soups, Sauces, and Gravies",06990,"HEALTHY REQUEST, Minestrone Soup, condensed",0.40,0.000,0,63,2.4,2.4,1 serving 1/2 cup,120,0.48
+L,"Soups, Sauces, and Gravies",06387,"CAMPBELL'S CHUNKY Soups, Beef Rib Roast with Potatoes & Herbs Soup",0.41,0.408,4,44,2.9,0.8,1 cup,245,1.00
+L,"Soups, Sauces, and Gravies",06408,"CAMPBELL'S CHUNKY Soups, HEALTHY REQUEST Vegetable Soup",0.41,0.204,0,49,1.6,1.6,1 cup,245,1.00
+L,"Soups, Sauces, and Gravies",06441,"CAMPBELL'S CHUNKY Soups, Savory Pot Roast Soup",0.41,0.204,4,49,2.9,0.8,1 cup,245,1.00
+L,"Soups, Sauces, and Gravies",06447,"CAMPBELL'S CHUNKY Soups, Savory Vegetable Soup",0.41,0.204,0,44,1.2,1.6,1 cup,245,1.00
+L,"Soups, Sauces, and Gravies",06548,CAMPBELL'S Homestyle Chicken with White & Wild Rice Soup,0.41,0.000,4,41,2.5,0.4,1 cup,245,1.00
+L,"Soups, Sauces, and Gravies",27019,CAMPBELL'S Homestyle Harvest Tomato with Basil Soup,0.41,0.204,2,45,0.8,0.8,1 cup,245,1.00
+L,"Soups, Sauces, and Gravies",06544,CAMPBELL'S Homestyle Minestrone Soup,0.41,0.000,0,41,1.6,1.6,1 cup,245,1.00
+L,"Soups, Sauces, and Gravies",06502,"CAMPBELL'S Red and White - Microwaveable Bowls, Chicken Rice Soup",0.41,0.204,2,30,0.8,0.4,1 cup,245,1.00
+L,"Soups, Sauces, and Gravies",27055,"Sauce, barbecue, SWEET BABY RAY'S, original",0.43,0.037,,192,0.9,1.3,1 tbsp,18,0.08
+L,"Soups, Sauces, and Gravies",06377,"CAMPBELL'S, Tomato Soup, condensed",0.44,0.000,0,71,1.5,1.1,0.5 cup condensed,124,0.55
+L,"Soups, Sauces, and Gravies",06159,"Soup, tomato, canned, condensed",0.44,0.115,0,66,1.5,1.1,1 cup,148,0.65
+L,"Soups, Sauces, and Gravies",06967,"Soup, vegetable soup, condensed, low sodium, prepared with equal volume water",0.45,0.074,0,33,1.1,1.1,1 cup,253,1.14
+L,"Soups, Sauces, and Gravies",06586,"CAMPBELL'S Soup on the Go, Chicken & Stars Soup",0.49,0.164,2,23,1.0,0.3,1 container,305,1.49
+Z,Spices and Herbs,02073,"PACE, Dry Taco Seasoning Mix",0.00,0.000,0,188,0.0,18.8,2 tbsp (1 serving),5.3,0.00
+Z,Spices and Herbs,02047,"Salt, table",0.00,0.000,0,0,0.0,0.0,1 tsp,6,0.00
+Z,Spices and Herbs,02074,"Seasoning mix, dry, sazon, coriander & annatto",0.00,0.000,0,0,0.0,0.0,0.25 tsp,1,0.00
+Z,Spices and Herbs,02075,"Seasoning mix, dry, taco, original",0.00,0.000,0,322,4.5,13.3,2 tsp,5.7,0.00
+Z,Spices and Herbs,02051,"Vanilla extract, imitation, alcohol",0.00,,0,237,0.1,0.0,1 tsp,4.2,0.00
+Z,Spices and Herbs,02052,"Vanilla extract, imitation, no alcohol",0.00,0.000,0,56,0.0,0.0,1 tsp,4.2,0.00
+Z,Spices and Herbs,02069,"Vinegar, balsamic",0.00,0.000,,88,0.5,,1 tbsp,16,0.00
+Z,Spices and Herbs,02048,"Vinegar, cider",0.00,0.000,0,21,0.0,0.0,1 tbsp,14.9,0.00
+T,Spices and Herbs,02050,Vanilla extract,0.06,0.010,0,288,0.1,0.0,1 tsp,4.2,0.00
+Z,Sweets,19921,"Candies, Tamarind",0.00,0.000,0,368,0.0,2.5,,,
+Z,Sweets,19919,"Candies, fruit snacks, with high vitamin C",0.00,0.000,0,352,0.1,0.0,1 serving,44,0.00
+Z,Sweets,19106,"Candies, gumdrops, starch jelly pieces",0.00,0.000,0,396,0.0,0.1,1 cup gumdrops,182,0.00
+Z,Sweets,43058,"Candies, hard, dietetic or low calorie (sorbitol)",0.00,0.000,0,394,0.0,0.0,1 piece,3,0.00
+Z,Sweets,19222,"Desserts, rennin, vanilla, dry mix",0.00,,0,383,0.0,0.0,1 tbsp,10.8,0.00
+Z,Sweets,19187,"Flan, caramel custard, dry mix",0.00,,0,348,0.0,0.0,1 package (3 oz),85,0.00
+Z,Sweets,19246,"Frostings, white, fluffy, dry mix",0.00,,0,371,2.3,0.0,1 package,207,0.00
+Z,Sweets,19247,"Frostings, white, fluffy, dry mix, prepared with water",0.00,0.000,0,244,1.5,0.0,1 package yields,315,0.00
+Z,Sweets,19280,"Frozen novelties, ice type, lime",0.00,0.000,0,128,0.4,0.0,0.5 cup (4 fl oz),99,0.00
+Z,Sweets,43514,"Frozen novelties, ice type, pop, with low calorie sweetener",0.00,0.000,0,24,0.0,0.0,1 serving 1.75 fl oz pop,55,0.00
+Z,Sweets,19873,"Frozen novelties, ice type, sugar free, orange, cherry, and grape POPSICLE pops",0.00,0.000,0,21,0.0,0.0,1 serving 1.75 fl oz pop,55,0.00
+Z,Sweets,43346,"Frozen novelties, juice type, orange",0.00,0.000,0,95,0.5,0.1,1 fl oz,29.8,0.00
+Z,Sweets,19018,Fruit syrup,0.00,0.000,0,341,0.0,0.1,1 cup,334,0.00
+Z,Sweets,19172,"Gelatin desserts, dry mix",0.00,0.000,0,381,7.8,0.0,1 package (3 oz),85,0.00
+Z,Sweets,19173,"Gelatin desserts, dry mix, prepared with water",0.00,0.000,0,62,1.2,0.0,0.5 cup,135,0.00
+Z,Sweets,19175,"Gelatin desserts, dry mix, reduced calorie, with aspartame",0.00,0.000,0,198,15.7,0.1,1 serving,6.4,0.00
+Z,Sweets,19703,"Gelatin desserts, dry mix, reduced calorie, with aspartame, added phosphorus, potassium, sodium, vitamin C",0.00,0.000,0,345,55.3,0.0,1 tbsp,9,0.00
+Z,Sweets,19704,"Gelatin desserts, dry mix, reduced calorie, with aspartame, no added sodium",0.00,0.000,0,345,55.3,0.0,1 tbsp,9,0.00
+Z,Sweets,19176,"Gelatin desserts, dry mix, reduced calorie, with aspartame, prepared with water",0.00,0.000,0,20,0.8,0.0,0.5 cup,117,0.00
+Z,Sweets,19702,"Gelatin desserts, dry mix, with added ascorbic acid, sodium-citrate and salt",0.00,0.000,0,381,7.8,0.0,1 package (3 oz),85,0.00
+Z,Sweets,19296,Honey,0.00,0.000,0,304,0.3,0.2,1 cup,339,0.00
+Z,Sweets,19867,"Ice creams, vanilla, fat free",0.00,0.000,0,138,4.5,1.0,0.5 cup,67,0.00
+Z,Sweets,19920,"Jams, preserves, marmalades, sweetened with fruit juice",0.00,0.000,0,212,0.0,0.9,,,
+Z,Sweets,43027,"Jellies, no sugar (with sodium saccharin), any flavors",0.00,0.000,0,121,0.6,2.2,1 cup,300,0.00
+Z,Sweets,19303,"Marmalade, orange",0.00,0.000,0,246,0.3,0.7,1 tbsp,20,0.00
+Z,Sweets,42063,"Pectin, liquid",0.00,0.000,0,11,0.0,2.1,,,
+Z,Sweets,19233,"Puddings, vanilla, ready-to-eat, fat free",0.00,0.000,0,89,2.0,0.0,1 serving 3.5 oz shelf stable,99,0.00
+Z,Sweets,19908,"Sugar, turbinado",0.00,,,399,0.0,,1 tsp,4.6,0.00
+Z,Sweets,19334,"Sugars, brown",0.00,0.000,0,380,0.1,0.0,1 tsp unpacked,3,0.00
+Z,Sweets,19335,"Sugars, granulated",0.00,0.000,0,387,0.0,0.0,1 serving packet,2.8,0.00
+Z,Sweets,19336,"Sugars, powdered",0.00,0.000,0,389,0.0,0.0,1 cup unsifted,120,0.00
+Z,Sweets,19918,"Sweetener, herbal extract powder from Stevia leaf",0.00,0.000,0,0,0.0,0.0,1 package,1,0.00
+Z,Sweets,19906,"Sweeteners, for baking, brown, contains sugar and sucralose",0.00,,,388,0.0,,1 tbsp,12.9,0.00
+Z,Sweets,19907,"Sweeteners, for baking, contains sugar and sucralose",0.00,,,398,0.0,,1 tbsp,14.5,0.00
+Z,Sweets,19909,"Sweeteners, sugar substitute, granulated, brown",0.00,,,347,2.1,0.6,1 tsp,0.5,0.00
+Z,Sweets,19337,"Sweeteners, tabletop, aspartame, EQUAL, packets",0.00,0.000,0,365,2.2,0.0,1 tsp,3.5,0.00
+Z,Sweets,43216,"Sweeteners, tabletop, fructose, dry, powder",0.00,0.000,0,368,0.0,0.0,1 cup,196,0.00
+Z,Sweets,44018,"Sweeteners, tabletop, fructose, liquid",0.00,0.000,0,279,0.0,0.1,1 serving,0.1,0.00
+Z,Sweets,43158,"Sweeteners, tabletop, saccharin (sodium saccharin)",0.00,0.000,0,360,0.9,0.0,1 serving 1 packet,1,0.00
+Z,Sweets,19868,"Sweeteners, tabletop, sucralose, SPLENDA packets",0.00,0.000,0,336,0.0,0.0,1 serving 1 packet,1,0.00
+Z,Sweets,90480,"Syrup, Cane",0.00,0.000,0,269,0.0,0.0,1 serving,21,0.00
+Z,Sweets,19924,"Syrup, NESTLE, chocolate",0.00,0.000,0,269,0.0,0.0,1 tablespoon,20,0.00
+Z,Sweets,19911,"Syrup, maple, Canadian",0.00,,0,270,0.0,0.0,60 milliliter,80,0.00
+Z,Sweets,19349,"Syrups, corn, dark",0.00,0.000,0,286,0.0,0.0,1 cup,328,0.00
+Z,Sweets,19351,"Syrups, corn, high-fructose",0.00,0.000,0,281,0.0,0.0,1 cup,310,0.00
+Z,Sweets,42040,"Syrups, grenadine",0.00,0.000,0,268,0.0,0.0,1 tbsp,20,0.00
+Z,Sweets,19352,"Syrups, malt",0.00,0.000,0,318,6.2,0.0,1 cup,332,0.00
+Z,Sweets,19355,"Syrups, sorghum",0.00,0.000,0,290,0.0,0.0,1 cup,330,0.00
+Z,Sweets,43026,"Syrups, sugar free",0.00,0.000,0,52,0.8,0.7,1 cup,240,0.00
+Z,Sweets,19362,"Syrups, table blends, corn, refiner, and sugar",0.00,0.000,0,319,0.0,0.0,1 cup,316,0.00
+Z,Sweets,19129,"Syrups, table blends, pancake",0.00,0.000,0,234,0.0,0.0,1 cup,314,0.00
+Z,Sweets,19128,"Syrups, table blends, pancake, reduced-calorie",0.00,0.000,0,165,0.0,0.0,1 serving 1/4 cup,73,0.00
+Z,Sweets,19364,"Toppings, butterscotch or caramel",0.00,0.000,0,216,1.2,0.0,2 tbsp,41,0.00
+T,Sweets,19099,"Candies, fondant, prepared-from-recipe",0.02,0.000,0,373,0.0,0.0,1 oz,28.35,0.01
+T,Sweets,19281,"Frozen novelties, ice type, italian, restaurant-prepared",0.02,0.000,0,53,0.0,0.0,1 fl oz,29,0.01
+T,Sweets,19300,Jellies,0.02,0.005,0,266,0.1,1.0,1 serving 1 tbsp,21,0.00
+T,Sweets,19030,"Syrup, fruit flavored",0.02,0.000,0,261,0.0,0.0,1 serving,20,0.00
+T,Sweets,44110,"Jellies, reduced sugar, home preserved",0.03,0.009,0,179,0.3,0.8,1 tbsp,19,0.01
+T,Sweets,19108,"Candies, jellybeans",0.05,0.000,0,375,0.0,0.2,10 small,11,0.01
+T,Sweets,19384,"Candies, divinity, prepared-from-recipe",0.06,0.000,0,364,1.3,0.0,1 piece,11,0.01
+T,Sweets,19353,"Syrups, maple",0.06,0.007,0,260,0.0,0.0,1 tbsp,20,0.01
+T,Sweets,19297,Jams and preserves,0.07,0.010,0,278,0.4,1.1,1 tbsp,20,0.01
+T,Sweets,19314,"Pie fillings, canned, cherry",0.07,0.018,0,115,0.4,0.6,0.125 can,74,0.05
+T,Sweets,19113,"Syrups, table blends, pancake, with butter",0.09,0.000,0,291,0.0,0.0,1 serving 1/4 cup,73,0.07
+T,Sweets,19225,"Desserts, rennin, tablets, unsweetened",0.10,0.041,0,84,1.0,0.0,1 package (0.35 oz),9.9,0.01
+T,Sweets,19263,"Frozen novelties, fruit and juice bars",0.10,0.000,0,87,1.2,1.0,1 bar (2.5 fl oz),77,0.08
+T,Sweets,19217,"Frozen novelties, ice type, fruit, no sugar added",0.10,0.000,0,24,0.5,0.0,1 bar,51,0.05
+T,Sweets,19177,"Gelatins, dry powder, unsweetened",0.10,0.070,0,335,85.6,0.0,1 envelope (1 tbsp),7,0.01
+T,Sweets,43344,"Jams, preserves, marmalade, reduced sugar",0.10,0.005,0,151,0.0,1.5,,,
+T,Sweets,19304,Molasses,0.10,0.018,0,290,0.0,0.0,1 cup,337,0.34
+T,Sweets,19312,"Pie fillings, apple, canned",0.10,0.000,0,100,0.1,1.0,0.125 can,74,0.07
+T,Sweets,44259,"Puddings, all flavors except chocolate, low calorie, regular, dry mix",0.10,0.018,0,351,1.6,0.9,1 serving,113,0.11
+T,Sweets,19194,"Puddings, rice, dry mix",0.10,,0,376,2.7,0.7,1 package,106,0.11
+T,Sweets,19198,"Puddings, tapioca, dry mix",0.10,,0,369,0.1,0.2,1 package (3.5 oz),92,0.09
+T,Sweets,19709,"Puddings, tapioca, dry mix, with no added salt",0.10,,0,369,0.1,0.2,1 package (3.5 oz),92,0.09
+T,Sweets,19361,"Syrups, table blends, cane and 15% maple",0.10,0.020,0,278,0.0,0.1,1 cup,315,0.32
+T,Sweets,19360,"Syrups, table blends, pancake, with 2% maple",0.10,0.018,0,265,0.0,0.0,1 tbsp,20,0.02
+T,Sweets,19720,"Syrups, table blends, pancake, with 2% maple, with added potassium",0.10,0.000,0,265,0.0,0.0,1 cup,315,0.32
+T,Sweets,19366,"Toppings, pineapple",0.10,0.018,0,253,0.1,0.4,1 cup,340,0.34
+T,Sweets,19137,"Toppings, strawberry",0.10,0.005,0,254,0.2,0.7,2 tbsp,42,0.04
+T,Sweets,43098,"Pie fillings, cherry, low calorie",0.16,0.000,0,53,0.8,1.2,1 serving,85,0.14
+T,Sweets,43057,"Candies, gum drops, no sugar or low calorie (sorbitol)",0.20,0.034,0,354,0.0,0.0,1 cup,182,0.36
+T,Sweets,19107,"Candies, hard",0.20,0.000,0,394,0.0,0.0,1 oz,28.35,0.06
+T,Sweets,19116,"Candies, marshmallows",0.20,0.056,0,318,1.8,0.1,1 cup of miniature,50,0.10
+T,Sweets,19719,"Jams and preserves, apricot",0.20,0.010,0,242,0.7,0.3,1 tbsp,20,0.04
+T,Sweets,44158,"Pie fillings, blueberry, canned",0.20,0.000,0,181,0.4,2.6,1 serving,151,0.30
+T,Sweets,19340,"Sugars, maple",0.20,0.036,0,354,0.1,0.0,1 tsp,3,0.01
+T,Sweets,19350,"Syrups, corn, light",0.20,0.000,0,283,0.0,0.0,1 cup,341,0.68
+L,Sweets,19283,"Frozen novelties, ice type, pop",0.24,0.013,0,79,0.0,0.0,1 serving 1.75 fl oz pop,52,0.12
+L,Sweets,19856,"Frozen novelties, juice type, POPSICLE SCRIBBLERS",0.24,,,81,0.0,0.0,1 serving 1.2 fl oz pop,33,0.08
+L,Sweets,19163,Chewing gum,0.30,0.042,0,360,0.0,2.4,1 stick,3,0.01
+L,Sweets,19294,"Fruit butters, apple",0.30,0.053,0,173,0.4,1.5,1 tbsp,17,0.05
+L,Sweets,43028,"Jams and preserves, no sugar (with sodium saccharin), any flavor",0.30,0.016,0,132,0.3,2.5,1 cup,224,0.67
+L,Sweets,19310,"Pectin, unsweetened, dry mix",0.30,0.050,0,325,0.3,8.6,1 package (1.75 oz),50,0.15
+L,Sweets,19235,"Puddings, chocolate, ready-to-eat, fat free",0.30,0.000,1,93,1.9,0.3,1 serving 4 oz,113,0.34
+L,Sweets,19365,"Toppings, marshmallow cream",0.30,0.056,0,322,0.8,0.1,1 oz,28.35,0.09
+L,Sweets,19234,"Puddings, tapioca, ready-to-eat, fat free",0.35,0.122,1,94,1.4,0.0,1 container refrigerated 4 oz,112,0.39
+L,Sweets,43060,"Chewing gum, sugarless",0.40,0.058,0,268,0.0,2.4,1 piece,2,0.01
+L,Sweets,19320,"Puddings, banana, dry mix, regular",0.40,0.090,0,366,0.0,0.3,1 package (3.12 oz),88,0.35
+L,Sweets,19206,"Puddings, vanilla, dry mix, regular",0.40,0.090,0,379,0.3,0.6,1 package (3.12 oz),88,0.35
+L,Sweets,19912,"Sweetener, syrup, agave",0.45,0.000,0,310,0.1,0.2,1 tsp,6.9,0.03
+Z,Vegetables and Vegetable Products,31006,"CAMPBELL'S, Organic Tomato juice",0.00,0.000,0,21,0.8,0.8,8 fl oz,243,0.00
+Z,Vegetables and Vegetable Products,31001,"CAMPBELL'S, Tomato juice",0.00,0.000,0,21,0.8,0.8,8 fl oz,243,0.00
+Z,Vegetables and Vegetable Products,31002,"CAMPBELL'S, Tomato juice, low sodium",0.00,0.000,0,21,0.8,0.8,8 fl oz,243,0.00
+Z,Vegetables and Vegetable Products,31008,"CAMPBELL'S, V8 100% Vegetable Juice",0.00,0.000,0,21,0.8,0.8,8 fl oz,243,0.00
+Z,Vegetables and Vegetable Products,31016,"CAMPBELL'S, V8 60% Vegetable Juice, V8 V-Lite",0.00,0.000,0,14,0.4,0.4,8 fl oz,243,0.00
+Z,Vegetables and Vegetable Products,31011,"CAMPBELL'S, V8 Vegetable Juice, Calcium Enriched V8",0.00,0.000,0,21,0.8,0.8,8 fl oz,243,0.00
+Z,Vegetables and Vegetable Products,31010,"CAMPBELL'S, V8 Vegetable Juice, Essential Antioxidants V8",0.00,0.000,0,21,0.8,0.8,8 oz,243,0.00
+Z,Vegetables and Vegetable Products,31018,"CAMPBELL'S, V8 Vegetable Juice, High Fiber V8",0.00,0.000,0,25,0.8,2.1,8 fl oz,243,0.00
+Z,Vegetables and Vegetable Products,31017,"CAMPBELL'S, V8 Vegetable Juice, Low Sodium Spicy Hot",0.00,0.000,,21,0.8,0.8,8 fl oz,243,0.00
+Z,Vegetables and Vegetable Products,31012,"CAMPBELL'S, V8 Vegetable Juice, Low Sodium V8",0.00,0.000,0,21,0.8,0.8,8 fl oz,243,0.00
+Z,Vegetables and Vegetable Products,31005,"CAMPBELL'S, V8 Vegetable Juice, Organic V8",0.00,0.000,0,20,0.4,0.8,8 fl oz,243,0.00
+Z,Vegetables and Vegetable Products,31013,"CAMPBELL'S, V8 Vegetable Juice, Spicy Hot V8",0.00,0.000,0,21,0.8,0.8,8 fl oz,243,0.00
+Z,Vegetables and Vegetable Products,31007,HEALTHY REQUEST Tomato juice,0.00,0.000,0,21,0.8,0.8,8 fl oz,243,0.00
+Z,Vegetables and Vegetable Products,31015,"PACE, Diced Green Chilies",0.00,0.000,0,27,0.0,3.3,2 tbsp,30,0.00
+Z,Vegetables and Vegetable Products,31014,"PACE, Jalapenos Nacho Sliced Peppers",0.00,0.000,0,13,0.0,3.3,1 oz,30,0.00
+T,Vegetables and Vegetable Products,11226,"Jerusalem-artichokes, raw",0.01,0.000,0,73,2.0,1.6,1 cup slices,150,0.01
+T,Vegetables and Vegetable Products,11748,"Butterbur, cooked, boiled, drained, with salt",0.02,,0,8,0.2,,,,
+T,Vegetables and Vegetable Products,11107,"Butterbur, cooked, boiled, drained, without salt",0.02,,0,8,0.2,,,,
+T,Vegetables and Vegetable Products,11784,"Gourd, white-flowered (calabash), cooked, boiled, drained, with salt",0.02,0.002,0,13,0.6,1.2,"1 cup (1"" cubes)",146,0.03
+T,Vegetables and Vegetable Products,11219,"Gourd, white-flowered (calabash), cooked, boiled, drained, without salt",0.02,0.002,0,15,0.6,1.2,"1 cup (1"" cubes)",146,0.03
+T,Vegetables and Vegetable Products,11218,"Gourd, white-flowered (calabash), raw",0.02,0.002,0,14,0.6,0.5,"0.5 cup (1"" pieces)",58,0.01
+T,Vegetables and Vegetable Products,11442,"Seaweed, agar, raw",0.03,0.006,0,26,0.5,0.5,2 tbsp (1/8 cup),10,0.00
+T,Vegetables and Vegetable Products,11106,"Butterbur, (fuki), raw",0.04,,0,14,0.4,,1 cup,94,0.04
+T,Vegetables and Vegetable Products,11228,"Jew's ear, (pepeao), raw",0.04,,0,25,0.5,,1 cup slices,99,0.04
+T,Vegetables and Vegetable Products,11447,"Sesbania flower, raw",0.04,,0,27,1.3,,1 flower,3,0.00
+T,Vegetables and Vegetable Products,31035,"Vegetable juice, BOLTHOUSE FARMS, DAILY GREENS",0.04,0.015,0,31,0.5,1.2,1 cup,269,0.11
+T,Vegetables and Vegetable Products,11964,"Nopales, cooked, without salt",0.05,0.006,0,15,1.4,2.0,1 cup,149,0.07
+T,Vegetables and Vegetable Products,11807,"Onions, frozen, whole, cooked, boiled, drained, with salt",0.05,0.009,0,26,0.7,1.4,1 cup,210,0.10
+T,Vegetables and Vegetable Products,11290,"Onions, frozen, whole, cooked, boiled, drained, without salt",0.05,0.009,0,28,0.7,1.4,1 cup,210,0.10
+T,Vegetables and Vegetable Products,11922,"Sesbania flower, cooked, steamed, with salt",0.05,,0,21,1.1,,1 cup,104,0.05
+T,Vegetables and Vegetable Products,11448,"Sesbania flower, cooked, steamed, without salt",0.05,,0,22,1.1,,1 cup,104,0.05
+T,Vegetables and Vegetable Products,11507,"Sweet potato, raw, unprepared",0.05,0.018,0,86,1.6,3.0,"1 cup, cubes",133,0.07
+T,Vegetables and Vegetable Products,11626,"Beans, mung, mature seeds, sprouted, canned, drained solids",0.06,0.016,0,12,1.4,0.8,1 cup,125,0.07
+T,Vegetables and Vegetable Products,11605,"Beets, harvard, canned, solids and liquids",0.06,0.009,0,73,0.8,2.5,1 cup slices,246,0.15
+T,Vegetables and Vegetable Products,11751,"Cabbage, common, cooked, boiled, drained, with salt",0.06,0.000,0,23,1.3,1.9,"0.5 cup, shredded",75,0.04
+T,Vegetables and Vegetable Products,11110,"Cabbage, cooked, boiled, drained, without salt",0.06,0.000,0,23,1.3,1.9,"0.5 cup, shredded",75,0.04
+T,Vegetables and Vegetable Products,11289,"Onions, frozen, whole, unprepared",0.06,0.011,0,35,0.9,1.7,0.33 package (10 oz),95,0.06
+T,Vegetables and Vegetable Products,11590,"Waterchestnuts, chinese, canned, solids and liquids",0.06,0.016,0,50,0.9,2.5,0.5 cup slices,70,0.04
+T,Vegetables and Vegetable Products,11735,"Beets, canned, no salt added, solids and liquids",0.07,0.011,0,28,0.8,1.2,1 cup,246,0.17
+T,Vegetables and Vegetable Products,11796,"Lotus root, cooked, boiled, drained, with salt",0.07,0.021,0,66,1.6,3.1,0.5 cup,60,0.04
+T,Vegetables and Vegetable Products,11255,"Lotus root, cooked, boiled, drained, without salt",0.07,0.021,0,66,1.6,3.1,0.5 cup,60,0.04
+T,Vegetables and Vegetable Products,31028,"Potatoes, yellow fleshed, hash brown, shredded, salt added in processing, frozen, unprepared",0.07,0.010,0,81,2.0,2.0,3 oz,85,0.06
+T,Vegetables and Vegetable Products,11416,"Pumpkin flowers, raw",0.07,0.036,0,15,1.0,,1 cup,33,0.02
+T,Vegetables and Vegetable Products,11845,"Pumpkin, cooked, boiled, drained, with salt",0.07,0.037,0,18,0.7,1.1,"1 cup, mashed",245,0.17
+T,Vegetables and Vegetable Products,11423,"Pumpkin, cooked, boiled, drained, without salt",0.07,0.037,0,20,0.7,1.1,"1 cup, mashed",245,0.17
+T,Vegetables and Vegetable Products,11471,"Squash, summer, crookneck and straightneck, canned, drained, solid, without salt",0.07,0.015,0,13,0.6,1.4,"1 cup, diced",210,0.15
+T,Vegetables and Vegetable Products,11867,"Squash, winter, butternut, frozen, cooked, boiled, with salt",0.07,0.014,0,39,1.2,,"1 cup, mashed",240,0.17
+T,Vegetables and Vegetable Products,11488,"Squash, winter, butternut, frozen, cooked, boiled, without salt",0.07,0.014,0,39,1.2,,"1 cup, mashed",240,0.17
+T,Vegetables and Vegetable Products,11928,"Tree fern, cooked, with salt",0.07,,0,40,0.3,3.7,"1 frond (6-1/2"" long)",31,0.02
+T,Vegetables and Vegetable Products,11563,"Tree fern, cooked, without salt",0.07,0.009,0,40,0.3,3.7,"0.5 cup, chopped",71,0.05
+T,Vegetables and Vegetable Products,31032,"Vegetable smoothie, NAKED JUICE, KALE BLAZER",0.07,0.027,0,28,0.8,0.7,1 cup,268,0.19
+T,Vegetables and Vegetable Products,11609,"Beets, pickled, canned, solids and liquids",0.08,0.013,0,65,0.8,0.8,1 cup slices,227,0.18
+T,Vegetables and Vegetable Products,11765,"Chard, swiss, cooked, boiled, drained, with salt",0.08,,0,20,1.9,2.1,"1 cup, chopped",175,0.14
+T,Vegetables and Vegetable Products,11148,"Chard, swiss, cooked, boiled, drained, without salt",0.08,0.012,0,20,1.9,2.1,"1 cup, chopped",175,0.14
+T,Vegetables and Vegetable Products,11927,"Mountain yam, hawaii, cooked, steamed, with salt",0.08,0.018,0,82,1.7,,"1 cup, cubes",145,0.12
+T,Vegetables and Vegetable Products,11259,"Mountain yam, hawaii, cooked, steamed, without salt",0.08,0.018,0,82,1.7,,"1 cup, cubes",145,0.12
+T,Vegetables and Vegetable Products,11294,"Onions, sweet, raw",0.08,,0,32,0.8,0.9,1 NLEA serving,148,0.12
+T,Vegetables and Vegetable Products,31021,"Potatoes, hash brown, refrigerated, unprepared",0.08,,0,84,1.8,1.8,1 cup unprepared,159,0.13
+T,Vegetables and Vegetable Products,11353,"Potatoes, russet, flesh and skin, raw",0.08,0.026,0,79,2.1,1.3,"0.5 cup, diced",75,0.06
+T,Vegetables and Vegetable Products,11417,"Pumpkin flowers, cooked, boiled, drained, without salt",0.08,0.041,0,15,1.1,0.9,1 cup,134,0.11
+T,Vegetables and Vegetable Products,11847,"Pumpkin, flowers, cooked, boiled, drained, with salt",0.08,0.041,0,15,1.1,0.9,1 cup,134,0.11
+T,Vegetables and Vegetable Products,11865,"Squash, winter, acorn, cooked, boiled, mashed, with salt",0.08,0.017,0,34,0.7,2.6,"1 cup, mashed",245,0.20
+T,Vegetables and Vegetable Products,11484,"Squash, winter, acorn, cooked, boiled, mashed, without salt",0.08,0.017,0,34,0.7,2.6,"1 cup, mashed",245,0.20
+T,Vegetables and Vegetable Products,11523,"Taro shoots, cooked, without salt",0.08,0.016,0,14,0.7,,1 cup slices,140,0.11
+T,Vegetables and Vegetable Products,11880,"Taro, shoots, cooked, with salt",0.08,0.016,0,14,0.7,,1 cup slices,140,0.11
+T,Vegetables and Vegetable Products,11537,"Tomatoes, red, ripe, canned, with green chilies",0.08,0.011,0,15,0.7,,1 cup,241,0.19
+T,Vegetables and Vegetable Products,11889,"Turnips, cooked, boiled, drained, with salt",0.08,0.008,0,22,0.7,2.0,"1 cup, cubes",156,0.12
+T,Vegetables and Vegetable Products,11565,"Turnips, cooked, boiled, drained, without salt",0.08,0.008,0,22,0.7,2.0,"1 cup, cubes",156,0.12
+T,Vegetables and Vegetable Products,11082,"Beets, canned, regular pack, solids and liquids",0.09,0.011,0,30,0.7,1.2,1 cup,246,0.22
+T,Vegetables and Vegetable Products,11752,"Cabbage, red, cooked, boiled, drained, with salt",0.09,0.011,0,29,1.5,2.6,1 leaf,22,0.02
+T,Vegetables and Vegetable Products,11113,"Cabbage, red, cooked, boiled, drained, without salt",0.09,0.011,0,29,1.5,2.6,1 leaf,22,0.02
+T,Vegetables and Vegetable Products,11753,"Cabbage, savoy, cooked, boiled, drained, with salt",0.09,0.012,0,24,1.8,2.8,"1 cup, shredded",145,0.13
+T,Vegetables and Vegetable Products,11115,"Cabbage, savoy, cooked, boiled, drained, without salt",0.09,0.012,0,24,1.8,2.8,"1 cup, shredded",145,0.13
+T,Vegetables and Vegetable Products,11767,"Chrysanthemum, garland, cooked, boiled, drained, with salt",0.09,,0,20,1.6,2.3,"1 cup (1"" pieces)",100,0.09
+T,Vegetables and Vegetable Products,11158,"Chrysanthemum, garland, cooked, boiled, drained, without salt",0.09,0.022,0,20,1.6,2.3,"1 cup (1"" pieces)",100,0.09
+T,Vegetables and Vegetable Products,11718,"Mung beans, mature seeds, sprouted, cooked, boiled, drained, with salt",0.09,0.025,0,19,2.0,0.8,1 cup,124,0.11
+T,Vegetables and Vegetable Products,11044,"Mung beans, mature seeds, sprouted, cooked, boiled, drained, without salt",0.09,0.025,0,21,2.0,0.8,1 cup,124,0.11
+T,Vegetables and Vegetable Products,11963,"Nopales, raw",0.09,0.016,0,16,1.3,2.2,"1 cup, sliced",86,0.08
+T,Vegetables and Vegetable Products,11285,"Onions, canned, solids and liquids",0.09,0.016,0,19,0.8,1.2,1 onion,63,0.06
+T,Vegetables and Vegetable Products,11352,"Potatoes, flesh and skin, raw",0.09,0.025,0,77,2.0,2.1,"0.5 cup, diced",75,0.07
+T,Vegetables and Vegetable Products,11866,"Squash, winter, butternut, cooked, baked, with salt",0.09,0.019,0,40,0.9,3.2,"1 cup, cubes",205,0.18
+T,Vegetables and Vegetable Products,11486,"Squash, winter, butternut, cooked, baked, without salt",0.09,0.019,0,40,0.9,3.2,"1 cup, cubes",205,0.18
+T,Vegetables and Vegetable Products,11522,"Taro shoots, raw",0.09,0.018,0,11,0.9,,0.5 cup slices,43,0.04
+T,Vegetables and Vegetable Products,11898,"Yambean (jicama), cooked, boiled, drained, with salt",0.09,,0,36,0.7,,,,
+T,Vegetables and Vegetable Products,11604,"Yambean (jicama), cooked, boiled, drained, without salt",0.09,,0,38,0.7,,,,
+T,Vegetables and Vegetable Products,11603,"Yambean (jicama), raw",0.09,0.021,0,38,0.7,4.9,1 cup slices,120,0.11
+T,Vegetables and Vegetable Products,11701,"Arrowhead, cooked, boiled, drained, with salt",0.10,,0,78,4.5,,"1 corm, medium",12,0.01
+T,Vegetables and Vegetable Products,11006,"Arrowhead, cooked, boiled, drained, without salt",0.10,,0,78,4.5,,1 medium,12,0.01
+T,Vegetables and Vegetable Products,11726,"Beans, snap, green, canned, no salt added, solids and liquids",0.10,0.023,0,15,0.8,1.5,0.5 cup,120,0.12
+T,Vegetables and Vegetable Products,11933,"Beans, snap, yellow, canned, no salt added, drained solids",0.10,0.022,0,20,1.1,1.3,1 cup,153,0.15
+T,Vegetables and Vegetable Products,11728,"Beans, snap, yellow, canned, no salt added, solids and liquids",0.10,0.023,0,15,0.8,1.5,0.5 cup,120,0.12
+T,Vegetables and Vegetable Products,11932,"Beans, snap, yellow, canned, regular pack, drained solids",0.10,0.022,0,20,1.1,1.3,1 cup,153,0.15
+T,Vegetables and Vegetable Products,11727,"Beans, snap, yellow, canned, regular pack, solids and liquids",0.10,0.023,0,15,0.8,1.5,0.5 cup,120,0.12
+T,Vegetables and Vegetable Products,43143,"Cabbage, japanese style, fresh, pickled",0.10,0.013,0,30,1.6,3.1,1 cup,150,0.15
+T,Vegetables and Vegetable Products,43144,"Cabbage, mustard, salted",0.10,0.013,0,28,1.1,3.1,1 cup,128,0.13
+T,Vegetables and Vegetable Products,11109,"Cabbage, raw",0.10,0.034,0,25,1.3,2.5,"1 cup, chopped",89,0.09
+T,Vegetables and Vegetable Products,11114,"Cabbage, savoy, raw",0.10,0.013,0,27,2.0,3.1,"1 cup, shredded",70,0.07
+T,Vegetables and Vegetable Products,11122,"Cardoon, raw",0.10,0.011,0,17,0.7,1.6,"1 cup, shredded",178,0.18
+T,Vegetables and Vegetable Products,11935,Catsup,0.10,0.014,0,101,1.0,0.3,1 tbsp,17,0.02
+T,Vegetables and Vegetable Products,11949,"Catsup, low sodium",0.10,0.014,0,101,1.0,0.3,1 tbsp,17,0.02
+T,Vegetables and Vegetable Products,11151,"Chicory, witloof, raw",0.10,0.024,0,17,0.9,3.1,1 head,53,0.05
+T,Vegetables and Vegetable Products,11780,"Cowpeas, leafy tips, cooked, boiled, drained, with salt",0.10,0.026,0,22,4.7,,"1 cup, chopped",53,0.05
+T,Vegetables and Vegetable Products,11202,"Cowpeas, leafy tips, cooked, boiled, drained, without salt",0.10,0.026,0,22,4.7,,"1 cup, chopped",53,0.05
+T,Vegetables and Vegetable Products,31033,"Ginger root, pickled, canned, with artificial sweetener",0.10,0.037,0,20,0.3,2.6,2 tablespoon,25,0.03
+T,Vegetables and Vegetable Products,11241,"Kohlrabi, raw",0.10,0.013,0,27,1.7,3.6,1 cup,135,0.14
+T,Vegetables and Vegetable Products,11254,"Lotus root, raw",0.10,0.030,0,74,2.6,4.9,"10 slices (2-1/2"" dia)",81,0.08
+T,Vegetables and Vegetable Products,11258,"Mountain yam, hawaii, raw",0.10,0.022,0,67,1.3,2.5,"0.5 cup, cubes",68,0.07
+T,Vegetables and Vegetable Products,11936,"Mushrooms, brown, italian, or crimini, exposed to ultraviolet light, raw",0.10,0.014,0,22,2.5,0.6,1 cup whole,87,0.09
+T,Vegetables and Vegetable Products,11266,"Mushrooms, brown, italian, or crimini, raw",0.10,0.014,0,22,2.5,0.6,1 cup whole,87,0.09
+T,Vegetables and Vegetable Products,11806,"Onions, frozen, chopped, cooked, boiled, drained, with salt",0.10,0.016,0,26,0.8,1.7,1 tbsp chopped,15,0.01
+T,Vegetables and Vegetable Products,11288,"Onions, frozen, chopped, cooked, boiled, drained, without salt",0.10,0.016,0,28,0.8,1.8,1 tbsp chopped,15,0.01
+T,Vegetables and Vegetable Products,11287,"Onions, frozen, chopped, unprepared",0.10,0.017,0,29,0.8,1.8,0.33 package (10 oz),95,0.10
+T,Vegetables and Vegetable Products,11282,"Onions, raw",0.10,0.042,0,40,1.1,1.7,"1 cup, chopped",160,0.16
+T,Vegetables and Vegetable Products,11329,"Peppers, hot chili, green, canned, pods, excluding seeds, solids and liquids",0.10,0.010,0,21,0.9,1.3,1 pepper,73,0.07
+T,Vegetables and Vegetable Products,11820,"Peppers, hot chili, red, canned, excluding seeds, solids and liquids",0.10,0.010,0,21,0.9,1.3,1 pepper,73,0.07
+T,Vegetables and Vegetable Products,11829,"Potatoes, baked, flesh, with salt",0.10,0.026,0,93,2.0,1.5,0.5 cup,61,0.06
+T,Vegetables and Vegetable Products,11363,"Potatoes, baked, flesh, without salt",0.10,0.026,0,93,2.0,1.5,0.5 cup,61,0.06
+T,Vegetables and Vegetable Products,11830,"Potatoes, baked, skin only, with salt",0.10,0.026,0,198,4.3,7.9,1 skin,58,0.06
+T,Vegetables and Vegetable Products,11364,"Potatoes, baked, skin, without salt",0.10,0.026,0,198,4.3,7.9,1 skin,58,0.06
+T,Vegetables and Vegetable Products,11831,"Potatoes, boiled, cooked in skin, flesh, with salt",0.10,0.026,0,87,1.9,2.0,0.5 cup,78,0.08
+T,Vegetables and Vegetable Products,11365,"Potatoes, boiled, cooked in skin, flesh, without salt",0.10,0.026,0,87,1.9,1.8,0.5 cup,78,0.08
+T,Vegetables and Vegetable Products,11832,"Potatoes, boiled, cooked in skin, skin, with salt",0.10,0.026,0,78,2.9,3.3,1 skin,34,0.03
+T,Vegetables and Vegetable Products,11366,"Potatoes, boiled, cooked in skin, skin, without salt",0.10,0.026,0,78,2.9,3.3,1 skin,34,0.03
+T,Vegetables and Vegetable Products,11833,"Potatoes, boiled, cooked without skin, flesh, with salt",0.10,0.026,0,86,1.7,2.0,0.5 cup,78,0.08
+T,Vegetables and Vegetable Products,11367,"Potatoes, boiled, cooked without skin, flesh, without salt",0.10,0.026,0,86,1.7,1.8,0.5 cup,78,0.08
+T,Vegetables and Vegetable Products,11675,"Potatoes, microwaved, cooked in skin, flesh and skin, without salt",0.10,0.026,0,105,2.4,2.3,"1 potato (2-3/4"" dia by 4-3/4"" long)",202,0.20
+T,Vegetables and Vegetable Products,11835,"Potatoes, microwaved, cooked in skin, flesh, with salt",0.10,0.026,0,100,2.1,1.6,0.5 cup,78,0.08
+T,Vegetables and Vegetable Products,11368,"Potatoes, microwaved, cooked in skin, flesh, without salt",0.10,0.026,0,100,2.1,1.6,0.5 cup,78,0.08
+T,Vegetables and Vegetable Products,11369,"Potatoes, microwaved, cooked in skin, skin, without salt",0.10,0.026,0,132,4.4,5.5,1 skin,58,0.06
+T,Vegetables and Vegetable Products,11834,"Potatoes, microwaved, cooked, in skin, flesh and skin, with salt",0.10,0.026,0,105,2.4,2.3,"1 potato (2-1/3"" x 4-3/4"")",202,0.20
+T,Vegetables and Vegetable Products,11836,"Potatoes, microwaved, cooked, in skin, skin with salt",0.10,0.026,0,132,4.4,5.5,1 skin,58,0.06
+T,Vegetables and Vegetable Products,11362,"Potatoes, raw, skin",0.10,0.026,0,58,2.6,2.5,1 skin,38,0.04
+T,Vegetables and Vegetable Products,11354,"Potatoes, white, flesh and skin, raw",0.10,0.026,0,69,1.7,2.4,"0.5 cup, diced",75,0.07
+T,Vegetables and Vegetable Products,11422,"Pumpkin, raw",0.10,0.052,0,26,1.0,0.5,"1 cup (1"" cubes)",116,0.12
+T,Vegetables and Vegetable Products,11430,"Radishes, oriental, raw",0.10,0.030,0,18,0.6,1.6,1 cup slices,116,0.12
+T,Vegetables and Vegetable Products,11429,"Radishes, raw",0.10,0.032,0,16,0.7,1.6,1 cup slices,116,0.12
+T,Vegetables and Vegetable Products,11637,"Radishes, white icicle, raw",0.10,0.030,0,14,1.1,1.4,0.5 cup slices,50,0.05
+T,Vegetables and Vegetable Products,11677,"Shallots, raw",0.10,0.017,0,72,2.5,3.2,1 tbsp chopped,10,0.01
+T,Vegetables and Vegetable Products,11482,"Squash, winter, acorn, raw",0.10,0.021,0,40,0.8,1.5,"1 cup, cubes",140,0.14
+T,Vegetables and Vegetable Products,11487,"Squash, winter, butternut, frozen, unprepared",0.10,0.021,0,57,1.8,1.3,0.33 package (12 oz),113,0.11
+T,Vegetables and Vegetable Products,11485,"Squash, winter, butternut, raw",0.10,0.021,0,45,1.0,2.0,"1 cup, cubes",140,0.14
+T,Vegetables and Vegetable Products,43365,"Tomato and vegetable juice, low sodium",0.10,0.014,0,22,0.6,0.8,1 cup,242,0.24
+T,Vegetables and Vegetable Products,11564,"Turnips, raw",0.10,0.011,0,28,0.9,1.8,"1 cup, cubes",130,0.13
+T,Vegetables and Vegetable Products,11588,"Waterchestnuts, chinese, (matai), raw",0.10,0.026,0,97,1.4,3.0,0.5 cup slices,62,0.06
+T,Vegetables and Vegetable Products,11591,"Watercress, raw",0.10,0.027,0,11,2.3,0.5,"1 cup, chopped",34,0.03
+T,Vegetables and Vegetable Products,11899,"Yardlong bean, cooked, boiled, drained, with salt",0.10,0.026,0,47,2.5,,1 cup slices,104,0.10
+T,Vegetables and Vegetable Products,11200,"Yardlong bean, cooked, boiled, drained, without salt",0.10,0.026,0,47,2.5,,1 cup slices,104,0.10
+T,Vegetables and Vegetable Products,11744,"Broccoli, frozen, spears, cooked, boiled, drained, with salt",0.11,0.018,0,28,3.1,3.0,0.5 cup,92,0.10
+T,Vegetables and Vegetable Products,11095,"Broccoli, frozen, spears, cooked, boiled, drained, without salt",0.11,0.018,0,28,3.1,3.0,0.5 cup,92,0.10
+T,Vegetables and Vegetable Products,11756,"Cardoon, cooked, boiled, drained, with salt",0.11,0.012,0,20,0.8,1.7,,,
+T,Vegetables and Vegetable Products,11123,"Cardoon, cooked, boiled, drained, without salt",0.11,0.012,0,22,0.8,1.7,,,
+T,Vegetables and Vegetable Products,11205,"Cucumber, with peel, raw",0.11,0.037,0,15,0.7,0.5,0.5 cup slices,52,0.06
+T,Vegetables and Vegetable Products,11793,"Kohlrabi, cooked, boiled, drained, with salt",0.11,0.014,0,29,1.8,1.1,1 cup slices,165,0.18
+T,Vegetables and Vegetable Products,11242,"Kohlrabi, cooked, boiled, drained, without salt",0.11,0.014,0,29,1.8,1.1,1 cup slices,165,0.18
+T,Vegetables and Vegetable Products,11374,"Potatoes, canned, solids and liquids",0.11,0.029,0,44,1.2,1.4,"1 cup, whole",300,0.33
+T,Vegetables and Vegetable Products,11481,"Squash, summer, zucchini, italian style, canned",0.11,0.023,0,29,1.0,,1 cup,227,0.25
+T,Vegetables and Vegetable Products,11878,"Taro, cooked, with salt",0.11,0.023,0,142,0.5,5.1,1 cup slices,132,0.15
+T,Vegetables and Vegetable Products,11519,"Taro, cooked, without salt",0.11,0.023,0,142,0.5,5.1,"1 cup, sliced",132,0.15
+T,Vegetables and Vegetable Products,11530,"Tomatoes, red, ripe, cooked",0.11,0.015,0,18,0.9,0.7,1 cup,240,0.26
+T,Vegetables and Vegetable Products,11884,"Tomatoes, red, ripe, cooked, with salt",0.11,0.015,0,18,0.9,0.7,1 cup,240,0.26
+T,Vegetables and Vegetable Products,11011,"Asparagus, raw",0.12,0.040,0,20,2.2,2.1,1 cup,134,0.16
+T,Vegetables and Vegetable Products,11722,"Beans, snap, yellow, raw",0.12,0.026,0,31,1.8,3.4,"1 cup 1/2"" pieces",100,0.12
+T,Vegetables and Vegetable Products,11743,"Broccoli, frozen, chopped, cooked, boiled, drained, with salt",0.12,0.018,0,28,3.1,3.0,1 cup,184,0.22
+T,Vegetables and Vegetable Products,11093,"Broccoli, frozen, chopped, cooked, boiled, drained, without salt",0.12,0.018,0,28,3.1,3.0,1 cup,184,0.22
+T,Vegetables and Vegetable Products,11877,"Sweet potato, frozen, cooked, baked, with salt",0.12,0.026,0,100,1.7,1.8,"1 cup, cubes",176,0.21
+T,Vegetables and Vegetable Products,11517,"Sweet potato, frozen, cooked, baked, without salt",0.12,0.025,0,100,1.7,1.8,"1 cup, cubes",176,0.21
+T,Vegetables and Vegetable Products,11086,"Beet greens, raw",0.13,0.020,0,22,2.2,3.7,1 cup,38,0.05
+T,Vegetables and Vegetable Products,11108,"Butterbur, canned",0.13,,0,3,0.1,,"1 cup, chopped",124,0.16
+T,Vegetables and Vegetable Products,11960,"Carrots, baby, raw",0.13,0.023,0,35,0.6,2.9,1 large,15,0.02
+T,Vegetables and Vegetable Products,11149,"Chayote, fruit, raw",0.13,0.028,0,19,0.8,1.7,"1 cup (1"" pieces)",132,0.17
+T,Vegetables and Vegetable Products,11356,"Potatoes, Russet, flesh and skin, baked",0.13,0.032,0,97,2.6,2.3,"1 potato large (3"" to 4-1/4"" dia.",299,0.39
+T,Vegetables and Vegetable Products,11828,"Potatoes, baked, flesh and skin, with salt",0.13,0.034,0,93,2.5,2.2,0.5 cup,61,0.08
+T,Vegetables and Vegetable Products,11674,"Potatoes, baked, flesh and skin, without salt",0.13,0.034,0,93,2.5,2.2,1 NLEA serving,148,0.19
+T,Vegetables and Vegetable Products,11837,"Potatoes, frozen, whole, cooked, boiled, drained, with salt",0.13,0.034,0,63,2.0,1.4,,,
+T,Vegetables and Vegetable Products,11401,"Potatoes, frozen, whole, cooked, boiled, drained, without salt",0.13,0.034,0,65,2.0,1.4,,,
+T,Vegetables and Vegetable Products,11426,"Pumpkin pie mix, canned",0.13,0.065,0,104,1.1,8.3,1 cup,270,0.35
+T,Vegetables and Vegetable Products,11862,"Squash, summer, zucchini, includes skin, frozen, cooked, boiled, drained, with salt",0.13,0.027,0,14,1.1,1.3,1 cup,223,0.29
+T,Vegetables and Vegetable Products,11480,"Squash, summer, zucchini, includes skin, frozen, cooked, boiled, drained, without salt",0.13,0.027,0,17,1.1,1.3,1 cup,223,0.29
+T,Vegetables and Vegetable Products,11479,"Squash, summer, zucchini, includes skin, frozen, unprepared",0.13,0.027,0,17,1.2,1.3,0.33 package (10 oz),95,0.12
+T,Vegetables and Vegetable Products,11643,"Squash, winter, all varieties, raw",0.13,0.027,0,34,0.9,1.5,"1 cup, cubes",116,0.15
+T,Vegetables and Vegetable Products,11551,"Tomato products, canned, sauce, with mushrooms",0.13,0.017,0,35,1.4,1.5,1 cup,245,0.32
+T,Vegetables and Vegetable Products,11084,"Beets, canned, drained solids",0.14,0.022,0,31,0.9,1.8,"1 cup, diced",157,0.22
+T,Vegetables and Vegetable Products,11747,"Burdock root, cooked, boiled, drained, with salt",0.14,,0,88,2.1,1.8,"1 cup (1"" pieces)",125,0.17
+T,Vegetables and Vegetable Products,11105,"Burdock root, cooked, boiled, drained, without salt",0.14,0.023,0,88,2.1,1.8,"1 cup (1"" pieces)",125,0.17
+T,Vegetables and Vegetable Products,11758,"Carrots, canned, no salt added, solids and liquids",0.14,0.024,0,23,0.6,1.8,0.5 cup slices,123,0.17
+T,Vegetables and Vegetable Products,11126,"Carrots, canned, regular pack, solids and liquids",0.14,0.025,0,23,0.6,1.8,0.5 cup slices,123,0.17
+T,Vegetables and Vegetable Products,11252,"Lettuce, iceberg (includes crisphead types), raw",0.14,0.018,0,14,0.9,1.2,1 cup shredded,72,0.10
+T,Vegetables and Vegetable Products,11349,Poi,0.14,0.029,0,112,0.4,0.4,1 cup,240,0.34
+T,Vegetables and Vegetable Products,11396,"Potatoes, o'brien, frozen, unprepared",0.14,0.032,,76,1.8,1.9,,,
+T,Vegetables and Vegetable Products,11355,"Potatoes, red, flesh and skin, raw",0.14,0.035,0,70,1.9,1.7,"0.5 cup, diced",75,0.11
+T,Vegetables and Vegetable Products,11439,"Sauerkraut, canned, solids and liquids",0.14,0.034,0,19,0.9,2.9,1 cup,142,0.20
+T,Vegetables and Vegetable Products,11473,"Squash, summer, crookneck and straightneck, frozen, unprepared",0.14,0.029,0,20,0.8,1.2,1 cup slices,130,0.18
+T,Vegetables and Vegetable Products,11864,"Squash, winter, acorn, cooked, baked, with salt",0.14,0.029,0,56,1.1,4.4,"1 cup, cubes",205,0.29
+T,Vegetables and Vegetable Products,11483,"Squash, winter, acorn, cooked, baked, without salt",0.14,0.029,0,56,1.1,4.4,"1 cup, cubes",205,0.29
+T,Vegetables and Vegetable Products,11510,"Sweet potato, cooked, boiled, without skin",0.14,0.031,0,76,1.4,2.5,"1 cup, mashed",328,0.46
+T,Vegetables and Vegetable Products,11876,"Sweet potato, cooked, boiled, without skin, with salt",0.14,0.040,0,76,1.4,2.5,"1 cup, mashed",328,0.46
+T,Vegetables and Vegetable Products,11897,"Yam, cooked, boiled, drained, or baked, with salt",0.14,0.029,0,114,1.5,3.9,"1 cup, cubes",136,0.19
+T,Vegetables and Vegetable Products,11602,"Yam, cooked, boiled, drained, or baked, without salt",0.14,0.029,0,116,1.5,3.9,"1 cup, cubes",136,0.19
+T,Vegetables and Vegetable Products,11007,"Artichokes, (globe or french), raw",0.15,0.036,0,47,3.3,5.4,"1 artichoke, medium",128,0.19
+T,Vegetables and Vegetable Products,11104,"Burdock root, raw",0.15,0.025,0,72,1.5,3.3,"1 cup (1"" pieces)",118,0.18
+T,Vegetables and Vegetable Products,11655,"Carrot juice, canned",0.15,0.027,0,40,0.9,0.8,1 cup,236,0.35
+T,Vegetables and Vegetable Products,11253,"Lettuce, green leaf, raw",0.15,0.020,0,15,1.4,1.3,1 cup shredded,36,0.05
+T,Vegetables and Vegetable Products,11358,"Potatoes, red, flesh and skin, baked",0.15,0.026,0,89,2.3,1.8,"1 potato large (3"" to 4-1/4"" dia.",299,0.45
+T,Vegetables and Vegetable Products,11357,"Potatoes, white, flesh and skin, baked",0.15,0.022,0,94,2.1,2.1,"1 potato large (3"" to 4-1/4"" dia)",299,0.45
+T,Vegetables and Vegetable Products,11875,"Sweet potato, cooked, baked in skin, flesh, with salt",0.15,0.052,0,92,2.0,3.3,"1 medium (2"" dia, 5"" long, raw)",114,0.17
+T,Vegetables and Vegetable Products,11508,"Sweet potato, cooked, baked in skin, flesh, without salt",0.15,0.052,0,90,2.0,3.3,1 cup,200,0.30
+T,Vegetables and Vegetable Products,11894,"Vegetables, mixed, frozen, cooked, boiled, drained, with salt",0.15,0.031,0,60,2.9,4.4,0.5 cup,91,0.14
+T,Vegetables and Vegetable Products,11584,"Vegetables, mixed, frozen, cooked, boiled, drained, without salt",0.15,0.031,0,65,2.9,4.4,0.5 cup,91,0.14
+T,Vegetables and Vegetable Products,11754,"Cabbage, chinese (pak-choi), cooked, boiled, drained, with salt",0.16,0.021,0,12,1.6,1.0,"1 cup, shredded",170,0.27
+T,Vegetables and Vegetable Products,11117,"Cabbage, chinese (pak-choi), cooked, boiled, drained, without salt",0.16,0.021,0,12,1.6,1.0,"1 cup, shredded",170,0.27
+T,Vegetables and Vegetable Products,11112,"Cabbage, red, raw",0.16,0.021,0,31,1.4,2.1,"1 cup, chopped",89,0.14
+T,Vegetables and Vegetable Products,11764,"Celery, cooked, boiled, drained, with salt",0.16,0.040,0,18,0.8,1.6,"1 cup, diced",150,0.24
+T,Vegetables and Vegetable Products,11144,"Celery, cooked, boiled, drained, without salt",0.16,0.040,0,18,0.8,1.6,"1 cup, diced",150,0.24
+T,Vegetables and Vegetable Products,11206,"Cucumber, peeled, raw",0.16,0.013,0,12,0.6,0.7,"1 cup, pared, chopped",133,0.21
+T,Vegetables and Vegetable Products,11400,"Potatoes, frozen, whole, unprepared",0.16,0.041,0,78,2.4,1.2,1 cup,182,0.29
+T,Vegetables and Vegetable Products,11435,"Rutabagas, raw",0.16,0.027,0,37,1.1,2.3,"1 cup, cubes",140,0.22
+T,Vegetables and Vegetable Products,11444,"Seaweed, irishmoss, raw",0.16,0.033,0,49,1.5,1.3,2 tbsp (1/8 cup),10,0.02
+T,Vegetables and Vegetable Products,11566,"Turnips, frozen, unprepared",0.16,0.017,0,16,1.0,1.8,"0.333 package, mashed (10 oz)",94,0.15
+T,Vegetables and Vegetable Products,11024,"Balsam-pear (bitter gourd), pods, raw",0.17,,0,17,1.0,2.8,"1 cup (1/2"" pieces)",93,0.16
+T,Vegetables and Vegetable Products,11054,"Beans, snap, green, canned, regular pack, solids and liquids",0.17,0.040,0,15,0.7,1.5,1 cup,240,0.41
+T,Vegetables and Vegetable Products,11061,"Beans, snap, green, frozen, cooked, boiled, drained without salt",0.17,0.044,0,28,1.5,3.0,1 cup,135,0.23
+T,Vegetables and Vegetable Products,11731,"Beans, snap, green, frozen, cooked, boiled, drained, with salt",0.17,0.044,0,28,1.5,3.0,1 cup,135,0.23
+T,Vegetables and Vegetable Products,11733,"Beans, snap, yellow, frozen, cooked, boiled, drained, with salt",0.17,0.044,0,28,1.5,3.0,1 cup,135,0.23
+T,Vegetables and Vegetable Products,11732,"Beans, snap, yellow, frozen, cooked, boiled, drained, without salt",0.17,0.044,0,28,1.5,3.0,1 cup,135,0.23
+T,Vegetables and Vegetable Products,11080,"Beets, raw",0.17,0.027,0,43,1.6,2.8,1 cup,136,0.23
+T,Vegetables and Vegetable Products,11755,"Cabbage, chinese (pe-tsai), cooked, boiled, drained, with salt",0.17,0.036,0,14,1.5,1.7,"1 cup, shredded",119,0.20
+T,Vegetables and Vegetable Products,11120,"Cabbage, chinese (pe-tsai), cooked, boiled, drained, without salt",0.17,0.036,0,14,1.5,1.7,"1 cup, shredded",119,0.20
+T,Vegetables and Vegetable Products,11970,"Cabbage, napa, cooked",0.17,,0,12,1.1,,1 cup,109,0.19
+T,Vegetables and Vegetable Products,11143,"Celery, raw",0.17,0.042,0,16,0.7,1.6,1 cup chopped,101,0.17
+T,Vegetables and Vegetable Products,11277,"New Zealand spinach, cooked, boiled, drained, without salt",0.17,0.027,0,12,1.3,1.4,"1 cup, chopped",180,0.31
+T,Vegetables and Vegetable Products,11802,"New zealand spinach, cooked, boiled, drained, with salt",0.17,0.027,0,12,1.3,1.4,"1 cup, chopped",180,0.31
+T,Vegetables and Vegetable Products,11333,"Peppers, sweet, green, raw",0.17,0.058,0,20,0.9,1.7,"1 cup, chopped",149,0.25
+T,Vegetables and Vegetable Products,11852,"Salsify, cooked, boiled, drained, with salt",0.17,,0,68,2.7,3.1,1 cup slices,135,0.23
+T,Vegetables and Vegetable Products,11438,"Salsify, cooked, boiled, drained, without salt",0.17,0.041,0,68,2.7,3.1,"1 cup, sliced",135,0.23
+T,Vegetables and Vegetable Products,31020,"Seaweed, Canadian Cultivated EMI-TSUNOMATA, rehydrated",0.17,0.050,,31,1.9,4.5,0.25 cup,25,0.04
+T,Vegetables and Vegetable Products,11860,"Squash, summer, scallop, cooked, boiled, drained, with salt",0.17,0.035,0,16,1.0,1.9,0.5 cup slices,90,0.15
+T,Vegetables and Vegetable Products,11476,"Squash, summer, scallop, cooked, boiled, drained, without salt",0.17,0.035,0,16,1.0,1.9,"1 cup, mashed",240,0.41
+T,Vegetables and Vegetable Products,11601,"Yam, raw",0.17,0.037,0,118,1.5,4.1,"1 cup, cubes",150,0.26
+T,Vegetables and Vegetable Products,11700,"Amaranth leaves, cooked, boiled, drained, with salt",0.18,0.050,0,21,2.1,,1 cup,132,0.24
+T,Vegetables and Vegetable Products,11004,"Amaranth leaves, cooked, boiled, drained, without salt",0.18,0.050,0,21,2.1,,1 cup,132,0.24
+T,Vegetables and Vegetable Products,11707,"Asparagus, canned, no salt added, solids and liquids",0.18,0.041,0,15,1.8,1.0,0.5 cup,122,0.22
+T,Vegetables and Vegetable Products,11013,"Asparagus, canned, regular pack, solids and liquids",0.18,0.044,0,15,1.8,1.0,0.5 cup,122,0.22
+T,Vegetables and Vegetable Products,11711,"Balsam-pear (bitter gourd), pods, cooked, boiled, drained, with salt",0.18,,0,19,0.8,2.0,"1 cup (1/2"" pieces)",124,0.22
+T,Vegetables and Vegetable Products,11025,"Balsam-pear (bitter gourd), pods, cooked, boiled, drained, without salt",0.18,0.014,0,19,0.8,2.0,"1 cup (1/2"" pieces)",124,0.22
+T,Vegetables and Vegetable Products,11081,"Beets, cooked, boiled, drained",0.18,0.028,0,44,1.7,2.0,0.5 cup slices,85,0.15
+T,Vegetables and Vegetable Products,11734,"Beets, cooked, boiled. drained, with salt",0.18,0.028,0,44,1.7,2.0,0.5 cup slices,85,0.15
+T,Vegetables and Vegetable Products,11749,"Cabbage, common (danish, domestic, and pointed types), freshly harvest, raw",0.18,0.023,0,24,1.2,2.3,"0.5 cup, shredded",35,0.06
+T,Vegetables and Vegetable Products,11750,"Cabbage, common (danish, domestic, and pointed types), stored, raw",0.18,0.023,0,24,1.2,2.3,"0.5 cup, shredded",35,0.06
+T,Vegetables and Vegetable Products,11757,"Carrots, cooked, boiled, drained, with salt",0.18,0.037,0,35,0.8,3.0,1 tbsp,9.7,0.02
+T,Vegetables and Vegetable Products,11125,"Carrots, cooked, boiled, drained, without salt",0.18,0.030,0,35,0.8,3.0,1 tbsp,9.7,0.02
+T,Vegetables and Vegetable Products,11209,"Eggplant, raw",0.18,0.034,0,25,1.0,3.0,"1 cup, cubes",82,0.15
+T,Vegetables and Vegetable Products,11214,"Escarole, cooked, boiled, drained, no salt added",0.18,0.042,0,19,1.1,2.8,1 cup,150,0.27
+T,Vegetables and Vegetable Products,11043,"Mung beans, mature seeds, sprouted, raw",0.18,0.046,0,30,3.0,1.8,1 cup,104,0.19
+T,Vegetables and Vegetable Products,11338,"Peppers, sweet, green, frozen, chopped, boiled, drained, without salt",0.18,0.027,0,18,0.9,0.9,,,
+T,Vegetables and Vegetable Products,11825,"Peppers, sweet, green, frozen, chopped, cooked, boiled, drained, with salt",0.18,0.027,0,16,0.9,0.9,"1 cup, chopped or strips",135,0.24
+T,Vegetables and Vegetable Products,11919,"Peppers, sweet, red, frozen, chopped, boiled, drained, with salt",0.18,0.027,0,16,0.9,0.8,"1 cup, chopped or strips",135,0.24
+T,Vegetables and Vegetable Products,11918,"Peppers, sweet, red, frozen, chopped, boiled, drained, without salt",0.18,0.027,0,16,0.9,0.8,"1 cup, chopped or strips",135,0.24
+T,Vegetables and Vegetable Products,11851,"Rutabagas, cooked, boiled, drained, with salt",0.18,0.029,0,30,0.9,1.8,"0.5 cup, mashed",120,0.22
+T,Vegetables and Vegetable Products,11436,"Rutabagas, cooked, boiled, drained, without salt",0.18,0.029,0,30,0.9,1.8,"1 cup, cubes",170,0.31
+T,Vegetables and Vegetable Products,11641,"Squash, summer, all varieties, raw",0.18,0.044,0,16,1.2,1.1,"1 cup, sliced",113,0.20
+T,Vegetables and Vegetable Products,11516,"Sweet potato, frozen, unprepared",0.18,0.039,0,96,1.7,1.7,"1 cup, cubes",176,0.32
+T,Vegetables and Vegetable Products,11050,"Beans, shellie, canned, solids and liquids",0.19,0.023,0,30,1.8,3.4,1 cup,245,0.47
+T,Vegetables and Vegetable Products,11759,"Carrots, canned, no salt added, drained solids",0.19,0.036,0,25,0.6,1.5,"1 cup, sliced",146,0.28
+T,Vegetables and Vegetable Products,11128,"Carrots, canned, regular pack, drained solids",0.19,0.036,0,25,0.6,1.5,"1 cup, sliced",146,0.28
+T,Vegetables and Vegetable Products,11763,"Celeriac, cooked, boiled, drained, with salt",0.19,,0,27,1.0,,1 cup pieces,155,0.29
+T,Vegetables and Vegetable Products,11142,"Celeriac, cooked, boiled, drained, without salt",0.19,,0,27,1.0,1.2,1 cup pieces,155,0.29
+T,Vegetables and Vegetable Products,11787,"Drumstick pods, cooked, boiled, drained, with salt",0.19,,0,36,2.1,4.2,1 cup slices,118,0.22
+T,Vegetables and Vegetable Products,11621,"Drumstick pods, cooked, boiled, drained, without salt",0.19,0.031,0,36,2.1,4.2,1 cup slices,118,0.22
+T,Vegetables and Vegetable Products,11993,"Mushrooms, maitake, raw",0.19,0.030,0,31,1.9,2.7,1 cup diced,70,0.13
+T,Vegetables and Vegetable Products,11278,"Okra, raw",0.19,0.026,0,33,1.9,3.2,1 cup,100,0.19
+T,Vegetables and Vegetable Products,11805,"Onions, cooked, boiled, drained, with salt",0.19,0.031,0,42,1.4,1.4,1 cup,210,0.40
+T,Vegetables and Vegetable Products,11283,"Onions, cooked, boiled, drained, without salt",0.19,0.031,0,44,1.4,1.4,1 cup,210,0.40
+T,Vegetables and Vegetable Products,11291,"Onions, spring or scallions (includes tops and bulb), raw",0.19,0.032,0,32,1.8,2.6,"1 cup, chopped",100,0.19
+T,Vegetables and Vegetable Products,11849,"Purslane, cooked, boiled, drained, with salt",0.19,,0,18,1.5,,1 cup,115,0.22
+T,Vegetables and Vegetable Products,11428,"Purslane, cooked, boiled, drained, without salt",0.19,,0,18,1.5,,1 cup,115,0.22
+T,Vegetables and Vegetable Products,11553,"Tomato products, canned, sauce, with onions",0.19,0.030,0,42,1.6,1.8,1 cup,245,0.47
+T,Vegetables and Vegetable Products,11695,"Tomatoes, orange, raw",0.19,0.025,0,16,1.2,0.9,"1 cup, chopped",158,0.30
+T,Vegetables and Vegetable Products,11533,"Tomatoes, red, ripe, canned, stewed",0.19,0.026,0,26,0.9,1.0,1 cup,255,0.48
+T,Vegetables and Vegetable Products,11576,"Turnip greens and turnips, frozen, unprepared",0.19,0.032,0,21,2.5,2.4,0.33 package (10 oz),95,0.18
+T,Vegetables and Vegetable Products,11697,"Arrowroot, raw",0.20,0.039,0,65,4.2,1.3,"1 cup, sliced",120,0.24
+T,Vegetables and Vegetable Products,11710,"Balsam-pear (bitter gourd), leafy tips, cooked, boiled, drained, with salt",0.20,,0,32,3.6,1.9,1 cup,58,0.12
+T,Vegetables and Vegetable Products,11023,"Balsam-pear (bitter gourd), leafy tips, cooked, boiled, drained, without salt",0.20,0.032,0,34,3.6,1.9,1 cup,58,0.12
+T,Vegetables and Vegetable Products,11058,"Beans, snap, canned, all styles, seasoned, solids and liquids",0.20,0.045,0,16,0.8,1.5,0.5 cup,114,0.23
+T,Vegetables and Vegetable Products,11736,"Beet greens, cooked, boiled, drained, with salt",0.20,0.031,0,27,2.6,2.9,"1 cup (1"" pieces)",144,0.29
+T,Vegetables and Vegetable Products,11087,"Beet greens, cooked, boiled, drained, without salt",0.20,0.031,0,27,2.6,2.9,"1 cup (1"" pieces)",144,0.29
+T,Vegetables and Vegetable Products,11116,"Cabbage, chinese (pak-choi), raw",0.20,0.027,0,13,1.5,1.0,"1 cup, shredded",70,0.14
+T,Vegetables and Vegetable Products,11119,"Cabbage, chinese (pe-tsai), raw",0.20,0.043,0,16,1.2,1.2,"1 cup, shredded",76,0.15
+T,Vegetables and Vegetable Products,11147,"Chard, swiss, raw",0.20,0.030,0,19,1.8,1.6,1 cup,36,0.07
+T,Vegetables and Vegetable Products,11154,"Chicory roots, raw",0.20,0.048,0,72,1.4,1.5,1 root,60,0.12
+T,Vegetables and Vegetable Products,11620,"Drumstick pods, raw",0.20,0.033,0,37,2.1,3.2,1 cup slices,100,0.20
+T,Vegetables and Vegetable Products,11213,"Endive, raw",0.20,0.048,0,17,1.2,3.1,"0.5 cup, chopped",25,0.05
+T,Vegetables and Vegetable Products,11957,"Fennel, bulb, raw",0.20,0.090,0,31,1.2,3.1,"1 cup, sliced",87,0.17
+T,Vegetables and Vegetable Products,11220,"Gourd, dishcloth (towelgourd), raw",0.20,0.016,0,20,1.2,1.1,"1 cup (1"" pieces)",95,0.19
+T,Vegetables and Vegetable Products,43392,"Hearts of palm, raw",0.20,0.046,0,115,2.7,1.5,,,
+T,Vegetables and Vegetable Products,11224,"Hyacinth-beans, immature seeds, raw",0.20,0.088,0,46,2.1,3.3,1 cup,80,0.16
+T,Vegetables and Vegetable Products,11789,"Jute, potherb, cooked, boiled, drained, with salt",0.20,0.030,0,37,3.7,2.0,1 cup,87,0.17
+T,Vegetables and Vegetable Products,11232,"Jute, potherb, cooked, boiled, drained, without salt",0.20,0.030,0,37,3.7,2.0,1 cup,87,0.17
+T,Vegetables and Vegetable Products,11795,"Leeks, (bulb and lower leaf-portion), cooked, boiled, drained, with salt",0.20,0.027,0,31,0.8,1.0,1 leek,124,0.25
+T,Vegetables and Vegetable Products,11247,"Leeks, (bulb and lower leaf-portion), cooked, boiled, drained, without salt",0.20,0.027,0,31,0.8,1.0,1 leek,124,0.25
+T,Vegetables and Vegetable Products,11801,"Mustard spinach, (tendergreen), cooked, boiled, drained, with salt",0.20,,0,16,1.7,2.0,"1 cup, chopped",180,0.36
+T,Vegetables and Vegetable Products,11275,"Mustard spinach, (tendergreen), cooked, boiled, drained, without salt",0.20,,0,16,1.7,2.0,"1 cup, chopped",180,0.36
+T,Vegetables and Vegetable Products,11276,"New Zealand spinach, raw",0.20,0.032,0,14,1.5,1.5,"1 cup, chopped",56,0.11
+T,Vegetables and Vegetable Products,11818,"Peas and onions, frozen, cooked, boiled, drained, with salt",0.20,0.036,0,45,2.5,2.2,1 cup,180,0.36
+T,Vegetables and Vegetable Products,11327,"Peas and onions, frozen, cooked, boiled, drained, without salt",0.20,0.036,0,45,2.5,2.2,1 cup,180,0.36
+T,Vegetables and Vegetable Products,11300,"Peas, edible-podded, raw",0.20,0.039,0,42,2.8,2.6,"1 cup, chopped",98,0.20
+T,Vegetables and Vegetable Products,11670,"Peppers, hot chili, green, raw",0.20,0.021,0,40,2.0,1.5,1 pepper,45,0.09
+T,Vegetables and Vegetable Products,11822,"Peppers, sweet, green, cooked, boiled, drained, with salt",0.20,0.029,0,26,0.9,1.2,1 tbsp,11.6,0.02
+T,Vegetables and Vegetable Products,11334,"Peppers, sweet, green, cooked, boiled, drained, without salt",0.20,0.029,0,28,0.9,1.2,"1 cup, chopped or strips",135,0.27
+T,Vegetables and Vegetable Products,11824,"Peppers, sweet, red, cooked, boiled, drained, with salt",0.20,0.029,0,26,0.9,1.2,1 tbsp,12,0.02
+T,Vegetables and Vegetable Products,11823,"Peppers, sweet, red, cooked, boiled, drained, without salt",0.20,0.029,0,28,0.9,1.2,"1 cup, strips",135,0.27
+T,Vegetables and Vegetable Products,11941,"Pickles, cucumber, sour",0.20,0.052,0,11,0.3,1.2,1 cup,155,0.31
+T,Vegetables and Vegetable Products,11946,"Pickles, cucumber, sour, low sodium",0.20,0.052,0,11,0.3,1.2,"1 cup, chopped or diced",143,0.29
+T,Vegetables and Vegetable Products,43311,"Potatoes, canned, drained solids, no salt added",0.20,0.051,0,62,1.4,2.4,1 cup,180,0.36
+T,Vegetables and Vegetable Products,11437,"Salsify, (vegetable oyster), raw",0.20,,0,82,3.3,3.3,1 cup slices,133,0.27
+T,Vegetables and Vegetable Products,11859,"Squash, summer, crookneck and straightneck, frozen, cooked, boiled, drained, with salt",0.20,0.040,0,25,1.3,1.4,1 cup slices,192,0.38
+T,Vegetables and Vegetable Products,11474,"Squash, summer, crookneck and straightneck, frozen, cooked, boiled, drained, without salt",0.20,0.040,0,25,1.3,1.4,1 cup slices,192,0.38
+T,Vegetables and Vegetable Products,11475,"Squash, summer, scallop, raw",0.20,0.041,0,18,1.2,1.2,1 cup slices,130,0.26
+T,Vegetables and Vegetable Products,11503,"Swamp cabbage, (skunk cabbage), raw",0.20,,0,19,2.6,2.1,"1 cup, chopped",56,0.11
+T,Vegetables and Vegetable Products,11514,"Sweet potato, canned, mashed",0.20,0.041,0,101,2.0,1.7,1 cup,255,0.51
+T,Vegetables and Vegetable Products,11645,"Sweet potato, canned, syrup pack, solids and liquids",0.20,0.041,0,89,1.0,2.5,1 cup,228,0.46
+T,Vegetables and Vegetable Products,11512,"Sweet potato, canned, vacuum pack",0.20,0.041,0,91,1.6,1.8,"1 cup, mashed",255,0.51
+T,Vegetables and Vegetable Products,11518,"Taro, raw",0.20,0.041,0,112,1.5,4.1,"1 cup, sliced",104,0.21
+T,Vegetables and Vegetable Products,11527,"Tomatoes, green, raw",0.20,0.028,0,23,1.2,1.1,1 cup,180,0.36
+T,Vegetables and Vegetable Products,11529,"Tomatoes, red, ripe, raw, year round average",0.20,0.028,0,18,0.9,1.2,1 cup cherry tomatoes,149,0.30
+T,Vegetables and Vegetable Products,43312,"Vegetables, mixed (corn, lima beans, peas, green beans, carrots) canned, no salt added",0.20,0.039,0,37,1.4,3.1,1 cup,182,0.36
+T,Vegetables and Vegetable Products,11895,"Waxgourd, (chinese preserving melon), cooked, boiled, drained, with salt",0.20,0.016,0,11,0.4,1.0,"1 cup, cubes",175,0.35
+T,Vegetables and Vegetable Products,11594,"Waxgourd, (chinese preserving melon), cooked, boiled, drained, without salt",0.20,0.016,0,14,0.4,1.0,"1 cup, cubes",175,0.35
+T,Vegetables and Vegetable Products,11593,"Waxgourd, (chinese preserving melon), raw",0.20,0.016,0,13,0.4,2.9,"1 cup, cubes",132,0.26
+L,Vegetables and Vegetable Products,11060,"Beans, snap, green, frozen, all styles, unprepared",0.21,0.047,0,39,1.8,2.6,1 cup,121,0.25
+L,Vegetables and Vegetable Products,11730,"Beans, snap, yellow, frozen, all styles, unprepared",0.21,0.047,0,33,1.8,2.8,1 cup,121,0.25
+L,Vegetables and Vegetable Products,11045,"Mung beans, mature seeds, sprouted, cooked, stir-fried",0.21,0.039,0,50,4.3,1.9,1 cup,124,0.26
+L,Vegetables and Vegetable Products,11803,"Okra, cooked, boiled, drained, with salt",0.21,0.045,0,22,1.9,2.5,0.5 cup slices,80,0.17
+L,Vegetables and Vegetable Products,11279,"Okra, cooked, boiled, drained, without salt",0.21,0.045,0,22,1.9,2.5,0.5 cup slices,80,0.17
+L,Vegetables and Vegetable Products,11337,"Peppers, sweet, green, frozen, chopped, unprepared",0.21,0.031,0,20,1.1,1.6,0.33 package (10 oz),95,0.20
+L,Vegetables and Vegetable Products,11917,"Peppers, sweet, red, frozen, chopped, unprepared",0.21,0.031,0,20,1.1,1.6,0.33 package (10 oz),95,0.20
+L,Vegetables and Vegetable Products,11951,"Peppers, sweet, yellow, raw",0.21,0.031,0,27,1.0,0.9,"1 pepper, large (3-3/4"" long, 3"" dia)",186,0.39
+L,Vegetables and Vegetable Products,11376,"Potatoes, canned, drained solids",0.21,0.054,0,60,1.4,2.3,1 cup,180,0.38
+L,Vegetables and Vegetable Products,11888,"Tomato products, canned, puree, with salt added",0.21,0.029,0,38,1.6,1.9,1 cup,250,0.53
+L,Vegetables and Vegetable Products,11547,"Tomato products, canned, puree, without salt added",0.21,0.029,0,38,1.6,1.9,1 cup,250,0.53
+L,Vegetables and Vegetable Products,11012,"Asparagus, cooked, boiled, drained",0.22,0.048,0,22,2.4,2.0,0.5 cup,90,0.20
+L,Vegetables and Vegetable Products,11705,"Asparagus, cooked, boiled, drained, with salt",0.22,0.048,0,22,2.4,2.0,0.5 cup,90,0.20
+L,Vegetables and Vegetable Products,11712,"Bamboo shoots, cooked, boiled, drained, with salt",0.22,0.051,0,11,1.5,1.0,"1 cup (1/2"" slices)",120,0.26
+L,Vegetables and Vegetable Products,11027,"Bamboo shoots, cooked, boiled, drained, without salt",0.22,0.051,0,12,1.5,1.0,"1 cup (1/2"" slices)",120,0.26
+L,Vegetables and Vegetable Products,11052,"Beans, snap, green, raw",0.22,0.050,0,31,1.8,2.7,"1 cup 1/2"" pieces",100,0.22
+L,Vegetables and Vegetable Products,11762,"Cauliflower, frozen, cooked, boiled, drained, with salt",0.22,0.034,0,17,1.6,2.7,"1 cup (1"" pieces)",180,0.40
+L,Vegetables and Vegetable Products,11138,"Cauliflower, frozen, cooked, boiled, drained, without salt",0.22,0.034,0,19,1.6,2.7,"1 cup (1"" pieces)",180,0.40
+L,Vegetables and Vegetable Products,11250,"Lettuce, butterhead (includes boston and bibb types), raw",0.22,0.029,0,13,1.4,1.1,"1 cup, shredded or chopped",55,0.12
+L,Vegetables and Vegetable Products,11257,"Lettuce, red leaf, raw",0.22,0.017,0,16,1.3,0.9,1 cup shredded,28,0.06
+L,Vegetables and Vegetable Products,11798,"Mushrooms, shiitake, cooked, with salt",0.22,0.050,0,56,1.6,2.1,1 cup pieces,145,0.32
+L,Vegetables and Vegetable Products,11269,"Mushrooms, shiitake, cooked, without salt",0.22,0.050,0,56,1.6,2.1,1 cup pieces,145,0.32
+L,Vegetables and Vegetable Products,11811,"Peas, green, cooked, boiled, drained, with salt",0.22,0.039,0,84,5.4,5.5,1 cup,160,0.35
+L,Vegetables and Vegetable Products,11305,"Peas, green, cooked, boiled, drained, without salt",0.22,0.039,0,84,5.4,5.5,1 cup,160,0.35
+L,Vegetables and Vegetable Products,11848,"Pumpkin leaves, cooked, boiled, drained, with salt",0.22,0.114,0,21,2.7,2.7,1 cup,71,0.16
+L,Vegetables and Vegetable Products,11419,"Pumpkin leaves, cooked, boiled, drained, without salt",0.22,0.114,0,21,2.7,2.7,1 cup,71,0.16
+L,Vegetables and Vegetable Products,11018,"Asparagus, frozen, unprepared",0.23,0.052,0,24,3.2,1.9,4 spears,58,0.13
+L,Vegetables and Vegetable Products,11783,"Eggplant, cooked, boiled, drained, with salt",0.23,0.044,0,33,0.8,2.5,"1 cup (1"" cubes)",99,0.23
+L,Vegetables and Vegetable Products,11210,"Eggplant, cooked, boiled, drained, without salt",0.23,0.044,0,35,0.8,2.5,"1 cup (1"" cubes)",99,0.23
+L,Vegetables and Vegetable Products,11301,"Peas, edible-podded, boiled, drained, without salt",0.23,0.044,0,42,3.3,2.8,1 cup,160,0.37
+L,Vegetables and Vegetable Products,11809,"Peas, edible-podded, cooked, boiled, drained, with salt",0.23,0.044,0,40,3.3,2.8,1 cup,160,0.37
+L,Vegetables and Vegetable Products,11891,"Turnip greens, cooked, boiled, drained, with salt",0.23,0.053,0,20,1.1,3.5,"1 cup, chopped",144,0.33
+L,Vegetables and Vegetable Products,11569,"Turnip greens, cooked, boiled, drained, without salt",0.23,0.053,0,20,1.1,3.5,"1 cup, chopped",144,0.33
+L,Vegetables and Vegetable Products,11124,"Carrots, raw",0.24,0.037,0,41,0.9,2.8,1 cup chopped,128,0.31
+L,Vegetables and Vegetable Products,11804,"Okra, frozen, cooked, boiled, drained, with salt",0.24,0.063,0,34,1.6,2.1,0.5 cup slices,92,0.22
+L,Vegetables and Vegetable Products,11281,"Okra, frozen, cooked, boiled, drained, without salt",0.24,0.063,0,29,1.6,2.1,0.5 cup slices,92,0.22
+L,Vegetables and Vegetable Products,11850,"Radishes, oriental, cooked, boiled, drained, with salt",0.24,0.073,0,17,0.7,1.6,1 cup slices,147,0.35
+L,Vegetables and Vegetable Products,11431,"Radishes, oriental, cooked, boiled, drained, without salt",0.24,0.073,0,17,0.7,1.6,"1 cup, sliced",147,0.35
+L,Vegetables and Vegetable Products,11504,"Swamp cabbage (skunk  cabbage), cooked, boiled, drained, without salt",0.24,0.039,0,20,2.1,1.9,"1 cup, chopped",98,0.24
+L,Vegetables and Vegetable Products,11873,"Swamp cabbage (skunk cabbage), cooked, boiled, drained, with salt",0.24,,0,20,2.1,1.9,"1 cup, chopped",98,0.24
+L,Vegetables and Vegetable Products,11890,"Turnips, frozen, cooked, boiled, drained, with salt",0.24,0.025,0,21,1.5,2.0,1 cup,156,0.37
+L,Vegetables and Vegetable Products,11567,"Turnips, frozen, cooked, boiled, drained, without salt",0.24,0.025,0,23,1.5,2.0,1 cup,156,0.37
+L,Vegetables and Vegetable Products,11201,"Cowpeas, leafy tips, raw",0.25,0.066,0,29,4.1,,"1 cup, chopped",36,0.09
+L,Vegetables and Vegetable Products,11231,"Jute, potherb, raw",0.25,0.038,0,34,4.7,,1 cup,28,0.07
+L,Vegetables and Vegetable Products,11800,"Mustard greens, frozen, cooked, boiled, drained, with salt",0.25,0.013,0,19,2.3,2.8,"1 cup, chopped or diced",150,0.38
+L,Vegetables and Vegetable Products,11273,"Mustard greens, frozen, cooked, boiled, drained, without salt",0.25,0.013,0,19,2.3,2.8,"1 cup, chopped",150,0.38
+L,Vegetables and Vegetable Products,11280,"Okra, frozen, unprepared",0.25,0.065,0,30,1.7,2.2,0.33 package (10 oz),95,0.24
+L,Vegetables and Vegetable Products,11952,"Radicchio, raw",0.25,0.060,0,23,1.4,0.9,"1 cup, shredded",40,0.10
+L,Vegetables and Vegetable Products,11531,"Tomatoes, red, ripe, canned, packed in tomato juice",0.25,0.034,0,16,0.8,1.9,1 cup,240,0.60
+L,Vegetables and Vegetable Products,11885,"Tomatoes, red, ripe, canned, packed in tomato juice, no salt added",0.25,0.034,0,16,0.8,1.9,1 cup,240,0.60
+L,Vegetables and Vegetable Products,11581,"Vegetables, mixed, canned, drained solids",0.25,0.051,0,49,2.6,3.0,1 cup,163,0.41
+L,Vegetables and Vegetable Products,11579,"Vegetables, mixed, canned, solids and liquids",0.25,0.051,0,36,1.4,3.8,1 cup,245,0.61
+L,Vegetables and Vegetable Products,11948,"Pickles, cucumber, sweet, low sodium (includes bread and butter pickles)",0.26,0.067,0,122,0.4,1.1,1 slice,6,0.02
+L,Vegetables and Vegetable Products,11854,"Spinach, cooked, boiled, drained, with salt",0.26,0.043,0,23,3.0,2.4,1 cup,180,0.47
+L,Vegetables and Vegetable Products,11458,"Spinach, cooked, boiled, drained, without salt",0.26,0.043,0,23,3.0,2.4,1 cup,180,0.47
+L,Vegetables and Vegetable Products,11870,"Squash, winter, spaghetti, cooked, boiled, drained, or baked, with salt",0.26,0.062,0,27,0.7,1.4,1 cup,155,0.40
+L,Vegetables and Vegetable Products,11493,"Squash, winter, spaghetti, cooked, boiled, drained, or baked, without salt",0.26,0.062,0,27,0.7,1.4,1 cup,155,0.40
+L,Vegetables and Vegetable Products,11696,"Tomatoes, yellow, raw",0.26,0.036,0,15,1.0,0.7,"1 cup, chopped",139,0.36
+L,Vegetables and Vegetable Products,11137,"Cauliflower, frozen, unprepared",0.27,0.041,0,24,2.0,2.3,"0.5 cup (1"" pieces)",66,0.18
+L,Vegetables and Vegetable Products,11788,"Hyacinth-beans, immature seeds, cooked, boiled, drained, with salt",0.27,0.119,0,50,3.0,,1 cup,87,0.23
+L,Vegetables and Vegetable Products,11225,"Hyacinth-beans, immature seeds, cooked, boiled, drained, without salt",0.27,0.119,0,50,3.0,,1 cup,87,0.23
+L,Vegetables and Vegetable Products,11272,"Mustard greens, frozen, unprepared",0.27,0.014,0,20,2.5,3.3,"1 cup, chopped",146,0.39
+L,Vegetables and Vegetable Products,11816,"Peas and carrots, canned, no salt added, solids and liquids",0.27,0.049,0,38,2.2,3.3,1 cup,255,0.69
+L,Vegetables and Vegetable Products,11318,"Peas and carrots, canned, regular pack, solids and liquids",0.27,0.049,0,38,2.2,2.0,1 cup,255,0.69
+L,Vegetables and Vegetable Products,11310,"Peas, green, canned, seasoned, solids and liquids",0.27,0.048,0,50,3.1,2.0,1 cup,227,0.61
+L,Vegetables and Vegetable Products,11814,"Peas, green, frozen, cooked, boiled, drained, with salt",0.27,0.049,0,78,5.2,4.5,0.5 cup,80,0.22
+L,Vegetables and Vegetable Products,11313,"Peas, green, frozen, cooked, boiled, drained, without salt",0.27,0.049,0,78,5.2,4.5,0.5 cup,80,0.22
+L,Vegetables and Vegetable Products,11980,"Peppers, chili, green, canned",0.27,0.028,0,21,0.7,1.7,1 cup,139,0.38
+L,Vegetables and Vegetable Products,11467,"Squash, summer, crookneck and straightneck, raw",0.27,0.093,0,19,1.0,1.0,1 cup sliced,127,0.34
+L,Vegetables and Vegetable Products,11649,"Tomato products, canned, sauce, spanish style",0.27,0.038,0,33,1.4,1.4,1 cup,244,0.66
+L,Vegetables and Vegetable Products,11723,"Beans, snap, green, cooked, boiled, drained, with salt",0.28,0.064,0,35,1.9,3.2,1 cup,125,0.35
+L,Vegetables and Vegetable Products,11053,"Beans, snap, green, cooked, boiled, drained, without salt",0.28,0.064,0,35,1.9,3.2,1 cup,125,0.35
+L,Vegetables and Vegetable Products,11725,"Beans, snap, yellow, cooked, boiled, drained, with salt",0.28,0.064,0,35,1.9,3.3,1 cup,125,0.35
+L,Vegetables and Vegetable Products,11724,"Beans, snap, yellow, cooked, boiled, drained, without salt",0.28,0.064,0,35,1.9,3.3,1 cup,125,0.35
+L,Vegetables and Vegetable Products,11134,"Cassava, raw",0.28,0.074,0,160,1.4,1.8,1 cup,206,0.58
+L,Vegetables and Vegetable Products,11135,"Cauliflower, raw",0.28,0.130,0,25,1.9,2.0,"1 cup chopped (1/2"" pieces)",107,0.30
+L,Vegetables and Vegetable Products,11846,"Pumpkin, canned, with salt",0.28,0.146,0,34,1.1,2.9,1 cup,245,0.69
+L,Vegetables and Vegetable Products,11424,"Pumpkin, canned, without salt",0.28,0.146,0,34,1.1,2.9,1 cup,245,0.69
+L,Vegetables and Vegetable Products,11446,"Seaweed, laver, raw",0.28,0.061,0,35,5.8,0.3,10 sheets,26,0.07
+L,Vegetables and Vegetable Products,11693,"Tomatoes, crushed, canned",0.28,0.040,0,32,1.6,1.9,0.5 cup,121,0.34
+L,Vegetables and Vegetable Products,11005,"Arrowhead, raw",0.29,,0,99,5.3,,1 large,25,0.07
+L,Vegetables and Vegetable Products,11092,"Broccoli, frozen, chopped, unprepared",0.29,0.044,0,26,2.8,3.0,1 cup,156,0.45
+L,Vegetables and Vegetable Products,11715,"Lima beans, immature seeds, canned, no salt added, solids and liquids",0.29,0.066,0,71,4.1,3.6,1 cup,248,0.72
+L,Vegetables and Vegetable Products,11033,"Lima beans, immature seeds, canned, regular pack, solids and liquids",0.29,0.066,0,71,4.1,3.6,0.5 cup,124,0.36
+L,Vegetables and Vegetable Products,11264,"Mushrooms, canned, drained solids",0.29,0.038,0,25,1.9,2.4,1 cup,156,0.45
+L,Vegetables and Vegetable Products,11950,"Mushrooms, enoki, raw",0.29,0.020,0,37,2.7,2.7,1 large,5,0.01
+L,Vegetables and Vegetable Products,11540,"Tomato juice, canned, with salt added",0.29,0.019,0,17,0.8,0.4,1 cup,243,0.70
+L,Vegetables and Vegetable Products,11886,"Tomato juice, canned, without salt added",0.29,0.019,0,17,0.8,0.4,1 cup,243,0.70
+L,Vegetables and Vegetable Products,11026,"Bamboo shoots, raw",0.30,0.069,0,27,2.6,2.2,"1 cup (1/2"" slices)",151,0.45
+L,Vegetables and Vegetable Products,11098,"Brussels sprouts, raw",0.30,0.062,0,43,3.4,3.8,1 cup,88,0.26
+L,Vegetables and Vegetable Products,11965,"Cauliflower, green, raw",0.30,0.047,0,31,3.0,3.2,1 cup,64,0.19
+L,Vegetables and Vegetable Products,11141,"Celeriac, raw",0.30,0.079,0,42,1.5,1.8,1 cup,156,0.47
+L,Vegetables and Vegetable Products,11145,"Celtuce, raw",0.30,,0,18,0.8,1.7,1 leaf,8,0.02
+L,Vegetables and Vegetable Products,11152,"Chicory greens, raw",0.30,0.073,0,23,1.7,4.0,"1 cup, chopped",29,0.09
+L,Vegetables and Vegetable Products,11779,"Cowpeas, young pods with seeds, cooked, boiled, drained, with salt",0.30,0.079,0,34,2.6,,1 cup,95,0.28
+L,Vegetables and Vegetable Products,11198,"Cowpeas, young pods with seeds, cooked, boiled, drained, without salt",0.30,0.079,0,34,2.6,,1 cup,95,0.28
+L,Vegetables and Vegetable Products,11197,"Cowpeas, young pods with seeds, raw",0.30,0.079,0,44,3.3,3.3,1 cup,94,0.28
+L,Vegetables and Vegetable Products,11246,"Leeks, (bulb and lower leaf-portion), raw",0.30,0.040,0,61,1.5,1.8,1 cup,89,0.27
+L,Vegetables and Vegetable Products,11251,"Lettuce, cos or romaine, raw",0.30,0.039,0,17,1.2,2.1,1 cup shredded,47,0.14
+L,Vegetables and Vegetable Products,11716,"Lima beans, immature seeds, frozen, baby, cooked, boiled, drained, with salt",0.30,0.068,0,105,6.7,4.8,1 cup,180,0.54
+L,Vegetables and Vegetable Products,11040,"Lima beans, immature seeds, frozen, baby, cooked, boiled, drained, without salt",0.30,0.068,0,105,6.7,4.8,1 cup,180,0.54
+L,Vegetables and Vegetable Products,11274,"Mustard spinach, (tendergreen), raw",0.30,0.015,0,22,2.2,2.8,"1 cup, chopped",150,0.45
+L,Vegetables and Vegetable Products,11808,"Parsnips, cooked, boiled, drained, with salt",0.30,0.050,0,71,1.3,4.0,0.5 cup slices,78,0.23
+L,Vegetables and Vegetable Products,11299,"Parsnips, cooked, boiled, drained, without salt",0.30,0.050,0,71,1.3,3.6,0.5 cup slices,78,0.23
+L,Vegetables and Vegetable Products,11298,"Parsnips, raw",0.30,0.050,0,75,1.2,4.9,1 cup slices,133,0.40
+L,Vegetables and Vegetable Products,11302,"Peas, edible-podded, frozen, unprepared",0.30,0.058,0,42,2.8,3.1,1 cup,144,0.43
+L,Vegetables and Vegetable Products,11812,"Peas, green, canned, no salt added, solids and liquids",0.30,0.054,0,53,3.2,3.3,0.5 cup,124,0.37
+L,Vegetables and Vegetable Products,11335,"Peppers, sweet, green, canned, solids and liquids",0.30,0.045,0,18,0.8,1.2,"1 cup, halves",140,0.42
+L,Vegetables and Vegetable Products,11916,"Peppers, sweet, red, canned, solids and liquids",0.30,0.045,0,18,0.8,1.2,"1 cup, halves",140,0.42
+L,Vegetables and Vegetable Products,11821,"Peppers, sweet, red, raw",0.30,0.027,0,31,1.0,2.1,"1 cup, chopped",149,0.45
+L,Vegetables and Vegetable Products,11937,"Pickles, cucumber, dill or kosher dill",0.30,0.079,0,12,0.5,1.0,"1 spear, small",35,0.10
+L,Vegetables and Vegetable Products,11947,"Pickles, cucumber, dill, reduced sodium",0.30,0.079,0,12,0.5,1.0,"1 spear, small",35,0.10
+L,Vegetables and Vegetable Products,11943,"Pimento, canned",0.30,0.045,0,23,1.1,1.9,1 tbsp,12,0.04
+L,Vegetables and Vegetable Products,43142,"Radishes, hawaiian style, pickled",0.30,0.092,0,28,1.1,2.2,1 cup,150,0.45
+L,Vegetables and Vegetable Products,11663,"Seaweed, agar, dried",0.30,0.061,0,306,6.2,7.7,,,
+L,Vegetables and Vegetable Products,11549,"Tomato products, canned, sauce",0.30,0.041,0,24,1.2,1.5,1 cup,245,0.73
+L,Vegetables and Vegetable Products,43217,"Tomato sauce, canned, no salt added",0.30,0.041,0,24,1.2,1.5,1 cup,245,0.73
+L,Vegetables and Vegetable Products,43387,"Turnip greens, canned, no salt added",0.30,0.070,0,19,1.4,1.3,1 cup,144,0.43
+L,Vegetables and Vegetable Products,11570,"Turnip greens, canned, solids and liquids",0.30,0.070,0,14,1.4,1.7,0.5 cup,117,0.35
+L,Vegetables and Vegetable Products,11568,"Turnip greens, raw",0.30,0.070,0,32,1.5,3.2,"1 cup, chopped",55,0.17
+L,Vegetables and Vegetable Products,11587,"Vinespinach, (basella), raw",0.30,,0,19,1.8,,,,
+L,Vegetables and Vegetable Products,11967,"Cauliflower, green, cooked, no salt added",0.31,0.043,0,32,3.0,3.3,0.2 head,90,0.28
+L,Vegetables and Vegetable Products,11968,"Cauliflower, green, cooked, with salt",0.31,0.049,0,32,3.0,3.3,"0.5 cup (1"" pieces)",62,0.19
+L,Vegetables and Vegetable Products,11857,"Squash, summer, all varieties, cooked, boiled, drained, with salt",0.31,0.064,0,20,0.9,1.4,1 cup slices,180,0.56
+L,Vegetables and Vegetable Products,11642,"Squash, summer, all varieties, cooked, boiled, drained, without salt",0.31,0.064,0,20,0.9,1.4,"1 cup, sliced",180,0.56
+L,Vegetables and Vegetable Products,11574,"Turnip greens, frozen, unprepared",0.31,0.073,0,22,2.5,2.5,"0.5 cup, chopped or diced",82,0.25
+L,Vegetables and Vegetable Products,11578,"Vegetable juice cocktail, canned",0.31,0.088,0,22,0.9,0.5,1 cup,253,0.78
+L,Vegetables and Vegetable Products,11721,"Beans, pinto, mature seeds, sprouted, cooked, boiled, drained, with salt",0.32,0.039,0,20,1.9,,,,
+L,Vegetables and Vegetable Products,11654,"Beans, pinto, mature seeds, sprouted, cooked, boiled, drained, without salt",0.32,0.039,0,22,1.9,,,,
+L,Vegetables and Vegetable Products,11714,"Lima beans, immature seeds, cooked, boiled, drained, with salt",0.32,0.073,0,123,6.8,5.3,1 cup,170,0.54
+L,Vegetables and Vegetable Products,11032,"Lima beans, immature seeds, cooked, boiled, drained, without salt",0.32,0.073,0,123,6.8,5.4,1 cup,170,0.54
+L,Vegetables and Vegetable Products,11326,"Peas and onions, frozen, unprepared",0.32,0.057,0,70,4.0,3.5,0.5 cup,69,0.22
+L,Vegetables and Vegetable Products,11477,"Squash, summer, zucchini, includes skin, raw",0.32,0.084,0,17,1.2,1.0,"1 cup, chopped",124,0.40
+L,Vegetables and Vegetable Products,11647,"Sweet potato, canned, syrup pack, drained solids",0.32,0.069,0,108,1.3,3.0,1 cup,196,0.63
+L,Vegetables and Vegetable Products,11585,"Vegetable juice cocktail, low sodium, canned",0.32,0.089,0,19,0.9,0.5,1 cup,254,0.81
+L,Vegetables and Vegetable Products,11003,"Amaranth leaves, raw",0.33,0.091,0,23,2.5,,1 cup,28,0.09
+L,Vegetables and Vegetable Products,11263,"Mushrooms, white, stir-fried",0.33,0.040,0,26,3.6,1.8,1 cup sliced,108,0.36
+L,Vegetables and Vegetable Products,11702,"Artichokes, (globe or french), cooked, boiled, drained, with salt",0.34,0.079,0,51,2.9,5.7,"1 artichoke, medium",120,0.41
+L,Vegetables and Vegetable Products,11008,"Artichokes, (globe or french), cooked, boiled, drained, without salt",0.34,0.079,0,53,2.9,5.7,"1 artichoke, medium",120,0.41
+L,Vegetables and Vegetable Products,11094,"Broccoli, frozen, spears, unprepared",0.34,0.052,0,29,3.1,3.0,0.33 package (10 oz),95,0.32
+L,Vegetables and Vegetable Products,11785,"Gourd, dishcloth (towelgourd), cooked, boiled, drained, with salt",0.34,0.027,0,54,0.7,2.9,"1 cup (1"" pieces)",178,0.61
+L,Vegetables and Vegetable Products,11221,"Gourd, dishcloth (towelgourd), cooked, boiled, drained, without salt",0.34,0.027,0,56,0.7,2.9,"1 cup (1"" pieces)",178,0.61
+L,Vegetables and Vegetable Products,11717,"Lima beans, immature seeds, frozen, fordhook, cooked, boiled, drained, with salt",0.34,0.077,0,103,6.1,5.3,1 cup,170,0.58
+L,Vegetables and Vegetable Products,11038,"Lima beans, immature seeds, frozen, fordhook, cooked, boiled, drained, without salt",0.34,0.077,0,103,6.1,5.3,1 cup,170,0.58
+L,Vegetables and Vegetable Products,11938,"Mushroom, white, exposed to ultraviolet light, raw",0.34,0.050,0,22,3.1,1.0,1 cup pieces or slices,70,0.24
+L,Vegetables and Vegetable Products,11260,"Mushrooms, white, raw",0.34,0.050,0,22,3.1,1.0,"1 cup, pieces or slices",70,0.24
+L,Vegetables and Vegetable Products,11413,Potato flour,0.34,0.090,0,357,6.9,5.9,1 cup,160,0.54
+L,Vegetables and Vegetable Products,11874,"Sweet potato leaves, cooked, steamed, with salt",0.34,0.065,0,35,2.2,1.9,1 cup,64,0.22
+L,Vegetables and Vegetable Products,11506,"Sweet potato leaves, cooked, steamed, without salt",0.34,0.065,0,41,2.2,1.9,1 cup,64,0.22
+L,Vegetables and Vegetable Products,11740,"Broccoli, flower clusters, raw",0.35,0.054,0,28,3.0,2.3,1 cup flowerets,71,0.25
+L,Vegetables and Vegetable Products,11739,"Broccoli, leaves, raw",0.35,0.054,0,28,3.0,2.3,,,
+L,Vegetables and Vegetable Products,11741,"Broccoli, stalks, raw",0.35,0.054,0,28,3.0,,1 stalk,114,0.40
+L,Vegetables and Vegetable Products,11191,"Cowpeas (blackeyes), immature seeds, raw",0.35,0.090,0,90,3.0,5.0,1 cup,145,0.51
+L,Vegetables and Vegetable Products,11996,"Fiddlehead ferns, frozen, unprepared",0.35,,0,34,4.3,,,,
+L,Vegetables and Vegetable Products,11037,"Lima beans, immature seeds, frozen, fordhook, unprepared",0.35,0.081,0,106,6.4,5.5,1 cup,160,0.56
+L,Vegetables and Vegetable Products,11998,"Mushrooms, portabella, exposed to ultraviolet light, raw",0.35,0.060,0,22,2.1,1.3,1 cup diced,86,0.30
+L,Vegetables and Vegetable Products,11265,"Mushrooms, portabella, raw",0.35,0.060,0,22,2.1,1.3,1 cup diced,86,0.30
+L,Vegetables and Vegetable Products,11267,"Mushrooms, shiitake, stir-fried",0.35,0.030,0,39,3.5,3.6,1 cup whole,89,0.31
+L,Vegetables and Vegetable Products,11813,"Peas, green, canned, no salt added, drained solids",0.35,0.062,0,69,4.4,4.1,0.5 cup,85,0.30
+L,Vegetables and Vegetable Products,11863,"Squash, winter, all varieties, cooked, baked, with salt",0.35,0.072,0,37,0.9,2.8,"1 cup, cubes",205,0.72
+L,Vegetables and Vegetable Products,11644,"Squash, winter, all varieties, cooked, baked, without salt",0.35,0.072,0,37,0.9,2.8,"1 cup, cubes",205,0.72
+L,Vegetables and Vegetable Products,11427,"Purslane, raw",0.36,,0,20,2.0,,1 cup,43,0.15
+L,Vegetables and Vegetable Products,11861,"Squash, summer, zucchini, includes skin, cooked, boiled, drained, with salt",0.36,0.072,0,15,1.1,1.0,0.5 cup slices,90,0.32
+L,Vegetables and Vegetable Products,11478,"Squash, summer, zucchini, includes skin, cooked, boiled, drained, without salt",0.36,0.072,0,15,1.1,1.0,"1 cup, sliced",180,0.65
+L,Vegetables and Vegetable Products,11090,"Broccoli, raw",0.37,0.039,0,34,2.8,2.6,1 cup chopped,91,0.34
+L,Vegetables and Vegetable Products,11163,"Collards, frozen, chopped, unprepared",0.37,0.048,0,33,2.7,3.6,0.33 package (10 oz),95,0.35
+L,Vegetables and Vegetable Products,11979,"Peppers, jalapeno, raw",0.37,0.092,0,29,0.9,2.8,"1 cup, sliced",90,0.33
+L,Vegetables and Vegetable Products,11855,"Spinach, canned, no salt added, solids and liquids",0.37,0.060,0,19,2.1,2.2,1 cup,234,0.87
+L,Vegetables and Vegetable Products,11459,"Spinach, canned, regular pack, solids and liquids",0.37,0.060,0,19,2.1,1.6,1 cup,234,0.87
+L,Vegetables and Vegetable Products,11869,"Squash, winter, hubbard, cooked, boiled, mashed, with salt",0.37,0.076,0,30,1.5,2.9,"1 cup, mashed",236,0.87
+L,Vegetables and Vegetable Products,11491,"Squash, winter, hubbard, cooked, boiled, mashed, without salt",0.37,0.076,0,30,1.5,2.9,"1 cup, mashed",236,0.87
+L,Vegetables and Vegetable Products,11777,"Cowpeas (blackeyes), immature seeds, cooked, boiled, drained, with salt",0.38,0.096,0,94,3.2,5.0,1 cup,165,0.63
+L,Vegetables and Vegetable Products,11192,"Cowpeas (blackeyes), immature seeds, cooked, boiled, drained, without salt",0.38,0.096,0,97,3.2,5.0,1 cup,165,0.63
+L,Vegetables and Vegetable Products,11324,"Peas and onions, canned, solids and liquids",0.38,0.068,0,51,3.3,2.3,1 cup,120,0.46
+L,Vegetables and Vegetable Products,11810,"Peas, edible-podded, frozen, cooked, boiled, drained, with salt",0.38,0.073,0,50,3.5,3.1,1 cup,160,0.61
+L,Vegetables and Vegetable Products,11303,"Peas, edible-podded, frozen, cooked, boiled, drained, without salt",0.38,0.073,0,52,3.5,3.1,1 cup,160,0.61
+L,Vegetables and Vegetable Products,11893,"Turnip greens and turnips, frozen, cooked, boiled, drained, with salt",0.38,0.085,0,34,3.0,3.1,1 cup,163,0.62
+L,Vegetables and Vegetable Products,11577,"Turnip greens and turnips, frozen, cooked, boiled, drained, without salt",0.38,0.085,0,35,3.0,3.1,1 cup,163,0.62
+L,Vegetables and Vegetable Products,11746,"Brussels sprouts, frozen, cooked, boiled, drained, with salt",0.39,0.081,0,42,3.6,4.1,1 cup,155,0.60
+L,Vegetables and Vegetable Products,11101,"Brussels sprouts, frozen, cooked, boiled, drained, without salt",0.39,0.081,0,42,3.6,4.1,1 cup,155,0.60
+L,Vegetables and Vegetable Products,11666,"Seaweed, spirulina, raw",0.39,0.135,0,26,5.9,0.4,,,
+L,Vegetables and Vegetable Products,11457,"Spinach, raw",0.39,0.063,0,23,2.9,2.2,1 cup,30,0.12
+L,Vegetables and Vegetable Products,11858,"Squash, summer, crookneck and straightneck, cooked, boiled, drained, with salt",0.39,0.064,0,19,1.0,1.1,1 cup slices,180,0.70
+L,Vegetables and Vegetable Products,11468,"Squash, summer, crookneck and straightneck, cooked, boiled, drained, without salt",0.39,0.064,0,23,1.0,1.1,"1 cup, sliced",180,0.70
+L,Vegetables and Vegetable Products,11559,"Tomato products, canned, sauce, with tomato tidbits",0.39,0.055,0,32,1.3,1.4,1 cup,244,0.95
+L,Vegetables and Vegetable Products,11028,"Bamboo shoots, canned, drained solids",0.40,0.092,0,19,1.7,1.4,"1 cup (1/8"" slices)",131,0.52
+L,Vegetables and Vegetable Products,11190,"Cornsalad, raw",0.40,,0,21,2.0,,1 cup,56,0.22
+L,Vegetables and Vegetable Products,11995,"Fiddlehead ferns, raw",0.40,,0,34,4.5,,,,
+L,Vegetables and Vegetable Products,11790,"Kale, cooked, boiled, drained, with salt",0.40,0.052,0,28,1.9,2.0,"1 cup, chopped",130,0.52
+L,Vegetables and Vegetable Products,11234,"Kale, cooked, boiled, drained, without salt",0.40,0.052,0,28,1.9,2.0,"1 cup, chopped",130,0.52
+L,Vegetables and Vegetable Products,11293,"Onions, welsh, raw",0.40,0.067,0,34,1.9,2.4,,,
+L,Vegetables and Vegetable Products,11312,"Peas, green, frozen, unprepared",0.40,0.066,0,77,5.2,4.5,1 cup,134,0.54
+L,Vegetables and Vegetable Products,11304,"Peas, green, raw",0.40,0.071,0,81,5.4,5.7,1 cup,145,0.58
+L,Vegetables and Vegetable Products,31034,"Peppers, hot pickled, canned",0.40,0.061,0,22,0.8,2.6,0.25 cup drained,34,0.14
+L,Vegetables and Vegetable Products,11827,"Pokeberry shoots, (poke), cooked, boiled, drained, with salt",0.40,,0,20,2.3,1.5,1 cup,165,0.66
+L,Vegetables and Vegetable Products,11351,"Pokeberry shoots, (poke), cooked, boiled, drained, without salt",0.40,0.092,0,20,2.3,1.5,1 cup,165,0.66
+L,Vegetables and Vegetable Products,11350,"Pokeberry shoots, (poke), raw",0.40,,0,23,2.6,1.7,1 cup,160,0.64
+L,Vegetables and Vegetable Products,11418,"Pumpkin leaves, raw",0.40,0.207,0,19,3.1,,1 cup,39,0.16
+L,Vegetables and Vegetable Products,11953,"Squash, zucchini, baby, raw",0.40,0.083,0,21,2.7,1.1,1 large,16,0.06
+L,Vegetables and Vegetable Products,11199,"Yardlong bean, raw",0.40,0.105,0,47,2.8,,1 cup slices,91,0.36
+L,Vegetables and Vegetable Products,11991,"Yautia (tannier), raw",0.40,0.082,0,98,1.5,1.5,"1 cup, sliced",135,0.54
+L,Vegetables and Vegetable Products,11056,"Beans, snap, green, canned, regular pack, drained solids",0.41,0.093,0,21,1.1,1.9,1 cup,135,0.55
+L,Vegetables and Vegetable Products,11062,"Beans, snap, green, frozen, all styles, microwaved",0.41,0.047,,40,2.0,3.4,1 cup,111,0.46
+L,Vegetables and Vegetable Products,11742,"Broccoli, cooked, boiled, drained, with salt",0.41,0.079,0,35,2.4,3.3,"0.5 cup, chopped",78,0.32
+L,Vegetables and Vegetable Products,11091,"Broccoli, cooked, boiled, drained, without salt",0.41,0.079,0,35,2.4,3.3,"0.5 cup, chopped",78,0.32
+L,Vegetables and Vegetable Products,11100,"Brussels sprouts, frozen, unprepared",0.41,0.084,0,41,3.8,3.8,0.33 package (10 oz),95,0.39
+L,Vegetables and Vegetable Products,11769,"Collards, frozen, chopped, cooked, boiled, drained, with salt",0.41,0.040,0,36,3.0,2.8,"1 cup, chopped",170,0.70
+L,Vegetables and Vegetable Products,11164,"Collards, frozen, chopped, cooked, boiled, drained, without salt",0.41,0.060,0,36,3.0,2.8,"1 cup, chopped",170,0.70
+L,Vegetables and Vegetable Products,11792,"Kale, scotch, cooked, boiled, drained, with salt",0.41,0.053,0,28,1.9,,"1 cup, chopped",130,0.53
+L,Vegetables and Vegetable Products,11623,"Kale, scotch, cooked, boiled, drained, without salt",0.41,0.053,0,28,1.9,1.2,"1 cup, chopped",130,0.53
+L,Vegetables and Vegetable Products,11987,"Mushrooms, oyster, raw",0.41,0.062,0,33,3.3,2.3,1 large,148,0.61
+L,Vegetables and Vegetable Products,11981,"Peppers, hungarian, raw",0.41,0.046,0,29,0.8,1.0,1 pepper,27,0.11
+L,Vegetables and Vegetable Products,11940,"Pickles, cucumber, sweet (includes bread and butter pickles)",0.41,0.067,0,91,0.6,1.0,"1 cup, chopped",160,0.66
+L,Vegetables and Vegetable Products,11378,"Potatoes, mashed, dehydrated, flakes without milk, dry form",0.41,0.169,0,354,8.3,6.6,1 cup,60,0.25
+L,Vegetables and Vegetable Products,11521,"Taro leaves, cooked, steamed, without salt",0.41,0.083,0,24,2.7,2.0,1 cup,145,0.59
+L,Vegetables and Vegetable Products,11879,"Taro, leaves, cooked, steamed, with salt",0.41,0.083,0,24,2.7,2.0,1 cup,145,0.59
+L,Vegetables and Vegetable Products,11709,"Asparagus, frozen, cooked, boiled, drained, with salt",0.42,0.096,0,18,3.0,1.6,1 cup,180,0.76
+L,Vegetables and Vegetable Products,11019,"Asparagus, frozen, cooked, boiled, drained, without salt",0.42,0.096,0,18,3.0,1.6,1 cup,180,0.76
+L,Vegetables and Vegetable Products,11907,"Corn, sweet, white, canned, cream style, no salt added",0.42,0.065,0,72,1.7,1.2,1 cup,256,1.08
+L,Vegetables and Vegetable Products,11906,"Corn, sweet, white, canned, cream style, regular pack",0.42,0.065,0,74,1.7,1.2,1 cup,256,1.08
+L,Vegetables and Vegetable Products,11772,"Corn, sweet, yellow, canned, cream style, no salt added",0.42,0.065,0,72,1.7,1.2,1 cup,256,1.08
+L,Vegetables and Vegetable Products,11174,"Corn, sweet, yellow, canned, cream style, regular pack",0.42,0.065,0,72,1.7,1.2,1 cup,256,1.08
+L,Vegetables and Vegetable Products,11270,"Mustard greens, raw",0.42,0.010,0,27,2.9,3.2,"1 cup, chopped",56,0.24
+L,Vegetables and Vegetable Products,11817,"Peas and carrots, frozen, cooked, boiled, drained, with salt",0.42,0.077,0,48,3.1,3.1,0.5 cup,80,0.34
+L,Vegetables and Vegetable Products,11323,"Peas and carrots, frozen, cooked, boiled, drained, without salt",0.42,0.077,0,48,3.1,3.1,1 package (10 oz) yields,278,1.17
+L,Vegetables and Vegetable Products,11892,"Turnip greens, frozen, cooked, boiled, drained, with salt",0.42,0.099,0,29,3.4,3.4,0.5 cup,82,0.34
+L,Vegetables and Vegetable Products,11575,"Turnip greens, frozen, cooked, boiled, drained, without salt",0.42,0.099,0,29,3.4,3.4,1 cup,164,0.69
+L,Vegetables and Vegetable Products,11009,"Artichokes, (globe or french), frozen, unprepared",0.43,0.099,0,38,2.6,3.9,0.33 package,84,0.36
+L,Vegetables and Vegetable Products,11912,"Corn, sweet, white, frozen, kernels cut off cob, boiled, drained, with salt",0.43,0.066,0,80,2.8,2.4,1 cup,165,0.71
+L,Vegetables and Vegetable Products,11911,"Corn, sweet, white, frozen, kernels cut off cob, boiled, drained, without salt",0.43,0.066,0,80,2.8,2.4,1 cup,165,0.71
+L,Vegetables and Vegetable Products,11039,"Lima beans, immature seeds, frozen, baby, unprepared",0.44,0.102,0,132,7.6,6.0,1 cup,164,0.72
+L,Vegetables and Vegetable Products,11230,"Pepeao, dried",0.44,,0,298,4.8,,1 cup,24,0.11
+L,Vegetables and Vegetable Products,11819,"Peppers, hot chili, red, raw",0.44,0.042,0,40,1.9,1.5,1 pepper,45,0.20
+L,Vegetables and Vegetable Products,11977,"Peppers, serrano, raw",0.44,0.059,0,32,1.7,3.7,"1 cup, chopped",105,0.46
+L,Vegetables and Vegetable Products,11548,Tomato powder,0.44,0.062,0,302,12.9,16.5,,,
+L,Vegetables and Vegetable Products,11761,"Cauliflower, cooked, boiled, drained, with salt",0.45,0.070,0,23,1.8,2.3,"0.5 cup (1"" pieces)",62,0.28
+L,Vegetables and Vegetable Products,11136,"Cauliflower, cooked, boiled, drained, without salt",0.45,0.070,0,23,1.8,2.3,"0.5 cup (1"" pieces)",62,0.28
+L,Vegetables and Vegetable Products,11926,"Lentils, sprouted, cooked, stir-fried, with salt",0.45,0.053,0,101,8.8,,,,
+L,Vegetables and Vegetable Products,11249,"Lentils, sprouted, cooked, stir-fried, without salt",0.45,0.053,0,101,8.8,,,,
+L,Vegetables and Vegetable Products,11976,"Pepper, banana, raw",0.45,0.048,0,27,1.7,3.4,1 cup,124,0.56
+L,Vegetables and Vegetable Products,11729,"Beans, snap, green, canned, no salt added, drained solids",0.46,0.103,0,22,1.1,1.9,1 cup,153,0.70
+L,Vegetables and Vegetable Products,11130,"Carrots, frozen, unprepared",0.46,0.047,0,36,0.8,3.3,0.5 cup slices,64,0.29
+L,Vegetables and Vegetable Products,11235,"Kale, frozen, unprepared",0.46,0.059,0,28,2.7,2.0,0.333 package (10 oz),94,0.43
+L,Vegetables and Vegetable Products,11992,"Mushrooms, white, microwaved",0.46,0.060,0,35,3.9,2.5,,,
+L,Vegetables and Vegetable Products,11284,"Onions, dehydrated flakes",0.46,0.078,0,349,8.9,9.2,1 tbsp,5,0.02
+L,Vegetables and Vegetable Products,11944,"Pickle relish, hot dog",0.46,0.044,0,91,1.5,1.5,1 tbsp,15,0.07
+L,Vegetables and Vegetable Products,11797,"Mushrooms, white, cooked, boiled, drained, with salt",0.47,0.061,0,28,2.2,2.2,1 cup pieces,156,0.73
+L,Vegetables and Vegetable Products,11261,"Mushrooms, white, cooked, boiled, drained, without salt",0.47,0.061,0,28,2.2,2.2,1 cup pieces,156,0.73
+L,Vegetables and Vegetable Products,11799,"Mustard greens, cooked, boiled, drained, with salt",0.47,0.012,0,26,2.6,2.0,"1 cup, chopped",140,0.66
+L,Vegetables and Vegetable Products,11271,"Mustard greens, cooked, boiled, drained, without salt",0.47,0.012,0,26,2.6,2.0,"1 cup, chopped",140,0.66
+L,Vegetables and Vegetable Products,11292,"Onions, young green, tops only",0.47,0.087,0,27,1.0,1.8,1 tbsp,6,0.03
+L,Vegetables and Vegetable Products,11322,"Peas and carrots, frozen, unprepared",0.47,0.084,0,53,3.4,3.4,0.5 cup,70,0.33
+L,Vegetables and Vegetable Products,11945,"Pickle relish, sweet",0.47,0.054,0,130,0.4,1.1,1 tbsp,15,0.07
+L,Vegetables and Vegetable Products,11546,"Tomato products, canned, paste, without salt added",0.47,0.100,0,82,4.3,4.1,0.25 cup,66,0.31
+L,Vegetables and Vegetable Products,11720,"Beans, pinto, immature seeds, frozen, cooked, boiled, drained, with salt",0.48,0.058,0,162,9.3,5.4,0.333 package (10 oz) yields,94,0.45
+L,Vegetables and Vegetable Products,11049,"Beans, pinto, immature seeds, frozen, cooked, boiled, drained, without salt",0.48,0.058,0,162,9.3,5.4,0.333 package (10 oz) yields,94,0.45
+L,Vegetables and Vegetable Products,11766,"Chayote, fruit, cooked, boiled, drained, with salt",0.48,0.031,0,22,0.6,2.8,"1 cup (1"" pieces)",160,0.77
+L,Vegetables and Vegetable Products,11150,"Chayote, fruit, cooked, boiled, drained, without salt",0.48,0.000,0,24,0.6,2.8,"1 cup (1"" pieces)",160,0.77
+L,Vegetables and Vegetable Products,11306,"Peas, green, canned, regular pack, solids and liquids",0.48,0.086,0,58,3.0,3.3,0.5 cup,124,0.60
+L,Vegetables and Vegetable Products,11096,"Broccoli raab, raw",0.49,0.050,0,22,3.2,2.7,1 cup chopped,40,0.20
+L,Vegetables and Vegetable Products,11791,"Kale, frozen, cooked, boiled, drained, with salt",0.49,0.063,0,30,2.8,2.0,"1 cup, chopped",130,0.64
+L,Vegetables and Vegetable Products,11236,"Kale, frozen, cooked, boiled, drained, without salt",0.49,0.063,0,30,2.8,2.0,"1 cup, chopped",130,0.64
+L,Vegetables and Vegetable Products,11972,"Lemon grass (citronella), raw",0.49,0.119,0,99,1.8,,1 cup,67,0.33
+L,Vegetables and Vegetable Products,11238,"Mushrooms, shiitake, raw",0.49,,,34,2.2,2.5,1 piece whole,19,0.09
+L,Vegetables and Vegetable Products,11499,"Succotash, (corn and limas), canned, with whole kernel corn, solids and liquids",0.49,0.092,0,63,2.6,2.6,1 cup,255,1.25
