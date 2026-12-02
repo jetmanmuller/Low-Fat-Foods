@@ -33,7 +33,7 @@ Use commercially canned or safely pre-cooked beans; weigh after draining. Do not
 
 ## Larger bean and lentil dishes — proposals for audit
 
-These five oil-free dishes make **2 equal portions**. Weigh all produce raw and the beans or lentils cooked and drained. They are larger than the soups above but contain only 50–60 g legumes per portion; they should not be mistaken for complete daily nutrition. The estimates are close to 0.5 g, so small ingredient or portion variations can change the result. Use water, not oil or cooking spray, and no additional toppings.
+These five oil-free dishes make **2 equal portions**. Weigh all produce raw and the beans or lentils cooked and drained; divide each cooked ingredient or thoroughly mixed batch evenly by weight between portions. Do not assume two potatoes have identical weights. They are larger than the soups above but contain only 50–60 g legumes per portion; they should not be mistaken for complete daily nutrition. The estimates are close to 0.5 g, so small ingredient or portion variations can change the result. Use water, not oil or cooking spray, and no additional toppings.
 
 15. **Lentil-stuffed sweet potatoes.** 500 g raw sweet potatoes; 120 g cooked lentils; 60 g raw onion; 60 g no-salt-added canned tomatoes in juice; water. Bake the sweet potatoes at 400°F until soft, around 45–60 minutes depending on size. Simmer the onion, tomato and lentils with water; split the potatoes and top evenly. Estimated **0.448 g** fat/serving.
 16. **White bean potato hash.** 500 g raw skin-on potato; 120 g cooked white beans; 40 g raw onion; water. Dice and boil the potatoes until tender. Water-sauté onion; add potatoes and cooked beans and heat through. Estimated **0.455 g** fat/serving.
