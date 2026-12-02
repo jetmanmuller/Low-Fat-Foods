@@ -1,6 +1,10 @@
 # Silky Cauliflower-Potato Soup
 
-🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.34 g total fat** per serving · saturated fat 0.16 g · cholesterol 2.5 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+
+**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.34 g total fat** per serving · saturated fat 0.16 g · cholesterol 2.5 mg
 
 A 'cream' soup with no cream: potato starch and blended cauliflower do the work.
 
@@ -29,9 +33,9 @@ A 'cream' soup with no cream: potato starch and blended cauliflower do the work.
 ## Method
 
 1. Put cauliflower, potato, onion, garlic and the water in a saucepan. Cover and simmer 15–18 minutes until everything is very tender.
-2. Add the milk, garlic powder, pepper and salt. Heat 2 minutes without boiling hard.
+2. Add the milk, garlic powder, pepper, salt and chives. Heat 2 minutes without boiling hard.
 3. Blend until completely smooth (plain water may be added to thin it; water has no fat).
-4. Stir well, divide evenly into 4 bowls and top each with a quarter of the chives. Nothing else is added.
+4. Stir well and divide evenly into 4 bowls. Nothing else is added.
 
 ## Why it tastes good without fat
 
@@ -45,6 +49,18 @@ Potato starch gives body; garlic two ways (fresh + powder) and chives give it a 
 
 - Parsley (¼ cup) replaced with 2 Tbsp chives.
 - Broth → water only (C11); lemon-squeeze option removed.
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+
+
+Handling rules for this recipe:
+
+- **Dairy:** pasteurized, sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
 

@@ -1,6 +1,10 @@
 # Loaded Baked Potato (no butter, no cheese)
 
-🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.45 g total fat** per serving · saturated fat 0.13 g · cholesterol 0.9 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+
+**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.45 g total fat** per serving · saturated fat 0.13 g · cholesterol 0.9 mg
 
 > ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
 
@@ -25,7 +29,7 @@
 ## Method
 
 1. Bake the potato at 425 °F for 45–60 minutes (pierce skin; no oil).
-2. Split, fluff, season, and top with yogurt, salsa and scallions.
+2. Split, fluff, season with the salt and pepper and return to the oven for 5 minutes. Meanwhile microwave the scallions with 1 tsp water, covered, for 30–40 seconds until wilted and steaming. Top the potato with the yogurt, salsa (jarred, shelf-stable only) and scallions.
 
 ## Label checks (required when shopping)
 
@@ -34,6 +38,18 @@
 ## Auditor changes vs. the submitted version
 
 - Broccoli removed; generic nonfat Greek yogurt (0.39) → plain nonfat yogurt (0.18).
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+
+
+Handling rules for this recipe:
+
+- **Dairy:** pasteurized, sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
+- **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
 

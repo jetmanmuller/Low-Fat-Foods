@@ -1,6 +1,10 @@
 # Egg-White Crêpes with Strawberries
 
-🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.44 g total fat** per serving · saturated fat 0.07 g · cholesterol 1.2 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+
+**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.44 g total fat** per serving · saturated fat 0.07 g · cholesterol 1.2 mg
 
 > ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
 
@@ -27,14 +31,28 @@
 ## Method
 
 1. Whisk the flour, skim milk, egg whites, sugar and salt into a thin batter. Rest 10 min.
-2. Heat a very good nonstick 8-inch pan (no oil or spray). Pour in 3 Tbsp batter and swirl. Cook 1 min, flip, and cook 20 s more. This makes 6.
-3. Fill with sliced strawberries and dust with powdered sugar.
+2. Heat a very good nonstick 8-inch pan (no oil or spray). Pour in 3 Tbsp batter and swirl. Cook 1 min, flip, and cook 30–40 s more, until no wet batter remains. This makes 6.
+3. Simmer the sliced strawberries with 2 Tbsp water in a small covered pan for 5 minutes, until soft and bubbling. Fill the crêpes with the warm strawberries and dust with powdered sugar.
 4. White flour is 0.98 g/100 g. That is why bread and pancakes are hard: one slice of white bread is about 0.9 g.
 
 ## Label checks (required when shopping)
 
 - **3/4 cup milk** — fat free / skim, 0 g total fat
 - **2 large egg whites (66 g)** — 100% egg whites — never whole eggs or yolk
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+
+- Raw strawberries are on the avoid list; they are now cooked. The batter contains egg white, so each crêpe must be cooked through.
+
+- Raw strawberries are on the avoid list; they are now cooked. The batter contains egg white, so each crêpe must be cooked through.
+
+Handling rules for this recipe:
+
+- **Egg whites:** cook until firm and 160 °F (71 °C); pasteurized carton whites or pasteurized shell eggs preferred. No raw batter or meringue tasting.
+- **Dairy:** pasteurized, sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
 

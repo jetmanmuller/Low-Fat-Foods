@@ -1,6 +1,10 @@
 # Fat-Free Vanilla 'Sundae' with Warm Pineapple-Ginger Sauce
 
-🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.06 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ⛔ **N-HOLD** — do not use during neutropenia as written. *(source: automatic first pass (provisional — pending manual review))*
+
+**Fat screen:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.06 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
 
 | | |
 |---|---|
@@ -35,6 +39,18 @@
 ## Auditor changes vs. the submitted version
 
 - Fat-free ice cream is conditional (E4): label 0 g fat, skim/nonfat milk first, no cream, oil or mono- and diglycerides. Stress test: counting the ice cream at 0.5 g/100 g instead of USDA 0.00 gives 0.41 g per serving — still passes.
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ⛔ **N-HOLD** — do not use during neutropenia as written.
+
+- Not yet manually reviewed for neutropenia (automatic first pass suggests N-OK); on hold until E confirms the cooking of every ingredient.
+
+
+Handling rules for this recipe:
+
+- **Dairy:** pasteurized, sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
 

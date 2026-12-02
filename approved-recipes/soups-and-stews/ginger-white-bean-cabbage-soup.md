@@ -1,6 +1,10 @@
 # Ginger White Bean & Cabbage Soup
 
-🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.35 g total fat** per serving · saturated fat 0.09 g · cholesterol 0.0 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+
+**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.35 g total fat** per serving · saturated fat 0.09 g · cholesterol 0.0 mg
 
 | | |
 |---|---|
@@ -22,13 +26,13 @@
 - 800 g (about 3.5 cups) water
 - 1/2 tsp (3 g) salt
 - 1/8 tsp ground black pepper
-- 1 Tbsp rice vinegar, stirred in at the end
+- 1 Tbsp rice vinegar, simmered in for the last 2 minutes
 
 ## Method
 
 1. Put these in a pot with the measured water (no oil): 300 g (≈ 3⅓ cups) chopped green cabbage; 150 g (≈ 1 cup) chopped carrot; 10 g (≈ 1 Tbsp) grated fresh ginger; 8 g (≈ 3 cloves) garlic. Cover, bring to a boil and simmer 20–30 minutes until tender.
 2. Add 180 g (1 cup) cooked white beans, drained for the last 5 minutes to heat through.
-3. Off the heat stir in 1/2 tsp (3 g) salt; 1/8 tsp ground black pepper; 1 Tbsp rice vinegar, stirred in at the end. Nothing else is added. Leave chunky, or blend part or all of it for a creamier soup (vent the blender lid).
+3. Stir in 1/2 tsp (3 g) salt; 1/8 tsp ground black pepper; 1 Tbsp rice vinegar, simmered in for the last 2 minutes and keep the soup at a steady simmer for 2 more minutes so everything added is cooked (neutropenia rule: no raw herbs, juice or spices added after the heat is off). Nothing else is added. Leave chunky, or blend part or all of it for a creamier soup (vent the blender lid).
 4. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid (A24). Cup volumes are approximate; the gram weights are what was audited.
 
 ## Label checks (required when shopping)
@@ -38,6 +42,21 @@
 ## Auditor changes vs. the submitted version
 
 - Added salt, ⅛ tsp black pepper and 1 tbsp rice vinegar for flavor (+≈ 0.01 g fat per batch).
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+
+- Finishers (salt, pepper, vinegar/bottled citrus, fresh herbs) now simmer for the last 2 minutes instead of being stirred in off the heat.
+
+- Finishers (salt, pepper, vinegar/bottled citrus, fresh herbs) now simmer for the last 2 minutes instead of being stirred in off the heat.
+
+Handling rules for this recipe:
+
+- **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -51,7 +70,7 @@
 | 800 g (about 3.5 cups) water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | 1/2 tsp (3 g) salt | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/8 tsp ground black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
-| 1 Tbsp rice vinegar, stirred in at the end | 14.9 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 1 Tbsp rice vinegar, simmered in for the last 2 minutes | 14.9 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | **Whole batch** | **1466** | | | **1.414** |
 | **Per serving (÷ 4)** | **≈ 367** | | | **0.354** |
 

@@ -137,5 +137,60 @@ class Specs(unittest.TestCase):
             self.assertIn(r.category, fa.CATEGORY_TITLES, r.slug)
 
 
+
+class Neutropenic(unittest.TestCase):
+    """NFS guardrails (#User neutropenia update, 2026-12-02)."""
+    import nfs as _nfs
+
+    def _r(self, slug, ings, steps):
+        r = Recipe(slug=slug, title=slug, category="sides-and-salads", servings=1, serving_desc="t",
+                   origin="test", ingredients=ings, steps=steps)
+        return r
+
+    def test_fresh_juice_is_swapped_to_pasteurized(self):
+        r = self._r("t-juice", [I("1 Tbsp fresh lime juice", "09160", 15)], ["Simmer it."])
+        fa.apply_neutropenic_overlay(r)
+        self.assertEqual(r.ingredients[0].ndb, "09161")
+        self.assertIn("pasteurized", r.ingredients[0].text)
+
+    def test_unreviewed_recipe_is_on_hold(self):
+        r = self._r("t-unreviewed-slug", [I("100 g canned peaches", "09237", 100)], ["Open the can."])
+        self.assertEqual(self._nfs.screen(r, fa.usda())["verdict"], "N-HOLD")
+
+    def test_manual_verdicts(self):
+        h = self._nfs.handling()
+        try:
+            h["t-a"] = {"raw_ndbs": ["09316"]}          # raw strawberries
+            h["t-b"] = {"raw_ndbs": ["09040"]}          # peeled banana only
+            h["t-c"] = {"raw_ndbs": []}
+            h["t-d"] = {"raw_ndbs": [], "frozen_uncooked": True}
+            h["t-e"] = {"raw_ndbs": []}                 # sprouts are OUT even if "cooked"
+            berries = [I("berries", "09316", 100)]
+            self.assertEqual(self._nfs.screen(self._r("t-a", berries, []), fa.usda())["verdict"], "N-HOLD")
+            self.assertEqual(self._nfs.screen(self._r("t-b", [I("banana", "09040", 100)], []), fa.usda())["verdict"],
+                             "N-CARE-TEAM")
+            self.assertEqual(self._nfs.screen(self._r("t-c", berries, []), fa.usda())["verdict"], "N-OK")
+            self.assertEqual(self._nfs.screen(self._r("t-d", berries, []), fa.usda())["verdict"], "N-HOLD")
+            self.assertEqual(self._nfs.screen(self._r("t-e", [I("sprouts", "11043", 50)], []), fa.usda())["verdict"],
+                             "N-HOLD")
+        finally:
+            for k in ("t-a", "t-b", "t-c", "t-d", "t-e"):
+                h.pop(k, None)
+
+    def test_every_ingredient_classified_and_every_page_has_hold_banner(self):
+        approved, _ = fa.load_specs()
+        classes = self._nfs.classes()
+        for r in approved:
+            for i in r.ingredients:
+                self.assertIn(i.ndb, classes, f"{r.slug}: {i.ndb} has no NFS class")
+            page = fa.render_recipe(r)
+            self.assertIn("NEUTROPENIA HOLD", page.split("\n", 3)[2], r.slug)
+        self.assertIn("NEUTROPENIA HOLD", fa.render_index(approved))
+
+    def test_no_raw_juice_left(self):
+        approved, _ = fa.load_specs()
+        for r in approved:
+            self.assertFalse([i for i in r.ingredients if i.ndb in fa.JUICE_SWAP], r.slug)
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

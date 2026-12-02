@@ -1,6 +1,10 @@
 # Banana-Strawberry 'Nice Cream'
 
-🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.31 g total fat** per serving · saturated fat 0.10 g · cholesterol 0.5 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** 🟠 **N-CARE-TEAM** — contains washed and peeled raw produce; only if the care team allows raw produce. *(source: manual (E))*
+
+**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.31 g total fat** per serving · saturated fat 0.10 g · cholesterol 0.5 mg
 
 Soft-serve texture from frozen fruit alone — no cocoa, no whipped topping.
 
@@ -23,7 +27,7 @@ Soft-serve texture from frozen fruit alone — no cocoa, no whipped topping.
 ## Method
 
 1. Freeze banana coins on a parchment-lined tray at least 2 hours.
-2. Blend bananas, strawberries, milk and vanilla, scraping down often, until it looks like soft-serve.
+2. Simmer the frozen strawberries in a small covered pan for 5 minutes, until they collapse and bubble; chill. Blend the bananas, cooked strawberries, milk and vanilla, scraping down often, until it looks like soft-serve.
 3. Eat immediately, or freeze 30 minutes for a firmer scoop. Divide into 3 portions.
 
 ## Why it tastes good without fat
@@ -38,6 +42,23 @@ Frozen banana's pectin whips into a creamy texture; strawberries add tartness an
 
 - Cocoa powder (13.7 g fat/100 g) and 'fat-free' whipped topping (5 g fat/100 g; hydrogenated oils) removed — both hard-banned.
 - Yield drops from 5 to 3 half-cups without the whipped topping.
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: 🟠 **N-CARE-TEAM** — contains washed and peeled raw produce; only if the care team allows raw produce.
+
+Items eaten without being cooked in this recipe:
+
+- 2 medium bananas, sliced and frozen — class **PEEL**; banana: wash, hand-peel; care-team dependent raw
+
+- The strawberries are cooked; the banana is washed, hand-peeled and frozen raw (care-team dependent).
+
+- The strawberries are cooked; the banana is washed, hand-peeled and frozen raw (care-team dependent).
+
+Handling rules for this recipe:
+
+- **Dairy:** pasteurized, sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
 

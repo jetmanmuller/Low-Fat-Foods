@@ -1,6 +1,10 @@
 # Apple Skim-Milk Semolina Porridge
 
-🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.48 g total fat** per serving · saturated fat 0.12 g · cholesterol 2.0 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+
+**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.48 g total fat** per serving · saturated fat 0.12 g · cholesterol 2.0 mg
 
 > ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
 
@@ -24,12 +28,24 @@
 
 ## Method
 
-1. Weigh enriched refined semolina DRY, not whole-wheat flour or a cereal blend. Dice the weighed raw apple. Simmer apple in the water until tender, add milk; whisk in semolina gradually and cook gently, stirring, until smooth and fully cooked (about 5–10 minutes; follow product directions). Add measured cinnamon. No butter, syrup or extra seasonings.
+1. Weigh enriched refined semolina DRY, not whole-wheat flour or a cereal blend. Dice the weighed raw apple. Simmer apple in the water until tender, add milk; whisk in semolina gradually and cook gently, stirring, until smooth and fully cooked (about 5–10 minutes; follow product directions). Whisk in the measured cinnamon and cook 1 more minute. No butter, syrup or extra seasonings.
 
 ## Label checks (required when shopping)
 
 - **30 g semolina** — plain enriched (refined) semolina; weigh DRY
 - **100 g milk** — fat free / skim, 0 g total fat
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+
+
+Handling rules for this recipe:
+
+- **Dairy:** pasteurized, sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
 

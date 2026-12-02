@@ -1,6 +1,10 @@
 # Ginger-Lime Rice-Noodle Vegetable Bowl
 
-🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.44 g total fat** per serving · saturated fat 0.08 g · cholesterol 0.0 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ⛔ **N-HOLD** — do not use during neutropenia as written. *(source: automatic first pass (provisional — pending manual review))*
+
+**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.46 g total fat** per serving · saturated fat 0.08 g · cholesterol 0.0 mg
 
 > ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
 
@@ -12,7 +16,7 @@
 | **Proposed by** | Agent C (C6/C7, v3), C-M5 |
 | **Original source** | recipes/agent-C-v3-recipes.json @ 4c0f437, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 130 g rice noodles (59%), 100 g cabbage (23%), 20 g carrots (11%) |
+| **Biggest fat contributors** | 130 g rice noodles (57%), 100 g cabbage (22%), 20 g carrots (11%) |
 
 ## Ingredients
 
@@ -21,12 +25,37 @@
 - 20 g carrots, raw
 - 2 g ginger root, raw
 - 2 g garlic, raw
-- 10 g lime juice, raw
+- 10 g bottled lime juice (commercially pasteurized — not fresh-squeezed)
 - 50 g water, tap
 
 ## Method
 
 1. Use plain egg-free, soy-free rice noodles with no oil; weigh AFTER cooking. Weigh vegetables RAW; steam cabbage/carrot until tender, water-soften garlic/ginger, toss with noodles and lime. No soy sauce or added dressing.
+
+## Auditor changes vs. the submitted version
+
+- Neutropenia: “10 g lime juice, raw” → bottled lime juice (commercially pasteurized — not fresh-squeezed) (USDA `09161`); fat recomputed.
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ⛔ **N-HOLD** — do not use during neutropenia as written.
+
+Items eaten without being cooked in this recipe:
+
+- 100 g cabbage, raw — class **NEVER-RAW**
+- 20 g carrots, raw — class **WASHED-RAW**
+- 2 g ginger root, raw — class **WASHED-RAW**
+- 2 g garlic, raw — class **WASHED-RAW**
+
+- Not yet manually reviewed for neutropenia (automatic first pass suggests N-HOLD); on hold until E confirms the cooking of every ingredient.
+
+
+Handling rules for this recipe:
+
+- **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -37,11 +66,11 @@
 | 20 g carrots, raw | 20.0 | Carrots, raw (`11124`) | 0.24 | 0.048 |
 | 2 g ginger root, raw | 2.0 | Ginger root, raw (`11216`) | 0.75 | 0.015 |
 | 2 g garlic, raw | 2.0 | Garlic, raw (`11215`) | 0.50 | 0.010 |
-| 10 g lime juice, raw | 10.0 | Lime juice, raw (`09160`) | 0.07 | 0.007 |
+| 10 g bottled lime juice (commercially pasteurized — not fresh-squeezed) | 10.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.023 |
 | 50 g water, tap | 50.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| **Whole batch** | **314** | | | **0.440** |
-| **Per serving (÷ 1)** | **≈ 314** | | | **0.440** |
+| **Whole batch** | **314** | | | **0.456** |
+| **Per serving (÷ 1)** | **≈ 314** | | | **0.456** |
 
-**Dry-basis cross-check:** 0.483 g per serving when each cooked legume, couscous, soba or rice noodle is counted at the higher of its cooked USDA value or its dry USDA value ÷ cooking yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). USDA's cooked and dry entries don't always agree, so a recipe must pass on both bases.
+**Dry-basis cross-check:** 0.499 g per serving when each cooked legume, couscous, soba or rice noodle is counted at the higher of its cooked USDA value or its dry USDA value ÷ cooking yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). USDA's cooked and dry entries don't always agree, so a recipe must pass on both bases.
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

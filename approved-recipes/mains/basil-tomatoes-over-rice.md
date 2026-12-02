@@ -1,6 +1,10 @@
 # Basil Tomatoes over White Rice
 
-🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.36 g total fat** per serving · saturated fat 0.08 g · cholesterol 0.0 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+
+**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.36 g total fat** per serving · saturated fat 0.08 g · cholesterol 0.0 mg
 
 | | |
 |---|---|
@@ -23,7 +27,7 @@
 
 ## Method
 
-1. Toss tomatoes with garlic, basil, pepper and salt. Let stand at least 1 hour at room temperature (or 30 minutes chilled) so the tomatoes release their juices.
+1. Simmer the tomatoes with the garlic, basil, pepper and salt in a covered nonstick pan for 8–10 minutes, until soft and saucy.
 2. Spoon tomatoes and all their juice over warm rice.
 
 ## Why it tastes good without fat
@@ -33,6 +37,17 @@ Salted tomatoes make their own 'dressing' that soaks into the rice.
 ## Auditor changes vs. the submitted version
 
 - Rice reduced from ¾ cup to ½ cup per serving (submitted version computed 0.52 g).
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+
+
+Handling rules for this recipe:
+
+- **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
+- **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
 

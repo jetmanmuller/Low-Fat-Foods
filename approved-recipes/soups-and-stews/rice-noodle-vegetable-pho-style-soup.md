@@ -1,6 +1,12 @@
 # Rice-Noodle Vegetable Pho-Style Soup
 
-🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.39 g total fat** per serving · saturated fat 0.09 g · cholesterol 0.0 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ⛔ **N-HOLD** — do not use during neutropenia as written. *(source: automatic first pass (provisional — pending manual review))*
+
+**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.40 g total fat** per serving · saturated fat 0.10 g · cholesterol 0.0 mg
+
+> ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
 
 | | |
 |---|---|
@@ -10,7 +16,7 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 4 oz dry rice sticks (113 g) (40%), 2 cups bok choy cabbage (18%), 1 cup bean sprouts mung beans (12%) |
+| **Biggest fat contributors** | 4 oz dry rice sticks (113 g) (39%), 2 cups bok choy cabbage (17%), 1 cup bean sprouts mung beans (12%) |
 
 ## Ingredients
 
@@ -25,7 +31,7 @@
 - 1 cup bean sprouts mung beans, mature seeds (104 g)
 - 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g)
 - 1/2 cup coriander (cilantro) leaves, raw (8 g)
-- 2 Tbsp lime juice, raw (30 g)
+- 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g)
 
 ## Method
 
@@ -36,6 +42,29 @@
 ## Label checks (required when shopping)
 
 - **2 Tbsp low-sodium soy sauce (32 g)** — low-sodium soy sauce, 0 g fat, no sesame oil
+
+## Auditor changes vs. the submitted version
+
+- Neutropenia: “2 Tbsp lime juice, raw (30 g)” → bottled lime juice (commercially pasteurized — not fresh-squeezed) (USDA `09161`); fat recomputed.
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ⛔ **N-HOLD** — do not use during neutropenia as written.
+
+Items eaten without being cooked in this recipe:
+
+- 1 cup bean sprouts mung beans, mature seeds (104 g) — class **OUT** (OUT); raw sprouts are OUT (FDA/MSK); omit
+- 1/2 cup coriander (cilantro) leaves, raw (8 g) — class **NEVER-RAW** (raw (added after cooking))
+
+- Not yet manually reviewed for neutropenia (automatic first pass suggests N-HOLD); on hold until E confirms the cooking of every ingredient.
+
+
+Handling rules for this recipe:
+
+- **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -52,8 +81,8 @@
 | 1 cup bean sprouts mung beans, mature seeds (104 g) | 104.0 | Mung beans, mature seeds, sprouted, raw (`11043`) | 0.18 | 0.187 |
 | 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
 | 1/2 cup coriander (cilantro) leaves, raw (8 g) | 8.0 | Coriander (cilantro) leaves, raw (`11165`) | 0.52 | 0.042 |
-| 2 Tbsp lime juice, raw (30 g) | 30.0 | Lime juice, raw (`09160`) | 0.07 | 0.021 |
-| **Whole batch** | **2046** | | | **1.564** |
-| **Per serving (÷ 4)** | **≈ 512** | | | **0.391** |
+| 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) | 30.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.069 |
+| **Whole batch** | **2046** | | | **1.612** |
+| **Per serving (÷ 4)** | **≈ 512** | | | **0.403** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

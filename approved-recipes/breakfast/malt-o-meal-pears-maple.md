@@ -1,6 +1,10 @@
 # Malt-O-Meal with Pears & Maple
 
-🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.31 g total fat** per serving · saturated fat 0.03 g · cholesterol 0.0 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+
+**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.31 g total fat** per serving · saturated fat 0.03 g · cholesterol 0.0 mg
 
 | | |
 |---|---|
@@ -21,13 +25,24 @@
 
 ## Method
 
-1. Cook the Malt-O-Meal with water per the box (3 Tbsp dry plus about 1 cup water gives 1 cup cooked).
-2. Top with the diced juice-pack pears, maple syrup and cinnamon.
+1. Cook the Malt-O-Meal with water per the box (3 Tbsp dry plus about 1 cup water gives 1 cup cooked), stirring in the cinnamon while it cooks.
+2. Top with the diced juice-pack pears and maple syrup.
 
 ## Label checks (required when shopping)
 
 - **1 cup cooked malt-o-meal** — original plain Malt-O-Meal, 0 g fat
 - **1/2 cup diced with juice pears** — pears packed in 100% juice, 0 g fat
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+
+
+Handling rules for this recipe:
+
+- **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
+- **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
 

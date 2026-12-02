@@ -1,6 +1,10 @@
 # Citrus-Ginger Vinaigrette (oil-free, soy-free)
 
-🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.04 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+
+**Fat screen:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.03 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
 
 | | |
 |---|---|
@@ -10,14 +14,14 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 1/2 cup orange juice (75%), 1 Tbsp grated ginger root (14%), 2 Tbsp lime juice (6%) |
+| **Biggest fat contributors** | 1/2 cup pasteurized carton orange juice (not fresh-squeezed) (124 g) (53%), 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) (25%), 1 Tbsp grated ginger root (16%) |
 
 ## Ingredients
 
-- 1/2 cup orange juice, raw (124 g)
+- 1/2 cup pasteurized carton orange juice (not fresh-squeezed) (124 g)
 - 1/2 Tbsp cornstarch (4 g)
 - 3 Tbsp vinegar, cider (45 g)
-- 2 Tbsp lime juice, raw (30 g)
+- 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g)
 - 1 Tbsp honey (21 g)
 - 1 Tbsp grated ginger root, raw (6 g)
 - 1 clove garlic, raw (3 g)
@@ -25,23 +29,39 @@
 
 ## Method
 
-1. Whisk the cornstarch into the cold orange juice. Bring to a boil and stir 30 s until slightly glossy.
-2. Off the heat, whisk in the vinegar, lime juice, honey, grated ginger, garlic and salt.
-3. Chill. Good on cabbage slaw, cucumber salad or cold rice noodles.
+1. Whisk the cornstarch into the cold orange juice. Add the grated ginger and garlic, bring to a boil and stir 1 minute until slightly glossy.
+2. Off the heat, whisk in the vinegar, lime juice, honey and salt.
+3. Chill. Good on cooked, chilled rice noodles or steamed vegetables.
+
+## Auditor changes vs. the submitted version
+
+- Neutropenia: “1/2 cup orange juice, raw (124 g)” → pasteurized carton orange juice (not fresh-squeezed) (USDA `09209`); fat recomputed.
+- Neutropenia: “2 Tbsp lime juice, raw (30 g)” → bottled lime juice (commercially pasteurized — not fresh-squeezed) (USDA `09161`); fat recomputed.
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+
+
+Handling rules for this recipe:
+
+- **Honey:** commercially pasteurized honey only (check the label). Raw or unpasteurized honey is out.
+- **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1/2 cup orange juice, raw (124 g) | 124.0 | Orange juice, raw (`09206`) | 0.20 | 0.248 |
+| 1/2 cup pasteurized carton orange juice (not fresh-squeezed) (124 g) | 124.0 | Orange juice, chilled, includes from concentrate (`09209`) | 0.12 | 0.149 |
 | 1/2 Tbsp cornstarch (4 g) | 4.0 | Cornstarch (`20027`) | 0.05 | 0.002 |
 | 3 Tbsp vinegar, cider (45 g) | 45.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 2 Tbsp lime juice, raw (30 g) | 30.0 | Lime juice, raw (`09160`) | 0.07 | 0.021 |
+| 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) | 30.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.069 |
 | 1 Tbsp honey (21 g) | 21.0 | Honey (`19296`) | 0.00 | 0.000 |
 | 1 Tbsp grated ginger root, raw (6 g) | 6.0 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
 | 1 clove garlic, raw (3 g) | 3.0 | Garlic, raw (`11215`) | 0.50 | 0.015 |
 | 1/8 tsp salt, table (0.75 g) | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
-| **Whole batch** | **234** | | | **0.331** |
-| **Per serving (÷ 8)** | **≈ 29** | | | **0.041** |
+| **Whole batch** | **234** | | | **0.280** |
+| **Per serving (÷ 8)** | **≈ 29** | | | **0.035** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

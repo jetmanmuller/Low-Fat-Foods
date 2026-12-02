@@ -1,6 +1,10 @@
 # Oil-Free Ratatouille
 
-🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.46 g total fat** per serving · saturated fat 0.10 g · cholesterol 0.0 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+
+**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.46 g total fat** per serving · saturated fat 0.10 g · cholesterol 0.0 mg
 
 > ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
 
@@ -30,12 +34,23 @@
 ## Method
 
 1. Water-sauté the onion and garlic 4 min. Add the eggplant and peppers with 1/4 cup water, cover and cook 8 min.
-2. Add the zucchini, tomatoes and thyme. Simmer uncovered 20 min until thick, then finish with basil and salt.
+2. Add the zucchini, tomatoes and thyme. Simmer uncovered 20 min until thick, then stir in the basil and salt and simmer 2 more minutes.
 3. Classic ratatouille uses 1/3 to 1/2 cup olive oil, so this version cuts at least 70 g of fat.
 
 ## Label checks (required when shopping)
 
 - **1 can (14.5 oz) tomatoes** — no-salt-added canned tomatoes, 0 g fat, no oil
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+
+
+Handling rules for this recipe:
+
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
 

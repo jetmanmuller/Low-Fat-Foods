@@ -1,6 +1,10 @@
 # Lemon Yogurt Chiffon (sugar-free gelatin)
 
-🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.12 g total fat** per serving · saturated fat 0.07 g · cholesterol 1.2 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ⛔ **N-HOLD** — do not use during neutropenia as written. *(source: automatic first pass (provisional — pending manual review))*
+
+**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.11 g total fat** per serving · saturated fat 0.07 g · cholesterol 1.2 mg
 
 | | |
 |---|---|
@@ -10,13 +14,13 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 1 cup plain skim yogurt (245 g) (91%), 1 Tbsp lemon juice (7%), 1 tsp zest lemon peel (1%) |
+| **Biggest fat contributors** | 1 cup plain skim yogurt (245 g) (96%), 1 Tbsp bottled lemon juice (commercially pasteurized (2%), 1 tsp zest lemon peel (1%) |
 
 ## Ingredients
 
 - 1 small box lemon (0.3 oz) gelatin desserts, dry mix (10 g)
 - 1 cup boiling water (237 g)
-- 1 Tbsp lemon juice, raw (15 g)
+- 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g)
 - 1 tsp zest lemon peel, raw (2 g)
 - 1 cup plain skim yogurt (245 g)
 
@@ -30,16 +34,38 @@
 - **1 small box lemon (0.3 oz) gelatin desserts** — sugar-free gelatin mix, 0 g fat
 - **1 cup plain skim yogurt (245 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
 
+## Auditor changes vs. the submitted version
+
+- Neutropenia: “1 Tbsp lemon juice, raw (15 g)” → bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (USDA `09153`); fat recomputed.
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ⛔ **N-HOLD** — do not use during neutropenia as written.
+
+Items eaten without being cooked in this recipe:
+
+- 1 tsp zest lemon peel, raw (2 g) — class **WASHED-RAW**
+
+- Not yet manually reviewed for neutropenia (automatic first pass suggests N-CARE-TEAM); on hold until E confirms the cooking of every ingredient.
+
+
+Handling rules for this recipe:
+
+- **Dairy:** pasteurized, sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
+
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 small box lemon (0.3 oz) gelatin desserts, dry mix (10 g) | 10.0 | Gelatin desserts, dry mix, reduced calorie, with aspartame (`19175`) | 0.00 | 0.000 |
 | 1 cup boiling water (237 g) | 237.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1 Tbsp lemon juice, raw (15 g) | 15.0 | Lemon juice, raw (`09152`) | 0.24 | 0.036 |
+| 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
 | 1 tsp zest lemon peel, raw (2 g) | 2.0 | Lemon peel, raw (`09156`) | 0.30 | 0.006 |
 | 1 cup plain skim yogurt (245 g) | 245.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.441 |
-| **Whole batch** | **509** | | | **0.483** |
-| **Per serving (÷ 4)** | **≈ 127** | | | **0.121** |
+| **Whole batch** | **509** | | | **0.458** |
+| **Per serving (÷ 4)** | **≈ 127** | | | **0.114** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

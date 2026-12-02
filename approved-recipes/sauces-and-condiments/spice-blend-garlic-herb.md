@@ -1,6 +1,10 @@
 # Spice Blend: All-Purpose Garlic-Herb
 
-🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.02 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+
+**Fat screen:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.02 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
 
 | | |
 |---|---|
@@ -26,6 +30,19 @@
 1. Mix and store airtight. Dry the lemon zest at 200 °F for 20 min first. The bulk is garlic powder (0.73 % fat) and onion powder (1.04 %), which are the lowest-fat dried seasonings.
 2. The dried herbs add flavor at about 4–5 % fat. Lemon peel is dried in a low oven.
 3. Avoid the seed spices: celery seed, mustard seed, cumin, coriander seed, nutmeg and mace are 15–36 % fat.
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+
+- Neutropenia: use this blend only in dishes that are cooked after it is added — never sprinkle it on finished food (dried spices can carry Salmonella).
+
+- Neutropenia: use this blend only in dishes that are cooked after it is added — never sprinkle it on finished food (dried spices can carry Salmonella).
+
+Handling rules for this recipe:
+
+- **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
 

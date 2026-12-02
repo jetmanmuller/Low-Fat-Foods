@@ -17,8 +17,8 @@ L_BEANS = ("cooked from dry, or canned with no oil/lard — drain and rinse, the
 WATER = lambda g=800: I(f"{g} g (about {round(g/237*4)/4:g} cups) water", "14411", g)
 SALT = I("1/2 tsp (3 g) salt", "02047", 3)
 PEPPER = I("1/8 tsp ground black pepper", "02030", 0.29)
-VINEGAR = I("1 Tbsp cider vinegar, stirred in at the end", "02048", 14.9)
-LIME = I("1 Tbsp lime juice, stirred in at the end", "09160", 15.4)
+VINEGAR = I("1 Tbsp cider vinegar, simmered in for the last 2 minutes", "02048", 14.9)
+LIME = I("1 Tbsp lime juice, simmered in for the last 2 minutes", "09160", 15.4)
 
 FRESH_HERBS = {"02044", "11165", "11297", "02045", "02065", "11156"}   # stirred in at the end
 
@@ -36,8 +36,9 @@ def soup_steps(ingredients, finisher):
     if legumes:
         steps.append(f"Add {_names(legumes)} for the last 5 minutes to heat through.")
     end = [SALT, PEPPER, finisher] + herbs
-    steps.append(f"Off the heat stir in {_names(end)}. Nothing else is added. Leave chunky, or blend part or all "
-                 f"of it for a creamier soup (vent the blender lid).")
+    steps.append(f"Stir in {_names(end)} and keep the soup at a steady simmer for 2 more minutes so everything "
+                 f"added is cooked (neutropenia rule: no raw herbs, juice or spices added after the heat is off). "
+                 f"Nothing else is added. Leave chunky, or blend part or all of it for a creamier soup (vent the blender lid).")
     steps.append("Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids "
                  "and liquid (A24). Cup volumes are approximate; the gram weights are what was audited.")
     return steps
@@ -78,7 +79,7 @@ RECIPES = [
         I("240 g (1 cup) no-salt-added canned diced tomatoes with juice", "11885", 240, label=L_TOM),
         I("120 g (≈ ¾ cup) chopped onion", "11282", 120),
         I("8 g (≈ 3 cloves) garlic, minced", "11215", 8),
-        I("4 g (≈ 8 leaves) fresh basil, torn, added at the end", "02044", 4),
+        I("4 g (≈ 8 leaves) fresh basil, torn, simmered in for the last 2 minutes", "02044", 4),
     ], summary="Rustic Tuscan-style bean soup with no olive oil.",
         flavor="Mash a ladleful of beans against the pot to thicken; basil goes in last for aroma."),
     soup("lentil-carrot-cabbage-soup", "Lentil, Carrot & Cabbage Soup", [
@@ -146,7 +147,7 @@ RECIPES = [
         I("400 g (≈ 3 cups) peeled, cubed turnip", "11564", 400),
         I("120 g (≈ ¾ cup) chopped onion", "11282", 120),
         I("8 g (≈ 3 cloves) garlic", "11215", 8),
-    ], origin="Agent A (A8)", finisher=I("1 Tbsp lemon juice, stirred in at the end", "09152", 15.25),
+    ], origin="Agent A (A8)", finisher=I("1 Tbsp lemon juice, simmered in for the last 2 minutes", "09152", 15.25),
         summary="A spring-green purée; turnip gives body like potato.",
         flavor="Blend smooth and finish with lemon — the classic asparagus pairing."),
     soup("turnip-lentil-stew", "Turnip & Lentil Stew", [
@@ -203,7 +204,7 @@ RECIPES = [
         I("150 g (≈ 1 cup) chopped carrot", "11124", 150),
         I("10 g (≈ 1 Tbsp) grated fresh ginger", "11216", 10),
         I("8 g (≈ 3 cloves) garlic", "11215", 8),
-    ], origin="Agent A (A11)", finisher=I("1 Tbsp rice vinegar, stirred in at the end", "02048", 14.9)),
+    ], origin="Agent A (A11)", finisher=I("1 Tbsp rice vinegar, simmered in for the last 2 minutes", "02048", 14.9)),
     soup("cilantro-lime-black-bean-tomato-soup", "Cilantro-Lime Black Bean & Tomato Soup", [
         I("160 g (≈ ⅞ cup) cooked black beans, drained", "16015", 160, label=L_BEANS),
         I("200 g (≈ ¾ cup) no-salt-added canned tomatoes with juice", "11885", 200, label=L_TOM),

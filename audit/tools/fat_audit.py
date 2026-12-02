@@ -23,6 +23,7 @@ Pass rule (see audit/AUDIT_STANDARD.md):
 from __future__ import annotations
 
 import csv
+import json
 import glob
 import importlib.util
 import os
@@ -298,6 +299,87 @@ class Recipe:
 # ---------------------------------------------------------------------------
 # Loading specs
 # ---------------------------------------------------------------------------
+# ---------------------------------------------------------------------------
+# Neutropenia overlay (#User update 2026-12-02 22:07Z: chemotherapy-induced neutropenia)
+# ---------------------------------------------------------------------------
+# Fresh-squeezed citrus juice is unpasteurized -> always swapped for the commercially pasteurized bottled/carton product.
+JUICE_SWAP = {
+    "09152": ("09153", "lemon juice", "bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed)"),
+    "09160": ("09161", "lime juice", "bottled lime juice (commercially pasteurized — not fresh-squeezed)"),
+    "09206": ("09209", "orange juice", "pasteurized carton orange juice (not fresh-squeezed)"),
+}
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import nfs  # noqa: E402
+
+
+def neutro_overlay():
+    return nfs.handling()
+
+
+def _swap_juice(r):
+    for ing in r.ingredients:
+        if ing.ndb in JUICE_SWAP:
+            new_ndb, word, phrase = JUICE_SWAP[ing.ndb]
+            old_text = ing.text
+            txt = _re.sub(r"\b(fresh(ly)?[- ]squeezed|fresh)\s+", "", ing.text, flags=_re.I)
+            txt = _re.sub(r",?\s*raw\b", "", txt, flags=_re.I)
+            if _re.search(word, txt, _re.I):
+                txt = _re.sub(word, phrase, txt, count=1, flags=_re.I)
+            else:
+                txt = f"{txt} — {phrase}"
+            ing.ndb, ing.text = new_ndb, txt
+            r.changes.append(f"Neutropenia: “{old_text}” → {phrase} (USDA `{new_ndb}`); fat recomputed.")
+            r.steps = [_re.sub(r"\bfresh(ly)?[- ]squeezed\s+|\bfresh\s+(?=(lemon|lime|orange) juice)", "bottled ", st,
+                               flags=_re.I) for st in r.steps]
+
+
+def apply_neutropenic_overlay(r):
+    """Global juice swap + per-recipe manual handling edits from audit/specs/neutropenic_handling.json."""
+    _swap_juice(r)
+    o = neutro_overlay().get(r.slug)
+    if not o:
+        return
+    for old, new in o.get("swap", {}).items():
+        hit = [i for i in r.ingredients if i.ndb == old]
+        if not hit:
+            raise ValueError(f"{r.slug}: neutropenic swap {old} not found")
+        for i in hit:
+            new_ndb, new_text, *g_ = new if isinstance(new, list) else [new, None]
+            r.changes.append(f"Neutropenia: “{i.text}” → “{new_text or i.text}” (USDA `{new_ndb}`).")
+            i.ndb = new_ndb
+            if new_text:
+                i.text = new_text
+            if g_:
+                i.grams = float(g_[0])
+    for ndb in o.get("remove", []):
+        before = len(r.ingredients)
+        gone = [i.text for i in r.ingredients if i.ndb == ndb]
+        r.ingredients = [i for i in r.ingredients if i.ndb != ndb]
+        if len(r.ingredients) == before:
+            raise ValueError(f"{r.slug}: neutropenic remove {ndb} not found")
+        r.changes.append(f"Neutropenia: removed {', '.join(gone)}.")
+    for old, new in o.get("text", []):
+        hit = [i for i in r.ingredients if old in i.text]
+        if not hit:
+            raise ValueError(f"{r.slug}: neutropenic ingredient text {old!r} not found")
+        for i in hit:
+            i.text = i.text.replace(old, new)
+    for old, new in o.get("step_edits", []):
+        idx = [k for k, st in enumerate(r.steps) if old in st]
+        if not idx:
+            raise ValueError(f"{r.slug}: neutropenic step edit {old!r} not found")
+        for k in idx:
+            r.steps[k] = r.steps[k].replace(old, new)
+    for k in sorted(o.get("drop_steps", []), reverse=True):
+        del r.steps[k]
+    r.steps += o.get("add_steps", [])
+    if o.get("title"):
+        r.changes.append(f"Neutropenia: retitled from “{r.title}”.")
+        r.title = o["title"]
+    if o.get("change"):
+        r.changes.append("Neutropenia: " + o["change"])
+
+
 def load_specs():
     approved, rejected = [], []
     global EXTERNAL
@@ -311,6 +393,7 @@ def load_specs():
         spec.loader.exec_module(mod)
         for r in getattr(mod, "RECIPES", []):
             r._batch = name
+            apply_neutropenic_overlay(r)
             approved.append(r)
         for r in getattr(mod, "REJECTED", []):
             r._batch = name
@@ -392,8 +475,10 @@ DISCLAIMER = (
 def render_recipe(r: Recipe):
     t = r.totals()
     v = r.verdict()
-    out = [f"# {r.title}", ""]
-    out.append(f"{badge(v)} — estimated **{g(t['fat'], 2)} g total fat** per serving "
+    ns = nfs.screen(r, usda())
+    out = [f"# {r.title}", "", nfs.HOLD_BANNER.format(rel="../../"), "",
+           f"**Neutropenic screen:** {nfs.BADGE[ns['verdict']]}. *(source: {ns['source']})*", ""]
+    out.append(f"**Fat screen:** {badge(v)} — estimated **{g(t['fat'], 2)} g total fat** per serving "
                f"· saturated fat {g(t['sat'], 2)} g · cholesterol "
                f"{(g(t['chol'], 1) + ' mg') if t['chol'] is not None else 'not listed in USDA for every ingredient'}")
     out.append("")
@@ -437,6 +522,18 @@ def render_recipe(r: Recipe):
         out += [f"- {c}" for c in r.changes]
     if r.notes:
         out += ["", "## Notes", ""] + [f"- {n}" for n in r.notes]
+    out += ["", "## Neutropenic food-safety screen (preliminary)", "", f"Verdict: {nfs.BADGE[ns['verdict']]}.", ""]
+    if ns["items"]:
+        out += ["Items eaten without being cooked in this recipe:", ""]
+        out += [f"- {t} — class **{c}**" + (f" ({how})" if how != "raw" else "") + (f"; {note}" if note else "")
+                for _, t, c, note, how in ns["items"]]
+        out.append("")
+    if ns["reasons"]:
+        out += [f"- {x}" for x in ns["reasons"]] + [""]
+    man = nfs.handling().get(r.slug, {})
+    for n in (man.get("notes") or []):
+        out.append(f"- {n}")
+    out += ["", "Handling rules for this recipe:", ""] + [f"- {x}" for x in nfs.handling_lines(r)]
     out += ["", "## Fat audit (USDA SR28, line by line)", "", ingredient_table(r), "", DISCLAIMER, ""]
     return "\n".join(out)
 
@@ -457,21 +554,28 @@ def render_index(approved):
         "- 🟡 **FAT-FREE** — computed < 0.50 g fat per serving (same number as the FDA “fat free” cut-off)",
         "- ⚠️ — 0.40 g or more: measure portions carefully",
         "",
-        f"**{len(approved)} approved recipes.**",
+        f"**{len(approved)} recipes passed the fat screen.**",
         "",
     ]
+    ns = {r.slug: nfs.screen(r, usda())["verdict"] for r in approved}
+    cnt = {k: sum(1 for v in ns.values() if v == k) for k in ("N-OK", "N-CARE-TEAM", "N-HOLD")}
+    out[2:2] = [nfs.HOLD_BANNER.format(rel="../"), "",
+                f"**Neutropenic screen (preliminary): {cnt['N-OK']} N-OK · {cnt['N-CARE-TEAM']} N-CARE-TEAM · "
+                f"{cnt['N-HOLD']} N-HOLD.** N-OK means no raw-produce concern was found in the method under the stated "
+                f"handling; it is **not** a clearance. N-HOLD recipes must not be used during neutropenia as written.", ""]
     for cat, title in CATEGORY_TITLES.items():
         rs = sorted([r for r in approved if r.category == cat], key=lambda r: r.totals()["fat"])
         if not rs:
             continue
-        out += [f"## {title}", "", "| Recipe | Tier | Fat / serving | Sat fat | Serving | Proposed by |",
-                "|---|---|---:|---:|---|---|"]
+        out += [f"## {title}", "", "| Recipe | Neutropenic screen | Tier | Fat / serving | Sat fat | Serving | Proposed by |",
+                "|---|---|---|---:|---:|---|---|"]
         for r in rs:
             t = r.totals()
             v = r.verdict()
             tier = "🟢 TRACE" if v == "TRACE" else "🟡 FAT-FREE"
             warn = " ⚠️" if r.screened_fat() >= NEAR_LIMIT else ""
-            out.append(f"| [{r.title}]({cat}/{r.slug}.md) | {tier} | {g(t['fat'])} g{warn} | "
+            nv = {"N-OK": "✅ N-OK (prelim.)", "N-CARE-TEAM": "🟠 N-CARE-TEAM", "N-HOLD": "⛔ N-HOLD"}[ns[r.slug]]
+            out.append(f"| [{r.title}]({cat}/{r.slug}.md) | {nv} | {tier} | {g(t['fat'])} g{warn} | "
                        f"{g(t['sat'])} g | {r.serving_desc} | {r.origin.split(' — ')[0]} |")
         out.append("")
     out += [DISCLAIMER, ""]

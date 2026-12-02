@@ -1,6 +1,10 @@
 # Sweet Potato–Butternut Mash with White Beans
 
-🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.46 g total fat** per serving · saturated fat 0.13 g · cholesterol 0.0 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+
+**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.46 g total fat** per serving · saturated fat 0.13 g · cholesterol 0.0 mg
 
 > ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
 
@@ -26,8 +30,8 @@
 ## Method
 
 1. Steam the sweet potato and squash 15 minutes until very tender; mash with salt.
-2. Cook the onion in a nonstick pan with a splash of water until golden-soft; add beans to warm.
-3. Top the mash with the beans and onions; dust with the cinnamon. Divide into 2 equal portions by weight.
+2. Cook the onion in a nonstick pan with a splash of water until golden-soft; add the beans and the cinnamon and cook 2–3 minutes until steaming hot.
+3. Top the mash with the beans and onions. Divide into 2 equal portions by weight.
 
 ## Label checks (required when shopping)
 
@@ -36,6 +40,17 @@
 ## Auditor changes vs. the submitted version
 
 - Added salt and a pinch of cinnamon.
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+
+
+Handling rules for this recipe:
+
+- **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
+- **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
 

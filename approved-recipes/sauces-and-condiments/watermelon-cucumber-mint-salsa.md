@@ -1,6 +1,10 @@
 # Watermelon-Cucumber-Mint Salsa
 
-🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.11 g total fat** per serving · saturated fat 0.02 g · cholesterol 0.0 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ⛔ **N-HOLD** — do not use during neutropenia as written. *(source: manual (E))*
+
+**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.12 g total fat** per serving · saturated fat 0.02 g · cholesterol 0.0 mg
 
 | | |
 |---|---|
@@ -10,7 +14,7 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 3 cups diced watermelon (77%), 1 cup diced cucumber (13%), 1/4 cup red onion (40 g) (5%) |
+| **Biggest fat contributors** | 3 cups diced watermelon (73%), 1 cup diced cucumber (12%), 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) (7%) |
 
 ## Ingredients
 
@@ -18,11 +22,35 @@
 - 1 cup diced cucumber, with peel (104 g)
 - 1/4 cup red onion (40 g)
 - 2 Tbsp chopped spearmint, fresh (4 g)
-- 2 Tbsp lime juice, raw (30 g)
+- 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g)
 
 ## Method
 
 1. Dice and toss everything; serve cold within 2 h.
+
+## Auditor changes vs. the submitted version
+
+- Neutropenia: “2 Tbsp lime juice, raw (30 g)” → bottled lime juice (commercially pasteurized — not fresh-squeezed) (USDA `09161`); fat recomputed.
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ⛔ **N-HOLD** — do not use during neutropenia as written.
+
+Items eaten without being cooked in this recipe:
+
+- 3 cups diced watermelon, raw (450 g) — class **NEVER-RAW**
+- 1 cup diced cucumber, with peel (104 g) — class **WASHED-RAW**
+- 1/4 cup red onion (40 g) — class **WASHED-RAW**
+- 2 Tbsp chopped spearmint, fresh (4 g) — class **NEVER-RAW**; dried spice/herb: add before or during cooking, not after
+
+- N-HOLD: raw cut melon and raw mint are on the avoid list, and there is no sensible cooked version. Withdrawn for neutropenia.
+
+- N-HOLD: raw cut melon and raw mint are on the avoid list, and there is no sensible cooked version. Withdrawn for neutropenia.
+
+Handling rules for this recipe:
+
+- **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -32,8 +60,8 @@
 | 1 cup diced cucumber, with peel (104 g) | 104.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.114 |
 | 1/4 cup red onion (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
 | 2 Tbsp chopped spearmint, fresh (4 g) | 4.0 | Spearmint, fresh (`02065`) | 0.73 | 0.029 |
-| 2 Tbsp lime juice, raw (30 g) | 30.0 | Lime juice, raw (`09160`) | 0.07 | 0.021 |
-| **Whole batch** | **628** | | | **0.880** |
-| **Per serving (÷ 8)** | **≈ 78** | | | **0.110** |
+| 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) | 30.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.069 |
+| **Whole batch** | **628** | | | **0.928** |
+| **Per serving (÷ 8)** | **≈ 78** | | | **0.116** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

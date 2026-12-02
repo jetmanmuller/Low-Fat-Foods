@@ -1,6 +1,10 @@
 # Asparagus-Turnip Soup
 
-🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.27 g total fat** per serving · saturated fat 0.07 g · cholesterol 0.0 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+
+**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.27 g total fat** per serving · saturated fat 0.07 g · cholesterol 0.0 mg
 
 A spring-green purée; turnip gives body like potato.
 
@@ -12,7 +16,7 @@ A spring-green purée; turnip gives body like potato.
 | **Proposed by** | Agent A (A8) |
 | **Original source** | `research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 400 g (≈ 3 cups) asparagus (44%), 400 g (≈ 3 cups) peeled (37%), 120 g (≈ ¾ cup) chopped onion (11%) |
+| **Biggest fat contributors** | 400 g (≈ 3 cups) asparagus (45%), 400 g (≈ 3 cups) peeled (38%), 120 g (≈ ¾ cup) chopped onion (11%) |
 
 ## Ingredients
 
@@ -23,12 +27,12 @@ A spring-green purée; turnip gives body like potato.
 - 800 g (about 3.5 cups) water
 - 1/2 tsp (3 g) salt
 - 1/8 tsp ground black pepper
-- 1 Tbsp lemon juice, stirred in at the end
+- 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed), simmered in for the last 2 minutes
 
 ## Method
 
 1. Put these in a pot with the measured water (no oil): 400 g (≈ 3 cups) asparagus, cut in 1-inch pieces; 400 g (≈ 3 cups) peeled, cubed turnip; 120 g (≈ ¾ cup) chopped onion; 8 g (≈ 3 cloves) garlic. Cover, bring to a boil and simmer 20–30 minutes until tender.
-2. Off the heat stir in 1/2 tsp (3 g) salt; 1/8 tsp ground black pepper; 1 Tbsp lemon juice, stirred in at the end. Nothing else is added. Leave chunky, or blend part or all of it for a creamier soup (vent the blender lid).
+2. Stir in 1/2 tsp (3 g) salt; 1/8 tsp ground black pepper; 1 Tbsp lemon juice, simmered in for the last 2 minutes and keep the soup at a steady simmer for 2 more minutes so everything added is cooked (neutropenia rule: no raw herbs, juice or spices added after the heat is off). Nothing else is added. Leave chunky, or blend part or all of it for a creamier soup (vent the blender lid).
 3. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid (A24). Cup volumes are approximate; the gram weights are what was audited.
 
 ## Why it tastes good without fat
@@ -38,6 +42,22 @@ Blend smooth and finish with lemon — the classic asparagus pairing.
 ## Auditor changes vs. the submitted version
 
 - Added salt, ⅛ tsp black pepper and 1 tbsp lemon juice for flavor (+≈ 0.01 g fat per batch).
+- Neutropenia: “1 Tbsp lemon juice, simmered in for the last 2 minutes” → bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (USDA `09153`); fat recomputed.
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+
+- Finishers (salt, pepper, vinegar/bottled citrus, fresh herbs) now simmer for the last 2 minutes instead of being stirred in off the heat.
+
+- Finishers (salt, pepper, vinegar/bottled citrus, fresh herbs) now simmer for the last 2 minutes instead of being stirred in off the heat.
+
+Handling rules for this recipe:
+
+- **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -50,8 +70,8 @@ Blend smooth and finish with lemon — the classic asparagus pairing.
 | 800 g (about 3.5 cups) water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | 1/2 tsp (3 g) salt | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/8 tsp ground black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
-| 1 Tbsp lemon juice, stirred in at the end | 15.2 | Lemon juice, raw (`09152`) | 0.24 | 0.037 |
-| **Whole batch** | **1747** | | | **1.086** |
-| **Per serving (÷ 4)** | **≈ 437** | | | **0.272** |
+| 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed), simmered in for the last 2 minutes | 15.2 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
+| **Whole batch** | **1747** | | | **1.060** |
+| **Per serving (÷ 4)** | **≈ 437** | | | **0.265** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

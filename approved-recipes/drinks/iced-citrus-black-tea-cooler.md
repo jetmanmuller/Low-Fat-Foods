@@ -1,6 +1,10 @@
 # Iced Citrus Black-Tea Cooler
 
-🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.05 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+
+**Fat screen:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.02 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
 
 | | |
 |---|---|
@@ -10,28 +14,46 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 1/4 cup orange juice (63%), 2 Tbsp lemon juice (37%) |
+| **Biggest fat contributors** | 1/4 cup pasteurized carton orange juice (not fresh-squeezed) (62 g) (78%), 2 Tbsp bottled lemon juice (commercially pasteurized (22%) |
 
 ## Ingredients
 
 - 4 cups brewed tea (948 g)
-- 1/4 cup orange juice, raw (62 g)
-- 2 Tbsp lemon juice, raw (30 g)
+- 1/4 cup pasteurized carton orange juice (not fresh-squeezed) (62 g)
+- 2 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (30 g)
 - 1 Tbsp honey (21 g)
 
 ## Method
 
 1. Brew 4 tea bags in 4 cups water, cool. Add orange and lemon juice and honey; serve over ice.
 
+## Auditor changes vs. the submitted version
+
+- Neutropenia: “1/4 cup orange juice, raw (62 g)” → pasteurized carton orange juice (not fresh-squeezed) (USDA `09209`); fat recomputed.
+- Neutropenia: “2 Tbsp lemon juice, raw (30 g)” → bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (USDA `09153`); fat recomputed.
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+
+- Juices are pasteurized bottled/carton products (swapped automatically). Tea must be brewed with boiling water. Neutropenia: made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water).
+
+- Juices are pasteurized bottled/carton products (swapped automatically). Tea must be brewed with boiling water. Neutropenia: made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water).
+
+Handling rules for this recipe:
+
+- **Honey:** commercially pasteurized honey only (check the label). Raw or unpasteurized honey is out.
+- **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 4 cups brewed tea (948 g) | 948.0 | Beverages, tea, black, brewed, prepared with tap water (`14355`) | 0.00 | 0.000 |
-| 1/4 cup orange juice, raw (62 g) | 62.0 | Orange juice, raw (`09206`) | 0.20 | 0.124 |
-| 2 Tbsp lemon juice, raw (30 g) | 30.0 | Lemon juice, raw (`09152`) | 0.24 | 0.072 |
+| 1/4 cup pasteurized carton orange juice (not fresh-squeezed) (62 g) | 62.0 | Orange juice, chilled, includes from concentrate (`09209`) | 0.12 | 0.074 |
+| 2 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (30 g) | 30.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.021 |
 | 1 Tbsp honey (21 g) | 21.0 | Honey (`19296`) | 0.00 | 0.000 |
-| **Whole batch** | **1061** | | | **0.196** |
-| **Per serving (÷ 4)** | **≈ 265** | | | **0.049** |
+| **Whole batch** | **1061** | | | **0.095** |
+| **Per serving (÷ 4)** | **≈ 265** | | | **0.024** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

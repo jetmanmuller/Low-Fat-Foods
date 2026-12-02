@@ -1,0 +1,706 @@
+{
+ "tomato-basil-soup": {
+  "step_edits": [
+   [
+    "Divide the batch into 10 equal portions (about ¾ cup each). Garnish with minced basil.",
+    "Divide the batch into 10 equal portions (about ¾ cup each). All of the basil goes in at step 2; no raw basil garnish."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "cauliflower-potato-soup": {
+  "step_edits": [
+   [
+    "Add the milk, garlic powder, pepper and salt.",
+    "Add the milk, garlic powder, pepper, salt and chives."
+   ],
+   [
+    "Stir well, divide evenly into 4 bowls and top each with a quarter of the chives.",
+    "Stir well and divide evenly into 4 bowls."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "tomato-egg-ribbon-soup": {
+  "step_edits": [
+   [
+    "Simmer the tomatoes and water in a small saucepan 5 minutes",
+    "Simmer the tomatoes, water and pepper in a small saucepan 5 minutes"
+   ],
+   [
+    "Season with pepper and serve hot.",
+    "Serve hot."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "salsa-stuffed-baked-potato": {
+  "step_edits": [
+   [
+    "Meanwhile toss the remaining ingredients and let the salsa stand 10–15 minutes.",
+    "Meanwhile simmer the remaining ingredients with 2 Tbsp water in a covered nonstick pan for 6–8 minutes, until the zucchini and tomato are soft and the salsa bubbles all over (a warm cooked salsa)."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "basil-tomatoes-over-rice": {
+  "step_edits": [
+   [
+    "Toss tomatoes with garlic, basil, pepper and salt. Let stand at least 1 hour at room temperature (or 30 minutes chilled) so the tomatoes release their juices.",
+    "Simmer the tomatoes with the garlic, basil, pepper and salt in a covered nonstick pan for 8–10 minutes, until soft and saucy."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "ginger-soy-vegetable-rice-bowl": {
+  "step_edits": [
+   [
+    "Add ginger and garlic for 1 minute",
+    "Add the ginger, garlic and scallions for 1 minute"
+   ],
+   [
+    "top with vegetables and scallions.",
+    "top with the vegetables."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "cucumber-tomato-herb-salad": {
+  "step_edits": [
+   [
+    "Whisk vinegar, lemon juice, honey, salt and pepper.",
+    "Bring the vinegar, lemon juice, honey, salt, pepper, parsley and dill to a boil in a small pan and simmer 1 minute; cool it in the fridge."
+   ],
+   [
+    "Toss with cucumbers, tomatoes, onion and herbs. Let stand 15–30 minutes, tossing once.",
+    "Wash the whole cucumbers, tomatoes and onion under running water, scrub and peel the cucumbers, then slice. Toss with the cooled dressing in the fridge and eat within the day."
+   ]
+  ],
+  "raw_ndbs": [
+   "11205",
+   "11529",
+   "11282"
+  ],
+  "notes": [
+   "Raw cucumber, tomato and onion remain, so this is for patients whose care team allows washed raw produce. The herbs and spices are now cooked into the dressing."
+  ]
+ },
+ "basil-tomatoes": {
+  "step_edits": [
+   [
+    "Toss everything together and let stand at least 1 hour at room temperature (or 30 minutes chilled).",
+    "Simmer everything in a covered nonstick pan for 8–10 minutes, until the tomatoes are soft and saucy."
+   ]
+  ],
+  "raw_ndbs": [],
+  "title": "Warm Basil Tomatoes"
+ },
+ "tomato-zucchini-salsa": {
+  "step_edits": [
+   [
+    "Combine everything and let stand 10–15 minutes before serving. Keeps 2 days refrigerated.",
+    "Simmer everything with 2 Tbsp water in a covered nonstick pan for 6–8 minutes, until the zucchini is soft and the salsa bubbles all over. Cool quickly in a shallow covered container in the fridge; use within 2 days."
+   ]
+  ],
+  "raw_ndbs": [],
+  "title": "Cooked Tomato-Zucchini Salsa"
+ },
+ "peach-ripple-yogurt-cup": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "banana-berry-nice-cream": {
+  "step_edits": [
+   [
+    "Blend bananas, strawberries, milk and vanilla",
+    "Simmer the frozen strawberries in a small covered pan for 5 minutes, until they collapse and bubble; chill. Blend the bananas, cooked strawberries, milk and vanilla"
+   ]
+  ],
+  "raw_ndbs": [
+   "09040"
+  ],
+  "notes": [
+   "The strawberries are cooked; the banana is washed, hand-peeled and frozen raw (care-team dependent)."
+  ]
+ },
+ "cinnamon-baked-apples": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "peach-milk-slush": {
+  "step_edits": [],
+  "raw_ndbs": [],
+  "notes": [
+   "Neutropenia: made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water)."
+  ]
+ },
+ "peach-yogurt-ice-pops": {
+  "step_edits": [],
+  "raw_ndbs": [],
+  "notes": [
+   "Neutropenia: made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water)."
+  ]
+ },
+ "strawberry-milk-breakfast-shake": {
+  "step_edits": [
+   [
+    "Blend until smooth and frothy.",
+    "Simmer the frozen strawberries and honey in a small covered pan for 5 minutes, until the berries collapse and bubble. Chill quickly in a shallow covered dish, then blend with the milk until smooth and frothy."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "cellophane-noodle-tomato-basil-pasta": {
+  "step_edits": [
+   [
+    "Toss the noodles in the sauce for 1 minute; add basil.",
+    "Stir the basil into the sauce, then toss the noodles in it over the heat for 1–2 minutes until steaming."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "lemon-meringue-kisses": {
+  "step_edits": [],
+  "raw_ndbs": [],
+  "notes": [
+   "Use egg whites labelled pasteurized (carton or pasteurized shell eggs). The long bake dries the kisses right through."
+  ]
+ },
+ "concord-grape-granita": {
+  "step_edits": [],
+  "raw_ndbs": [],
+  "notes": [
+   "Neutropenia: made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water)."
+  ]
+ },
+ "peach-cinnamon-compote": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "skim-vanilla-pudding": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "concord-grape-gelatin": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "lemon-ice": {
+  "step_edits": [],
+  "raw_ndbs": [],
+  "notes": [
+   "Neutropenia: made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water)."
+  ]
+ },
+ "cinnamon-poached-pears": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "angel-food-cake": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "boxed-angel-food-cake-berry-compote": {
+  "step_edits": [
+   [
+    "Simmer berries, sugar and lemon juice 5 minutes until saucy.",
+    "Simmer the berries, sugar and lemon juice for 5 minutes, until saucy and bubbling all over."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "mango-pineapple-sorbet": {
+  "step_edits": [
+   [
+    "Process everything in a food processor, scraping often, until smooth. Serve soft or freeze 1 hour.",
+    "Simmer the frozen mango, pineapple and honey in a covered pan for 5 minutes, until hot through and bubbling. Cool, then freeze in a shallow pan for 3 hours. Process in a food processor, scraping often, until smooth. Serve soft or freeze 1 hour more."
+   ]
+  ],
+  "raw_ndbs": [],
+  "title": "Cooked Mango-Pineapple Sorbet",
+  "notes": [
+   "Commercially frozen chunks are pre-cut produce, so the fruit is cooked before freezing."
+  ]
+ },
+ "fat-free-layered-bean-dip": {
+  "step_edits": [
+   [
+    "Spread the beans in a small dish.",
+    "Warm the beans and scallions in a covered pan (or microwave) for 2–3 minutes, until steaming, then spread in a small dish."
+   ],
+   [
+    "Top with salsa and scallions. Serve with raw jicama, cucumber and bell-pepper sticks (not chips).",
+    "Top with the salsa (jarred, shelf-stable only). Serve with steamed, chilled carrot and green-bean sticks. Raw dippers only if the care team allows washed raw produce; never raw bell pepper."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "no-oil-gazpacho": {
+  "step_edits": [
+   [
+    "Roughly chop the vegetables; blend with tomato juice, vinegar, salt and pepper until mostly smooth.",
+    "Roughly chop the vegetables and simmer them, covered, in the tomato juice with the vinegar, salt and pepper for 20 minutes, until everything is tender. Blend until mostly smooth (vent the lid)."
+   ],
+   [
+    "Chill at least 1 hour.",
+    "Serve hot, or chill quickly in shallow covered containers for at least 1 hour."
+   ]
+  ],
+  "raw_ndbs": [],
+  "title": "Cooked Garden Gazpacho (no oil)"
+ },
+ "rice-noodle-vegetable-stir-fry": {
+  "step_edits": [
+   [
+    "Add noodles and sauce; toss 1–2 minutes until glossy. Top with scallions.",
+    "Add the noodles, sauce and scallions; toss 1–2 minutes until glossy and steaming."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "loaded-baked-potato": {
+  "step_edits": [
+   [
+    "Split, fluff, season, and top with yogurt, salsa and scallions.",
+    "Split, fluff, season with the salt and pepper and return to the oven for 5 minutes. Meanwhile microwave the scallions with 1 tsp water, covered, for 30–40 seconds until wilted and steaming. Top the potato with the yogurt, salsa (jarred, shelf-stable only) and scallions."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "adzuki-bean-rice-bowl-pico": {
+  "step_edits": [
+   [
+    "Pico: combine tomatoes, onion, cilantro, jalapeño, lime juice, pinch of salt.",
+    "Cooked pico: simmer the tomatoes, onion, cilantro, jalapeño, lime juice and a pinch of salt in a covered nonstick pan for 6–8 minutes, until soft and bubbling."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "lentil-vegetable-soup": {
+  "step_edits": [
+   [
+    "stir in spinach and lemon juice. Salt to taste.",
+    "stir in the spinach, lemon juice and salt and simmer 3 more minutes, until the spinach is fully wilted."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "cellophane-noodle-vegetable-stir-fry": {
+  "step_edits": [
+   [
+    "Add noodles and sauce; toss 1–2 min until glossy. Top with scallions.",
+    "Add the noodles, sauce and scallions; toss 1–2 min until glossy and steaming."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "adzuki-green-chile-vegetable-chili": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "sweet-potato-adzuki-stuffed-peppers": {
+  "step_edits": [
+   [
+    "Mash baked sweet potato with beans, salsa, lime, garlic powder; fill peppers.",
+    "Mash baked sweet potato with the beans, salsa, lime, garlic powder and cilantro; fill the peppers."
+   ],
+   [
+    "Bake covered 30 min. Top with plain skim yogurt and cilantro.",
+    "Bake covered 30–35 min, until the peppers are tender and the filling is steaming (165 °F). Top with plain skim yogurt."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "lemon-dill-yogurt-dressing": {
+  "step_edits": [
+   [
+    "Whisk everything; thin with more skim milk as needed. Keeps 4 days refrigerated.",
+    "Simmer the dill, garlic powder and lemon juice with 2 Tbsp water in a small pan for 1 minute; cool in the fridge. Whisk it into the remaining ingredients; thin with more skim milk as needed. Keep refrigerated and use within 2 days."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "skim-yogurt-ranch": {
+  "step_edits": [
+   [
+    "Stir in garlic powder, onion powder, fresh chives, fresh dill and fresh parsley, plus salt.",
+    "Simmer the garlic powder, onion powder, chives, dill, parsley and salt with 2 Tbsp water in a small pan for 1 minute; cool in the fridge, then stir it in."
+   ],
+   [
+    "Keeps 5 days refrigerated.",
+    "Keep refrigerated and use within 2 days. Serve as a dip only with cooked vegetables, unless the care team allows washed raw produce."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "raspberry-balsamic-vinaigrette": {
+  "step_edits": [
+   [
+    "Cool, then whisk in balsamic, the Dijon-style yellow mustard, and salt.",
+    "Whisk in the balsamic, mustard and salt and boil 30 s more, then cool."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "citrus-ginger-vinaigrette": {
+  "step_edits": [
+   [
+    "Bring to a boil and stir 30 s until slightly glossy.",
+    "Add the grated ginger and garlic, bring to a boil and stir 1 minute until slightly glossy."
+   ],
+   [
+    "Off the heat, whisk in the vinegar, lime juice, honey, grated ginger, garlic and salt.",
+    "Off the heat, whisk in the vinegar, lime juice, honey and salt."
+   ],
+   [
+    "Good on cabbage slaw, cucumber salad or cold rice noodles.",
+    "Good on cooked, chilled rice noodles or steamed vegetables."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "honey-mustard-yogurt-dressing": {
+  "step_edits": [
+   [
+    "Whisk all ingredients until smooth.",
+    "Warm the garlic powder in the honey and mustard in a small pan until bubbling (30 s); cool, then whisk everything until smooth."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "tzatziki-style-cucumber-yogurt-sauce": {
+  "step_edits": [
+   [
+    "Stir it into the yogurt with the lemon, garlic, fresh dill and fresh mint. Chill 30 min.",
+    "Simmer the garlic, dill and mint with the lemon juice and 1 Tbsp water in a small pan for 1 minute; cool. Stir it and the cucumber into the yogurt. Chill 30 min and use the same day."
+   ],
+   [
+    "Grate the cucumber, salt it, and squeeze it dry in a towel.",
+    "Wash the whole cucumber under running water, peel it, grate it, salt it and squeeze it dry in a clean towel."
+   ]
+  ],
+  "raw_ndbs": [
+   "11205"
+  ],
+  "notes": [
+   "The cucumber stays raw (washed and peeled), so this is care-team dependent."
+  ]
+ },
+ "thousand-island-dressing": {
+  "step_edits": [
+   [
+    "Stir everything together. Chill 15 min.",
+    "Warm the onion powder with the ketchup and relish in a small pan until bubbling (30 s); cool, then stir everything together. Chill 15 min."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "ada-fruit-sweetened-bbq-sauce": {
+  "step_edits": [
+   [
+    "Whisk the ingredients together (Diabetes Food Hub recipe by Jackie Newgent).",
+    "Whisk the ingredients together in a small pan and simmer 2–3 minutes, stirring (Diabetes Food Hub recipe by Jackie Newgent; the simmer is an E addition so the spices are cooked)."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "molasses-tomato-bbq-sauce": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "roasted-red-pepper-coulis": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "oil-free-marinara": {
+  "step_edits": [
+   [
+    "simmer 20 min. Stir in fresh basil.",
+    "simmer 20 min. Stir in the fresh basil and simmer 2 more minutes."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "pineapple-teriyaki-style-glaze": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "sweet-and-sour-sauce": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "cranberry-orange-relish": {
+  "step_edits": [
+   [
+    "Pulse the cranberries and the orange (peel included, seeds removed) in a food processor until coarsely chopped.",
+    "Wash the orange and cranberries. Pulse them (orange peel included, seeds removed) in a food processor until coarsely chopped, then simmer with the sugar in a covered pan for 8–10 minutes, until the berries pop and it bubbles all over."
+   ],
+   [
+    "Stir in the sugar and rest 1 h. Keeps 1 week.",
+    "Cool, then chill. Keeps 1 week refrigerated."
+   ]
+  ],
+  "raw_ndbs": [],
+  "title": "Cooked Cranberry-Orange Relish"
+ },
+ "cinnamon-applesauce": {
+  "step_edits": [
+   [
+    "Mash and stir in the cinnamon.",
+    "Stir in the cinnamon, simmer 2 more minutes, then mash."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "homemade-ketchup": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "horseradish-cream": {
+  "step_edits": [],
+  "raw_ndbs": [],
+  "notes": [
+   "Use jarred prepared horseradish (shelf-stable/refrigerated commercial), not freshly grated root."
+  ]
+ },
+ "balsamic-citrus-vegetable-marinade": {
+  "step_edits": [
+   [
+    "Then grill or roast on parchment with no oil.",
+    "Then grill or roast on parchment with no oil until the vegetables are fully tender; discard any leftover marinade (it touched raw vegetables)."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "pico-de-gallo": {
+  "step_edits": [
+   [
+    "Dice and combine everything; salt to taste. Rest 15 min.",
+    "Dice everything and simmer with the salt in a covered nonstick pan for 6–8 minutes, until soft and bubbling. Cool quickly in the fridge; use within 2 days."
+   ]
+  ],
+  "raw_ndbs": [],
+  "title": "Cooked Pico de Gallo (salsa cocida)"
+ },
+ "mango-pineapple-salsa": {
+  "step_edits": [
+   [
+    "Dice and combine everything.",
+    "Wash the whole fruit and vegetables, dice, and simmer everything in a covered nonstick pan for 5–6 minutes, until hot through and bubbling. Cool quickly in the fridge; use within 2 days."
+   ]
+  ],
+  "raw_ndbs": [],
+  "title": "Warm Mango-Pineapple Salsa"
+ },
+ "green-chile-cucumber-salsa-verde": {
+  "step_edits": [
+   [
+    "Blend the green chiles, cucumber, scallions, cilantro, lime and salt to a coarse sauce. No oil.",
+    "Simmer the green chiles, cucumber, scallions, cilantro, lime and salt in a covered pan for 6–8 minutes, until soft. Cool, then blend to a coarse sauce. No oil. Use within 2 days."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "watermelon-cucumber-mint-salsa": {
+  "raw_ndbs": [
+   "09326",
+   "02065",
+   "11205",
+   "11282"
+  ],
+  "notes": [
+   "N-HOLD: raw cut melon and raw mint are on the avoid list, and there is no sensible cooked version. Withdrawn for neutropenia."
+  ]
+ },
+ "spice-blend-garlic-herb": {
+  "step_edits": [],
+  "raw_ndbs": [],
+  "notes": [
+   "Neutropenia: use this blend only in dishes that are cooked after it is added — never sprinkle it on finished food (dried spices can carry Salmonella)."
+  ]
+ },
+ "spice-blend-taco": {
+  "step_edits": [],
+  "raw_ndbs": [],
+  "notes": [
+   "Neutropenia: use this blend only in dishes that are cooked after it is added — never sprinkle it on finished food (dried spices can carry Salmonella)."
+  ]
+ },
+ "spice-blend-cinnamon-ginger": {
+  "step_edits": [],
+  "raw_ndbs": [],
+  "notes": [
+   "Neutropenia: use this blend only in dishes that are cooked after it is added — never sprinkle it on finished food (dried spices can carry Salmonella)."
+  ]
+ },
+ "spice-blend-lemon-pepper": {
+  "step_edits": [],
+  "raw_ndbs": [],
+  "notes": [
+   "Neutropenia: use this blend only in dishes that are cooked after it is added — never sprinkle it on finished food (dried spices can carry Salmonella)."
+  ]
+ },
+ "strawberry-mint-sparkling-water": {
+  "step_edits": [
+   [
+    "Muddle strawberries and mint; top with sparkling water and ice. Strain if desired.",
+    "Simmer the strawberries and mint with 2 Tbsp water in a small covered pan for 5 minutes; cool and chill, then strain. Top with sparkling water and ice."
+   ]
+  ],
+  "raw_ndbs": [],
+  "notes": [
+   "Neutropenia: made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water)."
+  ]
+ },
+ "skim-latte-steamer": {
+  "step_edits": [
+   [
+    "Heat the skim milk until steaming and froth it with a whisk.",
+    "Heat the skim milk with the maple syrup and 1/4 tsp of the spice blend until steaming, and froth it with a whisk."
+   ],
+   [
+    "Stir in maple syrup and 1/4 tsp of the pumpkin-spice blend above. Do not use 'fat-free' creamer (E bans it).",
+    "Do not use 'fat-free' creamer (E bans it)."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "iced-citrus-black-tea-cooler": {
+  "step_edits": [],
+  "raw_ndbs": [],
+  "notes": [
+   "Juices are pasteurized bottled/carton products (swapped automatically). Tea must be brewed with boiling water. Neutropenia: made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water)."
+  ]
+ },
+ "watermelon-lime-granita": {
+  "raw_ndbs": [
+   "09326"
+  ],
+  "frozen_uncooked": true,
+  "notes": [
+   "N-HOLD: raw cut melon frozen uncooked. Withdrawn for neutropenia."
+  ]
+ },
+ "skim-strawberry-banana-smoothie": {
+  "step_edits": [
+   [
+    "Blend everything with ice until smooth.",
+    "Simmer the strawberries with the honey in a small covered pan for 5 minutes; chill quickly. Blend with the remaining ingredients and ice until smooth."
+   ]
+  ],
+  "raw_ndbs": [
+   "09040"
+  ]
+ },
+ "summer-breeze-smoothie": {
+  "step_edits": [
+   [
+    "Blend until smooth.",
+    "Simmer the strawberries in a small covered pan with 1 Tbsp water for 5 minutes; chill quickly. Blend with the remaining ingredients until smooth."
+   ]
+  ],
+  "raw_ndbs": [
+   "09040"
+  ]
+ },
+ "cinnamon-baked-apple-chips": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "frozen-grapes-and-melon-cup": {
+  "raw_ndbs": [
+   "09132",
+   "09184",
+   "09181"
+  ],
+  "frozen_uncooked": true,
+  "notes": [
+   "N-HOLD: raw cut melon and raw grapes; freezing does not kill pathogens. Withdrawn for neutropenia."
+  ]
+ },
+ "skim-yogurt-peach-parfait-corn-flakes": {
+  "step_edits": [
+   [
+    "Strawberries (0.30) can replace the peaches (0.03), but then cut the yogurt to 1/3 cup.",
+    "Do not swap in fresh strawberries (raw berries are on the neutropenia avoid list)."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "cucumber-chips-with-ranch": {
+  "step_edits": [
+   [
+    "Slice the cucumber into rounds",
+    "Wash the whole cucumber under running water, peel it, and slice into rounds"
+   ]
+  ],
+  "raw_ndbs": [
+   "11205"
+  ]
+ },
+ "sugar-free-gelatin-fruit-cup": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "skim-milk-tapioca-pudding": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "cinnamon-raisin-rice-pudding": {
+  "step_edits": [
+   [
+    "Stir in the raisins, cinnamon and vanilla.",
+    "Stir in the raisins and cinnamon and simmer 3 more minutes, then stir in the vanilla off the heat."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "oil-free-ratatouille": {
+  "step_edits": [
+   [
+    "then finish with basil and salt.",
+    "then stir in the basil and salt and simmer 2 more minutes."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "creamy-potato-leek-soup": {
+  "step_edits": [
+   [
+    "Purée half the soup and stir in the skim milk, then reheat without boiling.",
+    "Purée half the soup, stir in the skim milk, salt, white pepper and chives, then reheat until steaming, without boiling hard."
+   ],
+   [
+    "Season with salt and white pepper and top with chives.",
+    "Divide evenly."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "butternut-squash-apple-soup": {
+  "step_edits": [
+   [
+    "Simmer the squash, apple and onion in the water with the ground ginger 25 min.",
+    "Simmer the squash, apple and onion in the water with the ground ginger and cinnamon 25 min."
+   ],
+   [
+    "Blend until smooth, then add cinnamon and salt.",
+    "Blend until smooth and stir in the salt."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "meatless-borscht": {
+  "step_edits": [
+   [
+    "Add the cabbage, tomato paste, sugar and vinegar and simmer 15 min more.",
+    "Add the cabbage, tomato paste, sugar, vinegar, salt and dill and simmer 15 min more."
+   ],
+   [
+    "Season, then top with fat-free sour cream and fresh dill.",
+    "Top with the fat-free sour cream."
+   ]
+  ],
+  "raw_ndbs": []
+ }
+}

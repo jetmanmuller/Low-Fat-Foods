@@ -1,6 +1,10 @@
 # Spice Blend: Low-Fat Taco Seasoning
 
-🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.09 g total fat** per serving · saturated fat 0.02 g · cholesterol 0.0 mg
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+
+**Fat screen:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.09 g total fat** per serving · saturated fat 0.02 g · cholesterol 0.0 mg
 
 | | |
 |---|---|
@@ -27,6 +31,19 @@
 1. Mix. Use 2 tsp per cup of beans.
 2. Fat per tsp is far below plain chili powder (14 %) because half the blend is garlic and onion powder.
 3. Store-bought dry taco mix is listed at 0.00 in SR28, but check your brand's label.
+
+## Neutropenic food-safety screen (preliminary)
+
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+
+- Neutropenia: use this blend only in dishes that are cooked after it is added — never sprinkle it on finished food (dried spices can carry Salmonella).
+
+- Neutropenia: use this blend only in dishes that are cooked after it is added — never sprinkle it on finished food (dried spices can carry Salmonella).
+
+Handling rules for this recipe:
+
+- **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
 
