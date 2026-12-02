@@ -75,7 +75,7 @@ MORE = [
             "Soak the small pearl tapioca in the skim milk 30 min. Add the sugar and salt and bring to a gentle boil, stirring.",
             "Simmer 10 min until the pearls are clear.",
             "Temper the whites with 1/2 cup of the hot milk, stir them back in, and cook 2 min more to 160 °F. Off the heat, add the vanilla.",
-            "Serve warm or chilled, with berries if you like (count them separately).",
+            "Serve warm or chilled. Nothing else is added (any topping would need to be counted).",
         ],
         "ingredients": [
             ("Tapioca, pearl, dry", 40, "1/4 cup small pearl tapioca"),
@@ -152,7 +152,7 @@ MORE = [
         "serving": "~1 cup",
         "method": [
             "Simmer the squash, apple and onion in the water with the ground ginger 25 min.",
-            "Blend until smooth, then add cinnamon and salt. A swirl of fat-free sour cream on top is optional and counted here.",
+            "Blend until smooth, then add cinnamon and salt. Top each bowl with 1 Tbsp fat-free sour cream (included in the count).",
         ],
         "ingredients": [
             ("Squash, winter, butternut, raw", 1000, "1 medium squash, peeled & cubed (~6 cups)"),
@@ -196,7 +196,7 @@ MORE = [
             "Use cold, day-old short-grain rice. Scramble the whites in a dry nonstick wok and set aside.",
             "Stir-fry the carrots, peas, garlic and ginger with splashes of water 3 min. Add the rice and low-sodium shoyu and toss until hot.",
             "Fold in the egg and scallions.",
-            "Shoyu is counted at 0.30 g/100 g per E3. For a soy-free version, use 1 Tbsp cider vinegar + 1/4 tsp salt instead (Worcestershire contains anchovy, so it is not used).",
+            "Low-sodium shoyu is counted at 0.30 g/100 g (allowed per E3).",
         ],
         "ingredients": [
             ("Rice, white, short-grain, enriched, cooked", 474, "3 cups cooked"),

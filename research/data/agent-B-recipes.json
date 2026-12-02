@@ -127,8 +127,7 @@
   ],
   "method": [
    "Pico: combine tomatoes, onion, cilantro, jalapeño, lime juice, pinch of salt.",
-   "Warm beans with garlic powder, onion powder and a splash of water. Serve over rice, topped with pico.",
-   "Adzuki (0.10 g/100 g) replaces black beans (0.35) — swap back to black beans only if you cut the beans to 1/4 cup each."
+   "Warm beans with garlic powder, onion powder and a splash of water. Serve over rice, topped with pico."
   ]
  },
  {
@@ -258,8 +257,7 @@
   ],
   "method": [
    "Bake potato at 425 °F for 45–60 min (no oil rub; pierce skin).",
-   "Split, fluff, top with steamed asparagus tips, fat-free sour cream, salsa and scallions.",
-   "Broccoli (0.37 g/100 g) instead of asparagus (0.12) pushes it to ~0.5 g, so keep broccoli to 1/4 cup if you swap."
+   "Split, fluff, top with steamed asparagus tips, fat-free sour cream, salsa and scallions."
   ]
  },
  {
@@ -335,7 +333,7 @@
     "ndb": "02048",
     "sr28_description": "Vinegar, cider",
     "grams": 30,
-    "household": "2 Tbsp (or rice vinegar)",
+    "household": "2 Tbsp",
     "fat_g_per_100g": 0.0
    },
    {
@@ -713,7 +711,7 @@
     "ndb": "16002",
     "sr28_description": "Beans, adzuki, mature seeds, cooked, boiled, without salt",
     "grams": 690,
-    "household": "3 cups cooked adzuki (or small red beans)",
+    "household": "3 cups cooked adzuki beans",
     "fat_g_per_100g": 0.1
    },
    {
@@ -788,8 +786,8 @@
    }
   ],
   "method": [
-   "Water-sauté onion, pepper, zucchini, jalapeño and garlic in 1/4 cup water, 5 min.",
-   "Add spices, beans, both cans of tomatoes and the remaining water; simmer 30 min.",
+   "Water-sauté onion, pepper, zucchini, jalapeño and garlic in 1/4 cup of the measured water, 5 min.",
+   "Add the chili powder, oregano, beans, both cans of tomatoes and the remaining water; simmer 30 min.",
    "Fat levers: adzuki/small red beans (0.10 g/100 g) replace black (0.35) and pinto (0.65) beans.",
    "One can is tomatoes-with-green-chilies (Ro-Tel style, 0.08 g/100 g), and the only seed spice is 1 tsp chili powder (14 % fat); cumin (22 %) is left out."
   ]
@@ -1094,7 +1092,7 @@
     "ndb": "02048",
     "sr28_description": "Vinegar, cider",
     "grams": 45,
-    "household": "3 Tbsp (or rice vinegar)",
+    "household": "3 Tbsp",
     "fat_g_per_100g": 0.0
    },
    {
@@ -1455,13 +1453,13 @@
     "ndb": "09152",
     "sr28_description": "Lemon juice, raw",
     "grams": 15,
-    "household": "1 Tbsp (optional)",
+    "household": "1 Tbsp",
     "fat_g_per_100g": 0.24
    }
   ],
   "method": [
    "Char 4 red bell peppers under the broiler or over a flame, steam in a covered bowl 10 min, peel and seed.",
-   "Purée until smooth; add lemon juice and salt if desired. No oil. Source: https://diabetesfoodhub.org/recipes/roasted-red-pepper-coulis."
+   "Purée until smooth with the lemon juice. No oil, no other additions. Source: https://diabetesfoodhub.org/recipes/roasted-red-pepper-coulis."
   ]
  },
  {
@@ -1537,7 +1535,7 @@
   "method": [
    "Water-sauté onion and garlic in 1/4 cup water, 5 min.",
    "Add crushed tomatoes, paste, basil, oregano, a pinch of sugar and salt; simmer 20 min. Stir in fresh basil.",
-   "Serve over shirataki/konjac noodles (0 g) or a small portion of white pasta. Pasta is 0.93 g/100 g, so 1/2 cup cooked is about 0.65 g."
+   "The fat shown is for the sauce only. Whatever it is served over is NOT counted; for example, 1/2 cup cooked white pasta (0.93 g/100 g) would add ~0.65 g and fail the screen."
   ]
  },
  {
@@ -1564,7 +1562,7 @@
     "ndb": "02048",
     "sr28_description": "Vinegar, cider",
     "grams": 30,
-    "household": "2 Tbsp (or rice vinegar)",
+    "household": "2 Tbsp",
     "fat_g_per_100g": 0.0
    },
    {
@@ -2021,7 +2019,7 @@
     "ndb": "11670",
     "sr28_description": "Peppers, hot chili, green, raw",
     "grams": 45,
-    "household": "1 cup, chopped (mild Anaheim or 2 jalapeños)",
+    "household": "1 cup chopped mild green chiles (Anaheim)",
     "fat_g_per_100g": 0.2
    },
    {
@@ -2160,7 +2158,7 @@
    }
   ],
   "method": [
-   "Mix and store airtight. The bulk is garlic powder (0.73 % fat) and onion powder (1.04 %), which are the lowest-fat dried seasonings.",
+   "Mix and store airtight. Dry the lemon zest at 200 °F for 20 min first. The bulk is garlic powder (0.73 % fat) and onion powder (1.04 %), which are the lowest-fat dried seasonings.",
    "The dried herbs add flavor at about 4–5 % fat. Lemon peel is dried in a low oven.",
    "Avoid the seed spices: celery seed, mustard seed, cumin, coriander seed, nutmeg and mace are 15–36 % fat."
   ]
@@ -2262,7 +2260,7 @@
  },
  {
   "group": "sauces_drinks_snacks",
-  "name": "Spice Blend: Lemon-Pepper (salt-optional)",
+  "name": "Spice Blend: Lemon-Pepper (salt-free)",
   "serves": 6,
   "serving": "1 tsp (~2 g)",
   "ingredients": [
@@ -2361,7 +2359,7 @@
    }
   ],
   "method": [
-   "Heat the skim milk until steaming and froth it with a whisk. Add brewed coffee (or decaf).",
+   "Heat the skim milk until steaming and froth it with a whisk. Add the brewed coffee.",
    "Stir in maple syrup and 1/4 tsp of the pumpkin-spice blend above. Do not use 'fat-free' creamer (E bans it)."
   ]
  },
@@ -2468,7 +2466,7 @@
     "ndb": "19296",
     "sr28_description": "Honey",
     "grams": 7,
-    "household": "1 tsp (optional)",
+    "household": "1 tsp",
     "fat_g_per_100g": 0.0
    }
   ],
@@ -2865,7 +2863,7 @@
    "Soak the small pearl tapioca in the skim milk 30 min. Add the sugar and salt and bring to a gentle boil, stirring.",
    "Simmer 10 min until the pearls are clear.",
    "Temper the whites with 1/2 cup of the hot milk, stir them back in, and cook 2 min more to 160 °F. Off the heat, add the vanilla.",
-   "Serve warm or chilled, with berries if you like (count them separately)."
+   "Serve warm or chilled. Nothing else is added (any topping would need to be counted)."
   ]
  },
  {
@@ -3139,7 +3137,7 @@
   ],
   "method": [
    "Simmer the squash, apple and onion in the water with the ground ginger 25 min.",
-   "Blend until smooth, then add cinnamon and salt. A swirl of fat-free sour cream on top is optional and counted here."
+   "Blend until smooth, then add cinnamon and salt. Top each bowl with 1 Tbsp fat-free sour cream (included in the count)."
   ]
  },
  {
@@ -3312,7 +3310,7 @@
    "Use cold, day-old short-grain rice. Scramble the whites in a dry nonstick wok and set aside.",
    "Stir-fry the carrots, peas, garlic and ginger with splashes of water 3 min. Add the rice and low-sodium shoyu and toss until hot.",
    "Fold in the egg and scallions.",
-   "Shoyu is counted at 0.30 g/100 g per E3. For a soy-free version, use 1 Tbsp cider vinegar + 1/4 tsp salt instead (Worcestershire contains anchovy, so it is not used)."
+   "Low-sodium shoyu is counted at 0.30 g/100 g (allowed per E3)."
   ]
  },
  {

@@ -70,7 +70,7 @@ SAUCES = [
         "ingredients": [
             ("Orange juice, raw", 124, "1/2 cup"),
             ("Cornstarch", 4, "1/2 Tbsp"),
-            ("Vinegar, cider", 45, "3 Tbsp (or rice vinegar)"),
+            ("Vinegar, cider", 45, "3 Tbsp"),
             ("Lime juice, raw", 30, "2 Tbsp"),
             ("Honey", 21, "1 Tbsp"),
             ("Ginger root, raw", 6, "1 Tbsp grated"),
@@ -173,11 +173,11 @@ SAUCES = [
         "serving": "1/4 cup",
         "method": [
             "Char 4 red bell peppers under the broiler or over a flame, steam in a covered bowl 10 min, peel and seed.",
-            "Purée until smooth; add lemon juice and salt if desired. No oil. Source: https://diabetesfoodhub.org/recipes/roasted-red-pepper-coulis.",
+            "Purée until smooth with the lemon juice. No oil, no other additions. Source: https://diabetesfoodhub.org/recipes/roasted-red-pepper-coulis.",
         ],
         "ingredients": [
             ("Peppers, sweet, red, raw", 476, "4 medium peppers (≈119 g each)"),
-            ("Lemon juice, raw", 15, "1 Tbsp (optional)"),
+            ("Lemon juice, raw", 15, "1 Tbsp"),
         ],
     },
     {
@@ -187,7 +187,7 @@ SAUCES = [
         "method": [
             "Water-sauté onion and garlic in 1/4 cup water, 5 min.",
             "Add crushed tomatoes, paste, basil, oregano, a pinch of sugar and salt; simmer 20 min. Stir in fresh basil.",
-            "Serve over shirataki/konjac noodles (0 g) or a small portion of white pasta. Pasta is 0.93 g/100 g, so 1/2 cup cooked is about 0.65 g.",
+            "The fat shown is for the sauce only. Whatever it is served over is NOT counted; for example, 1/2 cup cooked white pasta (0.93 g/100 g) would add ~0.65 g and fail the screen.",
         ],
         "ingredients": [
             ("Tomatoes, crushed, canned", 794, "1 can (28 oz)"),
@@ -214,7 +214,7 @@ SAUCES = [
         "ingredients": [
             ("Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid", 186, "3/4 cup"),
             ("Sugars, brown", 27, "2 Tbsp packed"),
-            ("Vinegar, cider", 30, "2 Tbsp (or rice vinegar)"),
+            ("Vinegar, cider", 30, "2 Tbsp"),
             ("Vinegar, balsamic", 16, "1 Tbsp"),
             ("Ginger root, raw", 6, "1 Tbsp grated"),
             ("Garlic, raw", 6, "2 cloves"),
@@ -352,7 +352,7 @@ SAUCES = [
         "serving": "1/4 cup (~50 g)",
         "method": ["Blend the green chiles, cucumber, scallions, cilantro, lime and salt to a coarse sauce. No oil."],
         "ingredients": [
-            ("Peppers, hot chili, green, raw", 45, "1 cup, chopped (mild Anaheim or 2 jalapeños)"),
+            ("Peppers, hot chili, green, raw", 45, "1 cup chopped mild green chiles (Anaheim)"),
             ("Cucumber, peeled, raw", 133, "1 cup chopped"),
             ("Onions, spring or scallions (includes tops and bulb), raw", 50, "1/2 cup"),
             ("Coriander (cilantro) leaves, raw", 8, "1/2 cup"),
@@ -379,7 +379,7 @@ SAUCES = [
         "serves": 13,
         "serving": "1 tsp (~1.7 g)",
         "method": [
-            "Mix and store airtight. The bulk is garlic powder (0.73 % fat) and onion powder (1.04 %), which are the lowest-fat dried seasonings.",
+            "Mix and store airtight. Dry the lemon zest at 200 °F for 20 min first. The bulk is garlic powder (0.73 % fat) and onion powder (1.04 %), which are the lowest-fat dried seasonings.",
             "The dried herbs add flavor at about 4–5 % fat. Lemon peel is dried in a low oven.",
             "Avoid the seed spices: celery seed, mustard seed, cumin, coriander seed, nutmeg and mace are 15–36 % fat.",
         ],
@@ -426,7 +426,7 @@ SAUCES = [
         ],
     },
     {
-        "name": "Spice Blend: Lemon-Pepper (salt-optional)",
+        "name": "Spice Blend: Lemon-Pepper (salt-free)",
         "serves": 6,
         "serving": "1 tsp (~2 g)",
         "method": [
@@ -456,7 +456,7 @@ SAUCES = [
         "serves": 1,
         "serving": "1 mug (~300 ml)",
         "method": [
-            "Heat the skim milk until steaming and froth it with a whisk. Add brewed coffee (or decaf).",
+            "Heat the skim milk until steaming and froth it with a whisk. Add the brewed coffee.",
             "Stir in maple syrup and 1/4 tsp of the pumpkin-spice blend above. Do not use 'fat-free' creamer (E bans it).",
         ],
         "ingredients": [
@@ -501,7 +501,7 @@ SAUCES = [
             (SKIM, 245, "1 cup skim milk"),
             ("Strawberries, raw", 76, "1/2 cup"),
             ("Bananas, raw", 118, "1 medium, frozen"),
-            ("Honey", 7, "1 tsp (optional)"),
+            ("Honey", 7, "1 tsp"),
         ],
     },
     {

@@ -58,7 +58,6 @@ RECIPES = [
         "method": [
             "Pico: combine tomatoes, onion, cilantro, jalapeño, lime juice, pinch of salt.",
             "Warm beans with garlic powder, onion powder and a splash of water. Serve over rice, topped with pico.",
-            "Adzuki (0.10 g/100 g) replaces black beans (0.35) — swap back to black beans only if you cut the beans to 1/4 cup each.",
         ],
         "ingredients": [
             ("Beans, adzuki, mature seeds, cooked, boiled, without salt", 230, "1 cup cooked adzuki beans"),
@@ -101,7 +100,6 @@ RECIPES = [
         "method": [
             "Bake potato at 425 °F for 45–60 min (no oil rub; pierce skin).",
             "Split, fluff, top with steamed asparagus tips, fat-free sour cream, salsa and scallions.",
-            "Broccoli (0.37 g/100 g) instead of asparagus (0.12) pushes it to ~0.5 g, so keep broccoli to 1/4 cup if you swap.",
         ],
         "ingredients": [
             ("Potatoes, baked, flesh and skin, without salt", 173, "1 medium"),
@@ -131,7 +129,7 @@ RECIPES = [
             ("Garlic, raw", 6, "2 cloves"),
             ("Ginger root, raw", 6, "1 Tbsp grated"),
             ("Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid", 125, "1/2 cup"),
-            ("Vinegar, cider", 30, "2 Tbsp (or rice vinegar)"),
+            ("Vinegar, cider", 30, "2 Tbsp"),
             ("Sugars, brown", 9, "2 tsp"),
             ("Cornstarch", 8, "1 Tbsp"),
             ("Salt, table", 1.5, "1/4 tsp"),
@@ -253,13 +251,13 @@ RECIPES = [
         "serves": 8,
         "serving": "~1 1/4 cups (~300 g)",
         "method": [
-            "Water-sauté onion, pepper, zucchini, jalapeño and garlic in 1/4 cup water, 5 min.",
-            "Add spices, beans, both cans of tomatoes and the remaining water; simmer 30 min.",
+            "Water-sauté onion, pepper, zucchini, jalapeño and garlic in 1/4 cup of the measured water, 5 min.",
+            "Add the chili powder, oregano, beans, both cans of tomatoes and the remaining water; simmer 30 min.",
             "Fat levers: adzuki/small red beans (0.10 g/100 g) replace black (0.35) and pinto (0.65) beans.",
             "One can is tomatoes-with-green-chilies (Ro-Tel style, 0.08 g/100 g), and the only seed spice is 1 tsp chili powder (14 % fat); cumin (22 %) is left out.",
         ],
         "ingredients": [
-            ("Beans, adzuki, mature seeds, cooked, boiled, without salt", 690, "3 cups cooked adzuki (or small red beans)"),
+            ("Beans, adzuki, mature seeds, cooked, boiled, without salt", 690, "3 cups cooked adzuki beans"),
             ("Tomatoes, red, ripe, canned, packed in tomato juice, no salt added", 411, "1 can (14.5 oz), no salt added"),
             ("Tomatoes, red, ripe, canned, with green chilies", 283, "1 can (10 oz) tomatoes & green chilies"),
             ("Onions, raw", 160, "1 cup chopped"),
@@ -406,7 +404,10 @@ def render(recipes, title: str, intro: list[str], by_desc, nut) -> str:
         for f, desc, grams, label, ndb in contrib:
             flag = " ⚠️ fatty spice" if desc.startswith("Spices,") and nut[ndb].get("fat", 0) > 2 else ""
             body.append(f"| {label} | {grams:g} g | {desc} ({ndb}) | {f:.3f}{flag} |")
-        body += ["", "**Method**", ""] + [f"{i}. {m}" for i, m in enumerate(rec["method"], 1)] + [""]
+        body += ["", "**Method**", ""] + [f"{i}. {m}" for i, m in enumerate(rec["method"], 1)] + [
+            "", "_Every ingredient in the table is used at exactly its listed gram weight. Nothing else is added, "
+            "there are no optional extras or substitutions, and \"season\" or \"everything\" means the listed amounts. "
+            "Serve equal shares by weight of the finished batch._", ""]
         top = max(contrib)
         body += [f"_Largest fat source: {top[1]} ({top[0]:.3f} g of {tot['fat']:.3f} g batch total)._", ""]
     if missing:
