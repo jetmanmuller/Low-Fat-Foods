@@ -30,9 +30,9 @@ Nutrition Facts** and the **USDA lab composition data**.
 ## 1. Rules I applied (read this first)
 
 1. **A "0 g" label is not zero.** Under FDA rules (21 CFR 101.9(c)(2)), a serving with
-   **less than 0.5 g** of fat is printed as 0 g. A "fat free" claim (21 CFR 101.62(b)(1)) also
-   means < 0.5 g per serving, and the product may even contain a fat ingredient if the ingredient
-   list marks it as adding "a trivial amount of fat."
+   **less than 0.5 g** of fat is printed as 0 g. A "fat free" claim (21 CFR 101.62(b)(1)) requires
+   < 0.5 g per serving *among other conditions* (RACC basis, meal/main-dish rules; per A14). A product making that claim may even contain a fat ingredient if the ingredient
+   list marks it as adding "a trivial amount of fat." Our recipe screen uses only the < 0.5 g number and certifies no FDA claim.
 2. **Rounded zeros add up.** Five foods that each say "0 g" can together give 1–2 g. My recipe
    calculator adds the raw USDA values gram by gram for this reason.
 3. **I rank foods per 100 g**, not per serving, so a small serving size can't make a food look
@@ -143,6 +143,8 @@ the fat line **and the ingredient list** for hidden oils. FDC link: `https://fdc
 ---
 
 ## 4. Traps: foods that look fat-free but aren't (USDA, per 100 g)
+
+This list is relative to the project's near-zero screen only. Several of these foods (oats, whole grains, chickpeas, fish) are heart-healthy for most people with high LDL. AHA/ACC advice is to replace saturated fat with unsaturated fat and add soluble fiber, not to remove all fat (per A22).
 
 | Food | Fat g | Note |
 |---|---|---|
