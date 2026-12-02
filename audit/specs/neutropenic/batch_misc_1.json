@@ -167,7 +167,8 @@
   "raw_ndbs": [],
   "notes": [
    "Use egg whites labelled pasteurized (carton or pasteurized shell eggs). The long bake dries the kisses right through."
-  ]
+  ],
+  "care_team": "Small dry meringues can't be probed with a thermometer, so the 160 °F egg rule can't be verified from bake time. Make them only with whites labelled pasteurized and only if the care team accepts that (D26)."
  },
  "concord-grape-granita": {
   "step_edits": [],
@@ -634,7 +635,14 @@
     "Do not swap in fresh strawberries (raw berries are on the neutropenia avoid list)."
    ]
   ],
-  "raw_ndbs": []
+  "raw_ndbs": [],
+  "change": "A41: the audit uses USDA solids-and-liquids (09238), so the peaches are now used with their juice. The drained-solids entry (09370, 0.18 g/100 g) would put this at 0.499 g.",
+  "text": [
+   [
+    "1/2 cup, drained peaches",
+    "1/2 cup juice-pack peaches WITH their juice (do not drain)"
+   ]
+  ]
  },
  "cucumber-chips-with-ranch": {
   "step_edits": [
@@ -652,7 +660,11 @@
  },
  "sugar-free-gelatin-fruit-cup": {
   "step_edits": [],
-  "raw_ndbs": []
+  "raw_ndbs": [],
+  "swap": {
+   "09238": "09370"
+  },
+  "change": "Drained canned peaches are now audited with USDA's drained-solids entry 09370 (0.18 g/100 g; the only drained peach entry) instead of solids-and-liquids 09238 (0.03) (A41)."
  },
  "skim-milk-tapioca-pudding": {
   "step_edits": [],

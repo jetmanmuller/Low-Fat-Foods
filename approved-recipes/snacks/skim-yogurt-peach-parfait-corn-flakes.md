@@ -1,6 +1,6 @@
 # Skim Yogurt Peach Parfait with Corn Flakes
 
-> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E (Agent B's independent cross-check is pending), **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
 
 **Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
 
@@ -14,12 +14,12 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 1/2 cup plain skim yogurt (122 g) (70%), 1/2 cup cereals ready-to-eat (18%), 1/2 cup (12%) |
+| **Biggest fat contributors** | 1/2 cup plain skim yogurt (122 g) (70%), 1/2 cup cereals ready-to-eat (18%), 1/2 cup juice-pack peaches WITH their juice (do not drain) (12%) |
 
 ## Ingredients
 
 - 1/2 cup plain skim yogurt (122 g)
-- 1/2 cup, drained peaches, canned (124 g)
+- 1/2 cup juice-pack peaches WITH their juice (do not drain), canned (124 g)
 - 1/2 cup cereals ready-to-eat, kellogg (14 g)
 - 1 tsp honey (7 g)
 
@@ -32,8 +32,12 @@
 ## Label checks (required when shopping)
 
 - **1/2 cup plain skim yogurt (122 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
-- **1/2 cup** — peaches packed in 100% juice, 0 g fat
+- **1/2 cup juice-pack peaches WITH their juice (do not drain)** — peaches packed in 100% juice, 0 g fat
 - **1/2 cup cereals ready-to-eat** — plain corn flakes (not frosted/with nuts)
+
+## Auditor changes vs. the submitted version
+
+- Neutropenia: A41: the audit uses USDA solids-and-liquids (09238), so the peaches are now used with their juice. The drained-solids entry (09370, 0.18 g/100 g) would put this at 0.499 g.
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -43,14 +47,14 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 Handling rules for this recipe:
 
 - **Honey:** commercially pasteurized honey only (check the label). Raw or unpasteurized honey is out.
-- **Dairy:** pasteurized, sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1/2 cup plain skim yogurt (122 g) | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
-| 1/2 cup, drained peaches, canned (124 g) | 124.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.037 |
+| 1/2 cup juice-pack peaches WITH their juice (do not drain), canned (124 g) | 124.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.037 |
 | 1/2 cup cereals ready-to-eat, kellogg (14 g) | 14.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.056 |
 | 1 tsp honey (7 g) | 7.0 | Honey (`19296`) | 0.00 | 0.000 |
 | **Whole batch** | **267** | | | **0.313** |

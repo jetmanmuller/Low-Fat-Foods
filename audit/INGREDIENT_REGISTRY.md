@@ -24,7 +24,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.00 | 0.000 | Ice creams, vanilla, fat free | `19867` | 1 |
 | 0.02 | 0.002 | Beverages, coffee, brewed, prepared with tap water | `14209` | 2 |
 | 0.02 | 0.005 | Tapioca, pearl, dry | `20068` | 1 |
-| 0.03 | 0.004 | Peaches, canned, juice pack, solids and liquids | `09238` | 4 |
+| 0.03 | 0.004 | Peaches, canned, juice pack, solids and liquids | `09238` | 2 |
 | 0.05 | 0.018 | Sweet potato, raw, unprepared | `11507` | 12 |
 | 0.05 | 0.009 | Cornstarch | `20027` | 10 |
 | 0.06 | 0.010 | Vanilla extract | `02050` | 11 |
@@ -85,6 +85,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.17 | 0.042 | Celery, raw | `11143` | 5 |
 | 0.17 | 0.058 | Peppers, sweet, green, raw | `11333` | 6 |
 | 0.18 | 0.116 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce | `01118` | 17 |
+| 0.18 | 0.013 | Peaches, canned, heavy syrup, drained | `09370` | 2 |
 | 0.18 | 0.034 | Eggplant, raw | `11209` | 1 |
 | 0.19 | 0.051 | Melons, cantaloupe, raw | `09181` | 2 |
 | 0.19 | 0.032 | Onions, spring or scallions (includes tops and bulb), raw | `11291` | 11 |

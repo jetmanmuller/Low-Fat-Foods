@@ -96,7 +96,11 @@
     "Bake at 375 °F for 30–35 min, until the fruit bubbles all over and the topping is dry (the egg white in it must be fully cooked)."
    ]
   ],
-  "raw_ndbs": []
+  "raw_ndbs": [],
+  "swap": {
+   "09238": "09370"
+  },
+  "change": "Drained canned peaches are now audited with USDA's drained-solids entry 09370 (0.18 g/100 g) instead of solids-and-liquids 09238 (0.03) (A41)."
  },
  "lemon-yogurt-chiffon": {
   "step_edits": [

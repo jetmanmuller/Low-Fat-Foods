@@ -1,8 +1,8 @@
 # Approved Fat-Free Recipes
 
-> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../audit/NEUTROPENIC_STANDARD.md).
+> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E (Agent B's independent cross-check is pending), **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../audit/NEUTROPENIC_STANDARD.md).
 
-**Neutropenic screen (preliminary): 178 N-OK · 12 N-CARE-TEAM · 6 N-HOLD.** N-OK means no raw-produce concern was found in the method under the stated handling; it is **not** a clearance. N-HOLD recipes must not be used during neutropenia as written.
+**Neutropenic screen (preliminary): 176 N-OK · 14 N-CARE-TEAM · 6 N-HOLD.** N-OK means no raw-produce concern was found in the method under the stated handling; it is **not** a clearance. N-HOLD recipes must not be used during neutropenia as written.
 
 Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingredient and an **estimated** total fat of **< 0.5 g per serving**, recalculated line by line from USDA SR28 data (not from rounded “0 g” labels). This is a screening threshold, not an FDA claim. See [`../audit/AUDIT_STANDARD.md`](../audit/AUDIT_STANDARD.md).
 
@@ -31,7 +31,7 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Cream of Rice Apple-Cinnamon Bowl](breakfast/cream-of-rice-apple-cinnamon-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.41 g ⚠️ | 0.12 g | 1 bowl | Agent B (B3–B8) |
 | [Spinach-Tomato Egg White Scramble](breakfast/spinach-tomato-egg-white-scramble.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.42 g ⚠️ | 0.04 g | ½ of the pan (≈ 1 cup) | Agent C (C2) (Recipe 4) |
 | [Egg-White Garden Scramble](breakfast/egg-white-garden-scramble.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.43 g ⚠️ | 0.04 g | 1 plate (~240 g) | Agent B (B3–B8) |
-| [Egg-White Crêpes with Strawberries](breakfast/egg-white-crepes-strawberries.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.44 g ⚠️ | 0.07 g | 2 crêpes + 1/3 cup berries | Agent B (B3–B8) |
+| [Egg-White Crêpes with Strawberries](breakfast/egg-white-crepes-strawberries.md) | 🟠 N-CARE-TEAM | 🟡 FAT-FREE | 0.44 g ⚠️ | 0.07 g | 2 crêpes + 1/3 cup berries | Agent B (B3–B8) |
 | [Potato-Tomato Egg-White Hash](breakfast/potato-tomato-egg-white-hash.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.45 g ⚠️ | 0.07 g | 1 portion (whole recipe) | Agent C (C6/C7, v3), C-B1r |
 | [Potato, Pepper & Egg-White Breakfast Hash](breakfast/potato-pepper-egg-white-breakfast-hash.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.45 g ⚠️ | 0.08 g | ~1 1/2 cups | Agent B (B3–B8) |
 | [Tomato-Nest Egg Whites (single serving)](breakfast/tomato-nest-egg-whites.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.47 g ⚠️ | 0.04 g | 1 plate | Agent D (D2) (Recipe 2) |
@@ -180,7 +180,7 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 
 | Recipe | Neutropenic screen | Tier | Fat / serving | Sat fat | Serving | Proposed by |
 |---|---|---|---:|---:|---|---|
-| [Sugar-Free Gelatin Fruit Cup](snacks/sugar-free-gelatin-fruit-cup.md) | ✅ N-OK (prelim.) | 🟢 TRACE | 0.01 g | 0.00 g | 1/2 cup | Agent B (B3–B8) |
+| [Sugar-Free Gelatin Fruit Cup](snacks/sugar-free-gelatin-fruit-cup.md) | ✅ N-OK (prelim.) | 🟢 TRACE | 0.06 g | 0.00 g | 1/2 cup | Agent B (B3–B8) |
 | [Rosemary-Paprika Sweet-Potato Wedges (no oil)](snacks/rosemary-paprika-sweet-potato-wedges.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.17 g | 0.06 g | the whole portion (200 g raw sweet potato) | Agent C (C8, C-S2) |
 | [Cinnamon Applesauce (no sugar added)](snacks/cinnamon-applesauce.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.18 g | 0.03 g | 1/2 cup (~120 g) | Agent B (B3–B8) |
 | [Cucumber 'Chips' with Skim Ranch](snacks/cucumber-chips-with-ranch.md) | 🟠 N-CARE-TEAM | 🟡 FAT-FREE | 0.20 g | 0.03 g | 1 cup cucumber + 2 Tbsp ranch | Agent B (B3–B8) |
@@ -196,7 +196,7 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | Recipe | Neutropenic screen | Tier | Fat / serving | Sat fat | Serving | Proposed by |
 |---|---|---|---:|---:|---|---|
 | [Old-Fashioned Lemon Ice](desserts/lemon-ice.md) | ✅ N-OK (prelim.) | 🟢 TRACE | 0.01 g | 0.00 g | ≈ ½ cup | Agent D (D6) |
-| [Vanilla Meringue Kisses](desserts/lemon-meringue-kisses.md) | ✅ N-OK (prelim.) | 🟢 TRACE | 0.02 g | 0.00 g | 3 kisses | Agent B (B2) + Agent D (D5) |
+| [Vanilla Meringue Kisses](desserts/lemon-meringue-kisses.md) | 🟠 N-CARE-TEAM | 🟢 TRACE | 0.02 g | 0.00 g | 3 kisses | Agent B (B2) + Agent D (D5) |
 | [Coffee Granita](desserts/coffee-granita.md) | ✅ N-OK (prelim.) | 🟢 TRACE | 0.02 g | 0.00 g | ~3/4 cup (1/4 of batch) | Agent B (B3–B8) |
 | [Peach-Cinnamon Compote](desserts/peach-cinnamon-compote.md) | ✅ N-OK (prelim.) | 🟢 TRACE | 0.03 g | 0.00 g | ≈ ¼ cup | Agent D (D5) |
 | [Grape-Lemon Layered Pops](desserts/grape-lemon-layered-pops.md) | ✅ N-OK (prelim.) | 🟢 TRACE | 0.05 g | 0.01 g | 1 pop (¼ of the batch) | Agent D (D16) |
@@ -212,7 +212,6 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Watermelon-Lime Ice](desserts/watermelon-lime-ice.md) | ⛔ N-HOLD | 🟡 FAT-FREE | 0.12 g | 0.01 g | ¼ of the batch (≈ ½ cup shaved ice) | Agent D (D11) |
 | [Stovetop Skim-Milk Tapioca Pudding (no yolk)](desserts/skim-milk-tapioca-pudding.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.13 g | 0.07 g | 1/2 cup | Agent B (B3–B8) |
 | [Apple-Pineapple Bake](desserts/apple-pineapple-bake.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.14 g | 0.02 g | ¼ of the batch (≈ 100 g) | Agent D (D11) |
-| [Peach-Blueberry Crisp with Corn-Flake Topping (no butter)](desserts/peach-blueberry-crisp.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.14 g | 0.02 g | ~2/3 cup | Agent B (B3–B8) |
 | [Strawberry-Milk Pops](desserts/strawberry-milk-pops.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.14 g | 0.04 g | 1 pop (¼ of the batch) | Agent D (D16) |
 | [Strawberry Milk Gelatin](desserts/strawberry-milk-gelatin.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.15 g | 0.06 g | ¼ of the batch (≈ ⅔ cup) | Agent D (D11) |
 | [Small Angel Food Cake (from scratch)](desserts/angel-food-cake.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.15 g | 0.02 g | 1 slice (⅛ cake) | Agent D (D6) |
@@ -223,6 +222,7 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Cinnamon Baked Apples](desserts/cinnamon-baked-apples.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.22 g | 0.05 g | ½ cup | Agent A (A5) (A5 #4) + Agent C (C2) (Recipe 9) |
 | [Cinnamon-Raisin Skim-Milk Rice Pudding](desserts/cinnamon-raisin-rice-pudding.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.22 g | 0.10 g | ~2/3 cup | Agent B (B3–B8) |
 | [Cantaloupe-Lime Sorbet](desserts/cantaloupe-lime-sorbet.md) | ⛔ N-HOLD | 🟡 FAT-FREE | 0.24 g | 0.06 g | ~1/2 cup (1/4 of batch) | Agent B (B3–B8) |
+| [Peach-Blueberry Crisp with Corn-Flake Topping (no butter)](desserts/peach-blueberry-crisp.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.26 g | 0.02 g | ~2/3 cup | Agent B (B3–B8) |
 | [Angel Food Cake (boxed mix) with Warm Berry Compote](desserts/boxed-angel-food-cake-berry-compote.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.27 g | 0.03 g | 1 slice + ≈ 3 Tbsp compote | Agent B (B2) |
 | [Crustless Pumpkin Pie (no yolk, no cream)](desserts/crustless-pumpkin-pie.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.28 g | 0.14 g | 1/8 pie | Agent B (B3–B8) |
 | [Banana-Strawberry 'Nice Cream'](desserts/banana-berry-nice-cream.md) | 🟠 N-CARE-TEAM | 🟡 FAT-FREE | 0.31 g | 0.10 g | ½ cup (≈ 130 g) | Agent C (C2) (Recipe 8, plain alternative) |

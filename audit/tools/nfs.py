@@ -173,6 +173,9 @@ def screen(recipe, usda):
         items.append((ing.ndb, ing.text, cls, note, "raw" + (" (added after cooking)" if ing.ndb in post else "")))
         if rank[v] > rank[worst]:
             worst = v
+    if man and man.get("care_team") and worst == "N-OK":
+        worst = "N-CARE-TEAM"
+        reasons.append(man["care_team"])
     if frozen:
         worst = "N-HOLD"
         reasons.append("Frozen, uncooked fruit/dairy blend — freezing does not kill pathogens.")
@@ -195,16 +198,16 @@ BADGE = {
 HOLD_BANNER = ("> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has "
                "chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared "
                "for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) "
-               "below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. "
+               "below is a preliminary risk screen by Agent E (Agent B's independent cross-check is pending), **not** a clinical clearance or a safety guarantee. "
                "Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an "
                "ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. "
                "See [`audit/NEUTROPENIC_STANDARD.md`]({rel}audit/NEUTROPENIC_STANDARD.md).")
 
 # Handling rules shown on every page whose recipe uses the ingredient (by NDB or class).
 HANDLING = [
-    (lambda n, c: n == "01124", "**Egg whites:** cook until firm and 160 °F (71 °C); pasteurized carton whites or pasteurized shell eggs preferred. No raw batter or meringue tasting."),
+    (lambda n, c: n == "01124", "**Egg whites:** use whites labelled pasteurized (carton or pasteurized shell eggs) and cook until firm and 160 °F (71 °C), checked with a food thermometer where the food is thick enough. No raw batter or meringue tasting."),
     (lambda n, c: n == "19296", "**Honey:** commercially pasteurized honey only (check the label). Raw or unpasteurized honey is out."),
-    (lambda n, c: n in ("01085", "01118", "01314", "01097", "01014", "01256", "01180", "19867"), "**Dairy:** pasteurized, sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ)."),
+    (lambda n, c: n in ("01085", "01118", "01314", "01097", "01014", "01256", "01180", "19867"), "**Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ)."),
     (lambda n, c: n in ("09153", "09161", "09209", "09207"), "**Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs."),
     (lambda n, c: c == "PRECOOKED", "**Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F."),
     (lambda n, c: n in ("14411", "14429"), "**Water and ice:** some centers require boiled or bottled water; follow the care team."),
