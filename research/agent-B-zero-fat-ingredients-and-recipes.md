@@ -20,6 +20,7 @@ Nutrition Facts** and the **USDA lab composition data**.
 | `research/agent-B-recipes-computed.md` | 15 oil-free meals (v2) with **fat added up gram by gram from USDA values** (no label rounding) |
 | `research/agent-B-sauces-dressings-spice-blends.md` | 35 oil-free sauces, dressings, salsas, spice blends, drinks and snacks (computed) |
 | `research/agent-B-batch3-breakfasts-mains-holiday.md` | 22 breakfasts, bean-free mains, creamy skim soups, holiday sides and yolk-free desserts (computed) |
+| `research/agent-B-shopping-list.md` | Grocery list by aisle: ~100 lowest-fat staples with fat per serving, plus a "leave on the shelf" table |
 | `research/data/agent-B-recipes.json` | Machine-readable spec of all 72 recipes (NDB, grams, servings) for auditor E |
 | `scripts/agent_b_usda_zero_fat.py` | Script that rebuilds the CSV and summary. Downloads USDA SR28 from GitHub into /tmp; no raw data is committed |
 | `scripts/agent_b_recipe_fat_calc.py` | Recipe fat calculator. Edit `RECIPES` and run it to check any new idea |

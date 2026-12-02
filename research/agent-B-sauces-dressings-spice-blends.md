@@ -9,6 +9,9 @@ in vinaigrettes, **balsamic reduction** for richness, and fresh herbs instead of
 Dried seed spices (cumin 22 %, mustard seed 36 %, nutmeg 36 %, celery seed 25 %, coriander seed
 18 %, cayenne 17 %) are minimized; the spice-blend section shows fat per **1 tsp** of blend.
 
+A pass means the item screens under 0.5 g using **generic USDA proxies**. It is not an assay, does not
+guarantee that any particular brand passes, and is not an FDA claim certification.
+
 | Recipe | Serving | Fat g/serving | Sat fat g | Chol mg | Sodium mg | kcal | Auditor-E badge |
 |---|---|---|---|---|---|---|---|
 | [Skim-Yogurt Ranch Dressing / Dip](#skim-yogurt-ranch-dressing-dip) | 2 Tbsp (~30 g) | 0.050 | 0.024 | 1 | 82 | 17 | TRACE |
