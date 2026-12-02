@@ -1,0 +1,52 @@
+# Raspberry-Balsamic Oil-Free Vinaigrette
+
+🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.08 g total fat** per serving · saturated fat 0.00 g · cholesterol not listed in USDA for every ingredient
+
+| | |
+|---|---|
+| **Category** | Sauces, Dressings & Condiments |
+| **Servings** | 8 — 2 Tbsp (~30 g) |
+| **One serving is** | 1/8 of the whole batch (≈ 31 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **Proposed by** | Agent B (B3, v2) |
+| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 1/2 cup raspberries (66%), 1/4 cup orange juice (20%), 1/2 tsp mustard (14%) |
+
+## Ingredients
+
+- 1/2 cup raspberries, raw (62 g)
+- 1/4 cup orange juice, raw (62 g)
+- 1 Tbsp honey (21 g)
+- 1/2 Tbsp cornstarch (4 g)
+- 1/4 cup water (60 g)
+- 2 Tbsp vinegar, balsamic (32 g)
+- 1/2 tsp mustard, prepared (2.5 g)
+- 1/8 tsp salt, table (0.75 g)
+
+## Method
+
+1. Simmer raspberries, orange juice and honey 3 min; mash and strain out seeds (removes most of the berry-seed fat).
+2. Whisk the cornstarch into the cold water, add to the pan and boil 30 s until it thickens slightly. This replaces the body that oil normally gives.
+3. Cool, then whisk in balsamic, the Dijon-style yellow mustard, and salt.
+4. Fat shown includes the seeds, so it is a worst case; straining lowers it further.
+
+## Label checks (required when shopping)
+
+- **1/2 tsp mustard** — prepared yellow mustard (mustard seed is fatty — measure it)
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 1/2 cup raspberries, raw (62 g) | 62.0 | Raspberries, raw (`09302`) | 0.65 | 0.403 |
+| 1/4 cup orange juice, raw (62 g) | 62.0 | Orange juice, raw (`09206`) | 0.20 | 0.124 |
+| 1 Tbsp honey (21 g) | 21.0 | Honey (`19296`) | 0.00 | 0.000 |
+| 1/2 Tbsp cornstarch (4 g) | 4.0 | Cornstarch (`20027`) | 0.05 | 0.002 |
+| 1/4 cup water (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 2 Tbsp vinegar, balsamic (32 g) | 32.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
+| 1/2 tsp mustard, prepared (2.5 g) | 2.5 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.083 |
+| 1/8 tsp salt, table (0.75 g) | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
+| **Whole batch** | **244** | | | **0.613** |
+| **Per serving (÷ 8)** | **≈ 31** | | | **0.077** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

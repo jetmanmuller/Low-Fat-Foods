@@ -1,0 +1,15 @@
+{
+ "Potato-tomato egg-white hash": {"skip": "same dish & weights as potato-tomato-egg-white-hash (batch03, 0.452 g)"},
+ "Warm apple-skim-milk bowl": {"skip": "same as warm-cinnamon-apple-milk-bowl (batch03, 0.302 g)"},
+ "Strawberry-vanilla milk": {"skip": "duplicate dish; strawberry-milk-breakfast-shake (batch03, 0.209 g) kept for larger margin"},
+ "Tomato-basil rice": {"skip": "same as creamy-tomato-basil-rice (batch03, 0.457 g)"},
+ "Potato-cauliflower soup": {"category": "soups-and-stews", "slug": "single-serve-potato-cauliflower-soup", "title": "Single-Serve Potato-Cauliflower Soup"},
+ "Ginger-lime mushroom potato bowl": {"skip": "duplicate dish; auditor-revised ginger-soy-potato-bowl (batch03, 0.420 g) kept"},
+ "Spinach-tomato egg-white skillet": {"skip": "duplicate dish; spinach-potato-egg-white-skillet (batch03, 0.430 g) kept for larger margin"},
+ "Tomato-basil rice noodles": {"category": "mains", "slug": "tomato-basil-rice-noodles", "title": "Tomato-Basil Rice Noodles"},
+ "Sweet-potato egg-white hash": {"category": "mains", "slug": "sweet-potato-egg-white-hash", "title": "Sweet-Potato Egg-White Hash"},
+ "Ginger-lime glass noodles with egg-white ribbons": {"category": "mains", "slug": "ginger-lime-glass-noodles-egg-white-ribbons", "title": "Ginger-Lime Glass Noodles with Egg-White Ribbons"},
+ "Sweet-potato cinnamon mash": {"category": "sides-and-salads", "slug": "sweet-potato-cinnamon-mash", "title": "Sweet-Potato Cinnamon Mash (meal-size)"},
+ "Potato egg-white skillet": {"category": "mains", "slug": "potato-egg-white-skillet", "title": "Potato Egg-White Skillet"},
+ "Ginger-lime rice-noodle vegetable bowl": {"category": "mains", "slug": "ginger-lime-rice-noodle-vegetable-bowl", "title": "Ginger-Lime Rice-Noodle Vegetable Bowl"}
+}

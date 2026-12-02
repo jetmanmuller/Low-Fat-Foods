@@ -15,7 +15,7 @@ Recipes submitted by the swarm that **failed** Agent E's audit *as submitted*. W
 | Tomato-Basil Pasta (C-D5, 50 g pasta) | Agent C (C3, C-D5) | 0.59 g | Wheat pasta is 0.93 g fat/100 g — 50 g (⅓ cup) already uses 0.47 g. Use cellophane (mung-bean) noodles instead (0.06 g/100 g dry).<br>Computed 0.59 g/serving ≥ 0.50 g (top: 50 g cooked egg-free spaghetti (78%), 50 g tomato (17%), 3 g fresh basil (3%)) | [Tomato-Basil 'Pasta' with Glass Noodles](../approved-recipes/mains/cellophane-noodle-tomato-basil-pasta.md) — 0.39 g |
 | No-Oil Gazpacho (B, 6 servings) | Agent B (B2) | 0.57 g | Over by a little at 6 servings.<br>Computed 0.57 g/serving ≥ 0.50 g (top: 2 lb tomatoes (53%), 1 cup no-salt tomato juice (21%), 1 cup chopped red bell pepper (13%)) | [No-Oil Gazpacho](../approved-recipes/soups-and-stews/no-oil-gazpacho.md) — 0.40 g |
 | Rice-Noodle Vegetable Stir-Fry (B, 4 cups noodles) | Agent B (B2) | 0.67 g | Noodle portion (1 cup each) + 5 vegetables.<br>Computed 0.67 g/serving ≥ 0.50 g (top: 4 cups cooked rice noodles (53%), 1 cup carrot strips (11%), 2 cups bok choy (11%)) | [Rice-Noodle Vegetable Stir-Fry](../approved-recipes/mains/rice-noodle-vegetable-stir-fry.md) — 0.42 g |
-| Loaded Baked Potato (B, with broccoli + generic Greek yogurt) | Agent B (B2) | 0.75 g | 0.75 g as submitted.<br>Computed 0.75 g/serving ≥ 0.50 g (top: 1 medium baked potato (30%), 1/4 cup nonfat Greek yogurt (30%), 1/2 cup broccoli (22%)) | [Loaded Baked Potato (no butter, no cheese)](../approved-recipes/mains/loaded-baked-potato.md) — 0.45 g |
+| Loaded Baked Potato (B, with broccoli + generic Greek yogurt) | Agent B (B2) | 0.75 g | 0.75 g as submitted.<br>⛔ 1/4 cup salsa: some jarred salsas contain oil; allowed only with label condition containing one of ('no oil', '0 g fat')<br>Computed 0.75 g/serving ≥ 0.50 g (top: 1 medium baked potato (30%), 1/4 cup nonfat Greek yogurt (30%), 1/2 cup broccoli (22%)) | [Loaded Baked Potato (no butter, no cheese)](../approved-recipes/mains/loaded-baked-potato.md) — 0.45 g |
 | Cream of Wheat Berry Bowl (B) | Agent B (B2) | 1.02 g | Cream of Wheat itself is 0.21 g/100 g; 1 cup = 0.53 g before toppings.<br>Computed 1.02 g/serving ≥ 0.50 g (top: 1 cup cooked Cream of Wheat (52%), 1/2 cup blueberries (24%), 1/2 banana (19%)) | [Cream of Rice with Peaches & Cinnamon](../approved-recipes/breakfast/cream-of-rice-peach-bowl.md) — 0.37 g |
 
 ### Also rejected — computed by the submitting agent with the same SR28 data and confirmed by E
@@ -238,7 +238,7 @@ Servings as submitted: 1 (1 potato)
 | 1 medium baked potato | 173.0 | Potatoes, baked, flesh and skin, without salt (`11674`) | 0.13 | 0.225 |
 | 1/2 cup broccoli | 45.0 | Broccoli, raw (`11090`) | 0.37 | 0.166 |
 | 1/4 cup nonfat Greek yogurt | 57.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.222 |
-| 1/4 cup salsa | 65.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.111 |
+| 1/4 cup salsa ⛔ | 65.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.111 |
 | 2 Tbsp scallions | 12.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.023 |
 | **Whole batch** | **352** | | | **0.747** |
 | **Per serving (÷ 1)** | **≈ 352** | | | **0.747** |

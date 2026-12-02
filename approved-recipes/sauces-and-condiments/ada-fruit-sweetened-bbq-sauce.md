@@ -1,0 +1,45 @@
+# ADA Fruit-Sweetened BBQ Sauce (recalculated)
+
+🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.07 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
+
+| | |
+|---|---|
+| **Category** | Sauces, Dressings & Condiments |
+| **Servings** | 4 — 2 Tbsp |
+| **One serving is** | 1/4 of the whole batch (≈ 28 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **Proposed by** | Agent B (B3, v2) |
+| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 1/2 tsp smoked paprika (1.15 g) (51%), 1/4 cup catsup (60 g) (21%), 3 Tbsp applesauce (16%) |
+
+## Ingredients
+
+- 1/4 cup catsup (60 g)
+- 3 Tbsp applesauce, canned (46 g)
+- 1 tsp vinegar, cider (5 g)
+- 1/2 tsp pepper, black (1.15 g)
+- 1/2 tsp smoked paprika (1.15 g)
+
+## Method
+
+1. Whisk the ingredients together (Diabetes Food Hub recipe by Jackie Newgent). Use no-sugar-added ketchup if available; SR28 regular catsup is used here.
+2. Smoked paprika (12.9 %) and black pepper (3.3 %) carry nearly all the fat. They are measured exactly as ADA states, 1/2 tsp each.
+3. Source: https://diabetesfoodhub.org/recipes/fruit-sweetened-bbq-sauce (labeled 0 g fat).
+
+## Label checks (required when shopping)
+
+- **1/4 cup catsup (60 g)** — ketchup, 0 g fat
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 1/4 cup catsup (60 g) | 60.0 | Catsup (`11935`) | 0.10 | 0.060 |
+| 3 Tbsp applesauce, canned (46 g) | 46.0 | Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity) (`09019`) | 0.10 | 0.046 |
+| 1 tsp vinegar, cider (5 g) | 5.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 1/2 tsp pepper, black (1.15 g) | 1.1 | Spices, pepper, black (`02030`) | 3.26 | 0.037 |
+| 1/2 tsp smoked paprika (1.15 g) | 1.1 | Spices, paprika (`02028`) | 12.89 | 0.148 |
+| **Whole batch** | **113** | | | **0.292** |
+| **Per serving (÷ 4)** | **≈ 28** | | | **0.073** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

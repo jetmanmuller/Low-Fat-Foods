@@ -1,0 +1,244 @@
+{
+ "Egg-White Garden Scramble": {
+  "skip": "replaced by auditor-revised egg-white-garden-scramble in batch04_E_C8_D11.py — B's 0.35 g relies on USDA 01172 = 0.00 for carton whites (a database value, not a guarantee, D13); with fresh-white fat (0.17 g/100 g) it is 0.57 g"
+ },
+ "Adzuki Bean & Rice Bowl with Pico de Gallo": {
+  "category": "mains",
+  "slug": "adzuki-bean-rice-bowl-pico",
+  "drop_steps_containing": [
+   "swap back"
+  ],
+  "changes": [
+   "None — passed as submitted. Do not swap in black beans: that variation was not audited."
+  ]
+ },
+ "Oil-Free Lentil & Vegetable Soup": {
+  "category": "soups-and-stews",
+  "slug": "lentil-vegetable-soup"
+ },
+ "Loaded Baked Potato (no butter, no cheese)": {
+  "skip": "duplicate of auditor-revised loaded-baked-potato (batch03)"
+ },
+ "Cellophane-Noodle Vegetable Stir-Fry (oil-free, soy-free)": {
+  "category": "mains",
+  "slug": "cellophane-noodle-vegetable-stir-fry",
+  "title": "Cellophane-Noodle Vegetable Stir-Fry (soy-free)"
+ },
+ "No-Oil Gazpacho": {
+  "skip": "duplicate; auditor version no-oil-gazpacho (0.40 g, 8 servings) kept for larger margin"
+ },
+ "Summer Breeze Smoothie (NHLBI Keep the Beat recipe, recalculated)": {
+  "skip": "already approved in batch03"
+ },
+ "Meringue Kisses": {
+  "skip": "already approved (merged with D) in batch03"
+ },
+ "Angel Food Cake with Warm Berry Compote": {
+  "skip": "already approved in batch03"
+ },
+ "Two-Ingredient-Style Mango-Pineapple Sorbet": {
+  "skip": "already approved in batch03"
+ },
+ "Fat-Free Layered Bean Dip": {
+  "skip": "already approved in batch03 (v1 passes at 0.34 g)"
+ },
+ "Cream of Rice Apple-Cinnamon Bowl": {
+  "category": "breakfast",
+  "slug": "cream-of-rice-apple-cinnamon-bowl"
+ },
+ "Red Bean & Green Chile Vegetable Chili (oil-free)": {
+  "category": "soups-and-stews",
+  "slug": "adzuki-green-chile-vegetable-chili",
+  "title": "Red (Adzuki) Bean & Green Chile Vegetable Chili"
+ },
+ "Sweet Potato & Adzuki Bean Stuffed Peppers": {
+  "category": "mains",
+  "slug": "sweet-potato-adzuki-stuffed-peppers"
+ },
+ "Creamy Lemon-Dill Yogurt Dressing (zero oil)": {
+  "category": "sauces-and-condiments",
+  "slug": "lemon-dill-yogurt-dressing",
+  "title": "Creamy Lemon-Dill Yogurt Dressing"
+ },
+ "Skim-Yogurt Ranch Dressing / Dip": {
+  "category": "sauces-and-condiments",
+  "slug": "skim-yogurt-ranch"
+ },
+ "Raspberry-Balsamic Oil-Free Vinaigrette": {
+  "category": "sauces-and-condiments",
+  "slug": "raspberry-balsamic-vinaigrette"
+ },
+ "Citrus-Ginger Vinaigrette (oil-free, soy-free)": {
+  "category": "sauces-and-condiments",
+  "slug": "citrus-ginger-vinaigrette"
+ },
+ "Creamy Honey-Mustard Dressing (yogurt base)": {
+  "category": "sauces-and-condiments",
+  "slug": "honey-mustard-yogurt-dressing"
+ },
+ "Tzatziki-Style Cucumber Yogurt Sauce": {
+  "category": "sauces-and-condiments",
+  "slug": "tzatziki-style-cucumber-yogurt-sauce"
+ },
+ "Walden-Style Thousand Island (oil-free)": {
+  "category": "sauces-and-condiments",
+  "slug": "thousand-island-dressing",
+  "title": "Thousand Island Dressing (oil-free)"
+ },
+ "ADA Fruit-Sweetened BBQ Sauce (recalculated)": {
+  "category": "sauces-and-condiments",
+  "slug": "ada-fruit-sweetened-bbq-sauce"
+ },
+ "Molasses-Tomato BBQ Sauce (big batch, no oil)": {
+  "category": "sauces-and-condiments",
+  "slug": "molasses-tomato-bbq-sauce",
+  "changes": [
+   "Worcestershire must be fish-free (vegan) — regular Worcestershire contains anchovies (D13). If you can't find one, leave it out; the fat only goes down."
+  ],
+  "add_steps": [
+   "Use only fish-free (vegan) Worcestershire — regular Worcestershire contains anchovies. If you can't find it, leave it out."
+  ]
+ },
+ "Roasted Red Pepper Coulis (ADA, recalculated)": {
+  "category": "sauces-and-condiments",
+  "slug": "roasted-red-pepper-coulis"
+ },
+ "Oil-Free Marinara": {
+  "category": "sauces-and-condiments",
+  "slug": "oil-free-marinara",
+  "drop_steps_containing": [
+   "shirataki"
+  ],
+  "add_steps": [
+   "Whatever you serve it on is extra fat and is NOT counted here. For a counted dish, see Tomato-Basil 'Pasta' with Glass Noodles or Tomato-Basil Rice Noodles."
+  ]
+ },
+ "Pineapple 'Teriyaki-Style' Glaze (soy-free)": {
+  "category": "sauces-and-condiments",
+  "slug": "pineapple-teriyaki-style-glaze",
+  "changes": [
+   "Worcestershire must be fish-free (vegan) — regular Worcestershire contains anchovies (D13). If you can't find one, leave it out; the fat only goes down."
+  ],
+  "drop_steps_containing": [
+   "anchovy"
+  ],
+  "add_steps": [
+   "Use only fish-free (vegan) Worcestershire — regular Worcestershire contains anchovies. If you can't find it, leave it out."
+  ]
+ },
+ "Sweet-and-Sour Sauce (oil-free)": {
+  "category": "sauces-and-condiments",
+  "slug": "sweet-and-sour-sauce"
+ },
+ "Fresh Cranberry-Orange Relish": {
+  "category": "sauces-and-condiments",
+  "slug": "cranberry-orange-relish",
+  "notes": ""
+ },
+ "Cinnamon Applesauce (no sugar added)": {
+  "category": "snacks",
+  "slug": "cinnamon-applesauce"
+ },
+ "Quick Homemade Ketchup (no oil, lower sugar)": {
+  "category": "sauces-and-condiments",
+  "slug": "homemade-ketchup"
+ },
+ "Horseradish Cream (sour-cream base)": {
+  "category": "sauces-and-condiments",
+  "slug": "horseradish-cream"
+ },
+ "Worcestershire-Citrus Vegetable Marinade": {
+  "category": "sauces-and-condiments",
+  "slug": "worcestershire-citrus-marinade",
+  "changes": [
+   "Worcestershire must be fish-free (vegan) — regular Worcestershire contains anchovies (D13). If you can't find one, leave it out; the fat only goes down."
+  ],
+  "drop_steps_containing": [
+   "anchovy"
+  ],
+  "add_steps": [
+   "Use only fish-free (vegan) Worcestershire — regular Worcestershire contains anchovies. If you can't find it, leave it out."
+  ]
+ },
+ "Pico de Gallo": {
+  "category": "sauces-and-condiments",
+  "slug": "pico-de-gallo"
+ },
+ "Mango-Pineapple Salsa": {
+  "category": "sauces-and-condiments",
+  "slug": "mango-pineapple-salsa"
+ },
+ "Green Chile-Cucumber Salsa Verde": {
+  "category": "sauces-and-condiments",
+  "slug": "green-chile-cucumber-salsa-verde"
+ },
+ "Watermelon-Cucumber-Mint Salsa": {
+  "category": "sauces-and-condiments",
+  "slug": "watermelon-cucumber-mint-salsa"
+ },
+ "Spice Blend: All-Purpose Garlic-Herb (low-fat seasoning)": {
+  "category": "sauces-and-condiments",
+  "slug": "spice-blend-garlic-herb",
+  "title": "Spice Blend: All-Purpose Garlic-Herb"
+ },
+ "Spice Blend: Low-Fat Taco Seasoning": {
+  "category": "sauces-and-condiments",
+  "slug": "spice-blend-taco",
+  "title": "Spice Blend: Low-Fat Taco Seasoning"
+ },
+ "Spice Blend: Cinnamon-Ginger 'Pumpkin Spice' (low-fat)": {
+  "category": "sauces-and-condiments",
+  "slug": "spice-blend-cinnamon-ginger",
+  "title": "Spice Blend: Cinnamon-Ginger 'Pumpkin Spice' (no nutmeg/cloves)"
+ },
+ "Spice Blend: Lemon-Pepper (salt-optional)": {
+  "category": "sauces-and-condiments",
+  "slug": "spice-blend-lemon-pepper",
+  "title": "Spice Blend: Lemon-Pepper"
+ },
+ "Strawberry-Mint Infused Sparkling Water (ADA-style)": {
+  "category": "drinks",
+  "slug": "strawberry-mint-sparkling-water"
+ },
+ "Skim 'Latte' Steamer with Cinnamon-Ginger Spice": {
+  "category": "drinks",
+  "slug": "skim-latte-steamer"
+ },
+ "Iced Citrus Black-Tea Cooler": {
+  "category": "drinks",
+  "slug": "iced-citrus-black-tea-cooler"
+ },
+ "Watermelon-Lime Granita": {
+  "category": "desserts",
+  "slug": "watermelon-lime-granita"
+ },
+ "Skim Strawberry-Banana Smoothie": {
+  "category": "drinks",
+  "slug": "skim-strawberry-banana-smoothie"
+ },
+ "Snack: Cinnamon Baked Apple Chips": {
+  "category": "snacks",
+  "slug": "cinnamon-baked-apple-chips",
+  "title": "Cinnamon Baked Apple Chips"
+ },
+ "Snack: Frozen Grapes & Melon Cup": {
+  "category": "snacks",
+  "slug": "frozen-grapes-and-melon-cup",
+  "title": "Frozen Grapes & Melon Cup"
+ },
+ "Snack: Skim Yogurt Peach Parfait with Corn Flakes": {
+  "category": "snacks",
+  "slug": "skim-yogurt-peach-parfait-corn-flakes",
+  "title": "Skim Yogurt Peach Parfait with Corn Flakes"
+ },
+ "Snack: Cucumber 'Chips' with Ranch": {
+  "category": "snacks",
+  "slug": "cucumber-chips-with-ranch",
+  "title": "Cucumber 'Chips' with Skim Ranch"
+ },
+ "Snack: Sugar-Free Gelatin Fruit Cup": {
+  "category": "snacks",
+  "slug": "sugar-free-gelatin-fruit-cup",
+  "title": "Sugar-Free Gelatin Fruit Cup"
+ }
+}

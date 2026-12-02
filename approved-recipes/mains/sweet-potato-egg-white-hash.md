@@ -1,0 +1,47 @@
+# Sweet-Potato Egg-White Hash
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.46 g total fat** per serving · saturated fat 0.08 g · cholesterol 0.0 mg
+
+> ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) |
+| **Servings** | 1 — 1 portion (whole recipe) |
+| **One serving is** | 1/1 of the whole batch (≈ 570 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **Proposed by** | Agent C (C6/C7, v3), C-M1 |
+| **Original source** | recipes/agent-C-v3-recipes.json @ 4c0f437, branch arena/73aab475-low-fat-foods |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 120 g egg (45%), 300 g sweet potato (33%), 30 g tomatoes (13%) |
+
+## Ingredients
+
+- 300 g sweet potato, raw
+- 120 g egg, white
+- 40 g onions, raw
+- 30 g tomatoes, red
+- 0.1 g pepper, black
+- 80 g water, tap
+
+## Method
+
+1. Weigh sweet potato and vegetables RAW. Dice sweet potato; steam covered in water 12–18 minutes until tender. Add onion and tomato, cook until soft, then whites; stir until all egg reaches 160°F (71°C). Add pepper. Add plain water if skillet dries.
+
+## Label checks (required when shopping)
+
+- **120 g egg** — 100% egg whites — never whole eggs or yolk
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 300 g sweet potato, raw | 300.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.150 |
+| 120 g egg, white | 120.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.204 |
+| 40 g onions, raw | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
+| 30 g tomatoes, red | 30.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.060 |
+| 0.1 g pepper, black | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
+| 80 g water, tap | 80.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **570** | | | **0.457** |
+| **Per serving (÷ 1)** | **≈ 570** | | | **0.457** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

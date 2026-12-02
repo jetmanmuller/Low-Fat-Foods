@@ -86,6 +86,65 @@ def usda():
     return _USDA
 
 
+
+# ---------------------------------------------------------------------------
+# Automatic hard-ban guardrail (A17). Manual review still applies: USDA names cannot reveal
+# every hidden ingredient (e.g. anchovy in Worcestershire), so some NDBs are listed explicitly.
+# ---------------------------------------------------------------------------
+import re as _re
+
+BANNED_FOOD_GROUPS = {
+    "04": "fats & oils", "05": "poultry", "07": "sausages / luncheon meats", "10": "pork",
+    "12": "nuts & seeds", "13": "beef", "15": "fish / shellfish", "17": "lamb, veal, game",
+}
+_BAN_PATTERNS = [
+    (r"\boils?\b", "oil"), (r"\bbutter\b", "butter"), (r"margarine", "margarine"), (r"shortening", "shortening"),
+    (r"\blard\b", "lard"), (r"\bghee\b", "ghee"), (r"\bcream\b", "cream"), (r"cheese", "cheese"),
+    (r"egg, whole|whole egg|\byolk", "whole egg / yolk"), (r"chocolate", "chocolate"), (r"cocoa", "cocoa"),
+    (r"coconut", "coconut"), (r"avocado", "avocado"), (r"\bolives?\b", "olive"),
+    (r"\bnuts?\b|peanut|almond|walnut|pecan|cashew|pistachio|hazelnut|macadamia", "nuts"),
+    (r"sesame|tahini|\bchia\b|flax|sunflower|pumpkin seed|hemp", "seeds"),
+    (r"tofu|soymilk|soy milk|edamame|tempeh|\bmiso\b|soybean", "soy food"),
+    (r"anchov|\bfish\b|tuna|salmon|shrimp|\bcod\b", "fish"),
+    (r"beef|pork|chicken|turkey|bacon|ham\b|sausage", "meat"),
+    (r"topping|creamer|whitener", "whipped topping / creamer"),
+    (r"milk, whole|whole milk|milk, reduced fat|milk, lowfat|2% milk|1% milk", "non-skim milk"),
+]
+# Description fragments that contain a banned word but are not the banned food.
+_BAN_ALLOW = [
+    "cream of tartar", "cream of rice", "cream of wheat", "sour cream, fat free", "cheese, mozzarella, nonfat",
+    "cheese, cottage, nonfat", "fruit butters", "mature seeds", "seeds, sprouted", "oil-free",
+]
+# Explicit NDB rules: ndb -> (reason, words one of which must appear in the label condition to allow it)
+CONDITIONAL_NDB = {
+    "06971": ("standard Worcestershire sauce contains anchovies (fish)", ("fish-free", "vegan")),
+    "06164": ("some jarred salsas contain oil", ("no oil", "0 g fat")),
+}
+
+
+def auto_ban_reason(ndb, desc, label=""):
+    d = (desc or "").lower()
+    group = ndb[:2]
+    if group in BANNED_FOOD_GROUPS:
+        return f"USDA food group {group} ({BANNED_FOOD_GROUPS[group]}) is hard-banned"
+    if ndb in CONDITIONAL_NDB:
+        reason, words = CONDITIONAL_NDB[ndb]
+        if not any(w in (label or "").lower() for w in words):
+            return f"{reason}; allowed only with label condition containing one of {words}"
+    scrubbed = d
+    for a in _BAN_ALLOW:
+        scrubbed = scrubbed.replace(a, " ")
+    # yogurt / milk must be nonfat/skim
+    if ("yogurt" in scrubbed or scrubbed.startswith("milk")) and not any(
+            k in d for k in ("nonfat", "skim", "fat free", "fat-free")):
+        if "milk, dry, nonfat" not in d:
+            return "dairy that is not nonfat/skim"
+    for pat, name in _BAN_PATTERNS:
+        if _re.search(pat, scrubbed):
+            # ground spices named "... seed" (cumin seed, mustard seed) are allowed by the pinch and counted
+            return f"hard-banned ingredient type: {name} (USDA: {desc})"
+    return ""
+
 # ---------------------------------------------------------------------------
 # Spec model
 # ---------------------------------------------------------------------------
@@ -97,12 +156,26 @@ class I:  # noqa: E742  (short name keeps spec files readable)
     label: str = ""      # label / purchasing condition the auditor requires
     banned: str = ""     # non-empty => hard-ban reason (auto reject)
 
+    def usda_row(self):
+        if self.ndb not in usda():
+            raise KeyError(f"NDB {self.ndb!r} ({self.text}) is not in the USDA table — cannot audit")
+        if self.grams is None or self.grams < 0:
+            raise ValueError(f"Ingredient {self.text!r} has invalid grams {self.grams!r}")
+        return usda()[self.ndb]
+
     def row(self):
-        u = usda()[self.ndb]
-        fat = (u["fat"] or 0.0) * self.grams / 100.0
-        sat = (u["sat"] or 0.0) * self.grams / 100.0
-        chol = (u["chol"] or 0.0) * self.grams / 100.0
+        """(usda_row, fat_g, sat_g_or_None, chol_mg_or_None). fat is None when USDA has no value (fail closed)."""
+        u = self.usda_row()
+        fat = None if u["fat"] is None else u["fat"] * self.grams / 100.0
+        sat = None if u["sat"] is None else u["sat"] * self.grams / 100.0
+        chol = None if u["chol"] is None else u["chol"] * self.grams / 100.0
         return u, fat, sat, chol
+
+    def ban_reason(self):
+        """Manual ban flag OR automatic guardrail (food group / keyword / conditional NDB)."""
+        if self.banned:
+            return self.banned
+        return auto_ban_reason(self.ndb, self.usda_row()["desc"], self.label)
 
 
 @dataclass
@@ -124,24 +197,50 @@ class Recipe:
     fixed_by: str = ""                                  # slug of approved fix, if any
 
     # -- computed --
+    def validate(self):
+        if self.servings is None or float(self.servings) <= 0:
+            raise ValueError(f"{self.slug}: servings must be > 0 (got {self.servings!r})")
+        if not self.ingredients:
+            raise ValueError(f"{self.slug}: no ingredients")
+
+    def missing_fat(self):
+        return [i.text for i in self.ingredients if i.row()[1] is None]
+
     def totals(self):
+        self.validate()
         fat = sat = chol = grams = 0.0
+        sat_known = chol_known = True
         for ing in self.ingredients:
             _, f, s, c = ing.row()
-            fat += f
-            sat += s
-            chol += c
+            fat += f or 0.0          # missing fat => verdict NO-DATA (see verdict()); never silently passes
+            if s is None:
+                sat_known = False
+            else:
+                sat += s
+            if c is None:
+                chol_known = False
+            else:
+                chol += c
             grams += ing.grams
         n = float(self.servings)
         return {
-            "batch_fat": fat, "batch_sat": sat, "batch_chol": chol, "batch_g": grams,
-            "fat": fat / n, "sat": sat / n, "chol": chol / n, "g": grams / n,
+            "batch_fat": fat, "batch_sat": sat if sat_known else None,
+            "batch_chol": chol if chol_known else None, "batch_g": grams,
+            "fat": fat / n, "sat": sat / n if sat_known else None,
+            "chol": chol / n if chol_known else None, "g": grams / n,
         }
 
     def banned(self):
-        return [(i.text, i.banned) for i in self.ingredients if i.banned]
+        out = []
+        for i in self.ingredients:
+            why = i.ban_reason()
+            if why:
+                out.append((i.text, why))
+        return out
 
     def verdict(self):
+        if self.missing_fat():
+            return "NO-DATA"
         t = self.totals()
         if self.banned():
             return "REJECT"
@@ -188,13 +287,14 @@ EXTERNAL = []
 # Rendering helpers
 # ---------------------------------------------------------------------------
 def g(x, nd=2):
-    return f"{x:.{nd}f}"
+    return "n/a" if x is None else f"{x:.{nd}f}"
 
 
 def badge(v):
     return {"TRACE": "🟢 **TRACE** (< 0.10 g fat/serving)",
             "FAT-FREE": "🟡 **FAT-FREE** (< 0.50 g fat/serving)",
-            "REJECT": "🔴 **REJECTED**"}[v]
+            "REJECT": "🔴 **REJECTED**",
+            "NO-DATA": "⚫ **INSUFFICIENT DATA** (an ingredient has no USDA fat value)"}[v]
 
 
 def ingredient_table(r: Recipe):
@@ -204,10 +304,10 @@ def ingredient_table(r: Recipe):
     ]
     for ing in r.ingredients:
         u, f, _, _ = ing.row()
-        flag = " ⛔" if ing.banned else ""
+        flag = " ⛔" if ing.ban_reason() else ""
         lines.append(
             f"| {ing.text}{flag} | {g(ing.grams, 1)} | {u['desc']} (`{ing.ndb}`) | "
-            f"{g(u['fat'] or 0.0)} | {g(f, 3)} |")
+            f"{g(u['fat'])} | {g(f, 3)} |")
     t = r.totals()
     lines.append(f"| **Whole batch** | **{g(t['batch_g'], 0)}** | | | **{g(t['batch_fat'], 3)}** |")
     lines.append(f"| **Per serving (÷ {g(r.servings, 0) if float(r.servings).is_integer() else r.servings})** "
@@ -219,7 +319,7 @@ def top_contributors(r: Recipe, k=3):
     rows = []
     for ing in r.ingredients:
         _, f, _, _ = ing.row()
-        rows.append((f, ing.text))
+        rows.append((f or 0.0, ing.text))
     rows.sort(reverse=True)
     tot = sum(f for f, _ in rows) or 1.0
     return ", ".join(f"{t.split(',')[0]} ({100*f/tot:.0f}%)" for f, t in rows[:k] if f > 0)
@@ -228,9 +328,11 @@ def top_contributors(r: Recipe, k=3):
 DISCLAIMER = (
     "> **What this audit does and does not prove.** Fat values are computed from USDA SR28 "
     "per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of "
-    "real fat*, not chemical proof of zero — virtually every whole food contains a trace of "
-    "natural fat. The pass line (< 0.5 g per serving) is the FDA definition of “fat free” "
-    "(21 CFR 101.62). Brands vary: buy products whose label says **0 g total fat** *and* whose "
+    "real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a "
+    "trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from "
+    "the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim "
+    "(21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, "
+    "dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose "
     "ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa "
     "or chocolate**. This is not medical advice — very high cholesterol needs a clinician; "
     "the AHA advises limiting saturated fat rather than eliminating all fat."
@@ -241,8 +343,9 @@ def render_recipe(r: Recipe):
     t = r.totals()
     v = r.verdict()
     out = [f"# {r.title}", ""]
-    out.append(f"{badge(v)} — computed **{g(t['fat'], 2)} g total fat** per serving "
-               f"· saturated fat {g(t['sat'], 2)} g · cholesterol {g(t['chol'], 1)} mg")
+    out.append(f"{badge(v)} — estimated **{g(t['fat'], 2)} g total fat** per serving "
+               f"· saturated fat {g(t['sat'], 2)} g · cholesterol "
+               f"{(g(t['chol'], 1) + ' mg') if t['chol'] is not None else 'not listed in USDA for every ingredient'}")
     out.append("")
     if t["fat"] >= NEAR_LIMIT and v != "REJECT":
         out.append("> ⚠️ **Near the limit** — measure portions and do not add extras; "
@@ -254,6 +357,8 @@ def render_recipe(r: Recipe):
         "| | |", "|---|---|",
         f"| **Category** | {CATEGORY_TITLES.get(r.category, r.category)} |",
         f"| **Servings** | {r.servings} — {r.serving_desc} |",
+        f"| **One serving is** | 1/{g(r.servings, 0) if float(r.servings).is_integer() else r.servings} of the whole batch "
+        f"(≈ {g(t['g'], 0)} g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |",
         f"| **Proposed by** | {r.origin} |",
     ]
     if r.source_url:
@@ -289,11 +394,15 @@ def render_index(approved):
         "# Approved Fat-Free Recipes",
         "",
         "Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingredient and "
-        "a **computed** total fat of **< 0.5 g per serving**, recalculated line by line from USDA "
-        "SR28 data (not from rounded “0 g” labels). See [`../audit/AUDIT_STANDARD.md`](../audit/AUDIT_STANDARD.md).",
+        "an **estimated** total fat of **< 0.5 g per serving**, recalculated line by line from USDA "
+        "SR28 data (not from rounded “0 g” labels). This is a screening threshold, not an FDA claim. "
+        "See [`../audit/AUDIT_STANDARD.md`](../audit/AUDIT_STANDARD.md).",
+        "",
+        "> **Do not combine dishes without re-adding.** Each recipe is audited on its own. Two FAT-FREE dishes "
+        "eaten together can exceed 0.5 g (e.g. 0.45 g + 0.30 g = 0.75 g). Use the fat column to plan a meal.",
         "",
         "- 🟢 **TRACE** — computed < 0.10 g fat per serving (the leanest tier)",
-        "- 🟡 **FAT-FREE** — computed < 0.50 g fat per serving (FDA “fat free” level)",
+        "- 🟡 **FAT-FREE** — computed < 0.50 g fat per serving (same number as the FDA “fat free” cut-off)",
         "- ⚠️ — 0.40 g or more: measure portions carefully",
         "",
         f"**{len(approved)} approved recipes.**",
@@ -381,7 +490,7 @@ def render_audit_log(approved, rejected):
     for r in sorted(approved + rejected, key=lambda r: (r.verdict() == "REJECT", r.totals()["fat"])):
         t = r.totals()
         v = r.verdict()
-        icon = {"TRACE": "🟢", "FAT-FREE": "🟡", "REJECT": "🔴"}[v]
+        icon = {"TRACE": "🟢", "FAT-FREE": "🟡", "REJECT": "🔴", "NO-DATA": "⚫"}[v]
         out.append(f"| {icon} {v} | {r.title} | {g(t['fat'])} g | {g(t['sat'])} g | {g(t['chol'],1)} mg | "
                    f"`{r._batch}` | {r.origin.split(' — ')[0]} |")
     out.append("")
@@ -397,20 +506,20 @@ def render_registry(approved, rejected):
     rows = []
     for ndb, titles in used.items():
         u = usda()[ndb]
-        rows.append((u["fat"] or 0.0, ndb, u, len(titles)))
+        rows.append((u["fat"] if u["fat"] is not None else 99.0, ndb, u, len(titles)))
     rows.sort()
     out = [
         "# Ingredient Registry (auto-generated)",
         "",
         "Every USDA SR28 food used in at least one **approved** recipe, ranked from leanest to fattiest "
-        "per 100 g. For the hand-curated green/amber/red ingredient lists see "
-        "[INGREDIENT_GUIDE.md](INGREDIENT_GUIDE.md).",
+        "per 100 g. For the ban list and rules see "
+        "[AUDIT_STANDARD.md](AUDIT_STANDARD.md).",
         "",
         "| Fat g/100 g | Sat g/100 g | USDA SR28 food | NDB | Used in # approved recipes |",
         "|---:|---:|---|---|---:|",
     ]
     for fat, ndb, u, n in rows:
-        out.append(f"| {g(fat)} | {g(u['sat'] or 0.0, 3)} | {u['desc']} | `{ndb}` | {n} |")
+        out.append(f"| {g(u['fat'])} | {g(u['sat'], 3)} | {u['desc']} | `{ndb}` | {n} |")
     out.append("")
     return "\n".join(out)
 
@@ -428,7 +537,7 @@ def main(argv):
         return 0
     approved, rejected = load_specs()
     # Sanity: every approved spec must actually pass.
-    bad = [r for r in approved if r.verdict() == "REJECT"]
+    bad = [r for r in approved if r.verdict() in ("REJECT", "NO-DATA")]
     slugs = [r.slug for r in approved]
     dup = {s for s in slugs if slugs.count(s) > 1}
     for r in sorted(approved + rejected, key=lambda r: r.totals()["fat"]):
@@ -436,7 +545,8 @@ def main(argv):
         print(f"{r.verdict():9s} {t['fat']:.3f} g/serv  {r.title}  [{r._batch}]")
     if bad or dup:
         for r in bad:
-            print(f"!! APPROVED LIST CONTAINS FAILING RECIPE: {r.slug} ({r.totals()['fat']:.3f} g)")
+            print(f"!! APPROVED LIST CONTAINS FAILING RECIPE: {r.slug} ({r.verdict()}, {r.totals()['fat']:.3f} g) "
+                  f"banned={r.banned()} missing={r.missing_fat()}")
         for s in dup:
             print(f"!! DUPLICATE SLUG: {s}")
         return 1

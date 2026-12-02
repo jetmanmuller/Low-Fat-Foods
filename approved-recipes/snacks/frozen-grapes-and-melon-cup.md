@@ -1,0 +1,37 @@
+# Frozen Grapes & Melon Cup
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.42 g total fat** per serving · saturated fat 0.12 g · cholesterol 0.0 mg
+
+> ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
+
+| | |
+|---|---|
+| **Category** | Snacks |
+| **Servings** | 1 — 1 1/2 cups |
+| **One serving is** | 1/1 of the whole batch (≈ 257 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **Proposed by** | Agent B (B3, v2) |
+| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 1/2 cup cubes melons (36%), ~2/3 cup grapes (92 g) (35%), 1/2 cup cubes melons (28%) |
+
+## Ingredients
+
+- ~2/3 cup grapes (92 g)
+- 1/2 cup cubes melons, honeydew (85 g)
+- 1/2 cup cubes melons, cantaloupe (80 g)
+
+## Method
+
+1. Freeze the grapes 2 h. Serve with chilled honeydew and cantaloupe cubes.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| ~2/3 cup grapes (92 g) | 92.0 | Grapes, red or green (European type, such as Thompson seedless), raw (`09132`) | 0.16 | 0.147 |
+| 1/2 cup cubes melons, honeydew (85 g) | 85.0 | Melons, honeydew, raw (`09184`) | 0.14 | 0.119 |
+| 1/2 cup cubes melons, cantaloupe (80 g) | 80.0 | Melons, cantaloupe, raw (`09181`) | 0.19 | 0.152 |
+| **Whole batch** | **257** | | | **0.418** |
+| **Per serving (÷ 1)** | **≈ 257** | | | **0.418** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

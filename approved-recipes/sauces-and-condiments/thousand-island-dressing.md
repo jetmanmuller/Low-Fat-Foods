@@ -1,0 +1,45 @@
+# Thousand Island Dressing (oil-free)
+
+🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.03 g total fat** per serving · saturated fat 0.00 g · cholesterol 1.3 mg
+
+| | |
+|---|---|
+| **Category** | Sauces, Dressings & Condiments |
+| **Servings** | 8 — 2 Tbsp (~30 g) |
+| **One serving is** | 1/8 of the whole batch (≈ 27 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **Proposed by** | Agent B (B3, v2) |
+| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 2 Tbsp pickle relish (69%), 3 Tbsp catsup (51 g) (25%), 1/2 tsp onion powder (1.2 g) (6%) |
+
+## Ingredients
+
+- 1/2 cup fat-free sour cream (115 g)
+- 3 Tbsp catsup (51 g)
+- 2 Tbsp pickle relish, sweet (30 g)
+- 1 Tbsp vinegar, cider (15 g)
+- 1/2 tsp onion powder (1.2 g)
+
+## Method
+
+1. Stir everything together. Chill 15 min.
+
+## Label checks (required when shopping)
+
+- **1/2 cup fat-free sour cream (115 g)** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)
+- **3 Tbsp catsup (51 g)** — ketchup, 0 g fat
+- **2 Tbsp pickle relish** — sweet pickle relish, 0 g fat, no oil
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 1/2 cup fat-free sour cream (115 g) | 115.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
+| 3 Tbsp catsup (51 g) | 51.0 | Catsup (`11935`) | 0.10 | 0.051 |
+| 2 Tbsp pickle relish, sweet (30 g) | 30.0 | Pickle relish, sweet (`11945`) | 0.47 | 0.141 |
+| 1 Tbsp vinegar, cider (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 1/2 tsp onion powder (1.2 g) | 1.2 | Spices, onion powder (`02026`) | 1.04 | 0.012 |
+| **Whole batch** | **212** | | | **0.204** |
+| **Per serving (÷ 8)** | **≈ 27** | | | **0.026** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

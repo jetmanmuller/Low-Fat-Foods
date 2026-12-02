@@ -1,0 +1,39 @@
+# Tomato-Basil Rice Noodles
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.39 g total fat** per serving · saturated fat 0.05 g · cholesterol 0.0 mg
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) |
+| **Servings** | 1 — 1 portion (whole recipe) |
+| **One serving is** | 1/1 of the whole batch (≈ 215 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **Proposed by** | Agent C (C6/C7, v3), C-D5r |
+| **Original source** | recipes/agent-C-v3-recipes.json @ 4c0f437, branch arena/73aab475-low-fat-foods |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 100 g rice noodles (51%), 80 g tomatoes (41%), 3 g basil (5%) |
+
+## Ingredients
+
+- 100 g rice noodles, cooked
+- 80 g tomatoes, red
+- 3 g basil, fresh
+- 2 g garlic, raw
+- 30 g water, tap
+
+## Method
+
+1. Use plain egg-free, soy-free rice noodles with no oil; weigh AFTER cooking. Simmer raw chopped tomato and garlic in water 5–8 minutes, toss with noodles and fresh basil. This replaces high-fat spaghetti, rather than changing its nutrient value.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 100 g rice noodles, cooked | 100.0 | Rice noodles, cooked (`20134`) | 0.20 | 0.200 |
+| 80 g tomatoes, red | 80.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.160 |
+| 3 g basil, fresh | 3.0 | Basil, fresh (`02044`) | 0.64 | 0.019 |
+| 2 g garlic, raw | 2.0 | Garlic, raw (`11215`) | 0.50 | 0.010 |
+| 30 g water, tap | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **215** | | | **0.389** |
+| **Per serving (÷ 1)** | **≈ 215** | | | **0.389** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

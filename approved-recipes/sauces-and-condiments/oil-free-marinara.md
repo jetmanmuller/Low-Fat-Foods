@@ -1,0 +1,54 @@
+# Oil-Free Marinara
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.32 g total fat** per serving · saturated fat 0.05 g · cholesterol 0.0 mg
+
+| | |
+|---|---|
+| **Category** | Sauces, Dressings & Condiments |
+| **Servings** | 8 — 1/2 cup (~120 g) |
+| **One serving is** | 1/8 of the whole batch (≈ 123 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **Proposed by** | Agent B (B3, v2) |
+| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 1 can (28 oz) tomatoes (86%), 2 Tbsp canned (6%), 1/2 cup chopped onions (3%) |
+
+## Ingredients
+
+- 1 can (28 oz) tomatoes, crushed (794 g)
+- 2 Tbsp canned, paste (33 g)
+- 1/2 cup chopped onions, raw (80 g)
+- 3 cloves garlic, raw (9 g)
+- 1 tsp oregano, dried (1 g)
+- 2 Tbsp chopped basil, fresh (5 g)
+- 1 tsp sugars, granulated (4 g)
+- 1/4 tsp salt, table (1.5 g)
+- 1/4 cup water (60 g)
+
+## Method
+
+1. Water-sauté onion and garlic in 1/4 cup water, 5 min.
+2. Add crushed tomatoes, paste, basil, oregano, a pinch of sugar and salt; simmer 20 min. Stir in fresh basil.
+3. Whatever you serve it on is extra fat and is NOT counted here. For a counted dish, see Tomato-Basil 'Pasta' with Glass Noodles or Tomato-Basil Rice Noodles.
+
+## Label checks (required when shopping)
+
+- **1 can (28 oz) tomatoes** — canned crushed tomatoes, 0 g fat, no oil
+- **2 Tbsp canned** — no-salt-added tomato paste, 0 g fat, no oil
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 1 can (28 oz) tomatoes, crushed (794 g) | 794.0 | Tomatoes, crushed, canned (`11693`) | 0.28 | 2.223 |
+| 2 Tbsp canned, paste (33 g) | 33.0 | Tomato products, canned, paste, without salt added (`11546`) | 0.47 | 0.155 |
+| 1/2 cup chopped onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
+| 3 cloves garlic, raw (9 g) | 9.0 | Garlic, raw (`11215`) | 0.50 | 0.045 |
+| 1 tsp oregano, dried (1 g) | 1.0 | Spices, oregano, dried (`02027`) | 4.28 | 0.043 |
+| 2 Tbsp chopped basil, fresh (5 g) | 5.0 | Basil, fresh (`02044`) | 0.64 | 0.032 |
+| 1 tsp sugars, granulated (4 g) | 4.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 cup water (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| **Whole batch** | **988** | | | **2.578** |
+| **Per serving (÷ 8)** | **≈ 123** | | | **0.322** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

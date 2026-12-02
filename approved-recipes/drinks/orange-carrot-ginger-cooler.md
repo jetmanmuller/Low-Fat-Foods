@@ -1,0 +1,41 @@
+# Whole-Orange Carrot-Ginger Cooler
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.29 g total fat** per serving · saturated fat 0.04 g · cholesterol 0.0 mg
+
+| | |
+|---|---|
+| **Category** | Drinks |
+| **Servings** | 1 — the whole blend (≈ 1½ cups) |
+| **One serving is** | 1/1 of the whole batch (≈ 342 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **Proposed by** | Agent C (C8, C-S4) |
+| **Original source** | `recipes/agent-C-drinks-and-snacks.md` (commit 44265dd, branch `arena/73aab475-low-fat-foods`) |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 150 g peeled orange segments (1 large orange) (62%), 40 g scrubbed raw carrot (33%), 2 g peeled fresh ginger (a ½-inch coin) (5%) |
+
+## Ingredients
+
+- 150 g peeled orange segments (1 large orange)
+- 40 g scrubbed raw carrot, chopped
+- 2 g peeled fresh ginger (a ½-inch coin)
+- 150 g cold water
+
+## Method
+
+1. Blend until smooth; serve cold without straining.
+
+## Auditor changes vs. the submitted version
+
+- None — passed as submitted.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 150 g peeled orange segments (1 large orange) | 150.0 | Oranges, raw, all commercial varieties (`09200`) | 0.12 | 0.180 |
+| 40 g scrubbed raw carrot, chopped | 40.0 | Carrots, raw (`11124`) | 0.24 | 0.096 |
+| 2 g peeled fresh ginger (a ½-inch coin) | 2.0 | Ginger root, raw (`11216`) | 0.75 | 0.015 |
+| 150 g cold water | 150.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **342** | | | **0.291** |
+| **Per serving (÷ 1)** | **≈ 342** | | | **0.291** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

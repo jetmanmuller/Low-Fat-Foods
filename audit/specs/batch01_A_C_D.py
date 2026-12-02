@@ -148,7 +148,7 @@ RECIPES = [
     # ------------------------------------------------------------------ soups
     Recipe(
         slug="tomato-basil-soup", title="Creamy Tomato-Basil Soup",
-        category="soups-and-stews", servings=10, serving_desc="about ¾ cup (≈ 175 g); batch ≈ 7½ cups",
+        category="soups-and-stews", servings=10, serving_desc="1/10 of the finished batch (about ¾ cup; volume varies with simmering)",
         origin=f"{ORIGIN_A} + {ORIGIN_C} — adapted from AHA", source_url=AHA_SOUP,
         summary="Bright, creamy tomato soup thickened only by puréed tomatoes and skim milk.",
         ingredients=[
@@ -214,7 +214,7 @@ RECIPES = [
             I("1/2 cup (126 g) no-salt-added diced tomatoes, with juice", "11885", 126, label=L_TOM),
             I("6 Tbsp (92 g) 100% liquid egg whites", "01124", 92, label=L_EW),
             I("3/4 cup water", "14411", 177),
-            I("pinch black pepper", "02030", 0.1),
+            I("0.1 g (a small pinch) black pepper", "02030", 0.1),
         ],
         steps=[
             "Simmer the tomatoes and water in a small saucepan 5 minutes, mashing some tomatoes against the side.",
@@ -386,7 +386,7 @@ RECIPES = [
     ),
     Recipe(
         slug="basil-tomatoes", title="Garlic-Basil Marinated Tomatoes",
-        category="sides-and-salads", servings=4, serving_desc="½ cup",
+        category="sides-and-salads", servings=4, serving_desc="¼ of the batch (≈ 63 g, about ⅓ cup)",
         origin=f"{ORIGIN_A} (A5 #2) — ADA", source_url=ADA_BASIL,
         ingredients=[
             I("2 medium tomatoes, sliced or diced", "11529", 246),
@@ -395,14 +395,15 @@ RECIPES = [
             I("1/8 tsp black pepper", "02030", 0.29),
             I("1/2 tsp salt (optional)", "02047", 3),
         ],
-        steps=["Toss everything together and let stand at least 1 hour at room temperature (or 30 minutes chilled). "
-               "Serve on lettuce leaves, over rice, or on a baked potato."],
+        steps=["Toss everything together and let stand at least 1 hour at room temperature (or 30 minutes chilled).",
+               "Divide into 4 equal portions. (Rice, potato or lettuce served with it are extra and not counted here — "
+               "see 'Basil Tomatoes over White Rice' for a counted combination.)"],
         changes=["None — passed as published."],
     ),
     # --------------------------------------------------- sauces & condiments
     Recipe(
         slug="tomato-zucchini-salsa", title="Tomato-Zucchini Salsa",
-        category="sauces-and-condiments", servings=4, serving_desc="½ cup",
+        category="sauces-and-condiments", servings=4, serving_desc="¼ of the batch (≈ 85 g, about ½ cup)",
         origin=f"{ORIGIN_A} (A5 #3) — ADA", source_url=ADA_SALSA,
         ingredients=[
             I("2 Roma tomatoes, diced", "11529", 124),
@@ -424,9 +425,9 @@ RECIPES = [
         category="snacks", servings=1, serving_desc="1 bowl",
         origin=f"{ORIGIN_D} (Recipe 3)", source_url=D_FILE,
         ingredients=[
-            I("1 cup (5.3 oz / 150 g) Chobani Nonfat Plain Greek yogurt", "01314", 150,
+            I("one 5.3 oz (150 g) single-serve container Chobani Nonfat Plain Greek yogurt (a container, not a measuring cup)", "01314", 150,
               label="must be Chobani nonfat plain (USDA analysed it at 0.24 g/100 g); generic nonfat Greek is 0.39 g/100 g and would push this to ≈ 0.65 g"),
-            I("1 cup (106 g) Del Monte no-sugar-added diced peaches, with liquid", "09237", 106,
+            I("one 106 g single-serve cup Del Monte no-sugar-added diced peaches, including liquid", "09237", 106,
               label="peaches in water/juice, 0 g fat"),
         ],
         steps=["Mash half the peaches with a fork into their juice.",
@@ -441,7 +442,7 @@ RECIPES = [
         ingredients=[
             I("1/2 cup (126 g) no-salt-added diced tomatoes", "11885", 126, label=L_TOM),
             I("6 Tbsp (92 g) 100% liquid egg whites", "01124", 92, label=L_EW),
-            I("pinch black pepper", "02030", 0.1),
+            I("0.1 g (a small pinch) black pepper", "02030", 0.1),
         ],
         steps=[
             "Simmer tomatoes in a small covered nonstick pan 4–5 minutes; add a spoonful of water if they stick.",
@@ -500,7 +501,7 @@ RECIPES = [
         category="drinks", servings=1, serving_desc="≈ 1½ cups",
         origin=f"{ORIGIN_D} (Recipe 5)", source_url=D_FILE,
         ingredients=[
-            I("1 cup (106 g) no-sugar-added diced peaches, with liquid", "09237", 106),
+            I("one 106 g single-serve fruit cup no-sugar-added diced peaches, including liquid", "09237", 106),
             I("1 cup fat-free (skim) milk, cold", "01085", 245, label=L_MILK),
             I("4–5 ice cubes", "14411", 80),
         ],
@@ -512,9 +513,9 @@ RECIPES = [
         category="desserts", servings=2, serving_desc="1 pop",
         origin=f"{ORIGIN_D} (Recipe 4)", source_url=D_FILE,
         ingredients=[
-            I("1 cup (5.3 oz / 150 g) Chobani Nonfat Plain Greek yogurt", "01314", 150,
+            I("one 5.3 oz (150 g) single-serve container Chobani Nonfat Plain Greek yogurt (a container, not a measuring cup)", "01314", 150,
               label="Chobani nonfat plain (USDA-analysed 0.24 g/100 g)"),
-            I("1 cup (106 g) no-sugar-added diced peaches, with liquid", "09237", 106),
+            I("one 106 g single-serve fruit cup no-sugar-added diced peaches, including liquid", "09237", 106),
         ],
         steps=["Mash or blend the peaches with their liquid; fold into the yogurt, leaving streaks.",
                "Divide between 2 ice-pop molds and freeze 4–6 hours. Run molds under warm water to release."],

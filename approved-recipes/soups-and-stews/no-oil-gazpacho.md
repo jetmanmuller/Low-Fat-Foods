@@ -1,6 +1,6 @@
 # No-Oil Gazpacho
 
-🟡 **FAT-FREE** (< 0.50 g fat/serving) — computed **0.40 g total fat** per serving · saturated fat 0.07 g · cholesterol 0.0 mg
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.40 g total fat** per serving · saturated fat 0.07 g · cholesterol not listed in USDA for every ingredient
 
 > ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
 
@@ -8,6 +8,7 @@
 |---|---|
 | **Category** | Soups & Stews |
 | **Servings** | 8 — ¾ cup (≈ 210 g) |
+| **One serving is** | 1/8 of the whole batch (≈ 215 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
 | **Proposed by** | Agent B (B2) — auditor-revised |
 | **Original source** | `research/agent-B-recipes-computed.md` (branch `arena/481f69e4-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -54,4 +55,4 @@ Classic gazpacho uses ¼ cup olive oil — the vinegar and very ripe tomatoes ca
 | **Whole batch** | **1721** | | | **3.233** |
 | **Per serving (÷ 8)** | **≈ 215** | | | **0.404** |
 
-> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not chemical proof of zero — virtually every whole food contains a trace of natural fat. The pass line (< 0.5 g per serving) is the FDA definition of “fat free” (21 CFR 101.62). Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

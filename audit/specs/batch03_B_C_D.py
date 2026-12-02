@@ -259,7 +259,7 @@ RECIPES = [
         slug="peach-cinnamon-compote", title="Peach-Cinnamon Compote",
         category="desserts", servings=4, serving_desc="≈ ¼ cup", origin="Agent D (D5)", source_url=D_FILE,
         ingredients=[
-            I("2 cups (212 g) no-sugar-added diced peaches with liquid", "09237", 212),
+            I("two 106 g single-serve fruit cups no-sugar-added diced peaches, including liquid (212 g)", "09237", 212),
             I("1/4 cup (60 g) water", "14411", 60),
             I("pinch (0.3 g) ground cinnamon", "02010", 0.3),
         ],
@@ -385,21 +385,6 @@ RECIPES = [
                "Top with salsa and scallions. Serve with raw jicama, cucumber and bell-pepper sticks (not chips)."],
         notes=["Dippers are extra: ½ cup jicama sticks adds 0.06 g; ½ cup cucumber 0.06 g."],
         changes=["None — passed as submitted."],
-    ),
-    Recipe(
-        slug="lemon-dill-yogurt-dressing", title="Creamy Lemon-Dill Yogurt Dressing",
-        category="sauces-and-condiments", servings=8, serving_desc="2 Tbsp", origin="Agent B (B2)", source_url=B_FILE,
-        ingredients=[
-            I("1 cup plain nonfat Greek yogurt", "01256", 227),
-            I("2 Tbsp skim milk", "01085", 30, label=L_MILK),
-            I("2 Tbsp lemon juice", "09152", 30),
-            I("1/2 tsp garlic powder", "02020", 1.6),
-            I("1 tsp dried dill", "02017", 1),
-            I("1/4 tsp black pepper", "02030", 0.6),
-            I("1/4 tsp salt", "02047", 1.5),
-        ],
-        steps=["Whisk everything; thin with more skim milk if needed. Keeps 4 days refrigerated."],
-        changes=["Added ¼ tsp salt."],
     ),
     Recipe(
         slug="summer-breeze-smoothie", title="Summer Breeze Smoothie (NHLBI, recalculated)",

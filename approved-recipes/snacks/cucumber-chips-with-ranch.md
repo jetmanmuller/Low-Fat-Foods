@@ -1,0 +1,42 @@
+# Cucumber 'Chips' with Skim Ranch
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.15 g total fat** per serving · saturated fat 0.06 g · cholesterol 0.9 mg
+
+| | |
+|---|---|
+| **Category** | Snacks |
+| **Servings** | 1 — 1 cup cucumber + 2 Tbsp ranch |
+| **One serving is** | 1/1 of the whole batch (≈ 127 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **Proposed by** | Agent B (B3, v2) |
+| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 1 cup slices cucumber (78%), ranch: yogurt share (17 g) (21%), ranch: seasoning share onion powder (0.25 g) (2%) |
+
+## Ingredients
+
+- 1 cup slices cucumber, with peel (104 g)
+- ranch: yogurt share (17 g)
+- ranch: sour cream share (6 g)
+- ranch: seasoning share onion powder (0.25 g)
+
+## Method
+
+1. Slice the cucumber into rounds and serve with 2 Tbsp of the Skim-Yogurt Ranch above. That is the yogurt and sour-cream portion of one serving.
+
+## Label checks (required when shopping)
+
+- **ranch: yogurt share (17 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **ranch: sour cream share (6 g)** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 1 cup slices cucumber, with peel (104 g) | 104.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.114 |
+| ranch: yogurt share (17 g) | 17.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.031 |
+| ranch: sour cream share (6 g) | 6.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
+| ranch: seasoning share onion powder (0.25 g) | 0.2 | Spices, onion powder (`02026`) | 1.04 | 0.003 |
+| **Whole batch** | **127** | | | **0.148** |
+| **Per serving (÷ 1)** | **≈ 127** | | | **0.148** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.
