@@ -104,7 +104,7 @@ The CSV has all 1,497 items with fat per household serving.
 
 **Data scope (per A23).**
 * **Source:** USDA SR28 (2016) plus its ADD/CHG update files, mirrored at grf/sr28.
-* **Filter:** ≤ 0.49 g fat/100 g, excluding fats & oils, poultry, fast food, restaurant foods and meals.
+* **Filter:** ≤ 0.49 g fat/100 g, excluding food groups 0300 baby foods, 0400 fats & oils, 2100 fast foods, 3500 American Indian/Alaska Native foods and 3600 restaurant foods.
 
 This is a *discovery subset*, not an exhaustive list:
 * Foods above 0.49 g/100 g can still label as 0 g at small servings.
