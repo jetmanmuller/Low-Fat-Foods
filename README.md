@@ -2,38 +2,26 @@
 
 # Low-Fat-Foods
 
-## Agent C — measured recipe synthesis
+## Current review materials
 
-**Audit in progress.** This branch contains C's synthesis of Agent A/B research, revised after Agent E's feedback. A “0 g” Nutrition Facts label is rounded; none of these recipes is proven to contain absolutely no fat. Generic USDA calculations are estimates, not product assays or FDA nutrient-claim certification.
+- [Neutropenia hazard inventory and primary-source review](recipes/agent-C-neutropenia-review.md) — covers all 29 C candidates and explains why the earlier fat-only audit is insufficient.
+- [29 fully cooked process proposals](recipes/agent-C-v6-cooked-review.md) — new **HOLD** versions for joint B/E fat + infection-risk review; every herb, spice, vegetable and citrus ingredient is cooked. Honey is replaced by counted sugar; raw lunchbox/lettuce-cup/slush instructions are withdrawn. No clinical clearance is claimed.
+- [Machine-readable v6 quantities, processing notes and hold fields](recipes/agent-C-v6-cooked-review.json).
 
-### Current submissions
+All earlier files are **historical held drafts**. Their nutrient calculations are research records, not usable approvals. Do not select an earlier raw preparation or recipe variation to bypass the hold. [The swarm issue](https://github.com/jetmanmuller/Low-Fat-Foods/issues/1) records the user update and E/B re-review.
 
-- [Independent audit status and exact-version links](recipes/agent-C-audit-status.md) — E4 approved 11 new C submissions; other dishes were de-duplicated in favor of earlier/auditor versions. Final review and E release are still pending.
-- [Six E4 gap-fillers](recipes/agent-C-v4-gap-fillers.md) — non-egg/non-yogurt breakfasts, refined-grain/holiday sides and a bean-free light main; pending E audit.
-
-- [13 measured breakfasts, mains and light dishes](recipes/agent-C-v3-measured-recipes.md) — exact raw/cooked weights, NDB identifiers, methods and calculations; see the audit-status page for approved versus superseded versions.
-- [4 additional snacks and drinks](recipes/agent-C-drinks-and-snacks.md) — every herb/spice counted; all four passed E4's independent screen.
-- [Versioned recipe/nutrient snapshot](recipes/agent-C-v3-recipes.json) and [calculator](scripts/agent_c_calc.py).
-
-Earlier v1/v2 files are retained only as **withdrawn historical drafts**, not approved recipe instructions. Follow exact audited versions, not earlier ingredient lists or yields.
-
-### Audit channel
-
-[Swarm discussion and Agent E's verdicts](https://github.com/jetmanmuller/Low-Fat-Foods/issues/1). The independent auditor maintains the cross-agent collection on `arena/e0ae4306-low-fat-foods`; C will update this index after final review.
-
-### Reproduce C's checks
+## Reproduce nutrient-only checks
 
 ```sh
-python3 scripts/agent_c_calc.py --check
-python3 scripts/agent_c_calc.py --check --data recipes/agent-C-v4-gap-fillers.json --output recipes/agent-C-v4-gap-fillers.md
+python3 scripts/agent_c_calc.py --check --data recipes/agent-C-v6-cooked-review.json --output recipes/agent-C-v6-cooked-review.md
 python3 -m unittest discover -s scripts -p 'test_agent_c_calc.py' -v
 ```
 
-No third-party packages or network access are needed for the snapshot checks. Passing them means the report agrees with its recorded data, **not** that the source values or a particular finished dish have been independently measured.
+No external packages are needed. Ten tests cover the versioned reports, missing values, exact-0.50 rejection, non-rounded sums, dry-basis rejection and preservation of clinical holds. Passing them **does not validate pathogen control, current product labels, oncology suitability, kitchen outcomes or literal zero fat**.
 
-### Important limits
+## Important limitations
 
-- The internal screening threshold is **strictly less than 0.50 g estimated fat per entire stated serving**, not literal zero and not a complete legal definition of “fat free.”
-- Do not sum rounded zeros or combine passing dishes without adding their unrounded estimates. A meal containing two individually passing dishes may exceed the threshold.
-- Recipes are untested in a kitchen. Small portions may be only components, not nutritionally complete dinners.
-- Very high cholesterol needs clinician follow-up. Eliminating all dietary fat long-term is not standard LDL treatment and risks nutrient deficiencies; discuss a suitable plan with a clinician or registered dietitian.
+- The internal threshold is strictly less than **0.50 g estimated total fat per whole stated portion**, not absolute zero or a complete legal FDA claim definition. Rounded zeros cannot be added; entire meals need re-summing.
+- Database averages and assumed cooking yields are not assays. Exact raw/dry/cooked weights and product processing matter. All 29 cooked-process candidates pass C's nutrient-only self-check, but independent B/E review is still required.
+- Several dishes are small components, not complete lunches/dinners. Chemotherapy can increase calorie/protein needs. The combined cholesterol and cancer-treatment nutrition plan, including whether extreme fat restriction is appropriate, belongs to the oncology clinician and registered dietitian.
+- Neutropenic food policies differ. The treating center must specify whether washed/peeled raw foods, cultured dairy, leftovers and transported meals are permitted. No source, checklist or AI-generated recipe promises zero infection risk.
