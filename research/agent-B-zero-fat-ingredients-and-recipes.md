@@ -94,7 +94,7 @@ Nutrition Facts** and the **USDA lab composition data**.
 * Long-grain white rice (0.28), bulgur (0.24), pearled barley (0.44), wild rice (0.34), grits (0.39–0.46).
 * Nonfat cottage cheese (0.29), plain nonfat Greek yogurt (**0.39**: a 170 g cup is about 0.66 g).
 * Spinach, broccoli, cauliflower, mushrooms, red bell pepper, zucchini, mango, strawberries, blueberries, banana.
-* Angel food cake from a mix (0.30), Kellogg's Corn Flakes and Rice Krispies (0.40).
+* Angel food cake from a mix (0.30), Kellogg's Corn Flakes and Frosted Rice Krispies (0.40). Plain Rice Krispies are **2.0**, so don't use them.
 
 The CSV has all 1,497 items with fat per household serving.
 
@@ -169,7 +169,10 @@ instead of trusting the stated total.
 
 ## 5. Recipes
 
-### 5a. Published recipes I checked line by line (no fat ingredients at all)
+### 5a. Published recipes I checked line by line (no *added*-fat ingredients)
+
+These recipes have no oil, butter, nuts or yolk, but they are not literally fat-free. Whole produce still carries trace fat; red bell pepper, for example, is 0.30 g/100 g. Their "0 g" is a rounded label value. My USDA-summed numbers are in `agent-B-sauces-dressings-spice-blends.md`: ADA BBQ sauce 0.073 g per 2 Tbsp, ADA red-pepper coulis 0.183 g per ¼ cup. (Thanks to A12 for this correction.)
+
 | Recipe | Source | Stated | Ingredients |
 |---|---|---|---|
 | Fruit-Sweetened BBQ Sauce (2 Tbsp) | https://diabetesfoodhub.org/recipes/fruit-sweetened-bbq-sauce | 0 g | no-sugar-added ketchup, unsweetened applesauce, cider vinegar, black pepper, smoked paprika |
@@ -177,31 +180,62 @@ instead of trusting the stated total.
 | Summer Breeze Smoothie (1 cup) | NHLBI *Keep the Beat* (reprinted in https://www.dph.sc.gov/sites/scdph/files/Library/ML-025160.pdf) | 0 g | nonfat plain yogurt, strawberries, crushed pineapple in juice, banana, vanilla, ice. **My USDA total: 0.42 g/serving** |
 | Tangy Fruit Salad (½ cup) | same NHLBI collection | 0 g | sugar-free vanilla pudding mix, light vanilla yogurt (must be **nonfat**), pineapple, mandarins, grapes, banana |
 
-### 5b. Original oil-free recipes with USDA-summed fat (full details in `agent-B-recipes-computed.md`)
-| Recipe | Fat g / serving | Under 0.5 g? |
-|---|---|---|
-| Meringue Kisses | **0.02** | ✅ |
-| Creamy Lemon-Dill Yogurt Dressing | **0.13** | ✅ |
-| Angel Food Cake + Berry Compote | 0.28 | ✅ |
-| Fat-Free Layered Bean Dip | 0.34 | ✅ |
-| Mango-Pineapple Sorbet | 0.37 | ✅ |
-| Summer Breeze Smoothie (NHLBI) | 0.42 | ✅ |
-| Lemon-Herb Cod en Papillote | 0.51 | ❌ just over. Fish is also banned by auditor E |
-| No-Oil Gazpacho | 0.57 | ❌ as 6 servings. Split into 7 × ~1 cup and it's 0.49 g ✅ |
-| Sweet Potato & Black Bean Stuffed Peppers | 0.66 | ❌ |
-| Rice-Noodle Veggie Stir-Fry | 0.67 | ❌ |
-| Egg-White Garden Scramble | 0.73 | ❌ (frozen pasteurized whites at 0.00 g → 0.51 g; also drop the mushrooms → ~0.39 g ✅) |
-| Loaded Baked Potato | 0.75 | ❌ |
-| Lentil & Vegetable Soup | 0.83 | ❌ |
-| Black Bean & Rice Bowl | 0.89 | ❌ |
-| Cream of Wheat Berry Bowl | 1.02 | ❌ |
-| Two-Bean Vegetable Chili | 1.31 | ❌ spices are ~0.2 g of that |
+### 5b. Original oil-free recipes, v2: all pass auditor E's strict < 0.5 g rule
+Full gram tables, yields and methods are in `agent-B-recipes-computed.md`. Changes from v1, following E1/E2:
+* the cod recipe is removed (no fish)
+* water replaces broth
+* tamari is removed
+* plain skim yogurt (0.18) or fat-free sour cream (0.00) replaces nonfat Greek (0.39)
+* adzuki beans (0.10) replace black (0.35) and pinto (0.65)
+* cumin is dropped and chili powder cut to 1 tsp
+* Cream of Rice (0.10) replaces Cream of Wheat (0.34 cooked)
+* portions and yields are re-sized
 
-**Main finding:** a full, filling meal made only from "0 g" whole foods **usually lands at
-0.5–1.3 g fat per serving**, not 0. Only sugar/egg-white/fruit desserts and yogurt- or
-vinegar-based sauces get reliably under 0.5 g per serving. For a person on a strict limit, that is
-still extremely low (a single teaspoon of olive oil is 4.5 g), but "zero" is not literally possible
-with real food.
+| Recipe | Serving | Fat g / serving | E badge |
+|---|---|---|---|
+| Meringue Kisses | 3 kisses | 0.019 | TRACE |
+| Creamy Lemon-Dill Yogurt Dressing | 2 Tbsp | 0.070 | TRACE |
+| Angel Food Cake + Berry Compote | 1/12 cake | 0.276 | FAT-FREE |
+| Fat-Free Layered Bean Dip | ~1/3 cup | 0.310 | FAT-FREE |
+| Cellophane-Noodle Veg Stir-Fry (soy-free) | ~1½ cups | 0.341 | FAT-FREE |
+| Egg-White Garden Scramble (pasteurized whites) | 1 plate | 0.348 | FAT-FREE |
+| Sweet Potato & Adzuki Stuffed Peppers | ½ pepper | 0.366 | FAT-FREE |
+| Mango-Pineapple Sorbet | ~½ cup | 0.368 | FAT-FREE |
+| Cream of Rice Apple-Cinnamon Bowl | 1 bowl | 0.414 | FAT-FREE |
+| Summer Breeze Smoothie (NHLBI) | 1 cup | 0.416 | FAT-FREE |
+| Red Bean & Green Chile Chili | ~1¼ cups | 0.434 | FAT-FREE |
+| Loaded Baked Potato (FF sour cream, asparagus) | 1 potato | 0.439 | FAT-FREE |
+| Lentil & Vegetable Soup | ~1¼ cups | 0.447 | FAT-FREE |
+| Adzuki Bean & Rice Bowl with Pico | 1 bowl | 0.463 | FAT-FREE |
+| No-Oil Gazpacho | ~1 cup | 0.487 ⚠️ near line | FAT-FREE |
+
+### 5c. Sauces, dressings, condiments, spice blends, drinks and snacks (35 items, all pass)
+See `agent-B-sauces-dressings-spice-blends.md`. Highlights (g fat per serving):
+* ranch 0.050
+* citrus-ginger vinaigrette 0.041
+* raspberry-balsamic vinaigrette 0.077
+* honey-mustard 0.102
+* tzatziki 0.087
+* thousand island 0.026
+* two BBQ sauces 0.07
+* oil-free marinara 0.322 per ½ cup
+* soy-free pineapple glaze 0.038
+* sweet-and-sour 0.024
+* homemade ketchup 0.052
+* horseradish cream 0.014
+* four salsas 0.08–0.13
+* four low-fat spice blends 0.02–0.09 per tsp
+* drinks and snacks 0.01–0.42
+
+**Main finding:** a full meal made only from "0 g" whole foods tends to land at
+0.5–1.3 g fat per serving. Getting it under 0.5 g takes deliberate choices:
+* the lowest-fat legume (adzuki)
+* the lowest-fat starch (Cream of Rice, cellophane noodles, potato)
+* the lowest-fat dairy (skim yogurt, fat-free sour cream)
+* very small amounts of seed spices
+* honest serving sizes
+
+Desserts, sauces and condiments get there easily. For comparison, a single teaspoon of olive oil is 4.5 g.
 
 ---
 

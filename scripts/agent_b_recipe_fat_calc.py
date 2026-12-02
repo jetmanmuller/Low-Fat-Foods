@@ -19,132 +19,131 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from agent_b_usda_zero_fat import ensure_data  # noqa: E402
+from agent_b_sauces import SAUCES  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
 OUT = REPO / "research" / "agent-B-recipes-computed.md"
 
 # (USDA description, grams, household label)
+# v2 (after auditor E's E1/E2 rules): cod recipe removed (no fish), broth -> water,
+# tamari removed, Greek yogurt -> plain skim yogurt (0.18 vs 0.39 g/100 g),
+# fatty seed spices cut, pinto -> adzuki, portions/yields re-sized so every
+# recipe is strictly < 0.5 g fat per serving.
+W = "Beverages, water, tap, municipal"
 RECIPES = [
     {
         "name": "Egg-White Garden Scramble",
         "serves": 1,
+        "serving": "1 plate (~290 g)",
         "method": [
-            "Heat a nonstick skillet over medium heat with 2 Tbsp water or vegetable broth (no oil, no spray).",
-            "Soften onion and mushrooms 3 min; add spinach until wilted.",
-            "Pour in egg whites; stir gently until set. Top with tomato and salsa; season with pepper.",
+            "Heat a nonstick skillet over medium heat with 2 Tbsp water (no oil, no spray).",
+            "Soften onion 2 min; add spinach until wilted.",
+            "Pour in the pasteurized carton/frozen egg whites (USDA 0.00 g fat); stir gently until set. Top with tomato and salsa.",
+            "Fresh-cracked whites (0.17 g/100 g) instead give ~0.58 g — use carton whites to stay under 0.5 g.",
         ],
         "ingredients": [
-            ("Egg, white, raw, fresh", 132, "4 large egg whites (or 1/2 cup carton whites)"),
+            ("Egg, white, raw, frozen, pasteurized", 132, "1/2 cup pasteurized liquid egg whites"),
             ("Spinach, raw", 30, "1 cup"),
-            ("Mushrooms, white, raw", 35, "1/2 cup sliced"),
             ("Onions, raw", 20, "2 Tbsp chopped"),
             ("Tomatoes, red, ripe, raw, year round average", 90, "1/2 cup chopped"),
-            ("Sauce, salsa, ready-to-serve", 36, "2 Tbsp"),
-            ("Spices, pepper, black", 0.2, "pinch"),
+            ("Sauce, salsa, ready-to-serve", 18, "1 Tbsp"),
+            (W, 30, "2 Tbsp water for the pan"),
         ],
     },
     {
-        "name": "Black Bean & Rice Bowl with Pico de Gallo",
+        "name": "Adzuki Bean & Rice Bowl with Pico de Gallo",
         "serves": 4,
+        "serving": "1 bowl: ~1/2 cup beans + 1/2 cup rice + pico",
         "method": [
             "Pico: combine tomatoes, onion, cilantro, jalapeño, lime juice, pinch of salt.",
-            "Warm beans with cumin and a splash of water. Serve over rice, topped with pico.",
+            "Warm beans with garlic powder, onion powder and a splash of water. Serve over rice, topped with pico.",
+            "Adzuki (0.10 g/100 g) replaces black beans (0.35) — swap back to black beans only if you cut the beans to 1/4 cup each.",
         ],
         "ingredients": [
-            ("Beans, black turtle, mature seeds, cooked, boiled, without salt", 370, "2 cups cooked (or 1 can, rinsed)"),
+            ("Beans, adzuki, mature seeds, cooked, boiled, without salt", 230, "1 cup cooked adzuki beans"),
             ("Rice, white, long-grain, regular, unenriched, cooked without salt", 316, "2 cups cooked"),
-            ("Tomatoes, red, ripe, raw, year round average", 360, "2 cups chopped"),
+            ("Tomatoes, red, ripe, raw, year round average", 270, "1 1/2 cups chopped"),
             ("Onions, raw", 80, "1/2 cup chopped"),
             ("Coriander (cilantro) leaves, raw", 4, "1/4 cup"),
             ("Peppers, jalapeno, raw", 14, "1 pepper"),
             ("Lime juice, raw", 30, "2 Tbsp"),
-            ("Spices, cumin seed", 2.1, "1 tsp"),
+            ("Spices, garlic powder", 1.6, "1/2 tsp"),
+            ("Spices, onion powder", 1.2, "1/2 tsp"),
         ],
     },
     {
         "name": "Oil-Free Lentil & Vegetable Soup",
-        "serves": 6,
+        "serves": 7,
+        "serving": "~1 1/4 cups (~280 g)",
         "method": [
-            "In a pot, 'water-sauté' onion, carrot, celery and garlic in 1/4 cup of the broth for 5 min.",
-            "Add rinsed dry lentils (about 1 cup dry = 3 cups cooked), tomatoes, remaining broth, thyme, bay leaf.",
-            "Simmer 25–30 min until lentils are tender; stir in spinach, season with pepper. Remove bay leaf.",
+            "In a pot, 'water-sauté' onion, carrot, celery and garlic in 1/4 cup water for 5 min.",
+            "Add cooked lentils (1/2 cup dry ≈ 1 1/2 cups cooked), tomatoes, water and thyme.",
+            "Simmer 20 min; stir in spinach and lemon juice. Salt to taste.",
         ],
         "ingredients": [
-            ("Lentils, mature seeds, cooked, boiled, without salt", 594, "3 cups cooked (1 cup dry)"),
+            ("Lentils, mature seeds, cooked, boiled, without salt", 297, "1 1/2 cups cooked"),
             ("Carrots, raw", 128, "1 cup chopped"),
             ("Celery, raw", 101, "1 cup chopped"),
             ("Onions, raw", 160, "1 cup chopped"),
-            ("Garlic, raw", 9, "3 cloves"),
-            ("Tomatoes, red, ripe, canned, packed in tomato juice", 411, "1 can (14.5 oz)"),
-            ("Soup, vegetable broth, ready to serve", 884, "4 cups"),
+            ("Garlic, raw", 6, "2 cloves"),
+            ("Tomatoes, red, ripe, canned, packed in tomato juice, no salt added", 411, "1 can (14.5 oz), no salt added"),
+            (W, 710, "3 cups water (not broth)"),
             ("Spinach, raw", 60, "2 cups"),
-            ("Spices, thyme, dried", 1, "1 tsp"),
-            ("Spices, bay leaf", 0.6, "1 leaf"),
-            ("Spices, pepper, black", 1.2, "1/2 tsp"),
+            ("Spices, thyme, dried", 0.5, "1/2 tsp"),
+            ("Lemon juice, raw", 15, "1 Tbsp"),
         ],
     },
     {
         "name": "Loaded Baked Potato (no butter, no cheese)",
         "serves": 1,
+        "serving": "1 potato, topped",
         "method": [
             "Bake potato at 425 °F for 45–60 min (no oil rub; pierce skin).",
-            "Split, fluff, top with steamed broccoli, nonfat Greek yogurt, salsa and scallions.",
+            "Split, fluff, top with steamed asparagus tips, fat-free sour cream, salsa and scallions.",
+            "Broccoli (0.37 g/100 g) instead of asparagus (0.12) pushes it to ~0.5 g, so keep broccoli to 1/4 cup if you swap.",
         ],
         "ingredients": [
             ("Potatoes, baked, flesh and skin, without salt", 173, "1 medium"),
-            ("Broccoli, raw", 45, "1/2 cup, steamed"),
-            ("Yogurt, Greek, plain, nonfat", 57, "1/4 cup"),
+            ("Asparagus, raw", 67, "1/2 cup tips, steamed"),
+            ("Sour cream, fat free", 60, "1/4 cup fat-free sour cream"),
             ("Sauce, salsa, ready-to-serve", 65, "1/4 cup"),
             ("Onions, spring or scallions (includes tops and bulb), raw", 12, "2 Tbsp"),
         ],
     },
     {
-        "name": "Lemon-Herb Cod en Papillote",
+        "name": "Cellophane-Noodle Vegetable Stir-Fry (oil-free, soy-free)",
         "serves": 4,
+        "serving": "~1 1/2 cups",
         "method": [
-            "Heat oven to 400 °F. Lay each cod portion on parchment; surround with zucchini and tomatoes.",
-            "Top with lemon juice, garlic, parsley, pepper. Fold parchment into sealed packets.",
-            "Bake 12–15 min until fish flakes. (Steam does the cooking — no oil needed.)",
+            "Soak dry cellophane (mung-bean) noodles in hot water 10 min; drain.",
+            "Sauce: whisk pineapple juice, cider vinegar, brown sugar, ginger, garlic, cornstarch, fish-sauce-free pinch of salt and 1/4 cup water.",
+            "In a hot nonstick wok, stir-fry vegetables in splashes of water 4–5 min.",
+            "Add noodles and sauce; toss 1–2 min until glossy. Top with scallions. (No tamari/soy sauce, per auditor E.)",
         ],
         "ingredients": [
-            ("Fish, cod, Pacific, cooked (not previously frozen)", 340, "1 lb raw → ~12 oz cooked"),
-            ("Squash, summer, zucchini, includes skin, raw", 226, "2 cups sliced"),
-            ("Tomatoes, red, ripe, raw, year round average", 149, "1 cup cherry tomatoes"),
-            ("Lemon juice, raw", 30, "2 Tbsp"),
-            ("Garlic, raw", 6, "2 cloves"),
-            ("Parsley, fresh", 7.6, "2 Tbsp"),
-            ("Spices, pepper, black", 0.6, "1/4 tsp"),
-        ],
-    },
-    {
-        "name": "Rice-Noodle Vegetable Stir-Fry (oil-free)",
-        "serves": 4,
-        "method": [
-            "Whisk tamari, vinegar, ginger, garlic and cornstarch with 2 Tbsp water.",
-            "In a hot nonstick wok, stir-fry vegetables in 1/4 cup broth (add splashes as needed) 4–5 min.",
-            "Add cooked rice noodles and sauce; toss 1–2 min until glossy. Top with scallions.",
-        ],
-        "ingredients": [
-            ("Rice noodles, cooked", 704, "4 cups cooked"),
+            ("Noodles, chinese, cellophane or long rice (mung beans), dehydrated", 112, "4 oz dry noodles"),
             ("Cabbage, chinese (pak-choi), raw", 140, "2 cups shredded bok choy"),
             ("Peas, edible-podded, raw", 63, "1 cup snow peas"),
             ("Peppers, sweet, red, raw", 92, "1 cup sliced"),
             ("Carrots, raw", 122, "1 cup strips"),
             ("Onions, spring or scallions (includes tops and bulb), raw", 50, "1/2 cup"),
-            ("Garlic, raw", 9, "3 cloves"),
+            ("Garlic, raw", 6, "2 cloves"),
             ("Ginger root, raw", 6, "1 Tbsp grated"),
-            ("Soy sauce made from soy (tamari)", 54, "3 Tbsp (low-sodium if possible)"),
-            ("Vinegar, cider", 15, "1 Tbsp (or rice vinegar)"),
-            ("Cornstarch", 2.7, "1 tsp"),
-            ("Soup, vegetable broth, ready to serve", 55, "1/4 cup"),
+            ("Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid", 125, "1/2 cup"),
+            ("Vinegar, cider", 30, "2 Tbsp (or rice vinegar)"),
+            ("Sugars, brown", 9, "2 tsp"),
+            ("Cornstarch", 8, "1 Tbsp"),
+            ("Salt, table", 1.5, "1/4 tsp"),
+            (W, 120, "1/2 cup water (sauce + pan)"),
         ],
     },
     {
         "name": "No-Oil Gazpacho",
-        "serves": 6,
+        "serves": 7,
+        "serving": "~1 cup (240 g)",
         "method": [
             "Roughly chop vegetables; blend with tomato juice and vinegar until mostly smooth.",
-            "Season, chill at least 1 hour. (Classic gazpacho has 1/4 cup+ olive oil — omitted here.)",
+            "Season with salt, chill at least 1 hour. (Classic gazpacho has 1/4 cup+ olive oil — omitted here.)",
         ],
         "ingredients": [
             ("Tomatoes, red, ripe, raw, year round average", 907, "2 lb"),
@@ -154,12 +153,12 @@ RECIPES = [
             ("Garlic, raw", 6, "2 cloves"),
             ("Tomato juice, canned, without salt added", 243, "1 cup"),
             ("Vinegar, red wine", 30, "2 Tbsp"),
-            ("Spices, pepper, black", 0.6, "1/4 tsp"),
         ],
     },
     {
         "name": "Summer Breeze Smoothie (NHLBI Keep the Beat recipe, recalculated)",
         "serves": 3,
+        "serving": "1 cup",
         "method": ["Blend everything with 4 ice cubes until smooth."],
         "ingredients": [
             ("Yogurt, plain, skim milk, 13 grams protein per 8 ounce", 245, "1 cup plain nonfat yogurt"),
@@ -172,10 +171,11 @@ RECIPES = [
     {
         "name": "Meringue Kisses",
         "serves": 12,
+        "serving": "3 kisses",
         "method": [
             "Heat oven to 225 °F; line sheets with parchment.",
-            "Beat room-temp egg whites with cream of tartar to soft peaks; add sugar 1 Tbsp at a time to stiff glossy peaks; fold in vanilla.",
-            "Pipe ~36 small kisses; bake 1.5 h, then cool in the turned-off oven 1 h. Serving = 3 kisses.",
+            "Beat room-temp fresh egg whites (carton whites often won't whip) with cream of tartar to soft peaks; add sugar 1 Tbsp at a time to stiff glossy peaks; fold in vanilla.",
+            "Pipe ~36 small kisses; bake 1.5 h, then cool in the turned-off oven 1 h.",
         ],
         "ingredients": [
             ("Egg, white, raw, fresh", 132, "4 large egg whites"),
@@ -187,6 +187,7 @@ RECIPES = [
     {
         "name": "Angel Food Cake with Warm Berry Compote",
         "serves": 12,
+        "serving": "1/12 cake + ~1/3 cup compote",
         "method": [
             "Bake a boxed angel food cake mix per package (it uses only water — check your box).",
             "Simmer berries, sugar and lemon juice 5 min until saucy. Spoon over slices.",
@@ -202,6 +203,7 @@ RECIPES = [
     {
         "name": "Two-Ingredient-Style Mango-Pineapple Sorbet",
         "serves": 4,
+        "serving": "~1/2 cup",
         "method": [
             "Use frozen mango and pineapple chunks. Blend in a food processor with lime juice and honey until smooth (scrape often).",
             "Serve soft or freeze 1 h for scoopable texture.",
@@ -216,82 +218,90 @@ RECIPES = [
     {
         "name": "Fat-Free Layered Bean Dip",
         "serves": 8,
+        "serving": "~1/3 cup (88 g), with raw veg dippers",
         "method": [
-            "Spread fat-free refried beans in a dish; layer nonfat Greek yogurt (mixed with lime), then salsa and scallions.",
-            "Serve with raw vegetables (jicama, peppers, cucumber) instead of chips. Serving ≈ 1/3 cup.",
+            "Spread fat-free refried beans in a dish; layer plain skim yogurt (mixed with lime), then salsa and scallions.",
+            "Serve with raw vegetables (jicama, peppers, cucumber) instead of chips.",
         ],
         "ingredients": [
             ("Refried beans, canned, fat-free", 445, "1 can (16 oz)"),
             ("Sauce, salsa, ready-to-serve", 130, "1/2 cup"),
-            ("Yogurt, Greek, plain, nonfat", 113, "1/2 cup"),
+            ("Yogurt, plain, skim milk, 13 grams protein per 8 ounce", 122, "1/2 cup plain skim yogurt"),
             ("Onions, spring or scallions (includes tops and bulb), raw", 12, "2 Tbsp"),
             ("Lime juice, raw", 15, "1 Tbsp"),
         ],
     },
     {
-        "name": "Creamy Lemon-Dill Yogurt Dressing (zero oil)",
-        "serves": 8,
-        "method": ["Whisk everything; thin with more skim milk as needed. Serving = 2 Tbsp. Keeps 4 days refrigerated."],
-        "ingredients": [
-            ("Yogurt, Greek, plain, nonfat", 227, "1 cup"),
-            ("Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)", 30, "2 Tbsp"),
-            ("Lemon juice, raw", 30, "2 Tbsp"),
-            ("Spices, garlic powder", 1.6, "1/2 tsp"),
-            ("Spices, dill weed, dried", 1, "1 tsp"),
-            ("Spices, pepper, black", 0.6, "1/4 tsp"),
-        ],
-    },
-    {
-        "name": "Cream of Wheat Berry Bowl",
+        "name": "Cream of Rice Apple-Cinnamon Bowl",
         "serves": 1,
-        "method": ["Cook Cream of Wheat with water per box. Top with blueberries, banana, a splash of skim milk and cinnamon."],
+        "serving": "1 bowl",
+        "method": [
+            "Cook Cream of Rice with water per box (Cream of Wheat/farina is 0.34 g/100 g cooked, ~3x more fat).",
+            "Top with diced apple, a splash of skim milk, a drizzle of maple syrup and a pinch of cinnamon.",
+        ],
         "ingredients": [
-            ("Cereals, CREAM OF WHEAT, regular (10 minute), cooked with water, without salt", 251, "1 cup cooked"),
-            ("Blueberries, raw", 74, "1/2 cup"),
-            ("Bananas, raw", 59, "1/2 medium"),
+            ("Cereals, CREAM OF RICE, cooked with water, without salt", 244, "1 cup cooked"),
+            ("Apples, raw, with skin", 63, "1/2 cup diced"),
             ("Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)", 61, "1/4 cup"),
+            ("Syrups, maple", 10, "1/2 Tbsp"),
             ("Spices, cinnamon, ground", 0.65, "1/4 tsp"),
         ],
     },
     {
-        "name": "Two-Bean Vegetable Chili (oil-free)",
-        "serves": 6,
+        "name": "Red Bean & Green Chile Vegetable Chili (oil-free)",
+        "serves": 8,
+        "serving": "~1 1/4 cups (~300 g)",
         "method": [
-            "Water-sauté onion, pepper, zucchini and garlic in 1/4 cup of the broth, 5 min.",
-            "Add spices, beans, tomatoes, remaining broth; simmer 30 min.",
-            "Note: chili powder and cumin are ~14–22 % fat by weight — they are the biggest fat source here.",
+            "Water-sauté onion, pepper, zucchini, jalapeño and garlic in 1/4 cup water, 5 min.",
+            "Add spices, beans, both cans of tomatoes and the remaining water; simmer 30 min.",
+            "Fat levers: adzuki/small red beans (0.10 g/100 g) replace black (0.35) and pinto (0.65) beans.",
+            "One can is tomatoes-with-green-chilies (Ro-Tel style, 0.08 g/100 g), and the only seed spice is 1 tsp chili powder (14 % fat); cumin (22 %) is left out.",
         ],
         "ingredients": [
-            ("Beans, black turtle, mature seeds, cooked, boiled, without salt", 370, "2 cups cooked"),
-            ("Beans, pinto, mature seeds, cooked, boiled, without salt", 256, "1 1/2 cups cooked"),
-            ("Tomatoes, red, ripe, canned, packed in tomato juice", 822, "2 cans (14.5 oz)"),
+            ("Beans, adzuki, mature seeds, cooked, boiled, without salt", 690, "3 cups cooked adzuki (or small red beans)"),
+            ("Tomatoes, red, ripe, canned, packed in tomato juice, no salt added", 411, "1 can (14.5 oz), no salt added"),
+            ("Tomatoes, red, ripe, canned, with green chilies", 283, "1 can (10 oz) tomatoes & green chilies"),
             ("Onions, raw", 160, "1 cup chopped"),
             ("Peppers, sweet, red, raw", 149, "1 cup chopped"),
             ("Squash, summer, zucchini, includes skin, raw", 124, "1 cup chopped"),
-            ("Garlic, raw", 12, "4 cloves"),
-            ("Spices, chili powder", 8, "1 Tbsp"),
-            ("Spices, cumin seed", 2.1, "1 tsp"),
+            ("Peppers, jalapeno, raw", 14, "1 pepper"),
+            ("Garlic, raw", 9, "3 cloves"),
+            ("Spices, chili powder", 2.7, "1 tsp"),
             ("Spices, oregano, dried", 1, "1 tsp"),
-            ("Soup, vegetable broth, ready to serve", 221, "1 cup"),
+            (W, 355, "1 1/2 cups water"),
         ],
     },
     {
-        "name": "Sweet Potato & Black Bean Stuffed Peppers",
+        "name": "Sweet Potato & Adzuki Bean Stuffed Peppers",
         "serves": 4,
+        "serving": "1 stuffed pepper half",
         "method": [
             "Heat oven to 375 °F. Halve and seed 2 large bell peppers (4 halves).",
-            "Mash baked sweet potato with beans, salsa, lime and cumin; fill peppers.",
-            "Bake covered 30 min. Top with nonfat Greek yogurt and cilantro.",
+            "Mash baked sweet potato with beans, salsa, lime, garlic powder; fill peppers.",
+            "Bake covered 30 min. Top with plain skim yogurt and cilantro.",
         ],
         "ingredients": [
-            ("Peppers, sweet, red, raw", 330, "2 large peppers"),
+            ("Peppers, sweet, green, raw", 330, "2 large green peppers"),
             ("Sweet potato, cooked, baked in skin, flesh, without salt", 200, "1 cup mashed"),
-            ("Beans, black turtle, mature seeds, cooked, boiled, without salt", 185, "1 cup cooked"),
+            ("Beans, adzuki, mature seeds, cooked, boiled, without salt", 230, "1 cup cooked"),
             ("Sauce, salsa, ready-to-serve", 130, "1/2 cup"),
             ("Lime juice, raw", 15, "1 Tbsp"),
-            ("Spices, cumin seed", 1, "1/2 tsp"),
-            ("Yogurt, Greek, plain, nonfat", 57, "1/4 cup"),
+            ("Spices, garlic powder", 1.6, "1/2 tsp"),
+            ("Yogurt, plain, skim milk, 13 grams protein per 8 ounce", 61, "1/4 cup"),
             ("Coriander (cilantro) leaves, raw", 4, "1/4 cup"),
+        ],
+    },
+    {
+        "name": "Creamy Lemon-Dill Yogurt Dressing (zero oil)",
+        "serves": 8,
+        "serving": "2 Tbsp (~33 g)",
+        "method": ["Whisk everything; thin with more skim milk as needed. Keeps 4 days refrigerated."],
+        "ingredients": [
+            ("Yogurt, plain, skim milk, 13 grams protein per 8 ounce", 227, "1 cup plain skim yogurt"),
+            ("Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)", 30, "2 Tbsp"),
+            ("Lemon juice, raw", 30, "2 Tbsp"),
+            ("Spices, garlic powder", 1.6, "1/2 tsp"),
+            ("Dill weed, fresh", 4, "2 Tbsp chopped fresh dill"),
         ],
     },
 ]
@@ -305,35 +315,45 @@ def rows(path: Path):
                 yield [f.strip("~") for f in line.split("^")]
 
 
-def main() -> None:
+HARD_BAN_PREFIXES = ("Fish,", "Crustaceans,", "Mollusks,", "Chicken,", "Beef,", "Pork,", "Turkey,")
+
+
+def badge(fat: float, descs: list[str]) -> str:
+    """Auditor E's standard (E2): TRACE < 0.10 g, FAT-FREE < 0.50 g, strictly less-than."""
+    if any(d.startswith(HARD_BAN_PREFIXES) for d in descs):
+        return "BANNED (animal flesh, E1 rule)"
+    if fat < 0.10:
+        return "TRACE"
+    if fat < 0.50:
+        return "FAT-FREE"
+    return "FAIL (>= 0.5 g)"
+
+
+def load_nutrients():
     d = ensure_data()
     by_desc = {r[2]: r[0] for r in rows(d / "FOOD_DES.txt.gz")}
-    want = {"204": "fat", "606": "sat", "601": "chol", "208": "kcal", "203": "protein", "291": "fiber"}
+    want = {"204": "fat", "606": "sat", "601": "chol", "208": "kcal", "203": "protein", "291": "fiber",
+            "307": "sodium"}
     nut: dict[str, dict[str, float]] = {}
     for fname in ("NUT_DATA.txt.gz", "update/CHG_NUTR.txt.gz"):
         for r in rows(d / fname):
             if r[1] in want and r[2] != "":
                 nut.setdefault(r[0], {})[want[r[1]]] = float(r[2])
+    return by_desc, nut
 
-    lines = [
-        "# Agent B — zero-oil recipes with computed fat (USDA SR28 ingredient math)",
+
+def render(recipes, title: str, intro: list[str], by_desc, nut) -> str:
+    lines = [f"# {title}", ""] + intro + [
         "",
-        "Each recipe uses **only** ingredients whose USDA fat content is ≤ ~0.5 g/100 g, except dried",
-        "spices (used in teaspoon amounts, and flagged). Fat is **summed from raw USDA values, not rounded**,",
-        "so the per-serving number below is the honest trace amount; a Nutrition Facts label would print",
-        "**0 g** for anything under 0.5 g.",
-        "",
-        "Generated by `scripts/agent_b_recipe_fat_calc.py`. No oil, butter, margarine, cooking spray,",
-        "nuts, seeds, avocado, coconut, or egg yolk anywhere. Use a nonstick pan with water/broth to sauté.",
-        "",
-        "| Recipe | Serves | Fat g/serving | Sat fat g/serving | Chol mg/serving | kcal/serving | Label would say |",
-        "|---|---|---|---|---|---|---|",
+        "| Recipe | Serving | Fat g/serving | Sat fat g | Chol mg | Sodium mg | kcal | Auditor-E badge |",
+        "|---|---|---|---|---|---|---|---|",
     ]
     body: list[str] = []
     missing = []
-    for rec in RECIPES:
-        tot = {"fat": 0.0, "sat": 0.0, "chol": 0.0, "kcal": 0.0, "protein": 0.0, "fiber": 0.0}
+    for rec in recipes:
+        tot = {"fat": 0.0, "sat": 0.0, "chol": 0.0, "kcal": 0.0, "protein": 0.0, "fiber": 0.0, "sodium": 0.0}
         contrib = []
+        batch_g = 0.0
         for desc, grams, label in rec["ingredients"]:
             ndb = by_desc.get(desc)
             if ndb is None:
@@ -341,32 +361,66 @@ def main() -> None:
                 continue
             n = nut.get(ndb, {})
             f = n.get("fat", 0) * grams / 100
+            batch_g += grams
             contrib.append((f, desc, grams, label, ndb))
             for k in tot:
                 tot[k] += n.get(k, 0) * grams / 100
         s = rec["serves"]
         per = {k: v / s for k, v in tot.items()}
-        label_txt = "0 g" if per["fat"] < 0.5 else f"{round(per['fat'] * 2) / 2:g} g"
-        lines.append(f"| [{rec['name']}](#{slug(rec['name'])}) | {s} | {per['fat']:.2f} | {per['sat']:.2f} | "
-                     f"{per['chol']:.0f} | {per['kcal']:.0f} | {label_txt} |")
+        b = badge(per["fat"], [c[1] for c in contrib])
+        serving = rec.get("serving", f"1/{s} recipe")
+        lines.append(f"| [{rec['name']}](#{slug(rec['name'])}) | {serving} | {per['fat']:.3f} | {per['sat']:.3f} | "
+                     f"{per['chol']:.0f} | {per['sodium']:.0f} | {per['kcal']:.0f} | {b} |")
         body += [f"## {rec['name']}", "",
-                 f"Serves {s}. **Per serving: {per['fat']:.2f} g fat, {per['sat']:.2f} g sat fat, "
-                 f"{per['chol']:.0f} mg cholesterol, {per['kcal']:.0f} kcal, {per['protein']:.1f} g protein, "
-                 f"{per['fiber']:.1f} g fiber.**", "",
-                 "| Ingredient | Amount | USDA item (NDB) | Fat in whole recipe (g) |", "|---|---|---|---|"]
+                 f"Yield: {s} servings ({serving}; batch ≈ {batch_g:.0f} g before cooking losses). "
+                 f"**Per serving: {per['fat']:.3f} g fat, {per['sat']:.3f} g sat fat, {per['chol']:.0f} mg cholesterol, "
+                 f"{per['sodium']:.0f} mg sodium, {per['kcal']:.0f} kcal, {per['protein']:.1f} g protein, "
+                 f"{per['fiber']:.1f} g fiber. Badge: {b}.**", "",
+                 "| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |", "|---|---|---|---|"]
         for f, desc, grams, label, ndb in contrib:
-            flag = " ⚠️ spice" if desc.startswith("Spices,") and nut[ndb].get("fat", 0) > 2 else ""
-            body.append(f"| {label} | {grams:g} g | {desc} ({ndb}) | {f:.2f}{flag} |")
+            flag = " ⚠️ fatty spice" if desc.startswith("Spices,") and nut[ndb].get("fat", 0) > 2 else ""
+            body.append(f"| {label} | {grams:g} g | {desc} ({ndb}) | {f:.3f}{flag} |")
         body += ["", "**Method**", ""] + [f"{i}. {m}" for i, m in enumerate(rec["method"], 1)] + [""]
         top = max(contrib)
-        body += [f"_Largest fat source: {top[1]} ({top[0]:.2f} g of {tot['fat']:.2f} g total)._", ""]
-
+        body += [f"_Largest fat source: {top[1]} ({top[0]:.3f} g of {tot['fat']:.3f} g batch total)._", ""]
     if missing:
         raise SystemExit(f"Unmatched USDA descriptions: {missing}")
-    lines += ["", "Cholesterol note: cod and egg whites are fat-free-ish, but cod still carries dietary",
-              "cholesterol (~61 mg/100 g). Egg whites have 0 mg.", ""] + body
-    OUT.write_text("\n".join(lines))
+    return "\n".join(lines + [""] + body)
+
+
+MEALS_INTRO = [
+    "Each recipe uses **only** ingredients whose USDA fat content is ≤ ~0.5 g/100 g, except dried",
+    "spices (used in teaspoon amounts, and flagged). Fat is **summed from raw USDA values, not rounded**,",
+    "so the per-serving number below is the honest trace amount; a Nutrition Facts label would print",
+    "**0 g** for anything under 0.5 g.",
+    "",
+    "Generated by `scripts/agent_b_recipe_fat_calc.py`. No oil, butter, margarine, cooking spray,",
+    "nuts, seeds, avocado, coconut, or egg yolk anywhere. Use a nonstick pan with water/broth to sauté.",
+    "Badges follow auditor E's standard (E2): TRACE < 0.10 g, FAT-FREE < 0.50 g per serving (strict).",
+    "Cholesterol note: cod carries dietary cholesterol (~61 mg/100 g) and is banned under E1; egg whites have 0 mg.",
+]
+
+SAUCES_INTRO = [
+    "Oil-free sauces, dressings, condiments and spice blends, computed the same way",
+    "(USDA SR28 grams summed, nothing rounded). Assigned to Agent B by auditor E (E2).",
+    "",
+    "Key tricks used to replace oil: **plain skim yogurt** (0.18 g/100 g, half the fat of nonfat",
+    "Greek at 0.39), **fat-free sour cream** (0.00), **applesauce / fruit juice + cornstarch** for body",
+    "in vinaigrettes, **balsamic reduction** for richness, and fresh herbs instead of fatty seed spices.",
+    "Dried seed spices (cumin 22 %, mustard seed 36 %, nutmeg 36 %, celery seed 25 %, coriander seed",
+    "18 %, cayenne 17 %) are minimized; the spice-blend section shows fat per **1 tsp** of blend.",
+]
+
+
+def main() -> None:
+    by_desc, nut = load_nutrients()
+    OUT.write_text(render(RECIPES, "Agent B — zero-oil recipes with computed fat (USDA SR28 ingredient math)",
+                          MEALS_INTRO, by_desc, nut))
     print(f"wrote {OUT}")
+    out2 = REPO / "research" / "agent-B-sauces-dressings-spice-blends.md"
+    out2.write_text(render(SAUCES, "Agent B — oil-free sauces, dressings, condiments & spice blends (computed)",
+                           SAUCES_INTRO, by_desc, nut))
+    print(f"wrote {out2}")
 
 
 def slug(s: str) -> str:

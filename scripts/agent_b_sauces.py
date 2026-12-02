@@ -1,0 +1,572 @@
+"""Agent B — oil-free sauces, dressings, condiments, spice blends, drinks & snacks.
+
+Same format as RECIPES in agent_b_recipe_fat_calc.py:
+(exact USDA SR28 description, grams, household label). Assigned by auditor E (E2).
+No oil, spray, butter, nuts, seeds, avocado, olives, coconut, cocoa, egg yolk,
+soy foods, tamari/soy sauce, meat/fish, or non-skim dairy.
+"""
+
+W = "Beverages, water, tap, municipal"
+SKIM_YOG = "Yogurt, plain, skim milk, 13 grams protein per 8 ounce"
+FF_SOUR = "Sour cream, fat free"
+SKIM = "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)"
+
+SAUCES = [
+    # ------------------------------------------------------------ dressings
+    {
+        "name": "Skim-Yogurt Ranch Dressing / Dip",
+        "serves": 10,
+        "serving": "2 Tbsp (~30 g)",
+        "method": [
+            "Whisk yogurt, sour cream and buttermilk-style tang (lemon + vinegar) together.",
+            "Stir in garlic powder, onion powder, fresh chives, fresh dill and fresh parsley, plus salt.",
+            "Thin with skim milk for dressing, or leave thick as a veggie dip. Keeps 5 days refrigerated.",
+            "Fresh herbs replace the dried dill/parsley seed mixes in store ranch packets (packet mixes often contain oil/buttermilk solids).",
+        ],
+        "ingredients": [
+            (SKIM_YOG, 170, "2/3 cup plain skim yogurt"),
+            (FF_SOUR, 60, "1/4 cup fat-free sour cream"),
+            (SKIM, 30, "2 Tbsp skim milk"),
+            ("Lemon juice, raw", 15, "1 Tbsp"),
+            ("Vinegar, distilled", 5, "1 tsp"),
+            ("Spices, garlic powder", 1.6, "1/2 tsp"),
+            ("Spices, onion powder", 2.4, "1 tsp"),
+            ("Chives, raw", 6, "2 Tbsp chopped"),
+            ("Dill weed, fresh", 2, "1 Tbsp chopped"),
+            ("Parsley, fresh", 4, "1 Tbsp chopped"),
+            ("Salt, table", 1.5, "1/4 tsp"),
+        ],
+    },
+    {
+        "name": "Raspberry-Balsamic Oil-Free Vinaigrette",
+        "serves": 8,
+        "serving": "2 Tbsp (~30 g)",
+        "method": [
+            "Simmer raspberries, orange juice and honey 3 min; mash and strain out seeds (removes most of the berry-seed fat).",
+            "Whisk the cornstarch into the cold water, add to the pan and boil 30 s until it thickens slightly. This replaces the body that oil normally gives.",
+            "Cool, then whisk in balsamic, the Dijon-style yellow mustard, and salt.",
+            "Fat shown includes the seeds, so it is a worst case; straining lowers it further.",
+        ],
+        "ingredients": [
+            ("Raspberries, raw", 62, "1/2 cup"),
+            ("Orange juice, raw", 62, "1/4 cup"),
+            ("Honey", 21, "1 Tbsp"),
+            ("Cornstarch", 4, "1/2 Tbsp"),
+            (W, 60, "1/4 cup water"),
+            ("Vinegar, balsamic", 32, "2 Tbsp"),
+            ("Mustard, prepared, yellow", 2.5, "1/2 tsp"),
+            ("Salt, table", 0.75, "1/8 tsp"),
+        ],
+    },
+    {
+        "name": "Citrus-Ginger Vinaigrette (oil-free, soy-free)",
+        "serves": 8,
+        "serving": "2 Tbsp (~30 g)",
+        "method": [
+            "Whisk the cornstarch into the cold orange juice. Bring to a boil and stir 30 s until slightly glossy.",
+            "Off the heat, whisk in the vinegar, lime juice, honey, grated ginger, garlic and salt.",
+            "Chill. Good on cabbage slaw, cucumber salad or cold rice noodles.",
+        ],
+        "ingredients": [
+            ("Orange juice, raw", 124, "1/2 cup"),
+            ("Cornstarch", 4, "1/2 Tbsp"),
+            ("Vinegar, cider", 45, "3 Tbsp (or rice vinegar)"),
+            ("Lime juice, raw", 30, "2 Tbsp"),
+            ("Honey", 21, "1 Tbsp"),
+            ("Ginger root, raw", 6, "1 Tbsp grated"),
+            ("Garlic, raw", 3, "1 clove"),
+            ("Salt, table", 0.75, "1/8 tsp"),
+        ],
+    },
+    {
+        "name": "Creamy Honey-Mustard Dressing (yogurt base)",
+        "serves": 8,
+        "serving": "2 Tbsp (~32 g)",
+        "method": [
+            "Whisk all ingredients until smooth.",
+            "Prepared yellow mustard is 3.3 % fat, so it is kept to 1 Tbsp for the whole batch. Mustard *seed* (36 %) is not used at all.",
+        ],
+        "ingredients": [
+            (SKIM_YOG, 170, "2/3 cup plain skim yogurt"),
+            ("Mustard, prepared, yellow", 15, "1 Tbsp"),
+            ("Honey", 42, "2 Tbsp"),
+            ("Vinegar, cider", 15, "1 Tbsp"),
+            ("Spices, garlic powder", 0.8, "1/4 tsp"),
+            ("Salt, table", 0.75, "1/8 tsp"),
+        ],
+    },
+    {
+        "name": "Tzatziki-Style Cucumber Yogurt Sauce",
+        "serves": 8,
+        "serving": "1/4 cup (~50 g)",
+        "method": [
+            "Grate the cucumber, salt it, and squeeze it dry in a towel.",
+            "Stir it into the yogurt with the lemon, garlic, fresh dill and fresh mint. Chill 30 min.",
+            "There is no olive oil drizzle. Use it on baked potatoes, as a dip, or on bean patties.",
+        ],
+        "ingredients": [
+            (SKIM_YOG, 245, "1 cup plain skim yogurt"),
+            ("Cucumber, with peel, raw", 150, "1/2 large, grated & squeezed"),
+            ("Lemon juice, raw", 15, "1 Tbsp"),
+            ("Garlic, raw", 3, "1 clove"),
+            ("Dill weed, fresh", 2, "1 Tbsp chopped"),
+            ("Spearmint, fresh", 2, "1 Tbsp chopped"),
+            ("Salt, table", 1.5, "1/4 tsp"),
+        ],
+    },
+    {
+        "name": "Walden-Style Thousand Island (oil-free)",
+        "serves": 8,
+        "serving": "2 Tbsp (~30 g)",
+        "method": ["Stir everything together. Chill 15 min."],
+        "ingredients": [
+            (FF_SOUR, 115, "1/2 cup fat-free sour cream"),
+            ("Catsup", 51, "3 Tbsp"),
+            ("Pickle relish, sweet", 30, "2 Tbsp"),
+            ("Vinegar, cider", 15, "1 Tbsp"),
+            ("Spices, onion powder", 1.2, "1/2 tsp"),
+        ],
+    },
+    # ------------------------------------------------------------ sauces
+    {
+        "name": "ADA Fruit-Sweetened BBQ Sauce (recalculated)",
+        "serves": 4,
+        "serving": "2 Tbsp",
+        "method": [
+            "Whisk the ingredients together (Diabetes Food Hub recipe by Jackie Newgent). Use no-sugar-added ketchup if available; SR28 regular catsup is used here.",
+            "Smoked paprika (12.9 %) and black pepper (3.3 %) carry nearly all the fat. They are measured exactly as ADA states, 1/2 tsp each.",
+            "Source: https://diabetesfoodhub.org/recipes/fruit-sweetened-bbq-sauce (labeled 0 g fat).",
+        ],
+        "ingredients": [
+            ("Catsup", 60, "1/4 cup"),
+            ("Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity)", 46, "3 Tbsp"),
+            ("Vinegar, cider", 5, "1 tsp"),
+            ("Spices, pepper, black", 1.15, "1/2 tsp"),
+            ("Spices, paprika", 1.15, "1/2 tsp smoked paprika"),
+        ],
+    },
+    {
+        "name": "Molasses-Tomato BBQ Sauce (big batch, no oil)",
+        "serves": 16,
+        "serving": "2 Tbsp (~35 g)",
+        "method": [
+            "Combine everything in a saucepan; simmer uncovered 15–20 min, stirring, until thick.",
+            "Cool; keeps 2 weeks refrigerated. Use on oven-baked potato wedges, bean burgers, or grilled vegetables.",
+        ],
+        "ingredients": [
+            ("Tomato products, canned, paste, without salt added", 170, "1 can (6 oz)"),
+            ("Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity)", 122, "1/2 cup"),
+            ("Vinegar, cider", 60, "1/4 cup"),
+            ("Molasses", 40, "2 Tbsp"),
+            ("Sugars, brown", 27, "2 Tbsp packed"),
+            ("Sauce, worcestershire", 17, "1 Tbsp"),
+            ("Spices, garlic powder", 3.1, "1 tsp"),
+            ("Spices, onion powder", 2.4, "1 tsp"),
+            ("Spices, paprika", 1.15, "1/2 tsp smoked paprika"),
+            ("Salt, table", 1.5, "1/4 tsp"),
+            (W, 120, "1/2 cup water"),
+        ],
+    },
+    {
+        "name": "Roasted Red Pepper Coulis (ADA, recalculated)",
+        "serves": 8,
+        "serving": "1/4 cup",
+        "method": [
+            "Char 4 red bell peppers under the broiler or over a flame, steam in a covered bowl 10 min, peel and seed.",
+            "Purée until smooth; add lemon juice and salt if desired. No oil. Source: https://diabetesfoodhub.org/recipes/roasted-red-pepper-coulis.",
+        ],
+        "ingredients": [
+            ("Peppers, sweet, red, raw", 476, "4 medium peppers (≈119 g each)"),
+            ("Lemon juice, raw", 15, "1 Tbsp (optional)"),
+        ],
+    },
+    {
+        "name": "Oil-Free Marinara",
+        "serves": 8,
+        "serving": "1/2 cup (~120 g)",
+        "method": [
+            "Water-sauté onion and garlic in 1/4 cup water, 5 min.",
+            "Add crushed tomatoes, paste, basil, oregano, a pinch of sugar and salt; simmer 20 min. Stir in fresh basil.",
+            "Serve over shirataki/konjac noodles (0 g) or a small portion of white pasta. Pasta is 0.93 g/100 g, so 1/2 cup cooked is about 0.65 g.",
+        ],
+        "ingredients": [
+            ("Tomatoes, crushed, canned", 794, "1 can (28 oz)"),
+            ("Tomato products, canned, paste, without salt added", 33, "2 Tbsp"),
+            ("Onions, raw", 80, "1/2 cup chopped"),
+            ("Garlic, raw", 9, "3 cloves"),
+            ("Spices, oregano, dried", 1, "1 tsp"),
+            ("Basil, fresh", 5, "2 Tbsp chopped"),
+            ("Sugars, granulated", 4, "1 tsp"),
+            ("Salt, table", 1.5, "1/4 tsp"),
+            (W, 60, "1/4 cup water"),
+        ],
+    },
+    {
+        "name": "Pineapple 'Teriyaki-Style' Glaze (soy-free)",
+        "serves": 8,
+        "serving": "2 Tbsp (~35 g)",
+        "method": [
+            "Whisk the cornstarch into the cold pineapple juice. Add the remaining ingredients.",
+            "Bring to a boil and stir 1–2 min until glossy and thick.",
+            "For a salty-umami note without soy, Worcestershire (0 g) is used. It contains anchovy, so leave it out for a vegan version.",
+            "Use it to glaze roasted vegetables, cellophane-noodle stir-fry, or baked sweet potato.",
+        ],
+        "ingredients": [
+            ("Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid", 186, "3/4 cup"),
+            ("Sugars, brown", 27, "2 Tbsp packed"),
+            ("Vinegar, cider", 30, "2 Tbsp (or rice vinegar)"),
+            ("Sauce, worcestershire", 17, "1 Tbsp"),
+            ("Ginger root, raw", 6, "1 Tbsp grated"),
+            ("Garlic, raw", 6, "2 cloves"),
+            ("Cornstarch", 8, "1 Tbsp"),
+            ("Salt, table", 1.5, "1/4 tsp"),
+        ],
+    },
+    {
+        "name": "Sweet-and-Sour Sauce (oil-free)",
+        "serves": 8,
+        "serving": "2 Tbsp (~33 g)",
+        "method": [
+            "Whisk everything in a saucepan; boil 1 min, stirring, until thick and clear.",
+        ],
+        "ingredients": [
+            ("Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid", 125, "1/2 cup"),
+            ("Vinegar, cider", 60, "1/4 cup"),
+            ("Sugars, brown", 37, "3 Tbsp packed"),
+            ("Catsup", 34, "2 Tbsp"),
+            ("Cornstarch", 8, "1 Tbsp"),
+            (W, 30, "2 Tbsp water"),
+        ],
+    },
+    {
+        "name": "Fresh Cranberry-Orange Relish",
+        "serves": 10,
+        "serving": "1/4 cup (~50 g)",
+        "method": [
+            "Pulse the cranberries and the orange (peel included, seeds removed) in a food processor until coarsely chopped.",
+            "Stir in the sugar and rest 1 h. Keeps 1 week.",
+        ],
+        "ingredients": [
+            ("Cranberries, raw", 340, "12 oz bag"),
+            ("Oranges, raw, all commercial varieties", 131, "1 medium orange, flesh"),
+            ("Orange peel, raw", 20, "peel of 1 orange"),
+            ("Sugars, granulated", 100, "1/2 cup"),
+        ],
+    },
+    {
+        "name": "Cinnamon Applesauce (no sugar added)",
+        "serves": 6,
+        "serving": "1/2 cup (~120 g)",
+        "method": [
+            "Peel and chop the apples. Simmer covered with water and lemon juice 15–20 min until soft.",
+            "Mash and stir in the cinnamon.",
+        ],
+        "ingredients": [
+            ("Apples, raw, without skin", 800, "6 medium apples, peeled"),
+            (W, 120, "1/2 cup water"),
+            ("Lemon juice, raw", 15, "1 Tbsp"),
+            ("Spices, cinnamon, ground", 1.3, "1/2 tsp"),
+        ],
+    },
+    {
+        "name": "Quick Homemade Ketchup (no oil, lower sugar)",
+        "serves": 16,
+        "serving": "1 Tbsp (~18 g)",
+        "method": [
+            "Simmer everything 10 min, stirring, until thick. Cool and refrigerate up to 3 weeks.",
+            "Allspice and cloves are 9–13 % fat, so this uses a pinch only.",
+        ],
+        "ingredients": [
+            ("Tomato products, canned, paste, without salt added", 170, "1 can (6 oz)"),
+            ("Vinegar, cider", 45, "3 Tbsp"),
+            ("Sugars, brown", 18, "4 tsp"),
+            ("Spices, onion powder", 1.2, "1/2 tsp"),
+            ("Spices, garlic powder", 0.8, "1/4 tsp"),
+            ("Spices, allspice, ground", 0.2, "pinch"),
+            ("Salt, table", 1.5, "1/4 tsp"),
+            (W, 80, "1/3 cup water"),
+        ],
+    },
+    {
+        "name": "Horseradish Cream (sour-cream base)",
+        "serves": 8,
+        "serving": "1 Tbsp (~17 g)",
+        "method": ["Stir together the fat-free sour cream, horseradish and lemon. Rest 10 min."],
+        "ingredients": [
+            (FF_SOUR, 115, "1/2 cup fat-free sour cream"),
+            ("Horseradish, prepared", 15, "1 Tbsp"),
+            ("Lemon juice, raw", 5, "1 tsp"),
+        ],
+    },
+    {
+        "name": "Worcestershire-Citrus Vegetable Marinade",
+        "serves": 6,
+        "serving": "2 Tbsp (enough for ~1 cup vegetables)",
+        "method": [
+            "Whisk the ingredients. Marinate sliced zucchini, peppers, onion or eggplant for 30 min.",
+            "Then grill or roast on parchment with no oil.",
+            "Worcestershire contains anchovy (a trace of fish). Swap in 1 Tbsp balsamic for a strict vegan version.",
+        ],
+        "ingredients": [
+            ("Sauce, worcestershire", 34, "2 Tbsp"),
+            ("Lemon juice, raw", 30, "2 Tbsp"),
+            ("Vinegar, balsamic", 16, "1 Tbsp"),
+            ("Honey", 7, "1 tsp"),
+            ("Garlic, raw", 6, "2 cloves"),
+        ],
+    },
+    # ------------------------------------------------------------ salsas
+    {
+        "name": "Pico de Gallo",
+        "serves": 8,
+        "serving": "1/4 cup (~55 g)",
+        "method": ["Dice and combine everything; salt to taste. Rest 15 min."],
+        "ingredients": [
+            ("Tomatoes, red, ripe, raw, year round average", 360, "2 cups diced"),
+            ("Onions, raw", 80, "1/2 cup diced (white or red)"),
+            ("Peppers, jalapeno, raw", 14, "1 pepper, minced"),
+            ("Coriander (cilantro) leaves, raw", 4, "1/4 cup chopped"),
+            ("Lime juice, raw", 30, "2 Tbsp"),
+            ("Salt, table", 1.5, "1/4 tsp"),
+        ],
+    },
+    {
+        "name": "Mango-Pineapple Salsa",
+        "serves": 8,
+        "serving": "1/4 cup (~50 g)",
+        "method": ["Dice and combine everything. Good with bean bowls or baked sweet potatoes."],
+        "ingredients": [
+            ("Mangos, raw", 165, "1 cup diced"),
+            ("Pineapple, raw, all varieties", 165, "1 cup diced"),
+            ("Onions, raw", 40, "1/4 cup red onion"),
+            ("Peppers, sweet, red, raw", 37, "1/4 cup diced"),
+            ("Peppers, jalapeno, raw", 14, "1 pepper"),
+            ("Coriander (cilantro) leaves, raw", 4, "1/4 cup"),
+            ("Lime juice, raw", 30, "2 Tbsp"),
+        ],
+    },
+    {
+        "name": "Green Chile-Cucumber Salsa Verde",
+        "serves": 6,
+        "serving": "1/4 cup (~50 g)",
+        "method": ["Blend the green chiles, cucumber, scallions, cilantro, lime and salt to a coarse sauce. No oil."],
+        "ingredients": [
+            ("Peppers, hot chili, green, raw", 45, "1 cup, chopped (mild Anaheim or 2 jalapeños)"),
+            ("Cucumber, peeled, raw", 133, "1 cup chopped"),
+            ("Onions, spring or scallions (includes tops and bulb), raw", 50, "1/2 cup"),
+            ("Coriander (cilantro) leaves, raw", 8, "1/2 cup"),
+            ("Lime juice, raw", 45, "3 Tbsp"),
+            ("Salt, table", 1.5, "1/4 tsp"),
+        ],
+    },
+    {
+        "name": "Watermelon-Cucumber-Mint Salsa",
+        "serves": 8,
+        "serving": "1/2 cup (~75 g)",
+        "method": ["Dice and toss everything; serve cold within 2 h."],
+        "ingredients": [
+            ("Watermelon, raw", 450, "3 cups diced"),
+            ("Cucumber, with peel, raw", 104, "1 cup diced"),
+            ("Onions, raw", 40, "1/4 cup red onion"),
+            ("Spearmint, fresh", 4, "2 Tbsp chopped"),
+            ("Lime juice, raw", 30, "2 Tbsp"),
+        ],
+    },
+    # ------------------------------------------------------------ spice blends (per 1 tsp)
+    {
+        "name": "Spice Blend: All-Purpose Garlic-Herb (low-fat seasoning)",
+        "serves": 13,
+        "serving": "1 tsp (~1.7 g)",
+        "method": [
+            "Mix and store airtight. The bulk is garlic powder (0.73 % fat) and onion powder (1.04 %), which are the lowest-fat dried seasonings.",
+            "The dried herbs add flavor at about 4–5 % fat. Lemon peel is dried in a low oven.",
+            "Avoid the seed spices: celery seed, mustard seed, cumin, coriander seed, nutmeg and mace are 15–36 % fat.",
+        ],
+        "ingredients": [
+            ("Spices, garlic powder", 9.7, "1 Tbsp"),
+            ("Spices, onion powder", 6.9, "1 Tbsp"),
+            ("Spices, parsley, dried", 1.6, "1 Tbsp"),
+            ("Spices, basil, dried", 0.7, "1 tsp"),
+            ("Spices, pepper, white", 1.2, "1/2 tsp"),
+            ("Lemon peel, raw", 2, "1 tsp zest (dried)"),
+        ],
+    },
+    {
+        "name": "Spice Blend: Low-Fat Taco Seasoning",
+        "serves": 9,
+        "serving": "1 tsp (~2.3 g)",
+        "method": [
+            "Mix. Use 2 tsp per cup of beans.",
+            "Fat per tsp is far below plain chili powder (14 %) because half the blend is garlic and onion powder.",
+            "Store-bought dry taco mix is listed at 0.00 in SR28, but check your brand's label.",
+        ],
+        "ingredients": [
+            ("Spices, garlic powder", 6.2, "2 tsp"),
+            ("Spices, onion powder", 4.8, "2 tsp"),
+            ("Spices, chili powder", 2.7, "1 tsp"),
+            ("Spices, oregano, dried", 1, "1 tsp"),
+            ("Spices, paprika", 2.3, "1 tsp"),
+            ("Salt, table", 3, "1/2 tsp"),
+            ("Sugars, brown", 1, "1/4 tsp"),
+        ],
+    },
+    {
+        "name": "Spice Blend: Cinnamon-Ginger 'Pumpkin Spice' (low-fat)",
+        "serves": 8,
+        "serving": "1 tsp (~2.4 g)",
+        "method": [
+            "Mix. Store-bought pumpkin pie spice is 12.6 % fat because of nutmeg and cloves. Cinnamon is 1.24 %, so this blend leans on it.",
+            "Use in Cream of Rice, applesauce, baked pears and sweet potatoes.",
+        ],
+        "ingredients": [
+            ("Spices, cinnamon, ground", 15.6, "2 Tbsp"),
+            ("Spices, ginger, ground", 3.6, "2 tsp"),
+            ("Spices, allspice, ground", 0.5, "1/4 tsp"),
+        ],
+    },
+    {
+        "name": "Spice Blend: Lemon-Pepper (salt-optional)",
+        "serves": 6,
+        "serving": "1 tsp (~2 g)",
+        "method": [
+            "Dry the fresh lemon zest at 200 °F for 20 min. Grind it with the pepper and garlic powder.",
+            "Black pepper is 3.3 % fat and white pepper 2.1 %; at ¼ of the blend that is still trace per teaspoon.",
+        ],
+        "ingredients": [
+            ("Lemon peel, raw", 6, "1 Tbsp zest, dried"),
+            ("Spices, pepper, black", 2.3, "1 tsp"),
+            ("Spices, garlic powder", 3.1, "1 tsp"),
+        ],
+    },
+    # ------------------------------------------------------------ drinks & snacks (E2: welcome from everyone)
+    {
+        "name": "Strawberry-Mint Infused Sparkling Water (ADA-style)",
+        "serves": 4,
+        "serving": "1 1/2 cups",
+        "method": ["Muddle strawberries and mint; top with sparkling water and ice. Strain if desired."],
+        "ingredients": [
+            ("Strawberries, raw", 76, "1/2 cup sliced"),
+            ("Spearmint, fresh", 2, "6–8 leaves"),
+            ("Beverages, water, bottled, PERRIER", 1420, "6 cups sparkling water"),
+        ],
+    },
+    {
+        "name": "Skim 'Latte' Steamer with Cinnamon-Ginger Spice",
+        "serves": 1,
+        "serving": "1 mug (~300 ml)",
+        "method": [
+            "Heat the skim milk until steaming and froth it with a whisk. Add brewed coffee (or decaf).",
+            "Stir in maple syrup and 1/4 tsp of the pumpkin-spice blend above. Do not use 'fat-free' creamer (E bans it).",
+        ],
+        "ingredients": [
+            (SKIM, 183, "3/4 cup skim milk"),
+            ("Beverages, coffee, brewed, prepared with tap water", 120, "1/2 cup brewed coffee"),
+            ("Syrups, maple", 10, "1/2 Tbsp"),
+            ("Spices, cinnamon, ground", 0.4, "1/4 tsp spice blend"),
+        ],
+    },
+    {
+        "name": "Iced Citrus Black-Tea Cooler",
+        "serves": 4,
+        "serving": "1 cup",
+        "method": ["Brew 4 tea bags in 4 cups water, cool. Add orange and lemon juice and honey; serve over ice."],
+        "ingredients": [
+            ("Beverages, tea, black, brewed, prepared with tap water", 948, "4 cups brewed tea"),
+            ("Orange juice, raw", 62, "1/4 cup"),
+            ("Lemon juice, raw", 30, "2 Tbsp"),
+            ("Honey", 21, "1 Tbsp"),
+        ],
+    },
+    {
+        "name": "Watermelon-Lime Granita",
+        "serves": 6,
+        "serving": "3/4 cup",
+        "method": [
+            "Blend the watermelon, lime and sugar; pour into a 9x13 metal pan.",
+            "Freeze, scraping with a fork every 30 min for 3 h, until fluffy crystals form.",
+        ],
+        "ingredients": [
+            ("Watermelon, raw", 600, "4 cups cubed"),
+            ("Lime juice, raw", 30, "2 Tbsp"),
+            ("Sugars, granulated", 25, "2 Tbsp"),
+        ],
+    },
+    {
+        "name": "Skim Strawberry-Banana Smoothie",
+        "serves": 2,
+        "serving": "1 1/4 cups",
+        "method": ["Blend everything with ice until smooth."],
+        "ingredients": [
+            (SKIM, 245, "1 cup skim milk"),
+            ("Strawberries, raw", 76, "1/2 cup"),
+            ("Bananas, raw", 118, "1 medium, frozen"),
+            ("Honey", 7, "1 tsp (optional)"),
+        ],
+    },
+    {
+        "name": "Snack: Cinnamon Baked Apple Chips",
+        "serves": 2,
+        "serving": "~1/2 cup chips (from 1 apple)",
+        "method": [
+            "Slice the apples 1/8 inch thick on a mandoline and lay them on parchment (no spray).",
+            "Dust with cinnamon. Bake at 225 °F for 1.5–2 h, flipping once, then cool until crisp.",
+        ],
+        "ingredients": [
+            ("Apples, raw, with skin", 364, "2 medium apples"),
+            ("Spices, cinnamon, ground", 1.3, "1/2 tsp"),
+        ],
+    },
+    {
+        "name": "Snack: Frozen Grapes & Melon Cup",
+        "serves": 1,
+        "serving": "1 1/2 cups",
+        "method": ["Freeze the grapes 2 h. Serve with chilled honeydew and cantaloupe cubes."],
+        "ingredients": [
+            ("Grapes, red or green (European type, such as Thompson seedless), raw", 92, "~2/3 cup grapes"),
+            ("Melons, honeydew, raw", 85, "1/2 cup cubes"),
+            ("Melons, cantaloupe, raw", 80, "1/2 cup cubes"),
+        ],
+    },
+    {
+        "name": "Snack: Skim Yogurt Peach Parfait with Corn Flakes",
+        "serves": 1,
+        "serving": "1 parfait",
+        "method": [
+            "Layer the yogurt, peaches and corn flakes; drizzle with honey.",
+            "Corn flakes are 0.40 g/100 g in SR28. Plain Rice Krispies are 2.0 and granola is 15–20 %, so don't swap those in.",
+            "Strawberries (0.30) can replace the peaches (0.03), but then cut the yogurt to 1/3 cup.",
+        ],
+        "ingredients": [
+            (SKIM_YOG, 122, "1/2 cup plain skim yogurt"),
+            ("Peaches, canned, juice pack, solids and liquids", 124, "1/2 cup, drained"),
+            ("Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes", 14, "1/2 cup"),
+            ("Honey", 7, "1 tsp"),
+        ],
+    },
+    {
+        "name": "Snack: Cucumber 'Chips' with Ranch",
+        "serves": 1,
+        "serving": "1 cup cucumber + 2 Tbsp ranch",
+        "method": ["Slice the cucumber into rounds and serve with 2 Tbsp of the Skim-Yogurt Ranch above. That is the yogurt and sour-cream portion of one serving."],
+        "ingredients": [
+            ("Cucumber, with peel, raw", 104, "1 cup slices"),
+            (SKIM_YOG, 17, "ranch: yogurt share"),
+            (FF_SOUR, 6, "ranch: sour cream share"),
+            ("Spices, onion powder", 0.25, "ranch: seasoning share"),
+        ],
+    },
+    {
+        "name": "Snack: Sugar-Free Gelatin Fruit Cup",
+        "serves": 4,
+        "serving": "1/2 cup",
+        "method": [
+            "Dissolve the gelatin mix in 1 cup boiling water. Add 1 cup cold water and chill until it starts to set.",
+            "Fold in the mandarin/peach pieces and chill until firm.",
+        ],
+        "ingredients": [
+            ("Gelatin desserts, dry mix, reduced calorie, with aspartame", 10, "1 small box (0.3 oz)"),
+            (W, 474, "2 cups water"),
+            ("Peaches, canned, juice pack, solids and liquids", 124, "1/2 cup diced, drained"),
+        ],
+    },
+]
