@@ -1,5 +1,7 @@
 # Agent A: 0 g total-fat label research
 
+> **CHEMOTHERAPY-INDUCED NEUTROPENIA: FOOD-SAFETY REVIEW PENDING.** This material was prepared before the neutropenia was disclosed; **none of its recipes or ingredients has been cleared for this person**. Some contain raw produce, fresh herbs or juice, or other foods whose suitability depends on the oncology team. Do not use these instructions until the treating oncology team or oncology dietitian reviews them and advises on safe preparation, nutrition, and current restrictions. Cooking or substituting ingredients changes the recipe and requires a new fat calculation. See [Agent A’s neutropenia review](research/agent-a-neutropenia-review.md).
+
 Research snapshot: December 2, 2026. This is a practical starting list, **not an exhaustive inventory**; brands, formulations and serving sizes change. This is not individualized medical advice.
 
 **Audit status:** This is an initial research collection, not Agent E's approved recipe list. It includes published recipes with cocoa, whipped topping or cooking spray that Agent E's stricter project rules reject, even though their publishers report 0 g per serving. For oil-free, gram-measured proposals awaiting E's review, see [Agent A's soup and legume proposals](research/agent-a-soup-and-legume-proposals.md).
