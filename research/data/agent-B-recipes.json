@@ -2639,5 +2639,1417 @@
    "Dissolve the gelatin mix in 1 cup boiling water. Add 1 cup cold water and chill until it starts to set.",
    "Fold in the mandarin/peach pieces and chill until firm."
   ]
+ },
+ {
+  "group": "batch3",
+  "name": "Malt-O-Meal with Pears & Maple",
+  "serves": 1,
+  "serving": "1 bowl",
+  "ingredients": [
+   {
+    "ndb": "08511",
+    "sr28_description": "Cereals, MALT-O-MEAL, original, plain, prepared with water, without salt",
+    "grams": 240,
+    "household": "1 cup cooked",
+    "fat_g_per_100g": 0.09
+   },
+   {
+    "ndb": "09254",
+    "sr28_description": "Pears, canned, juice pack, solids and liquids",
+    "grams": 124,
+    "household": "1/2 cup diced with juice",
+    "fat_g_per_100g": 0.07
+   },
+   {
+    "ndb": "19353",
+    "sr28_description": "Syrups, maple",
+    "grams": 10,
+    "household": "1/2 Tbsp",
+    "fat_g_per_100g": 0.06
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g_per_100g": 1.24
+   }
+  ],
+  "method": [
+   "Cook the Malt-O-Meal with water per the box (3 Tbsp dry plus about 1 cup water gives 1 cup cooked).",
+   "Top with the diced juice-pack pears, maple syrup and cinnamon."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Potato, Pepper & Egg-White Breakfast Hash",
+  "serves": 2,
+  "serving": "~1 1/2 cups",
+  "ingredients": [
+   {
+    "ndb": "11365",
+    "sr28_description": "Potatoes, boiled, cooked in skin, flesh, without salt",
+    "grams": 300,
+    "household": "2 medium, diced",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 80,
+    "household": "1/2 cup chopped",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11333",
+    "sr28_description": "Peppers, sweet, green, raw",
+    "grams": 149,
+    "household": "1 cup chopped",
+    "fat_g_per_100g": 0.17
+   },
+   {
+    "ndb": "01172",
+    "sr28_description": "Egg, white, raw, frozen, pasteurized",
+    "grams": 264,
+    "household": "1 cup pasteurized liquid egg whites",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02028",
+    "sr28_description": "Spices, paprika",
+    "grams": 0.5,
+    "household": "scant 1/4 tsp smoked paprika",
+    "fat_g_per_100g": 12.89
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 45,
+    "household": "3 Tbsp water for the pan",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Dice boiled potatoes (leftovers work). Brown them in a hot nonstick skillet with 2–3 Tbsp water, adding splashes as it evaporates, 8 min.",
+   "Add onion and pepper and cook 4 min. Pour in the pasteurized whites and stir until set.",
+   "Season with salt and smoked paprika."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Egg-White Crêpes with Strawberries",
+  "serves": 3,
+  "serving": "2 crêpes + 1/3 cup berries",
+  "ingredients": [
+   {
+    "ndb": "20081",
+    "sr28_description": "Wheat flour, white, all-purpose, enriched, bleached",
+    "grams": 62,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.98
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 183,
+    "household": "3/4 cup",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "01172",
+    "sr28_description": "Egg, white, raw, frozen, pasteurized",
+    "grams": 66,
+    "household": "1/4 cup pasteurized egg whites",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 4,
+    "household": "1 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.75,
+    "household": "1/8 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "09316",
+    "sr28_description": "Strawberries, raw",
+    "grams": 152,
+    "household": "1 cup sliced",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "19336",
+    "sr28_description": "Sugars, powdered",
+    "grams": 8,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Whisk the flour, skim milk, egg whites, sugar and salt into a thin batter. Rest 10 min.",
+   "Heat a very good nonstick 8-inch pan (no oil or spray). Pour in 3 Tbsp batter and swirl. Cook 1 min, flip, and cook 20 s more. This makes 6.",
+   "Fill with sliced strawberries and dust with powdered sugar.",
+   "White flour is 0.98 g/100 g. That is why bread and pancakes are hard: one slice of white bread is about 0.9 g."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Stovetop Skim-Milk Tapioca Pudding (no yolk)",
+  "serves": 4,
+  "serving": "1/2 cup",
+  "ingredients": [
+   {
+    "ndb": "20068",
+    "sr28_description": "Tapioca, pearl, dry",
+    "grams": 40,
+    "household": "1/4 cup small pearl tapioca",
+    "fat_g_per_100g": 0.02
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 488,
+    "household": "2 cups",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 50,
+    "household": "1/4 cup",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "01172",
+    "sr28_description": "Egg, white, raw, frozen, pasteurized",
+    "grams": 66,
+    "household": "1/4 cup pasteurized egg whites",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.4,
+    "household": "pinch",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02050",
+    "sr28_description": "Vanilla extract",
+    "grams": 4.2,
+    "household": "1 tsp",
+    "fat_g_per_100g": 0.06
+   }
+  ],
+  "method": [
+   "Soak the small pearl tapioca in the skim milk 30 min. Add the sugar and salt and bring to a gentle boil, stirring.",
+   "Simmer 10 min until the pearls are clear.",
+   "Temper the pasteurized whites with 1/2 cup of the hot milk, stir them back in, and cook 2 min more to 160 °F. Off the heat, add the vanilla.",
+   "Serve warm or chilled, with berries if you like (count them separately)."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Cinnamon-Raisin Skim-Milk Rice Pudding",
+  "serves": 6,
+  "serving": "~2/3 cup",
+  "ingredients": [
+   {
+    "ndb": "20053",
+    "sr28_description": "Rice, white, short-grain, enriched, cooked",
+    "grams": 300,
+    "household": "~1 3/4 cups cooked",
+    "fat_g_per_100g": 0.19
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 732,
+    "household": "3 cups",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 50,
+    "household": "1/4 cup",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "09298",
+    "sr28_description": "Raisins, seedless",
+    "grams": 36,
+    "household": "1/4 cup",
+    "fat_g_per_100g": 0.46
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 1.3,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 1.24
+   },
+   {
+    "ndb": "02050",
+    "sr28_description": "Vanilla extract",
+    "grams": 4.2,
+    "household": "1 tsp",
+    "fat_g_per_100g": 0.06
+   }
+  ],
+  "method": [
+   "Simmer cooked short-grain rice with skim milk and sugar, stirring often, 25 min until creamy.",
+   "Stir in the raisins, cinnamon and vanilla. Serve warm or cold."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Oil-Free Ratatouille",
+  "serves": 6,
+  "serving": "~1 cup",
+  "ingredients": [
+   {
+    "ndb": "11209",
+    "sr28_description": "Eggplant, raw",
+    "grams": 450,
+    "household": "1 large, cubed",
+    "fat_g_per_100g": 0.18
+   },
+   {
+    "ndb": "11477",
+    "sr28_description": "Squash, summer, zucchini, includes skin, raw",
+    "grams": 124,
+    "household": "1 cup sliced",
+    "fat_g_per_100g": 0.32
+   },
+   {
+    "ndb": "11333",
+    "sr28_description": "Peppers, sweet, green, raw",
+    "grams": 149,
+    "household": "1 cup chopped",
+    "fat_g_per_100g": 0.17
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 160,
+    "household": "1 cup chopped",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11885",
+    "sr28_description": "Tomatoes, red, ripe, canned, packed in tomato juice, no salt added",
+    "grams": 411,
+    "household": "1 can (14.5 oz)",
+    "fat_g_per_100g": 0.25
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 9,
+    "household": "3 cloves",
+    "fat_g_per_100g": 0.5
+   },
+   {
+    "ndb": "02042",
+    "sr28_description": "Spices, thyme, dried",
+    "grams": 0.5,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 7.43
+   },
+   {
+    "ndb": "02044",
+    "sr28_description": "Basil, fresh",
+    "grams": 5,
+    "household": "2 Tbsp chopped",
+    "fat_g_per_100g": 0.64
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 60,
+    "household": "1/4 cup water",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Water-sauté the onion and garlic 4 min. Add the eggplant and peppers with 1/4 cup water, cover and cook 8 min.",
+   "Add the zucchini, tomatoes and thyme. Simmer uncovered 20 min until thick, then finish with basil and salt.",
+   "Classic ratatouille uses 1/3 to 1/2 cup olive oil, so this version cuts at least 70 g of fat."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Creamy Potato-Leek Soup (skim milk, no butter)",
+  "serves": 5,
+  "serving": "~1 1/4 cups",
+  "ingredients": [
+   {
+    "ndb": "11354",
+    "sr28_description": "Potatoes, white, flesh and skin, raw",
+    "grams": 600,
+    "household": "4 medium, peeled & cubed",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11246",
+    "sr28_description": "Leeks, (bulb and lower leaf-portion), raw",
+    "grams": 178,
+    "household": "2 leeks, white & light green, sliced",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 80,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 710,
+    "household": "3 cups water",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 245,
+    "household": "1 cup",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 3,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02032",
+    "sr28_description": "Spices, pepper, white",
+    "grams": 0.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 2.12
+   },
+   {
+    "ndb": "11156",
+    "sr28_description": "Chives, raw",
+    "grams": 6,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.73
+   }
+  ],
+  "method": [
+   "Simmer the potatoes, leeks and onion in the water 20 min until soft.",
+   "Purée half the soup and stir in the skim milk, then reheat without boiling.",
+   "Season with salt and white pepper and top with chives."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Butternut Squash & Apple Soup",
+  "serves": 6,
+  "serving": "~1 cup",
+  "ingredients": [
+   {
+    "ndb": "11485",
+    "sr28_description": "Squash, winter, butternut, raw",
+    "grams": 1000,
+    "household": "1 medium squash, peeled & cubed (~6 cups)",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "09003",
+    "sr28_description": "Apples, raw, with skin",
+    "grams": 182,
+    "household": "1 medium",
+    "fat_g_per_100g": 0.17
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 160,
+    "household": "1 cup",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 950,
+    "household": "4 cups water",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02021",
+    "sr28_description": "Spices, ginger, ground",
+    "grams": 1,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 4.24
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.65,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 1.24
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 3,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "01180",
+    "sr28_description": "Sour cream, fat free",
+    "grams": 72,
+    "household": "1 Tbsp per bowl",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Simmer the squash, apple and onion in the water with the ground ginger 25 min.",
+   "Blend until smooth, then add cinnamon and salt. A swirl of fat-free sour cream on top is optional and counted here."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Meatless Borscht with Fat-Free Sour Cream",
+  "serves": 6,
+  "serving": "~1 1/2 cups + 2 Tbsp sour cream",
+  "ingredients": [
+   {
+    "ndb": "11080",
+    "sr28_description": "Beets, raw",
+    "grams": 400,
+    "household": "3 medium, grated",
+    "fat_g_per_100g": 0.17
+   },
+   {
+    "ndb": "11109",
+    "sr28_description": "Cabbage, raw",
+    "grams": 280,
+    "household": "4 cups shredded",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 128,
+    "household": "1 cup grated",
+    "fat_g_per_100g": 0.24
+   },
+   {
+    "ndb": "11354",
+    "sr28_description": "Potatoes, white, flesh and skin, raw",
+    "grams": 200,
+    "household": "1 large, cubed",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 160,
+    "household": "1 cup",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11546",
+    "sr28_description": "Tomato products, canned, paste, without salt added",
+    "grams": 33,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.47
+   },
+   {
+    "ndb": "02048",
+    "sr28_description": "Vinegar, cider",
+    "grams": 30,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 8,
+    "household": "2 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 4.5,
+    "household": "3/4 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 1420,
+    "household": "6 cups water",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "01180",
+    "sr28_description": "Sour cream, fat free",
+    "grams": 180,
+    "household": "2 Tbsp per bowl",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02045",
+    "sr28_description": "Dill weed, fresh",
+    "grams": 4,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 1.12
+   }
+  ],
+  "method": [
+   "Simmer the beets, carrots, potato and onion in the water 20 min. Add the cabbage, tomato paste, sugar and vinegar and simmer 15 min more.",
+   "Season, then top with fat-free sour cream and fresh dill."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Oil-Free Vegetable 'Fried' Rice with Egg Whites",
+  "serves": 5,
+  "serving": "~1 cup",
+  "ingredients": [
+   {
+    "ndb": "20053",
+    "sr28_description": "Rice, white, short-grain, enriched, cooked",
+    "grams": 474,
+    "household": "3 cups cooked",
+    "fat_g_per_100g": 0.19
+   },
+   {
+    "ndb": "01172",
+    "sr28_description": "Egg, white, raw, frozen, pasteurized",
+    "grams": 132,
+    "household": "1/2 cup pasteurized egg whites",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "11313",
+    "sr28_description": "Peas, green, frozen, cooked, boiled, drained, without salt",
+    "grams": 134,
+    "household": "~3/4 cup",
+    "fat_g_per_100g": 0.27
+   },
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 128,
+    "household": "1 cup diced",
+    "fat_g_per_100g": 0.24
+   },
+   {
+    "ndb": "11291",
+    "sr28_description": "Onions, spring or scallions (includes tops and bulb), raw",
+    "grams": 50,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.19
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 6,
+    "household": "2 cloves",
+    "fat_g_per_100g": 0.5
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 6,
+    "household": "1 Tbsp grated",
+    "fat_g_per_100g": 0.75
+   },
+   {
+    "ndb": "16424",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "grams": 32,
+    "household": "2 Tbsp low-sodium soy sauce",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 45,
+    "household": "3 Tbsp water for the wok",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Use cold, day-old short-grain rice. Scramble the pasteurized whites in a dry nonstick wok and set aside.",
+   "Stir-fry the carrots, peas, garlic and ginger with splashes of water 3 min. Add the rice and low-sodium shoyu and toss until hot.",
+   "Fold in the egg and scallions.",
+   "Shoyu is counted at 0.30 g/100 g per E3. Swap it for 2 Tbsp Worcestershire to go soy-free."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Rice & Adzuki Stuffed Cabbage Rolls",
+  "serves": 6,
+  "serving": "2 small rolls with sauce",
+  "ingredients": [
+   {
+    "ndb": "11109",
+    "sr28_description": "Cabbage, raw",
+    "grams": 240,
+    "household": "12 large leaves",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "20045",
+    "sr28_description": "Rice, white, long-grain, regular, enriched, cooked",
+    "grams": 316,
+    "household": "2 cups cooked",
+    "fat_g_per_100g": 0.28
+   },
+   {
+    "ndb": "16002",
+    "sr28_description": "Beans, adzuki, mature seeds, cooked, boiled, without salt",
+    "grams": 115,
+    "household": "1/2 cup cooked",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 80,
+    "household": "1/2 cup minced",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 6,
+    "household": "2 cloves",
+    "fat_g_per_100g": 0.5
+   },
+   {
+    "ndb": "02028",
+    "sr28_description": "Spices, paprika",
+    "grams": 1.15,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 12.89
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "11549",
+    "sr28_description": "Tomato products, canned, sauce",
+    "grams": 245,
+    "household": "1 cup",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 120,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02048",
+    "sr28_description": "Vinegar, cider",
+    "grams": 15,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "19334",
+    "sr28_description": "Sugars, brown",
+    "grams": 9,
+    "household": "2 tsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Blanch 12 cabbage leaves 2 min. Mix the rice, adzuki beans, onion, garlic, paprika and salt.",
+   "Roll about 1/4 cup of filling in each leaf and pack the rolls seam-down in a dish.",
+   "Pour over the tomato sauce thinned with water and the vinegar, plus the brown sugar. Cover and bake at 350 °F for 45 min."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "No-Oil Oven 'Fries' with Homemade Ketchup",
+  "serves": 2,
+  "serving": "~1 cup fries + 2 Tbsp ketchup",
+  "ingredients": [
+   {
+    "ndb": "11353",
+    "sr28_description": "Potatoes, russet, flesh and skin, raw",
+    "grams": 400,
+    "household": "2 medium russets",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02020",
+    "sr28_description": "Spices, garlic powder",
+    "grams": 1.6,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 0.73
+   },
+   {
+    "ndb": "02028",
+    "sr28_description": "Spices, paprika",
+    "grams": 0.5,
+    "household": "scant 1/4 tsp",
+    "fat_g_per_100g": 12.89
+   },
+   {
+    "ndb": "11546",
+    "sr28_description": "Tomato products, canned, paste, without salt added",
+    "grams": 42,
+    "household": "ketchup share: tomato paste",
+    "fat_g_per_100g": 0.47
+   },
+   {
+    "ndb": "02048",
+    "sr28_description": "Vinegar, cider",
+    "grams": 11,
+    "household": "ketchup share: vinegar",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "19334",
+    "sr28_description": "Sugars, brown",
+    "grams": 4.5,
+    "household": "ketchup share: brown sugar",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Cut the russets into 1/2-inch sticks. Soak 30 min, dry very well, and toss with salt, garlic powder and paprika.",
+   "Bake on parchment at 425 °F for 35–40 min, flipping once, until crisp. There is no oil or spray.",
+   "Serve with 2 Tbsp of B's quick homemade ketchup (its ingredients are prorated below)."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Garlic Potato-Cauliflower Mash (no butter)",
+  "serves": 6,
+  "serving": "~3/4 cup",
+  "ingredients": [
+   {
+    "ndb": "11354",
+    "sr28_description": "Potatoes, white, flesh and skin, raw",
+    "grams": 600,
+    "household": "4 medium, peeled",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "11135",
+    "sr28_description": "Cauliflower, raw",
+    "grams": 300,
+    "household": "3 cups florets",
+    "fat_g_per_100g": 0.28
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 9,
+    "household": "3 cloves",
+    "fat_g_per_100g": 0.5
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 122,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "01180",
+    "sr28_description": "Sour cream, fat free",
+    "grams": 60,
+    "household": "1/4 cup",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 3,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "11156",
+    "sr28_description": "Chives, raw",
+    "grams": 6,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.73
+   }
+  ],
+  "method": [
+   "Boil the potatoes, cauliflower and garlic cloves together 18 min, then drain.",
+   "Mash with hot skim milk and fat-free sour cream. Season with salt and chives."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Holiday Mashed Sweet Potatoes with Marshmallows (no butter)",
+  "serves": 8,
+  "serving": "~1/2 cup",
+  "ingredients": [
+   {
+    "ndb": "11510",
+    "sr28_description": "Sweet potato, cooked, boiled, without skin",
+    "grams": 800,
+    "household": "~3 1/2 cups mashed (4 medium)",
+    "fat_g_per_100g": 0.14
+   },
+   {
+    "ndb": "09206",
+    "sr28_description": "Orange juice, raw",
+    "grams": 62,
+    "household": "1/4 cup",
+    "fat_g_per_100g": 0.2
+   },
+   {
+    "ndb": "19334",
+    "sr28_description": "Sugars, brown",
+    "grams": 27,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 1.3,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 1.24
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "19116",
+    "sr28_description": "Candies, marshmallows",
+    "grams": 50,
+    "household": "1 cup mini marshmallows",
+    "fat_g_per_100g": 0.2
+   }
+  ],
+  "method": [
+   "Boil the peeled sweet potatoes 20 min, then mash with the orange juice, brown sugar, cinnamon and salt.",
+   "Spread in a dish, top with the marshmallows, and bake at 375 °F for 10 min until golden."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Lemon-Garlic Steamed Green Beans",
+  "serves": 6,
+  "serving": "~3/4 cup",
+  "ingredients": [
+   {
+    "ndb": "11052",
+    "sr28_description": "Beans, snap, green, raw",
+    "grams": 450,
+    "household": "1 lb",
+    "fat_g_per_100g": 0.22
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 6,
+    "household": "2 cloves",
+    "fat_g_per_100g": 0.5
+   },
+   {
+    "ndb": "09152",
+    "sr28_description": "Lemon juice, raw",
+    "grams": 30,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.24
+   },
+   {
+    "ndb": "09156",
+    "sr28_description": "Lemon peel, raw",
+    "grams": 2,
+    "household": "1 tsp zest",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 30,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Steam the green beans 5 min. Toss them hot in a dry skillet with the garlic and 2 Tbsp water for 1 min.",
+   "Off the heat, add the lemon juice, zest and salt. There is no butter and no almonds."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Maple-Glazed Roasted Root Vegetables (no oil)",
+  "serves": 6,
+  "serving": "~3/4 cup",
+  "ingredients": [
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 256,
+    "household": "2 cups chunks",
+    "fat_g_per_100g": 0.24
+   },
+   {
+    "ndb": "11298",
+    "sr28_description": "Parsnips, raw",
+    "grams": 266,
+    "household": "2 cups chunks",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "11507",
+    "sr28_description": "Sweet potato, raw, unprepared",
+    "grams": 266,
+    "household": "2 cups chunks",
+    "fat_g_per_100g": 0.05
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 160,
+    "household": "1 red onion",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "19353",
+    "sr28_description": "Syrups, maple",
+    "grams": 40,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.06
+   },
+   {
+    "ndb": "02048",
+    "sr28_description": "Vinegar, cider",
+    "grams": 15,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02049",
+    "sr28_description": "Thyme, fresh",
+    "grams": 2,
+    "household": "2 tsp leaves",
+    "fat_g_per_100g": 1.68
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Cut the carrots, parsnips, sweet potato and red onion into chunks. Toss with the maple syrup, cider vinegar, thyme and salt.",
+   "Roast on parchment at 425 °F for 35–40 min, stirring twice. Add a splash of water if it starts to scorch."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Bread-Free Wild Rice & Apple 'Stuffing'",
+  "serves": 8,
+  "serving": "~3/4 cup",
+  "ingredients": [
+   {
+    "ndb": "20089",
+    "sr28_description": "Wild rice, cooked",
+    "grams": 492,
+    "household": "3 cups cooked",
+    "fat_g_per_100g": 0.34
+   },
+   {
+    "ndb": "11143",
+    "sr28_description": "Celery, raw",
+    "grams": 101,
+    "household": "1 cup diced",
+    "fat_g_per_100g": 0.17
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 160,
+    "household": "1 cup diced",
+    "fat_g_per_100g": 0.1
+   },
+   {
+    "ndb": "09003",
+    "sr28_description": "Apples, raw, with skin",
+    "grams": 125,
+    "household": "1 cup diced",
+    "fat_g_per_100g": 0.17
+   },
+   {
+    "ndb": "02034",
+    "sr28_description": "Spices, poultry seasoning",
+    "grams": 1.5,
+    "household": "1 tsp",
+    "fat_g_per_100g": 7.53
+   },
+   {
+    "ndb": "11297",
+    "sr28_description": "Parsley, fresh",
+    "grams": 8,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.79
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 3,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 120,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Water-sauté the onion and celery 5 min. Add the apple and poultry seasoning and cook 2 min.",
+   "Fold in the cooked wild rice, parsley and salt. Bake covered at 350 °F for 20 min.",
+   "Regular bread stuffing runs 3–4 g of fat per 100 g even before butter, because bread itself is 3.3 %."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Skim 'Eggnog' (yolk-free, cooked)",
+  "serves": 2,
+  "serving": "1 cup",
+  "ingredients": [
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 488,
+    "household": "2 cups",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "01226",
+    "sr28_description": "Egg substitute, liquid or frozen, fat free",
+    "grams": 61,
+    "household": "1/4 cup fat-free egg substitute",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 25,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02050",
+    "sr28_description": "Vanilla extract",
+    "grams": 4.2,
+    "household": "1 tsp",
+    "fat_g_per_100g": 0.06
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g_per_100g": 1.24
+   },
+   {
+    "ndb": "02025",
+    "sr28_description": "Spices, nutmeg, ground",
+    "grams": 0.2,
+    "household": "tiny pinch",
+    "fat_g_per_100g": 36.31
+   }
+  ],
+  "method": [
+   "Whisk the skim milk, fat-free egg substitute and sugar in a saucepan. Heat gently, stirring, to 160 °F (do not boil).",
+   "Chill, then stir in the vanilla and cinnamon and finish with the pinch of nutmeg. Nutmeg is 36 % fat, so 0.2 g is the cap."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Crustless Pumpkin Pie (no yolk, no cream)",
+  "serves": 8,
+  "serving": "1/8 pie",
+  "ingredients": [
+   {
+    "ndb": "11424",
+    "sr28_description": "Pumpkin, canned, without salt",
+    "grams": 425,
+    "household": "1 can (15 oz)",
+    "fat_g_per_100g": 0.28
+   },
+   {
+    "ndb": "01226",
+    "sr28_description": "Egg substitute, liquid or frozen, fat free",
+    "grams": 122,
+    "household": "1/2 cup fat-free egg substitute",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "01097",
+    "sr28_description": "Milk, canned, evaporated, nonfat, with added vitamin A and vitamin D",
+    "grams": 354,
+    "household": "1 can (12 oz) evaporated skim",
+    "fat_g_per_100g": 0.2
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 100,
+    "household": "1/2 cup",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 2.6,
+    "household": "1 tsp",
+    "fat_g_per_100g": 1.24
+   },
+   {
+    "ndb": "02021",
+    "sr28_description": "Spices, ginger, ground",
+    "grams": 0.9,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 4.24
+   },
+   {
+    "ndb": "02011",
+    "sr28_description": "Spices, cloves, ground",
+    "grams": 0.3,
+    "household": "pinch",
+    "fat_g_per_100g": 13.0
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Heat the oven to 350 °F. Whisk everything until smooth and pour into a 9-inch nonstick pie plate. Line it with parchment; use no spray.",
+   "Bake 50–55 min until set. Cool, then chill.",
+   "This spice mix replaces store pumpkin-pie spice, which is 12.6 % fat."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Peach-Blueberry Crisp with Corn-Flake Topping (no butter)",
+  "serves": 6,
+  "serving": "~2/3 cup",
+  "ingredients": [
+   {
+    "ndb": "09238",
+    "sr28_description": "Peaches, canned, juice pack, solids and liquids",
+    "grams": 500,
+    "household": "2 cups, drained (keep 1/4 cup juice)",
+    "fat_g_per_100g": 0.03
+   },
+   {
+    "ndb": "09050",
+    "sr28_description": "Blueberries, raw",
+    "grams": 148,
+    "household": "1 cup",
+    "fat_g_per_100g": 0.33
+   },
+   {
+    "ndb": "20027",
+    "sr28_description": "Cornstarch",
+    "grams": 8,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.05
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 25,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "08020",
+    "sr28_description": "Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes",
+    "grams": 28,
+    "household": "1 cup flakes, crushed",
+    "fat_g_per_100g": 0.4
+   },
+   {
+    "ndb": "19334",
+    "sr28_description": "Sugars, brown",
+    "grams": 27,
+    "household": "2 Tbsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 1.3,
+    "household": "1/2 tsp",
+    "fat_g_per_100g": 1.24
+   },
+   {
+    "ndb": "01172",
+    "sr28_description": "Egg, white, raw, frozen, pasteurized",
+    "grams": 33,
+    "household": "2 Tbsp pasteurized egg white",
+    "fat_g_per_100g": 0.0
+   }
+  ],
+  "method": [
+   "Toss the peaches, blueberries, cornstarch and half the sugar in an 8-inch dish.",
+   "Crush the corn flakes with the brown sugar and cinnamon, then moisten with the pasteurized egg white so it clumps. Scatter it over the fruit.",
+   "Bake at 375 °F for 30 min until bubbling."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Lemon Yogurt Chiffon (sugar-free gelatin)",
+  "serves": 4,
+  "serving": "1/2 cup",
+  "ingredients": [
+   {
+    "ndb": "19175",
+    "sr28_description": "Gelatin desserts, dry mix, reduced calorie, with aspartame",
+    "grams": 10,
+    "household": "1 small box lemon (0.3 oz)",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 237,
+    "household": "1 cup boiling water",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "09152",
+    "sr28_description": "Lemon juice, raw",
+    "grams": 15,
+    "household": "1 Tbsp",
+    "fat_g_per_100g": 0.24
+   },
+   {
+    "ndb": "09156",
+    "sr28_description": "Lemon peel, raw",
+    "grams": 2,
+    "household": "1 tsp zest",
+    "fat_g_per_100g": 0.3
+   },
+   {
+    "ndb": "01118",
+    "sr28_description": "Yogurt, plain, skim milk, 13 grams protein per 8 ounce",
+    "grams": 245,
+    "household": "1 cup plain skim yogurt",
+    "fat_g_per_100g": 0.18
+   }
+  ],
+  "method": [
+   "Dissolve the gelatin mix in the boiling water and add the lemon juice and zest. Chill until it is syrupy but not set, about 45 min.",
+   "Whisk in the skim yogurt until frothy. Spoon into cups and chill 2 h."
+  ]
+ },
+ {
+  "group": "batch3",
+  "name": "Fat-Free Vanilla 'Sundae' with Warm Pineapple-Ginger Sauce",
+  "serves": 4,
+  "serving": "1/2 cup ice cream + 1/4 cup sauce",
+  "ingredients": [
+   {
+    "ndb": "19867",
+    "sr28_description": "Ice creams, vanilla, fat free",
+    "grams": 284,
+    "household": "2 cups",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "09268",
+    "sr28_description": "Pineapple, canned, juice pack, solids and liquids",
+    "grams": 249,
+    "household": "1 cup crushed in juice",
+    "fat_g_per_100g": 0.08
+   },
+   {
+    "ndb": "19334",
+    "sr28_description": "Sugars, brown",
+    "grams": 9,
+    "household": "2 tsp",
+    "fat_g_per_100g": 0.0
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 3,
+    "household": "1/2 Tbsp grated",
+    "fat_g_per_100g": 0.75
+   },
+   {
+    "ndb": "20027",
+    "sr28_description": "Cornstarch",
+    "grams": 4,
+    "household": "1/2 Tbsp",
+    "fat_g_per_100g": 0.05
+   }
+  ],
+  "method": [
+   "Simmer the crushed pineapple, brown sugar and grated ginger with the cornstarch slurry 3 min until glossy.",
+   "Spoon it warm over fat-free vanilla ice cream (SR28 19867 = 0.00 g; check your brand label)."
+  ]
  }
 ]

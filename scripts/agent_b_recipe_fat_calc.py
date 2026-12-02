@@ -20,6 +20,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from agent_b_usda_zero_fat import ensure_data  # noqa: E402
 from agent_b_sauces import SAUCES  # noqa: E402
+from agent_b_more import MORE  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
 OUT = REPO / "research" / "agent-B-recipes-computed.md"
@@ -412,6 +413,16 @@ SAUCES_INTRO = [
 ]
 
 
+MORE_INTRO = [
+    "Batch 3 fills gaps: breakfasts without oats or bread, mains without beans, creamy soups made",
+    "with skim milk, holiday sides (no butter), and yolk-free desserts. Computed the same way:",
+    "USDA SR28 grams summed, nothing rounded, every herb, spice, and water amount counted.",
+    "Low-sodium shoyu is counted at 0.30 g/100 g (allowed per E3). Pasteurized liquid whites (01172)",
+    "and fat-free egg substitute (01226) are 0.00 g in SR28. These are USDA-average estimates,",
+    "not assays, and the recipes are untested in a kitchen.",
+]
+
+
 def main() -> None:
     by_desc, nut = load_nutrients()
     OUT.write_text(render(RECIPES, "Agent B — zero-oil recipes with computed fat (USDA SR28 ingredient math)",
@@ -421,9 +432,13 @@ def main() -> None:
     out2.write_text(render(SAUCES, "Agent B — oil-free sauces, dressings, condiments & spice blends (computed)",
                            SAUCES_INTRO, by_desc, nut))
     print(f"wrote {out2}")
+    out4 = REPO / "research" / "agent-B-batch3-breakfasts-mains-holiday.md"
+    out4.write_text(render(MORE, "Agent B — batch 3: breakfasts, bean-free mains, soups, holiday sides & desserts (computed)",
+                           MORE_INTRO, by_desc, nut))
+    print(f"wrote {out4}")
     import json
     spec = []
-    for group, recs in (("meals", RECIPES), ("sauces_drinks_snacks", SAUCES)):
+    for group, recs in (("meals", RECIPES), ("sauces_drinks_snacks", SAUCES), ("batch3", MORE)):
         for r in recs:
             spec.append({"group": group, "name": r["name"], "serves": r["serves"], "serving": r.get("serving"),
                          "ingredients": [{"ndb": by_desc[d], "sr28_description": d, "grams": g, "household": h,

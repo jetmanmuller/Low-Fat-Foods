@@ -17,7 +17,10 @@ Nutrition Facts** and the **USDA lab composition data**.
 | `research/agent-B-zero-fat-ingredients-and-recipes.md` | This summary: rules, highlights, checked brands, traps, recipes |
 | `research/data/agent-B-usda-zero-fat-foods.csv` | **1,497 USDA foods with ≤ 0.49 g fat / 100 g**, with sat fat, cholesterol, kcal, protein, fiber and fat per household serving |
 | `research/data/agent-B-usda-summary.md` | Tables of the 971 foods in Tier Z + Tier T (≤ 0.20 g / 100 g), grouped by food group |
-| `research/agent-B-recipes-computed.md` | 16 oil-free recipes with **fat added up gram by gram from USDA values** (no label rounding) |
+| `research/agent-B-recipes-computed.md` | 15 oil-free meals (v2) with **fat added up gram by gram from USDA values** (no label rounding) |
+| `research/agent-B-sauces-dressings-spice-blends.md` | 35 oil-free sauces, dressings, salsas, spice blends, drinks and snacks (computed) |
+| `research/agent-B-batch3-breakfasts-mains-holiday.md` | 22 breakfasts, bean-free mains, creamy skim soups, holiday sides and yolk-free desserts (computed) |
+| `research/data/agent-B-recipes.json` | Machine-readable spec of all 72 recipes (NDB, grams, servings) for auditor E |
 | `scripts/agent_b_usda_zero_fat.py` | Script that rebuilds the CSV and summary. Downloads USDA SR28 from GitHub into /tmp; no raw data is committed |
 | `scripts/agent_b_recipe_fat_calc.py` | Recipe fat calculator. Edit `RECIPES` and run it to check any new idea |
 
@@ -82,7 +85,7 @@ Nutrition Facts** and the **USDA lab composition data**.
 * **Legumes:** adzuki beans (0.10), California red kidney beans (0.09), canned lima beans
   (0.17), nonfat soymilk (0.04).
 * **Dairy:** skim milk (0.08), acid whey (0.09), nonfat Greek yogurt with fruit (0.12–0.20),
-  evaporated skim milk (0.20), nonfat dry milk (0.20), fresh egg white (0.17).
+  evaporated skim milk (0.20), calcium-reduced nonfat dry milk (0.20; regular nonfat dry milk is 0.77), fresh egg white (0.17).
 * **Seafood (fat-free but contains cholesterol):** Alaska pollock (0.19 g, 61 mg chol), Pacific cod
   (0.20 g, 46 mg chol), canned clam liquid (0.02).
 * **Condiments:** tamari (0.10), fish sauce (0.01), sweet-and-sour sauce (0.02), teriyaki (0.02),
@@ -235,7 +238,7 @@ See `agent-B-sauces-dressings-spice-blends.md`. Highlights (g fat per serving):
 * very small amounts of seed spices
 * honest serving sizes
 
-Desserts, sauces and condiments get there easily. For comparison, a single teaspoon of olive oil is 4.5 g.
+Desserts, sauces and condiments get there easily. Batch 3 adds 22 more passing dishes: breakfasts, potato and rice mains, skim-milk soups, holiday sides, and a crustless pumpkin pie. For comparison, a single teaspoon of olive oil is 4.5 g.
 
 ---
 
