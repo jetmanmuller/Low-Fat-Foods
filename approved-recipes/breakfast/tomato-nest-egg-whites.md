@@ -1,0 +1,49 @@
+# Tomato-Nest Egg Whites (single serving)
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — computed **0.47 g total fat** per serving · saturated fat 0.04 g · cholesterol 0.0 mg
+
+> ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
+
+A no-yolk, no-oil take on shakshuka.
+
+| | |
+|---|---|
+| **Category** | Breakfast |
+| **Servings** | 1 — 1 plate |
+| **Proposed by** | Agent D (D2) (Recipe 2) |
+| **Original source** | `research/agent-D-original-recipes.md` on branch `arena/0df6a083-low-fat-foods` |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 1/2 cup (126 g) no-salt-added diced tomatoes (66%), 6 Tbsp (92 g) 100% liquid egg whites (33%), pinch black pepper (1%) |
+
+## Ingredients
+
+- 1/2 cup (126 g) no-salt-added diced tomatoes
+- 6 Tbsp (92 g) 100% liquid egg whites
+- pinch black pepper
+
+## Method
+
+1. Simmer tomatoes in a small covered nonstick pan 4–5 minutes; add a spoonful of water if they stick.
+2. Make a well and pour in the egg whites. Cover and cook gently until they reach 160 °F throughout.
+3. Spoon the tomato sauce over the top and season with pepper.
+
+## Label checks (required when shopping)
+
+- **1/2 cup (126 g) no-salt-added diced tomatoes** — label 0 g total fat; ingredients only tomatoes, tomato juice, calcium chloride, citric acid (no oil)
+- **6 Tbsp (92 g) 100% liquid egg whites** — 100% egg whites (e.g. Eggland's Best 100% Egg Whites, 0 g fat per 3 Tbsp/46 g) — never whole eggs or 'egg product' with yolk
+
+## Auditor changes vs. the submitted version
+
+- Optional smoked paprika / oregano removed (13 g and 4 g fat/100 g) to keep margin.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 1/2 cup (126 g) no-salt-added diced tomatoes | 126.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.315 |
+| 6 Tbsp (92 g) 100% liquid egg whites | 92.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.156 |
+| pinch black pepper | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
+| **Whole batch** | **218** | | | **0.475** |
+| **Per serving (÷ 1)** | **≈ 218** | | | **0.475** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not chemical proof of zero — virtually every whole food contains a trace of natural fat. The pass line (< 0.5 g per serving) is the FDA definition of “fat free” (21 CFR 101.62). Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

@@ -1,0 +1,72 @@
+# Ginger-Soy Vegetable Rice Bowl
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — computed **0.41 g total fat** per serving · saturated fat 0.09 g · cholesterol 0.0 mg
+
+> ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
+
+Stir-'fried' in water: sweet-salty-tangy ginger-soy glaze over crisp-tender vegetables.
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) |
+| **Servings** | 4 — ½ cup rice + ≈ 1 cup vegetables |
+| **Proposed by** | Agent C (C2) (Recipe 5) — auditor-revised |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 2 cups cooked short-grain (sushi) white rice (47%), 1 cup sliced white mushrooms (14%), 1/2 cup thinly sliced carrots (9%) |
+
+## Ingredients
+
+- 2 cups cooked short-grain (sushi) white rice
+- 2 cups shredded green cabbage
+- 1 cup snow peas
+- 1 cup sliced white mushrooms
+- 1/2 cup thinly sliced carrots
+- 2 scallions, sliced
+- 1 Tbsp grated fresh ginger
+- 2 garlic cloves, minced
+- 2 Tbsp low-sodium soy sauce
+- 1 Tbsp lime juice
+- 1 tsp honey
+- 1/4 cup water
+
+## Method
+
+1. Whisk soy sauce, lime juice and honey in a cup.
+2. Heat a nonstick wok over high heat. Add carrots and 2 Tbsp water; toss 2 minutes. Add cabbage, snow peas and mushrooms with the rest of the water; toss 3–4 minutes until crisp-tender.
+3. Add ginger and garlic for 1 minute, then pour in the sauce and toss until glossy.
+4. Divide the rice into 4 bowls (½ cup each), top with vegetables and scallions.
+
+## Why it tastes good without fat
+
+Soy + honey + lime is the classic sweet-salty-sour triangle; ginger and scallion add the 'wok' aroma.
+
+## Label checks (required when shopping)
+
+- **2 Tbsp low-sodium soy sauce** — low-sodium soy sauce, 0 g fat; no sesame oil
+
+## Auditor changes vs. the submitted version
+
+- Servings 2 → 4 (the submitted batch was ≈ 6½ cups of food for two people).
+- Long-grain → short-grain rice (0.19 vs 0.28 g fat/100 g); broccoli & bell pepper → cabbage & snow peas.
+- Red-pepper flakes (17 g fat/100 g) and broth removed.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 2 cups cooked short-grain (sushi) white rice | 410.0 | Rice, white, short-grain, cooked, unenriched (`20453`) | 0.19 | 0.779 |
+| 2 cups shredded green cabbage | 140.0 | Cabbage, raw (`11109`) | 0.10 | 0.140 |
+| 1 cup snow peas | 63.0 | Peas, edible-podded, raw (`11300`) | 0.20 | 0.126 |
+| 1 cup sliced white mushrooms | 70.0 | Mushrooms, white, raw (`11260`) | 0.34 | 0.238 |
+| 1/2 cup thinly sliced carrots | 61.0 | Carrots, raw (`11124`) | 0.24 | 0.146 |
+| 2 scallions, sliced | 30.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.057 |
+| 1 Tbsp grated fresh ginger | 6.0 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 2 garlic cloves, minced | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2 Tbsp low-sodium soy sauce | 28.4 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.085 |
+| 1 Tbsp lime juice | 15.4 | Lime juice, raw (`09160`) | 0.07 | 0.011 |
+| 1 tsp honey | 7.0 | Honey (`19296`) | 0.00 | 0.000 |
+| 1/4 cup water | 59.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **896** | | | **1.657** |
+| **Per serving (÷ 4)** | **≈ 224** | | | **0.414** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not chemical proof of zero — virtually every whole food contains a trace of natural fat. The pass line (< 0.5 g per serving) is the FDA definition of “fat free” (21 CFR 101.62). Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

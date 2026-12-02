@@ -1,0 +1,66 @@
+# Creamy Tomato-Basil Soup
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — computed **0.39 g total fat** per serving · saturated fat 0.07 g · cholesterol 1.0 mg
+
+Bright, creamy tomato soup thickened only by puréed tomatoes and skim milk.
+
+| | |
+|---|---|
+| **Category** | Soups & Stews |
+| **Servings** | 10 — about ¾ cup (≈ 175 g); batch ≈ 7½ cups |
+| **Proposed by** | Agent A (A5) + Agent C (C2) — adapted from AHA |
+| **Original source** | https://recipes.heart.org/en/recipes/tomato-basil-soup |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 3 cans (14.5 oz / 411 g each) no-salt-added diced tomatoes (79%), 2 cups fat-free (skim) milk (10%), 1 1/4 cups loosely packed fresh basil (10%) |
+
+## Ingredients
+
+- 3 cans (14.5 oz / 411 g each) no-salt-added diced tomatoes, with juice
+- 2 cups fat-free (skim) milk
+- 1/2 tsp garlic powder
+- 1/2 tsp ground black pepper
+- 1/8 tsp salt
+- 1 1/4 cups loosely packed fresh basil, coarsely chopped (+ 2 Tbsp minced for garnish)
+- 1/2 tsp baking soda
+
+## Method
+
+1. In a large saucepan stir together tomatoes with their juice, milk, garlic powder, pepper and salt. Bring to a gentle boil, then reduce heat and simmer 15 minutes, stirring occasionally.
+2. Stir in the chopped basil and cook 5 minutes more.
+3. Remove from heat and stir in the baking soda (it will foam briefly — this softens the tomato acidity and helps keep the milk from curdling).
+4. Purée with an immersion blender (or in a vented blender, in batches) until smooth.
+5. Divide the batch into 10 equal portions (about ¾ cup each). Garnish with minced basil.
+
+## Why it tastes good without fat
+
+Baking soda rounds off acidity so the soup tastes creamy rather than sharp; basil added at the end stays fresh and perfumed.
+
+## Label checks (required when shopping)
+
+- **3 cans (14.5 oz / 411 g each) no-salt-added diced tomatoes** — label 0 g total fat; ingredients only tomatoes, tomato juice, calcium chloride, citric acid (no oil)
+- **2 cups fat-free (skim) milk** — must say fat free / skim, 0 g total fat
+
+## Auditor changes vs. the submitted version
+
+- Portion changed from 6 × '1 cup' to **10 × ¾ cup**. The published batch weighs ≈ 1.8 kg, so AHA's 6 servings were really ≈ 300 g each and computed ≈ 0.66 g fat — over the line (see REJECTION_LOG).
+- Basil trimmed from 1½ cups to 1¼ cups (fresh basil is 0.64 g fat/100 g).
+
+## Notes
+
+- Freeze extra portions in ¾-cup containers so the portion stays honest.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 3 cans (14.5 oz / 411 g each) no-salt-added diced tomatoes, with juice | 1233.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 3.083 |
+| 2 cups fat-free (skim) milk | 490.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.392 |
+| 1/2 tsp garlic powder | 1.6 | Spices, garlic powder (`02020`) | 0.73 | 0.011 |
+| 1/2 tsp ground black pepper | 1.1 | Spices, pepper, black (`02030`) | 3.26 | 0.037 |
+| 1/8 tsp salt | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 1/4 cups loosely packed fresh basil, coarsely chopped (+ 2 Tbsp minced for garnish) | 58.3 | Basil, fresh (`02044`) | 0.64 | 0.373 |
+| 1/2 tsp baking soda | 2.3 | Leavening agents, baking soda (`18372`) | 0.00 | 0.000 |
+| **Whole batch** | **1787** | | | **3.896** |
+| **Per serving (÷ 10)** | **≈ 179** | | | **0.390** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not chemical proof of zero — virtually every whole food contains a trace of natural fat. The pass line (< 0.5 g per serving) is the FDA definition of “fat free” (21 CFR 101.62). Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

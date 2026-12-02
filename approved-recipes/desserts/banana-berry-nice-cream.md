@@ -1,0 +1,52 @@
+# Banana-Strawberry 'Nice Cream'
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — computed **0.31 g total fat** per serving · saturated fat 0.10 g · cholesterol 0.5 mg
+
+Soft-serve texture from frozen fruit alone — no cocoa, no whipped topping.
+
+| | |
+|---|---|
+| **Category** | Desserts |
+| **Servings** | 3 — ½ cup (≈ 130 g) |
+| **Proposed by** | Agent C (C2) (Recipe 8, plain alternative) — auditor-revised |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 2 medium bananas (84%), 1/2 cup frozen unsweetened strawberries (9%), 1/3 cup fat-free (skim) milk (7%) |
+
+## Ingredients
+
+- 2 medium bananas, sliced and frozen
+- 1/3 cup fat-free (skim) milk
+- 1/2 cup frozen unsweetened strawberries
+- 1/2 tsp vanilla extract
+
+## Method
+
+1. Freeze banana coins on a parchment-lined tray at least 2 hours.
+2. Blend bananas, strawberries, milk and vanilla, scraping down often, until it looks like soft-serve.
+3. Eat immediately, or freeze 30 minutes for a firmer scoop. Divide into 3 portions.
+
+## Why it tastes good without fat
+
+Frozen banana's pectin whips into a creamy texture; strawberries add tartness and color.
+
+## Label checks (required when shopping)
+
+- **1/3 cup fat-free (skim) milk** — must say fat free / skim, 0 g total fat
+
+## Auditor changes vs. the submitted version
+
+- Cocoa powder (13.7 g fat/100 g) and 'fat-free' whipped topping (5 g fat/100 g; hydrogenated oils) removed — both hard-banned.
+- Yield drops from 5 to 3 half-cups without the whipped topping.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 2 medium bananas, sliced and frozen | 236.0 | Bananas, raw (`09040`) | 0.33 | 0.779 |
+| 1/3 cup fat-free (skim) milk | 82.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.066 |
+| 1/2 cup frozen unsweetened strawberries | 75.0 | Strawberries, frozen, unsweetened (`09318`) | 0.11 | 0.083 |
+| 1/2 tsp vanilla extract | 2.1 | Vanilla extract (`02050`) | 0.06 | 0.001 |
+| **Whole batch** | **395** | | | **0.928** |
+| **Per serving (÷ 3)** | **≈ 132** | | | **0.309** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not chemical proof of zero — virtually every whole food contains a trace of natural fat. The pass line (< 0.5 g per serving) is the FDA definition of “fat free” (21 CFR 101.62). Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.
