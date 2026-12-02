@@ -43,6 +43,7 @@
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “1 Tbsp lime juice, raw (15 g)” → bottled lime juice (commercially pasteurized — not fresh-squeezed) (USDA `09161`); fat recomputed.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -52,7 +53,7 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 Handling rules for this recipe:
 
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
-- **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
 - **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.

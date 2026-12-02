@@ -27,12 +27,16 @@
 
 ## Method
 
-1. Simmer the water with the ginger, cinnamon and cardamom 5 min. Steep the tea bags in it 4 min, then remove them.
+1. Simmer the 237 g water (counted as the brewed tea listed) with the ginger, cinnamon and cardamom 5 min. Steep the tea bags in it 4 min, then remove them.
 2. Add the skim milk and honey and heat to steaming. Cardamom is 6.7 % fat, so it is capped at 0.3 g.
 
 ## Label checks (required when shopping)
 
 - **1 cup milk** — fat free / skim, 0 g total fat
+
+## Auditor changes vs. the submitted version
+
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 

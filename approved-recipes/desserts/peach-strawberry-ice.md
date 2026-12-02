@@ -34,7 +34,8 @@
 
 ## Auditor changes vs. the submitted version
 
-- None — passed as submitted.
+- Fat audit: no fat changes needed (passed as submitted). The neutropenia changes below were made afterwards.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 

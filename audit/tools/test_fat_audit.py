@@ -192,5 +192,14 @@ class Neutropenic(unittest.TestCase):
         for r in approved:
             self.assertFalse([i for i in r.ingredients if i.ndb in fa.JUICE_SWAP], r.slug)
 
+    def test_method_water_is_on_ingredient_list(self):
+        approved, _ = fa.load_specs()
+        bad = {r.slug: fa.water_mismatches(r) for r in approved if fa.water_mismatches(r)}
+        self.assertEqual(bad, {})
+        r = fa.Recipe(slug="t", title="t", category="sides-and-salads", servings=1, serving_desc="1",
+                      origin="t", source_url="t", ingredients=[fa.I("1 g salt", "02047", 1)],
+                      steps=["Simmer with 2 Tbsp water."])
+        self.assertTrue(fa.water_mismatches(r))
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

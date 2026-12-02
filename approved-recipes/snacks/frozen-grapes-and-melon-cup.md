@@ -41,7 +41,6 @@ Items eaten without being cooked in this recipe:
 - N-HOLD: raw cut melon and raw grapes; freezing does not kill pathogens. Withdrawn for neutropenia.
 - Frozen, uncooked fruit/dairy blend — freezing does not kill pathogens.
 
-- N-HOLD: raw cut melon and raw grapes; freezing does not kill pathogens. Withdrawn for neutropenia.
 
 Handling rules for this recipe:
 

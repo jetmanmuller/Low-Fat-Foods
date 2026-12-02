@@ -39,6 +39,10 @@
 - **1 can (28 oz) tomatoes** — canned crushed tomatoes, 0 g fat, no oil
 - **2 Tbsp canned** — no-salt-added tomato paste, 0 g fat, no oil
 
+## Auditor changes vs. the submitted version
+
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
+
 ## Neutropenic food-safety screen (preliminary)
 
 Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.

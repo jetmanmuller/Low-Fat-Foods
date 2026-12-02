@@ -42,6 +42,7 @@
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “1 cup julienned cucumber, with peel (133 g)” → “1 cup julienned cucumber, with peel (133 g)” (USDA `11206`).
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -53,7 +54,6 @@ Items eaten without being cooked in this recipe:
 
 - Cucumber stays raw (washed and peeled), so this is care-team dependent. To make it N-OK, leave out the cucumber or blanch it with the carrot.
 
-- Cucumber stays raw (washed and peeled), so this is care-team dependent. To make it N-OK, leave out the cucumber or blanch it with the carrot.
 
 Handling rules for this recipe:
 

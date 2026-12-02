@@ -25,12 +25,13 @@
 
 ## Method
 
-1. Brew 4 tea bags in 4 cups water, cool. Add orange and lemon juice and honey; serve over ice.
+1. Brew 4 tea bags in 4 cups (948 g) water (counted as the 948 g brewed tea listed), cool. Add orange and lemon juice and honey; serve over ice.
 
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “1/4 cup orange juice, raw (62 g)” → pasteurized carton orange juice (not fresh-squeezed) (USDA `09209`); fat recomputed.
 - Neutropenia: “2 Tbsp lemon juice, raw (30 g)” → bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (USDA `09153`); fat recomputed.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -38,12 +39,11 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 - Juices are pasteurized bottled/carton products (swapped automatically). Tea must be brewed with boiling water. Neutropenia: made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water).
 
-- Juices are pasteurized bottled/carton products (swapped automatically). Tea must be brewed with boiling water. Neutropenia: made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water).
 
 Handling rules for this recipe:
 
 - **Honey:** commercially pasteurized honey only (check the label). Raw or unpasteurized honey is out.
-- **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 
 ## Fat audit (USDA SR28, line by line)
 

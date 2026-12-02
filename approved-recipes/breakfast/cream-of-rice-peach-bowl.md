@@ -27,7 +27,7 @@ Cream of Rice cooked in water is only 0.10 g fat/100 g (Cream of Wheat is 0.21),
 
 ## Method
 
-1. Cook Cream of Rice with water per the box (no butter), stirring the cinnamon and brown sugar in while it cooks.
+1. Cook Cream of Rice with water per the box (that water is already counted in the cooked-cereal weight) (no butter), stirring the cinnamon and brown sugar in while it cooks.
 2. Top with the canned peaches and a splash of skim milk.
 
 ## Why it tastes good without fat
@@ -38,6 +38,10 @@ Tastes like peach cobbler for breakfast.
 
 - **1 cup (244 g) Cream of Rice cooked with water** — plain Cream of Rice (ingredient: rice); cook with water
 - **1/4 cup (61 g) skim milk** — fat free / skim, 0 g total fat
+
+## Auditor changes vs. the submitted version
+
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 

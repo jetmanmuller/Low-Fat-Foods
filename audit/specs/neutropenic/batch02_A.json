@@ -112,29 +112,62 @@
    [
     "Season with salt and lime.",
     "Stir in the salt and lime juice and simmer 2 more minutes."
+   ],
+   [
+    "(add plain water as needed, which has no fat)",
+    "with the 60 g (¼ cup) water"
    ]
   ],
-  "raw_ndbs": []
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "60 g (¼ cup) water",
+    "14411",
+    60
+   ]
+  ]
  },
  "white-bean-potato-hash": {
   "step_edits": [
    [
     "Add beans to heat through. Season with the salt, pepper and cider vinegar.",
     "Add the beans, salt, pepper and cider vinegar and cook, stirring, 2–3 minutes until steaming hot."
+   ],
+   [
+    "with 2 Tbsp water",
+    "with the 30 g (2 Tbsp) water"
    ]
   ],
-  "raw_ndbs": []
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "2 Tbsp (30 g) water",
+    "14411",
+    30
+   ]
+  ]
  },
  "kidney-bean-sweet-potato-bowl": {
   "step_edits": [
    [
     "add beans to heat through, then season with salt, lime and hot sauce.",
     "add the beans, salt, lime juice and hot sauce and simmer 2–3 minutes until steaming hot."
+   ],
+   [
+    "a splash of water",
+    "the 15 g (1 Tbsp) water"
    ]
   ],
   "raw_ndbs": [],
   "notes": [
    "Kidney beans must be canned or fully boiled (raw/undercooked kidney beans are toxic regardless of neutropenia)."
+  ],
+  "add_ingredients": [
+   [
+    "1 Tbsp (15 g) water",
+    "14411",
+    15
+   ]
   ]
  },
  "sweet-potato-butternut-white-bean-mash": {
@@ -146,9 +179,20 @@
    [
     "Top the mash with the beans and onions; dust with the cinnamon.",
     "Top the mash with the beans and onions."
+   ],
+   [
+    "a splash of water",
+    "the 15 g (1 Tbsp) water"
    ]
   ],
-  "raw_ndbs": []
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "1 Tbsp (15 g) water",
+    "14411",
+    15
+   ]
+  ]
  },
  "asparagus-white-bean-potato-bowl": {
   "step_edits": [
@@ -159,8 +203,19 @@
    [
     "Combine everything, season with the salt and lemon juice.",
     "Combine everything."
+   ],
+   [
+    "a splash of water",
+    "the 15 g (1 Tbsp) water"
    ]
   ],
-  "raw_ndbs": []
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "1 Tbsp (15 g) water",
+    "14411",
+    15
+   ]
+  ]
  }
 }

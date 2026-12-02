@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) |
 | **Servings** | 2 — ½ the skillet (≈ 1½ cups) |
-| **One serving is** | 1/2 of the whole batch (≈ 333 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/2 of the whole batch (≈ 348 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent A (A9) |
 | **Original source** | `research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -26,11 +26,12 @@
 - 1/4 tsp salt
 - 1/8 tsp black pepper
 - 1 tsp (5 g) cider vinegar
+- 2 Tbsp (30 g) water
 
 ## Method
 
 1. Boil the diced potatoes 8–10 minutes until just tender; drain well.
-2. In a hot nonstick skillet, cook the onion with 2 Tbsp water until soft. Add potatoes and press them flat; cook without stirring 4–5 minutes so they brown slightly (dry pan, no oil). Turn and repeat.
+2. In a hot nonstick skillet, cook the onion with the 30 g (2 Tbsp) water until soft. Add potatoes and press them flat; cook without stirring 4–5 minutes so they brown slightly (dry pan, no oil). Turn and repeat.
 3. Add the beans, salt, pepper and cider vinegar and cook, stirring, 2–3 minutes until steaming hot. Divide into 2 equal portions by weight.
 
 ## Label checks (required when shopping)
@@ -40,6 +41,8 @@
 ## Auditor changes vs. the submitted version
 
 - Added salt, pepper and vinegar; dry-pan browning step.
+- Neutropenia: added “2 Tbsp (30 g) water” (USDA `14411`), used in the cooking step.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -49,6 +52,7 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 Handling rules for this recipe:
 
 - **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
@@ -62,8 +66,9 @@ Handling rules for this recipe:
 | 1/4 tsp salt | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/8 tsp black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
 | 1 tsp (5 g) cider vinegar | 5.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| **Whole batch** | **667** | | | **0.919** |
-| **Per serving (÷ 2)** | **≈ 333** | | | **0.460** |
+| 2 Tbsp (30 g) water | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **697** | | | **0.919** |
+| **Per serving (÷ 2)** | **≈ 348** | | | **0.460** |
 
 **Dry-basis cross-check:** 0.462 g per serving when each cooked legume, couscous, soba or rice noodle is counted at the higher of its cooked USDA value or its dry USDA value ÷ cooking yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). USDA's cooked and dry entries don't always agree, so a recipe must pass on both bases.
 

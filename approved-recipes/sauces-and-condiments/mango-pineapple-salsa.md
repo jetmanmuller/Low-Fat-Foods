@@ -33,6 +33,7 @@
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “2 Tbsp lime juice, raw (30 g)” → bottled lime juice (commercially pasteurized — not fresh-squeezed) (USDA `09161`); fat recomputed.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - Neutropenia: retitled from “Mango-Pineapple Salsa”.
 
 ## Neutropenic food-safety screen (preliminary)
@@ -42,7 +43,7 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 Handling rules for this recipe:
 
-- **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)

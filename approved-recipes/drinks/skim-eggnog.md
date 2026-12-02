@@ -38,6 +38,7 @@
 ## Auditor changes vs. the submitted version
 
 - Fat-free egg substitute is audited with the fresh egg-white value (0.17 g/100 g), not USDA 01226 = 0.00, which is a database value rather than a guarantee (E4).
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 

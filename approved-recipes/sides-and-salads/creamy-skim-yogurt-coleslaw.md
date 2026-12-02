@@ -36,6 +36,7 @@
 
 ## Auditor changes vs. the submitted version
 
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - Neutropenia: retitled from “Creamy Skim-Yogurt Coleslaw”.
 
 ## Neutropenic food-safety screen (preliminary)

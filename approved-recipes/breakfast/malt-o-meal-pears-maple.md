@@ -25,13 +25,17 @@
 
 ## Method
 
-1. Cook the Malt-O-Meal with water per the box (3 Tbsp dry plus about 1 cup water gives 1 cup cooked), stirring in the cinnamon while it cooks.
+1. Cook the Malt-O-Meal with water per the box (3 Tbsp dry plus about 1 cup water gives 1 cup cooked; that water is already counted in the cooked weight), stirring in the cinnamon while it cooks.
 2. Top with the diced juice-pack pears and maple syrup.
 
 ## Label checks (required when shopping)
 
 - **1 cup cooked malt-o-meal** — original plain Malt-O-Meal, 0 g fat
 - **1/2 cup diced with juice pears** — pears packed in 100% juice, 0 g fat
+
+## Auditor changes vs. the submitted version
+
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 

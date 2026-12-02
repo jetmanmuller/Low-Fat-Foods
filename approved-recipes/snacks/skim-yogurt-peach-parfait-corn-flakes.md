@@ -37,6 +37,7 @@
 
 ## Auditor changes vs. the submitted version
 
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - Neutropenia: A41: the audit uses USDA solids-and-liquids (09238), so the peaches are now used with their juice. The drained-solids entry (09370, 0.18 g/100 g) would put this at 0.499 g.
 
 ## Neutropenic food-safety screen (preliminary)

@@ -36,6 +36,10 @@
 - **1/2 cup milk** — fat free / skim, 0 g total fat
 - **1/4 cup sour cream** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)
 
+## Auditor changes vs. the submitted version
+
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
+
 ## Neutropenic food-safety screen (preliminary)
 
 Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.

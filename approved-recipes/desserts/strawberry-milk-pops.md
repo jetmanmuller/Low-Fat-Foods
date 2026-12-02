@@ -10,7 +10,7 @@
 |---|---|
 | **Category** | Desserts |
 | **Servings** | 4 — 1 pop (¼ of the batch) |
-| **One serving is** | 1/4 of the whole batch (≈ 95 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the whole batch (≈ 102 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent D (D16) |
 | **Original source** | Agent D, issue #1 comment D16 |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -21,6 +21,7 @@
 - 240 g (1 cup) fat-free milk
 - 120 g hulled raw strawberries
 - 20 g (1 Tbsp + 2 tsp) white sugar
+- 30 g (2 Tbsp) water for cooking the strawberries
 
 ## Method
 
@@ -33,8 +34,10 @@
 
 ## Auditor changes vs. the submitted version
 
-- None — passed as submitted.
+- Fat audit: no fat changes needed (passed as submitted). The neutropenia changes below were made afterwards.
 - Neutropenia: “20 g (1 Tbsp) honey” → “20 g (1 Tbsp + 2 tsp) white sugar” (USDA `19335`).
+- Neutropenia: added “30 g (2 Tbsp) water for cooking the strawberries” (USDA `14411`), used in the cooking step.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -44,6 +47,7 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 Handling rules for this recipe:
 
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
@@ -53,7 +57,8 @@ Handling rules for this recipe:
 | 240 g (1 cup) fat-free milk | 240.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.192 |
 | 120 g hulled raw strawberries | 120.0 | Strawberries, raw (`09316`) | 0.30 | 0.360 |
 | 20 g (1 Tbsp + 2 tsp) white sugar | 20.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| **Whole batch** | **380** | | | **0.552** |
-| **Per serving (÷ 4)** | **≈ 95** | | | **0.138** |
+| 30 g (2 Tbsp) water for cooking the strawberries | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **410** | | | **0.552** |
+| **Per serving (÷ 4)** | **≈ 102** | | | **0.138** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

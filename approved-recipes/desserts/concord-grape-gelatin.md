@@ -43,6 +43,7 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 Handling rules for this recipe:
 
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 
 ## Fat audit (USDA SR28, line by line)

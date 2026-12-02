@@ -49,6 +49,7 @@ Potato starch gives body; garlic two ways (fresh + powder) and chives give it a 
 
 - Parsley (¼ cup) replaced with 2 Tbsp chives.
 - Broth → water only (C11); lemon-squeeze option removed.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 

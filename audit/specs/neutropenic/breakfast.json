@@ -32,9 +32,20 @@
    [
     "Spoon the tomato sauce over the top and season with pepper.",
     "Spoon the tomato sauce over the top."
+   ],
+   [
+    "add a spoonful of water if they s",
+    "add up to the 15 g (1 Tbsp) water if they s"
    ]
   ],
-  "raw_ndbs": []
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "up to 1 Tbsp (15 g) water, if needed",
+    "14411",
+    15
+   ]
+  ]
  },
  "cream-of-rice-peach-bowl": {
   "step_edits": [
@@ -45,6 +56,10 @@
    [
     "Top with peaches, a splash of skim milk, brown sugar and cinnamon.",
     "Top with the canned peaches and a splash of skim milk."
+   ],
+   [
+    "with water per the box",
+    "with water per the box (that water is already counted in the cooked-cereal weight)"
    ]
   ],
   "raw_ndbs": []
@@ -67,9 +82,28 @@
    [
     "Top with diced apple, a splash of skim milk, a drizzle of maple syrup and a pinch of cinnamon.",
     "Meanwhile simmer the diced apple and cinnamon with 2 Tbsp water in a small covered pan for 4–5 minutes, until tender. Top the cereal with the warm apple, a splash of skim milk and a drizzle of maple syrup."
+   ],
+   [
+    "with 2 Tbsp water",
+    "with the 30 g (2 Tbsp) water"
+   ],
+   [
+    "a splash of skim milk",
+    "the measured skim milk"
+   ],
+   [
+    "with water per box",
+    "with water per box (that water is already counted in the cooked-cereal weight)"
    ]
   ],
-  "raw_ndbs": []
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "2 Tbsp (30 g) water for the apples",
+    "14411",
+    30
+   ]
+  ]
  },
  "malt-o-meal-pears-maple": {
   "step_edits": [
@@ -80,6 +114,10 @@
    [
     "Top with the diced juice-pack pears, maple syrup and cinnamon.",
     "Top with the diced juice-pack pears and maple syrup."
+   ],
+   [
+    "gives 1 cup cooked)",
+    "gives 1 cup cooked; that water is already counted in the cooked weight)"
    ]
   ],
   "raw_ndbs": []
@@ -105,13 +143,25 @@
    [
     "Cook 1 min, flip, and cook 20 s more.",
     "Cook 1 min, flip, and cook 30–40 s more, until no wet batter remains."
+   ],
+   [
+    "with 2 Tbsp water",
+    "with the 30 g (2 Tbsp) water"
    ]
   ],
   "raw_ndbs": [],
   "notes": [
    "Raw strawberries are on the avoid list; they are now cooked. The batter contains egg white, so each crêpe must be cooked through."
   ],
-  "care_team": "Thin crêpes can't be probed with a thermometer, so the 160 °F egg rule can't be verified. Make them only with whites labelled pasteurized and only if the care team accepts that (A41)."
+  "care_team": "Thin crêpes can't be probed with a thermometer, so the 160 °F egg rule can't be verified. Make them only with whites labelled pasteurized and only if the care team accepts that (A41).",
+  "add_ingredients": [
+   [
+    "2 Tbsp (30 g) water for cooking the strawberries",
+    "14411",
+    30
+   ]
+  ],
+  "care_team_headline": "egg whites can't be thermometer-checked to 160 °F, so this needs whites labelled pasteurized"
  },
  "savory-rice-congee-with-ginger-and-scallion": {
   "step_edits": [

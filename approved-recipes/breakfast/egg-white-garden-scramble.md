@@ -39,6 +39,10 @@
 - **3 large egg whites (99 g)** — 100% egg whites — never whole eggs or yolk
 - **1 Tbsp salsa** — jarred salsa, 0 g fat, no oil in ingredient list
 
+## Auditor changes vs. the submitted version
+
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
+
 ## Neutropenic food-safety screen (preliminary)
 
 Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.

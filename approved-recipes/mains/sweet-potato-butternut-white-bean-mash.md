@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) |
 | **Servings** | 2 — ½ the batch |
-| **One serving is** | 1/2 of the whole batch (≈ 411 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/2 of the whole batch (≈ 418 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent A (A9) |
 | **Original source** | `research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -26,11 +26,12 @@
 - 100 g (⅔ cup) chopped onion
 - 1/4 tsp salt
 - 1/8 tsp (0.33 g) ground cinnamon
+- 1 Tbsp (15 g) water
 
 ## Method
 
 1. Steam the sweet potato and squash 15 minutes until very tender; mash with salt.
-2. Cook the onion in a nonstick pan with a splash of water until golden-soft; add the beans and the cinnamon and cook 2–3 minutes until steaming hot.
+2. Cook the onion in a nonstick pan with the 15 g (1 Tbsp) water until golden-soft; add the beans and the cinnamon and cook 2–3 minutes until steaming hot.
 3. Top the mash with the beans and onions. Divide into 2 equal portions by weight.
 
 ## Label checks (required when shopping)
@@ -40,6 +41,8 @@
 ## Auditor changes vs. the submitted version
 
 - Added salt and a pinch of cinnamon.
+- Neutropenia: added “1 Tbsp (15 g) water” (USDA `14411`), used in the cooking step.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -49,6 +52,7 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 Handling rules for this recipe:
 
 - **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
@@ -62,8 +66,9 @@ Handling rules for this recipe:
 | 100 g (⅔ cup) chopped onion | 100.0 | Onions, raw (`11282`) | 0.10 | 0.100 |
 | 1/4 tsp salt | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/8 tsp (0.33 g) ground cinnamon | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
-| **Whole batch** | **822** | | | **0.924** |
-| **Per serving (÷ 2)** | **≈ 411** | | | **0.462** |
+| 1 Tbsp (15 g) water | 15.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **837** | | | **0.924** |
+| **Per serving (÷ 2)** | **≈ 418** | | | **0.462** |
 
 **Dry-basis cross-check:** 0.465 g per serving when each cooked legume, couscous, soba or rice noodle is counted at the higher of its cooked USDA value or its dry USDA value ÷ cooking yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). USDA's cooked and dry entries don't always agree, so a recipe must pass on both bases.
 

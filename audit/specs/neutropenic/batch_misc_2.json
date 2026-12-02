@@ -55,8 +55,20 @@
   "raw_ndbs": []
  },
  "maple-roasted-root-vegetables": {
-  "step_edits": [],
-  "raw_ndbs": []
+  "step_edits": [
+   [
+    "Add a splash of water if it starts to scorch.",
+    "If it starts to scorch, sprinkle on up to the 15 g (1 Tbsp) water."
+   ]
+  ],
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "up to 1 Tbsp (15 g) water, if needed",
+    "14411",
+    15
+   ]
+  ]
  },
  "wild-rice-apple-stuffing": {
   "step_edits": [
@@ -123,11 +135,22 @@
    [
     "Fold the lime juice, chopped cilantro and salt into the hot cooked rice.",
     "Simmer the chopped cilantro with the lime juice, salt and 2 Tbsp water in a small pan for 1 minute, then fold it into the hot cooked rice."
+   ],
+   [
+    "and 2 Tbsp water",
+    "and the 30 g (2 Tbsp) water"
    ]
   ],
   "raw_ndbs": [],
   "notes": [
    "Cooked rice: refrigerate within 1 hour of cooking in a shallow covered container and use within 24 hours (Bacillus cereus risk); reheat until steaming hot."
+  ],
+  "add_ingredients": [
+   [
+    "2 Tbsp (30 g) water",
+    "14411",
+    30
+   ]
   ]
  },
  "lemon-mint-couscous-with-peas": {
@@ -135,9 +158,29 @@
    [
     "Fold in the hot peas, lemon juice, mint and salt.",
     "Simmer the mint with the lemon juice, salt and 2 Tbsp water for 1 minute, then fold it and the hot peas into the couscous."
+   ],
+   [
+    "about 1 1/4 cups boiling water",
+    "the 296 g (1¼ cups) boiling water"
+   ],
+   [
+    "and 2 Tbsp water",
+    "and the 30 g (2 Tbsp) water"
    ]
   ],
-  "raw_ndbs": []
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "296 g (1¼ cups) boiling water for the couscous (absorbed)",
+    "14411",
+    296
+   ],
+   [
+    "2 Tbsp (30 g) water for the mint",
+    "14411",
+    30
+   ]
+  ]
  },
  "tomato-green-chile-rice": {
   "step_edits": [],
@@ -288,9 +331,20 @@
    [
     "cover, and bake at 375 °F for 35 min.",
     "cover, and bake at 375 °F for 35–40 min, until the peppers are tender and the filling is 165 °F."
+   ],
+   [
+    "Cook the dry couscous in water only.",
+    "Cook the dry couscous in the 237 g (1 cup) water only."
    ]
   ],
-  "raw_ndbs": []
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "237 g (1 cup) water for the couscous (absorbed)",
+    "14411",
+    237
+   ]
+  ]
  },
  "mild-potato-and-green-bean-curry": {
   "step_edits": [],
@@ -348,7 +402,12 @@
   ]
  },
  "skim-masala-chai-latte": {
-  "step_edits": [],
+  "step_edits": [
+   [
+    "Simmer the water",
+    "Simmer the 237 g water (counted as the brewed tea listed)"
+   ]
+  ],
   "raw_ndbs": []
  },
  "watermelon-agua-fresca": {
@@ -468,7 +527,14 @@
    ]
   ],
   "raw_ndbs": [],
-  "title": "Cooked Beet-Apple-Lime Relish"
+  "title": "Cooked Beet-Apple-Lime Relish",
+  "add_ingredients": [
+   [
+    "200 g water (simmering liquid; stays in the relish)",
+    "14411",
+    200
+   ]
+  ]
  },
  "lentil-carrot-lime-salad": {
   "step_edits": [
@@ -477,7 +543,15 @@
     "Simmer the carrot and onion, covered, in 100 g water for 6–8 minutes until tender; add the lentils and lime juice and simmer 2 minutes more. Serve warm, or chill quickly in a shallow covered container."
    ]
   ],
-  "raw_ndbs": []
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "100 g water (simmering liquid; stays in the dish)",
+    "14411",
+    100
+   ]
+  ],
+  "title": "Warm Lentil, Carrot & Lime Side"
  },
  "cabbage-mushroom-parsley": {
   "step_edits": [
@@ -493,6 +567,10 @@
    [
     "Toss with the dill and lemon juice.",
     "Add the dill and bottled lemon juice and simmer 2 minutes more (A37 #4)."
+   ],
+   [
+    "Add the dill and bottled lemon juice and simmer 2 minutes more",
+    "Keep the steaming water in the pan (do not discard it); add the dill and bottled lemon juice to it and simmer 2 minutes more"
    ]
   ],
   "raw_ndbs": []
@@ -523,13 +601,26 @@
     "19335",
     "20 g (1 Tbsp + 2 tsp) white sugar"
    ]
-  }
+  },
+  "add_ingredients": [
+   [
+    "30 g (2 Tbsp) water for cooking the strawberries",
+    "14411",
+    30
+   ]
+  ]
  },
  "grape-lemon-layered-pops": {
   "step_edits": [],
   "raw_ndbs": [],
   "notes": [
    "Commercially pasteurized grape juice and bottled lemon juice only (D23 #3). Made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water)."
+  ],
+  "text": [
+   [
+    "100% grape juice",
+    "100% grape juice, labelled pasteurized (or shelf-stable bottled), sealed"
+   ]
   ]
  }
 }

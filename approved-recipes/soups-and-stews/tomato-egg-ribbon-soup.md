@@ -45,6 +45,7 @@ The tomato juice acts as a ready-made broth; egg-white ribbons give body and pro
 ## Auditor changes vs. the submitted version
 
 - Optional dried basil dropped to keep margin (dried basil is 4 g fat/100 g).
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 

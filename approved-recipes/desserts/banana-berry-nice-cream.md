@@ -42,6 +42,7 @@ Frozen banana's pectin whips into a creamy texture; strawberries add tartness an
 
 - Cocoa powder (13.7 g fat/100 g) and 'fat-free' whipped topping (5 g fat/100 g; hydrogenated oils) removed — both hard-banned.
 - Yield drops from 5 to 3 half-cups without the whipped topping.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -53,7 +54,6 @@ Items eaten without being cooked in this recipe:
 
 - The strawberries are cooked; the banana is washed, hand-peeled and frozen raw (care-team dependent).
 
-- The strawberries are cooked; the banana is washed, hand-peeled and frozen raw (care-team dependent).
 
 Handling rules for this recipe:
 

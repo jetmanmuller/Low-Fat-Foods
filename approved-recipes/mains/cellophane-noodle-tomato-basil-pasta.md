@@ -42,6 +42,10 @@ Glass noodles soak up the garlicky tomato sauce like angel-hair pasta.
 - **100 g (3.5 oz) dry cellophane (mung-bean) noodles** — ingredients only mung-bean starch (+ water/pea starch); no oil
 - **1/4 cup no-salt-added canned tomatoes** — no-salt-added canned tomatoes in juice; 0 g fat; no oil
 
+## Auditor changes vs. the submitted version
+
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
+
 ## Neutropenic food-safety screen (preliminary)
 
 Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.

@@ -157,7 +157,7 @@ def screen(recipe, usda):
     else:
         raw, post, frozen, reasons = auto_raw(recipe, usda)
         source = "automatic first pass (provisional — pending manual review)"
-    items, worst = [], "N-OK"
+    items, worst, care_reason = [], "N-OK", None
     rank = {"N-OK": 0, "N-CARE-TEAM": 1, "N-HOLD": 2}
     for ing in recipe.ingredients:
         cls, note = classes().get(ing.ndb, ("UNKNOWN", "not yet classified"))
@@ -176,6 +176,7 @@ def screen(recipe, usda):
     if man and man.get("care_team") and worst == "N-OK":
         worst = "N-CARE-TEAM"
         reasons.append(man["care_team"])
+        care_reason = man.get("care_team_headline", man["care_team"])
     if frozen:
         worst = "N-HOLD"
         reasons.append("Frozen, uncooked fruit/dairy blend — freezing does not kill pathogens.")
@@ -185,7 +186,7 @@ def screen(recipe, usda):
         reasons.insert(0, f"Not yet manually reviewed for neutropenia (automatic first pass suggests {auto}); "
                           f"on hold until E confirms the cooking of every ingredient.")
     return {"verdict": worst, "source": source, "items": items, "frozen": frozen, "reasons": reasons,
-            "manual": bool(man)}
+            "manual": bool(man), "care_reason": care_reason}
 
 
 BADGE = {
@@ -194,6 +195,13 @@ BADGE = {
     "N-CARE-TEAM": "🟠 **N-CARE-TEAM** — contains washed and peeled raw produce; only if the care team allows raw produce",
     "N-HOLD": "⛔ **N-HOLD** — do not use during neutropenia as written",
 }
+
+def badge(ns):
+    """Headline verdict. A care-team flag without raw produce shows its own reason instead of the produce wording."""
+    if ns["verdict"] == "N-CARE-TEAM" and ns.get("care_reason") and not ns["items"]:
+        return f"🟠 **N-CARE-TEAM** — {ns['care_reason'].rstrip('.')}; only with the care team's approval"
+    return BADGE[ns["verdict"]]
+
 
 HOLD_BANNER = ("> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has "
                "chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared "
@@ -208,7 +216,7 @@ HANDLING = [
     (lambda n, c: n == "01124", "**Egg whites:** use whites labelled pasteurized (carton or pasteurized shell eggs) and cook until firm and 160 °F (71 °C), checked with a food thermometer where the food is thick enough. No raw batter or meringue tasting."),
     (lambda n, c: n == "19296", "**Honey:** commercially pasteurized honey only (check the label). Raw or unpasteurized honey is out."),
     (lambda n, c: n in ("01085", "01118", "01314", "01097", "01014", "01256", "01180", "19867"), "**Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ)."),
-    (lambda n, c: n in ("09153", "09161", "09209", "09207"), "**Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs."),
+    (lambda n, c: n in ("09153", "09161", "09209", "09207", "09016", "09130", "09273", "11886", "43382"), "**Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs."),
     (lambda n, c: c == "PRECOOKED", "**Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F."),
     (lambda n, c: n in ("14411", "14429"), "**Water and ice:** some centers require boiled or bottled water; follow the care team."),
     (lambda n, c: n.startswith("020") and c == "COOK", "**Dried spices and herbs:** add before or during cooking, never sprinkled on after."),

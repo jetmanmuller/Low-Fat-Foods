@@ -49,6 +49,7 @@ Baking soda rounds off acidity so the soup tastes creamy rather than sharp; basi
 
 - Portion changed from 6 × '1 cup' to **10 × ¾ cup**. The published batch weighs ≈ 1.8 kg, so AHA's 6 servings were really ≈ 300 g each and computed ≈ 0.66 g fat — over the line (see REJECTION_LOG).
 - Basil trimmed from 1½ cups to 1¼ cups (fresh basil is 0.64 g fat/100 g).
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Notes
 

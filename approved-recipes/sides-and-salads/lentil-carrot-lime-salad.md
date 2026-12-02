@@ -1,4 +1,4 @@
-# Lentil, Carrot & Lime Salad
+# Warm Lentil, Carrot & Lime Side
 
 > ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E, cross-checked against Agent B's independent review ([`audit/NFS_CROSSCHECK.md`](../../audit/NFS_CROSSCHECK.md)). It is **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
 
@@ -10,7 +10,7 @@
 |---|---|
 | **Category** | Sides & Salads |
 | **Servings** | 4 — ¼ of the batch |
-| **One serving is** | 1/4 of the whole batch (≈ 108 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the whole batch (≈ 132 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent A (A25) |
 | **Original source** | `research/agent-a-vegetable-side-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -22,6 +22,7 @@
 - 200 g raw carrot, grated
 - 60 g raw onion, finely chopped
 - 20 g (4 tsp) bottled lime juice (commercially pasteurized — not fresh-squeezed)
+- 100 g water (simmering liquid; stays in the dish)
 
 ## Method
 
@@ -34,8 +35,11 @@
 
 ## Auditor changes vs. the submitted version
 
-- None — passed as submitted.
+- Fat audit: no fat changes needed (passed as submitted). The neutropenia changes below were made afterwards.
 - Neutropenia: “20 g (4 tsp) lime juice” → bottled lime juice (commercially pasteurized — not fresh-squeezed) (USDA `09161`); fat recomputed.
+- Neutropenia: added “100 g water (simmering liquid; stays in the dish)” (USDA `14411`), used in the cooking step.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
+- Neutropenia: retitled from “Lentil, Carrot & Lime Salad”.
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -44,8 +48,9 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 Handling rules for this recipe:
 
-- **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
@@ -56,8 +61,9 @@ Handling rules for this recipe:
 | 200 g raw carrot, grated | 200.0 | Carrots, raw (`11124`) | 0.24 | 0.480 |
 | 60 g raw onion, finely chopped | 60.0 | Onions, raw (`11282`) | 0.10 | 0.060 |
 | 20 g (4 tsp) bottled lime juice (commercially pasteurized — not fresh-squeezed) | 20.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.046 |
-| **Whole batch** | **430** | | | **1.156** |
-| **Per serving (÷ 4)** | **≈ 108** | | | **0.289** |
+| 100 g water (simmering liquid; stays in the dish) | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **530** | | | **1.156** |
+| **Per serving (÷ 4)** | **≈ 132** | | | **0.289** |
 
 **Dry-basis cross-check:** 0.312 g per serving when each cooked legume, couscous, soba or rice noodle is counted at the higher of its cooked USDA value or its dry USDA value ÷ cooking yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). USDA's cooked and dry entries don't always agree, so a recipe must pass on both bases.
 

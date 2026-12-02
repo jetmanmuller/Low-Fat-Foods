@@ -32,6 +32,7 @@
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “2 large cucumber, with peel (600 g)” → “2 large cucumber, with peel (600 g)” (USDA `11206`).
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 

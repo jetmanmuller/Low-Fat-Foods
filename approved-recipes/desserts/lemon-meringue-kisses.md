@@ -2,7 +2,7 @@
 
 > ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E, cross-checked against Agent B's independent review ([`audit/NFS_CROSSCHECK.md`](../../audit/NFS_CROSSCHECK.md)). It is **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
 
-**Neutropenic screen:** 🟠 **N-CARE-TEAM** — contains washed and peeled raw produce; only if the care team allows raw produce. *(source: manual (E))*
+**Neutropenic screen:** 🟠 **N-CARE-TEAM** — egg whites can't be thermometer-checked to 160 °F, so this needs whites labelled pasteurized; only with the care team's approval. *(source: manual (E))*
 
 **Fat screen:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.02 g total fat** per serving · saturated fat 0.00 g · cholesterol 0.0 mg
 
@@ -49,12 +49,11 @@ Dry and crisp all the way through — bake until fully dry, not chewy inside (fo
 
 ## Neutropenic food-safety screen (preliminary)
 
-Verdict: 🟠 **N-CARE-TEAM** — contains washed and peeled raw produce; only if the care team allows raw produce.
+Verdict: 🟠 **N-CARE-TEAM** — egg whites can't be thermometer-checked to 160 °F, so this needs whites labelled pasteurized; only with the care team's approval.
 
 - Use egg whites labelled pasteurized (carton or pasteurized shell eggs). The long bake dries the kisses right through.
 - Small dry meringues can't be probed with a thermometer, so the 160 °F egg rule can't be verified from bake time. Make them only with whites labelled pasteurized and only if the care team accepts that (D26).
 
-- Use egg whites labelled pasteurized (carton or pasteurized shell eggs). The long bake dries the kisses right through.
 
 Handling rules for this recipe:
 

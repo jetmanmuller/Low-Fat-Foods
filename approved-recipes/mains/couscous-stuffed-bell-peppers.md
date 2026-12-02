@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) |
 | **Servings** | 4 — 1 pepper half (1/4 of batch) |
-| **One serving is** | 1/4 of the whole batch (≈ 179 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the whole batch (≈ 238 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -26,15 +26,21 @@
 - 1/2 cup onions, raw (80 g)
 - 1/2 cup diced squash, summer (62 g)
 - 1/2 tsp oregano, dried (0.5 g)
+- 237 g (1 cup) water for the couscous (absorbed)
 
 ## Method
 
-1. Halve and seed the peppers. Cook the dry couscous in water only. Mix it with the tomatoes with green chilies, onion, zucchini and oregano.
+1. Halve and seed the peppers. Cook the dry couscous in the 237 g (1 cup) water only. Mix it with the tomatoes with green chilies, onion, zucchini and oregano.
 2. Fill the pepper halves, cover, and bake at 375 °F for 35–40 min, until the peppers are tender and the filling is 165 °F.
 
 ## Label checks (required when shopping)
 
 - **1/2 can tomatoes** — canned tomatoes with green chilies, 0 g fat, no oil
+
+## Auditor changes vs. the submitted version
+
+- Neutropenia: added “237 g (1 cup) water for the couscous (absorbed)” (USDA `14411`), used in the cooking step.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -43,6 +49,7 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 Handling rules for this recipe:
 
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
@@ -56,7 +63,8 @@ Handling rules for this recipe:
 | 1/2 cup onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
 | 1/2 cup diced squash, summer (62 g) | 62.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.198 |
 | 1/2 tsp oregano, dried (0.5 g) | 0.5 | Spices, oregano, dried (`02027`) | 4.28 | 0.021 |
-| **Whole batch** | **716** | | | **1.633** |
-| **Per serving (÷ 4)** | **≈ 179** | | | **0.408** |
+| 237 g (1 cup) water for the couscous (absorbed) | 237.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **954** | | | **1.633** |
+| **Per serving (÷ 4)** | **≈ 238** | | | **0.408** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

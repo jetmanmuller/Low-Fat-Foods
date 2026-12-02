@@ -42,6 +42,7 @@
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “2 cups, drained (keep 1/4 cup juice) peaches, canned (500 g)” → “2 cups, drained (keep 1/4 cup juice) peaches, canned (500 g)” (USDA `09370`).
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - Neutropenia: Drained canned peaches are now audited with USDA's drained-solids entry 09370 (0.18 g/100 g) instead of solids-and-liquids 09238 (0.03) (A41).
 
 ## Neutropenic food-safety screen (preliminary)

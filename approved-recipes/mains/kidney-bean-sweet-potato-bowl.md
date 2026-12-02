@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) |
 | **Servings** | 2 — ½ the batch |
-| **One serving is** | 1/2 of the whole batch (≈ 360 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/2 of the whole batch (≈ 367 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent A (A9) |
 | **Original source** | `research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -26,11 +26,12 @@
 - 1/4 tsp salt
 - 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed)
 - 1/2 tsp (2.4 g) plain hot sauce (e.g. Tabasco)
+- 1 Tbsp (15 g) water
 
 ## Method
 
 1. Steam the sweet potato 12–15 minutes until tender.
-2. Cook the onion in a nonstick pan with a splash of water until soft; add the beans, salt, lime juice and hot sauce and simmer 2–3 minutes until steaming hot.
+2. Cook the onion in a nonstick pan with the 15 g (1 Tbsp) water until soft; add the beans, salt, lime juice and hot sauce and simmer 2–3 minutes until steaming hot.
 3. Divide the sweet potato and the bean topping into 2 equal portions by weight.
 
 ## Label checks (required when shopping)
@@ -42,6 +43,8 @@
 
 - Added salt, lime juice and hot sauce.
 - Neutropenia: “1 Tbsp lime juice” → bottled lime juice (commercially pasteurized — not fresh-squeezed) (USDA `09161`); fat recomputed.
+- Neutropenia: added “1 Tbsp (15 g) water” (USDA `14411`), used in the cooking step.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -49,12 +52,12 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 - Kidney beans must be canned or fully boiled (raw/undercooked kidney beans are toxic regardless of neutropenia).
 
-- Kidney beans must be canned or fully boiled (raw/undercooked kidney beans are toxic regardless of neutropenia).
 
 Handling rules for this recipe:
 
-- **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
@@ -67,8 +70,9 @@ Handling rules for this recipe:
 | 1/4 tsp salt | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) | 15.4 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.035 |
 | 1/2 tsp (2.4 g) plain hot sauce (e.g. Tabasco) | 2.4 | Sauce, ready-to-serve, pepper, TABASCO (`06169`) | 0.76 | 0.018 |
-| **Whole batch** | **719** | | | **0.984** |
-| **Per serving (÷ 2)** | **≈ 360** | | | **0.492** |
+| 1 Tbsp (15 g) water | 15.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **734** | | | **0.984** |
+| **Per serving (÷ 2)** | **≈ 367** | | | **0.492** |
 
 **Dry-basis cross-check:** 0.492 g per serving when each cooked legume, couscous, soba or rice noodle is counted at the higher of its cooked USDA value or its dry USDA value ÷ cooking yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). USDA's cooked and dry entries don't always agree, so a recipe must pass on both bases.
 

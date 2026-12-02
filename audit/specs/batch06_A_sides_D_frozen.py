@@ -115,7 +115,7 @@ RECIPES = [
         slug="grape-lemon-layered-pops", title="Grape-Lemon Layered Pops",
         category="desserts", servings=4, serving_desc="1 pop (¼ of the batch)", origin="Agent D (D16)", source_url=D16_SRC,
         ingredients=[
-            I("160 g (⅔ cup) 100% grape juice", "09130", 160, label="100% juice, 0 g fat"),
+            I("160 g (⅔ cup) 100% grape juice", "09130", 160, label="100% juice, labelled pasteurized (or shelf-stable bottled), sealed; 0 g fat"),
             I("10 g (2 tsp) lemon juice", "09152", 10),
             I("160 g (⅔ cup) water", "14411", 160),
         ],

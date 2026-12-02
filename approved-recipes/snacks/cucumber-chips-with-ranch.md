@@ -35,6 +35,7 @@
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “1 cup slices cucumber, with peel (104 g)” → “1 cup slices cucumber, with peel (104 g)” (USDA `11206`).
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 

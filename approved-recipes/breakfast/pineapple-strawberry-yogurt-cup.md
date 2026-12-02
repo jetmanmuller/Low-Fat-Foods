@@ -43,6 +43,7 @@ Pineapple's acidity + honey makes plain yogurt taste like dessert; thawed berrie
 
 - ¾ cup Fage 0% → ½ cup plain nonfat (regular) yogurt: USDA has generic nonfat Greek at 0.39 g/100 g vs 0.18 g/100 g for plain nonfat yogurt.
 - Raspberries and blueberries (0.65 / 0.33 g/100 g) replaced by pineapple (0.12) and strawberries.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -50,7 +51,6 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 - Fresh pineapple and frozen strawberries were raw; freezing does not kill pathogens. The fruit is now a cooked compote.
 
-- Fresh pineapple and frozen strawberries were raw; freezing does not kill pathogens. The fruit is now a cooked compote.
 
 Handling rules for this recipe:
 

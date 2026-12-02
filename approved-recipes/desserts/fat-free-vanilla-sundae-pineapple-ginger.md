@@ -46,7 +46,6 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 - Fat-free ice cream: sealed commercial carton, kept frozen. No soft-serve machines.
 
-- Fat-free ice cream: sealed commercial carton, kept frozen. No soft-serve machines.
 
 Handling rules for this recipe:
 

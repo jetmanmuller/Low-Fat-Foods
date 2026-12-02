@@ -46,6 +46,7 @@
 ## Auditor changes vs. the submitted version
 
 - Noodles 4 → 3 cups; bok choy → green cabbage; red pepper removed; carrots and scallions halved; broth → water.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 

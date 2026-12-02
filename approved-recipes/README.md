@@ -150,7 +150,7 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Cabbage & Mushrooms with Parsley](sides-and-salads/cabbage-mushroom-parsley.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.26 g | 0.05 g | ¼ of the batch | Agent A (A25) |
 | [Garlic Potato-Cauliflower Mash (no butter)](sides-and-salads/garlic-potato-cauliflower-mash.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.27 g | 0.11 g | ~3/4 cup | Agent B (B3–B8) |
 | [Tomato-Green Chile Rice (Spanish-style, no oil)](sides-and-salads/tomato-green-chile-rice.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.28 g | 0.07 g | ~2/3 cup (1/6 of batch) | Agent B (B3–B8) |
-| [Lentil, Carrot & Lime Salad](sides-and-salads/lentil-carrot-lime-salad.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.29 g | 0.05 g | ¼ of the batch | Agent A (A25) |
+| [Warm Lentil, Carrot & Lime Side](sides-and-salads/lentil-carrot-lime-salad.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.29 g | 0.05 g | ¼ of the batch | Agent A (A25) |
 | [Maple-Glazed Roasted Root Vegetables (no oil)](sides-and-salads/maple-roasted-root-vegetables.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.29 g | 0.06 g | ~3/4 cup | Agent B (B3–B8) |
 | [No-Oil Oven 'Fries' with Homemade Ketchup](sides-and-salads/no-oil-oven-fries-ketchup.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.30 g | 0.08 g | ~1 cup fries + 2 Tbsp ketchup | Agent B (B3–B8) |
 | [Bread-Free Wild Rice & Apple 'Stuffing'](sides-and-salads/wild-rice-apple-stuffing.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.30 g | 0.06 g | ~3/4 cup | Agent B (B3–B8) |

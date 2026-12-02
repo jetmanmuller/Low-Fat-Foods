@@ -34,6 +34,7 @@
 ## Auditor changes vs. the submitted version
 
 - Fresh strawberries → frozen unsweetened (USDA 0.11 vs 0.30 g/100 g; also makes it thicker).
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 

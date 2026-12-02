@@ -53,11 +53,10 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 - Finishers (salt, pepper, vinegar/bottled citrus, fresh herbs) now simmer for the last 2 minutes instead of being stirred in off the heat.
 
-- Finishers (salt, pepper, vinegar/bottled citrus, fresh herbs) now simmer for the last 2 minutes instead of being stirred in off the heat.
 
 Handling rules for this recipe:
 
-- **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Dried spices and herbs:** add before or during cooking, never sprinkled on after.

@@ -10,7 +10,7 @@
 |---|---|
 | **Category** | Sauces, Dressings & Condiments |
 | **Servings** | 10 — 2 Tbsp (~30 g) |
-| **One serving is** | 1/10 of the whole batch (≈ 30 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/10 of the whole batch (≈ 33 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -29,11 +29,12 @@
 - 1 Tbsp chopped dill weed, fresh (2 g)
 - 1 Tbsp chopped parsley, fresh (4 g)
 - 1/4 tsp salt, table (1.5 g)
+- 2 Tbsp (30 g) water
 
 ## Method
 
 1. Whisk yogurt, sour cream and buttermilk-style tang (lemon + vinegar) together.
-2. Simmer the garlic powder, onion powder, chives, dill, parsley and salt with 2 Tbsp water in a small pan for 1 minute; cool in the fridge, then stir it in.
+2. Simmer the garlic powder, onion powder, chives, dill, parsley and salt with the 30 g (2 Tbsp) water in a small pan for 1 minute; cool in the fridge, then stir it in.
 3. Thin with skim milk for dressing, or leave thick as a veggie dip. Keep refrigerated and use within 2 days. Serve as a dip only with cooked vegetables, unless the care team allows washed raw produce.
 4. Fresh herbs replace the dried dill/parsley seed mixes in store ranch packets (packet mixes often contain oil/buttermilk solids).
 
@@ -46,6 +47,8 @@
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “1 Tbsp lemon juice, raw (15 g)” → bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (USDA `09153`); fat recomputed.
+- Neutropenia: added “2 Tbsp (30 g) water” (USDA `14411`), used in the cooking step.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -55,7 +58,8 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 Handling rules for this recipe:
 
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
-- **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
@@ -74,7 +78,8 @@ Handling rules for this recipe:
 | 1 Tbsp chopped dill weed, fresh (2 g) | 2.0 | Dill weed, fresh (`02045`) | 1.12 | 0.022 |
 | 1 Tbsp chopped parsley, fresh (4 g) | 4.0 | Parsley, fresh (`11297`) | 0.79 | 0.032 |
 | 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| **Whole batch** | **298** | | | **0.475** |
-| **Per serving (÷ 10)** | **≈ 30** | | | **0.047** |
+| 2 Tbsp (30 g) water | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **328** | | | **0.475** |
+| **Per serving (÷ 10)** | **≈ 33** | | | **0.047** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

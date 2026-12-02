@@ -18,7 +18,7 @@
 
 ## Ingredients
 
-- 160 g (⅔ cup) 100% grape juice
+- 160 g (⅔ cup) 100% grape juice, labelled pasteurized (or shelf-stable bottled), sealed
 - 10 g (2 tsp) bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed)
 - 160 g (⅔ cup) water
 
@@ -29,11 +29,11 @@
 
 ## Label checks (required when shopping)
 
-- **160 g (⅔ cup) 100% grape juice** — 100% juice, 0 g fat
+- **160 g (⅔ cup) 100% grape juice** — 100% juice, labelled pasteurized (or shelf-stable bottled), sealed; 0 g fat
 
 ## Auditor changes vs. the submitted version
 
-- None — passed as submitted.
+- Fat audit: no fat changes needed (passed as submitted). The neutropenia changes below were made afterwards.
 - Neutropenia: “10 g (2 tsp) lemon juice” → bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (USDA `09153`); fat recomputed.
 
 ## Neutropenic food-safety screen (preliminary)
@@ -42,18 +42,17 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 - Commercially pasteurized grape juice and bottled lemon juice only (D23 #3). Made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water).
 
-- Commercially pasteurized grape juice and bottled lemon juice only (D23 #3). Made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water).
 
 Handling rules for this recipe:
 
-- **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 160 g (⅔ cup) 100% grape juice | 160.0 | Grape juice, canned or bottled, unsweetened, with added ascorbic acid (`09130`) | 0.13 | 0.208 |
+| 160 g (⅔ cup) 100% grape juice, labelled pasteurized (or shelf-stable bottled), sealed | 160.0 | Grape juice, canned or bottled, unsweetened, with added ascorbic acid (`09130`) | 0.13 | 0.208 |
 | 10 g (2 tsp) bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
 | 160 g (⅔ cup) water | 160.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **330** | | | **0.215** |

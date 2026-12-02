@@ -31,7 +31,7 @@
 
 ## Auditor changes vs. the submitted version
 
-- None — passed as submitted. (Different from B's Watermelon-Lime Granita, which adds sugar/mint.)
+- Fat audit: no fat changes needed (passed as submitted). The neutropenia changes below were made afterwards. (Different from B's Watermelon-Lime Granita, which adds sugar/mint.)
 - Neutropenia: “20 g (4 tsp) lime juice” → bottled lime juice (commercially pasteurized — not fresh-squeezed) (USDA `09161`); fat recomputed.
 
 ## Neutropenic food-safety screen (preliminary)
@@ -45,11 +45,10 @@ Items eaten without being cooked in this recipe:
 - N-HOLD: raw cut melon frozen uncooked. Withdrawn for neutropenia.
 - Frozen, uncooked fruit/dairy blend — freezing does not kill pathogens.
 
-- N-HOLD: raw cut melon frozen uncooked. Withdrawn for neutropenia.
 
 Handling rules for this recipe:
 
-- **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 

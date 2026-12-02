@@ -10,7 +10,7 @@
 |---|---|
 | **Category** | Sides & Salads |
 | **Servings** | 4 — ¼ of the batch |
-| **One serving is** | 1/4 of the whole batch (≈ 118 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the whole batch (≈ 168 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent A (A25) |
 | **Original source** | `research/agent-a-vegetable-side-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -21,6 +21,7 @@
 - 300 g raw beet, peeled and grated
 - 150 g raw apple with skin, grated
 - 20 g (4 tsp) bottled lime juice (commercially pasteurized — not fresh-squeezed)
+- 200 g water (simmering liquid; stays in the relish)
 
 ## Method
 
@@ -29,8 +30,10 @@
 
 ## Auditor changes vs. the submitted version
 
-- None — passed as submitted.
+- Fat audit: no fat changes needed (passed as submitted). The neutropenia changes below were made afterwards.
 - Neutropenia: “20 g (4 tsp) lime juice” → bottled lime juice (commercially pasteurized — not fresh-squeezed) (USDA `09161`); fat recomputed.
+- Neutropenia: added “200 g water (simmering liquid; stays in the relish)” (USDA `14411`), used in the cooking step.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - Neutropenia: retitled from “Beet-Apple-Lime Slaw”.
 
 ## Neutropenic food-safety screen (preliminary)
@@ -40,7 +43,8 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 Handling rules for this recipe:
 
-- **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
@@ -50,7 +54,8 @@ Handling rules for this recipe:
 | 300 g raw beet, peeled and grated | 300.0 | Beets, raw (`11080`) | 0.17 | 0.510 |
 | 150 g raw apple with skin, grated | 150.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.255 |
 | 20 g (4 tsp) bottled lime juice (commercially pasteurized — not fresh-squeezed) | 20.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.046 |
-| **Whole batch** | **470** | | | **0.811** |
-| **Per serving (÷ 4)** | **≈ 118** | | | **0.203** |
+| 200 g water (simmering liquid; stays in the relish) | 200.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **670** | | | **0.811** |
+| **Per serving (÷ 4)** | **≈ 168** | | | **0.203** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

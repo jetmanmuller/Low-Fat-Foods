@@ -10,7 +10,7 @@
 |---|---|
 | **Category** | Sides & Salads |
 | **Servings** | 6 — ~3/4 cup |
-| **One serving is** | 1/6 of the whole batch (≈ 168 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/6 of the whole batch (≈ 170 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -26,11 +26,17 @@
 - 1 Tbsp vinegar, cider (15 g)
 - 2 tsp leaves thyme, fresh (2 g)
 - 1/4 tsp salt, table (1.5 g)
+- up to 1 Tbsp (15 g) water, if needed
 
 ## Method
 
 1. Cut the carrots, parsnips, sweet potato and red onion into chunks. Toss with the maple syrup, cider vinegar, thyme and salt.
-2. Roast on parchment at 425 °F for 35–40 min, stirring twice. Add a splash of water if it starts to scorch.
+2. Roast on parchment at 425 °F for 35–40 min, stirring twice. If it starts to scorch, sprinkle on up to the 15 g (1 Tbsp) water.
+
+## Auditor changes vs. the submitted version
+
+- Neutropenia: added “up to 1 Tbsp (15 g) water, if needed” (USDA `14411`), used in the cooking step.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -39,6 +45,7 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 Handling rules for this recipe:
 
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
 ## Fat audit (USDA SR28, line by line)
@@ -53,7 +60,8 @@ Handling rules for this recipe:
 | 1 Tbsp vinegar, cider (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 2 tsp leaves thyme, fresh (2 g) | 2.0 | Thyme, fresh (`02049`) | 1.68 | 0.034 |
 | 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| **Whole batch** | **1006** | | | **1.763** |
-| **Per serving (÷ 6)** | **≈ 168** | | | **0.294** |
+| up to 1 Tbsp (15 g) water, if needed | 15.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **1022** | | | **1.763** |
+| **Per serving (÷ 6)** | **≈ 170** | | | **0.294** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

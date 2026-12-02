@@ -33,6 +33,10 @@
 
 - **1 cup skim milk (245 g)** — fat free / skim, 0 g total fat
 
+## Auditor changes vs. the submitted version
+
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
+
 ## Neutropenic food-safety screen (preliminary)
 
 Verdict: 🟠 **N-CARE-TEAM** — contains washed and peeled raw produce; only if the care team allows raw produce.

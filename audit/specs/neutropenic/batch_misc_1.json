@@ -39,9 +39,20 @@
    [
     "Meanwhile toss the remaining ingredients and let the salsa stand 10–15 minutes.",
     "Meanwhile simmer the remaining ingredients with 2 Tbsp water in a covered nonstick pan for 6–8 minutes, until the zucchini and tomato are soft and the salsa bubbles all over (a warm cooked salsa)."
+   ],
+   [
+    "with 2 Tbsp water",
+    "with the 30 g (2 Tbsp) water"
    ]
   ],
-  "raw_ndbs": []
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "2 Tbsp (30 g) water",
+    "14411",
+    30
+   ]
+  ]
  },
  "basil-tomatoes-over-rice": {
   "step_edits": [
@@ -103,10 +114,21 @@
    [
     "Combine everything and let stand 10–15 minutes before serving. Keeps 2 days refrigerated.",
     "Simmer everything with 2 Tbsp water in a covered nonstick pan for 6–8 minutes, until the zucchini is soft and the salsa bubbles all over. Cool quickly in a shallow covered container in the fridge; use within 2 days."
+   ],
+   [
+    "with 2 Tbsp water",
+    "with the 30 g (2 Tbsp) water"
    ]
   ],
   "raw_ndbs": [],
-  "title": "Cooked Tomato-Zucchini Salsa"
+  "title": "Cooked Tomato-Zucchini Salsa",
+  "add_ingredients": [
+   [
+    "2 Tbsp (30 g) water",
+    "14411",
+    30
+   ]
+  ]
  },
  "peach-ripple-yogurt-cup": {
   "step_edits": [],
@@ -168,7 +190,8 @@
   "notes": [
    "Use egg whites labelled pasteurized (carton or pasteurized shell eggs). The long bake dries the kisses right through."
   ],
-  "care_team": "Small dry meringues can't be probed with a thermometer, so the 160 °F egg rule can't be verified from bake time. Make them only with whites labelled pasteurized and only if the care team accepts that (D26)."
+  "care_team": "Small dry meringues can't be probed with a thermometer, so the 160 °F egg rule can't be verified from bake time. Make them only with whites labelled pasteurized and only if the care team accepts that (D26).",
+  "care_team_headline": "egg whites can't be thermometer-checked to 160 °F, so this needs whites labelled pasteurized"
  },
  "concord-grape-granita": {
   "step_edits": [],
@@ -267,18 +290,40 @@
    [
     "Split, fluff, season, and top with yogurt, salsa and scallions.",
     "Split, fluff, season with the salt and pepper and return to the oven for 5 minutes. Meanwhile microwave the scallions with 1 tsp water, covered, for 30–40 seconds until wilted and steaming. Top the potato with the yogurt, salsa (jarred, shelf-stable only) and scallions."
+   ],
+   [
+    "with 1 tsp water",
+    "with the 5 g (1 tsp) water"
    ]
   ],
-  "raw_ndbs": []
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "1 tsp (5 g) water",
+    "14411",
+    5
+   ]
+  ]
  },
  "adzuki-bean-rice-bowl-pico": {
   "step_edits": [
    [
     "Pico: combine tomatoes, onion, cilantro, jalapeño, lime juice, pinch of salt.",
     "Cooked pico: simmer the tomatoes, onion, cilantro, jalapeño, lime juice and a pinch of salt in a covered nonstick pan for 6–8 minutes, until soft and bubbling."
+   ],
+   [
+    "a splash of water",
+    "the 15 g (1 Tbsp) water"
    ]
   ],
-  "raw_ndbs": []
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "1 Tbsp (15 g) water",
+    "14411",
+    15
+   ]
+  ]
  },
  "lentil-vegetable-soup": {
   "step_edits": [
@@ -320,9 +365,20 @@
    [
     "Whisk everything; thin with more skim milk as needed. Keeps 4 days refrigerated.",
     "Simmer the dill, garlic powder and lemon juice with 2 Tbsp water in a small pan for 1 minute; cool in the fridge. Whisk it into the remaining ingredients; thin with more skim milk as needed. Keep refrigerated and use within 2 days."
+   ],
+   [
+    "with 2 Tbsp water",
+    "with the 30 g (2 Tbsp) water"
    ]
   ],
-  "raw_ndbs": []
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "2 Tbsp (30 g) water",
+    "14411",
+    30
+   ]
+  ]
  },
  "skim-yogurt-ranch": {
   "step_edits": [
@@ -333,9 +389,20 @@
    [
     "Keeps 5 days refrigerated.",
     "Keep refrigerated and use within 2 days. Serve as a dip only with cooked vegetables, unless the care team allows washed raw produce."
+   ],
+   [
+    "with 2 Tbsp water",
+    "with the 30 g (2 Tbsp) water"
    ]
   ],
-  "raw_ndbs": []
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "2 Tbsp (30 g) water",
+    "14411",
+    30
+   ]
+  ]
  },
  "raspberry-balsamic-vinaigrette": {
   "step_edits": [
@@ -381,6 +448,10 @@
    [
     "Grate the cucumber, salt it, and squeeze it dry in a towel.",
     "Wash the whole cucumber under running water, peel it, grate it, salt it and squeeze it dry in a clean towel."
+   ],
+   [
+    "and 1 Tbsp water",
+    "and the 15 g (1 Tbsp) water"
    ]
   ],
   "raw_ndbs": [
@@ -391,7 +462,14 @@
   ],
   "swap": {
    "11205": "11206"
-  }
+  },
+  "add_ingredients": [
+   [
+    "1 Tbsp (15 g) water",
+    "14411",
+    15
+   ]
+  ]
  },
  "thousand-island-dressing": {
   "step_edits": [
@@ -555,11 +633,22 @@
    [
     "Muddle strawberries and mint; top with sparkling water and ice. Strain if desired.",
     "Simmer the strawberries and mint with 2 Tbsp water in a small covered pan for 5 minutes; cool and chill, then strain. Top with sparkling water and ice."
+   ],
+   [
+    "with 2 Tbsp water",
+    "with the 30 g (2 Tbsp) water"
    ]
   ],
   "raw_ndbs": [],
   "notes": [
    "Neutropenia: made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water)."
+  ],
+  "add_ingredients": [
+   [
+    "2 Tbsp (30 g) water for cooking the strawberries",
+    "14411",
+    30
+   ]
   ]
  },
  "skim-latte-steamer": {
@@ -576,7 +665,12 @@
   "raw_ndbs": []
  },
  "iced-citrus-black-tea-cooler": {
-  "step_edits": [],
+  "step_edits": [
+   [
+    "in 4 cups water",
+    "in 4 cups (948 g) water (counted as the 948 g brewed tea listed)"
+   ]
+  ],
   "raw_ndbs": [],
   "notes": [
    "Juices are pasteurized bottled/carton products (swapped automatically). Tea must be brewed with boiling water. Neutropenia: made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water)."
@@ -607,10 +701,21 @@
    [
     "Blend until smooth.",
     "Simmer the strawberries in a small covered pan with 1 Tbsp water for 5 minutes; chill quickly. Blend with the remaining ingredients until smooth."
+   ],
+   [
+    "with 1 Tbsp water",
+    "with the 15 g (1 Tbsp) water"
    ]
   ],
   "raw_ndbs": [
    "09040"
+  ],
+  "add_ingredients": [
+   [
+    "1 Tbsp (15 g) water for cooking the strawberries",
+    "14411",
+    15
+   ]
   ]
  },
  "cinnamon-baked-apple-chips": {

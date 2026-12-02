@@ -46,7 +46,6 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 - Fruit is baked until bubbling; corn flakes are a sealed shelf cereal (E9).
 
-- Fruit is baked until bubbling; corn flakes are a sealed shelf cereal (E9).
 
 Handling rules for this recipe:
 

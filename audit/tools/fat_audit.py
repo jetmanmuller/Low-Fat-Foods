@@ -366,6 +366,10 @@ def apply_neutropenic_overlay(r):
             raise ValueError(f"{r.slug}: neutropenic ingredient text {old!r} not found")
         for i in hit:
             i.text = i.text.replace(old, new)
+    for txt, ndb, g in o.get("add_ingredients", []):
+        r.ingredients.append(I(txt, ndb, float(g)))
+        r.changes.append(f"Neutropenia: added “{txt}” (USDA `{ndb}`), used in the cooking step.")
+    method_before = list(r.steps)
     for old, new in o.get("step_edits", []):
         idx = [k for k, st in enumerate(r.steps) if old in st]
         if not idx:
@@ -375,11 +379,37 @@ def apply_neutropenic_overlay(r):
     for k in sorted(o.get("drop_steps", []), reverse=True):
         del r.steps[k]
     r.steps += o.get("add_steps", [])
+    if r.steps != method_before:
+        r.changes.append("Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).")
     if o.get("title"):
         r.changes.append(f"Neutropenia: retitled from “{r.title}”.")
         r.title = o["title"]
     if o.get("change"):
         r.changes.append("Neutropenia: " + o["change"])
+
+
+_WATER_RE = _re.compile(r"(?<![\d.])(\d+(?:\.\d+)?)\s*g\s+(?:of\s+)?(?:the\s+)?(?:measured\s+)?(?:\w+\s+)?water\b", _re.I)
+WATER_NDBS = {"14411", "14429", "14555"}
+
+
+def water_mismatches(r):
+    """Water named in the Method that is not on the ingredient list.
+    Gram amounts must match a water line (or the sum of all of them); spoon/cup or unmeasured amounts
+    ("2 Tbsp water", "a splash of water") need some water line unless the step says the water is counted
+    in a cooked/brewed weight. Washing, soaking-and-draining and mold-release water are ignored."""
+    have = [i.grams for i in r.ingredients if i.ndb in WATER_NDBS]
+    ok = set(round(g, 1) for g in have) | {round(sum(have), 1)}
+    bad, ms = [], []
+    for st in r.steps:
+        if "counted" in st:
+            continue
+        ms += list(_WATER_RE.finditer(st))
+        if not have and _re.search(r"(tsp|Tbsp|cups?|splash|spoonful|as needed)\b[^.]{0,15}\bwater\b", st, _re.I):
+            bad.append(st[:60])
+    gs = [float(m.group(1)) for m in ms]
+    if gs and round(sum(gs), 1) not in ok and any(round(g, 1) not in ok for g in gs):
+        bad += [m.group(0) for m in ms]
+    return bad
 
 
 def load_specs():
@@ -396,6 +426,9 @@ def load_specs():
         for r in getattr(mod, "RECIPES", []):
             r._batch = name
             apply_neutropenic_overlay(r)
+            if any(c.startswith("Neutropenia") for c in r.changes):
+                r.changes = [_re.sub(r"^None — passed as (\w+)", r"Fat audit: no fat changes needed (passed as \1). "
+                                     r"The neutropenia changes below were made afterwards", c) for c in r.changes]
             approved.append(r)
         for r in getattr(mod, "REJECTED", []):
             r._batch = name
@@ -479,7 +512,7 @@ def render_recipe(r: Recipe):
     v = r.verdict()
     ns = nfs.screen(r, usda())
     out = [f"# {r.title}", "", nfs.HOLD_BANNER.format(rel="../../"), "",
-           f"**Neutropenic screen:** {nfs.BADGE[ns['verdict']]}. *(source: {ns['source']})*", ""]
+           f"**Neutropenic screen:** {nfs.badge(ns)}. *(source: {ns['source']})*", ""]
     out.append(f"**Fat screen:** {badge(v)} — estimated **{g(t['fat'], 2)} g total fat** per serving "
                f"· saturated fat {g(t['sat'], 2)} g · cholesterol "
                f"{(g(t['chol'], 1) + ' mg') if t['chol'] is not None else 'not listed in USDA for every ingredient'}")
@@ -524,7 +557,7 @@ def render_recipe(r: Recipe):
         out += [f"- {c}" for c in r.changes]
     if r.notes:
         out += ["", "## Notes", ""] + [f"- {n}" for n in r.notes]
-    out += ["", "## Neutropenic food-safety screen (preliminary)", "", f"Verdict: {nfs.BADGE[ns['verdict']]}.", ""]
+    out += ["", "## Neutropenic food-safety screen (preliminary)", "", f"Verdict: {nfs.badge(ns)}.", ""]
     if ns["items"]:
         out += ["Items eaten without being cooked in this recipe:", ""]
         out += [f"- {t} — class **{c}**" + (f" ({how})" if how != "raw" else "") + (f"; {note}" if note else "")
@@ -534,7 +567,8 @@ def render_recipe(r: Recipe):
         out += [f"- {x}" for x in ns["reasons"]] + [""]
     man = nfs.handling().get(r.slug, {})
     for n in (man.get("notes") or []):
-        out.append(f"- {n}")
+        if n not in ns["reasons"]:
+            out.append(f"- {n}")
     out += ["", "Handling rules for this recipe:", ""] + [f"- {x}" for x in nfs.handling_lines(r)]
     out += ["", "## Fat audit (USDA SR28, line by line)", "", ingredient_table(r), "", DISCLAIMER, ""]
     return "\n".join(out)

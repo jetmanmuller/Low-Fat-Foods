@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) |
 | **Servings** | 1 — 1 medium potato |
-| **One serving is** | 1/1 of the whole batch (≈ 296 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/1 of the whole batch (≈ 301 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent B (B2) — auditor-revised |
 | **Original source** | `research/agent-B-recipes-computed.md` (branch `arena/481f69e4-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -25,11 +25,12 @@
 - 1/4 cup salsa
 - 2 Tbsp sliced scallions
 - pinch salt + black pepper
+- 1 tsp (5 g) water
 
 ## Method
 
 1. Bake the potato at 425 °F for 45–60 minutes (pierce skin; no oil).
-2. Split, fluff, season with the salt and pepper and return to the oven for 5 minutes. Meanwhile microwave the scallions with 1 tsp water, covered, for 30–40 seconds until wilted and steaming. Top the potato with the yogurt, salsa (jarred, shelf-stable only) and scallions.
+2. Split, fluff, season with the salt and pepper and return to the oven for 5 minutes. Meanwhile microwave the scallions with the 5 g (1 tsp) water, covered, for 30–40 seconds until wilted and steaming. Top the potato with the yogurt, salsa (jarred, shelf-stable only) and scallions.
 
 ## Label checks (required when shopping)
 
@@ -38,6 +39,8 @@
 ## Auditor changes vs. the submitted version
 
 - Broccoli removed; generic nonfat Greek yogurt (0.39) → plain nonfat yogurt (0.18).
+- Neutropenia: added “1 tsp (5 g) water” (USDA `14411`), used in the cooking step.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -48,6 +51,7 @@ Handling rules for this recipe:
 
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
@@ -60,7 +64,8 @@ Handling rules for this recipe:
 | 1/4 cup salsa | 65.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.111 |
 | 2 Tbsp sliced scallions | 12.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.023 |
 | pinch salt + black pepper | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
-| **Whole batch** | **296** | | | **0.448** |
-| **Per serving (÷ 1)** | **≈ 296** | | | **0.448** |
+| 1 tsp (5 g) water | 5.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **301** | | | **0.448** |
+| **Per serving (÷ 1)** | **≈ 301** | | | **0.448** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

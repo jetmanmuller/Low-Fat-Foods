@@ -28,7 +28,7 @@
 
 ## Label checks (required when shopping)
 
-- **1 cup (253 g) 100% Concord grape juice** — 100% juice, 0 g fat
+- **1 cup (253 g) 100% Concord grape juice** — 100% juice, labelled pasteurized (or shelf-stable bottled), sealed; 0 g fat
 
 ## Auditor changes vs. the submitted version
 
@@ -40,10 +40,10 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 - Neutropenia: made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water).
 
-- Neutropenia: made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water).
 
 Handling rules for this recipe:
 
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 
 ## Fat audit (USDA SR28, line by line)

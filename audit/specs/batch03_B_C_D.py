@@ -161,7 +161,7 @@ RECIPES = [
         slug="concord-grape-granita", title="Concord Grape Granita",
         category="desserts", servings=4, serving_desc="≈ ⅓ cup shaved ice", origin="Agent D (D5)", source_url=D_FILE,
         ingredients=[
-            I("1 cup (253 g) 100% Concord grape juice", "09130", 253, label="100% juice, 0 g fat"),
+            I("1 cup (253 g) 100% Concord grape juice", "09130", 253, label="100% juice, labelled pasteurized (or shelf-stable bottled), sealed; 0 g fat"),
             I("1/2 cup (118 g) water", "14411", 118),
         ],
         steps=["Stir juice and water in a shallow metal pan; freeze.",

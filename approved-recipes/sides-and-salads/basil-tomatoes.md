@@ -31,7 +31,8 @@
 
 ## Auditor changes vs. the submitted version
 
-- None — passed as published.
+- Fat audit: no fat changes needed (passed as published). The neutropenia changes below were made afterwards.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - Neutropenia: retitled from “Garlic-Basil Marinated Tomatoes”.
 
 ## Neutropenic food-safety screen (preliminary)

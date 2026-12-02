@@ -40,12 +40,11 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 - Use jarred prepared horseradish (shelf-stable/refrigerated commercial), not freshly grated root.
 
-- Use jarred prepared horseradish (shelf-stable/refrigerated commercial), not freshly grated root.
 
 Handling rules for this recipe:
 
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
-- **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 
 ## Fat audit (USDA SR28, line by line)
 

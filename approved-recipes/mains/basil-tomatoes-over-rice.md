@@ -37,6 +37,7 @@ Salted tomatoes make their own 'dressing' that soaks into the rice.
 ## Auditor changes vs. the submitted version
 
 - Rice reduced from ¾ cup to ½ cup per serving (submitted version computed 0.52 g).
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 

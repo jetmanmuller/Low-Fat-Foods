@@ -33,7 +33,6 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 - Neutropenia: use this blend only in dishes that are cooked after it is added — never sprinkle it on finished food (dried spices can carry Salmonella).
 
-- Neutropenia: use this blend only in dishes that are cooked after it is added — never sprinkle it on finished food (dried spices can carry Salmonella).
 
 Handling rules for this recipe:
 

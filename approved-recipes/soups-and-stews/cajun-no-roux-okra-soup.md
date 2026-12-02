@@ -51,7 +51,6 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 - Every ingredient simmers in the pot; finishers go in for the last 2 minutes (E9).
 
-- Every ingredient simmers in the pot; finishers go in for the last 2 minutes (E9).
 
 Handling rules for this recipe:
 

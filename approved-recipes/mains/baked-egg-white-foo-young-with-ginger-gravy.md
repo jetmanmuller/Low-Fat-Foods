@@ -39,6 +39,7 @@
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: removed 1 cup bean sprouts mung beans, mature seeds (104 g).
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -46,7 +47,6 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 - Raw mung bean sprouts are OUT for neutropenia (removed).
 
-- Raw mung bean sprouts are OUT for neutropenia (removed).
 
 Handling rules for this recipe:
 

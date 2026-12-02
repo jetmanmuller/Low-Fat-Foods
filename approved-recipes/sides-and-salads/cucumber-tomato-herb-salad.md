@@ -41,9 +41,10 @@ Sweet-sour dressing clings to the vegetables without oil; resting lets the onion
 
 ## Auditor changes vs. the submitted version
 
-- None — passed as submitted.
+- Fat audit: no fat changes needed (passed as submitted). The neutropenia changes below were made afterwards.
 - Neutropenia: “1 Tbsp lemon juice” → bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (USDA `09153`); fat recomputed.
 - Neutropenia: “2 cucumbers (8 in), sliced” → “2 cucumbers (8 in), sliced” (USDA `11206`).
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -57,12 +58,11 @@ Items eaten without being cooked in this recipe:
 
 - Raw cucumber, tomato and onion remain, so this is for patients whose care team allows washed raw produce. The herbs and spices are now cooked into the dressing.
 
-- Raw cucumber, tomato and onion remain, so this is for patients whose care team allows washed raw produce. The herbs and spices are now cooked into the dressing.
 
 Handling rules for this recipe:
 
 - **Honey:** commercially pasteurized honey only (check the label). Raw or unpasteurized honey is out.
-- **Juice:** commercially pasteurized bottled or carton juice only, never fresh-squeezed. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 

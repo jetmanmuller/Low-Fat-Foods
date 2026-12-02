@@ -58,7 +58,6 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 - Finishers (salt, pepper, vinegar/bottled citrus, fresh herbs) now simmer for the last 2 minutes instead of being stirred in off the heat.
 
-- Finishers (salt, pepper, vinegar/bottled citrus, fresh herbs) now simmer for the last 2 minutes instead of being stirred in off the heat.
 
 Handling rules for this recipe:
 

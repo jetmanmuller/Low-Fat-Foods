@@ -33,6 +33,10 @@
 2. Fold in the cooked wild rice, parsley and salt. Bake covered at 350 °F for 20–25 min, until 165 °F in the center.
 3. Regular bread stuffing runs 3–4 g of fat per 100 g even before butter, because bread itself is 3.3 %.
 
+## Auditor changes vs. the submitted version
+
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
+
 ## Neutropenic food-safety screen (preliminary)
 
 Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.

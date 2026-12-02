@@ -42,6 +42,7 @@ Classic gazpacho uses ¼ cup olive oil — the vinegar and very ripe tomatoes ca
 ## Auditor changes vs. the submitted version
 
 - Red → green bell pepper (0.17 vs 0.30 g/100 g); 6 → 8 servings of ¾ cup; added salt.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - Neutropenia: retitled from “No-Oil Gazpacho”.
 
 ## Neutropenic food-safety screen (preliminary)
@@ -51,6 +52,7 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 
 Handling rules for this recipe:
 
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 

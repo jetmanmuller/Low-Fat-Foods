@@ -42,13 +42,16 @@
 - **4 large egg whites (132 g)** — 100% egg whites — never whole eggs or yolk
 - **2 Tbsp low-sodium soy sauce (32 g)** — low-sodium soy sauce, 0 g fat, no sesame oil
 
+## Auditor changes vs. the submitted version
+
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
+
 ## Neutropenic food-safety screen (preliminary)
 
 Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
 - Cooked rice: refrigerate within 1 hour of cooking in a shallow covered container and use within 24 hours (Bacillus cereus risk); reheat until steaming hot.
 
-- Cooked rice: refrigerate within 1 hour of cooking in a shallow covered container and use within 24 hours (Bacillus cereus risk); reheat until steaming hot.
 
 Handling rules for this recipe:
 

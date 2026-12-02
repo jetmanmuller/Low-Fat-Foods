@@ -14,7 +14,7 @@ A no-yolk, no-oil take on shakshuka.
 |---|---|
 | **Category** | Breakfast |
 | **Servings** | 1 — 1 plate |
-| **One serving is** | 1/1 of the whole batch (≈ 218 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/1 of the whole batch (≈ 233 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent D (D2) (Recipe 2) |
 | **Original source** | `research/agent-D-original-recipes.md` on branch `arena/0df6a083-low-fat-foods` |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -25,10 +25,11 @@ A no-yolk, no-oil take on shakshuka.
 - 1/2 cup (126 g) no-salt-added diced tomatoes
 - 6 Tbsp (92 g) 100% liquid egg whites
 - 0.1 g (a small pinch) black pepper
+- up to 1 Tbsp (15 g) water, if needed
 
 ## Method
 
-1. Simmer tomatoes with the pepper in a small covered nonstick pan 4–5 minutes; add a spoonful of water if they stick.
+1. Simmer tomatoes with the pepper in a small covered nonstick pan 4–5 minutes; add up to the 15 g (1 Tbsp) water if they stick.
 2. Make a well and pour in the egg whites. Cover and cook gently until they reach 160 °F throughout.
 3. Spoon the tomato sauce over the top.
 
@@ -40,6 +41,8 @@ A no-yolk, no-oil take on shakshuka.
 ## Auditor changes vs. the submitted version
 
 - Optional smoked paprika / oregano removed (13 g and 4 g fat/100 g) to keep margin.
+- Neutropenia: added “up to 1 Tbsp (15 g) water, if needed” (USDA `14411`), used in the cooking step.
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -49,6 +52,7 @@ Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the 
 Handling rules for this recipe:
 
 - **Egg whites:** use whites labelled pasteurized (carton or pasteurized shell eggs) and cook until firm and 160 °F (71 °C), checked with a food thermometer where the food is thick enough. No raw batter or meringue tasting.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
@@ -59,7 +63,8 @@ Handling rules for this recipe:
 | 1/2 cup (126 g) no-salt-added diced tomatoes | 126.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.315 |
 | 6 Tbsp (92 g) 100% liquid egg whites | 92.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.156 |
 | 0.1 g (a small pinch) black pepper | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
-| **Whole batch** | **218** | | | **0.475** |
-| **Per serving (÷ 1)** | **≈ 218** | | | **0.475** |
+| up to 1 Tbsp (15 g) water, if needed | 15.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **233** | | | **0.475** |
+| **Per serving (÷ 1)** | **≈ 233** | | | **0.475** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.
