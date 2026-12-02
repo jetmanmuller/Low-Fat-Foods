@@ -82,14 +82,14 @@ pasteurized yogurt pops. Freezing adds no raw produce. E6's rule would hold thes
 | raw COOK: Celery | 1 |
 | raw COOK: Radishes | 1 |
 | raw-vegetable dippers are recommended | 1 |
-| raw NEVER-RAW: Melons, honeydew | 1 |
 | raw COOK: Grapes | 1 |
+| raw NEVER-RAW: Melons, honeydew | 1 |
 | raw NEVER-RAW: Spinach | 1 |
 | raw OUT: Mung beans | 1 |
 
-### Cross-check against E's NFS-edited pages @ a8e22c4
+### Cross-check against E's NFS-edited pages @ c5afa57
 
-E's final verdicts: N-CARE-TEAM 13, N-HOLD 6, N-OK 177. B's after-fix estimate and E's verdict agree on **192 of 196** recipes.
+E's final verdicts: N-CARE-TEAM 11, N-HOLD 6, N-OK 176, REPLACED 3. Of the 193 pages still present, B's after-fix estimate and E's verdict agree on **189**. E removed 3 pages and replaced them with cooked variants (apple-spearmint-lime-slush → cooked-apple-spearmint-lime-cup; orange-carrot-ginger-cooler → cooked-orange-carrot-ginger-puree; cucumber-radish-spearmint-crunch → cooked-cucumber-radish-spearmint-side). B checked those variants in [`agent-B-new-pages-nfs-crosscheck.md`](agent-B-new-pages-nfs-crosscheck.md) and agrees they are N-OK.
 
 | Recipe | E verdict | B after-fix | Comment |
 |---|---|---|---|

@@ -100,6 +100,10 @@ _set("SHELF*", "19296")  # honey: SHELF only with the commercial-pasteurized lab
 _set("SHELF", "11028", "11439", "11547", "20050")     # canned bamboo shoots, sauerkraut, tomato puree; dry rice (always cooked)
 _set("NEVER-RAW", "11266", "11092", "11241")          # crimini mushrooms; frozen broccoli; kohlrabi (crucifer)
 _set("COOK", "11603", "11280", "11435", "11430", "11487", "02017")  # jicama, frozen okra, rutabaga, daikon, frozen butternut, dried dill
+# Seen in E's post-B11 imports (agent_b_new_pages_check.py)
+_set("SHELF", "20030")                                # canned hominy
+_set("NEVER-RAW", "11252")                            # iceberg lettuce (leafy green)
+_set("COOK", "11278")                                 # okra, raw
 
 SWAPS = {"09152": ("09153", "lemon juice, bottled"), "09160": ("09161", "lime juice, bottled"),
          "09206": ("09209", "orange juice, chilled pasteurized")}
@@ -225,7 +229,7 @@ def main() -> None:
     xdiff = []
     for r in records:
         if r["slug"] not in xpages:
-            r["e_nfs"] = None
+            r["e_nfs"] = "REPLACED"
             continue
         xt = git("show", f"{XREF}:{xpages[r['slug']]}")
         m = re.search(r"\*\*Neutropenic screen:\*\* \S+ \*\*(N-[A-Z-]+)", xt)
@@ -295,9 +299,17 @@ def main() -> None:
     md += [f"| {k} | {v} |" for k, v in hr.most_common()] + [""]
 
     ecnt = Counter(r["e_nfs"] for r in records)
+    REPLACED_BY = {"apple-spearmint-lime-slush": "cooked-apple-spearmint-lime-cup",
+                   "orange-carrot-ginger-cooler": "cooked-orange-carrot-ginger-puree",
+                   "cucumber-radish-spearmint-crunch": "cooked-cucumber-radish-spearmint-side"}
+    REPLACED_BY = {k: v for k, v in REPLACED_BY.items() if any(r["slug"] == k and r["e_nfs"] == "REPLACED" for r in records)}
     md += [f"### Cross-check against E's NFS-edited pages @ {xhead}", "",
            f"E's final verdicts: " + ", ".join(f"{k} {v}" for k, v in sorted(ecnt.items(), key=lambda kv: str(kv[0]))) + ". "
-           f"B's after-fix estimate and E's verdict agree on **{len(records) - len(xdiff)} of {len(records)}** recipes.", "",
+           f"Of the {len(records) - ecnt['REPLACED']} pages still present, B's after-fix estimate and E's verdict agree on "
+           f"**{len(records) - ecnt['REPLACED'] - len(xdiff)}**. "
+           f"E removed {ecnt['REPLACED']} pages and replaced them with cooked variants (" +
+           "; ".join(f"{k} → {v}" for k, v in REPLACED_BY.items()) + "). B checked those variants in "
+           "[`agent-B-new-pages-nfs-crosscheck.md`](agent-B-new-pages-nfs-crosscheck.md) and agrees they are N-OK.", "",
            "| Recipe | E verdict | B after-fix | Comment |", "|---|---|---|---|"]
     XC = {"lemon-meringue-kisses": "B: 160 °F not verified (D26) → care team",
           "apple-spearmint-lime-slush": "E kept washed/peeled raw apple (care team); B proposed applesauce (N-OK). Both valid",

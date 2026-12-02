@@ -1,7 +1,7 @@
 {
  "source_ref": "364697f",
  "source_commit": "364697f",
- "crosscheck_commit": "a8e22c4",
+ "crosscheck_commit": "c5afa57",
  "count": 196,
  "schema": "E6 + extras",
  "records": [
@@ -1539,7 +1539,7 @@
    "fat_per_serving_after_swaps": 0.2,
    "dry_basis_now": null,
    "dry_basis_after_swaps": null,
-   "e_nfs": "N-OK"
+   "e_nfs": "REPLACED"
   },
   {
    "slug": "cucumber-mint-lime-agua-fresca",
@@ -1746,7 +1746,7 @@
    "fat_per_serving_after_swaps": null,
    "dry_basis_now": null,
    "dry_basis_after_swaps": null,
-   "e_nfs": "N-CARE-TEAM"
+   "e_nfs": "REPLACED"
   },
   {
    "slug": "peach-milk-slush",
@@ -5058,7 +5058,7 @@
    "fat_per_serving_after_swaps": 0.215,
    "dry_basis_now": null,
    "dry_basis_after_swaps": null,
-   "e_nfs": "N-CARE-TEAM"
+   "e_nfs": "REPLACED"
   },
   {
    "slug": "fat-free-layered-bean-dip",
