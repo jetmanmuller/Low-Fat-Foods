@@ -105,12 +105,12 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Ginger-Lime Mushroom Potato Bowl](mains/ginger-lime-mushroom-potato-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.43 g ⚠️ | 0.07 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-D3r-N |
 | [Spinach-Tomato Egg-White Skillet](mains/spinach-potato-egg-white-skillet.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.43 g ⚠️ | 0.06 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-D4r-N |
 | [Lentil-Stuffed Sweet Potatoes](mains/lentil-stuffed-sweet-potatoes.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.44 g ⚠️ | 0.10 g | ½ the batch by weight (≈ 1 potato's worth — potatoes vary) | Agent A (A9) |
+| [Ginger-Lime Rice-Noodle Vegetable Bowl](mains/ginger-lime-rice-noodle-vegetable-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.44 g ⚠️ | 0.08 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-M5-N |
 | [Creamy Crimini Couscous](mains/creamy-crimini-couscous.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.44 g ⚠️ | 0.13 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-Q3-N |
 | [Cold Soba Noodle Salad with Cucumber & Ginger](mains/cold-soba-noodle-salad-with-cucumber-and-ginger.md) | 🟠 N-CARE-TEAM | 🟡 FAT-FREE | 0.44 g ⚠️ | 0.08 g | ~1 1/4 cups (1/4 of batch) | Agent B (B3–B8) |
 | [Adzuki Bean & Rice Bowl with Pico de Gallo](mains/adzuki-bean-rice-bowl-pico.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.45 g ⚠️ | 0.11 g | 1/4 of batch: ~29 g (2 Tbsp) beans + 79 g (1/2 cup) rice + ~100 g pico; divide each component equally | Agent B (B3–B8) |
 | [Loaded Baked Potato (no butter, no cheese)](mains/loaded-baked-potato.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.45 g ⚠️ | 0.13 g | 1 medium potato | Agent B (B2) |
 | [Asparagus, White Bean & Potato Bowl](mains/asparagus-white-bean-potato-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.45 g ⚠️ | 0.13 g | ½ the batch | Agent A (A9) |
-| [Ginger-Lime Rice-Noodle Vegetable Bowl](mains/ginger-lime-rice-noodle-vegetable-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.08 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-M5-N |
 | [Sweet-Potato Egg-White Hash](mains/sweet-potato-egg-white-hash.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.08 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-M1-N |
 | [Tomato-Basil Rice (single serving)](mains/creamy-tomato-basil-rice.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.11 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-D1r-N |
 | [White Bean & Potato Hash](mains/white-bean-potato-hash.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.13 g | ½ the skillet (≈ 1½ cups) | Agent A (A9) |
@@ -119,7 +119,7 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Potato Egg-White Skillet](mains/potato-egg-white-skillet.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.08 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-M4-N |
 | [Ginger-Lime Glass Noodles with Egg-White Ribbons](mains/ginger-lime-glass-noodles-egg-white-ribbons.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.47 g ⚠️ | 0.09 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-M2-N |
 | [Couscous Cabbage Parcels (light main)](mains/couscous-cabbage-parcels.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.47 g ⚠️ | 0.11 g | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-G6-N |
-| [Kidney Bean & Sweet Potato Bowl](mains/kidney-bean-sweet-potato-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.49 g ⚠️ | 0.11 g | ½ the batch | Agent A (A9) |
+| [Kidney Bean & Sweet Potato Bowl](mains/kidney-bean-sweet-potato-bowl.md) | ✅ N-OK (prelim.) | 🟡 FAT-FREE | 0.48 g ⚠️ | 0.11 g | ½ the batch | Agent A (A9) |
 
 ## Sides & Salads
 

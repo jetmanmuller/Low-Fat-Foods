@@ -33,11 +33,15 @@
 ## Method
 
 1. Combine everything in a saucepan; simmer uncovered 15–20 min, stirring, until thick.
-2. Cool; keeps 2 weeks refrigerated. Use on oven-baked potato wedges, bean burgers, or grilled vegetables.
+2. Cool, then refrigerate within 2 hours and use within 2 days (care-team leftover rule), or as the care team allows; reheat only once. Freeze small portions if you need it to last longer. Use on oven-baked potato wedges, bean burgers, or grilled vegetables.
 
 ## Label checks (required when shopping)
 
 - **1 can (6 oz) canned** — no-salt-added tomato paste, 0 g fat, no oil
+
+## Auditor changes vs. the submitted version
+
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 

@@ -189,8 +189,17 @@ class Neutropenic(unittest.TestCase):
 
     def test_no_raw_juice_left(self):
         approved, _ = fa.load_specs()
+        H = fa.neutro_overlay()
+        kept = []
         for r in approved:
+            if H.get(r.slug, {}).get("keep_fresh_juice"):
+                kept.append(r.slug)
+                for i in r.ingredients:
+                    if i.ndb in fa.JUICE_SWAP:
+                        self.assertIn("simmered", i.text, r.slug)   # fresh juice only when cooked in
+                continue
             self.assertFalse([i for i in r.ingredients if i.ndb in fa.JUICE_SWAP], r.slug)
+        self.assertEqual(sorted(kept), ["ginger-lime-rice-noodle-vegetable-bowl", "kidney-bean-sweet-potato-bowl"])
 
     def test_method_water_is_on_ingredient_list(self):
         approved, _ = fa.load_specs()

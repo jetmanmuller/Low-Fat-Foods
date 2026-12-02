@@ -32,6 +32,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.06 | 0.017 | Noodles, chinese, cellophane or long rice (mung beans), dehydrated | `16082` | 5 |
 | 0.06 | 0.007 | Syrups, maple | `19353` | 8 |
 | 0.07 | 0.027 | Lemon juice from concentrate, canned or bottled | `09153` | 30 |
+| 0.07 | 0.008 | Lime juice, raw | `09160` | 2 |
 | 0.07 | 0.004 | Pears, canned, juice pack, solids and liquids | `09254` | 1 |
 | 0.08 | 0.056 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) | `01085` | 32 |
 | 0.08 | 0.006 | Pineapple, canned, juice pack, solids and liquids | `09268` | 3 |
@@ -102,7 +103,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.20 | 0.056 | Candies, marshmallows | `19116` | 1 |
 | 0.20 | 0.023 | Rice noodles, cooked | `20134` | 3 |
 | 0.22 | 0.050 | Beans, snap, green, raw | `11052` | 4 |
-| 0.23 | 0.026 | Lime juice, canned or bottled, unsweetened | `09161` | 42 |
+| 0.23 | 0.026 | Lime juice, canned or bottled, unsweetened | `09161` | 40 |
 | 0.24 | 0.145 | Yogurt, Greek, nonfat, plain, CHOBANI | `01314` | 2 |
 | 0.24 | 0.037 | Carrots, raw | `11124` | 24 |
 | 0.25 | 0.034 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added | `11885` | 21 |

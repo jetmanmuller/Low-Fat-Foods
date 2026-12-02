@@ -26,6 +26,11 @@
 
 1. Dry the fresh lemon zest at 200 °F for 20 min. Grind it with the pepper and garlic powder.
 2. Black pepper is 3.3 % fat and white pepper 2.1 %; at ¼ of the blend that is still trace per teaspoon.
+3. Cook it in only: add it before or during cooking and keep cooking at least 2 minutes after adding. Never sprinkle it on finished or uncooked food.
+
+## Auditor changes vs. the submitted version
+
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 

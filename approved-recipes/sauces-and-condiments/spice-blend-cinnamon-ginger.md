@@ -25,7 +25,11 @@
 ## Method
 
 1. Mix. Store-bought pumpkin pie spice is 12.6 % fat because of nutmeg and cloves. Cinnamon is 1.24 %, so this blend leans on it.
-2. Use in Cream of Rice, applesauce, baked pears and sweet potatoes.
+2. Cook it in only: stir it into Cream of Rice, applesauce, pears or sweet potatoes before or while they cook, and keep cooking at least 2 minutes after adding. Never sprinkle it on finished or uncooked food.
+
+## Auditor changes vs. the submitted version
+
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 

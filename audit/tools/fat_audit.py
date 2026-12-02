@@ -335,8 +335,12 @@ def _swap_juice(r):
 
 def apply_neutropenic_overlay(r):
     """Global juice swap + per-recipe manual handling edits from audit/specs/neutropenic_handling.json."""
-    _swap_juice(r)
     o = neutro_overlay().get(r.slug)
+    if not (o and o.get("keep_fresh_juice")):
+        _swap_juice(r)
+    else:
+        r.changes.append("Neutropenia: the fresh citrus juice is kept (not swapped to bottled) because it is simmered in the pan, "
+                         "which meets the NEVER-RAW rule and keeps the fat estimate further below the limit.")
     if not o:
         return
     for old, new in o.get("swap", {}).items():

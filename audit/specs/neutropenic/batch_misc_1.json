@@ -490,7 +490,12 @@
   "raw_ndbs": []
  },
  "molasses-tomato-bbq-sauce": {
-  "step_edits": [],
+  "step_edits": [
+   [
+    "Cool; keeps 2 weeks refrigerated.",
+    "Cool, then refrigerate within 2 hours and use within 2 days (care-team leftover rule), or as the care team allows; reheat only once. Freeze small portions if you need it to last longer."
+   ]
+  ],
   "raw_ndbs": []
  },
  "roasted-red-pepper-coulis": {
@@ -523,6 +528,10 @@
    [
     "Stir in the sugar and rest 1 h. Keeps 1 week.",
     "Cool, then chill. Keeps 1 week refrigerated."
+   ],
+   [
+    "Keeps 1 week refrigerated.",
+    "Then refrigerate within 2 hours and use within 2 days (care-team leftover rule), or as the care team allows; reheat only once."
    ]
   ],
   "raw_ndbs": [],
@@ -538,7 +547,12 @@
   "raw_ndbs": []
  },
  "homemade-ketchup": {
-  "step_edits": [],
+  "step_edits": [
+   [
+    "Cool and refrigerate up to 3 weeks.",
+    "Cool, then refrigerate within 2 hours and use within 2 days (care-team leftover rule), or as the care team allows; reheat only once. Freeze small portions if you need it to last longer."
+   ]
+  ],
   "raw_ndbs": []
  },
  "horseradish-cream": {
@@ -605,17 +619,30 @@
   "raw_ndbs": [],
   "notes": [
    "Neutropenia: use this blend only in dishes that are cooked after it is added — never sprinkle it on finished food (dried spices can carry Salmonella)."
+  ],
+  "add_steps": [
+   "Cook it in only: add it before or during cooking and keep cooking at least 2 minutes after adding. Never sprinkle it on finished or uncooked food."
   ]
  },
  "spice-blend-taco": {
-  "step_edits": [],
+  "step_edits": [
+   [
+    "Use 2 tsp per cup of beans.",
+    "Simmer 2 tsp per cup of beans with the beans for at least 5 minutes. Never sprinkle it on finished or uncooked food."
+   ]
+  ],
   "raw_ndbs": [],
   "notes": [
    "Neutropenia: use this blend only in dishes that are cooked after it is added — never sprinkle it on finished food (dried spices can carry Salmonella)."
   ]
  },
  "spice-blend-cinnamon-ginger": {
-  "step_edits": [],
+  "step_edits": [
+   [
+    "Use in Cream of Rice, applesauce, baked pears and sweet potatoes.",
+    "Cook it in only: stir it into Cream of Rice, applesauce, pears or sweet potatoes before or while they cook, and keep cooking at least 2 minutes after adding. Never sprinkle it on finished or uncooked food."
+   ]
+  ],
   "raw_ndbs": [],
   "notes": [
    "Neutropenia: use this blend only in dishes that are cooked after it is added — never sprinkle it on finished food (dried spices can carry Salmonella)."
@@ -626,6 +653,9 @@
   "raw_ndbs": [],
   "notes": [
    "Neutropenia: use this blend only in dishes that are cooked after it is added — never sprinkle it on finished food (dried spices can carry Salmonella)."
+  ],
+  "add_steps": [
+   "Cook it in only: add it before or during cooking and keep cooking at least 2 minutes after adding. Never sprinkle it on finished or uncooked food."
   ]
  },
  "strawberry-mint-sparkling-water": {

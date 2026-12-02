@@ -29,12 +29,16 @@
 
 ## Method
 
-1. Simmer everything 10 min, stirring, until thick. Cool and refrigerate up to 3 weeks.
+1. Simmer everything 10 min, stirring, until thick. Cool, then refrigerate within 2 hours and use within 2 days (care-team leftover rule), or as the care team allows; reheat only once. Freeze small portions if you need it to last longer.
 2. Allspice and cloves are 9–13 % fat, so this uses a pinch only.
 
 ## Label checks (required when shopping)
 
 - **1 can (6 oz) canned** — no-salt-added tomato paste, 0 g fat, no oil
+
+## Auditor changes vs. the submitted version
+
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 

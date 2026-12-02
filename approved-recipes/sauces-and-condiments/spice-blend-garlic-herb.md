@@ -30,6 +30,11 @@
 1. Mix and store airtight. Dry the lemon zest at 200 °F for 20 min first. The bulk is garlic powder (0.73 % fat) and onion powder (1.04 %), which are the lowest-fat dried seasonings.
 2. The dried herbs add flavor at about 4–5 % fat. Lemon peel is dried in a low oven.
 3. Avoid the seed spices: celery seed, mustard seed, cumin, coriander seed, nutmeg and mace are 15–36 % fat.
+4. Cook it in only: add it before or during cooking and keep cooking at least 2 minutes after adding. Never sprinkle it on finished or uncooked food.
+
+## Auditor changes vs. the submitted version
+
+- Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
 ## Neutropenic food-safety screen (preliminary)
 

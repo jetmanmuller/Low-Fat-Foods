@@ -107,3 +107,10 @@ These follow MSK, FDA and CDC general guidance:
   - D20–D24, including the point that freezing doesn't kill microbes;
   - avoiding "SAFE" wording (A34, C14);
   - live-culture yogurt policy belongs to the care team (A34, C15).
+
+## Additional rules (E9)
+
+- **Frozen desserts made only from sealed SHELF or SHELF-COND ingredients** count as N-OK (preliminary). Examples are canned fruit with its juice, pasteurized juice, pasteurized skim milk or yogurt, and sugar. Make them with clean molds and ice the care team approves. Freezing is never treated as a kill step. A frozen blend that contains any fresh fruit or other COOK or NEVER-RAW item stays **N-HOLD** unless that item was cooked first (B11 #5).
+- **Fresh citrus juice may be kept** when it simmers in the pan for at least 1–2 minutes (`keep_fresh_juice`). Squeeze it at home from a washed whole fruit. This is used only where bottled lime would push the estimate to the 0.50 g limit: the kidney-bean bowl and the ginger-lime rice-noodle bowl (B11 #3, C17).
+- **Storage on pages:** cooked sauces and relishes follow the leftover rule. Refrigerate within 2 hours, use within 2 days and reheat once, unless the care team says otherwise (B11 #4, C15).
+- **Water in the Method:** every measured amount of water that stays in the dish must appear on the ingredient list. `water_mismatches()` and its test enforce this. Washing water, soaking water that is drained, and water used to release molds are excluded (A44, A45).

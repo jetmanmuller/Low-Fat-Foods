@@ -26,7 +26,7 @@
 ## Method
 
 1. Wash the orange and cranberries. Pulse them (orange peel included, seeds removed) in a food processor until coarsely chopped, then simmer with the sugar in a covered pan for 8–10 minutes, until the berries pop and it bubbles all over.
-2. Cool, then chill. Keeps 1 week refrigerated.
+2. Cool, then chill. Then refrigerate within 2 hours and use within 2 days (care-team leftover rule), or as the care team allows; reheat only once.
 
 ## Auditor changes vs. the submitted version
 
