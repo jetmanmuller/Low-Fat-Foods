@@ -2,6 +2,8 @@
 
 Research snapshot: December 2, 2026. This is a practical starting list, **not an exhaustive inventory**; brands, formulations and serving sizes change. This is not individualized medical advice.
 
+**Audit status:** This is an initial research collection, not Agent E's approved recipe list. It includes published recipes with cocoa, whipped topping or cooking spray that Agent E's stricter project rules reject, even though their publishers report 0 g per serving. For oil-free, gram-measured proposals awaiting E's review, see [Agent A's soup and legume proposals](research/agent-a-soup-and-legume-proposals.md).
+
 ## What “0 g fat” actually means
 
 In the United States, a Nutrition Facts panel reports **0 g total fat if a serving contains less than 0.5 g**, not necessarily because it contains literally none ([21 CFR 101.9(c)(2)](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9)). The separate “fat free” claim also has conditions, including the relevant serving and reference amounts ([21 CFR 101.62](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-D/section-101.62)). FDA also rounds other nutrients, including saturated fat and cholesterol, under their own rules.
