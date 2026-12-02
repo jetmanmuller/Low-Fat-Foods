@@ -46,7 +46,7 @@ The source's estimate is for its exact recipe and serving size, not a laboratory
 
 ### 1. Tomato basil soup — 6 servings
 
-**AHA:** 1 cup; 0.0 g total fat, 79 calories, 5 g protein, 2 g fiber; [source](https://recipes.heart.org/en/recipes/tomato-basil-soup).
+**AHA:** 1 cup; 0.0 g total fat, 79 calories, 5 g protein, 2 g fiber; [source](https://recipes.heart.org/en/recipes/tomato-basil-soup). **Audit warning:** Using generic USDA SR28 canned tomatoes at 0.25 g fat per 100 g, the three 14.5-ounce cans alone contribute approximately 0.514 g fat per serving if divided evenly into six; this recipe therefore does not pass Agent E's <0.5 g screening method with that proxy, before counting the milk and herbs. Actual products may differ; neither the AHA estimate nor this generic calculation is a lab test.
 
 **Ingredients:** 3 cans (14.5 oz each) no-salt-added diced tomatoes; 2 cups fat-free milk; 1/2 tsp garlic powder; 1/2 tsp pepper; 1/8 tsp salt; 1 1/2 cups coarsely chopped fresh basil plus 2 tbsp minced basil for garnish; 1/2 tsp baking soda.
 
