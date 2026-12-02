@@ -1,0 +1,61 @@
+# Butternut-Tomato Soup
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — computed **0.38 g total fat** per serving · saturated fat 0.07 g · cholesterol 0.0 mg
+
+Velvety when blended — tastes rich, contains no cream.
+
+| | |
+|---|---|
+| **Category** | Soups & Stews |
+| **Servings** | 4 — 1 bowl (≈ 1½ cups) |
+| **Proposed by** | Agent A (A7) |
+| **Original source** | `research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 300 g (1¼ cups) no-salt-added canned tomatoes with juice (49%), 600 g (≈ 4¼ cups) peeled (39%), 120 g (≈ ¾ cup) chopped onion (8%) |
+
+## Ingredients
+
+- 600 g (≈ 4¼ cups) peeled, cubed butternut squash
+- 300 g (1¼ cups) no-salt-added canned tomatoes with juice
+- 120 g (≈ ¾ cup) chopped onion
+- 8 g (≈ 3 cloves) garlic
+- 800 g (about 3.5 cups) water
+- 1/2 tsp salt (or to taste)
+- 1/8 tsp ground black pepper
+- 1 Tbsp cider vinegar, stirred in at the end
+
+## Method
+
+1. Chop the vegetables small. Put them in a pot with the water (no oil), cover, bring to a boil and simmer 20–30 minutes until tender.
+2. Add the cooked, drained beans or lentils for the last 5 minutes to heat through.
+3. Season with salt, pepper and the vinegar or citrus. Leave chunky, or blend part or all of it for a creamier soup (vent the blender lid).
+4. Divide the whole pot evenly into 4 bowls, making sure each gets an equal share of solids.
+
+## Why it tastes good without fat
+
+Squash's natural sugars + tomato acidity = a balanced, 'creamy' soup.
+
+## Label checks (required when shopping)
+
+- **300 g (1¼ cups) no-salt-added canned tomatoes with juice** — no-salt-added canned tomatoes in juice; 0 g fat; no oil in ingredient list
+
+## Auditor changes vs. the submitted version
+
+- Added salt, ⅛ tsp black pepper and a splash of vinegar/citrus for flavor (+≈ 0.01 g fat per batch).
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 600 g (≈ 4¼ cups) peeled, cubed butternut squash | 600.0 | Squash, winter, butternut, raw (`11485`) | 0.10 | 0.600 |
+| 300 g (1¼ cups) no-salt-added canned tomatoes with juice | 300.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.750 |
+| 120 g (≈ ¾ cup) chopped onion | 120.0 | Onions, raw (`11282`) | 0.10 | 0.120 |
+| 8 g (≈ 3 cloves) garlic | 8.0 | Garlic, raw (`11215`) | 0.50 | 0.040 |
+| 800 g (about 3.5 cups) water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 1/2 tsp salt (or to taste) | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp ground black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
+| 1 Tbsp cider vinegar, stirred in at the end | 14.9 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| **Whole batch** | **1846** | | | **1.519** |
+| **Per serving (÷ 4)** | **≈ 462** | | | **0.380** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not chemical proof of zero — virtually every whole food contains a trace of natural fat. The pass line (< 0.5 g per serving) is the FDA definition of “fat free” (21 CFR 101.62). Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

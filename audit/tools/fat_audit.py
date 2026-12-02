@@ -157,6 +157,8 @@ class Recipe:
 # ---------------------------------------------------------------------------
 def load_specs():
     approved, rejected = [], []
+    global EXTERNAL
+    EXTERNAL = []
     for path in sorted(glob.glob(os.path.join(SPECS, "*.py"))):
         name = os.path.splitext(os.path.basename(path))[0]
         spec = importlib.util.spec_from_file_location(f"spec_{name}", path)
@@ -170,7 +172,16 @@ def load_specs():
         for r in getattr(mod, "REJECTED", []):
             r._batch = name
             rejected.append(r)
+        for e in getattr(mod, "EXTERNAL_REJECTS", []):
+            e = dict(e)
+            e["batch"] = name
+            EXTERNAL.append(e)
     return approved, rejected
+
+
+# Rejections whose fat was already computed (and self-reported as failing) by the submitting agent
+# with the same SR28 data; recorded without re-encoding every line. dict(title, origin, fat, reason, fix)
+EXTERNAL = []
 
 
 # ---------------------------------------------------------------------------
@@ -332,6 +343,16 @@ def render_rejections(rejected, approved):
         elif r.fixed_by:
             fix = r.fixed_by
         out.append(f"| {r.title} | {r.origin} | {g(t['fat'])} g | {'<br>'.join(reasons)} | {fix or '—'} |")
+    if EXTERNAL:
+        out += ["", "### Also rejected — computed by the submitting agent with the same SR28 data and confirmed by E", "",
+                "| Submitted recipe | From | Reported fat / serving | Reason | Fixed version / alternative |",
+                "|---|---|---:|---|---|"]
+        for e in EXTERNAL:
+            fix = e.get("fix", "")
+            if fix in by_slug:
+                fx = by_slug[fix]
+                fix = f"[{fx.title}](../approved-recipes/{fx.category}/{fx.slug}.md) — {g(fx.totals()['fat'])} g"
+            out.append(f"| {e['title']} | {e['origin']} | {e['fat']} | {e['reason']} | {fix or '—'} |")
     out += ["", "## Detail", ""]
     for r in rejected:
         t = r.totals()
@@ -352,7 +373,7 @@ def render_audit_log(approved, rejected):
         f"- Approved: **{len(approved)}** "
         f"(🟢 TRACE: {sum(1 for r in approved if r.verdict()=='TRACE')}, "
         f"🟡 FAT-FREE: {sum(1 for r in approved if r.verdict()=='FAT-FREE')})",
-        f"- Rejected as submitted: **{len(rejected)}** (see [REJECTION_LOG.md](REJECTION_LOG.md))",
+        f"- Rejected as submitted: **{len(rejected) + len(EXTERNAL)}** (see [REJECTION_LOG.md](REJECTION_LOG.md))",
         "",
         "| Verdict | Recipe | Fat/serving | Sat fat | Chol. | Batch file | Proposed by |",
         "|---|---|---:|---:|---:|---|---|",

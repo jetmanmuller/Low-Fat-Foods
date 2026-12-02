@@ -1,0 +1,44 @@
+# Concord Grape Gelatin
+
+🟢 **TRACE** (< 0.10 g fat/serving) — computed **0.08 g total fat** per serving · saturated fat 0.02 g · cholesterol 0.0 mg
+
+| | |
+|---|---|
+| **Category** | Desserts |
+| **Servings** | 4 — ½ cup |
+| **Proposed by** | Agent D (D6) |
+| **Original source** | `research/agent-D-dessert-proposals.md` (branch `arena/0df6a083-low-fat-foods`) |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 1 cup (253 g) 100% Concord grape juice (98%), 1 envelope (7 g) unflavored gelatin (2%) |
+
+## Ingredients
+
+- 1 envelope (7 g) unflavored gelatin
+- 1 cup (253 g) 100% Concord grape juice
+- 1 cup (237 g) water
+
+## Method
+
+1. Sprinkle gelatin over ¼ cup cold water; let bloom 5 minutes.
+2. Heat the remaining ¾ cup water until hot, stir into the gelatin to dissolve, then add the juice.
+3. Pour into 4 cups and chill until set (about 4 hours).
+
+## Auditor changes vs. the submitted version
+
+- None — passed as submitted.
+
+## Notes
+
+- Gelatin is animal-derived. For a vegetarian version use 1 tsp agar powder (simmer 2 minutes).
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 1 envelope (7 g) unflavored gelatin | 7.0 | Gelatins, dry powder, unsweetened (`19177`) | 0.10 | 0.007 |
+| 1 cup (253 g) 100% Concord grape juice | 253.0 | Grape juice, canned or bottled, unsweetened, with added ascorbic acid (`09130`) | 0.13 | 0.329 |
+| 1 cup (237 g) water | 237.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **497** | | | **0.336** |
+| **Per serving (÷ 4)** | **≈ 124** | | | **0.084** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not chemical proof of zero — virtually every whole food contains a trace of natural fat. The pass line (< 0.5 g per serving) is the FDA definition of “fat free” (21 CFR 101.62). Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

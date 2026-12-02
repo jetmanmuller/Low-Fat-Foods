@@ -1,0 +1,39 @@
+# Old-Fashioned Lemon Ice
+
+🟢 **TRACE** (< 0.10 g fat/serving) — computed **0.02 g total fat** per serving · saturated fat 0.00 g · cholesterol 0.0 mg
+
+| | |
+|---|---|
+| **Category** | Desserts |
+| **Servings** | 4 — ≈ ½ cup |
+| **Proposed by** | Agent D (D6) |
+| **Original source** | `research/agent-D-dessert-proposals.md` (branch `arena/0df6a083-low-fat-foods`) |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 40 g (≈ 2½ Tbsp) fresh lemon juice (100%) |
+
+## Ingredients
+
+- 40 g (≈ 2½ Tbsp) fresh lemon juice
+- 40 g (3 Tbsp) granulated sugar
+- 320 g (1⅓ cups) water
+
+## Method
+
+1. Dissolve the sugar in the water (warm it if needed); cool, then add lemon juice.
+2. Freeze in a shallow pan, scraping with a fork every 30–45 minutes until icy and fluffy.
+
+## Auditor changes vs. the submitted version
+
+- None — passed as submitted.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 40 g (≈ 2½ Tbsp) fresh lemon juice | 40.0 | Lemon juice, raw (`09152`) | 0.24 | 0.096 |
+| 40 g (3 Tbsp) granulated sugar | 40.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 320 g (1⅓ cups) water | 320.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **400** | | | **0.096** |
+| **Per serving (÷ 4)** | **≈ 100** | | | **0.024** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not chemical proof of zero — virtually every whole food contains a trace of natural fat. The pass line (< 0.5 g per serving) is the FDA definition of “fat free” (21 CFR 101.62). Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

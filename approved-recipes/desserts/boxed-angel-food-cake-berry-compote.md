@@ -1,0 +1,47 @@
+# Angel Food Cake (boxed mix) with Warm Berry Compote
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — computed **0.28 g total fat** per serving · saturated fat 0.03 g · cholesterol 0.0 mg
+
+| | |
+|---|---|
+| **Category** | Desserts |
+| **Servings** | 12 — 1 slice + ≈ 3 Tbsp compote |
+| **Proposed by** | Agent B (B2) |
+| **Original source** | `research/agent-B-recipes-computed.md` (branch `arena/481f69e4-low-fat-foods`) |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 1 tube cake from an angel food cake mix made with water only (≈ 596 g baked) (54%), 2 cups sliced strawberries (30%), 1 cup blueberries (15%) |
+
+## Ingredients
+
+- 1 tube cake from an angel food cake mix made with water only (≈ 596 g baked)
+- 2 cups sliced strawberries
+- 1 cup blueberries
+- 2 Tbsp sugar
+- 1 Tbsp lemon juice
+
+## Method
+
+1. Bake the mix exactly as the box directs (water only; ungreased pan). Cool upside-down.
+2. Simmer berries, sugar and lemon juice 5 minutes until saucy. Spoon over slices.
+
+## Label checks (required when shopping)
+
+- **1 tube cake from an angel food cake mix made with water only (≈ 596 g baked)** — mix whose ingredient list has no oil/shortening (e.g. Betty Crocker Angel Food — B checked FDC 2753721)
+
+## Auditor changes vs. the submitted version
+
+- None — passed as submitted.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 1 tube cake from an angel food cake mix made with water only (≈ 596 g baked) | 596.0 | Cake, angelfood, dry mix, prepared (`18088`) | 0.30 | 1.788 |
+| 2 cups sliced strawberries | 332.0 | Strawberries, raw (`09316`) | 0.30 | 0.996 |
+| 1 cup blueberries | 148.0 | Blueberries, raw (`09050`) | 0.33 | 0.488 |
+| 2 Tbsp sugar | 25.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 Tbsp lemon juice | 15.0 | Lemon juice, raw (`09152`) | 0.24 | 0.036 |
+| **Whole batch** | **1116** | | | **3.308** |
+| **Per serving (÷ 12)** | **≈ 93** | | | **0.276** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not chemical proof of zero — virtually every whole food contains a trace of natural fat. The pass line (< 0.5 g per serving) is the FDA definition of “fat free” (21 CFR 101.62). Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

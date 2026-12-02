@@ -1,0 +1,49 @@
+# Loaded Baked Potato (no butter, no cheese)
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — computed **0.45 g total fat** per serving · saturated fat 0.13 g · cholesterol 0.9 mg
+
+> ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) |
+| **Servings** | 1 — 1 medium potato |
+| **Proposed by** | Agent B (B2) — auditor-revised |
+| **Original source** | `research/agent-B-recipes-computed.md` (branch `arena/481f69e4-low-fat-foods`) |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 1 medium (173 g) baked russet potato (50%), 1/4 cup salsa (25%), 3 Tbsp plain nonfat yogurt (19%) |
+
+## Ingredients
+
+- 1 medium (173 g) baked russet potato
+- 3 Tbsp plain nonfat yogurt
+- 1/4 cup salsa
+- 2 Tbsp sliced scallions
+- pinch salt + black pepper
+
+## Method
+
+1. Bake the potato at 425 °F for 45–60 minutes (pierce skin; no oil).
+2. Split, fluff, season, and top with yogurt, salsa and scallions.
+
+## Label checks (required when shopping)
+
+- **1/4 cup salsa** — 0 g fat, no oil
+
+## Auditor changes vs. the submitted version
+
+- Broccoli removed; generic nonfat Greek yogurt (0.39) → plain nonfat yogurt (0.18).
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 1 medium (173 g) baked russet potato | 173.0 | Potatoes, baked, flesh and skin, without salt (`11674`) | 0.13 | 0.225 |
+| 3 Tbsp plain nonfat yogurt | 46.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.083 |
+| 1/4 cup salsa | 65.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.111 |
+| 2 Tbsp sliced scallions | 12.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.023 |
+| pinch salt + black pepper | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
+| **Whole batch** | **296** | | | **0.448** |
+| **Per serving (÷ 1)** | **≈ 296** | | | **0.448** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not chemical proof of zero — virtually every whole food contains a trace of natural fat. The pass line (< 0.5 g per serving) is the FDA definition of “fat free” (21 CFR 101.62). Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

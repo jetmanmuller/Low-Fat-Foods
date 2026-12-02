@@ -1,0 +1,52 @@
+# White Bean & Potato Hash
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — computed **0.46 g total fat** per serving · saturated fat 0.13 g · cholesterol 0.0 mg
+
+> ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) |
+| **Servings** | 2 — ½ the skillet (≈ 1½ cups) |
+| **Proposed by** | Agent A (A9) |
+| **Original source** | `research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 500 g (≈ 2½ medium) skin-on potatoes (49%), 120 g (⅔ cup) cooked white beans (46%), 40 g (¼ cup) chopped onion (4%) |
+
+## Ingredients
+
+- 500 g (≈ 2½ medium) skin-on potatoes, diced
+- 120 g (⅔ cup) cooked white beans, drained
+- 40 g (¼ cup) chopped onion
+- 1/4 tsp salt
+- 1/8 tsp black pepper
+- 1 tsp cider vinegar or hot sauce
+
+## Method
+
+1. Boil the diced potatoes 8–10 minutes until just tender; drain well.
+2. In a hot nonstick skillet, cook the onion with 2 Tbsp water until soft. Add potatoes and press them flat; cook without stirring 4–5 minutes so they brown slightly (dry pan, no oil). Turn and repeat.
+3. Add beans to heat through. Season with salt, pepper and vinegar or hot sauce.
+
+## Label checks (required when shopping)
+
+- **120 g (⅔ cup) cooked white beans** — cooked from dry, or canned with no oil/lard — drain and rinse, then weigh. Dry kidney beans must be soaked and boiled hard ≥ 10 min (never slow-cooked from raw)
+
+## Auditor changes vs. the submitted version
+
+- Added salt, pepper and vinegar; dry-pan browning step.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 500 g (≈ 2½ medium) skin-on potatoes, diced | 500.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.450 |
+| 120 g (⅔ cup) cooked white beans, drained | 120.0 | Beans, white, mature seeds, cooked, boiled, without salt (`16050`) | 0.35 | 0.420 |
+| 40 g (¼ cup) chopped onion | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
+| 1/4 tsp salt | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
+| 1 tsp cider vinegar or hot sauce | 5.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| **Whole batch** | **667** | | | **0.919** |
+| **Per serving (÷ 2)** | **≈ 333** | | | **0.460** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not chemical proof of zero — virtually every whole food contains a trace of natural fat. The pass line (< 0.5 g per serving) is the FDA definition of “fat free” (21 CFR 101.62). Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

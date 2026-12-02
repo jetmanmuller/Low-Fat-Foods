@@ -1,0 +1,64 @@
+# Rice-Noodle Vegetable Stir-Fry
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — computed **0.42 g total fat** per serving · saturated fat 0.06 g · cholesterol 0.0 mg
+
+> ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) |
+| **Servings** | 4 — ≈ ¾ cup noodles + vegetables |
+| **Proposed by** | Agent B (B2) — auditor-revised |
+| **Original source** | `research/agent-B-recipes-computed.md` (branch `arena/481f69e4-low-fat-foods`) |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 3 cups cooked rice noodles (64%), 1/2 cup carrot strips (9%), 2 cups shredded green cabbage (8%) |
+
+## Ingredients
+
+- 3 cups cooked rice noodles
+- 2 cups shredded green cabbage
+- 1 cup snow peas
+- 1/2 cup carrot strips
+- 1/4 cup sliced scallions
+- 3 garlic cloves
+- 1 Tbsp grated ginger
+- 3 Tbsp tamari or low-sodium soy sauce
+- 1 Tbsp rice vinegar
+- 1 tsp cornstarch
+- 1 tsp sugar or honey
+- 1/4 cup water
+
+## Method
+
+1. Whisk tamari, vinegar, sugar, ginger, garlic and cornstarch with 2 Tbsp water.
+2. In a very hot nonstick wok, stir-fry carrots, cabbage and snow peas with splashes of water, 3–4 minutes.
+3. Add noodles and sauce; toss 1–2 minutes until glossy. Top with scallions.
+
+## Label checks (required when shopping)
+
+- **3 Tbsp tamari or low-sodium soy sauce** — low-sodium soy sauce, 0 g fat, no sesame oil
+
+## Auditor changes vs. the submitted version
+
+- Noodles 4 → 3 cups; bok choy → green cabbage; red pepper removed; carrots and scallions halved; broth → water.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 3 cups cooked rice noodles | 528.0 | Rice noodles, cooked (`20134`) | 0.20 | 1.056 |
+| 2 cups shredded green cabbage | 140.0 | Cabbage, raw (`11109`) | 0.10 | 0.140 |
+| 1 cup snow peas | 63.0 | Peas, edible-podded, raw (`11300`) | 0.20 | 0.126 |
+| 1/2 cup carrot strips | 61.0 | Carrots, raw (`11124`) | 0.24 | 0.146 |
+| 1/4 cup sliced scallions | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
+| 3 garlic cloves | 9.0 | Garlic, raw (`11215`) | 0.50 | 0.045 |
+| 1 Tbsp grated ginger | 6.0 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 3 Tbsp tamari or low-sodium soy sauce | 54.0 | Soy sauce made from soy (tamari) (`16124`) | 0.10 | 0.054 |
+| 1 Tbsp rice vinegar | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 1 tsp cornstarch | 2.7 | Cornstarch (`20027`) | 0.05 | 0.001 |
+| 1 tsp sugar or honey | 4.2 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/4 cup water | 59.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **967** | | | **1.661** |
+| **Per serving (÷ 4)** | **≈ 242** | | | **0.415** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not chemical proof of zero — virtually every whole food contains a trace of natural fat. The pass line (< 0.5 g per serving) is the FDA definition of “fat free” (21 CFR 101.62). Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

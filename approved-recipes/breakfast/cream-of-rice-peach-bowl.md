@@ -1,0 +1,49 @@
+# Cream of Rice with Peaches & Cinnamon
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — computed **0.37 g total fat** per serving · saturated fat 0.11 g · cholesterol 1.2 mg
+
+Cream of Rice cooked in water is only 0.10 g fat/100 g (Cream of Wheat is 0.21), so a full cup fits easily.
+
+| | |
+|---|---|
+| **Category** | Breakfast |
+| **Servings** | 1 — 1 bowl |
+| **Proposed by** | Agent E (auditor) — replacement for B's Cream of Wheat bowl |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 1 cup (244 g) Cream of Rice cooked with water (66%), 1/2 cup (122 g) diced peaches canned in water/juice (20%), 1/4 cup (61 g) skim milk (13%) |
+
+## Ingredients
+
+- 1 cup (244 g) Cream of Rice cooked with water
+- 1/2 cup (122 g) diced peaches canned in water/juice
+- 1/4 cup (61 g) skim milk
+- 1 tsp brown sugar or honey
+- 1/8 tsp ground cinnamon
+
+## Method
+
+1. Cook Cream of Rice with water per the box (no butter).
+2. Top with peaches, a splash of skim milk, brown sugar and cinnamon.
+
+## Why it tastes good without fat
+
+Tastes like peach cobbler for breakfast.
+
+## Label checks (required when shopping)
+
+- **1 cup (244 g) Cream of Rice cooked with water** — plain Cream of Rice (ingredient: rice); cook with water
+- **1/4 cup (61 g) skim milk** — fat free / skim, 0 g total fat
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 1 cup (244 g) Cream of Rice cooked with water | 244.0 | Cereals, CREAM OF RICE, cooked with water, without salt (`08101`) | 0.10 | 0.244 |
+| 1/2 cup (122 g) diced peaches canned in water/juice | 122.0 | Peaches, canned, water pack, solids and liquids (`09237`) | 0.06 | 0.073 |
+| 1/4 cup (61 g) skim milk | 61.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.049 |
+| 1 tsp brown sugar or honey | 4.5 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1/8 tsp ground cinnamon | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| **Whole batch** | **432** | | | **0.370** |
+| **Per serving (÷ 1)** | **≈ 432** | | | **0.370** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not chemical proof of zero — virtually every whole food contains a trace of natural fat. The pass line (< 0.5 g per serving) is the FDA definition of “fat free” (21 CFR 101.62). Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

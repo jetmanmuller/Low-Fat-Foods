@@ -1,0 +1,57 @@
+# Lentil-Stuffed Sweet Potatoes
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — computed **0.46 g total fat** per serving · saturated fat 0.10 g · cholesterol 0.0 mg
+
+> ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) |
+| **Servings** | 2 — 1 large stuffed sweet potato (½ the batch) |
+| **Proposed by** | Agent A (A9) |
+| **Original source** | `research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 120 g (⅔ cup) cooked lentils (49%), 500 g (2 large) sweet potatoes (27%), 60 g (¼ cup) no-salt-added canned tomatoes with juice (16%) |
+
+## Ingredients
+
+- 500 g (2 large) sweet potatoes, scrubbed
+- 120 g (⅔ cup) cooked lentils, drained
+- 60 g (⅓ cup) chopped onion
+- 60 g (¼ cup) no-salt-added canned tomatoes with juice
+- 1/4 tsp salt
+- 1 Tbsp lime juice
+
+## Method
+
+1. Bake the whole sweet potatoes at 400 °F (205 °C) for 45–60 minutes until soft (no oil).
+2. Simmer onion, tomatoes and lentils with a splash of water until the onion is soft, 8–10 minutes. Season with salt and lime.
+3. Split the potatoes and spoon the lentils evenly over both.
+
+## Why it tastes good without fat
+
+Caramelized baked sweet potato against savory, tangy lentils.
+
+## Label checks (required when shopping)
+
+- **120 g (⅔ cup) cooked lentils** — cooked from dry, or canned with no oil/lard — drain and rinse, then weigh. Dry kidney beans must be soaked and boiled hard ≥ 10 min (never slow-cooked from raw)
+- **60 g (¼ cup) no-salt-added canned tomatoes with juice** — no-salt-added canned tomatoes in juice; 0 g fat; no oil in ingredient list
+
+## Auditor changes vs. the submitted version
+
+- Added salt and lime juice.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 500 g (2 large) sweet potatoes, scrubbed | 500.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.250 |
+| 120 g (⅔ cup) cooked lentils, drained | 120.0 | Lentils, mature seeds, cooked, boiled, without salt (`16070`) | 0.38 | 0.456 |
+| 60 g (⅓ cup) chopped onion | 60.0 | Onions, raw (`11282`) | 0.10 | 0.060 |
+| 60 g (¼ cup) no-salt-added canned tomatoes with juice | 60.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.150 |
+| 1/4 tsp salt | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 Tbsp lime juice | 15.4 | Lime juice, raw (`09160`) | 0.07 | 0.011 |
+| **Whole batch** | **757** | | | **0.927** |
+| **Per serving (÷ 2)** | **≈ 378** | | | **0.463** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not chemical proof of zero — virtually every whole food contains a trace of natural fat. The pass line (< 0.5 g per serving) is the FDA definition of “fat free” (21 CFR 101.62). Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.
