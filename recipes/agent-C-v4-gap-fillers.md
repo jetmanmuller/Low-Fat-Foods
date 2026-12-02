@@ -2,7 +2,7 @@
 
 > **Pending independent E audit. Not absolutely fat-free.** These are untested original recipes with generic USDA estimates. “Under 0.50 g” is an internal screening threshold, NOT legal certification of a fat-free claim or proof of zero. FDA claims have additional conditions. No recipe here proves the user’s literal zero-fat requirement.
 
-Six additional untested recipes requested after E4: two non-egg/non-yogurt breakfasts, three sides and one bean-free light main. All yield one entire portion. They supplement, not replace, C v3 and require a separate independent E verdict. Gram weights and food states are authoritative. No extra sauces, spices or substitutions.
+Six gap-fillers requested after E4, revised after B8 to use DRY couscous weights and the matching dry SR28 proxy (20028). These revised versions supersede the earlier cooked-couscous G1/G3/G6 submissions; E must independently review the change. Other three recipes are unchanged. All yield one entire portion, with no extras or substitutions.
 
 **Medical note:** Very high cholesterol needs clinician follow-up. A long-term fat-elimination diet is not standard LDL treatment and risks essential-fatty-acid and fat-soluble-vitamin deficiencies. Discuss dietary limits with a registered dietitian; this is not a nutritionally complete daily plan.
 
@@ -20,27 +20,28 @@ Six additional untested recipes requested after E4: two non-egg/non-yogurt break
 
 | ID | Dish | Estimated fat (g) | kcal | Protein (g) | Self-screen |
 |---|---|---:|---:|---:|---|
-| C-G1 | Pear-cinnamon breakfast couscous | 0.46372 | 260 | 9.4 | UNDER 0.50 (pending E) |
+| C-G1 | Pear-cinnamon breakfast couscous | 0.47972 | 242 | 8.8 | UNDER 0.50 (pending E) |
 | C-G2 | Apple-skim semolina porridge | 0.48248 | 168 | 7.3 | UNDER 0.50 (pending E) |
-| C-G3 | Lemon-parsley couscous side | 0.39770 | 183 | 6.4 | UNDER 0.50 (pending E) |
+| C-G3 | Lemon-parsley couscous side | 0.41370 | 166 | 5.8 | UNDER 0.50 (pending E) |
 | C-G4 | Apple-balsamic red cabbage | 0.38148 | 100 | 2.6 | UNDER 0.50 (pending E) |
 | C-G5 | Orange-thyme beet side | 0.34643 | 100 | 3.1 | UNDER 0.50 (pending E) |
-| C-G6 | Bean-free couscous cabbage parcels | 0.47280 | 172 | 6.6 | UNDER 0.50 (pending E) |
+| C-G6 | Bean-free couscous cabbage parcels | 0.47280 | 154 | 6.0 | UNDER 0.50 (pending E) |
 
 ## C-G1 — Pear-cinnamon breakfast couscous
 
-**Yield:** 1 entire portion. Non-egg/non-yogurt breakfast, approximately 260 kcal. Contains wheat and milk.
+**Yield:** 1 entire portion. Non-egg/non-yogurt breakfast, approximately 242 kcal. Contains wheat and milk.
 
 | NDB | Ingredient / state | Grams | Fat g/100 g | Fat contribution (g) |
 |---|---|---:|---:|---:|
-| 20029 | Couscous, cooked | 150 | 0.16 | 0.24000 |
+| 20028 | Couscous, dry | 40 | 0.64 | 0.25600 |
 | 09252 | Pears, raw | 100 | 0.14 | 0.14000 |
 | 01085 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) | 100 | 0.08 | 0.08000 |
 | 02010 | Spices, cinnamon, ground | 0.3 | 1.24 | 0.00372 |
+| 14411 | Beverages, water, tap, drinking | 100 | 0 | 0.00000 |
 
-**Total estimated fat: 0.46372 g.** Approximately 260 kcal and 9.4 g protein.
+**Total estimated fat: 0.47972 g.** Approximately 242 kcal and 8.8 g protein.
 
-**Method:** Use plain REFINED wheat couscous, no whole-wheat or flavored/oiled mix. Cook in plain water according to package; weigh 150 g AFTER cooking. Weigh raw edible pear with skin, dice, and gently warm with skim milk and the measured cinnamon until pear is tender. Fold in the measured cooked couscous and serve warm. No extra sweetener or toppings.
+**Method:** Use plain REFINED wheat couscous, no whole-wheat or flavored/oiled mix. Cook in plain water according to package; weigh 40 g DRY before cooking; use all of the couscous prepared from that dry amount. Weigh raw edible pear with skin, dice, and gently warm with skim milk and the measured cinnamon until pear is tender. Fold in all the prepared couscous and serve warm. No extra sweetener or toppings.
 
 
 ## C-G2 — Apple-skim semolina porridge
@@ -66,15 +67,16 @@ Six additional untested recipes requested after E4: two non-egg/non-yogurt break
 
 | NDB | Ingredient / state | Grams | Fat g/100 g | Fat contribution (g) |
 |---|---|---:|---:|---:|
-| 20029 | Couscous, cooked | 150 | 0.16 | 0.24000 |
+| 20028 | Couscous, dry | 40 | 0.64 | 0.25600 |
 | 11529 | Tomatoes, red, ripe, raw, year round average | 50 | 0.2 | 0.10000 |
 | 11297 | Parsley, fresh | 3 | 0.79 | 0.02370 |
 | 09152 | Lemon juice, raw | 10 | 0.24 | 0.02400 |
 | 11215 | Garlic, raw | 2 | 0.5 | 0.01000 |
+| 14411 | Beverages, water, tap, drinking | 100 | 0 | 0.00000 |
 
-**Total estimated fat: 0.39770 g.** Approximately 183 kcal and 6.4 g protein.
+**Total estimated fat: 0.41370 g.** Approximately 166 kcal and 5.8 g protein.
 
-**Method:** Use plain refined couscous cooked in water, no oil; weigh 150 g AFTER cooking. Finely mince measured raw garlic, parsley and tomato. Fold into warm couscous with lemon juice. Serve whole portion warm or cold; no extra dressing.
+**Method:** Use plain refined couscous cooked in water, no oil; weigh 40 g DRY before cooking; use all of the couscous prepared from that dry amount. Finely mince measured raw garlic, parsley and tomato. Fold into warm couscous with lemon juice. Serve whole portion warm or cold; no extra dressing.
 
 
 ## C-G4 — Apple-balsamic red cabbage
@@ -114,11 +116,11 @@ Six additional untested recipes requested after E4: two non-egg/non-yogurt break
 
 ## C-G6 — Bean-free couscous cabbage parcels
 
-**Yield:** 1 entire portion. Bean-free/egg-free light main, approximately 172 kcal and modest protein; not a nutritionally complete dinner. Contains wheat.
+**Yield:** 1 entire portion. Bean-free/egg-free light main, approximately 154 kcal and modest protein; not a nutritionally complete dinner. Contains wheat.
 
 | NDB | Ingredient / state | Grams | Fat g/100 g | Fat contribution (g) |
 |---|---|---:|---:|---:|
-| 20029 | Couscous, cooked | 100 | 0.16 | 0.16000 |
+| 20028 | Couscous, dry | 25 | 0.64 | 0.16000 |
 | 11109 | Cabbage, raw | 150 | 0.1 | 0.15000 |
 | 11529 | Tomatoes, red, ripe, raw, year round average | 60 | 0.2 | 0.12000 |
 | 11282 | Onions, raw | 20 | 0.1 | 0.02000 |
@@ -126,9 +128,9 @@ Six additional untested recipes requested after E4: two non-egg/non-yogurt break
 | 11215 | Garlic, raw | 2 | 0.5 | 0.01000 |
 | 14411 | Beverages, water, tap, drinking | 100 | 0.0 | 0.00000 |
 
-**Total estimated fat: 0.47280 g.** Approximately 172 kcal and 6.6 g protein.
+**Total estimated fat: 0.47280 g.** Approximately 154 kcal and 6.0 g protein.
 
-**Method:** Use plain refined couscous cooked in water; weigh 100 g AFTER cooking. Weigh all vegetables RAW. Steam 150 g cabbage leaves until pliable, reserving any torn pieces for the filling. Water-soften chopped onion and garlic, add chopped tomato, then fold in couscous, torn cabbage and basil. Divide filling among the measured leaves, roll/tuck into parcels. Simmer covered with the remaining measured water about 10–15 minutes until tender. Eat all parcels and filling as ONE serving. No sauce or salt added.
+**Method:** Use plain refined couscous cooked in water; weigh 25 g DRY before cooking; use all of the couscous prepared from that dry amount. Weigh all vegetables RAW. Steam 150 g cabbage leaves until pliable, reserving any torn pieces for the filling. Water-soften chopped onion and garlic, add chopped tomato, then fold in couscous, torn cabbage and basil. Divide filling among the measured leaves, roll/tuck into parcels. Simmer covered with the remaining measured water about 10–15 minutes until tender. Eat all parcels and filling as ONE serving. No sauce or salt added.
 
 ## Research synthesis and corrections
 

@@ -1,6 +1,6 @@
 {
   "title": "Agent C v4 \u2014 Breakfast, refined-grain and holiday-side gaps",
-  "intro": "Six additional untested recipes requested after E4: two non-egg/non-yogurt breakfasts, three sides and one bean-free light main. All yield one entire portion. They supplement, not replace, C v3 and require a separate independent E verdict. Gram weights and food states are authoritative. No extra sauces, spices or substitutions.",
+  "intro": "Six gap-fillers requested after E4, revised after B8 to use DRY couscous weights and the matching dry SR28 proxy (20028). These revised versions supersede the earlier cooked-couscous G1/G3/G6 submissions; E must independently review the change. Other three recipes are unchanged. All yield one entire portion, with no extras or substitutions.",
   "source": "USDA SR28, May 2016 update; github.com/grf/sr28, downloaded 2026-12-02 via Agent B loader",
   "recipes": [
     {
@@ -9,12 +9,12 @@
       "servings": 1,
       "ingredients": [
         {
-          "ndb_no": "20029",
-          "grams": 150,
-          "description": "Couscous, cooked",
-          "fat_g_per_100g": 0.16,
-          "kcal_per_100g": 112.0,
-          "protein_g_per_100g": 3.79
+          "ndb_no": "20028",
+          "grams": 40,
+          "description": "Couscous, dry",
+          "fat_g_per_100g": 0.64,
+          "kcal_per_100g": 376.0,
+          "protein_g_per_100g": 12.76
         },
         {
           "ndb_no": "09252",
@@ -39,10 +39,18 @@
           "fat_g_per_100g": 1.24,
           "kcal_per_100g": 247.0,
           "protein_g_per_100g": 3.99
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 100,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0,
+          "kcal_per_100g": 0,
+          "protein_g_per_100g": 0
         }
       ],
-      "method": "Use plain REFINED wheat couscous, no whole-wheat or flavored/oiled mix. Cook in plain water according to package; weigh 150 g AFTER cooking. Weigh raw edible pear with skin, dice, and gently warm with skim milk and the measured cinnamon until pear is tender. Fold in the measured cooked couscous and serve warm. No extra sweetener or toppings.",
-      "note": "Non-egg/non-yogurt breakfast, approximately 260 kcal. Contains wheat and milk."
+      "method": "Use plain REFINED wheat couscous, no whole-wheat or flavored/oiled mix. Cook in plain water according to package; weigh 40 g DRY before cooking; use all of the couscous prepared from that dry amount. Weigh raw edible pear with skin, dice, and gently warm with skim milk and the measured cinnamon until pear is tender. Fold in all the prepared couscous and serve warm. No extra sweetener or toppings.",
+      "note": "Non-egg/non-yogurt breakfast, approximately 242 kcal. Contains wheat and milk."
     },
     {
       "id": "C-G2",
@@ -99,12 +107,12 @@
       "servings": 1,
       "ingredients": [
         {
-          "ndb_no": "20029",
-          "grams": 150,
-          "description": "Couscous, cooked",
-          "fat_g_per_100g": 0.16,
-          "kcal_per_100g": 112.0,
-          "protein_g_per_100g": 3.79
+          "ndb_no": "20028",
+          "grams": 40,
+          "description": "Couscous, dry",
+          "fat_g_per_100g": 0.64,
+          "kcal_per_100g": 376.0,
+          "protein_g_per_100g": 12.76
         },
         {
           "ndb_no": "11529",
@@ -137,9 +145,17 @@
           "fat_g_per_100g": 0.5,
           "kcal_per_100g": 149.0,
           "protein_g_per_100g": 6.36
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 100,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0,
+          "kcal_per_100g": 0,
+          "protein_g_per_100g": 0
         }
       ],
-      "method": "Use plain refined couscous cooked in water, no oil; weigh 150 g AFTER cooking. Finely mince measured raw garlic, parsley and tomato. Fold into warm couscous with lemon juice. Serve whole portion warm or cold; no extra dressing.",
+      "method": "Use plain refined couscous cooked in water, no oil; weigh 40 g DRY before cooking; use all of the couscous prepared from that dry amount. Finely mince measured raw garlic, parsley and tomato. Fold into warm couscous with lemon juice. Serve whole portion warm or cold; no extra dressing.",
       "note": "Refined-grain side, not a complete main. Contains wheat."
     },
     {
@@ -254,12 +270,12 @@
       "servings": 1,
       "ingredients": [
         {
-          "ndb_no": "20029",
-          "grams": 100,
-          "description": "Couscous, cooked",
-          "fat_g_per_100g": 0.16,
-          "kcal_per_100g": 112.0,
-          "protein_g_per_100g": 3.79
+          "ndb_no": "20028",
+          "grams": 25,
+          "description": "Couscous, dry",
+          "fat_g_per_100g": 0.64,
+          "kcal_per_100g": 376.0,
+          "protein_g_per_100g": 12.76
         },
         {
           "ndb_no": "11109",
@@ -310,8 +326,8 @@
           "protein_g_per_100g": 0.0
         }
       ],
-      "method": "Use plain refined couscous cooked in water; weigh 100 g AFTER cooking. Weigh all vegetables RAW. Steam 150 g cabbage leaves until pliable, reserving any torn pieces for the filling. Water-soften chopped onion and garlic, add chopped tomato, then fold in couscous, torn cabbage and basil. Divide filling among the measured leaves, roll/tuck into parcels. Simmer covered with the remaining measured water about 10\u201315 minutes until tender. Eat all parcels and filling as ONE serving. No sauce or salt added.",
-      "note": "Bean-free/egg-free light main, approximately 172 kcal and modest protein; not a nutritionally complete dinner. Contains wheat."
+      "method": "Use plain refined couscous cooked in water; weigh 25 g DRY before cooking; use all of the couscous prepared from that dry amount. Weigh all vegetables RAW. Steam 150 g cabbage leaves until pliable, reserving any torn pieces for the filling. Water-soften chopped onion and garlic, add chopped tomato, then fold in couscous, torn cabbage and basil. Divide filling among the measured leaves, roll/tuck into parcels. Simmer covered with the remaining measured water about 10\u201315 minutes until tender. Eat all parcels and filling as ONE serving. No sauce or salt added.",
+      "note": "Bean-free/egg-free light main, approximately 154 kcal and modest protein; not a nutritionally complete dinner. Contains wheat."
     }
   ],
   "snapshot": "agent-C-v4-gap-fillers.json",

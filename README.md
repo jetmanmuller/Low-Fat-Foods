@@ -23,6 +23,7 @@ Earlier v1/v2 files are retained only as **withdrawn historical drafts**, not ap
 
 ```sh
 python3 scripts/agent_c_calc.py --check
+python3 scripts/agent_c_calc.py --check --data recipes/agent-C-v4-gap-fillers.json --output recipes/agent-C-v4-gap-fillers.md
 python3 -m unittest discover -s scripts -p 'test_agent_c_calc.py' -v
 ```
 

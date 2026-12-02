@@ -1,0 +1,407 @@
+{
+  "title": "Agent C v5 \u2014 Portable lunches and quick dinners",
+  "intro": "Six E5 gap-fillers. All yield ONE entire portion and are untested, pending independent E review. Lunches P1\u2013P3 require advance cooking/chilling, then no-cook assembly; they are NOT shelf-stable and are light components, not complete diet plans. Quick Q1\u2013Q3 take roughly 10 minutes cooking with pre-chopped ingredients, plus preparation; actual equipment/package times vary. Keep cold food at 40\u00b0F (4\u00b0C) or below with ice packs, refrigerate promptly in shallow containers within two hours (one hour above 90\u00b0F/32\u00b0C), and discard food held too warm beyond those limits. For rice lunches, use freshly cooled rice within 24 hours as a conservative practice. Egg safety temperature overrides any time estimate. No optional extras/substitutions. All noodle/couscous ingredients use DRY measured weights and matching dry SR28 proxies.",
+  "source": "USDA SR28, May 2016 update; github.com/grf/sr28, downloaded 2026-12-02 via Agent B loader",
+  "snapshot": "agent-C-v5-portable-and-quick.json",
+  "check_command": "python3 scripts/agent_c_calc.py --check --data recipes/agent-C-v5-portable-and-quick.json --output recipes/agent-C-v5-portable-and-quick.md",
+  "recipes": [
+    {
+      "id": "C-P1",
+      "name": "Cold citrus-rice crunch lunchbox",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20445",
+          "grams": 90,
+          "description": "Rice, white, long-grain, regular, unenriched, cooked without salt",
+          "fat_g_per_100g": 0.28,
+          "kcal_per_100g": 130.0,
+          "protein_g_per_100g": 2.69
+        },
+        {
+          "ndb_no": "09200",
+          "grams": 100,
+          "description": "Oranges, raw, all commercial varieties",
+          "fat_g_per_100g": 0.12,
+          "kcal_per_100g": 47.0,
+          "protein_g_per_100g": 0.94
+        },
+        {
+          "ndb_no": "11143",
+          "grams": 30,
+          "description": "Celery, raw",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 16.0,
+          "protein_g_per_100g": 0.69
+        },
+        {
+          "ndb_no": "02065",
+          "grams": 1,
+          "description": "Spearmint, fresh",
+          "fat_g_per_100g": 0.73,
+          "kcal_per_100g": 44.0,
+          "protein_g_per_100g": 3.29
+        },
+        {
+          "ndb_no": "02048",
+          "grams": 10,
+          "description": "Vinegar, cider",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 21.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Weigh plain white long-grain rice AFTER water-cooking; cool promptly in a shallow container and refrigerate. Weigh peeled orange flesh and raw celery/spearmint. Dice and toss with chilled rice and cider vinegar; pack cold with an ice pack. This is no-cook ASSEMBLY using previously cooked/chilled rice, not a shelf-stable meal. Eat all of the portion; no uncounted toppings.",
+      "note": "Portable light lunch component; low protein, not a complete balanced lunch."
+    },
+    {
+      "id": "C-P2",
+      "name": "Ginger-lime glass-noodle lettuce cups",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "16082",
+          "grams": 45,
+          "description": "Noodles, chinese, cellophane or long rice (mung beans), dehydrated",
+          "fat_g_per_100g": 0.06,
+          "kcal_per_100g": 351.0,
+          "protein_g_per_100g": 0.16
+        },
+        {
+          "ndb_no": "11252",
+          "grams": 60,
+          "description": "Lettuce, iceberg (includes crisphead types), raw",
+          "fat_g_per_100g": 0.14,
+          "kcal_per_100g": 14.0,
+          "protein_g_per_100g": 0.9
+        },
+        {
+          "ndb_no": "11109",
+          "grams": 40,
+          "description": "Cabbage, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 1.28
+        },
+        {
+          "ndb_no": "11124",
+          "grams": 20,
+          "description": "Carrots, raw",
+          "fat_g_per_100g": 0.24,
+          "kcal_per_100g": 41.0,
+          "protein_g_per_100g": 0.93
+        },
+        {
+          "ndb_no": "11205",
+          "grams": 50,
+          "description": "Cucumber, with peel, raw",
+          "fat_g_per_100g": 0.11,
+          "kcal_per_100g": 15.0,
+          "protein_g_per_100g": 0.65
+        },
+        {
+          "ndb_no": "02065",
+          "grams": 2,
+          "description": "Spearmint, fresh",
+          "fat_g_per_100g": 0.73,
+          "kcal_per_100g": 44.0,
+          "protein_g_per_100g": 3.29
+        },
+        {
+          "ndb_no": "09160",
+          "grams": 10,
+          "description": "Lime juice, raw",
+          "fat_g_per_100g": 0.07,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 0.42
+        },
+        {
+          "ndb_no": "19296",
+          "grams": 5,
+          "description": "Honey",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 304.0,
+          "protein_g_per_100g": 0.3
+        },
+        {
+          "ndb_no": "11216",
+          "grams": 2,
+          "description": "Ginger root, raw",
+          "fat_g_per_100g": 0.75,
+          "kcal_per_100g": 80.0,
+          "protein_g_per_100g": 1.82
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 250,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Weigh plain pure mung-bean/cellophane noodles DRY; water-cook as package directs, drain, cool promptly and refrigerate. Weigh vegetables/herbs RAW. Finely shred cabbage/carrot/cucumber; mix ginger, spearmint, lime and honey with chilled noodles and vegetables. Pack measured iceberg leaves separately; fill the leaves at lunch. All measured filling and leaves are one portion. Cold assembly only after advance noodle cooking; keep refrigerated/with ice packs.",
+      "note": "Portable wrap alternative; modest calories and little protein, not a complete lunch."
+    },
+    {
+      "id": "C-P3",
+      "name": "Chilled cucumber-dill rice-noodle salad",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20133",
+          "grams": 40,
+          "description": "Rice noodles, dry",
+          "fat_g_per_100g": 0.56,
+          "kcal_per_100g": 364.0,
+          "protein_g_per_100g": 5.95
+        },
+        {
+          "ndb_no": "01118",
+          "grams": 70,
+          "description": "Yogurt, plain, skim milk, 13 grams protein per 8 ounce",
+          "fat_g_per_100g": 0.18,
+          "kcal_per_100g": 56.0,
+          "protein_g_per_100g": 5.73
+        },
+        {
+          "ndb_no": "11205",
+          "grams": 80,
+          "description": "Cucumber, with peel, raw",
+          "fat_g_per_100g": 0.11,
+          "kcal_per_100g": 15.0,
+          "protein_g_per_100g": 0.65
+        },
+        {
+          "ndb_no": "02045",
+          "grams": 1,
+          "description": "Dill weed, fresh",
+          "fat_g_per_100g": 1.12,
+          "kcal_per_100g": 43.0,
+          "protein_g_per_100g": 3.46
+        },
+        {
+          "ndb_no": "09152",
+          "grams": 10,
+          "description": "Lemon juice, raw",
+          "fat_g_per_100g": 0.24,
+          "kcal_per_100g": 22.0,
+          "protein_g_per_100g": 0.35
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 250,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Weigh plain egg-free rice noodles DRY, not cooked. Cook in water according to package, drain, cool promptly and refrigerate. Mix the measured PLAIN SKIM yogurt (not Greek) with chopped dill and lemon. Toss with diced raw cucumber and all prepared noodles. Pack cold with an ice pack. No extra dressing; dairy allergen.",
+      "note": "Portable cold noodle lunch component. Plain skim-yogurt proxy is 0.18 g fat/100 g, not generic nonfat Greek 0.39."
+    },
+    {
+      "id": "C-Q1",
+      "name": "Quick microwave potato-egg-white bowl",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11352",
+          "grams": 250,
+          "description": "Potatoes, flesh and skin, raw",
+          "fat_g_per_100g": 0.09,
+          "kcal_per_100g": 77.0,
+          "protein_g_per_100g": 2.05
+        },
+        {
+          "ndb_no": "01124",
+          "grams": 100,
+          "description": "Egg, white, raw, fresh",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 10.9
+        },
+        {
+          "ndb_no": "11109",
+          "grams": 30,
+          "description": "Cabbage, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 1.28
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 20,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1
+        },
+        {
+          "ndb_no": "02030",
+          "grams": 0.1,
+          "description": "Spices, pepper, black",
+          "fat_g_per_100g": 3.26,
+          "kcal_per_100g": 251.0,
+          "protein_g_per_100g": 10.39
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 30,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Use pre-chopped ingredients for roughly 10 minutes cooking, plus preparation; appliance times vary. Weigh potato/cabbage/onion RAW. Cut potato into small even dice. Put potato and water in a large microwave-safe bowl (at least 1 litre), cover loosely with a vent and microwave about 5\u20137 minutes, stirring midway, until fully tender. Stir in finely shredded cabbage/onion and measured whites. Microwave in short bursts, stirring between, until every part reaches 160\u00b0F (71\u00b0C), roughly another 3\u20134 minutes. Add pepper; extend cooking if necessary, never rely on a fixed time for safety.",
+      "note": "Quick bean-free main with egg-white protein; about 10 minutes cooking is approximate, not a safety guarantee."
+    },
+    {
+      "id": "C-Q2",
+      "name": "Ten-minute ginger egg-ribbon glass-noodle soup",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "16082",
+          "grams": 60,
+          "description": "Noodles, chinese, cellophane or long rice (mung beans), dehydrated",
+          "fat_g_per_100g": 0.06,
+          "kcal_per_100g": 351.0,
+          "protein_g_per_100g": 0.16
+        },
+        {
+          "ndb_no": "11116",
+          "grams": 100,
+          "description": "Cabbage, chinese (pak-choi), raw",
+          "fat_g_per_100g": 0.2,
+          "kcal_per_100g": 13.0,
+          "protein_g_per_100g": 1.5
+        },
+        {
+          "ndb_no": "11124",
+          "grams": 30,
+          "description": "Carrots, raw",
+          "fat_g_per_100g": 0.24,
+          "kcal_per_100g": 41.0,
+          "protein_g_per_100g": 0.93
+        },
+        {
+          "ndb_no": "01124",
+          "grams": 80,
+          "description": "Egg, white, raw, fresh",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 10.9
+        },
+        {
+          "ndb_no": "11216",
+          "grams": 2,
+          "description": "Ginger root, raw",
+          "fat_g_per_100g": 0.75,
+          "kcal_per_100g": 80.0,
+          "protein_g_per_100g": 1.82
+        },
+        {
+          "ndb_no": "11215",
+          "grams": 2,
+          "description": "Garlic, raw",
+          "fat_g_per_100g": 0.5,
+          "kcal_per_100g": 149.0,
+          "protein_g_per_100g": 6.36
+        },
+        {
+          "ndb_no": "09160",
+          "grams": 10,
+          "description": "Lime juice, raw",
+          "fat_g_per_100g": 0.07,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 0.42
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 400,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Pre-chop vegetables for about 10 minutes cooking, plus prep. Weigh pure mung-bean/cellophane noodles DRY, vegetables RAW. Bring water, fine carrot shreds, ginger and garlic to a boil; simmer 3 minutes. Add thinly sliced pak-choi and noodles; cook until noodles are tender (follow package instructions, commonly 3\u20135 minutes). Pour in whites in a thin stream, stir and cook until all egg reaches 160\u00b0F (71\u00b0C). Finish with measured lime. Add only plain water if needed; no broth/soy sauce.",
+      "note": "Quick bean-free main with egg-white protein; package cooking times may lengthen total time."
+    },
+    {
+      "id": "C-Q3",
+      "name": "Creamy crimini couscous in ten minutes",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20028",
+          "grams": 40,
+          "description": "Couscous, dry",
+          "fat_g_per_100g": 0.64,
+          "kcal_per_100g": 376.0,
+          "protein_g_per_100g": 12.76
+        },
+        {
+          "ndb_no": "11266",
+          "grams": 40,
+          "description": "Mushrooms, brown, italian, or crimini, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 22.0,
+          "protein_g_per_100g": 2.5
+        },
+        {
+          "ndb_no": "11215",
+          "grams": 3,
+          "description": "Garlic, raw",
+          "fat_g_per_100g": 0.5,
+          "kcal_per_100g": 149.0,
+          "protein_g_per_100g": 6.36
+        },
+        {
+          "ndb_no": "11297",
+          "grams": 2,
+          "description": "Parsley, fresh",
+          "fat_g_per_100g": 0.79,
+          "kcal_per_100g": 36.0,
+          "protein_g_per_100g": 2.97
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 30,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1
+        },
+        {
+          "ndb_no": "01085",
+          "grams": 100,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "kcal_per_100g": 34.0,
+          "protein_g_per_100g": 3.37
+        },
+        {
+          "ndb_no": "02030",
+          "grams": 0.1,
+          "description": "Spices, pepper, black",
+          "fat_g_per_100g": 3.26,
+          "kcal_per_100g": 251.0,
+          "protein_g_per_100g": 10.39
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 70,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Use plain refined instant couscous, weighed DRY; vegetables RAW. Finely chop the measured CRIMINI mushrooms (not white mushrooms), onion and garlic. Simmer in the measured water for about 3 minutes until softened, add skim milk and heat until steaming. Stir in dry couscous; remove from heat, cover and stand about 5 minutes or package directions until tender. Stir in measured parsley and pepper. About 10 minutes cooking with ingredients pre-chopped, plus prep. No cream, butter, sauce or extra seasonings.",
+      "note": "Quick bean-free, egg-free light main. Wheat/milk allergens; crimini-specific proxy 0.10 g/100 g, not white mushroom 0.34."
+    }
+  ]
+}

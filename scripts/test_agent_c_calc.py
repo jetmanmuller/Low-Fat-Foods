@@ -1,7 +1,7 @@
 import copy
 import json
 import unittest
-from agent_c_calc import DATA, OUT, build
+from agent_c_calc import DATA, OUT, ROOT, build
 
 class RecipeReportTests(unittest.TestCase):
     def setUp(self):
@@ -10,6 +10,23 @@ class RecipeReportTests(unittest.TestCase):
     def test_report_current(self):
         self.assertEqual(build(self.data), OUT.read_text())
         self.assertEqual(len(self.data['recipes']), 13)
+
+    def test_v4_report_current(self):
+        data = json.loads((ROOT / 'recipes/agent-C-v4-gap-fillers.json').read_text())
+        report = (ROOT / 'recipes/agent-C-v4-gap-fillers.md').read_text()
+        self.assertEqual(build(data), report)
+        self.assertEqual(len(data['recipes']), 6)
+
+    def test_missing_fat_is_not_zero(self):
+        del self.data['recipes'][0]['ingredients'][0]['fat_g_per_100g']
+        with self.assertRaises(KeyError):
+            build(self.data)
+
+    def test_v5_report_current(self):
+        data = json.loads((ROOT / 'recipes/agent-C-v5-portable-and-quick.json').read_text())
+        report = (ROOT / 'recipes/agent-C-v5-portable-and-quick.md').read_text()
+        self.assertEqual(build(data), report)
+        self.assertEqual(len(data['recipes']), 6)
 
     def test_half_gram_fails(self):
         data = copy.deepcopy(self.data)
