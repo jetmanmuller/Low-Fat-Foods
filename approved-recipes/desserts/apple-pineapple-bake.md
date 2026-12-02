@@ -30,7 +30,7 @@
 
 ## Auditor changes vs. the submitted version
 
-- Apple audited **with skin** (0.17 g/100 g, the higher USDA value); peeled apple is lower.
+- Apple audited with the USDA **with-skin** entry (0.17 g/100 g), the higher of the two USDA apple values — a database comparison, not a guarantee for every apple.
 
 ## Fat audit (USDA SR28, line by line)
 

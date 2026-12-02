@@ -20,9 +20,10 @@
 
 ## Method
 
-1. Blend; pour into a shallow dish and freeze.
-2. Scrape with a fork every 30–45 minutes until flaky.
-3. Divide into 4 portions. Remove any hard seeds — seeds are fatty.
+1. Remove any hard seeds BEFORE blending (seeds are fatty and cannot be picked out later).
+2. Blend; pour into a shallow dish and freeze.
+3. Scrape with a fork every 30–45 minutes until flaky.
+4. Divide into 4 equal portions.
 
 ## Auditor changes vs. the submitted version
 

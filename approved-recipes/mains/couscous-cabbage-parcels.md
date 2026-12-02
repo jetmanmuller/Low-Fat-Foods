@@ -1,0 +1,49 @@
+# Couscous Cabbage Parcels (light main)
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.47 g total fat** per serving · saturated fat 0.11 g · cholesterol 0.0 mg
+
+> ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) |
+| **Servings** | 1 — 1 portion (whole recipe) |
+| **One serving is** | 1/1 of the whole batch (≈ 434 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent C (C12, v4), C-G6 |
+| **Original source** | recipes/agent-C-v4-gap-fillers.json, branch arena/73aab475-low-fat-foods |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 100 g couscous (34%), 150 g cabbage (32%), 60 g tomatoes (25%) |
+
+## Ingredients
+
+- 100 g couscous, cooked
+- 150 g cabbage, raw
+- 60 g tomatoes, red
+- 20 g onions, raw
+- 2 g basil, fresh
+- 2 g garlic, raw
+- 100 g water, tap
+
+## Method
+
+1. Use plain refined couscous cooked in water; weigh 100 g AFTER cooking. Weigh all vegetables RAW. Steam 150 g cabbage leaves until pliable, reserving any torn pieces for the filling. Water-soften chopped onion and garlic, add chopped tomato, then fold in couscous, torn cabbage and basil. Divide filling among the measured leaves, roll/tuck into parcels. Simmer covered with the remaining measured water about 10–15 minutes until tender. Eat all parcels and filling as ONE serving. No sauce or salt added.
+
+## Label checks (required when shopping)
+
+- **100 g couscous** — plain refined couscous cooked in water only (no oil, not a seasoned mix); weigh AFTER cooking
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 100 g couscous, cooked | 100.0 | Couscous, cooked (`20029`) | 0.16 | 0.160 |
+| 150 g cabbage, raw | 150.0 | Cabbage, raw (`11109`) | 0.10 | 0.150 |
+| 60 g tomatoes, red | 60.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.120 |
+| 20 g onions, raw | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 2 g basil, fresh | 2.0 | Basil, fresh (`02044`) | 0.64 | 0.013 |
+| 2 g garlic, raw | 2.0 | Garlic, raw (`11215`) | 0.50 | 0.010 |
+| 100 g water, tap | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **434** | | | **0.473** |
+| **Per serving (÷ 1)** | **≈ 434** | | | **0.473** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

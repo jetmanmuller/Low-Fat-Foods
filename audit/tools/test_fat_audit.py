@@ -90,6 +90,18 @@ class Bans(unittest.TestCase):
         self.assertTrue(self.ban("06971"))
         self.assertFalse(self.ban("06971", "fish-free (vegan) Worcestershire only"))
 
+    def test_database_zero_egg_products_need_proxy(self):
+        self.assertTrue(self.ban("01226", "fat free egg substitute"))
+        self.assertTrue(self.ban("01172", "frozen whites"))
+
+    def test_fat_free_ice_cream_conditional(self):
+        self.assertTrue(self.ban("19867"))
+        self.assertFalse(self.ban("19867", "skim milk first; no cream, oil or mono- and diglycerides"))
+
+    def test_broth_and_buttermilk_flagged(self):
+        self.assertTrue(fa.auto_ban_reason("06700", "Soup, vegetable broth, ready to serve", ""))
+        self.assertTrue(fa.auto_ban_reason("01088", "Milk, buttermilk, fluid, cultured, lowfat", ""))
+
     def test_soy_foods_banned_but_soy_sauce_allowed(self):
         self.assertTrue(self.ban("16112"))             # miso
         self.assertFalse(self.ban("16424"))            # low-sodium soy sauce

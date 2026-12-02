@@ -1,0 +1,40 @@
+# Butternut-Apple Cinnamon Bake
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.21 g total fat** per serving · saturated fat 0.04 g · cholesterol 0.0 mg
+
+| | |
+|---|---|
+| **Category** | Sides & Salads |
+| **Servings** | 4 — ¼ of the batch |
+| **One serving is** | 1/4 of the whole batch (≈ 175 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent A (A25) |
+| **Original source** | `research/agent-a-vegetable-side-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 500 g raw butternut squash (59%), 200 g raw apple with skin (40%), 0.5 g (¼ tsp) ground cinnamon (1%) |
+
+## Ingredients
+
+- 500 g raw butternut squash, peeled and cubed
+- 200 g raw apple with skin, cored and sliced
+- 0.5 g (¼ tsp) ground cinnamon
+
+## Method
+
+1. Toss everything in a baking dish (no grease), cover and bake at 375 °F until tender, 40–50 minutes.
+2. Mix well and divide the whole batch into 4 equal portions by weight, sharing every component evenly. Nothing else is added.
+
+## Auditor changes vs. the submitted version
+
+- None — passed as submitted.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 500 g raw butternut squash, peeled and cubed | 500.0 | Squash, winter, butternut, raw (`11485`) | 0.10 | 0.500 |
+| 200 g raw apple with skin, cored and sliced | 200.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.340 |
+| 0.5 g (¼ tsp) ground cinnamon | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
+| **Whole batch** | **700** | | | **0.846** |
+| **Per serving (÷ 4)** | **≈ 175** | | | **0.212** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

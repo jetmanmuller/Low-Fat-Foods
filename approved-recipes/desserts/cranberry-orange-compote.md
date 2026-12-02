@@ -27,7 +27,7 @@
 
 ## Auditor changes vs. the submitted version
 
-- Orange juice audited as fresh-squeezed (0.20 g/100 g), the highest USDA OJ value; carton OJ is lower.
+- Fresh-squeezed orange juice (USDA 09206, 0.20 g/100 g) is the chosen SR28 proxy — the highest of the USDA orange-juice entries. That is a database comparison, not a guarantee about any particular carton.
 
 ## Fat audit (USDA SR28, line by line)
 

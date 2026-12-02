@@ -1,0 +1,85 @@
+"""Auto-imported from Agent C (C12, v4) JSON (recipes/agent-C-v4-gap-fillers.json, branch arena/73aab475-low-fat-foods) by audit/tools/import_swarm_json.py,
+then reviewed by Agent E. Fat values are re-derived from USDA by the engine."""
+
+RECIPES = [
+    Recipe(
+        slug="pear-cinnamon-breakfast-couscous", title="Pear-Cinnamon Breakfast Couscous",
+        category="breakfast", servings=1, serving_desc="1 portion (whole recipe)",
+        origin="Agent C (C12, v4), C-G1", source_url="recipes/agent-C-v4-gap-fillers.json, branch arena/73aab475-low-fat-foods",
+        ingredients=[
+            I("150 g couscous, cooked", "20029", 150, label="plain refined couscous cooked in water only (no oil, not a seasoned mix); weigh AFTER cooking"),
+            I("100 g pears, raw", "09252", 100),
+            I("100 g milk, nonfat", "01085", 100, label="fat free / skim, 0 g total fat"),
+            I("0.3 g cinnamon, ground", "02010", 0.3),
+        ],
+        steps=["Use plain REFINED wheat couscous, no whole-wheat or flavored/oiled mix. Cook in plain water according to package; weigh 150 g AFTER cooking. Weigh raw edible pear with skin, dice, and gently warm with skim milk and the measured cinnamon until pear is tender. Fold in the measured cooked couscous and serve warm. No extra sweetener or toppings."],
+    ),
+    Recipe(
+        slug="apple-skim-semolina-porridge", title="Apple Skim-Milk Semolina Porridge",
+        category="breakfast", servings=1, serving_desc="1 portion (whole recipe)",
+        origin="Agent C (C12, v4), C-G2", source_url="recipes/agent-C-v4-gap-fillers.json, branch arena/73aab475-low-fat-foods",
+        ingredients=[
+            I("30 g semolina, enriched", "20066", 30, label="plain enriched (refined) semolina; weigh DRY"),
+            I("100 g milk, nonfat", "01085", 100, label="fat free / skim, 0 g total fat"),
+            I("50 g apples, raw", "09003", 50),
+            I("0.2 g cinnamon, ground", "02010", 0.2),
+            I("150 g water, tap", "14411", 150),
+        ],
+        steps=["Weigh enriched refined semolina DRY, not whole-wheat flour or a cereal blend. Dice the weighed raw apple. Simmer apple in the water until tender, add milk; whisk in semolina gradually and cook gently, stirring, until smooth and fully cooked (about 5–10 minutes; follow product directions). Add measured cinnamon. No butter, syrup or extra seasonings."],
+    ),
+    Recipe(
+        slug="lemon-parsley-couscous", title="Lemon-Parsley Couscous",
+        category="sides-and-salads", servings=1, serving_desc="1 portion (whole recipe)",
+        origin="Agent C (C12, v4), C-G3", source_url="recipes/agent-C-v4-gap-fillers.json, branch arena/73aab475-low-fat-foods",
+        ingredients=[
+            I("150 g couscous, cooked", "20029", 150, label="plain refined couscous cooked in water only (no oil, not a seasoned mix); weigh AFTER cooking"),
+            I("50 g tomatoes, red", "11529", 50),
+            I("3 g parsley, fresh", "11297", 3),
+            I("10 g lemon juice, raw", "09152", 10),
+            I("2 g garlic, raw", "11215", 2),
+        ],
+        steps=["Use plain refined couscous cooked in water, no oil; weigh 150 g AFTER cooking. Finely mince measured raw garlic, parsley and tomato. Fold into warm couscous with lemon juice. Serve whole portion warm or cold; no extra dressing."],
+    ),
+    Recipe(
+        slug="apple-balsamic-red-cabbage", title="Apple-Balsamic Red Cabbage",
+        category="sides-and-salads", servings=1, serving_desc="1 portion (whole recipe)",
+        origin="Agent C (C12, v4), C-G4", source_url="recipes/agent-C-v4-gap-fillers.json, branch arena/73aab475-low-fat-foods",
+        ingredients=[
+            I("150 g cabbage, red", "11112", 150),
+            I("70 g apples, raw", "09003", 70),
+            I("20 g onions, raw", "11282", 20),
+            I("10 g vinegar, balsamic", "02069", 10),
+            I("0.2 g cinnamon, ground", "02010", 0.2),
+            I("60 g water, tap", "14411", 60),
+        ],
+        steps=["Weigh cabbage, apple and onion RAW in edible form. Shred cabbage/onion, thinly slice apple. Simmer covered with water, balsamic vinegar and measured cinnamon 20–30 minutes until tender, stirring and adding plain water only as necessary. No butter, sugar, caraway or cloves."],
+    ),
+    Recipe(
+        slug="orange-thyme-beets", title="Orange-Thyme Beets",
+        category="sides-and-salads", servings=1, serving_desc="1 portion (whole recipe)",
+        origin="Agent C (C12, v4), C-G5", source_url="recipes/agent-C-v4-gap-fillers.json, branch arena/73aab475-low-fat-foods",
+        ingredients=[
+            I("150 g beets, raw", "11080", 150),
+            I("70 g oranges, raw", "09200", 70),
+            I("0.1 g thyme, dried", "02042", 0.1),
+            I("10 g vinegar, cider", "02048", 10),
+            I("100 g water, tap", "14411", 100),
+        ],
+        steps=["Weigh beets RAW after trimming/peeling; weigh peeled orange flesh separately. Dice beets and steam covered in the water until tender (20–30 minutes depending on size; add plain water as needed). Toss the cooked beets with orange pieces, cider vinegar and the precisely weighed dried thyme. Eat the whole portion; no oil or uncounted zest."],
+    ),
+    Recipe(
+        slug="couscous-cabbage-parcels", title="Couscous Cabbage Parcels (light main)",
+        category="mains", servings=1, serving_desc="1 portion (whole recipe)",
+        origin="Agent C (C12, v4), C-G6", source_url="recipes/agent-C-v4-gap-fillers.json, branch arena/73aab475-low-fat-foods",
+        ingredients=[
+            I("100 g couscous, cooked", "20029", 100, label="plain refined couscous cooked in water only (no oil, not a seasoned mix); weigh AFTER cooking"),
+            I("150 g cabbage, raw", "11109", 150),
+            I("60 g tomatoes, red", "11529", 60),
+            I("20 g onions, raw", "11282", 20),
+            I("2 g basil, fresh", "02044", 2),
+            I("2 g garlic, raw", "11215", 2),
+            I("100 g water, tap", "14411", 100),
+        ],
+        steps=["Use plain refined couscous cooked in water; weigh 100 g AFTER cooking. Weigh all vegetables RAW. Steam 150 g cabbage leaves until pliable, reserving any torn pieces for the filling. Water-soften chopped onion and garlic, add chopped tomato, then fold in couscous, torn cabbage and basil. Divide filling among the measured leaves, roll/tuck into parcels. Simmer covered with the remaining measured water about 10–15 minutes until tender. Eat all parcels and filling as ONE serving. No sauce or salt added."],
+    ),
+]

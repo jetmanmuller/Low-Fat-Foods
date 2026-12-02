@@ -37,6 +37,8 @@ DEFAULT_LABELS = {
     "19175": "sugar-free gelatin mix, 0 g fat",
     "16082": "pure mung-bean (cellophane) noodles; no oil",
     "08020": "plain corn flakes (not frosted/with nuts)",
+    "20029": "plain refined couscous cooked in water only (no oil, not a seasoned mix); weigh AFTER cooking",
+    "20066": "plain enriched (refined) semolina; weigh DRY",
     "19867": "fat-free vanilla ice cream: label 0 g fat; ingredients start with skim/nonfat milk; no cream, oil or mono- and diglycerides",
     "01097": "evaporated FAT-FREE (skim) milk, 0 g fat",
     "19116": "plain marshmallows, 0 g fat",

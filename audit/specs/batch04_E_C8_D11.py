@@ -82,7 +82,7 @@ RECIPES = [
         ],
         steps=["Mix in a small baking dish (no grease).", "Cover and bake at 350 °F until the apple is tender, about 30–40 minutes.",
                "Divide into 4 equal portions."],
-        changes=["Apple audited **with skin** (0.17 g/100 g, the higher USDA value); peeled apple is lower."],
+        changes=["Apple audited with the USDA **with-skin** entry (0.17 g/100 g), the higher of the two USDA apple values — a database comparison, not a guarantee for every apple."],
     ),
     Recipe(
         slug="watermelon-lime-ice", title="Watermelon-Lime Ice",
@@ -93,8 +93,9 @@ RECIPES = [
             I("20 g (4 tsp) lime juice", "09160", 20),
             I("80 g (⅓ cup) water", "14411", 80),
         ],
-        steps=["Blend; pour into a shallow dish and freeze.", "Scrape with a fork every 30–45 minutes until flaky.",
-               "Divide into 4 portions. Remove any hard seeds — seeds are fatty."],
+        steps=["Remove any hard seeds BEFORE blending (seeds are fatty and cannot be picked out later).",
+               "Blend; pour into a shallow dish and freeze.", "Scrape with a fork every 30–45 minutes until flaky.",
+               "Divide into 4 equal portions."],
         changes=["None — passed as submitted. (Different from B's Watermelon-Lime Granita, which adds sugar/mint.)"],
     ),
     Recipe(
@@ -110,7 +111,7 @@ RECIPES = [
         ],
         steps=["Simmer everything until the berries burst and the sauce thickens, 10–15 minutes.",
                "Cool and divide into 4 portions. Contains added sugar."],
-        changes=["Orange juice audited as fresh-squeezed (0.20 g/100 g), the highest USDA OJ value; carton OJ is lower."],
+        changes=["Fresh-squeezed orange juice (USDA 09206, 0.20 g/100 g) is the chosen SR28 proxy — the highest of the USDA orange-juice entries. That is a database comparison, not a guarantee about any particular carton."],
     ),
     Recipe(
         slug="strawberry-milk-gelatin", title="Strawberry Milk Gelatin",

@@ -8,7 +8,7 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 - 🟡 **FAT-FREE** — computed < 0.50 g fat per serving (same number as the FDA “fat free” cut-off)
 - ⚠️ — 0.40 g or more: measure portions carefully
 
-**143 approved recipes.**
+**162 approved recipes.**
 
 ## Breakfast
 
@@ -24,7 +24,9 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Egg-White Crêpes with Strawberries](breakfast/egg-white-crepes-strawberries.md) | 🟡 FAT-FREE | 0.44 g ⚠️ | 0.07 g | 2 crêpes + 1/3 cup berries | Agent B (B4–B6) |
 | [Potato-Tomato Egg-White Hash](breakfast/potato-tomato-egg-white-hash.md) | 🟡 FAT-FREE | 0.45 g ⚠️ | 0.07 g | 1 portion (whole recipe) | Agent C (C6/C7, v3), C-B1r |
 | [Potato, Pepper & Egg-White Breakfast Hash](breakfast/potato-pepper-egg-white-breakfast-hash.md) | 🟡 FAT-FREE | 0.45 g ⚠️ | 0.08 g | ~1 1/2 cups | Agent B (B4–B6) |
+| [Pear-Cinnamon Breakfast Couscous](breakfast/pear-cinnamon-breakfast-couscous.md) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.12 g | 1 portion (whole recipe) | Agent C (C12, v4), C-G1 |
 | [Tomato-Nest Egg Whites (single serving)](breakfast/tomato-nest-egg-whites.md) | 🟡 FAT-FREE | 0.47 g ⚠️ | 0.04 g | 1 plate | Agent D (D2) (Recipe 2) |
+| [Apple Skim-Milk Semolina Porridge](breakfast/apple-skim-semolina-porridge.md) | 🟡 FAT-FREE | 0.48 g ⚠️ | 0.12 g | 1 portion (whole recipe) | Agent C (C12, v4), C-G2 |
 
 ## Soups & Stews
 
@@ -87,21 +89,35 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Potato Egg-White Skillet](mains/potato-egg-white-skillet.md) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.08 g | 1 portion (whole recipe) | Agent C (C6/C7, v3), C-M4 |
 | [Lentil-Stuffed Sweet Potatoes](mains/lentil-stuffed-sweet-potatoes.md) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.10 g | ½ the batch by weight (≈ 1 potato's worth — potatoes vary) | Agent A (A9) |
 | [Asparagus, White Bean & Potato Bowl](mains/asparagus-white-bean-potato-bowl.md) | 🟡 FAT-FREE | 0.46 g ⚠️ | 0.13 g | ½ the batch | Agent A (A9) |
+| [Couscous Cabbage Parcels (light main)](mains/couscous-cabbage-parcels.md) | 🟡 FAT-FREE | 0.47 g ⚠️ | 0.11 g | 1 portion (whole recipe) | Agent C (C12, v4), C-G6 |
 | [Kidney Bean & Sweet Potato Bowl](mains/kidney-bean-sweet-potato-bowl.md) | 🟡 FAT-FREE | 0.48 g ⚠️ | 0.11 g | ½ the batch | Agent A (A9) |
 
 ## Sides & Salads
 
 | Recipe | Tier | Fat / serving | Sat fat | Serving | Proposed by |
 |---|---|---:|---:|---|---|
+| [Sweet Potato with Peppers & Lime](sides-and-salads/sweet-potato-pepper-lime.md) | 🟡 FAT-FREE | 0.10 g | 0.03 g | ¼ of the batch | Agent A (A25) |
+| [Steamed Radishes with Dill & Lemon](sides-and-salads/radishes-with-dill-and-lemon.md) | 🟡 FAT-FREE | 0.12 g | 0.03 g | ¼ of the batch | Agent A (A25) |
+| [Braised Cabbage & Onion](sides-and-salads/braised-cabbage-and-onion.md) | 🟡 FAT-FREE | 0.13 g | 0.05 g | ¼ of the batch | Agent A (A25) |
 | [Garlic-Basil Marinated Tomatoes](sides-and-salads/basil-tomatoes.md) | 🟡 FAT-FREE | 0.14 g | 0.02 g | ¼ of the batch (≈ 63 g, about ⅓ cup) | Agent A (A5) (A5 #2) |
+| [Turnip-Apple Ginger Mash](sides-and-salads/turnip-apple-ginger-mash.md) | 🟡 FAT-FREE | 0.15 g | 0.02 g | ¼ of the batch | Agent A (A25) |
+| [Rosemary-Garlic Roasted Turnips](sides-and-salads/rosemary-garlic-turnips.md) | 🟡 FAT-FREE | 0.15 g | 0.02 g | ¼ of the batch | Agent A (A25) |
 | [Holiday Mashed Sweet Potatoes with Marshmallows (no butter)](sides-and-salads/holiday-mashed-sweet-potatoes-marshmallows.md) | 🟡 FAT-FREE | 0.17 g | 0.04 g | ~1/2 cup | Agent B (B4–B6) |
 | [Lemon-Garlic Steamed Green Beans](sides-and-salads/lemon-garlic-green-beans.md) | 🟡 FAT-FREE | 0.18 g | 0.04 g | ~3/4 cup | Agent B (B4–B6) |
+| [Beet-Apple-Lime Slaw](sides-and-salads/beet-apple-lime-slaw.md) | 🟡 FAT-FREE | 0.19 g | 0.03 g | ¼ of the batch | Agent A (A25) |
+| [Butternut-Apple Cinnamon Bake](sides-and-salads/butternut-apple-cinnamon-bake.md) | 🟡 FAT-FREE | 0.21 g | 0.04 g | ¼ of the batch | Agent A (A25) |
+| [Tomato-Garlic Green Beans](sides-and-salads/tomato-garlic-green-beans.md) | 🟡 FAT-FREE | 0.24 g | 0.05 g | ¼ of the batch | Agent A (A25) |
+| [Cabbage & Mushrooms with Parsley](sides-and-salads/cabbage-mushroom-parsley.md) | 🟡 FAT-FREE | 0.26 g | 0.05 g | ¼ of the batch | Agent A (A25) |
 | [Garlic Potato-Cauliflower Mash (no butter)](sides-and-salads/garlic-potato-cauliflower-mash.md) | 🟡 FAT-FREE | 0.27 g | 0.11 g | ~3/4 cup | Agent B (B4–B6) |
+| [Lentil, Carrot & Lime Salad](sides-and-salads/lentil-carrot-lime-salad.md) | 🟡 FAT-FREE | 0.28 g | 0.05 g | ¼ of the batch | Agent A (A25) |
 | [Maple-Glazed Roasted Root Vegetables (no oil)](sides-and-salads/maple-roasted-root-vegetables.md) | 🟡 FAT-FREE | 0.29 g | 0.06 g | ~3/4 cup | Agent B (B4–B6) |
 | [No-Oil Oven 'Fries' with Homemade Ketchup](sides-and-salads/no-oil-oven-fries-ketchup.md) | 🟡 FAT-FREE | 0.30 g | 0.08 g | ~1 cup fries + 2 Tbsp ketchup | Agent B (B4–B6) |
 | [Bread-Free Wild Rice & Apple 'Stuffing'](sides-and-salads/wild-rice-apple-stuffing.md) | 🟡 FAT-FREE | 0.30 g | 0.06 g | ~3/4 cup | Agent B (B4–B6) |
 | [Sweet-Potato Cinnamon Mash (meal-size)](sides-and-salads/sweet-potato-cinnamon-mash.md) | 🟡 FAT-FREE | 0.33 g | 0.16 g | 1 portion (whole recipe) | Agent C (C6/C7, v3), C-M3 |
 | [Cucumber-Tomato Salad with Honey-Vinegar Dressing](sides-and-salads/cucumber-tomato-herb-salad.md) | 🟡 FAT-FREE | 0.34 g | 0.08 g | ≈ 1 cup | Agent C (C2) (Recipe 6) |
+| [Orange-Thyme Beets](sides-and-salads/orange-thyme-beets.md) | 🟡 FAT-FREE | 0.35 g | 0.05 g | 1 portion (whole recipe) | Agent C (C12, v4), C-G5 |
+| [Apple-Balsamic Red Cabbage](sides-and-salads/apple-balsamic-red-cabbage.md) | 🟡 FAT-FREE | 0.38 g | 0.06 g | 1 portion (whole recipe) | Agent C (C12, v4), C-G4 |
+| [Lemon-Parsley Couscous](sides-and-salads/lemon-parsley-couscous.md) | 🟡 FAT-FREE | 0.40 g | 0.07 g | 1 portion (whole recipe) | Agent C (C12, v4), C-G3 |
 
 ## Sauces, Dressings & Condiments
 
@@ -157,9 +173,11 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Old-Fashioned Lemon Ice](desserts/lemon-ice.md) | 🟢 TRACE | 0.02 g | 0.00 g | ≈ ½ cup | Agent D (D6) |
 | [Peach-Cinnamon Compote](desserts/peach-cinnamon-compote.md) | 🟢 TRACE | 0.03 g | 0.00 g | ≈ ¼ cup | Agent D (D5) |
 | [Fat-Free Vanilla 'Sundae' with Warm Pineapple-Ginger Sauce](desserts/fat-free-vanilla-sundae-pineapple-ginger.md) | 🟢 TRACE | 0.06 g | 0.01 g | 1/2 cup ice cream + 1/4 cup sauce | Agent B (B4–B6) |
+| [Grape-Lemon Layered Pops](desserts/grape-lemon-layered-pops.md) | 🟢 TRACE | 0.06 g | 0.01 g | 1 pop (¼ of the batch) | Agent D (D16) |
 | [Concord Grape Granita](desserts/concord-grape-granita.md) | 🟢 TRACE | 0.08 g | 0.02 g | ≈ ⅓ cup shaved ice | Agent D (D5) |
 | [Concord Grape Gelatin](desserts/concord-grape-gelatin.md) | 🟢 TRACE | 0.08 g | 0.02 g | ½ cup | Agent D (D6) |
 | [Skim-Milk Vanilla Pudding](desserts/skim-vanilla-pudding.md) | 🟡 FAT-FREE | 0.10 g | 0.07 g | ½ cup | Agent D (D5) |
+| [Peach-Strawberry Ice](desserts/peach-strawberry-ice.md) | 🟡 FAT-FREE | 0.11 g | 0.01 g | ¼ of the batch | Agent D (D16) |
 | [Cinnamon-Poached Pears](desserts/cinnamon-poached-pears.md) | 🟡 FAT-FREE | 0.11 g | 0.02 g | ≈ ½ cup fruit + syrup | Agent D (D6) |
 | [Cranberry-Orange Compote](desserts/cranberry-orange-compote.md) | 🟡 FAT-FREE | 0.11 g | 0.01 g | ¼ of the batch (≈ ⅓ cup) | Agent D (D11) |
 | [Watermelon-Lime Ice](desserts/watermelon-lime-ice.md) | 🟡 FAT-FREE | 0.12 g | 0.01 g | ¼ of the batch (≈ ½ cup shaved ice) | Agent D (D11) |
@@ -167,6 +185,7 @@ Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingre
 | [Stovetop Skim-Milk Tapioca Pudding (no yolk)](desserts/skim-milk-tapioca-pudding.md) | 🟡 FAT-FREE | 0.13 g | 0.07 g | 1/2 cup | Agent B (B4–B6) |
 | [Apple-Pineapple Bake](desserts/apple-pineapple-bake.md) | 🟡 FAT-FREE | 0.14 g | 0.02 g | ¼ of the batch (≈ 100 g) | Agent D (D11) |
 | [Peach-Blueberry Crisp with Corn-Flake Topping (no butter)](desserts/peach-blueberry-crisp.md) | 🟡 FAT-FREE | 0.14 g | 0.02 g | ~2/3 cup | Agent B (B4–B6) |
+| [Strawberry-Milk Pops](desserts/strawberry-milk-pops.md) | 🟡 FAT-FREE | 0.14 g | 0.04 g | 1 pop (¼ of the batch) | Agent D (D16) |
 | [Strawberry Milk Gelatin](desserts/strawberry-milk-gelatin.md) | 🟡 FAT-FREE | 0.15 g | 0.06 g | ¼ of the batch (≈ ⅔ cup) | Agent D (D11) |
 | [Small Angel Food Cake (from scratch)](desserts/angel-food-cake.md) | 🟡 FAT-FREE | 0.15 g | 0.02 g | 1 slice (⅛ cake) | Agent D (D6) |
 | [Watermelon-Lime Granita](desserts/watermelon-lime-granita.md) | 🟡 FAT-FREE | 0.15 g | 0.02 g | 3/4 cup | Agent B (B4–B6) |

@@ -109,6 +109,9 @@ _BAN_PATTERNS = [
     (r"beef|pork|chicken|turkey|bacon|ham\b|sausage", "meat"),
     (r"topping|creamer|whitener", "whipped topping / creamer"),
     (r"milk, whole|whole milk|milk, reduced fat|milk, lowfat|2% milk|1% milk", "non-skim milk"),
+    # merged from Agent B's ban_screen (B5)
+    (r"buttermilk", "buttermilk (check: only fat-free allowed)"), (r"\bbroth\b|bouillon|\bstock\b", "broth / stock (use water)"),
+    (r"worcestershire", "Worcestershire (anchovy)"), (r"\bgranola\b", "granola"),
 ]
 # Description fragments that contain a banned word but are not the banned food.
 _BAN_ALLOW = [
@@ -137,6 +140,7 @@ def auto_ban_reason(ndb, desc, label=""):
         reason, words = CONDITIONAL_NDB[ndb]
         if not any(w in (label or "").lower() for w in words):
             return f"{reason}; allowed only with label condition containing one of {words}"
+        return ""   # explicit conditional rule satisfied; skip the generic name patterns
     scrubbed = d
     for a in _BAN_ALLOW:
         scrubbed = scrubbed.replace(a, " ")
