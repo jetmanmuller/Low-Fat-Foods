@@ -1,0 +1,626 @@
+{
+ "vegetable-fried-rice-egg-whites": {
+  "step_edits": [
+   [
+    "Scramble the whites in a dry nonstick wok and set aside.",
+    "Scramble the whites in a dry nonstick wok until firm (160 °F) and set aside."
+   ],
+   [
+    "Fold in the egg and scallions.",
+    "Add the egg and scallions and toss over the heat 1–2 minutes more, until everything is steaming."
+   ]
+  ],
+  "raw_ndbs": [],
+  "notes": [
+   "Cooked rice: refrigerate within 1 hour of cooking in a shallow covered container and use within 24 hours (Bacillus cereus risk); reheat until steaming hot."
+  ]
+ },
+ "rice-adzuki-stuffed-cabbage-rolls": {
+  "step_edits": [
+   [
+    "Cover and bake at 350 °F for 45 min.",
+    "Cover and bake at 350 °F for 45 min, until the filling is 165 °F."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "no-oil-oven-fries-ketchup": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "garlic-potato-cauliflower-mash": {
+  "step_edits": [
+   [
+    "Season with salt and chives.",
+    "Stir in the salt and chives and heat over low heat, stirring, 2 minutes more."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "holiday-mashed-sweet-potatoes-marshmallows": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "lemon-garlic-green-beans": {
+  "step_edits": [
+   [
+    "Toss them hot in a dry skillet with the garlic and 2 Tbsp water for 1 min.",
+    "Toss them hot in a dry skillet with the garlic, lemon zest and 2 Tbsp water for 2 min."
+   ],
+   [
+    "Off the heat, add the lemon juice, zest and salt.",
+    "Off the heat, add the bottled lemon juice and salt."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "maple-roasted-root-vegetables": {
+  "step_edits": [
+   [
+    "Add a splash of water if it starts to scorch.",
+    "If it starts to scorch, sprinkle on up to the 15 g (1 Tbsp) water."
+   ]
+  ],
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "up to 1 Tbsp (15 g) water, if needed",
+    "14411",
+    15
+   ]
+  ]
+ },
+ "wild-rice-apple-stuffing": {
+  "step_edits": [
+   [
+    "Bake covered at 350 °F for 20 min.",
+    "Bake covered at 350 °F for 20–25 min, until 165 °F in the center."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "skim-eggnog": {
+  "step_edits": [
+   [
+    "Whisk the skim milk, fat-free egg substitute and sugar in a saucepan.",
+    "Whisk the skim milk, pasteurized fat-free egg substitute, sugar, cinnamon and nutmeg in a saucepan."
+   ],
+   [
+    "Chill, then stir in the vanilla and cinnamon and finish with the pinch of nutmeg.",
+    "Chill, then stir in the vanilla."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "crustless-pumpkin-pie": {
+  "step_edits": [
+   [
+    "Bake 50–55 min until set.",
+    "Bake 50–55 min until set and 160 °F in the center."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "peach-blueberry-crisp": {
+  "step_edits": [
+   [
+    "Bake at 375 °F for 30 min until bubbling.",
+    "Bake at 375 °F for 30–35 min, until the fruit bubbles all over and the topping is dry (the egg white in it must be fully cooked)."
+   ]
+  ],
+  "raw_ndbs": [],
+  "swap": {
+   "09238": "09370"
+  },
+  "change": "Drained canned peaches are now audited with USDA's drained-solids entry 09370 (0.18 g/100 g) instead of solids-and-liquids 09238 (0.03) (A41)."
+ },
+ "lemon-yogurt-chiffon": {
+  "step_edits": [
+   [
+    "Dissolve the gelatin mix in the boiling water and add the lemon juice and zest.",
+    "Boil the water with the lemon zest for 1 minute, then dissolve the gelatin mix in it and add the bottled lemon juice."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "fat-free-vanilla-sundae-pineapple-ginger": {
+  "step_edits": [],
+  "raw_ndbs": [],
+  "notes": [
+   "Fat-free ice cream: sealed commercial carton, kept frozen. No soft-serve machines."
+  ]
+ },
+ "cilantro-lime-white-rice": {
+  "step_edits": [
+   [
+    "Fold the lime juice, chopped cilantro and salt into the hot cooked rice.",
+    "Simmer the chopped cilantro with the lime juice, salt and 2 Tbsp water in a small pan for 1 minute, then fold it into the hot cooked rice."
+   ],
+   [
+    "and 2 Tbsp water",
+    "and the 30 g (2 Tbsp) water"
+   ]
+  ],
+  "raw_ndbs": [],
+  "notes": [
+   "Cooked rice: refrigerate within 1 hour of cooking in a shallow covered container and use within 24 hours (Bacillus cereus risk); reheat until steaming hot."
+  ],
+  "add_ingredients": [
+   [
+    "2 Tbsp (30 g) water",
+    "14411",
+    30
+   ]
+  ]
+ },
+ "lemon-mint-couscous-with-peas": {
+  "step_edits": [
+   [
+    "Fold in the hot peas, lemon juice, mint and salt.",
+    "Simmer the mint with the lemon juice, salt and 2 Tbsp water for 1 minute, then fold it and the hot peas into the couscous."
+   ],
+   [
+    "about 1 1/4 cups boiling water",
+    "the 296 g (1¼ cups) boiling water"
+   ],
+   [
+    "and 2 Tbsp water",
+    "and the 30 g (2 Tbsp) water"
+   ]
+  ],
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "296 g (1¼ cups) boiling water for the couscous (absorbed)",
+    "14411",
+    296
+   ],
+   [
+    "2 Tbsp (30 g) water for the mint",
+    "14411",
+    30
+   ]
+  ]
+ },
+ "tomato-green-chile-rice": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "german-style-cucumber-onion-vinegar-salad": {
+  "step_edits": [
+   [
+    "Slice the cucumber and onion thin. Toss with the vinegar, sugar, dill and salt, then chill 1 h.",
+    "Boil the vinegar, sugar, dill and salt for 1 minute and cool. Wash the whole cucumbers and onion under running water, scrub and peel the cucumbers, then slice thin. Toss with the cooled dressing and chill 1 h; eat within the day."
+   ]
+  ],
+  "raw_ndbs": [
+   "11206",
+   "11282"
+  ],
+  "swap": {
+   "11205": "11206"
+  }
+ },
+ "creamy-skim-yogurt-coleslaw": {
+  "step_edits": [
+   [
+    "Whisk the yogurt, vinegar, sugar and salt together, then toss with the cabbage and carrot.",
+    "Steam the shredded cabbage and carrot, covered, for 3–4 minutes until just tender; spread out and chill quickly. Whisk the yogurt, vinegar, sugar and salt together, then toss with the cooled vegetables. Eat within 2 days."
+   ]
+  ],
+  "raw_ndbs": [],
+  "title": "Creamy Skim-Yogurt Slaw (steamed cabbage)"
+ },
+ "maple-cinnamon-baked-acorn-squash": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "orange-honey-glazed-carrots": {
+  "step_edits": [
+   [
+    "Uncover, add the honey and salt, and reduce until glazed. Finish with parsley.",
+    "Uncover, add the honey, salt and parsley, and reduce until glazed, about 3 minutes."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "lemon-zest-steamed-asparagus": {
+  "step_edits": [
+   [
+    "Steam the asparagus 4–5 min. Toss with the lemon juice, zest and salt.",
+    "Steam the asparagus 4–5 min, scattering the lemon zest over it for the last 2 minutes. Toss with the bottled lemon juice and salt."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "herbed-boiled-red-potatoes": {
+  "step_edits": [
+   [
+    "Toss with the lemon juice, parsley, chives and salt.",
+    "Return them to the hot pot with the lemon juice, parsley, chives and salt and toss over low heat for 2 minutes."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "creamy-potato-salad": {
+  "step_edits": [
+   [
+    "Boil and cool the cubed potatoes.",
+    "Boil the cubed potatoes, adding the celery and onion for the last 3 minutes; drain, spread out and chill quickly."
+   ],
+   [
+    "Whisk the sour cream, yogurt, mustard, vinegar, dill and salt together. Fold in the potatoes, celery and onion, then chill.",
+    "Simmer the dill in the vinegar for 1 minute and cool. Whisk it with the sour cream, yogurt, mustard and salt, fold in the cooled vegetables, and chill. Eat within 2 days."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "cooked-whole-berry-cranberry-sauce": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "cold-soba-noodle-salad-with-cucumber-and-ginger": {
+  "step_edits": [
+   [
+    "Cook the soba, rinse it cold, and drain.",
+    "Cook the soba, adding the carrot and scallions for the last minute; drain, rinse with cold water you would drink, and chill."
+   ],
+   [
+    "Whisk the shoyu, vinegar, sugar and ginger together. Toss with the noodles, cucumber, carrot and scallions,",
+    "Simmer the shoyu, vinegar, sugar and ginger for 1 minute and cool. Wash and peel the cucumber, then toss everything together,"
+   ]
+  ],
+  "raw_ndbs": [
+   "11206"
+  ],
+  "notes": [
+   "Cucumber stays raw (washed and peeled), so this is care-team dependent. To make it N-OK, leave out the cucumber or blanch it with the carrot."
+  ],
+  "swap": {
+   "11205": "11206"
+  }
+ },
+ "rice-noodle-vegetable-pho-style-soup": {
+  "step_edits": [
+   [
+    "Simmer the water with the onion, ginger and cinnamon 20 min to make a quick broth. Add the shoyu and salt.",
+    "Simmer the water with the onion, ginger and cinnamon 20 min to make a quick broth. Add the shoyu, salt and bok choy and simmer 3 minutes, then add the scallions, cilantro and lime juice and simmer 2 minutes more."
+   ],
+   [
+    "Divide them, the bok choy and bean sprouts among 4 bowls, then ladle the hot broth over them.",
+    "Divide them among 4 bowls, then ladle the boiling broth and vegetables over them."
+   ],
+   [
+    "Top with the scallions, cilantro and lime.",
+    "Serve at once; no raw garnish."
+   ]
+  ],
+  "raw_ndbs": [],
+  "remove": [
+   "11043"
+  ],
+  "notes": [
+   "Raw mung bean sprouts are OUT for neutropenia (removed). Bok choy and herbs are now cooked in the broth."
+  ]
+ },
+ "baked-egg-white-foo-young-with-ginger-gravy": {
+  "step_edits": [
+   [
+    "Whisk the whites and fold in the bean sprouts, cabbage and scallions.",
+    "Whisk the whites and fold in the cabbage and scallions."
+   ],
+   [
+    "bake at 375 °F for 15 min.",
+    "bake at 375 °F for 15–20 min, until firm and 160 °F in the center."
+   ]
+  ],
+  "raw_ndbs": [],
+  "remove": [
+   "11043"
+  ],
+  "notes": [
+   "Raw mung bean sprouts are OUT for neutropenia (removed)."
+  ]
+ },
+ "vegetable-shepherds-pie-with-skim-mashed-potato-top": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "couscous-stuffed-bell-peppers": {
+  "step_edits": [
+   [
+    "cover, and bake at 375 °F for 35 min.",
+    "cover, and bake at 375 °F for 35–40 min, until the peppers are tender and the filling is 165 °F."
+   ],
+   [
+    "Cook the dry couscous in water only.",
+    "Cook the dry couscous in the 237 g (1 cup) water only."
+   ]
+  ],
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "237 g (1 cup) water for the couscous (absorbed)",
+    "14411",
+    237
+   ]
+  ]
+ },
+ "mild-potato-and-green-bean-curry": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "pineapple-lime-whip": {
+  "step_edits": [
+   [
+    "Blend the frozen pineapple, skim milk, lime and sugar in a food processor until it looks like soft-serve. Serve immediately.",
+    "Simmer the frozen pineapple with the sugar in a covered pan for 5 minutes, until hot through. Cool, then freeze flat in a covered container for 3 hours. Blend with the skim milk and lime juice in a food processor until it looks like soft-serve. Serve immediately."
+   ]
+  ],
+  "raw_ndbs": [],
+  "notes": [
+   "Commercially frozen chunks are pre-cut produce, so the fruit is cooked before freezing."
+  ]
+ },
+ "cantaloupe-lime-sorbet": {
+  "raw_ndbs": [
+   "09181"
+  ],
+  "frozen_uncooked": true,
+  "notes": [
+   "N-HOLD: raw cut melon frozen uncooked. Withdrawn for neutropenia."
+  ]
+ },
+ "orange-creamsicle-yogurt-pops": {
+  "step_edits": [],
+  "raw_ndbs": [],
+  "notes": [
+   "Made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water)."
+  ]
+ },
+ "coffee-granita": {
+  "step_edits": [],
+  "raw_ndbs": [],
+  "notes": [
+   "Made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water)."
+  ]
+ },
+ "strawberry-skim-yogurt-freezer-bark": {
+  "step_edits": [
+   [
+    "Scatter the sliced strawberries over it.",
+    "Simmer the sliced strawberries in a small covered pan for 5 minutes until soft; chill, then spoon them over the yogurt."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "hot-spiced-apple-cider": {
+  "step_edits": [],
+  "raw_ndbs": [],
+  "notes": [
+   "Use pasteurized, shelf-stable apple juice; never fresh or farm-stand cider."
+  ]
+ },
+ "skim-masala-chai-latte": {
+  "step_edits": [
+   [
+    "Simmer the water",
+    "Simmer the 237 g water (counted as the brewed tea listed)"
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "watermelon-agua-fresca": {
+  "raw_ndbs": [
+   "09326"
+  ],
+  "notes": [
+   "N-HOLD: raw cut melon. Withdrawn for neutropenia."
+  ]
+ },
+ "cucumber-mint-lime-agua-fresca": {
+  "step_edits": [
+   [
+    "Blend the cucumber, mint, lime, sugar and water, then strain.",
+    "Simmer the mint with the sugar and 1 cup of the water for 2 minutes; cool and strain. Wash and peel the cucumbers, then blend them with the mint syrup, lime juice and remaining water, and strain."
+   ]
+  ],
+  "raw_ndbs": [
+   "11206"
+  ],
+  "notes": [
+   "Made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water)."
+  ]
+ },
+ "ginger-maple-switchel": {
+  "step_edits": [
+   [
+    "Stir the cider vinegar, maple syrup, lemon and grated ginger into the water.",
+    "Simmer the grated ginger in 1 cup of the water for 5 minutes, then stir in the remaining water, cider vinegar, maple syrup and bottled lemon juice."
+   ]
+  ],
+  "raw_ndbs": [],
+  "notes": [
+   "Made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water)."
+  ]
+ },
+ "sparkling-cranberry-lime-spritzer": {
+  "step_edits": [],
+  "raw_ndbs": [],
+  "notes": [
+   "Made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water)."
+  ]
+ },
+ "fresh-strawberry-lemonade": {
+  "step_edits": [
+   [
+    "Blend the strawberries with 1 cup of the measured water and strain.",
+    "Simmer the strawberries with 1 cup of the measured water in a covered pan for 5 minutes; cool, blend and strain."
+   ]
+  ],
+  "raw_ndbs": [],
+  "title": "Cooked Strawberry Lemonade",
+  "notes": [
+   "Made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water)."
+  ]
+ },
+ "apple-pineapple-bake": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "watermelon-lime-ice": {
+  "raw_ndbs": [
+   "09326"
+  ],
+  "frozen_uncooked": true,
+  "notes": [
+   "N-HOLD: raw cut melon frozen uncooked. Withdrawn for neutropenia."
+  ]
+ },
+ "cranberry-orange-compote": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "strawberry-milk-gelatin": {
+  "step_edits": [
+   [
+    "Stir into the cold milk and berries",
+    "Simmer the strawberries in a small covered pan for 5 minutes and cool. Stir the gelatin into the cold milk and cooked berries"
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "turnip-apple-ginger-mash": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "butternut-apple-cinnamon-bake": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "braised-cabbage-and-onion": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "tomato-garlic-green-beans": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "sweet-potato-pepper-lime": {
+  "step_edits": [
+   [
+    "combine with the sweet potato and stir in the lime juice.",
+    "add the sweet potato and lime juice and cook, stirring, 2 minutes until steaming."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "rosemary-garlic-turnips": {
+  "step_edits": [],
+  "raw_ndbs": []
+ },
+ "beet-apple-lime-slaw": {
+  "step_edits": [
+   [
+    "Toss the grated beet and apple with the lime juice and chill.",
+    "Simmer the grated beet and apple, covered, in 200 g water for 20–25 minutes until tender; add the lime juice and simmer 2 minutes more (A37 #1)."
+   ]
+  ],
+  "raw_ndbs": [],
+  "title": "Cooked Beet-Apple-Lime Relish",
+  "add_ingredients": [
+   [
+    "200 g water (simmering liquid; stays in the relish)",
+    "14411",
+    200
+   ]
+  ]
+ },
+ "lentil-carrot-lime-salad": {
+  "step_edits": [
+   [
+    "Toss the lentils, carrot and onion with the lime juice and chill.",
+    "Simmer the carrot and onion, covered, in 100 g water for 6–8 minutes until tender; add the lentils and lime juice and simmer 2 minutes more. Serve warm, or chill quickly in a shallow covered container."
+   ]
+  ],
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "100 g water (simmering liquid; stays in the dish)",
+    "14411",
+    100
+   ]
+  ],
+  "title": "Warm Lentil, Carrot & Lime Side"
+ },
+ "cabbage-mushroom-parsley": {
+  "step_edits": [
+   [
+    "Stir in the parsley.",
+    "Stir in the parsley and simmer 2 minutes more (A37 #5)."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "radishes-with-dill-and-lemon": {
+  "step_edits": [
+   [
+    "Toss with the dill and lemon juice.",
+    "Add the dill and bottled lemon juice and simmer 2 minutes more (A37 #4)."
+   ],
+   [
+    "Add the dill and bottled lemon juice and simmer 2 minutes more",
+    "Keep the steaming water in the pan (do not discard it); add the dill and bottled lemon juice to it and simmer 2 minutes more"
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "peach-strawberry-ice": {
+  "step_edits": [
+   [
+    "Blend until smooth; freeze in a shallow dish.",
+    "Simmer the peaches, washed and hulled strawberries and water together (bring to a boil, then simmer at least 5 minutes) until the berries are thoroughly cooked. Cool quickly in a shallow covered container in the fridge, then blend with clean equipment and freeze in a shallow dish (D23 #1)."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "strawberry-milk-pops": {
+  "step_edits": [
+   [
+    "Blend until smooth, divide equally among 4 ice-pop molds and freeze solid.",
+    "Cook the washed, hulled strawberries with 30 g water (bring to a boil, then simmer at least 5 minutes); cool and chill quickly. Blend with the pasteurized milk and sugar, divide equally among 4 clean ice-pop molds and freeze solid (D23 #2)."
+   ],
+   [
+    "Honey is added sugar and must not be given to infants under 1 year.",
+    "Sugar replaces the honey (D23)."
+   ]
+  ],
+  "raw_ndbs": [],
+  "swap": {
+   "19296": [
+    "19335",
+    "20 g (1 Tbsp + 2 tsp) white sugar"
+   ]
+  },
+  "add_ingredients": [
+   [
+    "30 g (2 Tbsp) water for cooking the strawberries",
+    "14411",
+    30
+   ]
+  ]
+ },
+ "grape-lemon-layered-pops": {
+  "step_edits": [],
+  "raw_ndbs": [],
+  "notes": [
+   "Commercially pasteurized grape juice and bottled lemon juice only (D23 #3). Made only from sealed pasteurized/canned ingredients; use clean equipment and molds, and ice made from water your care team approves (some centers require boiled or bottled water)."
+  ],
+  "text": [
+   [
+    "100% grape juice",
+    "100% grape juice, labelled pasteurized (or shelf-stable bottled), sealed"
+   ]
+  ]
+ }
+}

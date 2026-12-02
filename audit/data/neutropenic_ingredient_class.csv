@@ -1,0 +1,184 @@
+ndb,usda_description,nfs_class,note
+01014,"Cheese, cottage, nonfat, uncreamed, dry, large or small curd",SHELF,
+01085,"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",SHELF,
+01097,"Milk, canned, evaporated, nonfat, with added vitamin A and vitamin D",SHELF,
+01118,"Yogurt, plain, skim milk, 13 grams protein per 8 ounce",SHELF,
+01124,"Egg, white, raw, fresh",COOK,egg whites must reach 160 °F; pasteurized shell eggs/cartons preferred
+01180,"Sour cream, fat free",SHELF,
+01256,"Yogurt, Greek, plain, nonfat",SHELF,
+01314,"Yogurt, Greek, nonfat, plain, CHOBANI",SHELF,
+02001,"Spices, allspice, ground",COOK,"dried spice/herb: add before or during cooking, not after"
+02003,"Spices, basil, dried",COOK,"dried spice/herb: add before or during cooking, not after"
+02006,"Spices, cardamom",COOK,"dried spice/herb: add before or during cooking, not after"
+02009,"Spices, chili powder",COOK,"dried spice/herb: add before or during cooking, not after"
+02010,"Spices, cinnamon, ground",COOK,"dried spices can carry Salmonella — add before or during cooking, never sprinkled on afterwards"
+02011,"Spices, cloves, ground",COOK,"dried spice/herb: add before or during cooking, not after"
+02014,"Spices, cumin seed",COOK,"dried spice/herb: add before or during cooking, not after"
+02015,"Spices, curry powder",COOK,"dried spice/herb: add before or during cooking, not after"
+02020,"Spices, garlic powder",COOK,"dried spice/herb: add before or during cooking, not after"
+02021,"Spices, ginger, ground",COOK,"dried spice/herb: add before or during cooking, not after"
+02025,"Spices, nutmeg, ground",COOK,"dried spice/herb: add before or during cooking, not after"
+02026,"Spices, onion powder",COOK,"dried spice/herb: add before or during cooking, not after"
+02027,"Spices, oregano, dried",COOK,"dried spice/herb: add before or during cooking, not after"
+02028,"Spices, paprika",COOK,"dried spice/herb: add before or during cooking, not after"
+02029,"Spices, parsley, dried",COOK,"dried spice/herb: add before or during cooking, not after"
+02030,"Spices, pepper, black",COOK,"dried spice/herb: add before or during cooking, not after"
+02032,"Spices, pepper, white",COOK,"dried spice/herb: add before or during cooking, not after"
+02034,"Spices, poultry seasoning",COOK,"dried spice/herb: add before or during cooking, not after"
+02036,"Spices, rosemary, dried",COOK,"dried spice/herb: add before or during cooking, not after"
+02042,"Spices, thyme, dried",COOK,"dried spice/herb: add before or during cooking, not after"
+02043,"Spices, turmeric, ground",COOK,"dried spice/herb: add before or during cooking, not after"
+02044,"Basil, fresh",NEVER-RAW,"dried spice/herb: add before or during cooking, not after"
+02045,"Dill weed, fresh",NEVER-RAW,"dried spice/herb: add before or during cooking, not after"
+02046,"Mustard, prepared, yellow",SHELF,"dried spice/herb: add before or during cooking, not after"
+02047,"Salt, table",SHELF,"dried spice/herb: add before or during cooking, not after"
+02048,"Vinegar, cider",SHELF,"dried spice/herb: add before or during cooking, not after"
+02049,"Thyme, fresh",NEVER-RAW,"dried spice/herb: add before or during cooking, not after"
+02050,Vanilla extract,SHELF,"dried spice/herb: add before or during cooking, not after"
+02053,"Vinegar, distilled",SHELF,"dried spice/herb: add before or during cooking, not after"
+02055,"Horseradish, prepared",SHELF,"dried spice/herb: add before or during cooking, not after"
+02065,"Spearmint, fresh",NEVER-RAW,"dried spice/herb: add before or during cooking, not after"
+02068,"Vinegar, red wine",SHELF,"dried spice/herb: add before or during cooking, not after"
+02069,"Vinegar, balsamic",SHELF,"dried spice/herb: add before or during cooking, not after"
+06164,"Sauce, salsa, ready-to-serve",SHELF,jarred SHELF-STABLE salsa only (heat-processed); refrigerated fresh salsa is OUT
+06169,"Sauce, ready-to-serve, pepper, TABASCO",SHELF,
+08020,"Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes",SHELF,
+08101,"Cereals, CREAM OF RICE, cooked with water, without salt",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+08511,"Cereals, MALT-O-MEAL, original, plain, prepared with water, without salt",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+09003,"Apples, raw, with skin",WASHED-RAW,
+09004,"Apples, raw, without skin",WASHED-RAW,
+09016,"Apple juice, canned or bottled, unsweetened, without added ascorbic acid",SHELF,
+09019,"Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity)",SHELF,
+09040,"Bananas, raw",PEEL,"banana: wash, hand-peel; care-team dependent raw"
+09050,"Blueberries, raw",NEVER-RAW,
+09078,"Cranberries, raw",NEVER-RAW,
+09130,"Grape juice, canned or bottled, unsweetened, with added ascorbic acid",SHELF,
+09132,"Grapes, red or green (European type, such as Thompson seedless), raw",NEVER-RAW,
+09152,"Lemon juice, raw",NEVER-RAW,fresh-squeezed lemon juice is unpasteurized — use bottled pasteurized lemon juice (09153) or add before cooking
+09153,"Lemon juice from concentrate, canned or bottled",SHELF,
+09156,"Lemon peel, raw",WASHED-RAW,
+09160,"Lime juice, raw",NEVER-RAW,fresh-squeezed lime juice is unpasteurized — use bottled pasteurized lime juice (09161) or add before cooking
+09161,"Lime juice, canned or bottled, unsweetened",SHELF,
+09176,"Mangos, raw",WASHED-RAW,fresh mango: peeled at home after washing — care-team dependent raw; cooked is OK
+09181,"Melons, cantaloupe, raw",NEVER-RAW,
+09184,"Melons, honeydew, raw",NEVER-RAW,
+09200,"Oranges, raw, all commercial varieties",PEEL,"orange: wash, hand-peel; care-team dependent raw; citrus can irritate mouth sores"
+09206,"Orange juice, raw",NEVER-RAW,fresh-squeezed orange juice is unpasteurized — use pasteurized carton OJ (09209) instead
+09207,"Orange juice, canned, unsweetened",SHELF,
+09209,"Orange juice, chilled, includes from concentrate",SHELF,
+09216,"Orange peel, raw",WASHED-RAW,
+09237,"Peaches, canned, water pack, solids and liquids",SHELF,
+09238,"Peaches, canned, juice pack, solids and liquids",SHELF,
+09252,"Pears, raw",WASHED-RAW,
+09254,"Pears, canned, juice pack, solids and liquids",SHELF,
+09266,"Pineapple, raw, all varieties",WASHED-RAW,"fresh pineapple: thick rind, but cut at home after washing — care-team dependent raw; cooked is OK"
+09268,"Pineapple, canned, juice pack, solids and liquids",SHELF,
+09273,"Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid",SHELF,
+09298,"Raisins, seedless",COOK,
+09302,"Raspberries, raw",NEVER-RAW,
+09316,"Strawberries, raw",NEVER-RAW,
+09318,"Strawberries, frozen, unsweetened",NEVER-RAW,frozen berries: freezing does not kill pathogens — must be cooked
+09326,"Watermelon, raw",NEVER-RAW,
+11011,"Asparagus, raw",COOK,
+11043,"Mung beans, mature seeds, sprouted, raw",OUT,raw sprouts are OUT (FDA/MSK); omit
+11052,"Beans, snap, green, raw",COOK,
+11080,"Beets, raw",COOK,
+11090,"Broccoli, raw",NEVER-RAW,
+11109,"Cabbage, raw",NEVER-RAW,
+11112,"Cabbage, red, raw",NEVER-RAW,
+11116,"Cabbage, chinese (pak-choi), raw",NEVER-RAW,
+11124,"Carrots, raw",WASHED-RAW,
+11135,"Cauliflower, raw",NEVER-RAW,
+11143,"Celery, raw",COOK,
+11156,"Chives, raw",NEVER-RAW,
+11165,"Coriander (cilantro) leaves, raw",NEVER-RAW,
+11205,"Cucumber, with peel, raw",WASHED-RAW,
+11206,"Cucumber, peeled, raw",WASHED-RAW,
+11209,"Eggplant, raw",COOK,
+11215,"Garlic, raw",WASHED-RAW,
+11216,"Ginger root, raw",WASHED-RAW,
+11246,"Leeks, (bulb and lower leaf-portion), raw",COOK,
+11260,"Mushrooms, white, raw",NEVER-RAW,
+11282,"Onions, raw",WASHED-RAW,
+11291,"Onions, spring or scallions (includes tops and bulb), raw",NEVER-RAW,
+11297,"Parsley, fresh",NEVER-RAW,
+11298,"Parsnips, raw",COOK,
+11300,"Peas, edible-podded, raw",COOK,
+11313,"Peas, green, frozen, cooked, boiled, drained, without salt",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+11333,"Peppers, sweet, green, raw",NEVER-RAW,
+11352,"Potatoes, flesh and skin, raw",COOK,
+11353,"Potatoes, russet, flesh and skin, raw",COOK,
+11354,"Potatoes, white, flesh and skin, raw",COOK,
+11355,"Potatoes, red, flesh and skin, raw",COOK,
+11356,"Potatoes, Russet, flesh and skin, baked",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+11365,"Potatoes, boiled, cooked in skin, flesh, without salt",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+11424,"Pumpkin, canned, without salt",COOK,
+11429,"Radishes, raw",WASHED-RAW,
+11457,"Spinach, raw",NEVER-RAW,
+11477,"Squash, summer, zucchini, includes skin, raw",COOK,
+11482,"Squash, winter, acorn, raw",COOK,
+11485,"Squash, winter, butternut, raw",COOK,
+11507,"Sweet potato, raw, unprepared",COOK,
+11508,"Sweet potato, cooked, baked in skin, flesh, without salt",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+11510,"Sweet potato, cooked, boiled, without skin",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+11529,"Tomatoes, red, ripe, raw, year round average",WASHED-RAW,
+11537,"Tomatoes, red, ripe, canned, with green chilies",SHELF,
+11546,"Tomato products, canned, paste, without salt added",SHELF,
+11549,"Tomato products, canned, sauce",SHELF,
+11564,"Turnips, raw",COOK,
+11670,"Peppers, hot chili, green, raw",NEVER-RAW,
+11674,"Potatoes, baked, flesh and skin, without salt",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+11693,"Tomatoes, crushed, canned",SHELF,
+11821,"Peppers, sweet, red, raw",NEVER-RAW,
+11885,"Tomatoes, red, ripe, canned, packed in tomato juice, no salt added",SHELF,
+11886,"Tomato juice, canned, without salt added",SHELF,
+11935,Catsup,SHELF,
+11945,"Pickle relish, sweet",SHELF,
+11979,"Peppers, jalapeno, raw",NEVER-RAW,
+14209,"Beverages, coffee, brewed, prepared with tap water",SHELF,
+14355,"Beverages, tea, black, brewed, prepared with tap water",SHELF,
+14384,"Beverages, water, bottled, PERRIER",SHELF,
+14411,"Beverages, water, tap, drinking",SHELF-COND,municipal tap water — some centers require boiled or bottled water; follow care team
+14429,"Beverages, water, tap, municipal",SHELF-COND,municipal tap water — some centers require boiled or bottled water; follow care team
+16002,"Beans, adzuki, mature seeds, cooked, boiled, without salt",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+16015,"Beans, black, mature seeds, cooked, boiled, without salt",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+16033,"Beans, kidney, red, mature seeds, cooked, boiled, without salt",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+16050,"Beans, white, mature seeds, cooked, boiled, without salt",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+16070,"Lentils, mature seeds, cooked, boiled, without salt",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+16082,"Noodles, chinese, cellophane or long rice (mung beans), dehydrated",COOK,
+16124,Soy sauce made from soy (tamari),SHELF,
+16172,"Refried beans, canned, fat-free",SHELF,
+16424,"Soy sauce made from soy and wheat (shoyu), low sodium",SHELF,
+18088,"Cake, angelfood, dry mix, prepared",SHELF,
+18372,"Leavening agents, baking soda",SHELF,
+18373,"Leavening agents, cream of tartar",SHELF,
+19116,"Candies, marshmallows",SHELF,
+19175,"Gelatin desserts, dry mix, reduced calorie, with aspartame",SHELF,
+19177,"Gelatins, dry powder, unsweetened",SHELF,
+19296,Honey,SHELF-COND,honey: commercial PASTEURIZED honey only (label); raw/unpasteurized honey is OUT; never for infants <1 y
+19304,Molasses,SHELF,
+19334,"Sugars, brown",SHELF,
+19335,"Sugars, granulated",SHELF,
+19336,"Sugars, powdered",SHELF,
+19353,"Syrups, maple",SHELF,
+19867,"Ice creams, vanilla, fat free",SHELF,"fat-free ice cream: commercially pasteurized, sealed, kept frozen; soft-serve machines are OUT"
+20027,Cornstarch,SHELF,
+20028,"Couscous, dry",COOK,
+20029,"Couscous, cooked",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+20045,"Rice, white, long-grain, regular, enriched, cooked",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+20053,"Rice, white, short-grain, enriched, cooked",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+20066,"Semolina, enriched",COOK,
+20068,"Tapioca, pearl, dry",COOK,
+20081,"Wheat flour, white, all-purpose, enriched, bleached",COOK,
+20089,"Wild rice, cooked",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+20114,"Noodles, japanese, soba, dry",COOK,
+20133,"Rice noodles, dry",COOK,
+20134,"Rice noodles, cooked",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+20445,"Rice, white, long-grain, regular, unenriched, cooked without salt",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+20453,"Rice, white, short-grain, cooked, unenriched",PRECOOKED,"already-cooked entry: cook fresh, refrigerate leftovers promptly; reheat to steaming (165 °F) when served hot"
+43382,"Cranberry juice, unsweetened",SHELF,
+09370,"Peaches, canned, heavy syrup, drained",SHELF,
+11252,"Lettuce, iceberg (includes crisphead types), raw",NEVER-RAW,
+11266,"Mushrooms, brown, italian, or crimini, raw",NEVER-RAW,
+11278,"Okra, raw",COOK,
+20030,"Hominy, canned, white",SHELF,

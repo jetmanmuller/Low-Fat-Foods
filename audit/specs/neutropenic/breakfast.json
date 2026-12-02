@@ -1,0 +1,205 @@
+{
+ "spinach-tomato-egg-white-scramble": {
+  "step_edits": [
+   [
+    "Off the heat, add lime juice, cilantro, pepper, salt and hot sauce. Split between two plates.",
+    "Stir in the cilantro, lime juice, pepper, salt and hot sauce and keep stirring over the heat for 1 more minute so the herbs and spices are cooked too. Split between two plates."
+   ]
+  ],
+  "raw_ndbs": [],
+  "notes": [
+   "Cilantro, lime juice and pepper were added off the heat; they are now cooked for the last minute."
+  ]
+ },
+ "pineapple-strawberry-yogurt-cup": {
+  "step_edits": [
+   [
+    "Layer yogurt, pineapple and strawberries (with any juice) in a glass. Drizzle with honey and dust with cinnamon.",
+    "Simmer the pineapple, frozen strawberries, honey and cinnamon in a small covered pan for 5 minutes, until the berries collapse and the fruit bubbles all over. Cool it quickly in a shallow covered dish in the fridge, then layer it with the yogurt in a glass."
+   ]
+  ],
+  "raw_ndbs": [],
+  "notes": [
+   "Fresh pineapple and frozen strawberries were raw; freezing does not kill pathogens. The fruit is now a cooked compote."
+  ]
+ },
+ "tomato-nest-egg-whites": {
+  "step_edits": [
+   [
+    "Simmer tomatoes in a small covered nonstick pan 4–5 minutes",
+    "Simmer tomatoes with the pepper in a small covered nonstick pan 4–5 minutes"
+   ],
+   [
+    "Spoon the tomato sauce over the top and season with pepper.",
+    "Spoon the tomato sauce over the top."
+   ],
+   [
+    "add a spoonful of water if they s",
+    "add up to the 15 g (1 Tbsp) water if they s"
+   ]
+  ],
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "up to 1 Tbsp (15 g) water, if needed",
+    "14411",
+    15
+   ]
+  ]
+ },
+ "cream-of-rice-peach-bowl": {
+  "step_edits": [
+   [
+    "Cook Cream of Rice with water per the box (no butter).",
+    "Cook Cream of Rice with water per the box (no butter), stirring the cinnamon and brown sugar in while it cooks."
+   ],
+   [
+    "Top with peaches, a splash of skim milk, brown sugar and cinnamon.",
+    "Top with the canned peaches and a splash of skim milk."
+   ],
+   [
+    "with water per the box",
+    "with water per the box (that water is already counted in the cooked-cereal weight)"
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "egg-white-garden-scramble": {
+  "step_edits": [
+   [
+    "Soften onion 2 min; add spinach until wilted.",
+    "Soften onion 2 min; add the tomato and spinach and cook until the spinach wilts and the tomato is hot through."
+   ],
+   [
+    "Pour in the egg whites and stir gently until set. Top with tomato and salsa.",
+    "Pour in the egg whites and stir gently until firm (160 °F). Top with the salsa (jarred, shelf-stable salsa only, not refrigerated fresh salsa)."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "cream-of-rice-apple-cinnamon-bowl": {
+  "step_edits": [
+   [
+    "Top with diced apple, a splash of skim milk, a drizzle of maple syrup and a pinch of cinnamon.",
+    "Meanwhile simmer the diced apple and cinnamon with 2 Tbsp water in a small covered pan for 4–5 minutes, until tender. Top the cereal with the warm apple, a splash of skim milk and a drizzle of maple syrup."
+   ],
+   [
+    "with 2 Tbsp water",
+    "with the 30 g (2 Tbsp) water"
+   ],
+   [
+    "a splash of skim milk",
+    "the measured skim milk"
+   ],
+   [
+    "with water per box",
+    "with water per box (that water is already counted in the cooked-cereal weight)"
+   ]
+  ],
+  "raw_ndbs": [],
+  "add_ingredients": [
+   [
+    "2 Tbsp (30 g) water for the apples",
+    "14411",
+    30
+   ]
+  ]
+ },
+ "malt-o-meal-pears-maple": {
+  "step_edits": [
+   [
+    "Cook the Malt-O-Meal with water per the box (3 Tbsp dry plus about 1 cup water gives 1 cup cooked).",
+    "Cook the Malt-O-Meal with water per the box (3 Tbsp dry plus about 1 cup water gives 1 cup cooked), stirring in the cinnamon while it cooks."
+   ],
+   [
+    "Top with the diced juice-pack pears, maple syrup and cinnamon.",
+    "Top with the diced juice-pack pears and maple syrup."
+   ],
+   [
+    "gives 1 cup cooked)",
+    "gives 1 cup cooked; that water is already counted in the cooked weight)"
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "potato-pepper-egg-white-breakfast-hash": {
+  "step_edits": [
+   [
+    "Add onion and pepper and cook 4 min. Pour in the egg whites and stir until set.",
+    "Add the onion, pepper, smoked paprika and salt and cook 4 min, until the pepper is soft. Pour in the egg whites and stir until firm (160 °F)."
+   ]
+  ],
+  "drop_steps": [
+   2
+  ],
+  "raw_ndbs": []
+ },
+ "egg-white-crepes-strawberries": {
+  "step_edits": [
+   [
+    "Fill with sliced strawberries and dust with powdered sugar.",
+    "Simmer the sliced strawberries with 2 Tbsp water in a small covered pan for 5 minutes, until soft and bubbling. Fill the crêpes with the warm strawberries and dust with powdered sugar."
+   ],
+   [
+    "Cook 1 min, flip, and cook 20 s more.",
+    "Cook 1 min, flip, and cook 30–40 s more, until no wet batter remains."
+   ],
+   [
+    "with 2 Tbsp water",
+    "with the 30 g (2 Tbsp) water"
+   ]
+  ],
+  "raw_ndbs": [],
+  "notes": [
+   "Raw strawberries are on the avoid list; they are now cooked. The batter contains egg white, so each crêpe must be cooked through."
+  ],
+  "care_team": "Thin crêpes can't be probed with a thermometer, so the 160 °F egg rule can't be verified. Make them only with whites labelled pasteurized and only if the care team accepts that (A41).",
+  "add_ingredients": [
+   [
+    "2 Tbsp (30 g) water for cooking the strawberries",
+    "14411",
+    30
+   ]
+  ],
+  "care_team_headline": "egg whites can't be thermometer-checked to 160 °F, so this needs whites labelled pasteurized"
+ },
+ "savory-rice-congee-with-ginger-and-scallion": {
+  "step_edits": [
+   [
+    "Stir in the shoyu and salt and top with scallions.",
+    "Stir in the shoyu, salt and scallions and simmer 2 more minutes."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "maple-cinnamon-breakfast-sweet-potato": {
+  "step_edits": [
+   [
+    "Bake the sweet potato, split it, and top with skim yogurt, maple syrup and cinnamon.",
+    "Bake the sweet potato and split it. Dust the cut flesh with the cinnamon and bake 5 more minutes, then top with the skim yogurt and maple syrup."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "peach-cinnamon-nonfat-cottage-cheese-bowl": {
+  "step_edits": [
+   [
+    "Spoon the cottage cheese over the drained juice-pack peaches and dust with cinnamon.",
+    "Stir the cinnamon into the juice-pack peaches together with their juice (the whole measured amount, which is what was audited) and microwave, covered, until steaming hot (about 1 minute). Cool for a few minutes, then spoon the cottage cheese over them."
+   ]
+  ],
+  "raw_ndbs": []
+ },
+ "oven-hash-browns": {
+  "raw_ndbs": []
+ },
+ "baked-veggie-egg-white-cups": {
+  "step_edits": [
+   [
+    "Bake at 350 °F for 20 min until set.",
+    "Bake at 350 °F for 20–25 min, until firm and 160 °F in the center."
+   ]
+  ],
+  "raw_ndbs": []
+ }
+}

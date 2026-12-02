@@ -1,0 +1,444 @@
+{
+ "Egg-White Garden Scramble": {
+  "category": "breakfast",
+  "slug": "egg-white-garden-scramble"
+ },
+ "Adzuki Bean & Rice Bowl with Pico de Gallo": {
+  "category": "mains",
+  "slug": "adzuki-bean-rice-bowl-pico"
+ },
+ "Oil-Free Lentil & Vegetable Soup": {
+  "category": "soups-and-stews",
+  "slug": "lentil-vegetable-soup"
+ },
+ "Loaded Baked Potato (no butter, no cheese)": {
+  "skip": "duplicate of auditor-revised loaded-baked-potato (batch03)"
+ },
+ "Cellophane-Noodle Vegetable Stir-Fry (oil-free, soy-free)": {
+  "category": "mains",
+  "slug": "cellophane-noodle-vegetable-stir-fry",
+  "title": "Cellophane-Noodle Vegetable Stir-Fry (soy-free)"
+ },
+ "No-Oil Gazpacho": {
+  "skip": "duplicate; auditor version no-oil-gazpacho (0.40 g, 8 servings) kept for larger margin"
+ },
+ "Summer Breeze Smoothie (NHLBI Keep the Beat recipe, recalculated)": {
+  "skip": "already approved in batch03"
+ },
+ "Meringue Kisses": {
+  "skip": "already approved (merged with D) in batch03"
+ },
+ "Angel Food Cake with Warm Berry Compote": {
+  "skip": "already approved in batch03"
+ },
+ "Two-Ingredient-Style Mango-Pineapple Sorbet": {
+  "skip": "already approved in batch03"
+ },
+ "Fat-Free Layered Bean Dip": {
+  "skip": "already approved in batch03 (v1 passes at 0.34 g)"
+ },
+ "Cream of Rice Apple-Cinnamon Bowl": {
+  "category": "breakfast",
+  "slug": "cream-of-rice-apple-cinnamon-bowl"
+ },
+ "Red Bean & Green Chile Vegetable Chili (oil-free)": {
+  "category": "soups-and-stews",
+  "slug": "adzuki-green-chile-vegetable-chili",
+  "title": "Red (Adzuki) Bean & Green Chile Vegetable Chili"
+ },
+ "Sweet Potato & Adzuki Bean Stuffed Peppers": {
+  "category": "mains",
+  "slug": "sweet-potato-adzuki-stuffed-peppers"
+ },
+ "Creamy Lemon-Dill Yogurt Dressing (zero oil)": {
+  "category": "sauces-and-condiments",
+  "slug": "lemon-dill-yogurt-dressing",
+  "title": "Creamy Lemon-Dill Yogurt Dressing"
+ },
+ "Skim-Yogurt Ranch Dressing / Dip": {
+  "category": "sauces-and-condiments",
+  "slug": "skim-yogurt-ranch"
+ },
+ "Raspberry-Balsamic Oil-Free Vinaigrette": {
+  "category": "sauces-and-condiments",
+  "slug": "raspberry-balsamic-vinaigrette"
+ },
+ "Citrus-Ginger Vinaigrette (oil-free, soy-free)": {
+  "category": "sauces-and-condiments",
+  "slug": "citrus-ginger-vinaigrette"
+ },
+ "Creamy Honey-Mustard Dressing (yogurt base)": {
+  "category": "sauces-and-condiments",
+  "slug": "honey-mustard-yogurt-dressing"
+ },
+ "Tzatziki-Style Cucumber Yogurt Sauce": {
+  "category": "sauces-and-condiments",
+  "slug": "tzatziki-style-cucumber-yogurt-sauce"
+ },
+ "Walden-Style Thousand Island (oil-free)": {
+  "category": "sauces-and-condiments",
+  "slug": "thousand-island-dressing",
+  "title": "Thousand Island Dressing (oil-free)"
+ },
+ "ADA Fruit-Sweetened BBQ Sauce (recalculated)": {
+  "category": "sauces-and-condiments",
+  "slug": "ada-fruit-sweetened-bbq-sauce"
+ },
+ "Molasses-Tomato BBQ Sauce (big batch, no oil)": {
+  "category": "sauces-and-condiments",
+  "slug": "molasses-tomato-bbq-sauce"
+ },
+ "Roasted Red Pepper Coulis (ADA, recalculated)": {
+  "category": "sauces-and-condiments",
+  "slug": "roasted-red-pepper-coulis"
+ },
+ "Oil-Free Marinara": {
+  "category": "sauces-and-condiments",
+  "slug": "oil-free-marinara"
+ },
+ "Pineapple 'Teriyaki-Style' Glaze (soy-free)": {
+  "category": "sauces-and-condiments",
+  "slug": "pineapple-teriyaki-style-glaze"
+ },
+ "Sweet-and-Sour Sauce (oil-free)": {
+  "category": "sauces-and-condiments",
+  "slug": "sweet-and-sour-sauce"
+ },
+ "Fresh Cranberry-Orange Relish": {
+  "category": "sauces-and-condiments",
+  "slug": "cranberry-orange-relish",
+  "notes": ""
+ },
+ "Cinnamon Applesauce (no sugar added)": {
+  "category": "snacks",
+  "slug": "cinnamon-applesauce"
+ },
+ "Quick Homemade Ketchup (no oil, lower sugar)": {
+  "category": "sauces-and-condiments",
+  "slug": "homemade-ketchup"
+ },
+ "Horseradish Cream (sour-cream base)": {
+  "category": "sauces-and-condiments",
+  "slug": "horseradish-cream"
+ },
+ "Pico de Gallo": {
+  "category": "sauces-and-condiments",
+  "slug": "pico-de-gallo"
+ },
+ "Mango-Pineapple Salsa": {
+  "category": "sauces-and-condiments",
+  "slug": "mango-pineapple-salsa"
+ },
+ "Green Chile-Cucumber Salsa Verde": {
+  "category": "sauces-and-condiments",
+  "slug": "green-chile-cucumber-salsa-verde"
+ },
+ "Watermelon-Cucumber-Mint Salsa": {
+  "category": "sauces-and-condiments",
+  "slug": "watermelon-cucumber-mint-salsa"
+ },
+ "Spice Blend: All-Purpose Garlic-Herb (low-fat seasoning)": {
+  "category": "sauces-and-condiments",
+  "slug": "spice-blend-garlic-herb",
+  "title": "Spice Blend: All-Purpose Garlic-Herb"
+ },
+ "Spice Blend: Low-Fat Taco Seasoning": {
+  "category": "sauces-and-condiments",
+  "slug": "spice-blend-taco",
+  "title": "Spice Blend: Low-Fat Taco Seasoning"
+ },
+ "Spice Blend: Cinnamon-Ginger 'Pumpkin Spice' (low-fat)": {
+  "category": "sauces-and-condiments",
+  "slug": "spice-blend-cinnamon-ginger",
+  "title": "Spice Blend: Cinnamon-Ginger 'Pumpkin Spice' (no nutmeg/cloves)"
+ },
+ "Strawberry-Mint Infused Sparkling Water (ADA-style)": {
+  "category": "drinks",
+  "slug": "strawberry-mint-sparkling-water"
+ },
+ "Skim 'Latte' Steamer with Cinnamon-Ginger Spice": {
+  "category": "drinks",
+  "slug": "skim-latte-steamer"
+ },
+ "Iced Citrus Black-Tea Cooler": {
+  "category": "drinks",
+  "slug": "iced-citrus-black-tea-cooler"
+ },
+ "Watermelon-Lime Granita": {
+  "category": "desserts",
+  "slug": "watermelon-lime-granita"
+ },
+ "Skim Strawberry-Banana Smoothie": {
+  "category": "drinks",
+  "slug": "skim-strawberry-banana-smoothie"
+ },
+ "Snack: Cinnamon Baked Apple Chips": {
+  "category": "snacks",
+  "slug": "cinnamon-baked-apple-chips",
+  "title": "Cinnamon Baked Apple Chips"
+ },
+ "Snack: Frozen Grapes & Melon Cup": {
+  "category": "snacks",
+  "slug": "frozen-grapes-and-melon-cup",
+  "title": "Frozen Grapes & Melon Cup"
+ },
+ "Snack: Skim Yogurt Peach Parfait with Corn Flakes": {
+  "category": "snacks",
+  "slug": "skim-yogurt-peach-parfait-corn-flakes",
+  "title": "Skim Yogurt Peach Parfait with Corn Flakes"
+ },
+ "Snack: Cucumber 'Chips' with Ranch": {
+  "category": "snacks",
+  "slug": "cucumber-chips-with-ranch",
+  "title": "Cucumber 'Chips' with Skim Ranch"
+ },
+ "Snack: Sugar-Free Gelatin Fruit Cup": {
+  "category": "snacks",
+  "slug": "sugar-free-gelatin-fruit-cup",
+  "title": "Sugar-Free Gelatin Fruit Cup"
+ },
+ "Balsamic-Citrus Vegetable Marinade (fish-free)": {
+  "category": "sauces-and-condiments",
+  "slug": "balsamic-citrus-vegetable-marinade"
+ },
+ "Spice Blend: Lemon-Pepper (salt-free)": {
+  "category": "sauces-and-condiments",
+  "slug": "spice-blend-lemon-pepper",
+  "title": "Spice Blend: Lemon-Pepper (salt-free)"
+ },
+ "Malt-O-Meal with Pears & Maple": {
+  "category": "breakfast",
+  "slug": "malt-o-meal-pears-maple"
+ },
+ "Potato, Pepper & Egg-White Breakfast Hash": {
+  "category": "breakfast",
+  "slug": "potato-pepper-egg-white-breakfast-hash"
+ },
+ "Egg-White Crêpes with Strawberries": {
+  "category": "breakfast",
+  "slug": "egg-white-crepes-strawberries"
+ },
+ "Stovetop Skim-Milk Tapioca Pudding (no yolk)": {
+  "category": "desserts",
+  "slug": "skim-milk-tapioca-pudding"
+ },
+ "Cinnamon-Raisin Skim-Milk Rice Pudding": {
+  "category": "desserts",
+  "slug": "cinnamon-raisin-rice-pudding"
+ },
+ "Oil-Free Ratatouille": {
+  "category": "mains",
+  "slug": "oil-free-ratatouille"
+ },
+ "Creamy Potato-Leek Soup (skim milk, no butter)": {
+  "category": "soups-and-stews",
+  "slug": "creamy-potato-leek-soup"
+ },
+ "Butternut Squash & Apple Soup": {
+  "category": "soups-and-stews",
+  "slug": "butternut-squash-apple-soup"
+ },
+ "Meatless Borscht with Fat-Free Sour Cream": {
+  "category": "soups-and-stews",
+  "slug": "meatless-borscht"
+ },
+ "Oil-Free Vegetable 'Fried' Rice with Egg Whites": {
+  "category": "mains",
+  "slug": "vegetable-fried-rice-egg-whites",
+  "title": "Vegetable 'Fried' Rice with Egg Whites (no oil)"
+ },
+ "Rice & Adzuki Stuffed Cabbage Rolls": {
+  "category": "mains",
+  "slug": "rice-adzuki-stuffed-cabbage-rolls"
+ },
+ "No-Oil Oven 'Fries' with Homemade Ketchup": {
+  "category": "sides-and-salads",
+  "slug": "no-oil-oven-fries-ketchup",
+  "notes": "The 2 Tbsp ketchup is the prorated share of B's Quick Homemade Ketchup and is counted."
+ },
+ "Garlic Potato-Cauliflower Mash (no butter)": {
+  "category": "sides-and-salads",
+  "slug": "garlic-potato-cauliflower-mash"
+ },
+ "Holiday Mashed Sweet Potatoes with Marshmallows (no butter)": {
+  "category": "sides-and-salads",
+  "slug": "holiday-mashed-sweet-potatoes-marshmallows"
+ },
+ "Lemon-Garlic Steamed Green Beans": {
+  "category": "sides-and-salads",
+  "slug": "lemon-garlic-green-beans"
+ },
+ "Maple-Glazed Roasted Root Vegetables (no oil)": {
+  "category": "sides-and-salads",
+  "slug": "maple-roasted-root-vegetables"
+ },
+ "Bread-Free Wild Rice & Apple 'Stuffing'": {
+  "category": "sides-and-salads",
+  "slug": "wild-rice-apple-stuffing"
+ },
+ "Skim 'Eggnog' (yolk-free, cooked)": {
+  "category": "drinks",
+  "slug": "skim-eggnog",
+  "changes": [
+   "Fat-free egg substitute is audited with the fresh egg-white value (0.17 g/100 g), not USDA 01226 = 0.00, which is a database value rather than a guarantee (E4)."
+  ]
+ },
+ "Crustless Pumpkin Pie (no yolk, no cream)": {
+  "category": "desserts",
+  "slug": "crustless-pumpkin-pie",
+  "changes": [
+   "Fat-free egg substitute is audited with the fresh egg-white value (0.17 g/100 g), not USDA 01226 = 0.00, which is a database value rather than a guarantee (E4)."
+  ]
+ },
+ "Peach-Blueberry Crisp with Corn-Flake Topping (no butter)": {
+  "category": "desserts",
+  "slug": "peach-blueberry-crisp"
+ },
+ "Lemon Yogurt Chiffon (sugar-free gelatin)": {
+  "category": "desserts",
+  "slug": "lemon-yogurt-chiffon"
+ },
+ "Fat-Free Vanilla 'Sundae' with Warm Pineapple-Ginger Sauce": {
+  "category": "desserts",
+  "slug": "fat-free-vanilla-sundae-pineapple-ginger",
+  "changes": [
+   "Fat-free ice cream is conditional (E4): label 0 g fat, skim/nonfat milk first, no cream, oil or mono- and diglycerides. Stress test: counting the ice cream at 0.5 g/100 g instead of USDA 0.00 gives 0.41 g per serving — still passes."
+  ]
+ },
+ "Cilantro-Lime White Rice": {
+  "category": "sides-and-salads",
+  "slug": "cilantro-lime-white-rice"
+ },
+ "Lemon-Mint Couscous with Peas": {
+  "category": "sides-and-salads",
+  "slug": "lemon-mint-couscous-with-peas"
+ },
+ "Tomato-Green Chile Rice (Spanish-style, no oil)": {
+  "category": "sides-and-salads",
+  "slug": "tomato-green-chile-rice"
+ },
+ "German-Style Cucumber-Onion Vinegar Salad": {
+  "category": "sides-and-salads",
+  "slug": "german-style-cucumber-onion-vinegar-salad"
+ },
+ "Creamy Skim-Yogurt Coleslaw": {
+  "category": "sides-and-salads",
+  "slug": "creamy-skim-yogurt-coleslaw"
+ },
+ "Maple-Cinnamon Baked Acorn Squash": {
+  "category": "sides-and-salads",
+  "slug": "maple-cinnamon-baked-acorn-squash"
+ },
+ "Orange-Honey Glazed Carrots (no butter)": {
+  "category": "sides-and-salads",
+  "slug": "orange-honey-glazed-carrots"
+ },
+ "Lemon-Zest Steamed Asparagus": {
+  "category": "sides-and-salads",
+  "slug": "lemon-zest-steamed-asparagus"
+ },
+ "Herbed Boiled Red Potatoes": {
+  "category": "sides-and-salads",
+  "slug": "herbed-boiled-red-potatoes"
+ },
+ "Creamy Potato Salad (no mayo)": {
+  "category": "sides-and-salads",
+  "slug": "creamy-potato-salad"
+ },
+ "Cooked Whole-Berry Cranberry Sauce": {
+  "category": "sauces-and-condiments",
+  "slug": "cooked-whole-berry-cranberry-sauce"
+ },
+ "Savory Rice Congee (Jook) with Ginger & Scallion": {
+  "category": "breakfast",
+  "slug": "savory-rice-congee-with-ginger-and-scallion"
+ },
+ "Maple-Cinnamon Breakfast Sweet Potato": {
+  "category": "breakfast",
+  "slug": "maple-cinnamon-breakfast-sweet-potato"
+ },
+ "Peach-Cinnamon Nonfat Cottage Cheese Bowl": {
+  "category": "breakfast",
+  "slug": "peach-cinnamon-nonfat-cottage-cheese-bowl"
+ },
+ "Oven Hash Browns (no oil)": {
+  "category": "breakfast",
+  "slug": "oven-hash-browns"
+ },
+ "Baked Veggie Egg-White Cups": {
+  "category": "breakfast",
+  "slug": "baked-veggie-egg-white-cups"
+ },
+ "Cold Soba Noodle Salad with Cucumber & Ginger": {
+  "category": "mains",
+  "slug": "cold-soba-noodle-salad-with-cucumber-and-ginger"
+ },
+ "Rice-Noodle Vegetable Pho-Style Soup": {
+  "category": "soups-and-stews",
+  "slug": "rice-noodle-vegetable-pho-style-soup"
+ },
+ "Baked Egg-White Foo Young with Ginger Gravy": {
+  "category": "mains",
+  "slug": "baked-egg-white-foo-young-with-ginger-gravy"
+ },
+ "Vegetable Shepherd's Pie with Skim Mashed Potato Top": {
+  "category": "mains",
+  "slug": "vegetable-shepherds-pie-with-skim-mashed-potato-top"
+ },
+ "Couscous-Stuffed Bell Peppers": {
+  "category": "mains",
+  "slug": "couscous-stuffed-bell-peppers"
+ },
+ "Mild Potato & Green Bean Curry": {
+  "category": "mains",
+  "slug": "mild-potato-and-green-bean-curry"
+ },
+ "Pineapple-Lime 'Whip' (soft-serve style)": {
+  "category": "desserts",
+  "slug": "pineapple-lime-whip"
+ },
+ "Cantaloupe-Lime Sorbet": {
+  "category": "desserts",
+  "slug": "cantaloupe-lime-sorbet"
+ },
+ "Orange 'Creamsicle' Yogurt Pops": {
+  "category": "desserts",
+  "slug": "orange-creamsicle-yogurt-pops"
+ },
+ "Coffee Granita": {
+  "category": "desserts",
+  "slug": "coffee-granita"
+ },
+ "Strawberry Skim-Yogurt Freezer Bark": {
+  "category": "desserts",
+  "slug": "strawberry-skim-yogurt-freezer-bark"
+ },
+ "Hot Spiced Apple Cider": {
+  "category": "drinks",
+  "slug": "hot-spiced-apple-cider"
+ },
+ "Skim Masala Chai Latte": {
+  "category": "drinks",
+  "slug": "skim-masala-chai-latte"
+ },
+ "Watermelon Agua Fresca": {
+  "category": "drinks",
+  "slug": "watermelon-agua-fresca"
+ },
+ "Cucumber-Mint-Lime Agua Fresca": {
+  "category": "drinks",
+  "slug": "cucumber-mint-lime-agua-fresca"
+ },
+ "Ginger-Maple Switchel": {
+  "category": "drinks",
+  "slug": "ginger-maple-switchel"
+ },
+ "Sparkling Cranberry-Lime Spritzer": {
+  "category": "drinks",
+  "slug": "sparkling-cranberry-lime-spritzer"
+ },
+ "Fresh Strawberry Lemonade": {
+  "category": "drinks",
+  "slug": "fresh-strawberry-lemonade"
+ }
+}
