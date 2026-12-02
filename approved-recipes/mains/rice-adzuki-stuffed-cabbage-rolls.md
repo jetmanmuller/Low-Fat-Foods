@@ -2,7 +2,7 @@
 
 > ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
 
-**Neutropenic screen:** ⛔ **N-HOLD** — do not use during neutropenia as written. *(source: automatic first pass (provisional — pending manual review))*
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
 
 **Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.37 g total fat** per serving · saturated fat 0.09 g · cholesterol 0.0 mg
 
@@ -34,7 +34,7 @@
 
 1. Blanch 12 cabbage leaves 2 min. Mix the rice, adzuki beans, onion, garlic, paprika and salt.
 2. Roll about 1/4 cup of filling in each leaf and pack the rolls seam-down in a dish.
-3. Pour over the tomato sauce thinned with water and the vinegar, plus the brown sugar. Cover and bake at 350 °F for 45 min.
+3. Pour over the tomato sauce thinned with water and the vinegar, plus the brown sugar. Cover and bake at 350 °F for 45 min, until the filling is 165 °F.
 
 ## Label checks (required when shopping)
 
@@ -42,9 +42,7 @@
 
 ## Neutropenic food-safety screen (preliminary)
 
-Verdict: ⛔ **N-HOLD** — do not use during neutropenia as written.
-
-- Not yet manually reviewed for neutropenia (automatic first pass suggests N-OK); on hold until E confirms the cooking of every ingredient.
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
 
 Handling rules for this recipe:

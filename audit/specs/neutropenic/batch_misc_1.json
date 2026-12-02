@@ -77,13 +77,16 @@
    ]
   ],
   "raw_ndbs": [
-   "11205",
+   "11206",
    "11529",
    "11282"
   ],
   "notes": [
    "Raw cucumber, tomato and onion remain, so this is for patients whose care team allows washed raw produce. The herbs and spices are now cooked into the dressing."
-  ]
+  ],
+  "swap": {
+   "11205": "11206"
+  }
  },
  "basil-tomatoes": {
   "step_edits": [
@@ -380,11 +383,14 @@
    ]
   ],
   "raw_ndbs": [
-   "11205"
+   "11206"
   ],
   "notes": [
    "The cucumber stays raw (washed and peeled), so this is care-team dependent."
-  ]
+  ],
+  "swap": {
+   "11205": "11206"
+  }
  },
  "thousand-island-dressing": {
   "step_edits": [
@@ -505,12 +511,15 @@
   "raw_ndbs": [
    "09326",
    "02065",
-   "11205",
+   "11206",
    "11282"
   ],
   "notes": [
    "N-HOLD: raw cut melon and raw mint are on the avoid list, and there is no sensible cooked version. Withdrawn for neutropenia."
-  ]
+  ],
+  "swap": {
+   "11205": "11206"
+  }
  },
  "spice-blend-garlic-herb": {
   "step_edits": [],
@@ -635,8 +644,11 @@
    ]
   ],
   "raw_ndbs": [
-   "11205"
-  ]
+   "11206"
+  ],
+  "swap": {
+   "11205": "11206"
+  }
  },
  "sugar-free-gelatin-fruit-cup": {
   "step_edits": [],

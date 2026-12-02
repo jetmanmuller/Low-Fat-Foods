@@ -4,7 +4,7 @@
 
 **Neutropenic screen:** ⛔ **N-HOLD** — do not use during neutropenia as written. *(source: manual (E))*
 
-**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.12 g total fat** per serving · saturated fat 0.02 g · cholesterol 0.0 mg
+**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.12 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
 
 | | |
 |---|---|
@@ -14,12 +14,12 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 3 cups diced watermelon (73%), 1 cup diced cucumber (12%), 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) (7%) |
+| **Biggest fat contributors** | 3 cups diced watermelon (69%), 1 cup diced cucumber (17%), 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) (7%) |
 
 ## Ingredients
 
 - 3 cups diced watermelon, raw (450 g)
-- 1 cup diced cucumber, with peel (104 g)
+- 1 cup diced cucumber, washed and peeled (104 g)
 - 1/4 cup red onion (40 g)
 - 2 Tbsp chopped spearmint, fresh (4 g)
 - 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g)
@@ -31,6 +31,7 @@
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “2 Tbsp lime juice, raw (30 g)” → bottled lime juice (commercially pasteurized — not fresh-squeezed) (USDA `09161`); fat recomputed.
+- Neutropenia: “1 cup diced cucumber, with peel (104 g)” → “1 cup diced cucumber, with peel (104 g)” (USDA `11206`).
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -39,7 +40,7 @@ Verdict: ⛔ **N-HOLD** — do not use during neutropenia as written.
 Items eaten without being cooked in this recipe:
 
 - 3 cups diced watermelon, raw (450 g) — class **NEVER-RAW**
-- 1 cup diced cucumber, with peel (104 g) — class **WASHED-RAW**
+- 1 cup diced cucumber, washed and peeled (104 g) — class **WASHED-RAW**
 - 1/4 cup red onion (40 g) — class **WASHED-RAW**
 - 2 Tbsp chopped spearmint, fresh (4 g) — class **NEVER-RAW**; dried spice/herb: add before or during cooking, not after
 
@@ -57,11 +58,11 @@ Handling rules for this recipe:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 3 cups diced watermelon, raw (450 g) | 450.0 | Watermelon, raw (`09326`) | 0.15 | 0.675 |
-| 1 cup diced cucumber, with peel (104 g) | 104.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.114 |
+| 1 cup diced cucumber, washed and peeled (104 g) | 104.0 | Cucumber, peeled, raw (`11206`) | 0.16 | 0.166 |
 | 1/4 cup red onion (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
 | 2 Tbsp chopped spearmint, fresh (4 g) | 4.0 | Spearmint, fresh (`02065`) | 0.73 | 0.029 |
 | 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) | 30.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.069 |
-| **Whole batch** | **628** | | | **0.928** |
-| **Per serving (÷ 8)** | **≈ 78** | | | **0.116** |
+| **Whole batch** | **628** | | | **0.980** |
+| **Per serving (÷ 8)** | **≈ 78** | | | **0.122** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

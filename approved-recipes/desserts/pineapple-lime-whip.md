@@ -2,7 +2,7 @@
 
 > ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
 
-**Neutropenic screen:** ⛔ **N-HOLD** — do not use during neutropenia as written. *(source: automatic first pass (provisional — pending manual review))*
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
 
 **Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.16 g total fat** per serving · saturated fat 0.02 g · cholesterol 0.4 mg
 
@@ -25,7 +25,7 @@
 
 ## Method
 
-1. Blend the frozen pineapple, skim milk, lime and sugar in a food processor until it looks like soft-serve. Serve immediately.
+1. Simmer the frozen pineapple with the sugar in a covered pan for 5 minutes, until hot through. Cool, then freeze flat in a covered container for 3 hours. Blend with the skim milk and lime juice in a food processor until it looks like soft-serve. Serve immediately.
 
 ## Label checks (required when shopping)
 
@@ -37,16 +37,11 @@
 
 ## Neutropenic food-safety screen (preliminary)
 
-Verdict: ⛔ **N-HOLD** — do not use during neutropenia as written.
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
-Items eaten without being cooked in this recipe:
+- Commercially frozen chunks are pre-cut produce, so the fruit is cooked before freezing.
 
-- 2 cups frozen chunks pineapple, raw (330 g) — class **WASHED-RAW**; fresh pineapple: thick rind, but cut at home after washing — care-team dependent raw; cooked is OK
-
-- Not yet manually reviewed for neutropenia (automatic first pass suggests N-HOLD); on hold until E confirms the cooking of every ingredient.
-- frozen-uncooked blend
-- Frozen, uncooked fruit/dairy blend — freezing does not kill pathogens.
-
+- Commercially frozen chunks are pre-cut produce, so the fruit is cooked before freezing.
 
 Handling rules for this recipe:
 

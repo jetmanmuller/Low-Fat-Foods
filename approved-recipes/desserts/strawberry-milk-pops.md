@@ -2,7 +2,7 @@
 
 > ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
 
-**Neutropenic screen:** ⛔ **N-HOLD** — do not use during neutropenia as written. *(source: automatic first pass (provisional — pending manual review))*
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
 
 **Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.14 g total fat** per serving · saturated fat 0.04 g · cholesterol 1.2 mg
 
@@ -20,12 +20,12 @@
 
 - 240 g (1 cup) fat-free milk
 - 120 g hulled raw strawberries
-- 20 g (1 Tbsp) honey
+- 20 g (1 Tbsp + 2 tsp) white sugar
 
 ## Method
 
-1. Blend until smooth, divide equally among 4 ice-pop molds and freeze solid.
-2. Honey is added sugar and must not be given to infants under 1 year.
+1. Cook the washed, hulled strawberries with 30 g water (bring to a boil, then simmer at least 5 minutes); cool and chill quickly. Blend with the pasteurized milk and sugar, divide equally among 4 clean ice-pop molds and freeze solid (D23 #2).
+2. Sugar replaces the honey (D23).
 
 ## Label checks (required when shopping)
 
@@ -34,23 +34,15 @@
 ## Auditor changes vs. the submitted version
 
 - None — passed as submitted.
+- Neutropenia: “20 g (1 Tbsp) honey” → “20 g (1 Tbsp + 2 tsp) white sugar” (USDA `19335`).
 
 ## Neutropenic food-safety screen (preliminary)
 
-Verdict: ⛔ **N-HOLD** — do not use during neutropenia as written.
-
-Items eaten without being cooked in this recipe:
-
-- 120 g hulled raw strawberries — class **NEVER-RAW**
-
-- Not yet manually reviewed for neutropenia (automatic first pass suggests N-HOLD); on hold until E confirms the cooking of every ingredient.
-- frozen-uncooked blend
-- Frozen, uncooked fruit/dairy blend — freezing does not kill pathogens.
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
 
 Handling rules for this recipe:
 
-- **Honey:** commercially pasteurized honey only (check the label). Raw or unpasteurized honey is out.
 - **Dairy:** pasteurized, sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
 
@@ -60,7 +52,7 @@ Handling rules for this recipe:
 |---|---:|---|---:|---:|
 | 240 g (1 cup) fat-free milk | 240.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.192 |
 | 120 g hulled raw strawberries | 120.0 | Strawberries, raw (`09316`) | 0.30 | 0.360 |
-| 20 g (1 Tbsp) honey | 20.0 | Honey (`19296`) | 0.00 | 0.000 |
+| 20 g (1 Tbsp + 2 tsp) white sugar | 20.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | **Whole batch** | **380** | | | **0.552** |
 | **Per serving (÷ 4)** | **≈ 95** | | | **0.138** |
 

@@ -2,7 +2,7 @@
 
 > ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
 
-**Neutropenic screen:** ⛔ **N-HOLD** — do not use during neutropenia as written. *(source: automatic first pass (provisional — pending manual review))*
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
 
 **Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.29 g total fat** per serving · saturated fat 0.05 g · cholesterol 0.0 mg
 
@@ -25,7 +25,7 @@
 
 ## Method
 
-1. Toss the lentils, carrot and onion with the lime juice and chill.
+1. Simmer the carrot and onion, covered, in 100 g water for 6–8 minutes until tender; add the lentils and lime juice and simmer 2 minutes more. Serve warm, or chill quickly in a shallow covered container.
 2. Mix well and divide the whole batch into 4 equal portions by weight, sharing every component evenly. Nothing else is added.
 
 ## Label checks (required when shopping)
@@ -39,14 +39,7 @@
 
 ## Neutropenic food-safety screen (preliminary)
 
-Verdict: ⛔ **N-HOLD** — do not use during neutropenia as written.
-
-Items eaten without being cooked in this recipe:
-
-- 200 g raw carrot, grated — class **WASHED-RAW**
-- 60 g raw onion, finely chopped — class **WASHED-RAW**
-
-- Not yet manually reviewed for neutropenia (automatic first pass suggests N-CARE-TEAM); on hold until E confirms the cooking of every ingredient.
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
 
 Handling rules for this recipe:

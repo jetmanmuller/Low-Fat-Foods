@@ -2,7 +2,7 @@
 
 > ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
 
-**Neutropenic screen:** ⛔ **N-HOLD** — do not use during neutropenia as written. *(source: automatic first pass (provisional — pending manual review))*
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
 
 **Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.41 g total fat** per serving · saturated fat 0.08 g · cholesterol 0.0 mg
 
@@ -32,9 +32,9 @@
 
 ## Method
 
-1. Use cold, day-old short-grain rice. Scramble the whites in a dry nonstick wok and set aside.
+1. Use cold, day-old short-grain rice. Scramble the whites in a dry nonstick wok until firm (160 °F) and set aside.
 2. Stir-fry the carrots, peas, garlic and ginger with splashes of water 3 min. Add the rice and low-sodium shoyu and toss until hot.
-3. Fold in the egg and scallions.
+3. Add the egg and scallions and toss over the heat 1–2 minutes more, until everything is steaming.
 4. Low-sodium shoyu is counted at 0.30 g/100 g (allowed per E3).
 
 ## Label checks (required when shopping)
@@ -44,14 +44,11 @@
 
 ## Neutropenic food-safety screen (preliminary)
 
-Verdict: ⛔ **N-HOLD** — do not use during neutropenia as written.
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
-Items eaten without being cooked in this recipe:
+- Cooked rice: refrigerate within 1 hour of cooking in a shallow covered container and use within 24 hours (Bacillus cereus risk); reheat until steaming hot.
 
-- 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) — class **NEVER-RAW** (raw (added after cooking))
-
-- Not yet manually reviewed for neutropenia (automatic first pass suggests N-HOLD); on hold until E confirms the cooking of every ingredient.
-
+- Cooked rice: refrigerate within 1 hour of cooking in a shallow covered container and use within 24 hours (Bacillus cereus risk); reheat until steaming hot.
 
 Handling rules for this recipe:
 

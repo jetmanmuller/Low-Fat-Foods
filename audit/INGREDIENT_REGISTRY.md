@@ -17,9 +17,9 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.00 | 0.000 | Leavening agents, baking soda | `18372` | 1 |
 | 0.00 | 0.000 | Leavening agents, cream of tartar | `18373` | 2 |
 | 0.00 | 0.000 | Gelatin desserts, dry mix, reduced calorie, with aspartame | `19175` | 2 |
-| 0.00 | 0.000 | Honey | `19296` | 20 |
+| 0.00 | 0.000 | Honey | `19296` | 19 |
 | 0.00 | 0.000 | Sugars, brown | `19334` | 12 |
-| 0.00 | 0.000 | Sugars, granulated | `19335` | 27 |
+| 0.00 | 0.000 | Sugars, granulated | `19335` | 28 |
 | 0.00 | 0.000 | Sugars, powdered | `19336` | 1 |
 | 0.00 | 0.000 | Ice creams, vanilla, fat free | `19867` | 1 |
 | 0.02 | 0.002 | Beverages, coffee, brewed, prepared with tap water | `14209` | 2 |
@@ -55,7 +55,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.10 | 0.070 | Gelatins, dry powder, unsweetened | `19177` | 2 |
 | 0.10 | 0.018 | Molasses | `19304` | 1 |
 | 0.11 | 0.006 | Strawberries, frozen, unsweetened | `09318` | 3 |
-| 0.11 | 0.037 | Cucumber, with peel, raw | `11205` | 8 |
+| 0.11 | 0.037 | Cucumber, with peel, raw | `11205` | 1 |
 | 0.12 | 0.015 | Oranges, raw, all commercial varieties | `09200` | 3 |
 | 0.12 | 0.014 | Orange juice, chilled, includes from concentrate | `09209` | 8 |
 | 0.12 | 0.009 | Pineapple, raw, all varieties | `09266` | 4 |
@@ -76,7 +76,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.15 | 0.052 | Sweet potato, cooked, baked in skin, flesh, without salt | `11508` | 2 |
 | 0.16 | 0.054 | Grapes, red or green (European type, such as Thompson seedless), raw | `09132` | 1 |
 | 0.16 | 0.021 | Cabbage, red, raw | `11112` | 1 |
-| 0.16 | 0.013 | Cucumber, peeled, raw | `11206` | 2 |
+| 0.16 | 0.013 | Cucumber, peeled, raw | `11206` | 9 |
 | 0.16 | 0.029 | Couscous, cooked | `20029` | 3 |
 | 0.17 | 0.000 | Egg, white, raw, fresh | `01124` | 20 |
 | 0.17 | 0.021 | Sauce, salsa, ready-to-serve | `06164` | 4 |
@@ -85,7 +85,6 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.17 | 0.042 | Celery, raw | `11143` | 5 |
 | 0.17 | 0.058 | Peppers, sweet, green, raw | `11333` | 6 |
 | 0.18 | 0.116 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce | `01118` | 17 |
-| 0.18 | 0.046 | Mung beans, mature seeds, sprouted, raw | `11043` | 2 |
 | 0.18 | 0.034 | Eggplant, raw | `11209` | 1 |
 | 0.19 | 0.051 | Melons, cantaloupe, raw | `09181` | 2 |
 | 0.19 | 0.032 | Onions, spring or scallions (includes tops and bulb), raw | `11291` | 11 |

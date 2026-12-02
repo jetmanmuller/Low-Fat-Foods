@@ -2,7 +2,7 @@
 
 > ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
 
-**Neutropenic screen:** ⛔ **N-HOLD** — do not use during neutropenia as written. *(source: automatic first pass (provisional — pending manual review))*
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
 
 **Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.17 g total fat** per serving · saturated fat 0.07 g · cholesterol 1.2 mg
 
@@ -24,7 +24,7 @@
 
 ## Method
 
-1. Stir the honey into the yogurt and spread 1/4 inch thick on parchment. Scatter the sliced strawberries over it.
+1. Stir the honey into the yogurt and spread 1/4 inch thick on parchment. Simmer the sliced strawberries in a small covered pan for 5 minutes until soft; chill, then spoon them over the yogurt.
 2. Freeze 3 h, then break into 4 equal portions by weight.
 
 ## Label checks (required when shopping)
@@ -33,15 +33,7 @@
 
 ## Neutropenic food-safety screen (preliminary)
 
-Verdict: ⛔ **N-HOLD** — do not use during neutropenia as written.
-
-Items eaten without being cooked in this recipe:
-
-- 1/2 cup sliced strawberries, raw (76 g) — class **NEVER-RAW**
-
-- Not yet manually reviewed for neutropenia (automatic first pass suggests N-HOLD); on hold until E confirms the cooking of every ingredient.
-- frozen-uncooked blend
-- Frozen, uncooked fruit/dairy blend — freezing does not kill pathogens.
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
 
 Handling rules for this recipe:

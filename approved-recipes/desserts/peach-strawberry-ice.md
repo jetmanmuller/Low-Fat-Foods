@@ -2,7 +2,7 @@
 
 > ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
 
-**Neutropenic screen:** ⛔ **N-HOLD** — do not use during neutropenia as written. *(source: automatic first pass (provisional — pending manual review))*
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
 
 **Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.11 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
 
@@ -24,7 +24,7 @@
 
 ## Method
 
-1. Blend until smooth; freeze in a shallow dish.
+1. Simmer the peaches, washed and hulled strawberries and water together (bring to a boil, then simmer at least 5 minutes) until the berries are thoroughly cooked. Cool quickly in a shallow covered container in the fridge, then blend with clean equipment and freeze in a shallow dish (D23 #1).
 2. Scrape with a fork every 30–45 minutes until icy.
 3. Divide into 4 equal portions. Nothing else is added.
 
@@ -38,15 +38,7 @@
 
 ## Neutropenic food-safety screen (preliminary)
 
-Verdict: ⛔ **N-HOLD** — do not use during neutropenia as written.
-
-Items eaten without being cooked in this recipe:
-
-- 100 g hulled raw strawberries — class **NEVER-RAW**
-
-- Not yet manually reviewed for neutropenia (automatic first pass suggests N-HOLD); on hold until E confirms the cooking of every ingredient.
-- frozen-uncooked blend
-- Frozen, uncooked fruit/dairy blend — freezing does not kill pathogens.
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
 
 Handling rules for this recipe:

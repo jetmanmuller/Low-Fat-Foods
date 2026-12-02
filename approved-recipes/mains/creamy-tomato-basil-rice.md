@@ -2,7 +2,7 @@
 
 > ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
 
-**Neutropenic screen:** ⛔ **N-HOLD** — do not use during neutropenia as written. *(source: automatic first pass (provisional — pending manual review))*
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
 
 **Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.46 g total fat** per serving · saturated fat 0.11 g · cholesterol 0.8 mg
 
@@ -30,7 +30,7 @@
 
 ## Method
 
-1. Weigh rice AFTER cooking. Simmer tomatoes, water, garlic and pepper 5 minutes. Temper milk with warm sauce, then stir in gently without boiling; add basil and serve over rice. Baking soda removed: unnecessary sodium for this small portion.
+1. Weigh rice AFTER cooking. Simmer tomatoes, water, garlic and pepper 5 minutes. Temper milk with warm sauce, then stir in gently without boiling; add the basil, keep it steaming (not boiling) for 2 minutes, and serve over hot rice. Baking soda removed: unnecessary sodium for this small portion.
 
 ## Label checks (required when shopping)
 
@@ -39,16 +39,11 @@
 
 ## Neutropenic food-safety screen (preliminary)
 
-Verdict: ⛔ **N-HOLD** — do not use during neutropenia as written.
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
-Items eaten without being cooked in this recipe:
+- Cooked rice: refrigerate within 1 hour of cooking in a shallow covered container and use within 24 hours (Bacillus cereus risk); reheat until steaming hot.
 
-- 3 g basil, fresh — class **NEVER-RAW**; dried spice/herb: add before or during cooking, not after
-- 0.5 g garlic powder — class **COOK**; dried spice/herb: add before or during cooking, not after
-- 0.2 g pepper, black — class **COOK**; dried spice/herb: add before or during cooking, not after
-
-- Not yet manually reviewed for neutropenia (automatic first pass suggests N-HOLD); on hold until E confirms the cooking of every ingredient.
-
+- Cooked rice: refrigerate within 1 hour of cooking in a shallow covered container and use within 24 hours (Bacillus cereus risk); reheat until steaming hot.
 
 Handling rules for this recipe:
 

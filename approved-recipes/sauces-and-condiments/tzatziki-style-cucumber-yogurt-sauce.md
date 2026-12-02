@@ -4,7 +4,7 @@
 
 **Neutropenic screen:** 🟠 **N-CARE-TEAM** — contains washed and peeled raw produce; only if the care team allows raw produce. *(source: manual (E))*
 
-**Fat screen:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.08 g total fat** per serving · saturated fat 0.04 g · cholesterol 0.6 mg
+**Fat screen:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.09 g total fat** per serving · saturated fat 0.04 g · cholesterol 0.6 mg
 
 | | |
 |---|---|
@@ -14,12 +14,12 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 1 cup plain skim yogurt (245 g) (66%), 1/2 large (25%), 1 Tbsp chopped dill weed (3%) |
+| **Biggest fat contributors** | 1 cup plain skim yogurt (245 g) (59%), 1/2 large (32%), 1 Tbsp chopped dill weed (3%) |
 
 ## Ingredients
 
 - 1 cup plain skim yogurt (245 g)
-- 1/2 large, grated & squeezed cucumber, with peel (150 g)
+- 1/2 large, grated & squeezed cucumber, washed and peeled (150 g)
 - 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g)
 - 1 clove garlic, raw (3 g)
 - 1 Tbsp chopped dill weed, fresh (2 g)
@@ -39,6 +39,7 @@
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “1 Tbsp lemon juice, raw (15 g)” → bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (USDA `09153`); fat recomputed.
+- Neutropenia: “1/2 large, grated & squeezed cucumber, with peel (150 g)” → “1/2 large, grated & squeezed cucumber, with peel (150 g)” (USDA `11206`).
 
 ## Neutropenic food-safety screen (preliminary)
 
@@ -46,7 +47,7 @@ Verdict: 🟠 **N-CARE-TEAM** — contains washed and peeled raw produce; only i
 
 Items eaten without being cooked in this recipe:
 
-- 1/2 large, grated & squeezed cucumber, with peel (150 g) — class **WASHED-RAW**
+- 1/2 large, grated & squeezed cucumber, washed and peeled (150 g) — class **WASHED-RAW**
 
 - The cucumber stays raw (washed and peeled), so this is care-team dependent.
 
@@ -63,13 +64,13 @@ Handling rules for this recipe:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 cup plain skim yogurt (245 g) | 245.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.441 |
-| 1/2 large, grated & squeezed cucumber, with peel (150 g) | 150.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.165 |
+| 1/2 large, grated & squeezed cucumber, washed and peeled (150 g) | 150.0 | Cucumber, peeled, raw (`11206`) | 0.16 | 0.240 |
 | 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
 | 1 clove garlic, raw (3 g) | 3.0 | Garlic, raw (`11215`) | 0.50 | 0.015 |
 | 1 Tbsp chopped dill weed, fresh (2 g) | 2.0 | Dill weed, fresh (`02045`) | 1.12 | 0.022 |
 | 1 Tbsp chopped spearmint, fresh (2 g) | 2.0 | Spearmint, fresh (`02065`) | 0.73 | 0.015 |
 | 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| **Whole batch** | **418** | | | **0.668** |
-| **Per serving (÷ 8)** | **≈ 52** | | | **0.084** |
+| **Whole batch** | **418** | | | **0.743** |
+| **Per serving (÷ 8)** | **≈ 52** | | | **0.093** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

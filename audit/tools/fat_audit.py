@@ -351,6 +351,8 @@ def apply_neutropenic_overlay(r):
                 i.text = new_text
             if g_:
                 i.grams = float(g_[0])
+            if new_ndb == "11206" and not new_text:
+                i.text = _re.sub(r"with peel", "washed and peeled", i.text)
     for ndb in o.get("remove", []):
         before = len(r.ingredients)
         gone = [i.text for i in r.ingredients if i.ndb == ndb]

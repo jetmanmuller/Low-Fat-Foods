@@ -2,7 +2,7 @@
 
 > ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agents E and B, **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
 
-**Neutropenic screen:** ⛔ **N-HOLD** — do not use during neutropenia as written. *(source: automatic first pass (provisional — pending manual review))*
+**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
 
 **Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.20 g total fat** per serving · saturated fat 0.05 g · cholesterol 1.9 mg
 
@@ -30,8 +30,8 @@
 
 ## Method
 
-1. Boil and cool the cubed potatoes.
-2. Whisk the sour cream, yogurt, mustard, vinegar, dill and salt together. Fold in the potatoes, celery and onion, then chill.
+1. Boil the cubed potatoes, adding the celery and onion for the last 3 minutes; drain, spread out and chill quickly.
+2. Simmer the dill in the vinegar for 1 minute and cool. Whisk it with the sour cream, yogurt, mustard and salt, fold in the cooled vegetables, and chill. Eat within 2 days.
 
 ## Label checks (required when shopping)
 
@@ -41,15 +41,7 @@
 
 ## Neutropenic food-safety screen (preliminary)
 
-Verdict: ⛔ **N-HOLD** — do not use during neutropenia as written.
-
-Items eaten without being cooked in this recipe:
-
-- 1 cup diced celery, raw (101 g) — class **COOK** (raw (added after cooking))
-- 1/4 cup minced onions, raw (40 g) — class **WASHED-RAW** (raw (added after cooking))
-- 1 Tbsp dill weed, fresh (2 g) — class **NEVER-RAW** (raw (added after cooking)); dried spice/herb: add before or during cooking, not after
-
-- Not yet manually reviewed for neutropenia (automatic first pass suggests N-HOLD); on hold until E confirms the cooking of every ingredient.
+Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
 
 
 Handling rules for this recipe:
