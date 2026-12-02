@@ -6,8 +6,8 @@
 |---|---|
 | **Category** | Drinks |
 | **Servings** | 1 — ≈ 1 cup |
-| **One serving is** | 1/1 of the whole batch (≈ 241 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
-| **Proposed by** | Agent C (C3, C-B3) |
+| **One serving is** | 1/1 of the whole batch (≈ 241 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent E variant of Agent C's C-B3 (C3, v2) — frozen strawberries; not C's v3 fresh-strawberry version |
 | **Original source** | C v2 (commit f27fbe0, branch `arena/73aab475-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 150 g (⅔ cup) skim milk (58%), 80 g (½ cup) frozen unsweetened strawberries (42%), 1 g (¼ tsp) vanilla extract (0%) |

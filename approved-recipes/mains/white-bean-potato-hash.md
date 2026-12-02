@@ -8,7 +8,7 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) |
 | **Servings** | 2 — ½ the skillet (≈ 1½ cups) |
-| **One serving is** | 1/2 of the whole batch (≈ 333 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **One serving is** | 1/2 of the whole batch (≈ 333 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent A (A9) |
 | **Original source** | `research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -21,17 +21,17 @@
 - 40 g (¼ cup) chopped onion
 - 1/4 tsp salt
 - 1/8 tsp black pepper
-- 1 tsp cider vinegar or hot sauce
+- 1 tsp (5 g) cider vinegar
 
 ## Method
 
 1. Boil the diced potatoes 8–10 minutes until just tender; drain well.
 2. In a hot nonstick skillet, cook the onion with 2 Tbsp water until soft. Add potatoes and press them flat; cook without stirring 4–5 minutes so they brown slightly (dry pan, no oil). Turn and repeat.
-3. Add beans to heat through. Season with salt, pepper and vinegar or hot sauce.
+3. Add beans to heat through. Season with the salt, pepper and cider vinegar. Divide into 2 equal portions by weight.
 
 ## Label checks (required when shopping)
 
-- **120 g (⅔ cup) cooked white beans** — cooked from dry, or canned with no oil/lard — drain and rinse, then weigh. Dry kidney beans must be soaked and boiled hard ≥ 10 min (never slow-cooked from raw)
+- **120 g (⅔ cup) cooked white beans** — cooked from dry, or canned with no oil/lard — drain and rinse, then weigh. Dry kidney beans: soak at least 5 hours, discard the soak water, then boil briskly in fresh water for 30 minutes before simmering until tender — never slow-cook kidney beans from raw (Illinois Extension)
 
 ## Auditor changes vs. the submitted version
 
@@ -46,7 +46,7 @@
 | 40 g (¼ cup) chopped onion | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
 | 1/4 tsp salt | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/8 tsp black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
-| 1 tsp cider vinegar or hot sauce | 5.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 1 tsp (5 g) cider vinegar | 5.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | **Whole batch** | **667** | | | **0.919** |
 | **Per serving (÷ 2)** | **≈ 333** | | | **0.460** |
 

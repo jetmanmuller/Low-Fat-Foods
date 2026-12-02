@@ -1,0 +1,47 @@
+# Bread-Free Wild Rice & Apple 'Stuffing'
+
+🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.30 g total fat** per serving · saturated fat 0.06 g · cholesterol 0.0 mg
+
+| | |
+|---|---|
+| **Category** | Sides & Salads |
+| **Servings** | 8 — ~3/4 cup |
+| **One serving is** | 1/8 of the whole batch (≈ 126 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B4–B6) |
+| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
+| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Biggest fat contributors** | 3 cups cooked wild rice (70%), 1 cup diced apples (9%), 1 cup diced celery (7%) |
+
+## Ingredients
+
+- 3 cups cooked wild rice, cooked (492 g)
+- 1 cup diced celery, raw (101 g)
+- 1 cup diced onions, raw (160 g)
+- 1 cup diced apples, raw (125 g)
+- 1 tsp poultry seasoning (1.5 g)
+- 2 Tbsp parsley, fresh (8 g)
+- 1/2 tsp salt, table (3 g)
+- 1/2 cup water, tap (120 g)
+
+## Method
+
+1. Water-sauté the onion and celery 5 min. Add the apple and poultry seasoning and cook 2 min.
+2. Fold in the cooked wild rice, parsley and salt. Bake covered at 350 °F for 20 min.
+3. Regular bread stuffing runs 3–4 g of fat per 100 g even before butter, because bread itself is 3.3 %.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 3 cups cooked wild rice, cooked (492 g) | 492.0 | Wild rice, cooked (`20089`) | 0.34 | 1.673 |
+| 1 cup diced celery, raw (101 g) | 101.0 | Celery, raw (`11143`) | 0.17 | 0.172 |
+| 1 cup diced onions, raw (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
+| 1 cup diced apples, raw (125 g) | 125.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.212 |
+| 1 tsp poultry seasoning (1.5 g) | 1.5 | Spices, poultry seasoning (`02034`) | 7.53 | 0.113 |
+| 2 Tbsp parsley, fresh (8 g) | 8.0 | Parsley, fresh (`11297`) | 0.79 | 0.063 |
+| 1/2 tsp salt, table (3 g) | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 cup water, tap (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| **Whole batch** | **1010** | | | **2.393** |
+| **Per serving (÷ 8)** | **≈ 126** | | | **0.299** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.

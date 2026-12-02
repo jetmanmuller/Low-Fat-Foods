@@ -119,6 +119,12 @@ _BAN_ALLOW = [
 CONDITIONAL_NDB = {
     "06971": ("standard Worcestershire sauce contains anchovies (fish)", ("fish-free", "vegan")),
     "06164": ("some jarred salsas contain oil", ("no oil", "0 g fat")),
+    "19867": ("fat-free ice cream can contain cream or mono-/diglycerides (fats)",
+              ("no cream, oil or mono",)),
+    "01226": ("USDA 0.00 for egg substitute is a database value, not a guarantee — audit with the "
+              "fresh egg-white proxy 01124 instead", ("__never__",)),
+    "01172": ("USDA 0.00 for frozen egg whites is a database value, not a guarantee — audit with the "
+              "fresh egg-white proxy 01124 instead", ("__never__",)),
 }
 
 
@@ -358,7 +364,9 @@ def render_recipe(r: Recipe):
         f"| **Category** | {CATEGORY_TITLES.get(r.category, r.category)} |",
         f"| **Servings** | {r.servings} — {r.serving_desc} |",
         f"| **One serving is** | 1/{g(r.servings, 0) if float(r.servings).is_integer() else r.servings} of the whole batch "
-        f"(≈ {g(t['g'], 0)} g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |",
+        f"(≈ {g(t['g'], 0)} g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb "
+        f"water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; "
+        f"cup sizes are approximate |",
         f"| **Proposed by** | {r.origin} |",
     ]
     if r.source_url:

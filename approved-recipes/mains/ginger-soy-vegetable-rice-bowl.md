@@ -10,7 +10,7 @@ Stir-'fried' in water: sweet-salty-tangy ginger-soy glaze over crisp-tender vege
 |---|---|
 | **Category** | Mains (Lunch & Dinner) |
 | **Servings** | 4 — ½ cup rice + ≈ 1 cup vegetables |
-| **One serving is** | 1/4 of the whole batch (≈ 224 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **One serving is** | 1/4 of the whole batch (≈ 224 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent C (C2) (Recipe 5) — auditor-revised |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 2 cups cooked short-grain (sushi) white rice (47%), 1 cup sliced white mushrooms (14%), 1/2 cup thinly sliced carrots (9%) |

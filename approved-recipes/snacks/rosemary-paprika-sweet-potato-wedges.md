@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | Snacks |
 | **Servings** | 1 — the whole portion (200 g raw sweet potato) |
-| **One serving is** | 1/1 of the whole batch (≈ 230 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **One serving is** | 1/1 of the whole batch (≈ 230 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent C (C8, C-S2) |
 | **Original source** | `recipes/agent-C-drinks-and-snacks.md` (commit 44265dd, branch `arena/73aab475-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |

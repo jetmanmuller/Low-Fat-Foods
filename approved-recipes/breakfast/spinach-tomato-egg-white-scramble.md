@@ -10,7 +10,7 @@ Fluffy egg whites with wilted spinach, tomato, lime and hot sauce — cooked in 
 |---|---|
 | **Category** | Breakfast |
 | **Servings** | 2 — ½ of the pan (≈ 1 cup) |
-| **One serving is** | 1/2 of the whole batch (≈ 234 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **One serving is** | 1/2 of the whole batch (≈ 234 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent C (C2) (Recipe 4) — auditor-revised |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 1 cup (243 g) 100% liquid egg whites (50%), 1/2 cup diced fresh tomato (22%), 1 cup loosely packed baby spinach (14%) |
@@ -23,7 +23,8 @@ Fluffy egg whites with wilted spinach, tomato, lime and hot sauce — cooked in 
 - 1/4 cup chopped onion
 - 1 garlic clove, minced
 - 1/4 cup chopped fresh cilantro
-- 1/8 tsp ground black pepper + pinch salt
+- 1/8 tsp (0.29 g) ground black pepper
+- 1 small pinch (0.4 g) salt
 - 1 Tbsp lime juice
 - 1/2 tsp hot sauce
 - 2–3 Tbsp water (for 'sautéing')
@@ -60,7 +61,8 @@ Acid (lime), heat (hot sauce) and fresh herbs make egg whites taste savory inste
 | 1/4 cup chopped onion | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
 | 1 garlic clove, minced | 3.0 | Garlic, raw (`11215`) | 0.50 | 0.015 |
 | 1/4 cup chopped fresh cilantro | 4.0 | Coriander (cilantro) leaves, raw (`11165`) | 0.52 | 0.021 |
-| 1/8 tsp ground black pepper + pinch salt | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
+| 1/8 tsp (0.29 g) ground black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
+| 1 small pinch (0.4 g) salt | 0.4 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1 Tbsp lime juice | 15.4 | Lime juice, raw (`09160`) | 0.07 | 0.011 |
 | 1/2 tsp hot sauce | 2.4 | Sauce, ready-to-serve, pepper, TABASCO (`06169`) | 0.76 | 0.018 |
 | 2–3 Tbsp water (for 'sautéing') | 40.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |

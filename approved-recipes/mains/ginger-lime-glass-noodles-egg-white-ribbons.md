@@ -8,7 +8,7 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) |
 | **Servings** | 1 — 1 portion (whole recipe) |
-| **One serving is** | 1/1 of the whole batch (≈ 728 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **One serving is** | 1/1 of the whole batch (≈ 728 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent C (C6/C7, v3), C-M2 |
 | **Original source** | recipes/agent-C-v3-recipes.json @ 4c0f437, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |

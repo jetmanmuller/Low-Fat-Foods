@@ -6,9 +6,9 @@
 |---|---|
 | **Category** | Sauces, Dressings & Condiments |
 | **Servings** | 8 — 2 Tbsp (~33 g) |
-| **One serving is** | 1/8 of the whole batch (≈ 37 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
-| **Proposed by** | Agent B (B3, v2) |
-| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **One serving is** | 1/8 of the whole batch (≈ 37 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B4–B6) |
+| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 1/2 cup pineapple juice (80%), 2 Tbsp catsup (34 g) (18%), 1 Tbsp cornstarch (8 g) (2%) |
 

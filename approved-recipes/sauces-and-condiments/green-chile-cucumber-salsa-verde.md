@@ -6,15 +6,15 @@
 |---|---|
 | **Category** | Sauces, Dressings & Condiments |
 | **Servings** | 6 — 1/4 cup (~50 g) |
-| **One serving is** | 1/6 of the whole batch (≈ 47 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
-| **Proposed by** | Agent B (B3, v2) |
-| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **One serving is** | 1/6 of the whole batch (≈ 47 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B4–B6) |
+| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 1 cup chopped cucumber (45%), 1/2 cup onions (20%), 1 cup (19%) |
+| **Biggest fat contributors** | 1 cup chopped cucumber (45%), 1/2 cup onions (20%), 1 cup chopped mild green chiles (Anaheim) peppers (19%) |
 
 ## Ingredients
 
-- 1 cup, chopped (mild Anaheim or 2 jalapeños) peppers, hot chili (45 g)
+- 1 cup chopped mild green chiles (Anaheim) peppers, hot chili (45 g)
 - 1 cup chopped cucumber, peeled (133 g)
 - 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g)
 - 1/2 cup coriander (cilantro) leaves, raw (8 g)
@@ -29,7 +29,7 @@
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 cup, chopped (mild Anaheim or 2 jalapeños) peppers, hot chili (45 g) | 45.0 | Peppers, hot chili, green, raw (`11670`) | 0.20 | 0.090 |
+| 1 cup chopped mild green chiles (Anaheim) peppers, hot chili (45 g) | 45.0 | Peppers, hot chili, green, raw (`11670`) | 0.20 | 0.090 |
 | 1 cup chopped cucumber, peeled (133 g) | 133.0 | Cucumber, peeled, raw (`11206`) | 0.16 | 0.213 |
 | 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) | 50.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.095 |
 | 1/2 cup coriander (cilantro) leaves, raw (8 g) | 8.0 | Coriander (cilantro) leaves, raw (`11165`) | 0.52 | 0.042 |

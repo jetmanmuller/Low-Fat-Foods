@@ -6,9 +6,9 @@
 |---|---|
 | **Category** | Sauces, Dressings & Condiments |
 | **Servings** | 8 — 2 Tbsp (~30 g) |
-| **One serving is** | 1/8 of the whole batch (≈ 29 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
-| **Proposed by** | Agent B (B3, v2) |
-| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **One serving is** | 1/8 of the whole batch (≈ 29 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B4–B6) |
+| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 1/2 cup orange juice (75%), 1 Tbsp grated ginger root (14%), 2 Tbsp lime juice (6%) |
 
@@ -16,7 +16,7 @@
 
 - 1/2 cup orange juice, raw (124 g)
 - 1/2 Tbsp cornstarch (4 g)
-- 3 Tbsp (or rice vinegar) (45 g)
+- 3 Tbsp vinegar, cider (45 g)
 - 2 Tbsp lime juice, raw (30 g)
 - 1 Tbsp honey (21 g)
 - 1 Tbsp grated ginger root, raw (6 g)
@@ -35,7 +35,7 @@
 |---|---:|---|---:|---:|
 | 1/2 cup orange juice, raw (124 g) | 124.0 | Orange juice, raw (`09206`) | 0.20 | 0.248 |
 | 1/2 Tbsp cornstarch (4 g) | 4.0 | Cornstarch (`20027`) | 0.05 | 0.002 |
-| 3 Tbsp (or rice vinegar) (45 g) | 45.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 3 Tbsp vinegar, cider (45 g) | 45.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 2 Tbsp lime juice, raw (30 g) | 30.0 | Lime juice, raw (`09160`) | 0.07 | 0.021 |
 | 1 Tbsp honey (21 g) | 21.0 | Honey (`19296`) | 0.00 | 0.000 |
 | 1 Tbsp grated ginger root, raw (6 g) | 6.0 | Ginger root, raw (`11216`) | 0.75 | 0.045 |

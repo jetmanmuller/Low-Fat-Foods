@@ -6,9 +6,9 @@
 |---|---|
 | **Category** | Snacks |
 | **Servings** | 1 — 1 parfait |
-| **One serving is** | 1/1 of the whole batch (≈ 267 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
-| **Proposed by** | Agent B (B3, v2) |
-| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **One serving is** | 1/1 of the whole batch (≈ 267 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B4–B6) |
+| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 1/2 cup plain skim yogurt (122 g) (70%), 1/2 cup cereals ready-to-eat (18%), 1/2 cup (12%) |
 
@@ -28,6 +28,7 @@
 ## Label checks (required when shopping)
 
 - **1/2 cup plain skim yogurt (122 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **1/2 cup** — peaches packed in 100% juice, 0 g fat
 - **1/2 cup cereals ready-to-eat** — plain corn flakes (not frosted/with nuts)
 
 ## Fat audit (USDA SR28, line by line)

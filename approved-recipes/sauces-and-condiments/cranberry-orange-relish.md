@@ -6,9 +6,9 @@
 |---|---|
 | **Category** | Sauces, Dressings & Condiments |
 | **Servings** | 10 — 1/4 cup (~50 g) |
-| **One serving is** | 1/10 of the whole batch (≈ 59 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
-| **Proposed by** | Agent B (B3, v2) |
-| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **One serving is** | 1/10 of the whole batch (≈ 59 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B4–B6) |
+| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 12 oz bag cranberries (69%), 1 medium orange (25%), peel of 1 orange (20 g) (6%) |
 

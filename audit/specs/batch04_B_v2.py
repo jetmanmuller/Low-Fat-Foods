@@ -1,12 +1,25 @@
-"""Auto-imported from Agent B (B3, v2) JSON (research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods) by audit/tools/import_swarm_json.py,
+"""Auto-imported from Agent B (B4–B6) JSON (research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods) by audit/tools/import_swarm_json.py,
 then reviewed by Agent E. Fat values are re-derived from USDA by the engine."""
 
 RECIPES = [
-    # SKIPPED "Egg-White Garden Scramble": replaced by auditor-revised egg-white-garden-scramble in batch04_E_C8_D11.py — B's 0.35 g relies on USDA 01172 = 0.00 for carton whites (a database value, not a guarantee, D13); with fresh-white fat (0.17 g/100 g) it is 0.57 g
+    Recipe(
+        slug="egg-white-garden-scramble", title="Egg-White Garden Scramble",
+        category="breakfast", servings=1, serving_desc="1 plate (~240 g)",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("3 large egg whites (99 g)", "01124", 99, label="100% egg whites — never whole eggs or yolk"),
+            I("1 cup spinach, raw (30 g)", "11457", 30),
+            I("2 Tbsp chopped onions, raw (20 g)", "11282", 20),
+            I("1/4 cup chopped tomatoes, red (45 g)", "11529", 45),
+            I("1 Tbsp salsa, ready-to-serve (18 g)", "06164", 18, label="jarred salsa, 0 g fat, no oil in ingredient list"),
+            I("2 Tbsp water for the pan (30 g)", "14429", 30),
+        ],
+        steps=["Heat a nonstick skillet over medium heat with 2 Tbsp water (no oil, no spray).", "Soften onion 2 min; add spinach until wilted.", "Pour in the egg whites and stir gently until set. Top with tomato and salsa.", "Calculated with fresh shell-egg whites (0.17 g/100 g), the conservative value. It does not rely on the 0.00 g frozen-pasteurized entry, so the recipe passes on that generic USDA proxy. Individual carton or frozen brands vary, so check the label and ingredient list (per C10/A19)."],
+    ),
     Recipe(
         slug="adzuki-bean-rice-bowl-pico", title="Adzuki Bean & Rice Bowl with Pico de Gallo",
-        category="mains", servings=4, serving_desc="1 bowl: ~1/2 cup beans + 1/2 cup rice + pico",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        category="mains", servings=4, serving_desc="1/4 of batch: ~57 g (1/4 cup) beans + 79 g (1/2 cup) rice + ~100 g pico; weigh equal quarters",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1 cup cooked adzuki beans (230 g)", "16002", 230),
             I("2 cups cooked rice, white (316 g)", "20445", 316),
@@ -19,12 +32,11 @@ RECIPES = [
             I("1/2 tsp onion powder (1.2 g)", "02026", 1.2),
         ],
         steps=["Pico: combine tomatoes, onion, cilantro, jalapeño, lime juice, pinch of salt.", "Warm beans with garlic powder, onion powder and a splash of water. Serve over rice, topped with pico."],
-        changes=["None — passed as submitted. Do not swap in black beans: that variation was not audited."],
     ),
     Recipe(
         slug="lentil-vegetable-soup", title="Oil-Free Lentil & Vegetable Soup",
         category="soups-and-stews", servings=7, serving_desc="~1 1/4 cups (~280 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1 1/2 cups cooked lentils, mature seeds (297 g)", "16070", 297),
             I("1 cup chopped carrots, raw (128 g)", "11124", 128),
@@ -43,7 +55,7 @@ RECIPES = [
     Recipe(
         slug="cellophane-noodle-vegetable-stir-fry", title="Cellophane-Noodle Vegetable Stir-Fry (soy-free)",
         category="mains", servings=4, serving_desc="~1 1/2 cups",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("4 oz dry noodles (112 g)", "16082", 112, label="pure mung-bean (cellophane) noodles; no oil"),
             I("2 cups shredded bok choy cabbage, chinese (pak-choi) (140 g)", "11116", 140),
@@ -54,7 +66,7 @@ RECIPES = [
             I("2 cloves garlic, raw (6 g)", "11215", 6),
             I("1 Tbsp grated ginger root, raw (6 g)", "11216", 6),
             I("1/2 cup pineapple juice, canned or bottled (125 g)", "09273", 125),
-            I("2 Tbsp (or rice vinegar) (30 g)", "02048", 30),
+            I("2 Tbsp vinegar, cider (30 g)", "02048", 30),
             I("2 tsp sugars, brown (9 g)", "19334", 9),
             I("1 Tbsp cornstarch (8 g)", "20027", 8),
             I("1/4 tsp salt, table (1.5 g)", "02047", 1.5),
@@ -71,7 +83,7 @@ RECIPES = [
     Recipe(
         slug="cream-of-rice-apple-cinnamon-bowl", title="Cream of Rice Apple-Cinnamon Bowl",
         category="breakfast", servings=1, serving_desc="1 bowl",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1 cup cooked cream of rice, cooked with water (244 g)", "08101", 244),
             I("1/2 cup diced apples, raw (63 g)", "09003", 63),
@@ -84,9 +96,9 @@ RECIPES = [
     Recipe(
         slug="adzuki-green-chile-vegetable-chili", title="Red (Adzuki) Bean & Green Chile Vegetable Chili",
         category="soups-and-stews", servings=8, serving_desc="~1 1/4 cups (~300 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
-            I("3 cups cooked adzuki (or small red beans) (690 g)", "16002", 690),
+            I("3 cups cooked adzuki beans (690 g)", "16002", 690),
             I("1 can (14.5 oz), no salt added tomatoes, red (411 g)", "11885", 411, label="no-salt-added canned tomatoes, 0 g fat, no oil"),
             I("1 can (10 oz) tomatoes & green chilies (283 g)", "11537", 283, label="canned tomatoes with green chilies, 0 g fat, no oil"),
             I("1 cup chopped onions, raw (160 g)", "11282", 160),
@@ -98,12 +110,12 @@ RECIPES = [
             I("1 tsp oregano, dried (1 g)", "02027", 1),
             I("1 1/2 cups water (355 g)", "14429", 355),
         ],
-        steps=["Water-sauté onion, pepper, zucchini, jalapeño and garlic in 1/4 cup water, 5 min.", "Add spices, beans, both cans of tomatoes and the remaining water; simmer 30 min.", "Fat levers: adzuki/small red beans (0.10 g/100 g) replace black (0.35) and pinto (0.65) beans.", "One can is tomatoes-with-green-chilies (Ro-Tel style, 0.08 g/100 g), and the only seed spice is 1 tsp chili powder (14 % fat); cumin (22 %) is left out."],
+        steps=["Water-sauté onion, pepper, zucchini, jalapeño and garlic in 1/4 cup of the measured water, 5 min.", "Add the chili powder, oregano, beans, both cans of tomatoes and the remaining water; simmer 30 min.", "Fat levers: adzuki/small red beans (0.10 g/100 g) replace black (0.35) and pinto (0.65) beans.", "One can is tomatoes-with-green-chilies (Ro-Tel style, 0.08 g/100 g), and the only seed spice is 1 tsp chili powder (14 % fat); cumin (22 %) is left out."],
     ),
     Recipe(
         slug="sweet-potato-adzuki-stuffed-peppers", title="Sweet Potato & Adzuki Bean Stuffed Peppers",
         category="mains", servings=4, serving_desc="1 stuffed pepper half",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("2 large green peppers (330 g)", "11333", 330),
             I("1 cup mashed sweet potato, cooked (200 g)", "11508", 200),
@@ -119,7 +131,7 @@ RECIPES = [
     Recipe(
         slug="lemon-dill-yogurt-dressing", title="Creamy Lemon-Dill Yogurt Dressing",
         category="sauces-and-condiments", servings=8, serving_desc="2 Tbsp (~33 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1 cup plain skim yogurt (227 g)", "01118", 227, label="plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)"),
             I("2 Tbsp milk, nonfat (30 g)", "01085", 30, label="fat free / skim, 0 g total fat"),
@@ -132,7 +144,7 @@ RECIPES = [
     Recipe(
         slug="skim-yogurt-ranch", title="Skim-Yogurt Ranch Dressing / Dip",
         category="sauces-and-condiments", servings=10, serving_desc="2 Tbsp (~30 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("2/3 cup plain skim yogurt (170 g)", "01118", 170, label="plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)"),
             I("1/4 cup fat-free sour cream (60 g)", "01180", 60, label="fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)"),
@@ -151,7 +163,7 @@ RECIPES = [
     Recipe(
         slug="raspberry-balsamic-vinaigrette", title="Raspberry-Balsamic Oil-Free Vinaigrette",
         category="sauces-and-condiments", servings=8, serving_desc="2 Tbsp (~30 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1/2 cup raspberries, raw (62 g)", "09302", 62),
             I("1/4 cup orange juice, raw (62 g)", "09206", 62),
@@ -167,11 +179,11 @@ RECIPES = [
     Recipe(
         slug="citrus-ginger-vinaigrette", title="Citrus-Ginger Vinaigrette (oil-free, soy-free)",
         category="sauces-and-condiments", servings=8, serving_desc="2 Tbsp (~30 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1/2 cup orange juice, raw (124 g)", "09206", 124),
             I("1/2 Tbsp cornstarch (4 g)", "20027", 4),
-            I("3 Tbsp (or rice vinegar) (45 g)", "02048", 45),
+            I("3 Tbsp vinegar, cider (45 g)", "02048", 45),
             I("2 Tbsp lime juice, raw (30 g)", "09160", 30),
             I("1 Tbsp honey (21 g)", "19296", 21),
             I("1 Tbsp grated ginger root, raw (6 g)", "11216", 6),
@@ -183,7 +195,7 @@ RECIPES = [
     Recipe(
         slug="honey-mustard-yogurt-dressing", title="Creamy Honey-Mustard Dressing (yogurt base)",
         category="sauces-and-condiments", servings=8, serving_desc="2 Tbsp (~32 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("2/3 cup plain skim yogurt (170 g)", "01118", 170, label="plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)"),
             I("1 Tbsp mustard, prepared (15 g)", "02046", 15, label="prepared yellow mustard (mustard seed is fatty — measure it)"),
@@ -197,7 +209,7 @@ RECIPES = [
     Recipe(
         slug="tzatziki-style-cucumber-yogurt-sauce", title="Tzatziki-Style Cucumber Yogurt Sauce",
         category="sauces-and-condiments", servings=8, serving_desc="1/4 cup (~50 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1 cup plain skim yogurt (245 g)", "01118", 245, label="plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)"),
             I("1/2 large, grated & squeezed cucumber, with peel (150 g)", "11205", 150),
@@ -212,7 +224,7 @@ RECIPES = [
     Recipe(
         slug="thousand-island-dressing", title="Thousand Island Dressing (oil-free)",
         category="sauces-and-condiments", servings=8, serving_desc="2 Tbsp (~30 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1/2 cup fat-free sour cream (115 g)", "01180", 115, label="fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)"),
             I("3 Tbsp catsup (51 g)", "11935", 51, label="ketchup, 0 g fat"),
@@ -225,7 +237,7 @@ RECIPES = [
     Recipe(
         slug="ada-fruit-sweetened-bbq-sauce", title="ADA Fruit-Sweetened BBQ Sauce (recalculated)",
         category="sauces-and-condiments", servings=4, serving_desc="2 Tbsp",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1/4 cup catsup (60 g)", "11935", 60, label="ketchup, 0 g fat"),
             I("3 Tbsp applesauce, canned (46 g)", "09019", 46),
@@ -238,37 +250,36 @@ RECIPES = [
     Recipe(
         slug="molasses-tomato-bbq-sauce", title="Molasses-Tomato BBQ Sauce (big batch, no oil)",
         category="sauces-and-condiments", servings=16, serving_desc="2 Tbsp (~35 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1 can (6 oz) canned, paste (170 g)", "11546", 170, label="no-salt-added tomato paste, 0 g fat, no oil"),
             I("1/2 cup applesauce, canned (122 g)", "09019", 122),
             I("1/4 cup vinegar, cider (60 g)", "02048", 60),
             I("2 Tbsp molasses (40 g)", "19304", 40),
             I("2 Tbsp packed sugars, brown (27 g)", "19334", 27),
-            I("1 Tbsp worcestershire (17 g)", "06971", 17, label="fish-free (vegan) Worcestershire only — regular Worcestershire contains anchovies"),
+            I("1 Tbsp balsamic (replaces Worcestershire, which contains anchovy) vinegar, balsamic (16 g)", "02069", 16),
             I("1 tsp garlic powder (3.1 g)", "02020", 3.1),
             I("1 tsp onion powder (2.4 g)", "02026", 2.4),
             I("1/2 tsp smoked paprika (1.15 g)", "02028", 1.15),
             I("1/4 tsp salt, table (1.5 g)", "02047", 1.5),
             I("1/2 cup water (120 g)", "14429", 120),
         ],
-        steps=["Combine everything in a saucepan; simmer uncovered 15–20 min, stirring, until thick.", "Cool; keeps 2 weeks refrigerated. Use on oven-baked potato wedges, bean burgers, or grilled vegetables.", "Use only fish-free (vegan) Worcestershire — regular Worcestershire contains anchovies. If you can't find it, leave it out."],
-        changes=["Worcestershire must be fish-free (vegan) — regular Worcestershire contains anchovies (D13). If you can't find one, leave it out; the fat only goes down."],
+        steps=["Combine everything in a saucepan; simmer uncovered 15–20 min, stirring, until thick.", "Cool; keeps 2 weeks refrigerated. Use on oven-baked potato wedges, bean burgers, or grilled vegetables."],
     ),
     Recipe(
         slug="roasted-red-pepper-coulis", title="Roasted Red Pepper Coulis (ADA, recalculated)",
         category="sauces-and-condiments", servings=8, serving_desc="1/4 cup",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("4 medium peppers (≈119 g each) (476 g)", "11821", 476),
-            I("1 Tbsp (optional) lemon juice, raw (15 g)", "09152", 15),
+            I("1 Tbsp lemon juice, raw (15 g)", "09152", 15),
         ],
-        steps=["Char 4 red bell peppers under the broiler or over a flame, steam in a covered bowl 10 min, peel and seed.", "Purée until smooth; add lemon juice and salt if desired. No oil. Source: https://diabetesfoodhub.org/recipes/roasted-red-pepper-coulis."],
+        steps=["Char 4 red bell peppers under the broiler or over a flame, steam in a covered bowl 10 min, peel and seed.", "Purée until smooth with the lemon juice. No oil, no other additions. Source: https://diabetesfoodhub.org/recipes/roasted-red-pepper-coulis."],
     ),
     Recipe(
         slug="oil-free-marinara", title="Oil-Free Marinara",
         category="sauces-and-condiments", servings=8, serving_desc="1/2 cup (~120 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1 can (28 oz) tomatoes, crushed (794 g)", "11693", 794, label="canned crushed tomatoes, 0 g fat, no oil"),
             I("2 Tbsp canned, paste (33 g)", "11546", 33, label="no-salt-added tomato paste, 0 g fat, no oil"),
@@ -280,29 +291,28 @@ RECIPES = [
             I("1/4 tsp salt, table (1.5 g)", "02047", 1.5),
             I("1/4 cup water (60 g)", "14429", 60),
         ],
-        steps=["Water-sauté onion and garlic in 1/4 cup water, 5 min.", "Add crushed tomatoes, paste, basil, oregano, a pinch of sugar and salt; simmer 20 min. Stir in fresh basil.", "Whatever you serve it on is extra fat and is NOT counted here. For a counted dish, see Tomato-Basil 'Pasta' with Glass Noodles or Tomato-Basil Rice Noodles."],
+        steps=["Water-sauté onion and garlic in 1/4 cup water, 5 min.", "Add crushed tomatoes, paste, basil, oregano, a pinch of sugar and salt; simmer 20 min. Stir in fresh basil.", "The fat shown is for the sauce only. Whatever it is served over is NOT counted; for example, 1/2 cup cooked white pasta (0.93 g/100 g) would add ~0.65 g and fail the screen."],
     ),
     Recipe(
         slug="pineapple-teriyaki-style-glaze", title="Pineapple 'Teriyaki-Style' Glaze (soy-free)",
         category="sauces-and-condiments", servings=8, serving_desc="2 Tbsp (~35 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("3/4 cup pineapple juice, canned or bottled (186 g)", "09273", 186),
             I("2 Tbsp packed sugars, brown (27 g)", "19334", 27),
-            I("2 Tbsp (or rice vinegar) (30 g)", "02048", 30),
-            I("1 Tbsp worcestershire (17 g)", "06971", 17, label="fish-free (vegan) Worcestershire only — regular Worcestershire contains anchovies"),
+            I("2 Tbsp vinegar, cider (30 g)", "02048", 30),
+            I("1 Tbsp vinegar, balsamic (16 g)", "02069", 16),
             I("1 Tbsp grated ginger root, raw (6 g)", "11216", 6),
             I("2 cloves garlic, raw (6 g)", "11215", 6),
             I("1 Tbsp cornstarch (8 g)", "20027", 8),
             I("1/4 tsp salt, table (1.5 g)", "02047", 1.5),
         ],
-        steps=["Whisk the cornstarch into the cold pineapple juice. Add the remaining ingredients.", "Bring to a boil and stir 1–2 min until glossy and thick.", "Use it to glaze roasted vegetables, cellophane-noodle stir-fry, or baked sweet potato.", "Use only fish-free (vegan) Worcestershire — regular Worcestershire contains anchovies. If you can't find it, leave it out."],
-        changes=["Worcestershire must be fish-free (vegan) — regular Worcestershire contains anchovies (D13). If you can't find one, leave it out; the fat only goes down."],
+        steps=["Whisk the cornstarch into the cold pineapple juice. Add the remaining ingredients.", "Bring to a boil and stir 1–2 min until glossy and thick.", "Balsamic vinegar gives the depth here. Worcestershire is not used because it contains anchovy (fish, an E1 hard ban; per D13).", "Use it to glaze roasted vegetables, cellophane-noodle stir-fry, or baked sweet potato."],
     ),
     Recipe(
         slug="sweet-and-sour-sauce", title="Sweet-and-Sour Sauce (oil-free)",
         category="sauces-and-condiments", servings=8, serving_desc="2 Tbsp (~33 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1/2 cup pineapple juice, canned or bottled (125 g)", "09273", 125),
             I("1/4 cup vinegar, cider (60 g)", "02048", 60),
@@ -316,7 +326,7 @@ RECIPES = [
     Recipe(
         slug="cranberry-orange-relish", title="Fresh Cranberry-Orange Relish",
         category="sauces-and-condiments", servings=10, serving_desc="1/4 cup (~50 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("12 oz bag cranberries, raw (340 g)", "09078", 340),
             I("1 medium orange, flesh (131 g)", "09200", 131),
@@ -328,7 +338,7 @@ RECIPES = [
     Recipe(
         slug="cinnamon-applesauce", title="Cinnamon Applesauce (no sugar added)",
         category="snacks", servings=6, serving_desc="1/2 cup (~120 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("6 medium apples, peeled (800 g)", "09004", 800),
             I("1/2 cup water (120 g)", "14429", 120),
@@ -340,7 +350,7 @@ RECIPES = [
     Recipe(
         slug="homemade-ketchup", title="Quick Homemade Ketchup (no oil, lower sugar)",
         category="sauces-and-condiments", servings=16, serving_desc="1 Tbsp (~18 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1 can (6 oz) canned, paste (170 g)", "11546", 170, label="no-salt-added tomato paste, 0 g fat, no oil"),
             I("3 Tbsp vinegar, cider (45 g)", "02048", 45),
@@ -356,7 +366,7 @@ RECIPES = [
     Recipe(
         slug="horseradish-cream", title="Horseradish Cream (sour-cream base)",
         category="sauces-and-condiments", servings=8, serving_desc="1 Tbsp (~17 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1/2 cup fat-free sour cream (115 g)", "01180", 115, label="fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)"),
             I("1 Tbsp horseradish, prepared (15 g)", "02055", 15),
@@ -365,23 +375,23 @@ RECIPES = [
         steps=["Stir together the fat-free sour cream, horseradish and lemon. Rest 10 min."],
     ),
     Recipe(
-        slug="worcestershire-citrus-marinade", title="Worcestershire-Citrus Vegetable Marinade",
+        slug="balsamic-citrus-vegetable-marinade", title="Balsamic-Citrus Vegetable Marinade (fish-free)",
         category="sauces-and-condiments", servings=6, serving_desc="2 Tbsp (enough for ~1 cup vegetables)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
-            I("2 Tbsp worcestershire (34 g)", "06971", 34, label="fish-free (vegan) Worcestershire only — regular Worcestershire contains anchovies"),
+            I("2 Tbsp vinegar, balsamic (32 g)", "02069", 32),
             I("2 Tbsp lemon juice, raw (30 g)", "09152", 30),
-            I("1 Tbsp vinegar, balsamic (16 g)", "02069", 16),
+            I("1 Tbsp orange juice, raw (15 g)", "09206", 15),
             I("1 tsp honey (7 g)", "19296", 7),
             I("2 cloves garlic, raw (6 g)", "11215", 6),
+            I("1/8 tsp salt, table (0.75 g)", "02047", 0.75),
         ],
-        steps=["Whisk the ingredients. Marinate sliced zucchini, peppers, onion or eggplant for 30 min.", "Then grill or roast on parchment with no oil.", "Use only fish-free (vegan) Worcestershire — regular Worcestershire contains anchovies. If you can't find it, leave it out."],
-        changes=["Worcestershire must be fish-free (vegan) — regular Worcestershire contains anchovies (D13). If you can't find one, leave it out; the fat only goes down."],
+        steps=["Whisk the ingredients. Marinate sliced zucchini, peppers, onion or eggplant for 30 min.", "Then grill or roast on parchment with no oil.", "Replaces the earlier Worcestershire version, because Worcestershire contains anchovy (D13)."],
     ),
     Recipe(
         slug="pico-de-gallo", title="Pico de Gallo",
         category="sauces-and-condiments", servings=8, serving_desc="1/4 cup (~55 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("2 cups diced tomatoes, red (360 g)", "11529", 360),
             I("1/2 cup diced (white or red) onions, raw (80 g)", "11282", 80),
@@ -395,7 +405,7 @@ RECIPES = [
     Recipe(
         slug="mango-pineapple-salsa", title="Mango-Pineapple Salsa",
         category="sauces-and-condiments", servings=8, serving_desc="1/4 cup (~50 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1 cup diced mangos, raw (165 g)", "09176", 165),
             I("1 cup diced pineapple, raw (165 g)", "09266", 165),
@@ -410,9 +420,9 @@ RECIPES = [
     Recipe(
         slug="green-chile-cucumber-salsa-verde", title="Green Chile-Cucumber Salsa Verde",
         category="sauces-and-condiments", servings=6, serving_desc="1/4 cup (~50 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
-            I("1 cup, chopped (mild Anaheim or 2 jalapeños) peppers, hot chili (45 g)", "11670", 45),
+            I("1 cup chopped mild green chiles (Anaheim) peppers, hot chili (45 g)", "11670", 45),
             I("1 cup chopped cucumber, peeled (133 g)", "11206", 133),
             I("1/2 cup onions, spring or scallions (includes tops and bulb) (50 g)", "11291", 50),
             I("1/2 cup coriander (cilantro) leaves, raw (8 g)", "11165", 8),
@@ -424,7 +434,7 @@ RECIPES = [
     Recipe(
         slug="watermelon-cucumber-mint-salsa", title="Watermelon-Cucumber-Mint Salsa",
         category="sauces-and-condiments", servings=8, serving_desc="1/2 cup (~75 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("3 cups diced watermelon, raw (450 g)", "09326", 450),
             I("1 cup diced cucumber, with peel (104 g)", "11205", 104),
@@ -437,7 +447,7 @@ RECIPES = [
     Recipe(
         slug="spice-blend-garlic-herb", title="Spice Blend: All-Purpose Garlic-Herb",
         category="sauces-and-condiments", servings=13, serving_desc="1 tsp (~1.7 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1 Tbsp garlic powder (9.7 g)", "02020", 9.7),
             I("1 Tbsp onion powder (6.9 g)", "02026", 6.9),
@@ -446,12 +456,12 @@ RECIPES = [
             I("1/2 tsp pepper, white (1.2 g)", "02032", 1.2),
             I("1 tsp zest (dried) lemon peel, raw (2 g)", "09156", 2),
         ],
-        steps=["Mix and store airtight. The bulk is garlic powder (0.73 % fat) and onion powder (1.04 %), which are the lowest-fat dried seasonings.", "The dried herbs add flavor at about 4–5 % fat. Lemon peel is dried in a low oven.", "Avoid the seed spices: celery seed, mustard seed, cumin, coriander seed, nutmeg and mace are 15–36 % fat."],
+        steps=["Mix and store airtight. Dry the lemon zest at 200 °F for 20 min first. The bulk is garlic powder (0.73 % fat) and onion powder (1.04 %), which are the lowest-fat dried seasonings.", "The dried herbs add flavor at about 4–5 % fat. Lemon peel is dried in a low oven.", "Avoid the seed spices: celery seed, mustard seed, cumin, coriander seed, nutmeg and mace are 15–36 % fat."],
     ),
     Recipe(
         slug="spice-blend-taco", title="Spice Blend: Low-Fat Taco Seasoning",
         category="sauces-and-condiments", servings=9, serving_desc="1 tsp (~2.3 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("2 tsp garlic powder (6.2 g)", "02020", 6.2),
             I("2 tsp onion powder (4.8 g)", "02026", 4.8),
@@ -466,7 +476,7 @@ RECIPES = [
     Recipe(
         slug="spice-blend-cinnamon-ginger", title="Spice Blend: Cinnamon-Ginger 'Pumpkin Spice' (no nutmeg/cloves)",
         category="sauces-and-condiments", servings=8, serving_desc="1 tsp (~2.4 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("2 Tbsp cinnamon, ground (15.6 g)", "02010", 15.6),
             I("2 tsp ginger, ground (3.6 g)", "02021", 3.6),
@@ -475,9 +485,9 @@ RECIPES = [
         steps=["Mix. Store-bought pumpkin pie spice is 12.6 % fat because of nutmeg and cloves. Cinnamon is 1.24 %, so this blend leans on it.", "Use in Cream of Rice, applesauce, baked pears and sweet potatoes."],
     ),
     Recipe(
-        slug="spice-blend-lemon-pepper", title="Spice Blend: Lemon-Pepper",
+        slug="spice-blend-lemon-pepper", title="Spice Blend: Lemon-Pepper (salt-free)",
         category="sauces-and-condiments", servings=6, serving_desc="1 tsp (~2 g)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1 Tbsp zest, dried lemon peel, raw (6 g)", "09156", 6),
             I("1 tsp pepper, black (2.3 g)", "02030", 2.3),
@@ -488,7 +498,7 @@ RECIPES = [
     Recipe(
         slug="strawberry-mint-sparkling-water", title="Strawberry-Mint Infused Sparkling Water (ADA-style)",
         category="drinks", servings=4, serving_desc="1 1/2 cups",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1/2 cup sliced strawberries, raw (76 g)", "09316", 76),
             I("6–8 leaves spearmint, fresh (2 g)", "02065", 2),
@@ -499,19 +509,19 @@ RECIPES = [
     Recipe(
         slug="skim-latte-steamer", title="Skim 'Latte' Steamer with Cinnamon-Ginger Spice",
         category="drinks", servings=1, serving_desc="1 mug (~300 ml)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("3/4 cup skim milk (183 g)", "01085", 183, label="fat free / skim, 0 g total fat"),
             I("1/2 cup brewed coffee (120 g)", "14209", 120),
             I("1/2 Tbsp syrups, maple (10 g)", "19353", 10),
             I("1/4 tsp spice blend cinnamon, ground (0.4 g)", "02010", 0.4),
         ],
-        steps=["Heat the skim milk until steaming and froth it with a whisk. Add brewed coffee (or decaf).", "Stir in maple syrup and 1/4 tsp of the pumpkin-spice blend above. Do not use 'fat-free' creamer (E bans it)."],
+        steps=["Heat the skim milk until steaming and froth it with a whisk. Add the brewed coffee.", "Stir in maple syrup and 1/4 tsp of the pumpkin-spice blend above. Do not use 'fat-free' creamer (E bans it)."],
     ),
     Recipe(
         slug="iced-citrus-black-tea-cooler", title="Iced Citrus Black-Tea Cooler",
         category="drinks", servings=4, serving_desc="1 cup",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("4 cups brewed tea (948 g)", "14355", 948),
             I("1/4 cup orange juice, raw (62 g)", "09206", 62),
@@ -523,7 +533,7 @@ RECIPES = [
     Recipe(
         slug="watermelon-lime-granita", title="Watermelon-Lime Granita",
         category="desserts", servings=6, serving_desc="3/4 cup",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("4 cups cubed watermelon, raw (600 g)", "09326", 600),
             I("2 Tbsp lime juice, raw (30 g)", "09160", 30),
@@ -534,19 +544,19 @@ RECIPES = [
     Recipe(
         slug="skim-strawberry-banana-smoothie", title="Skim Strawberry-Banana Smoothie",
         category="drinks", servings=2, serving_desc="1 1/4 cups",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1 cup skim milk (245 g)", "01085", 245, label="fat free / skim, 0 g total fat"),
             I("1/2 cup strawberries, raw (76 g)", "09316", 76),
             I("1 medium, frozen bananas, raw (118 g)", "09040", 118),
-            I("1 tsp (optional) honey (7 g)", "19296", 7),
+            I("1 tsp honey (7 g)", "19296", 7),
         ],
         steps=["Blend everything with ice until smooth."],
     ),
     Recipe(
         slug="cinnamon-baked-apple-chips", title="Cinnamon Baked Apple Chips",
         category="snacks", servings=2, serving_desc="~1/2 cup chips (from 1 apple)",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("2 medium apples (364 g)", "09003", 364),
             I("1/2 tsp cinnamon, ground (1.3 g)", "02010", 1.3),
@@ -556,7 +566,7 @@ RECIPES = [
     Recipe(
         slug="frozen-grapes-and-melon-cup", title="Frozen Grapes & Melon Cup",
         category="snacks", servings=1, serving_desc="1 1/2 cups",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("~2/3 cup grapes (92 g)", "09132", 92),
             I("1/2 cup cubes melons, honeydew (85 g)", "09184", 85),
@@ -567,10 +577,10 @@ RECIPES = [
     Recipe(
         slug="skim-yogurt-peach-parfait-corn-flakes", title="Skim Yogurt Peach Parfait with Corn Flakes",
         category="snacks", servings=1, serving_desc="1 parfait",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1/2 cup plain skim yogurt (122 g)", "01118", 122, label="plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)"),
-            I("1/2 cup, drained peaches, canned (124 g)", "09238", 124),
+            I("1/2 cup, drained peaches, canned (124 g)", "09238", 124, label="peaches packed in 100% juice, 0 g fat"),
             I("1/2 cup cereals ready-to-eat, kellogg (14 g)", "08020", 14, label="plain corn flakes (not frosted/with nuts)"),
             I("1 tsp honey (7 g)", "19296", 7),
         ],
@@ -579,7 +589,7 @@ RECIPES = [
     Recipe(
         slug="cucumber-chips-with-ranch", title="Cucumber 'Chips' with Skim Ranch",
         category="snacks", servings=1, serving_desc="1 cup cucumber + 2 Tbsp ranch",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1 cup slices cucumber, with peel (104 g)", "11205", 104),
             I("ranch: yogurt share (17 g)", "01118", 17, label="plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)"),
@@ -591,12 +601,354 @@ RECIPES = [
     Recipe(
         slug="sugar-free-gelatin-fruit-cup", title="Sugar-Free Gelatin Fruit Cup",
         category="snacks", servings=4, serving_desc="1/2 cup",
-        origin="Agent B (B3, v2)", source_url="research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("1 small box (0.3 oz) gelatin desserts, dry mix (10 g)", "19175", 10, label="sugar-free gelatin mix, 0 g fat"),
             I("2 cups water (474 g)", "14429", 474),
-            I("1/2 cup diced, drained peaches, canned (124 g)", "09238", 124),
+            I("1/2 cup diced, drained peaches, canned (124 g)", "09238", 124, label="peaches packed in 100% juice, 0 g fat"),
         ],
         steps=["Dissolve the gelatin mix in 1 cup boiling water. Add 1 cup cold water and chill until it starts to set.", "Fold in the mandarin/peach pieces and chill until firm."],
+    ),
+    Recipe(
+        slug="malt-o-meal-pears-maple", title="Malt-O-Meal with Pears & Maple",
+        category="breakfast", servings=1, serving_desc="1 bowl",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("1 cup cooked malt-o-meal, original (240 g)", "08511", 240, label="original plain Malt-O-Meal, 0 g fat"),
+            I("1/2 cup diced with juice pears, canned (124 g)", "09254", 124, label="pears packed in 100% juice, 0 g fat"),
+            I("1/2 Tbsp syrups, maple (10 g)", "19353", 10),
+            I("1/8 tsp cinnamon, ground (0.3 g)", "02010", 0.3),
+        ],
+        steps=["Cook the Malt-O-Meal with water per the box (3 Tbsp dry plus about 1 cup water gives 1 cup cooked).", "Top with the diced juice-pack pears, maple syrup and cinnamon."],
+    ),
+    Recipe(
+        slug="potato-pepper-egg-white-breakfast-hash", title="Potato, Pepper & Egg-White Breakfast Hash",
+        category="breakfast", servings=2, serving_desc="~1 1/2 cups",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("2 medium, diced potatoes, boiled (300 g)", "11365", 300),
+            I("1/2 cup chopped onions, raw (80 g)", "11282", 80),
+            I("1/2 cup chopped peppers, sweet (75 g)", "11333", 75),
+            I("6 large egg whites (198 g)", "01124", 198, label="100% egg whites — never whole eggs or yolk"),
+            I("scant 1/4 tsp smoked paprika (0.5 g)", "02028", 0.5),
+            I("1/4 tsp salt, table (1.5 g)", "02047", 1.5),
+            I("3 Tbsp water for the pan (45 g)", "14429", 45),
+        ],
+        steps=["Dice boiled potatoes (leftovers work). Brown them in a hot nonstick skillet with 2–3 Tbsp water, adding splashes as it evaporates, 8 min.", "Add onion and pepper and cook 4 min. Pour in the egg whites and stir until set.", "Season with salt and smoked paprika."],
+    ),
+    Recipe(
+        slug="egg-white-crepes-strawberries", title="Egg-White Crêpes with Strawberries",
+        category="breakfast", servings=3, serving_desc="2 crêpes + 1/3 cup berries",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("1/2 cup wheat flour, white (62 g)", "20081", 62),
+            I("3/4 cup milk, nonfat (183 g)", "01085", 183, label="fat free / skim, 0 g total fat"),
+            I("2 large egg whites (66 g)", "01124", 66, label="100% egg whites — never whole eggs or yolk"),
+            I("1 tsp sugars, granulated (4 g)", "19335", 4),
+            I("1/8 tsp salt, table (0.75 g)", "02047", 0.75),
+            I("1 cup sliced strawberries, raw (152 g)", "09316", 152),
+            I("1 Tbsp sugars, powdered (8 g)", "19336", 8),
+        ],
+        steps=["Whisk the flour, skim milk, egg whites, sugar and salt into a thin batter. Rest 10 min.", "Heat a very good nonstick 8-inch pan (no oil or spray). Pour in 3 Tbsp batter and swirl. Cook 1 min, flip, and cook 20 s more. This makes 6.", "Fill with sliced strawberries and dust with powdered sugar.", "White flour is 0.98 g/100 g. That is why bread and pancakes are hard: one slice of white bread is about 0.9 g."],
+    ),
+    Recipe(
+        slug="skim-milk-tapioca-pudding", title="Stovetop Skim-Milk Tapioca Pudding (no yolk)",
+        category="desserts", servings=4, serving_desc="1/2 cup",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("1/4 cup small pearl tapioca (40 g)", "20068", 40),
+            I("2 cups milk, nonfat (488 g)", "01085", 488, label="fat free / skim, 0 g total fat"),
+            I("1/4 cup sugars, granulated (50 g)", "19335", 50),
+            I("2 large egg whites (66 g)", "01124", 66, label="100% egg whites — never whole eggs or yolk"),
+            I("pinch salt, table (0.4 g)", "02047", 0.4),
+            I("1 tsp vanilla extract (4.2 g)", "02050", 4.2),
+        ],
+        steps=["Soak the small pearl tapioca in the skim milk 30 min. Add the sugar and salt and bring to a gentle boil, stirring.", "Simmer 10 min until the pearls are clear.", "Temper the whites with 1/2 cup of the hot milk, stir them back in, and cook 2 min more to 160 °F. Off the heat, add the vanilla.", "Serve warm or chilled. Nothing else is added (any topping would need to be counted)."],
+    ),
+    Recipe(
+        slug="cinnamon-raisin-rice-pudding", title="Cinnamon-Raisin Skim-Milk Rice Pudding",
+        category="desserts", servings=6, serving_desc="~2/3 cup",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("~1 3/4 cups cooked rice, white (300 g)", "20053", 300),
+            I("3 cups milk, nonfat (732 g)", "01085", 732, label="fat free / skim, 0 g total fat"),
+            I("1/4 cup sugars, granulated (50 g)", "19335", 50),
+            I("1/4 cup raisins, seedless (36 g)", "09298", 36),
+            I("1/2 tsp cinnamon, ground (1.3 g)", "02010", 1.3),
+            I("1 tsp vanilla extract (4.2 g)", "02050", 4.2),
+        ],
+        steps=["Simmer cooked short-grain rice with skim milk and sugar, stirring often, 25 min until creamy.", "Stir in the raisins, cinnamon and vanilla. Serve warm or cold."],
+    ),
+    Recipe(
+        slug="oil-free-ratatouille", title="Oil-Free Ratatouille",
+        category="mains", servings=6, serving_desc="~1 cup",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("1 large, cubed eggplant, raw (450 g)", "11209", 450),
+            I("1 cup sliced squash, summer (124 g)", "11477", 124),
+            I("1 cup chopped peppers, sweet (149 g)", "11333", 149),
+            I("1 cup chopped onions, raw (160 g)", "11282", 160),
+            I("1 can (14.5 oz) tomatoes, red (411 g)", "11885", 411, label="no-salt-added canned tomatoes, 0 g fat, no oil"),
+            I("3 cloves garlic, raw (9 g)", "11215", 9),
+            I("1/2 tsp thyme, dried (0.5 g)", "02042", 0.5),
+            I("2 Tbsp chopped basil, fresh (5 g)", "02044", 5),
+            I("1/4 tsp salt, table (1.5 g)", "02047", 1.5),
+            I("1/4 cup water (60 g)", "14429", 60),
+        ],
+        steps=["Water-sauté the onion and garlic 4 min. Add the eggplant and peppers with 1/4 cup water, cover and cook 8 min.", "Add the zucchini, tomatoes and thyme. Simmer uncovered 20 min until thick, then finish with basil and salt.", "Classic ratatouille uses 1/3 to 1/2 cup olive oil, so this version cuts at least 70 g of fat."],
+    ),
+    Recipe(
+        slug="creamy-potato-leek-soup", title="Creamy Potato-Leek Soup (skim milk, no butter)",
+        category="soups-and-stews", servings=5, serving_desc="~1 1/4 cups",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("4 medium, peeled & cubed potatoes, white (600 g)", "11354", 600),
+            I("2 leeks, white & light green, sliced (178 g)", "11246", 178),
+            I("1/2 cup onions, raw (80 g)", "11282", 80),
+            I("3 cups water (710 g)", "14429", 710),
+            I("1 cup milk, nonfat (245 g)", "01085", 245, label="fat free / skim, 0 g total fat"),
+            I("1/2 tsp salt, table (3 g)", "02047", 3),
+            I("1/4 tsp pepper, white (0.5 g)", "02032", 0.5),
+            I("2 Tbsp chives, raw (6 g)", "11156", 6),
+        ],
+        steps=["Simmer the potatoes, leeks and onion in the water 20 min until soft.", "Purée half the soup and stir in the skim milk, then reheat without boiling.", "Season with salt and white pepper and top with chives."],
+    ),
+    Recipe(
+        slug="butternut-squash-apple-soup", title="Butternut Squash & Apple Soup",
+        category="soups-and-stews", servings=6, serving_desc="~1 cup",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("1 medium squash, peeled & cubed (~6 cups) (1000 g)", "11485", 1000),
+            I("1 medium apples, raw (182 g)", "09003", 182),
+            I("1 cup onions, raw (160 g)", "11282", 160),
+            I("4 cups water (950 g)", "14429", 950),
+            I("1/2 tsp ginger, ground (1 g)", "02021", 1),
+            I("1/4 tsp cinnamon, ground (0.65 g)", "02010", 0.65),
+            I("1/2 tsp salt, table (3 g)", "02047", 3),
+            I("1 Tbsp per bowl sour cream, fat free (72 g)", "01180", 72, label="fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)"),
+        ],
+        steps=["Simmer the squash, apple and onion in the water with the ground ginger 25 min.", "Blend until smooth, then add cinnamon and salt. Top each bowl with 1 Tbsp fat-free sour cream (included in the count)."],
+    ),
+    Recipe(
+        slug="meatless-borscht", title="Meatless Borscht with Fat-Free Sour Cream",
+        category="soups-and-stews", servings=6, serving_desc="~1 1/2 cups + 2 Tbsp sour cream",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("3 medium, grated beets, raw (400 g)", "11080", 400),
+            I("4 cups shredded cabbage, raw (280 g)", "11109", 280),
+            I("1 cup grated carrots, raw (128 g)", "11124", 128),
+            I("1 large, cubed potatoes, white (200 g)", "11354", 200),
+            I("1 cup onions, raw (160 g)", "11282", 160),
+            I("2 Tbsp canned, paste (33 g)", "11546", 33, label="no-salt-added tomato paste, 0 g fat, no oil"),
+            I("2 Tbsp vinegar, cider (30 g)", "02048", 30),
+            I("2 tsp sugars, granulated (8 g)", "19335", 8),
+            I("3/4 tsp salt, table (4.5 g)", "02047", 4.5),
+            I("6 cups water (1420 g)", "14429", 1420),
+            I("2 Tbsp per bowl sour cream, fat free (180 g)", "01180", 180, label="fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)"),
+            I("2 Tbsp dill weed, fresh (4 g)", "02045", 4),
+        ],
+        steps=["Simmer the beets, carrots, potato and onion in the water 20 min. Add the cabbage, tomato paste, sugar and vinegar and simmer 15 min more.", "Season, then top with fat-free sour cream and fresh dill."],
+    ),
+    Recipe(
+        slug="vegetable-fried-rice-egg-whites", title="Vegetable 'Fried' Rice with Egg Whites (no oil)",
+        category="mains", servings=5, serving_desc="~1 cup",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("3 cups cooked rice, white (474 g)", "20053", 474),
+            I("4 large egg whites (132 g)", "01124", 132, label="100% egg whites — never whole eggs or yolk"),
+            I("~3/4 cup peas, green (134 g)", "11313", 134),
+            I("1 cup diced carrots, raw (128 g)", "11124", 128),
+            I("1/2 cup onions, spring or scallions (includes tops and bulb) (50 g)", "11291", 50),
+            I("2 cloves garlic, raw (6 g)", "11215", 6),
+            I("1 Tbsp grated ginger root, raw (6 g)", "11216", 6),
+            I("2 Tbsp low-sodium soy sauce (32 g)", "16424", 32, label="low-sodium soy sauce, 0 g fat, no sesame oil"),
+            I("3 Tbsp water for the wok (45 g)", "14429", 45),
+        ],
+        steps=["Use cold, day-old short-grain rice. Scramble the whites in a dry nonstick wok and set aside.", "Stir-fry the carrots, peas, garlic and ginger with splashes of water 3 min. Add the rice and low-sodium shoyu and toss until hot.", "Fold in the egg and scallions.", "Low-sodium shoyu is counted at 0.30 g/100 g (allowed per E3)."],
+    ),
+    Recipe(
+        slug="rice-adzuki-stuffed-cabbage-rolls", title="Rice & Adzuki Stuffed Cabbage Rolls",
+        category="mains", servings=6, serving_desc="2 small rolls with sauce",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("12 large leaves cabbage, raw (240 g)", "11109", 240),
+            I("2 cups cooked rice, white (316 g)", "20045", 316),
+            I("1/2 cup cooked beans, adzuki (115 g)", "16002", 115),
+            I("1/2 cup minced onions, raw (80 g)", "11282", 80),
+            I("2 cloves garlic, raw (6 g)", "11215", 6),
+            I("1/2 tsp paprika (1.15 g)", "02028", 1.15),
+            I("1/4 tsp salt, table (1.5 g)", "02047", 1.5),
+            I("1 cup canned, sauce (245 g)", "11549", 245, label="canned tomato sauce, 0 g fat, no oil"),
+            I("1/2 cup water, tap (120 g)", "14429", 120),
+            I("1 Tbsp vinegar, cider (15 g)", "02048", 15),
+            I("2 tsp sugars, brown (9 g)", "19334", 9),
+        ],
+        steps=["Blanch 12 cabbage leaves 2 min. Mix the rice, adzuki beans, onion, garlic, paprika and salt.", "Roll about 1/4 cup of filling in each leaf and pack the rolls seam-down in a dish.", "Pour over the tomato sauce thinned with water and the vinegar, plus the brown sugar. Cover and bake at 350 °F for 45 min."],
+    ),
+    Recipe(
+        slug="no-oil-oven-fries-ketchup", title="No-Oil Oven 'Fries' with Homemade Ketchup",
+        category="sides-and-salads", servings=2, serving_desc="~1 cup fries + 2 Tbsp ketchup",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("2 medium russets potatoes, russet (400 g)", "11353", 400),
+            I("1/4 tsp salt, table (1.5 g)", "02047", 1.5),
+            I("1/2 tsp garlic powder (1.6 g)", "02020", 1.6),
+            I("scant 1/4 tsp paprika (0.5 g)", "02028", 0.5),
+            I("ketchup share: tomato paste canned, paste (42 g)", "11546", 42, label="no-salt-added tomato paste, 0 g fat, no oil"),
+            I("ketchup share: vinegar (11 g)", "02048", 11),
+            I("ketchup share: brown sugar (4.5 g)", "19334", 4.5),
+        ],
+        steps=["Cut the russets into 1/2-inch sticks. Soak 30 min, dry very well, and toss with salt, garlic powder and paprika.", "Bake on parchment at 425 °F for 35–40 min, flipping once, until crisp. There is no oil or spray.", "Serve with 2 Tbsp of B's quick homemade ketchup (its ingredients are prorated below)."],
+        notes="The 2 Tbsp ketchup is the prorated share of B's Quick Homemade Ketchup and is counted.",
+    ),
+    Recipe(
+        slug="garlic-potato-cauliflower-mash", title="Garlic Potato-Cauliflower Mash (no butter)",
+        category="sides-and-salads", servings=6, serving_desc="~3/4 cup",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("4 medium, peeled potatoes, white (600 g)", "11354", 600),
+            I("3 cups florets cauliflower, raw (300 g)", "11135", 300),
+            I("3 cloves garlic, raw (9 g)", "11215", 9),
+            I("1/2 cup milk, nonfat (122 g)", "01085", 122, label="fat free / skim, 0 g total fat"),
+            I("1/4 cup sour cream, fat free (60 g)", "01180", 60, label="fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)"),
+            I("1/2 tsp salt, table (3 g)", "02047", 3),
+            I("2 Tbsp chives, raw (6 g)", "11156", 6),
+        ],
+        steps=["Boil the potatoes, cauliflower and garlic cloves together 18 min, then drain.", "Mash with hot skim milk and fat-free sour cream. Season with salt and chives."],
+    ),
+    Recipe(
+        slug="holiday-mashed-sweet-potatoes-marshmallows", title="Holiday Mashed Sweet Potatoes with Marshmallows (no butter)",
+        category="sides-and-salads", servings=8, serving_desc="~1/2 cup",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("~3 1/2 cups mashed (4 medium) sweet potato, cooked (800 g)", "11510", 800),
+            I("1/4 cup orange juice, raw (62 g)", "09206", 62),
+            I("2 Tbsp sugars, brown (27 g)", "19334", 27),
+            I("1/2 tsp cinnamon, ground (1.3 g)", "02010", 1.3),
+            I("1/4 tsp salt, table (1.5 g)", "02047", 1.5),
+            I("1 cup mini marshmallows candies, marshmallows (50 g)", "19116", 50, label="plain marshmallows, 0 g fat"),
+        ],
+        steps=["Boil the peeled sweet potatoes 20 min, then mash with the orange juice, brown sugar, cinnamon and salt.", "Spread in a dish, top with the marshmallows, and bake at 375 °F for 10 min until golden."],
+    ),
+    Recipe(
+        slug="lemon-garlic-green-beans", title="Lemon-Garlic Steamed Green Beans",
+        category="sides-and-salads", servings=6, serving_desc="~3/4 cup",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("1 lb beans, snap (450 g)", "11052", 450),
+            I("2 cloves garlic, raw (6 g)", "11215", 6),
+            I("2 Tbsp lemon juice, raw (30 g)", "09152", 30),
+            I("1 tsp zest lemon peel, raw (2 g)", "09156", 2),
+            I("1/4 tsp salt, table (1.5 g)", "02047", 1.5),
+            I("2 Tbsp water, tap (30 g)", "14429", 30),
+        ],
+        steps=["Steam the green beans 5 min. Toss them hot in a dry skillet with the garlic and 2 Tbsp water for 1 min.", "Off the heat, add the lemon juice, zest and salt. There is no butter and no almonds."],
+    ),
+    Recipe(
+        slug="maple-roasted-root-vegetables", title="Maple-Glazed Roasted Root Vegetables (no oil)",
+        category="sides-and-salads", servings=6, serving_desc="~3/4 cup",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("2 cups chunks carrots, raw (256 g)", "11124", 256),
+            I("2 cups chunks parsnips, raw (266 g)", "11298", 266),
+            I("2 cups chunks sweet potato, raw (266 g)", "11507", 266),
+            I("1 red onion (160 g)", "11282", 160),
+            I("2 Tbsp syrups, maple (40 g)", "19353", 40),
+            I("1 Tbsp vinegar, cider (15 g)", "02048", 15),
+            I("2 tsp leaves thyme, fresh (2 g)", "02049", 2),
+            I("1/4 tsp salt, table (1.5 g)", "02047", 1.5),
+        ],
+        steps=["Cut the carrots, parsnips, sweet potato and red onion into chunks. Toss with the maple syrup, cider vinegar, thyme and salt.", "Roast on parchment at 425 °F for 35–40 min, stirring twice. Add a splash of water if it starts to scorch."],
+    ),
+    Recipe(
+        slug="wild-rice-apple-stuffing", title="Bread-Free Wild Rice & Apple 'Stuffing'",
+        category="sides-and-salads", servings=8, serving_desc="~3/4 cup",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("3 cups cooked wild rice, cooked (492 g)", "20089", 492),
+            I("1 cup diced celery, raw (101 g)", "11143", 101),
+            I("1 cup diced onions, raw (160 g)", "11282", 160),
+            I("1 cup diced apples, raw (125 g)", "09003", 125),
+            I("1 tsp poultry seasoning (1.5 g)", "02034", 1.5),
+            I("2 Tbsp parsley, fresh (8 g)", "11297", 8),
+            I("1/2 tsp salt, table (3 g)", "02047", 3),
+            I("1/2 cup water, tap (120 g)", "14429", 120),
+        ],
+        steps=["Water-sauté the onion and celery 5 min. Add the apple and poultry seasoning and cook 2 min.", "Fold in the cooked wild rice, parsley and salt. Bake covered at 350 °F for 20 min.", "Regular bread stuffing runs 3–4 g of fat per 100 g even before butter, because bread itself is 3.3 %."],
+    ),
+    Recipe(
+        slug="skim-eggnog", title="Skim 'Eggnog' (yolk-free, cooked)",
+        category="drinks", servings=2, serving_desc="1 cup",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("2 cups milk, nonfat (488 g)", "01085", 488, label="fat free / skim, 0 g total fat"),
+            I("1/4 cup fat-free egg substitute — audited with USDA 01124 fresh egg white as a conservative proxy (61 g)", "01124", 61, label="100% egg whites — never whole eggs or yolk"),
+            I("2 Tbsp sugars, granulated (25 g)", "19335", 25),
+            I("1 tsp vanilla extract (4.2 g)", "02050", 4.2),
+            I("1/8 tsp cinnamon, ground (0.3 g)", "02010", 0.3),
+            I("tiny pinch nutmeg, ground (0.2 g)", "02025", 0.2),
+        ],
+        steps=["Whisk the skim milk, fat-free egg substitute and sugar in a saucepan. Heat gently, stirring, to 160 °F (do not boil).", "Chill, then stir in the vanilla and cinnamon and finish with the pinch of nutmeg. Nutmeg is 36 % fat, so 0.2 g is the cap."],
+        changes=["Fat-free egg substitute is audited with the fresh egg-white value (0.17 g/100 g), not USDA 01226 = 0.00, which is a database value rather than a guarantee (E4)."],
+    ),
+    Recipe(
+        slug="crustless-pumpkin-pie", title="Crustless Pumpkin Pie (no yolk, no cream)",
+        category="desserts", servings=8, serving_desc="1/8 pie",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("1 can (15 oz) pumpkin, canned (425 g)", "11424", 425),
+            I("1/2 cup fat-free egg substitute — audited with USDA 01124 fresh egg white as a conservative proxy (122 g)", "01124", 122, label="100% egg whites — never whole eggs or yolk"),
+            I("1 can (12 oz) evaporated skim milk, canned (354 g)", "01097", 354, label="evaporated FAT-FREE (skim) milk, 0 g fat"),
+            I("1/2 cup sugars, granulated (100 g)", "19335", 100),
+            I("1 tsp cinnamon, ground (2.6 g)", "02010", 2.6),
+            I("1/2 tsp ginger, ground (0.9 g)", "02021", 0.9),
+            I("pinch cloves, ground (0.3 g)", "02011", 0.3),
+            I("1/4 tsp salt, table (1.5 g)", "02047", 1.5),
+        ],
+        steps=["Heat the oven to 350 °F. Whisk everything until smooth and pour into a 9-inch nonstick pie plate. Line it with parchment; use no spray.", "Bake 50–55 min until set. Cool, then chill.", "This spice mix replaces store pumpkin-pie spice, which is 12.6 % fat."],
+        changes=["Fat-free egg substitute is audited with the fresh egg-white value (0.17 g/100 g), not USDA 01226 = 0.00, which is a database value rather than a guarantee (E4)."],
+    ),
+    Recipe(
+        slug="peach-blueberry-crisp", title="Peach-Blueberry Crisp with Corn-Flake Topping (no butter)",
+        category="desserts", servings=6, serving_desc="~2/3 cup",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("2 cups, drained (keep 1/4 cup juice) peaches, canned (500 g)", "09238", 500, label="peaches packed in 100% juice, 0 g fat"),
+            I("1 cup blueberries, raw (148 g)", "09050", 148),
+            I("1 Tbsp cornstarch (8 g)", "20027", 8),
+            I("2 Tbsp sugars, granulated (25 g)", "19335", 25),
+            I("1 cup flakes, crushed cereals ready-to-eat, kellogg (28 g)", "08020", 28, label="plain corn flakes (not frosted/with nuts)"),
+            I("2 Tbsp sugars, brown (27 g)", "19334", 27),
+            I("1/2 tsp cinnamon, ground (1.3 g)", "02010", 1.3),
+            I("1 large egg white (33 g)", "01124", 33, label="100% egg whites — never whole eggs or yolk"),
+        ],
+        steps=["Toss the peaches, blueberries, cornstarch and half the sugar in an 8-inch dish.", "Crush the corn flakes with the brown sugar and cinnamon, then moisten with the egg white so it clumps. Scatter it over the fruit.", "Bake at 375 °F for 30 min until bubbling."],
+    ),
+    Recipe(
+        slug="lemon-yogurt-chiffon", title="Lemon Yogurt Chiffon (sugar-free gelatin)",
+        category="desserts", servings=4, serving_desc="1/2 cup",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("1 small box lemon (0.3 oz) gelatin desserts, dry mix (10 g)", "19175", 10, label="sugar-free gelatin mix, 0 g fat"),
+            I("1 cup boiling water (237 g)", "14429", 237),
+            I("1 Tbsp lemon juice, raw (15 g)", "09152", 15),
+            I("1 tsp zest lemon peel, raw (2 g)", "09156", 2),
+            I("1 cup plain skim yogurt (245 g)", "01118", 245, label="plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)"),
+        ],
+        steps=["Dissolve the gelatin mix in the boiling water and add the lemon juice and zest. Chill until it is syrupy but not set, about 45 min.", "Whisk in the skim yogurt until frothy. Spoon into cups and chill 2 h."],
+    ),
+    Recipe(
+        slug="fat-free-vanilla-sundae-pineapple-ginger", title="Fat-Free Vanilla 'Sundae' with Warm Pineapple-Ginger Sauce",
+        category="desserts", servings=4, serving_desc="1/2 cup ice cream + 1/4 cup sauce",
+        origin="Agent B (B4–B6)", source_url="research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods",
+        ingredients=[
+            I("2 cups ice creams, vanilla (284 g)", "19867", 284, label="fat-free vanilla ice cream: label 0 g fat; ingredients start with skim/nonfat milk; no cream, oil or mono- and diglycerides"),
+            I("1 cup crushed in juice pineapple, canned (249 g)", "09268", 249, label="pineapple packed in 100% juice, 0 g fat"),
+            I("2 tsp sugars, brown (9 g)", "19334", 9),
+            I("1/2 Tbsp grated ginger root, raw (3 g)", "11216", 3),
+            I("1/2 Tbsp cornstarch (4 g)", "20027", 4),
+        ],
+        steps=["Simmer the crushed pineapple, brown sugar and grated ginger with the cornstarch slurry 3 min until glossy.", "Spoon it warm over fat-free vanilla ice cream (SR28 19867 = 0.00 g; check your brand label)."],
+        changes=["Fat-free ice cream is conditional (E4): label 0 g fat, skim/nonfat milk first, no cream, oil or mono- and diglycerides. Stress test: counting the ice cream at 0.5 g/100 g instead of USDA 0.00 gives 0.41 g per serving — still passes."],
     ),
 ]

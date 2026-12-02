@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | Soups & Stews |
 | **Servings** | 4 — 1 bowl (≈ 1½ cups) |
-| **One serving is** | 1/4 of the whole batch (≈ 323 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **One serving is** | 1/4 of the whole batch (≈ 323 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent A (A11) |
 | **Original source** | `research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -20,25 +20,26 @@
 - 8 g (½ cup loosely packed) fresh cilantro, chopped
 - 40 g (≈ 2½ Tbsp) lime juice
 - 800 g (about 3.5 cups) water
-- 1/2 tsp salt (or to taste)
+- 1/2 tsp (3 g) salt
 - 1/8 tsp ground black pepper
-- 1/2 tsp hot sauce (optional)
+- 1/2 tsp (2.4 g) plain hot sauce (e.g. Tabasco)
 
 ## Method
 
-1. Chop the vegetables small. Put them in a pot with the water (no oil), cover, bring to a boil and simmer 20–30 minutes until tender.
-2. Add the cooked, drained beans or lentils for the last 5 minutes to heat through.
-3. Season with salt, pepper and the vinegar or citrus. Leave chunky, or blend part or all of it for a creamier soup (vent the blender lid).
-4. Divide the whole pot evenly into 4 bowls, making sure each gets an equal share of solids.
+1. Put these in a pot with the measured water (no oil): 200 g (≈ ¾ cup) no-salt-added canned tomatoes with juice; 80 g (½ cup) chopped onion; 40 g (≈ 2½ Tbsp) lime juice. Cover, bring to a boil and simmer 20–30 minutes until tender.
+2. Add 160 g (≈ ⅞ cup) cooked black beans, drained for the last 5 minutes to heat through.
+3. Off the heat stir in 1/2 tsp (3 g) salt; 1/8 tsp ground black pepper; 1/2 tsp (2.4 g) plain hot sauce (e.g. Tabasco); 8 g (½ cup loosely packed) fresh cilantro, chopped. Nothing else is added. Leave chunky, or blend part or all of it for a creamier soup (vent the blender lid).
+4. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid (A24). Cup volumes are approximate; the gram weights are what was audited.
 
 ## Label checks (required when shopping)
 
-- **160 g (≈ ⅞ cup) cooked black beans** — cooked from dry, or canned with no oil/lard — drain and rinse, then weigh. Dry kidney beans must be soaked and boiled hard ≥ 10 min (never slow-cooked from raw)
+- **160 g (≈ ⅞ cup) cooked black beans** — cooked from dry, or canned with no oil/lard — drain and rinse, then weigh. Dry kidney beans: soak at least 5 hours, discard the soak water, then boil briskly in fresh water for 30 minutes before simmering until tender — never slow-cook kidney beans from raw (Illinois Extension)
 - **200 g (≈ ¾ cup) no-salt-added canned tomatoes with juice** — no-salt-added canned tomatoes in juice; 0 g fat; no oil in ingredient list
+- **1/2 tsp (2.4 g) plain hot sauce (e.g. Tabasco)** — plain vinegar-pepper hot sauce; 0 g fat; no oil
 
 ## Auditor changes vs. the submitted version
 
-- Added salt, ⅛ tsp black pepper and a splash of vinegar/citrus for flavor (+≈ 0.01 g fat per batch).
+- Added salt, ⅛ tsp black pepper and 1/2 tsp (2.4 g) plain hot sauce (e.g. tabasco) for flavor (+≈ 0.01 g fat per batch).
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -50,9 +51,9 @@
 | 8 g (½ cup loosely packed) fresh cilantro, chopped | 8.0 | Coriander (cilantro) leaves, raw (`11165`) | 0.52 | 0.042 |
 | 40 g (≈ 2½ Tbsp) lime juice | 40.0 | Lime juice, raw (`09160`) | 0.07 | 0.028 |
 | 800 g (about 3.5 cups) water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| 1/2 tsp salt (or to taste) | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 tsp (3 g) salt | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/8 tsp ground black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
-| 1/2 tsp hot sauce (optional) | 2.4 | Sauce, ready-to-serve, pepper, TABASCO (`06169`) | 0.76 | 0.018 |
+| 1/2 tsp (2.4 g) plain hot sauce (e.g. Tabasco) | 2.4 | Sauce, ready-to-serve, pepper, TABASCO (`06169`) | 0.76 | 0.018 |
 | **Whole batch** | **1294** | | | **1.541** |
 | **Per serving (÷ 4)** | **≈ 323** | | | **0.385** |
 

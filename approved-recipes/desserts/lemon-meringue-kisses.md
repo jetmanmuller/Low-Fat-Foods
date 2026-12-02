@@ -1,4 +1,4 @@
-# Lemon or Vanilla Meringue Kisses
+# Vanilla Meringue Kisses
 
 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.02 g total fat** per serving · saturated fat 0.00 g · cholesterol 0.0 mg
 
@@ -6,30 +6,30 @@
 |---|---|
 | **Category** | Desserts |
 | **Servings** | 12 — 3 kisses |
-| **One serving is** | 1/12 of the whole batch (≈ 28 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **One serving is** | 1/12 of the whole batch (≈ 28 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent B (B2) + Agent D (D5) |
 | **Original source** | `research/agent-B-recipes-computed.md` (branch `arena/481f69e4-low-fat-foods`); `research/agent-D-dessert-proposals.md` (branch `arena/0df6a083-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 4 large egg whites (132 g) (99%), 1 tsp vanilla extract OR 1 tsp lemon juice + finely grated zest of ½ lemon (1%) |
+| **Biggest fat contributors** | 4 large egg whites (132 g) (99%), 1 tsp (4.2 g) vanilla extract (1%) |
 
 ## Ingredients
 
 - 4 large egg whites (132 g), room temperature
 - 1 cup (200 g) granulated sugar
 - 1/4 tsp cream of tartar
-- 1 tsp vanilla extract OR 1 tsp lemon juice + finely grated zest of ½ lemon
+- 1 tsp (4.2 g) vanilla extract
 
 ## Method
 
 1. Heat oven to 225 °F (107 °C). Line 2 baking sheets with parchment (no grease).
 2. In a spotless bowl (wipe it with vinegar — any fat ruins the foam), beat whites with cream of tartar to soft peaks.
-3. Add sugar 1 Tbsp at a time, beating until stiff and glossy and the sugar is dissolved. Fold in vanilla or lemon.
+3. Add sugar 1 Tbsp at a time, beating until stiff and glossy and the sugar is dissolved. Fold in the vanilla.
 4. Pipe about 36 small kisses. Bake 1½ hours, then leave in the switched-off oven 1 hour to dry completely.
 5. Store airtight. Serving = 3 kisses.
 
 ## Why it tastes good without fat
 
-Crisp outside, chewy inside; lemon zest version tastes like lemon meringue pie.
+Dry and crisp all the way through — bake until fully dry, not chewy inside (food safety, see note).
 
 ## Label checks (required when shopping)
 
@@ -37,7 +37,7 @@ Crisp outside, chewy inside; lemon zest version tastes like lemon meringue pie.
 
 ## Auditor changes vs. the submitted version
 
-- B's vanilla and D's lemon versions merged into one recipe.
+- B's vanilla and D's versions merged; the lemon option was removed because it was not separately counted (D14).
 
 ## Notes
 
@@ -50,7 +50,7 @@ Crisp outside, chewy inside; lemon zest version tastes like lemon meringue pie.
 | 4 large egg whites (132 g), room temperature | 132.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.224 |
 | 1 cup (200 g) granulated sugar | 200.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 1/4 tsp cream of tartar | 0.8 | Leavening agents, cream of tartar (`18373`) | 0.00 | 0.000 |
-| 1 tsp vanilla extract OR 1 tsp lemon juice + finely grated zest of ½ lemon | 4.2 | Vanilla extract (`02050`) | 0.06 | 0.003 |
+| 1 tsp (4.2 g) vanilla extract | 4.2 | Vanilla extract (`02050`) | 0.06 | 0.003 |
 | **Whole batch** | **337** | | | **0.227** |
 | **Per serving (÷ 12)** | **≈ 28** | | | **0.019** |
 

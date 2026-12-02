@@ -6,9 +6,9 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) |
 | **Servings** | 4 — ~1 1/2 cups |
-| **One serving is** | 1/4 of the whole batch (≈ 221 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
-| **Proposed by** | Agent B (B3, v2) |
-| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **One serving is** | 1/4 of the whole batch (≈ 221 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B4–B6) |
+| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 1 cup strips carrots (21%), 2 cups shredded bok choy cabbage (20%), 1 cup sliced peppers (20%) |
 
@@ -23,7 +23,7 @@
 - 2 cloves garlic, raw (6 g)
 - 1 Tbsp grated ginger root, raw (6 g)
 - 1/2 cup pineapple juice, canned or bottled (125 g)
-- 2 Tbsp (or rice vinegar) (30 g)
+- 2 Tbsp vinegar, cider (30 g)
 - 2 tsp sugars, brown (9 g)
 - 1 Tbsp cornstarch (8 g)
 - 1/4 tsp salt, table (1.5 g)
@@ -53,7 +53,7 @@
 | 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1 Tbsp grated ginger root, raw (6 g) | 6.0 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
 | 1/2 cup pineapple juice, canned or bottled (125 g) | 125.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.150 |
-| 2 Tbsp (or rice vinegar) (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 2 Tbsp vinegar, cider (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 2 tsp sugars, brown (9 g) | 9.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | 1 Tbsp cornstarch (8 g) | 8.0 | Cornstarch (`20027`) | 0.05 | 0.004 |
 | 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |

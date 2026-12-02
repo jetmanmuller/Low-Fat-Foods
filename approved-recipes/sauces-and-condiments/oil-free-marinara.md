@@ -6,9 +6,9 @@
 |---|---|
 | **Category** | Sauces, Dressings & Condiments |
 | **Servings** | 8 — 1/2 cup (~120 g) |
-| **One serving is** | 1/8 of the whole batch (≈ 123 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
-| **Proposed by** | Agent B (B3, v2) |
-| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **One serving is** | 1/8 of the whole batch (≈ 123 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B4–B6) |
+| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 1 can (28 oz) tomatoes (86%), 2 Tbsp canned (6%), 1/2 cup chopped onions (3%) |
 
@@ -28,7 +28,7 @@
 
 1. Water-sauté onion and garlic in 1/4 cup water, 5 min.
 2. Add crushed tomatoes, paste, basil, oregano, a pinch of sugar and salt; simmer 20 min. Stir in fresh basil.
-3. Whatever you serve it on is extra fat and is NOT counted here. For a counted dish, see Tomato-Basil 'Pasta' with Glass Noodles or Tomato-Basil Rice Noodles.
+3. The fat shown is for the sauce only. Whatever it is served over is NOT counted; for example, 1/2 cup cooked white pasta (0.93 g/100 g) would add ~0.65 g and fail the screen.
 
 ## Label checks (required when shopping)
 

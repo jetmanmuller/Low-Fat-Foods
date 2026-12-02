@@ -8,9 +8,9 @@
 |---|---|
 | **Category** | Drinks |
 | **Servings** | 2 — 1 1/4 cups |
-| **One serving is** | 1/2 of the whole batch (≈ 223 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
-| **Proposed by** | Agent B (B3, v2) |
-| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **One serving is** | 1/2 of the whole batch (≈ 223 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B4–B6) |
+| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 1 medium (48%), 1/2 cup strawberries (28%), 1 cup skim milk (245 g) (24%) |
 
@@ -19,7 +19,7 @@
 - 1 cup skim milk (245 g)
 - 1/2 cup strawberries, raw (76 g)
 - 1 medium, frozen bananas, raw (118 g)
-- 1 tsp (optional) honey (7 g)
+- 1 tsp honey (7 g)
 
 ## Method
 
@@ -36,7 +36,7 @@
 | 1 cup skim milk (245 g) | 245.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.196 |
 | 1/2 cup strawberries, raw (76 g) | 76.0 | Strawberries, raw (`09316`) | 0.30 | 0.228 |
 | 1 medium, frozen bananas, raw (118 g) | 118.0 | Bananas, raw (`09040`) | 0.33 | 0.389 |
-| 1 tsp (optional) honey (7 g) | 7.0 | Honey (`19296`) | 0.00 | 0.000 |
+| 1 tsp honey (7 g) | 7.0 | Honey (`19296`) | 0.00 | 0.000 |
 | **Whole batch** | **446** | | | **0.813** |
 | **Per serving (÷ 2)** | **≈ 223** | | | **0.407** |
 

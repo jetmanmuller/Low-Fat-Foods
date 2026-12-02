@@ -2,10 +2,49 @@
 then reviewed by Agent E. Fat values are re-derived from USDA by the engine."""
 
 RECIPES = [
-    # SKIPPED "Potato-tomato egg-white hash": same dish & weights as potato-tomato-egg-white-hash (batch03, 0.452 g)
-    # SKIPPED "Warm apple-skim-milk bowl": same as warm-cinnamon-apple-milk-bowl (batch03, 0.302 g)
-    # SKIPPED "Strawberry-vanilla milk": duplicate dish; strawberry-milk-breakfast-shake (batch03, 0.209 g) kept for larger margin
-    # SKIPPED "Tomato-basil rice": same as creamy-tomato-basil-rice (batch03, 0.457 g)
+    Recipe(
+        slug="potato-tomato-egg-white-hash", title="Potato-Tomato Egg-White Hash",
+        category="breakfast", servings=1, serving_desc="1 portion (whole recipe)",
+        origin="Agent C (C6/C7, v3), C-B1r", source_url="recipes/agent-C-v3-recipes.json @ 4c0f437, branch arena/73aab475-low-fat-foods",
+        ingredients=[
+            I("120 g potatoes, baked", "11674", 120),
+            I("80 g egg, white", "01124", 80, label="100% egg whites — never whole eggs or yolk"),
+            I("60 g tomatoes, red", "11529", 60),
+            I("20 g onions, raw", "11282", 20),
+            I("2 g garlic, raw", "11215", 2),
+            I("0.3 g pepper, black", "02030", 0.3),
+            I("20 g water, tap", "14411", 20),
+        ],
+        steps=["Weigh potato AFTER baking, other vegetables raw. Water-soften onion, add diced baked potato, tomato and garlic. Add whites; stir until all egg reaches 160°F (71°C). Add pepper."],
+    ),
+    Recipe(
+        slug="warm-cinnamon-apple-milk-bowl", title="Warm Apple & Skim-Milk Bowl",
+        category="breakfast", servings=1, serving_desc="1 portion (whole recipe)",
+        origin="Agent C (C6/C7, v3), C-B2r", source_url="recipes/agent-C-v3-recipes.json @ 4c0f437, branch arena/73aab475-low-fat-foods",
+        ingredients=[
+            I("100 g apples, raw", "09003", 100),
+            I("150 g milk, nonfat", "01085", 150, label="fat free / skim, 0 g total fat"),
+            I("10 g honey", "19296", 10),
+            I("1 g cinnamon, ground", "02010", 1),
+        ],
+        steps=["Weigh apple before baking. Bake apple slices and cinnamon on parchment at 350°F about 25 minutes until tender; pour warm skim milk and honey over."],
+    ),
+    # SKIPPED "Strawberry-vanilla milk": duplicate dish; E variant strawberry-milk-breakfast-shake (frozen berries, 0.209 g) kept for larger margin
+    Recipe(
+        slug="creamy-tomato-basil-rice", title="Tomato-Basil Rice (single serving)",
+        category="mains", servings=1, serving_desc="1 portion (whole recipe)",
+        origin="Agent C (C6/C7, v3), C-D1r", source_url="recipes/agent-C-v3-recipes.json @ 4c0f437, branch arena/73aab475-low-fat-foods",
+        ingredients=[
+            I("70 g rice, white", "20445", 70),
+            I("80 g tomatoes, red", "11885", 80, label="no-salt-added canned tomatoes, 0 g fat, no oil"),
+            I("40 g milk, nonfat", "01085", 40, label="fat free / skim, 0 g total fat"),
+            I("3 g basil, fresh", "02044", 3),
+            I("0.5 g garlic powder", "02020", 0.5),
+            I("0.2 g pepper, black", "02030", 0.2),
+            I("50 g water, tap", "14411", 50),
+        ],
+        steps=["Weigh rice AFTER cooking. Simmer tomatoes, water, garlic and pepper 5 minutes. Temper milk with warm sauce, then stir in gently without boiling; add basil and serve over rice. Baking soda removed: unnecessary sodium for this small portion."],
+    ),
     Recipe(
         slug="single-serve-potato-cauliflower-soup", title="Single-Serve Potato-Cauliflower Soup",
         category="soups-and-stews", servings=1, serving_desc="1 portion (whole recipe)",
@@ -22,8 +61,39 @@ RECIPES = [
         ],
         steps=["Weigh potato, cauliflower, onion and garlic RAW. Dice and simmer in water, covered, 15–20 minutes until tender, adding water if needed. Add milk and pepper, heat gently; blend and add parsley."],
     ),
-    # SKIPPED "Ginger-lime mushroom potato bowl": duplicate dish; auditor-revised ginger-soy-potato-bowl (batch03, 0.420 g) kept
-    # SKIPPED "Spinach-tomato egg-white skillet": duplicate dish; spinach-potato-egg-white-skillet (batch03, 0.430 g) kept for larger margin
+    Recipe(
+        slug="ginger-lime-mushroom-potato-bowl", title="Ginger-Lime Mushroom Potato Bowl",
+        category="mains", servings=1, serving_desc="1 portion (whole recipe)",
+        origin="Agent C (C6/C7, v3), C-D3r", source_url="recipes/agent-C-v3-recipes.json @ 4c0f437, branch arena/73aab475-low-fat-foods",
+        ingredients=[
+            I("100 g potatoes, baked", "11674", 100),
+            I("40 g broccoli, raw", "11090", 40),
+            I("20 g mushrooms, white", "11260", 20),
+            I("20 g carrots, raw", "11124", 20),
+            I("3 g ginger root, raw", "11216", 3),
+            I("5 g lime juice, raw", "09160", 5),
+            I("5 g honey", "19296", 5),
+            I("8 g vinegar, cider", "02048", 8),
+            I("30 g water, tap", "14411", 30),
+        ],
+        steps=["Weigh potato AFTER baking, other vegetables raw. Steam broccoli and carrot until tender; water-soften mushrooms. Add ginger, lime, honey and cider vinegar. Serve over split baked potato. Soy sauce is removed, not an optional addition."],
+    ),
+    Recipe(
+        slug="spinach-potato-egg-white-skillet", title="Spinach-Tomato Egg-White Skillet",
+        category="mains", servings=1, serving_desc="1 portion (whole recipe)",
+        origin="Agent C (C6/C7, v3), C-D4r", source_url="recipes/agent-C-v3-recipes.json @ 4c0f437, branch arena/73aab475-low-fat-foods",
+        ingredients=[
+            I("80 g egg, white", "01124", 80, label="100% egg whites — never whole eggs or yolk"),
+            I("30 g spinach, raw", "11457", 30),
+            I("50 g tomatoes, red", "11529", 50),
+            I("60 g potatoes, flesh and skin", "11352", 60),
+            I("10 g onions, raw", "11282", 10),
+            I("5 g lemon juice, raw", "09152", 5),
+            I("0.3 g pepper, black", "02030", 0.3),
+            I("40 g water, tap", "14411", 40),
+        ],
+        steps=["Weigh potato and vegetables RAW. Dice potato small; steam covered in water until fully tender, adding water as needed. Add onion, tomato and spinach, soften, then whites; stir until all egg reaches 160°F (71°C). Finish with lemon and pepper."],
+    ),
     Recipe(
         slug="tomato-basil-rice-noodles", title="Tomato-Basil Rice Noodles",
         category="mains", servings=1, serving_desc="1 portion (whole recipe)",

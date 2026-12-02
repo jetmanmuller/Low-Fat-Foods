@@ -7,8 +7,8 @@
 | | |
 |---|---|
 | **Category** | Mains (Lunch & Dinner) |
-| **Servings** | 2 — 1 large stuffed sweet potato (½ the batch) |
-| **One serving is** | 1/2 of the whole batch (≈ 378 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **Servings** | 2 — ½ the batch by weight (≈ 1 potato's worth — potatoes vary) |
+| **One serving is** | 1/2 of the whole batch (≈ 378 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent A (A9) |
 | **Original source** | `research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -26,8 +26,8 @@
 ## Method
 
 1. Bake the whole sweet potatoes at 400 °F (205 °C) for 45–60 minutes until soft (no oil).
-2. Simmer onion, tomatoes and lentils with a splash of water until the onion is soft, 8–10 minutes. Season with salt and lime.
-3. Split the potatoes and spoon the lentils evenly over both.
+2. Simmer onion, tomatoes and lentils (add plain water as needed, which has no fat) until the onion is soft, 8–10 minutes. Season with salt and lime.
+3. Split the potatoes, scoop out and weigh all the flesh with the skins, and divide potato and lentil topping into two equal halves by weight (A20) — one large potato may be more or less than half.
 
 ## Why it tastes good without fat
 
@@ -35,7 +35,7 @@ Caramelized baked sweet potato against savory, tangy lentils.
 
 ## Label checks (required when shopping)
 
-- **120 g (⅔ cup) cooked lentils** — cooked from dry, or canned with no oil/lard — drain and rinse, then weigh. Dry kidney beans must be soaked and boiled hard ≥ 10 min (never slow-cooked from raw)
+- **120 g (⅔ cup) cooked lentils** — cooked from dry, or canned with no oil/lard — drain and rinse, then weigh. Dry kidney beans: soak at least 5 hours, discard the soak water, then boil briskly in fresh water for 30 minutes before simmering until tender — never slow-cook kidney beans from raw (Illinois Extension)
 - **60 g (¼ cup) no-salt-added canned tomatoes with juice** — no-salt-added canned tomatoes in juice; 0 g fat; no oil in ingredient list
 
 ## Auditor changes vs. the submitted version

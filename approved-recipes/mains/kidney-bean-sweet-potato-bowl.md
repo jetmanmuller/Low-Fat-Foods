@@ -8,7 +8,7 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) |
 | **Servings** | 2 — ½ the batch |
-| **One serving is** | 1/2 of the whole batch (≈ 360 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **One serving is** | 1/2 of the whole batch (≈ 360 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent A (A9) |
 | **Original source** | `research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -21,17 +21,18 @@
 - 80 g (½ cup) chopped onion
 - 1/4 tsp salt
 - 1 Tbsp lime juice
-- 1/2 tsp hot sauce
+- 1/2 tsp (2.4 g) plain hot sauce (e.g. Tabasco)
 
 ## Method
 
 1. Steam the sweet potato 12–15 minutes until tender.
 2. Cook the onion in a nonstick pan with a splash of water until soft; add beans to heat through, then season with salt, lime and hot sauce.
-3. Spoon over the sweet potato.
+3. Divide the sweet potato and the bean topping into 2 equal portions by weight.
 
 ## Label checks (required when shopping)
 
-- **120 g (⅔ cup) cooked red kidney beans** — cooked from dry, or canned with no oil/lard — drain and rinse, then weigh. Dry kidney beans must be soaked and boiled hard ≥ 10 min (never slow-cooked from raw)
+- **120 g (⅔ cup) cooked red kidney beans** — cooked from dry, or canned with no oil/lard — drain and rinse, then weigh. Dry kidney beans: soak at least 5 hours, discard the soak water, then boil briskly in fresh water for 30 minutes before simmering until tender — never slow-cook kidney beans from raw (Illinois Extension)
+- **1/2 tsp (2.4 g) plain hot sauce (e.g. Tabasco)** — plain vinegar-pepper hot sauce; 0 g fat; no oil
 
 ## Auditor changes vs. the submitted version
 
@@ -46,7 +47,7 @@
 | 80 g (½ cup) chopped onion | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
 | 1/4 tsp salt | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1 Tbsp lime juice | 15.4 | Lime juice, raw (`09160`) | 0.07 | 0.011 |
-| 1/2 tsp hot sauce | 2.4 | Sauce, ready-to-serve, pepper, TABASCO (`06169`) | 0.76 | 0.018 |
+| 1/2 tsp (2.4 g) plain hot sauce (e.g. Tabasco) | 2.4 | Sauce, ready-to-serve, pepper, TABASCO (`06169`) | 0.76 | 0.018 |
 | **Whole batch** | **719** | | | **0.959** |
 | **Per serving (÷ 2)** | **≈ 360** | | | **0.480** |
 

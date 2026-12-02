@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | Desserts |
 | **Servings** | 8 — 1 slice (⅛ cake) |
-| **One serving is** | 1/8 of the whole batch (≈ 58 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **One serving is** | 1/8 of the whole batch (≈ 58 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent D (D6) |
 | **Original source** | `research/agent-D-dessert-proposals.md` (branch `arena/0df6a083-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -30,7 +30,7 @@
 
 ## Why it tastes good without fat
 
-Serve with peach compote, berries or lemon ice.
+Toppings (compote, berries, ice) are extra and not counted here — add their own per-serving fat.
 
 ## Label checks (required when shopping)
 
@@ -39,10 +39,6 @@ Serve with peach compote, berries or lemon ice.
 ## Auditor changes vs. the submitted version
 
 - Added a pinch of salt.
-
-## Notes
-
-- Cake flour (0.86 g/100 g) works too and gives a finer crumb.
 
 ## Fat audit (USDA SR28, line by line)
 

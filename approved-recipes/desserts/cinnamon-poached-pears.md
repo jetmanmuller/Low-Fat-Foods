@@ -6,23 +6,23 @@
 |---|---|
 | **Category** | Desserts |
 | **Servings** | 4 — ≈ ½ cup fruit + syrup |
-| **One serving is** | 1/4 of the whole batch (≈ 140 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **One serving is** | 1/4 of the whole batch (≈ 140 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent D (D6) |
 | **Original source** | `research/agent-D-dessert-proposals.md` (branch `arena/0df6a083-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 300 g (2 medium) pears (94%), 10 g (2 tsp) lemon juice (5%), 0.3 g pinch ground cinnamon (or 1 cinnamon stick) (1%) |
+| **Biggest fat contributors** | 300 g (2 medium) pears (94%), 10 g (2 tsp) lemon juice (5%), 0.3 g (a pinch (1%) |
 
 ## Ingredients
 
 - 300 g (2 medium) pears, peeled if desired, sliced
 - 250 g (1 cup) water
 - 10 g (2 tsp) lemon juice
-- 0.3 g pinch ground cinnamon (or 1 cinnamon stick)
+- 0.3 g (a pinch, about ⅛ tsp) ground cinnamon
 
 ## Method
 
 1. Simmer everything gently 10–15 minutes until the pears are tender.
-2. Divide fruit and liquid among 4 bowls. Add 1–2 tsp honey or sugar if you like (no fat).
+2. Divide fruit and liquid evenly among 4 bowls. Nothing else is added.
 
 ## Auditor changes vs. the submitted version
 
@@ -35,7 +35,7 @@
 | 300 g (2 medium) pears, peeled if desired, sliced | 300.0 | Pears, raw (`09252`) | 0.14 | 0.420 |
 | 250 g (1 cup) water | 250.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | 10 g (2 tsp) lemon juice | 10.0 | Lemon juice, raw (`09152`) | 0.24 | 0.024 |
-| 0.3 g pinch ground cinnamon (or 1 cinnamon stick) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| 0.3 g (a pinch, about ⅛ tsp) ground cinnamon | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | **Whole batch** | **560** | | | **0.448** |
 | **Per serving (÷ 4)** | **≈ 140** | | | **0.112** |
 

@@ -8,15 +8,15 @@
 |---|---|
 | **Category** | Soups & Stews |
 | **Servings** | 8 — ~1 1/4 cups (~300 g) |
-| **One serving is** | 1/8 of the whole batch (≈ 275 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
-| **Proposed by** | Agent B (B3, v2) |
-| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **One serving is** | 1/8 of the whole batch (≈ 275 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B4–B6) |
+| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 1 can (14.5 oz) (30%), 3 cups cooked adzuki (or small red beans) (690 g) (20%), 1 cup chopped peppers (13%) |
+| **Biggest fat contributors** | 1 can (14.5 oz) (30%), 3 cups cooked adzuki beans (690 g) (20%), 1 cup chopped peppers (13%) |
 
 ## Ingredients
 
-- 3 cups cooked adzuki (or small red beans) (690 g)
+- 3 cups cooked adzuki beans (690 g)
 - 1 can (14.5 oz), no salt added tomatoes, red (411 g)
 - 1 can (10 oz) tomatoes & green chilies (283 g)
 - 1 cup chopped onions, raw (160 g)
@@ -30,8 +30,8 @@
 
 ## Method
 
-1. Water-sauté onion, pepper, zucchini, jalapeño and garlic in 1/4 cup water, 5 min.
-2. Add spices, beans, both cans of tomatoes and the remaining water; simmer 30 min.
+1. Water-sauté onion, pepper, zucchini, jalapeño and garlic in 1/4 cup of the measured water, 5 min.
+2. Add the chili powder, oregano, beans, both cans of tomatoes and the remaining water; simmer 30 min.
 3. Fat levers: adzuki/small red beans (0.10 g/100 g) replace black (0.35) and pinto (0.65) beans.
 4. One can is tomatoes-with-green-chilies (Ro-Tel style, 0.08 g/100 g), and the only seed spice is 1 tsp chili powder (14 % fat); cumin (22 %) is left out.
 
@@ -44,7 +44,7 @@
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 3 cups cooked adzuki (or small red beans) (690 g) | 690.0 | Beans, adzuki, mature seeds, cooked, boiled, without salt (`16002`) | 0.10 | 0.690 |
+| 3 cups cooked adzuki beans (690 g) | 690.0 | Beans, adzuki, mature seeds, cooked, boiled, without salt (`16002`) | 0.10 | 0.690 |
 | 1 can (14.5 oz), no salt added tomatoes, red (411 g) | 411.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 1.028 |
 | 1 can (10 oz) tomatoes & green chilies (283 g) | 283.0 | Tomatoes, red, ripe, canned, with green chilies (`11537`) | 0.08 | 0.226 |
 | 1 cup chopped onions, raw (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |

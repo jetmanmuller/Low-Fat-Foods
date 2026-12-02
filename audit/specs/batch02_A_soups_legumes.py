@@ -3,7 +3,7 @@ Batch 02 — Agent A soups, stews and legume dishes (comments A7, A8, A9, A11; f
 research/agent-a-soup-and-legume-proposals.md on branch arena/68a9e45e-low-fat-foods).
 
 A computed these with the same SR28 data; E re-encoded every line, checked the NDB matches,
-and added zero-fat seasoning (salt, vinegar/citrus, a pinch of pepper) so the soups taste finished.
+and added measured seasoning (salt, a pinch of pepper and one specific vinegar or lime/lemon juice) so the soups taste finished.
 All grams are edible raw vegetables and *cooked, drained* legumes.
 """
 
@@ -11,22 +11,36 @@ A_FILE = "`research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45
 
 L_TOM = "no-salt-added canned tomatoes in juice; 0 g fat; no oil in ingredient list"
 L_BEANS = ("cooked from dry, or canned with no oil/lard — drain and rinse, then weigh. "
-           "Dry kidney beans must be soaked and boiled hard ≥ 10 min (never slow-cooked from raw)")
+           "Dry kidney beans: soak at least 5 hours, discard the soak water, then boil briskly in fresh water "
+           "for 30 minutes before simmering until tender — never slow-cook kidney beans from raw (Illinois Extension)")
 
 WATER = lambda g=800: I(f"{g} g (about {round(g/237*4)/4:g} cups) water", "14411", g)
-SALT = I("1/2 tsp salt (or to taste)", "02047", 3)
+SALT = I("1/2 tsp (3 g) salt", "02047", 3)
 PEPPER = I("1/8 tsp ground black pepper", "02030", 0.29)
 VINEGAR = I("1 Tbsp cider vinegar, stirred in at the end", "02048", 14.9)
 LIME = I("1 Tbsp lime juice, stirred in at the end", "09160", 15.4)
 
-SOUP_STEPS = [
-    "Chop the vegetables small. Put them in a pot with the water (no oil), cover, bring to a boil and simmer "
-    "20–30 minutes until tender.",
-    "Add the cooked, drained beans or lentils for the last 5 minutes to heat through.",
-    "Season with salt, pepper and the vinegar or citrus. Leave chunky, or blend part or all of it for a creamier "
-    "soup (vent the blender lid).",
-    "Divide the whole pot evenly into 4 bowls, making sure each gets an equal share of solids.",
-]
+FRESH_HERBS = {"02044", "11165", "11297", "02045", "02065", "11156"}   # stirred in at the end
+
+
+def _names(ings):
+    return "; ".join(i.text for i in ings)
+
+
+def soup_steps(ingredients, finisher):
+    veg = [i for i in ingredients if not i.ndb.startswith("16") and i.ndb not in FRESH_HERBS]
+    legumes = [i for i in ingredients if i.ndb.startswith("16")]
+    herbs = [i for i in ingredients if i.ndb in FRESH_HERBS]
+    steps = [f"Put these in a pot with the measured water (no oil): {_names(veg)}. Cover, bring to a boil and "
+             f"simmer 20–30 minutes until tender."]
+    if legumes:
+        steps.append(f"Add {_names(legumes)} for the last 5 minutes to heat through.")
+    end = [SALT, PEPPER, finisher] + herbs
+    steps.append(f"Off the heat stir in {_names(end)}. Nothing else is added. Leave chunky, or blend part or all "
+                 f"of it for a creamier soup (vent the blender lid).")
+    steps.append("Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids "
+                 "and liquid (A24). Cup volumes are approximate; the gram weights are what was audited.")
+    return steps
 
 
 def soup(slug, title, ingredients, summary="", flavor="", origin="Agent A (A7)", servings=4,
@@ -36,8 +50,9 @@ def soup(slug, title, ingredients, summary="", flavor="", origin="Agent A (A7)",
     return Recipe(
         slug=slug, title=title, category=category, servings=servings, serving_desc=serving_desc,
         origin=origin, source_url=A_FILE, summary=summary, ingredients=ings,
-        steps=steps or SOUP_STEPS, flavor=flavor,
-        changes=changes or ["Added salt, ⅛ tsp black pepper and a splash of vinegar/citrus for flavor (+≈ 0.01 g fat per batch)."],
+        steps=steps or soup_steps(ingredients, finisher), flavor=flavor,
+        changes=changes or [f"Added salt, ⅛ tsp black pepper and {finisher.text.split(',')[0].lower()} for flavor "
+                            f"(+≈ 0.01 g fat per batch)."],
         notes=notes or [],
     )
 
@@ -195,11 +210,11 @@ RECIPES = [
         I("80 g (½ cup) chopped onion", "11282", 80),
         I("8 g (½ cup loosely packed) fresh cilantro, chopped", "11165", 8),
         I("40 g (≈ 2½ Tbsp) lime juice", "09160", 40),
-    ], origin="Agent A (A11)", finisher=I("1/2 tsp hot sauce (optional)", "06169", 2.4)),
+    ], origin="Agent A (A11)", finisher=I("1/2 tsp (2.4 g) plain hot sauce (e.g. Tabasco)", "06169", 2.4, label="plain vinegar-pepper hot sauce; 0 g fat; no oil")),
     # --------------------------------------------------- larger 2-serving mains (A9)
     Recipe(
         slug="lentil-stuffed-sweet-potatoes", title="Lentil-Stuffed Sweet Potatoes",
-        category="mains", servings=2, serving_desc="1 large stuffed sweet potato (½ the batch)",
+        category="mains", servings=2, serving_desc="½ the batch by weight (≈ 1 potato's worth — potatoes vary)",
         origin="Agent A (A9)", source_url=A_FILE,
         ingredients=[
             I("500 g (2 large) sweet potatoes, scrubbed", "11507", 500),
@@ -210,9 +225,10 @@ RECIPES = [
             I("1 Tbsp lime juice", "09160", 15.4),
         ],
         steps=["Bake the whole sweet potatoes at 400 °F (205 °C) for 45–60 minutes until soft (no oil).",
-               "Simmer onion, tomatoes and lentils with a splash of water until the onion is soft, 8–10 minutes. "
+               "Simmer onion, tomatoes and lentils (add plain water as needed, which has no fat) until the onion is soft, 8–10 minutes. "
                "Season with salt and lime.",
-               "Split the potatoes and spoon the lentils evenly over both."],
+               "Split the potatoes, scoop out and weigh all the flesh with the skins, and divide potato and lentil topping "
+               "into two equal halves by weight (A20) — one large potato may be more or less than half."],
         flavor="Caramelized baked sweet potato against savory, tangy lentils.",
         changes=["Added salt and lime juice."],
     ),
@@ -226,12 +242,12 @@ RECIPES = [
             I("40 g (¼ cup) chopped onion", "11282", 40),
             I("1/4 tsp salt", "02047", 1.5),
             I("1/8 tsp black pepper", "02030", 0.29),
-            I("1 tsp cider vinegar or hot sauce", "02048", 5),
+            I("1 tsp (5 g) cider vinegar", "02048", 5),
         ],
         steps=["Boil the diced potatoes 8–10 minutes until just tender; drain well.",
                "In a hot nonstick skillet, cook the onion with 2 Tbsp water until soft. Add potatoes and press them "
                "flat; cook without stirring 4–5 minutes so they brown slightly (dry pan, no oil). Turn and repeat.",
-               "Add beans to heat through. Season with salt, pepper and vinegar or hot sauce."],
+               "Add beans to heat through. Season with the salt, pepper and cider vinegar. Divide into 2 equal portions by weight."],
         changes=["Added salt, pepper and vinegar; dry-pan browning step."],
     ),
     Recipe(
@@ -244,12 +260,12 @@ RECIPES = [
             I("80 g (½ cup) chopped onion", "11282", 80),
             I("1/4 tsp salt", "02047", 1.5),
             I("1 Tbsp lime juice", "09160", 15.4),
-            I("1/2 tsp hot sauce", "06169", 2.4),
+            I("1/2 tsp (2.4 g) plain hot sauce (e.g. Tabasco)", "06169", 2.4, label="plain vinegar-pepper hot sauce; 0 g fat; no oil"),
         ],
         steps=["Steam the sweet potato 12–15 minutes until tender.",
                "Cook the onion in a nonstick pan with a splash of water until soft; add beans to heat through, "
                "then season with salt, lime and hot sauce.",
-               "Spoon over the sweet potato."],
+               "Divide the sweet potato and the bean topping into 2 equal portions by weight."],
         changes=["Added salt, lime juice and hot sauce."],
     ),
     Recipe(
@@ -262,12 +278,12 @@ RECIPES = [
             I("120 g (⅔ cup) cooked white beans, drained", "16050", 120, label=L_BEANS),
             I("100 g (⅔ cup) chopped onion", "11282", 100),
             I("1/4 tsp salt", "02047", 1.5),
-            I("1/8 tsp ground cinnamon or black pepper", "02010", 0.33),
+            I("1/8 tsp (0.33 g) ground cinnamon", "02010", 0.33),
         ],
         steps=["Steam the sweet potato and squash 15 minutes until very tender; mash with salt.",
                "Cook the onion in a nonstick pan with a splash of water until golden-soft; add beans to warm.",
-               "Top the mash with the beans and onions; dust with cinnamon or pepper."],
-        changes=["Added salt and a pinch of cinnamon/pepper."],
+               "Top the mash with the beans and onions; dust with the cinnamon. Divide into 2 equal portions by weight."],
+        changes=["Added salt and a pinch of cinnamon."],
     ),
     Recipe(
         slug="asparagus-white-bean-potato-bowl", title="Asparagus, White Bean & Potato Bowl",
@@ -283,7 +299,7 @@ RECIPES = [
         ],
         steps=["Steam potatoes 12 minutes; add asparagus for the last 3–4 minutes.",
                "Cook onion with a splash of water in a nonstick pan, add beans to warm.",
-               "Combine everything, season with salt and lemon."],
+               "Combine everything, season with the salt and lemon juice. Divide into 2 equal portions by weight."],
         changes=["Added salt and lemon juice."],
     ),
 ]

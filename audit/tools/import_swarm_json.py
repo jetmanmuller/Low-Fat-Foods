@@ -37,6 +37,22 @@ DEFAULT_LABELS = {
     "19175": "sugar-free gelatin mix, 0 g fat",
     "16082": "pure mung-bean (cellophane) noodles; no oil",
     "08020": "plain corn flakes (not frosted/with nuts)",
+    "19867": "fat-free vanilla ice cream: label 0 g fat; ingredients start with skim/nonfat milk; no cream, oil or mono- and diglycerides",
+    "01097": "evaporated FAT-FREE (skim) milk, 0 g fat",
+    "19116": "plain marshmallows, 0 g fat",
+    "11549": "canned tomato sauce, 0 g fat, no oil",
+    "16424": "low-sodium soy sauce, 0 g fat, no sesame oil",
+    "08511": "original plain Malt-O-Meal, 0 g fat",
+    "09238": "peaches packed in 100% juice, 0 g fat",
+    "09268": "pineapple packed in 100% juice, 0 g fat",
+    "09254": "pears packed in 100% juice, 0 g fat",
+}
+
+
+# USDA entries whose 0.00 fat is a database value, not a guarantee: audit with a conservative proxy.
+PROXY = {
+    "01226": ("01124", "fresh egg white"),
+    "01172": ("01124", "fresh egg white"),
 }
 
 
@@ -128,6 +144,10 @@ def main():
         out.append(f"        origin={q(origin)}, source_url={q(a.source)},")
         out.append("        ingredients=[")
         for ndb, grams, house, desc in r["ings"]:
+            proxy = PROXY.get(ndb)
+            if proxy:
+                house = (house or desc) + f" — audited with USDA {proxy[0]} {proxy[1]} as a conservative proxy"
+                ndb = proxy[0]
             if house and not needs_desc(house, desc):
                 text = f"{house} ({fmt_num(grams)} g)"
             elif house:

@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | Soups & Stews |
 | **Servings** | 4 — 1 bowl (≈ 1½ cups) |
-| **One serving is** | 1/4 of the whole batch (≈ 471 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **One serving is** | 1/4 of the whole batch (≈ 471 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent A (A8) |
 | **Original source** | `research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -20,16 +20,16 @@
 - 100 g (≈ ½ cup) no-salt-added canned tomatoes with juice
 - 5 g (≈ 2 cloves) garlic
 - 800 g (about 3.5 cups) water
-- 1/2 tsp salt (or to taste)
+- 1/2 tsp (3 g) salt
 - 1/8 tsp ground black pepper
 - 1 Tbsp lime juice, stirred in at the end
 
 ## Method
 
-1. Chop the vegetables small. Put them in a pot with the water (no oil), cover, bring to a boil and simmer 20–30 minutes until tender.
-2. Add the cooked, drained beans or lentils for the last 5 minutes to heat through.
-3. Season with salt, pepper and the vinegar or citrus. Leave chunky, or blend part or all of it for a creamier soup (vent the blender lid).
-4. Divide the whole pot evenly into 4 bowls, making sure each gets an equal share of solids.
+1. Put these in a pot with the measured water (no oil): 600 g (≈ 4½ cups) peeled, cubed sweet potato; 160 g (1 cup) chopped onion; 100 g (≈ ½ cup) no-salt-added canned tomatoes with juice; 5 g (≈ 2 cloves) garlic. Cover, bring to a boil and simmer 20–30 minutes until tender.
+2. Add 200 g (1 cup) cooked lentils, drained for the last 5 minutes to heat through.
+3. Off the heat stir in 1/2 tsp (3 g) salt; 1/8 tsp ground black pepper; 1 Tbsp lime juice, stirred in at the end. Nothing else is added. Leave chunky, or blend part or all of it for a creamier soup (vent the blender lid).
+4. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid (A24). Cup volumes are approximate; the gram weights are what was audited.
 
 ## Why it tastes good without fat
 
@@ -37,12 +37,12 @@ Sweet potato (only 0.05 g fat/100 g) makes this filling; lime juice keeps it fro
 
 ## Label checks (required when shopping)
 
-- **200 g (1 cup) cooked lentils** — cooked from dry, or canned with no oil/lard — drain and rinse, then weigh. Dry kidney beans must be soaked and boiled hard ≥ 10 min (never slow-cooked from raw)
+- **200 g (1 cup) cooked lentils** — cooked from dry, or canned with no oil/lard — drain and rinse, then weigh. Dry kidney beans: soak at least 5 hours, discard the soak water, then boil briskly in fresh water for 30 minutes before simmering until tender — never slow-cook kidney beans from raw (Illinois Extension)
 - **100 g (≈ ½ cup) no-salt-added canned tomatoes with juice** — no-salt-added canned tomatoes in juice; 0 g fat; no oil in ingredient list
 
 ## Auditor changes vs. the submitted version
 
-- Added salt, ⅛ tsp black pepper and a splash of vinegar/citrus for flavor (+≈ 0.01 g fat per batch).
+- Added salt, ⅛ tsp black pepper and 1 tbsp lime juice for flavor (+≈ 0.01 g fat per batch).
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -54,7 +54,7 @@ Sweet potato (only 0.05 g fat/100 g) makes this filling; lime juice keeps it fro
 | 100 g (≈ ½ cup) no-salt-added canned tomatoes with juice | 100.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.250 |
 | 5 g (≈ 2 cloves) garlic | 5.0 | Garlic, raw (`11215`) | 0.50 | 0.025 |
 | 800 g (about 3.5 cups) water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| 1/2 tsp salt (or to taste) | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 tsp (3 g) salt | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/8 tsp ground black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
 | 1 Tbsp lime juice, stirred in at the end | 15.4 | Lime juice, raw (`09160`) | 0.07 | 0.011 |
 | **Whole batch** | **1884** | | | **1.515** |

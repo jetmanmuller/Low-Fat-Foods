@@ -1,4 +1,4 @@
-# Potato-Tomato Egg White Hash
+# Potato-Tomato Egg-White Hash
 
 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.45 g total fat** per serving · saturated fat 0.07 g · cholesterol 0.0 mg
 
@@ -7,52 +7,42 @@
 | | |
 |---|---|
 | **Category** | Breakfast |
-| **Servings** | 1 — 1 plate |
-| **One serving is** | 1/1 of the whole batch (≈ 302 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
-| **Proposed by** | Agent C (C3, C-B1) |
-| **Original source** | C v2 (commit f27fbe0, branch `arena/73aab475-low-fat-foods`) |
+| **Servings** | 1 — 1 portion (whole recipe) |
+| **One serving is** | 1/1 of the whole batch (≈ 302 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent C (C6/C7, v3), C-B1r |
+| **Original source** | recipes/agent-C-v3-recipes.json @ 4c0f437, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 120 g (1 small) baked potato (35%), 80 g (⅓ cup) liquid egg whites (30%), 60 g (⅓ cup) diced tomato (27%) |
+| **Biggest fat contributors** | 120 g potatoes (35%), 80 g egg (30%), 60 g tomatoes (27%) |
 
 ## Ingredients
 
-- 120 g (1 small) baked potato, diced
-- 80 g (⅓ cup) liquid egg whites
-- 60 g (⅓ cup) diced tomato
-- 20 g (2 Tbsp) chopped onion
-- 2 g (½ clove) garlic
-- pinch black pepper + salt
-- 20 g (4 tsp) water
+- 120 g potatoes, baked
+- 80 g egg, white
+- 60 g tomatoes, red
+- 20 g onions, raw
+- 2 g garlic, raw
+- 0.3 g pepper, black
+- 20 g water, tap
 
 ## Method
 
-1. In a nonstick pan, cook onion and potato with the water until the water evaporates and the potato starts to color (dry pan, no oil).
-2. Add tomato and garlic for 1 minute. Pour in the egg whites and stir until set (160 °F).
-3. Season with salt and pepper; add hot sauce if you like (½ tsp adds 0.02 g).
-
-## Why it tastes good without fat
-
-Use a leftover baked potato — it browns better than a raw one in a dry pan.
+1. Weigh potato AFTER baking, other vegetables raw. Water-soften onion, add diced baked potato, tomato and garlic. Add whites; stir until all egg reaches 160°F (71°C). Add pepper.
 
 ## Label checks (required when shopping)
 
-- **80 g (⅓ cup) liquid egg whites** — 100% liquid egg whites or separated whites — never whole eggs
-
-## Auditor changes vs. the submitted version
-
-- None — passed as submitted.
+- **80 g egg** — 100% egg whites — never whole eggs or yolk
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 120 g (1 small) baked potato, diced | 120.0 | Potatoes, baked, flesh and skin, without salt (`11674`) | 0.13 | 0.156 |
-| 80 g (⅓ cup) liquid egg whites | 80.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.136 |
-| 60 g (⅓ cup) diced tomato | 60.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.120 |
-| 20 g (2 Tbsp) chopped onion | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
-| 2 g (½ clove) garlic | 2.0 | Garlic, raw (`11215`) | 0.50 | 0.010 |
-| pinch black pepper + salt | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
-| 20 g (4 tsp) water | 20.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 120 g potatoes, baked | 120.0 | Potatoes, baked, flesh and skin, without salt (`11674`) | 0.13 | 0.156 |
+| 80 g egg, white | 80.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.136 |
+| 60 g tomatoes, red | 60.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.120 |
+| 20 g onions, raw | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 2 g garlic, raw | 2.0 | Garlic, raw (`11215`) | 0.50 | 0.010 |
+| 0.3 g pepper, black | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
+| 20 g water, tap | 20.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **302** | | | **0.452** |
 | **Per serving (÷ 1)** | **≈ 302** | | | **0.452** |
 

@@ -8,7 +8,7 @@ A spring-green purée; turnip gives body like potato.
 |---|---|
 | **Category** | Soups & Stews |
 | **Servings** | 4 — 1 bowl (≈ 1½ cups) |
-| **One serving is** | 1/4 of the whole batch (≈ 437 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **One serving is** | 1/4 of the whole batch (≈ 437 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent A (A8) |
 | **Original source** | `research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -21,16 +21,15 @@ A spring-green purée; turnip gives body like potato.
 - 120 g (≈ ¾ cup) chopped onion
 - 8 g (≈ 3 cloves) garlic
 - 800 g (about 3.5 cups) water
-- 1/2 tsp salt (or to taste)
+- 1/2 tsp (3 g) salt
 - 1/8 tsp ground black pepper
 - 1 Tbsp lemon juice, stirred in at the end
 
 ## Method
 
-1. Chop the vegetables small. Put them in a pot with the water (no oil), cover, bring to a boil and simmer 20–30 minutes until tender.
-2. Add the cooked, drained beans or lentils for the last 5 minutes to heat through.
-3. Season with salt, pepper and the vinegar or citrus. Leave chunky, or blend part or all of it for a creamier soup (vent the blender lid).
-4. Divide the whole pot evenly into 4 bowls, making sure each gets an equal share of solids.
+1. Put these in a pot with the measured water (no oil): 400 g (≈ 3 cups) asparagus, cut in 1-inch pieces; 400 g (≈ 3 cups) peeled, cubed turnip; 120 g (≈ ¾ cup) chopped onion; 8 g (≈ 3 cloves) garlic. Cover, bring to a boil and simmer 20–30 minutes until tender.
+2. Off the heat stir in 1/2 tsp (3 g) salt; 1/8 tsp ground black pepper; 1 Tbsp lemon juice, stirred in at the end. Nothing else is added. Leave chunky, or blend part or all of it for a creamier soup (vent the blender lid).
+3. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid (A24). Cup volumes are approximate; the gram weights are what was audited.
 
 ## Why it tastes good without fat
 
@@ -38,7 +37,7 @@ Blend smooth and finish with lemon — the classic asparagus pairing.
 
 ## Auditor changes vs. the submitted version
 
-- Added salt, ⅛ tsp black pepper and a splash of vinegar/citrus for flavor (+≈ 0.01 g fat per batch).
+- Added salt, ⅛ tsp black pepper and 1 tbsp lemon juice for flavor (+≈ 0.01 g fat per batch).
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -49,7 +48,7 @@ Blend smooth and finish with lemon — the classic asparagus pairing.
 | 120 g (≈ ¾ cup) chopped onion | 120.0 | Onions, raw (`11282`) | 0.10 | 0.120 |
 | 8 g (≈ 3 cloves) garlic | 8.0 | Garlic, raw (`11215`) | 0.50 | 0.040 |
 | 800 g (about 3.5 cups) water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| 1/2 tsp salt (or to taste) | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 tsp (3 g) salt | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/8 tsp ground black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
 | 1 Tbsp lemon juice, stirred in at the end | 15.2 | Lemon juice, raw (`09152`) | 0.24 | 0.037 |
 | **Whole batch** | **1747** | | | **1.086** |

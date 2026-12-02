@@ -8,7 +8,7 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) |
 | **Servings** | 2 — ½ the batch |
-| **One serving is** | 1/2 of the whole batch (≈ 343 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **One serving is** | 1/2 of the whole batch (≈ 343 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent A (A9) |
 | **Original source** | `research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -27,11 +27,11 @@
 
 1. Steam potatoes 12 minutes; add asparagus for the last 3–4 minutes.
 2. Cook onion with a splash of water in a nonstick pan, add beans to warm.
-3. Combine everything, season with salt and lemon.
+3. Combine everything, season with the salt and lemon juice. Divide into 2 equal portions by weight.
 
 ## Label checks (required when shopping)
 
-- **100 g (≈ ½ cup) cooked white beans** — cooked from dry, or canned with no oil/lard — drain and rinse, then weigh. Dry kidney beans must be soaked and boiled hard ≥ 10 min (never slow-cooked from raw)
+- **100 g (≈ ½ cup) cooked white beans** — cooked from dry, or canned with no oil/lard — drain and rinse, then weigh. Dry kidney beans: soak at least 5 hours, discard the soak water, then boil briskly in fresh water for 30 minutes before simmering until tender — never slow-cook kidney beans from raw (Illinois Extension)
 
 ## Auditor changes vs. the submitted version
 

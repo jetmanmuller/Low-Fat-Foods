@@ -6,9 +6,9 @@
 |---|---|
 | **Category** | Drinks |
 | **Servings** | 1 — 1 mug (~300 ml) |
-| **One serving is** | 1/1 of the whole batch (≈ 313 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
-| **Proposed by** | Agent B (B3, v2) |
-| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **One serving is** | 1/1 of the whole batch (≈ 313 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B4–B6) |
+| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 3/4 cup skim milk (183 g) (81%), 1/2 cup brewed coffee (120 g) (13%), 1/2 Tbsp syrups (3%) |
 
@@ -21,7 +21,7 @@
 
 ## Method
 
-1. Heat the skim milk until steaming and froth it with a whisk. Add brewed coffee (or decaf).
+1. Heat the skim milk until steaming and froth it with a whisk. Add the brewed coffee.
 2. Stir in maple syrup and 1/4 tsp of the pumpkin-spice blend above. Do not use 'fat-free' creamer (E bans it).
 
 ## Label checks (required when shopping)

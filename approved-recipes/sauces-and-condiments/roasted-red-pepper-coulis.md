@@ -6,28 +6,28 @@
 |---|---|
 | **Category** | Sauces, Dressings & Condiments |
 | **Servings** | 8 — 1/4 cup |
-| **One serving is** | 1/8 of the whole batch (≈ 61 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
-| **Proposed by** | Agent B (B3, v2) |
-| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **One serving is** | 1/8 of the whole batch (≈ 61 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B4–B6) |
+| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 4 medium peppers (≈119 g each) (476 g) (98%), 1 Tbsp (optional) lemon juice (2%) |
+| **Biggest fat contributors** | 4 medium peppers (≈119 g each) (476 g) (98%), 1 Tbsp lemon juice (2%) |
 
 ## Ingredients
 
 - 4 medium peppers (≈119 g each) (476 g)
-- 1 Tbsp (optional) lemon juice, raw (15 g)
+- 1 Tbsp lemon juice, raw (15 g)
 
 ## Method
 
 1. Char 4 red bell peppers under the broiler or over a flame, steam in a covered bowl 10 min, peel and seed.
-2. Purée until smooth; add lemon juice and salt if desired. No oil. Source: https://diabetesfoodhub.org/recipes/roasted-red-pepper-coulis.
+2. Purée until smooth with the lemon juice. No oil, no other additions. Source: https://diabetesfoodhub.org/recipes/roasted-red-pepper-coulis.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 4 medium peppers (≈119 g each) (476 g) | 476.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 1.428 |
-| 1 Tbsp (optional) lemon juice, raw (15 g) | 15.0 | Lemon juice, raw (`09152`) | 0.24 | 0.036 |
+| 1 Tbsp lemon juice, raw (15 g) | 15.0 | Lemon juice, raw (`09152`) | 0.24 | 0.036 |
 | **Whole batch** | **491** | | | **1.464** |
 | **Per serving (÷ 8)** | **≈ 61** | | | **0.183** |
 

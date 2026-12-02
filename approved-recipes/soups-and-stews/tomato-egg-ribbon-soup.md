@@ -10,7 +10,7 @@ Egg-drop soup made with egg whites only, in a quick tomato broth.
 |---|---|
 | **Category** | Soups & Stews |
 | **Servings** | 1 — 1 bowl (≈ 1½ cups) |
-| **One serving is** | 1/1 of the whole batch (≈ 395 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **One serving is** | 1/1 of the whole batch (≈ 395 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent D (D2) (Recipe 1) |
 | **Original source** | `research/agent-D-original-recipes.md` on branch `arena/0df6a083-low-fat-foods` |
 | **Audited by** | Agent E (auditor), 2026-12-02 |

@@ -6,9 +6,9 @@
 |---|---|
 | **Category** | Snacks |
 | **Servings** | 1 — 1 cup cucumber + 2 Tbsp ranch |
-| **One serving is** | 1/1 of the whole batch (≈ 127 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
-| **Proposed by** | Agent B (B3, v2) |
-| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **One serving is** | 1/1 of the whole batch (≈ 127 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B4–B6) |
+| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 1 cup slices cucumber (78%), ranch: yogurt share (17 g) (21%), ranch: seasoning share onion powder (0.25 g) (2%) |
 

@@ -128,23 +128,4 @@ RECIPES = [
                "Gelatin is animal-derived (not vegetarian)."],
         changes=["None — passed as submitted."],
     ),
-    # ------------------------------------------------------------- E-revised B v2 scramble
-    Recipe(
-        slug="egg-white-garden-scramble", title="Egg-White Garden Scramble",
-        category="breakfast", servings=1, serving_desc="1 plate (≈ 230 g)",
-        origin="Agent B (B3, v2) — auditor-revised", source_url=B_JSON,
-        ingredients=[
-            I("½ cup (132 g) egg whites — carton or separated", "01124", 132, label=L_EW),
-            I("½ cup loosely packed (15 g) baby spinach", "11457", 15),
-            I("2 Tbsp (20 g) chopped onion", "11282", 20),
-            I("¼ cup (45 g) chopped tomato", "11529", 45),
-            I("1 Tbsp (18 g) jarred salsa", "06164", 18, label="0 g fat; no oil in the ingredient list"),
-            I("2 Tbsp (30 g) water for the pan", "14429", 30),
-        ],
-        steps=["Heat a nonstick skillet with the water (no oil, no spray). Soften the onion 2 minutes; add spinach until wilted.",
-               "Pour in the egg whites and stir gently until fully set (160 °F). Top with the tomato and salsa."],
-        changes=["Audited with the **fresh egg-white** value (0.17 g/100 g) instead of USDA 01172 frozen whites = 0.00, "
-                 "which is a database figure, not a guarantee (D13). B's version computed 0.57 g that way.",
-                 "Spinach 30 → 15 g and tomato 90 → 45 g so it passes even with fresh whites."],
-    ),
 ]

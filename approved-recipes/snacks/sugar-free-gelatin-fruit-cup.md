@@ -6,9 +6,9 @@
 |---|---|
 | **Category** | Snacks |
 | **Servings** | 4 — 1/2 cup |
-| **One serving is** | 1/4 of the whole batch (≈ 152 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
-| **Proposed by** | Agent B (B3, v2) |
-| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **One serving is** | 1/4 of the whole batch (≈ 152 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B4–B6) |
+| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 1/2 cup diced (100%) |
 
@@ -26,6 +26,7 @@
 ## Label checks (required when shopping)
 
 - **1 small box (0.3 oz) gelatin desserts** — sugar-free gelatin mix, 0 g fat
+- **1/2 cup diced** — peaches packed in 100% juice, 0 g fat
 
 ## Fat audit (USDA SR28, line by line)
 

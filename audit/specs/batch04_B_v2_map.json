@@ -1,16 +1,11 @@
 {
  "Egg-White Garden Scramble": {
-  "skip": "replaced by auditor-revised egg-white-garden-scramble in batch04_E_C8_D11.py — B's 0.35 g relies on USDA 01172 = 0.00 for carton whites (a database value, not a guarantee, D13); with fresh-white fat (0.17 g/100 g) it is 0.57 g"
+  "category": "breakfast",
+  "slug": "egg-white-garden-scramble"
  },
  "Adzuki Bean & Rice Bowl with Pico de Gallo": {
   "category": "mains",
-  "slug": "adzuki-bean-rice-bowl-pico",
-  "drop_steps_containing": [
-   "swap back"
-  ],
-  "changes": [
-   "None — passed as submitted. Do not swap in black beans: that variation was not audited."
-  ]
+  "slug": "adzuki-bean-rice-bowl-pico"
  },
  "Oil-Free Lentil & Vegetable Soup": {
   "category": "soups-and-stews",
@@ -91,13 +86,7 @@
  },
  "Molasses-Tomato BBQ Sauce (big batch, no oil)": {
   "category": "sauces-and-condiments",
-  "slug": "molasses-tomato-bbq-sauce",
-  "changes": [
-   "Worcestershire must be fish-free (vegan) — regular Worcestershire contains anchovies (D13). If you can't find one, leave it out; the fat only goes down."
-  ],
-  "add_steps": [
-   "Use only fish-free (vegan) Worcestershire — regular Worcestershire contains anchovies. If you can't find it, leave it out."
-  ]
+  "slug": "molasses-tomato-bbq-sauce"
  },
  "Roasted Red Pepper Coulis (ADA, recalculated)": {
   "category": "sauces-and-condiments",
@@ -105,26 +94,11 @@
  },
  "Oil-Free Marinara": {
   "category": "sauces-and-condiments",
-  "slug": "oil-free-marinara",
-  "drop_steps_containing": [
-   "shirataki"
-  ],
-  "add_steps": [
-   "Whatever you serve it on is extra fat and is NOT counted here. For a counted dish, see Tomato-Basil 'Pasta' with Glass Noodles or Tomato-Basil Rice Noodles."
-  ]
+  "slug": "oil-free-marinara"
  },
  "Pineapple 'Teriyaki-Style' Glaze (soy-free)": {
   "category": "sauces-and-condiments",
-  "slug": "pineapple-teriyaki-style-glaze",
-  "changes": [
-   "Worcestershire must be fish-free (vegan) — regular Worcestershire contains anchovies (D13). If you can't find one, leave it out; the fat only goes down."
-  ],
-  "drop_steps_containing": [
-   "anchovy"
-  ],
-  "add_steps": [
-   "Use only fish-free (vegan) Worcestershire — regular Worcestershire contains anchovies. If you can't find it, leave it out."
-  ]
+  "slug": "pineapple-teriyaki-style-glaze"
  },
  "Sweet-and-Sour Sauce (oil-free)": {
   "category": "sauces-and-condiments",
@@ -146,19 +120,6 @@
  "Horseradish Cream (sour-cream base)": {
   "category": "sauces-and-condiments",
   "slug": "horseradish-cream"
- },
- "Worcestershire-Citrus Vegetable Marinade": {
-  "category": "sauces-and-condiments",
-  "slug": "worcestershire-citrus-marinade",
-  "changes": [
-   "Worcestershire must be fish-free (vegan) — regular Worcestershire contains anchovies (D13). If you can't find one, leave it out; the fat only goes down."
-  ],
-  "drop_steps_containing": [
-   "anchovy"
-  ],
-  "add_steps": [
-   "Use only fish-free (vegan) Worcestershire — regular Worcestershire contains anchovies. If you can't find it, leave it out."
-  ]
  },
  "Pico de Gallo": {
   "category": "sauces-and-condiments",
@@ -190,11 +151,6 @@
   "category": "sauces-and-condiments",
   "slug": "spice-blend-cinnamon-ginger",
   "title": "Spice Blend: Cinnamon-Ginger 'Pumpkin Spice' (no nutmeg/cloves)"
- },
- "Spice Blend: Lemon-Pepper (salt-optional)": {
-  "category": "sauces-and-condiments",
-  "slug": "spice-blend-lemon-pepper",
-  "title": "Spice Blend: Lemon-Pepper"
  },
  "Strawberry-Mint Infused Sparkling Water (ADA-style)": {
   "category": "drinks",
@@ -240,5 +196,113 @@
   "category": "snacks",
   "slug": "sugar-free-gelatin-fruit-cup",
   "title": "Sugar-Free Gelatin Fruit Cup"
+ },
+ "Balsamic-Citrus Vegetable Marinade (fish-free)": {
+  "category": "sauces-and-condiments",
+  "slug": "balsamic-citrus-vegetable-marinade"
+ },
+ "Spice Blend: Lemon-Pepper (salt-free)": {
+  "category": "sauces-and-condiments",
+  "slug": "spice-blend-lemon-pepper",
+  "title": "Spice Blend: Lemon-Pepper (salt-free)"
+ },
+ "Malt-O-Meal with Pears & Maple": {
+  "category": "breakfast",
+  "slug": "malt-o-meal-pears-maple"
+ },
+ "Potato, Pepper & Egg-White Breakfast Hash": {
+  "category": "breakfast",
+  "slug": "potato-pepper-egg-white-breakfast-hash"
+ },
+ "Egg-White Crêpes with Strawberries": {
+  "category": "breakfast",
+  "slug": "egg-white-crepes-strawberries"
+ },
+ "Stovetop Skim-Milk Tapioca Pudding (no yolk)": {
+  "category": "desserts",
+  "slug": "skim-milk-tapioca-pudding"
+ },
+ "Cinnamon-Raisin Skim-Milk Rice Pudding": {
+  "category": "desserts",
+  "slug": "cinnamon-raisin-rice-pudding"
+ },
+ "Oil-Free Ratatouille": {
+  "category": "mains",
+  "slug": "oil-free-ratatouille"
+ },
+ "Creamy Potato-Leek Soup (skim milk, no butter)": {
+  "category": "soups-and-stews",
+  "slug": "creamy-potato-leek-soup"
+ },
+ "Butternut Squash & Apple Soup": {
+  "category": "soups-and-stews",
+  "slug": "butternut-squash-apple-soup"
+ },
+ "Meatless Borscht with Fat-Free Sour Cream": {
+  "category": "soups-and-stews",
+  "slug": "meatless-borscht"
+ },
+ "Oil-Free Vegetable 'Fried' Rice with Egg Whites": {
+  "category": "mains",
+  "slug": "vegetable-fried-rice-egg-whites",
+  "title": "Vegetable 'Fried' Rice with Egg Whites (no oil)"
+ },
+ "Rice & Adzuki Stuffed Cabbage Rolls": {
+  "category": "mains",
+  "slug": "rice-adzuki-stuffed-cabbage-rolls"
+ },
+ "No-Oil Oven 'Fries' with Homemade Ketchup": {
+  "category": "sides-and-salads",
+  "slug": "no-oil-oven-fries-ketchup",
+  "notes": "The 2 Tbsp ketchup is the prorated share of B's Quick Homemade Ketchup and is counted."
+ },
+ "Garlic Potato-Cauliflower Mash (no butter)": {
+  "category": "sides-and-salads",
+  "slug": "garlic-potato-cauliflower-mash"
+ },
+ "Holiday Mashed Sweet Potatoes with Marshmallows (no butter)": {
+  "category": "sides-and-salads",
+  "slug": "holiday-mashed-sweet-potatoes-marshmallows"
+ },
+ "Lemon-Garlic Steamed Green Beans": {
+  "category": "sides-and-salads",
+  "slug": "lemon-garlic-green-beans"
+ },
+ "Maple-Glazed Roasted Root Vegetables (no oil)": {
+  "category": "sides-and-salads",
+  "slug": "maple-roasted-root-vegetables"
+ },
+ "Bread-Free Wild Rice & Apple 'Stuffing'": {
+  "category": "sides-and-salads",
+  "slug": "wild-rice-apple-stuffing"
+ },
+ "Skim 'Eggnog' (yolk-free, cooked)": {
+  "category": "drinks",
+  "slug": "skim-eggnog",
+  "changes": [
+   "Fat-free egg substitute is audited with the fresh egg-white value (0.17 g/100 g), not USDA 01226 = 0.00, which is a database value rather than a guarantee (E4)."
+  ]
+ },
+ "Crustless Pumpkin Pie (no yolk, no cream)": {
+  "category": "desserts",
+  "slug": "crustless-pumpkin-pie",
+  "changes": [
+   "Fat-free egg substitute is audited with the fresh egg-white value (0.17 g/100 g), not USDA 01226 = 0.00, which is a database value rather than a guarantee (E4)."
+  ]
+ },
+ "Peach-Blueberry Crisp with Corn-Flake Topping (no butter)": {
+  "category": "desserts",
+  "slug": "peach-blueberry-crisp"
+ },
+ "Lemon Yogurt Chiffon (sugar-free gelatin)": {
+  "category": "desserts",
+  "slug": "lemon-yogurt-chiffon"
+ },
+ "Fat-Free Vanilla 'Sundae' with Warm Pineapple-Ginger Sauce": {
+  "category": "desserts",
+  "slug": "fat-free-vanilla-sundae-pineapple-ginger",
+  "changes": [
+   "Fat-free ice cream is conditional (E4): label 0 g fat, skim/nonfat milk first, no cream, oil or mono- and diglycerides. Stress test: counting the ice cream at 0.5 g/100 g instead of USDA 0.00 gives 0.41 g per serving — still passes."
+  ]
  }
 }

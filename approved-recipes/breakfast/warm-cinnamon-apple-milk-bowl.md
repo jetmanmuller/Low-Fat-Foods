@@ -1,45 +1,40 @@
-# Warm Cinnamon Apple & Milk Bowl
+# Warm Apple & Skim-Milk Bowl
 
 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.30 g total fat** per serving · saturated fat 0.12 g · cholesterol 3.0 mg
 
 | | |
 |---|---|
 | **Category** | Breakfast |
-| **Servings** | 1 — 1 bowl |
-| **One serving is** | 1/1 of the whole batch (≈ 261 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
-| **Proposed by** | Agent C (C3, C-B2) |
-| **Original source** | C v2 (commit f27fbe0, branch `arena/73aab475-low-fat-foods`) |
+| **Servings** | 1 — 1 portion (whole recipe) |
+| **One serving is** | 1/1 of the whole batch (≈ 261 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent C (C6/C7, v3), C-B2r |
+| **Original source** | recipes/agent-C-v3-recipes.json @ 4c0f437, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 100 g (≈ ¾ cup) sliced apple (56%), 150 g (⅔ cup) skim milk (40%), 1 g (⅜ tsp) cinnamon (4%) |
+| **Biggest fat contributors** | 100 g apples (56%), 150 g milk (40%), 1 g cinnamon (4%) |
 
 ## Ingredients
 
-- 100 g (≈ ¾ cup) sliced apple
-- 150 g (⅔ cup) skim milk, warmed
-- 10 g (1½ tsp) honey
-- 1 g (⅜ tsp) cinnamon
+- 100 g apples, raw
+- 150 g milk, nonfat
+- 10 g honey
+- 1 g cinnamon, ground
 
 ## Method
 
-1. Bake (350 °F, 25 min) or microwave (3–4 min, covered) the apple slices with the cinnamon until soft.
-2. Pour warm milk over and drizzle with honey.
+1. Weigh apple before baking. Bake apple slices and cinnamon on parchment at 350°F about 25 minutes until tender; pour warm skim milk and honey over.
 
 ## Label checks (required when shopping)
 
-- **150 g (⅔ cup) skim milk** — fat free / skim, 0 g total fat
-
-## Auditor changes vs. the submitted version
-
-- None — passed as submitted.
+- **150 g milk** — fat free / skim, 0 g total fat
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 100 g (≈ ¾ cup) sliced apple | 100.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.170 |
-| 150 g (⅔ cup) skim milk, warmed | 150.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.120 |
-| 10 g (1½ tsp) honey | 10.0 | Honey (`19296`) | 0.00 | 0.000 |
-| 1 g (⅜ tsp) cinnamon | 1.0 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.012 |
+| 100 g apples, raw | 100.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.170 |
+| 150 g milk, nonfat | 150.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.120 |
+| 10 g honey | 10.0 | Honey (`19296`) | 0.00 | 0.000 |
+| 1 g cinnamon, ground | 1.0 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.012 |
 | **Whole batch** | **261** | | | **0.302** |
 | **Per serving (÷ 1)** | **≈ 261** | | | **0.302** |
 

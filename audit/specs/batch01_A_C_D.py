@@ -188,7 +188,7 @@ RECIPES = [
             I("1 medium russet potato (≈ 7 oz), peeled and diced", "11352", 200),
             I("1/2 medium onion, chopped", "11282", 55),
             I("2 garlic cloves, minced", "11215", 6),
-            I("1 cup water or oil-free low-sodium vegetable broth", "06700", 221, label=L_BROTH),
+            I("1 cup (221 g) water", "14411", 221),
             I("2 cups fat-free (skim) milk", "01085", 490, label=L_MILK),
             I("1/2 tsp garlic powder", "02020", 1.55),
             I("1/2 tsp ground black pepper", "02030", 1.15),
@@ -196,14 +196,14 @@ RECIPES = [
             I("2 Tbsp chopped fresh chives", "11156", 6),
         ],
         steps=[
-            "Put cauliflower, potato, onion, garlic and the water/broth in a saucepan. Cover and simmer "
+            "Put cauliflower, potato, onion, garlic and the water in a saucepan. Cover and simmer "
             "15–18 minutes until everything is very tender.",
             "Add the milk, garlic powder, pepper and salt. Heat 2 minutes without boiling hard.",
-            "Blend until completely smooth. Thin with a splash of water if needed.",
-            "Ladle into 4 bowls and top with chives and a squeeze of lemon if you like.",
+            "Blend until completely smooth (plain water may be added to thin it; water has no fat).",
+            "Stir well, divide evenly into 4 bowls and top each with a quarter of the chives. Nothing else is added.",
         ],
         flavor="Potato starch gives body; garlic two ways (fresh + powder) and chives give it a 'loaded baked potato' taste.",
-        changes=["Parsley (¼ cup) replaced with 2 Tbsp chives; broth made optional (water works)."],
+        changes=["Parsley (¼ cup) replaced with 2 Tbsp chives.", "Broth → water only (C11); lemon-squeeze option removed."],
     ),
     Recipe(
         slug="tomato-egg-ribbon-soup", title="Silky Tomato Egg-Ribbon Soup (single serving)",
@@ -237,7 +237,8 @@ RECIPES = [
             I("1/4 cup chopped onion", "11282", 40),
             I("1 garlic clove, minced", "11215", 3),
             I("1/4 cup chopped fresh cilantro", "11165", 4),
-            I("1/8 tsp ground black pepper + pinch salt", "02030", 0.29),
+            I("1/8 tsp (0.29 g) ground black pepper", "02030", 0.29),
+            I("1 small pinch (0.4 g) salt", "02047", 0.4),
             I("1 Tbsp lime juice", "09160", 15.4),
             I("1/2 tsp hot sauce", "06169", 2.4, label=L_HOT),
             I("2–3 Tbsp water (for 'sautéing')", "14411", 40),

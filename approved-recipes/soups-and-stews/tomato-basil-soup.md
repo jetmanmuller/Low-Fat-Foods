@@ -8,7 +8,7 @@ Bright, creamy tomato soup thickened only by puréed tomatoes and skim milk.
 |---|---|
 | **Category** | Soups & Stews |
 | **Servings** | 10 — 1/10 of the finished batch (about ¾ cup; volume varies with simmering) |
-| **One serving is** | 1/10 of the whole batch (≈ 179 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **One serving is** | 1/10 of the whole batch (≈ 179 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent A (A5) + Agent C (C2) — adapted from AHA |
 | **Original source** | https://recipes.heart.org/en/recipes/tomato-basil-soup |
 | **Audited by** | Agent E (auditor), 2026-12-02 |

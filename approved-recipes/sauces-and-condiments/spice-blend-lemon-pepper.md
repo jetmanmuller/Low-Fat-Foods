@@ -1,4 +1,4 @@
-# Spice Blend: Lemon-Pepper
+# Spice Blend: Lemon-Pepper (salt-free)
 
 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.02 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
 
@@ -6,9 +6,9 @@
 |---|---|
 | **Category** | Sauces, Dressings & Condiments |
 | **Servings** | 6 — 1 tsp (~2 g) |
-| **One serving is** | 1/6 of the whole batch (≈ 2 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
-| **Proposed by** | Agent B (B3, v2) |
-| **Original source** | research/data/agent-B-recipes.json @ 2d9720f, branch arena/481f69e4-low-fat-foods |
+| **One serving is** | 1/6 of the whole batch (≈ 2 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Proposed by** | Agent B (B4–B6) |
+| **Original source** | research/data/agent-B-recipes.json @ 20f57ee, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 1 tsp pepper (65%), 1 tsp garlic powder (3.1 g) (20%), 1 Tbsp zest (16%) |
 

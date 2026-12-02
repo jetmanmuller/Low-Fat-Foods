@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | Desserts |
 | **Servings** | 4 — ≈ ¼ cup |
-| **One serving is** | 1/4 of the whole batch (≈ 68 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **One serving is** | 1/4 of the whole batch (≈ 68 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent D (D5) |
 | **Original source** | `research/agent-D-dessert-proposals.md` (branch `arena/0df6a083-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
@@ -20,7 +20,7 @@
 
 ## Method
 
-1. Simmer everything 5–8 minutes; mash half the peaches. Serve warm or cold — over plain nonfat yogurt, angel food cake or Cream of Rice.
+1. Simmer everything 5–8 minutes; mash half the peaches. Serve warm or cold. Divide into 4 equal portions; anything it is served on is extra and not counted here.
 
 ## Auditor changes vs. the submitted version
 

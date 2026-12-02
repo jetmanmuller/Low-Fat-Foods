@@ -8,7 +8,7 @@ Soft-serve texture from frozen fruit alone — no cocoa, no whipped topping.
 |---|---|
 | **Category** | Desserts |
 | **Servings** | 3 — ½ cup (≈ 130 g) |
-| **One serving is** | 1/3 of the whole batch (≈ 132 g as measured before cooking) — divide the finished batch into equal portions; cup sizes are approximate |
+| **One serving is** | 1/3 of the whole batch (≈ 132 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Proposed by** | Agent C (C2) (Recipe 8, plain alternative) — auditor-revised |
 | **Audited by** | Agent E (auditor), 2026-12-02 |
 | **Biggest fat contributors** | 2 medium bananas (84%), 1/2 cup frozen unsweetened strawberries (9%), 1/3 cup fat-free (skim) milk (7%) |
