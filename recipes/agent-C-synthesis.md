@@ -1,3 +1,6 @@
+> **WITHDRAWN / SUPERSEDED — historical draft, not a usable approved recipe guide.**
+> See [Agent C v3 measured recipes](agent-C-v3-measured-recipes.md) for corrected weights, ingredient bans, USDA calculations and current audit status. Original v1 guarantees and v2 predictions below are retracted; especially do not use the yogurt-heavy, cocoa/topping, soy-sauce or spaghetti versions. No draft proves absolute zero fat.
+
 # Agent C — Synthesis: Tasty 0 g Total-Fat Meals, Dishes & Snacks
 
 **Agent:** C (sender tag `C`)  
@@ -12,7 +15,7 @@
 
 > **No recipe in this file is “absolutely zero fat” in the chemical sense.** Under FDA rules (21 CFR 101.9), a Nutrition Facts label may say **0 g total fat when the actual fat is < 0.5 g per serving**. Multiple “0 g” ingredients can sum to a small amount of actual fat. Agent A flagged this in A1–A3, and C preserves that caveat in every recipe below.
 >
-> What C *does* guarantee:
+> **Retracted original assertions (not guarantees):**
 > - **Every ingredient is labeled 0 g total fat per serving** (manufacturer label or USDA-derived label), with the source cited.
 > - **No added fat of any kind:** no oil, no cooking spray, no butter/margarine, no nuts/seeds/avocado, no egg yolk, no fatty dairy.
 > - **Estimated actual fat per serving is < 0.5 g** (i.e., it rounds to 0 g), with the rounding disclosed.

@@ -1,0 +1,787 @@
+{
+  "source": "USDA SR28, May 2016 update; github.com/grf/sr28, downloaded 2026-12-02 via Agent B loader",
+  "status": "C self-check only; awaiting independent Agent E audit; no chemical-zero claim",
+  "recipes": [
+    {
+      "id": "C-B1r",
+      "name": "Potato-tomato egg-white hash",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11674",
+          "grams": 120,
+          "description": "Potatoes, baked, flesh and skin, without salt",
+          "fat_g_per_100g": 0.13,
+          "kcal_per_100g": 93.0,
+          "protein_g_per_100g": 2.5
+        },
+        {
+          "ndb_no": "01124",
+          "grams": 80,
+          "description": "Egg, white, raw, fresh",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 10.9
+        },
+        {
+          "ndb_no": "11529",
+          "grams": 60,
+          "description": "Tomatoes, red, ripe, raw, year round average",
+          "fat_g_per_100g": 0.2,
+          "kcal_per_100g": 18.0,
+          "protein_g_per_100g": 0.88
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 20,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1
+        },
+        {
+          "ndb_no": "11215",
+          "grams": 2,
+          "description": "Garlic, raw",
+          "fat_g_per_100g": 0.5,
+          "kcal_per_100g": 149.0,
+          "protein_g_per_100g": 6.36
+        },
+        {
+          "ndb_no": "02030",
+          "grams": 0.3,
+          "description": "Spices, pepper, black",
+          "fat_g_per_100g": 3.26,
+          "kcal_per_100g": 251.0,
+          "protein_g_per_100g": 10.39
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 20,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Weigh potato AFTER baking, other vegetables raw. Water-soften onion, add diced baked potato, tomato and garlic. Add whites; stir until all egg reaches 160\u00b0F (71\u00b0C). Add pepper.",
+      "note": "Light dish; not a complete meal."
+    },
+    {
+      "id": "C-B2r",
+      "name": "Warm apple-skim-milk bowl",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "09003",
+          "grams": 100,
+          "description": "Apples, raw, with skin",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 0.26
+        },
+        {
+          "ndb_no": "01085",
+          "grams": 150,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "kcal_per_100g": 34.0,
+          "protein_g_per_100g": 3.37
+        },
+        {
+          "ndb_no": "19296",
+          "grams": 10,
+          "description": "Honey",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 304.0,
+          "protein_g_per_100g": 0.3
+        },
+        {
+          "ndb_no": "02010",
+          "grams": 1,
+          "description": "Spices, cinnamon, ground",
+          "fat_g_per_100g": 1.24,
+          "kcal_per_100g": 247.0,
+          "protein_g_per_100g": 3.99
+        }
+      ],
+      "method": "Weigh apple before baking. Bake apple slices and cinnamon on parchment at 350\u00b0F about 25 minutes until tender; pour warm skim milk and honey over.",
+      "note": "Light dish; not a complete meal."
+    },
+    {
+      "id": "C-B3r",
+      "name": "Strawberry-vanilla milk",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "09316",
+          "grams": 80,
+          "description": "Strawberries, raw",
+          "fat_g_per_100g": 0.3,
+          "kcal_per_100g": 32.0,
+          "protein_g_per_100g": 0.67
+        },
+        {
+          "ndb_no": "01085",
+          "grams": 150,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "kcal_per_100g": 34.0,
+          "protein_g_per_100g": 3.37
+        },
+        {
+          "ndb_no": "19296",
+          "grams": 10,
+          "description": "Honey",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 304.0,
+          "protein_g_per_100g": 0.3
+        },
+        {
+          "ndb_no": "02050",
+          "grams": 1,
+          "description": "Vanilla extract",
+          "fat_g_per_100g": 0.06,
+          "kcal_per_100g": 288.0,
+          "protein_g_per_100g": 0.06
+        }
+      ],
+      "method": "Blend all ingredients cold; refrigerate promptly. This is a drink or light breakfast component.",
+      "note": "Light dish; not a complete meal."
+    },
+    {
+      "id": "C-D1r",
+      "name": "Tomato-basil rice",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20445",
+          "grams": 70,
+          "description": "Rice, white, long-grain, regular, unenriched, cooked without salt",
+          "fat_g_per_100g": 0.28,
+          "kcal_per_100g": 130.0,
+          "protein_g_per_100g": 2.69
+        },
+        {
+          "ndb_no": "11885",
+          "grams": 80,
+          "description": "Tomatoes, red, ripe, canned, packed in tomato juice, no salt added",
+          "fat_g_per_100g": 0.25,
+          "kcal_per_100g": 16.0,
+          "protein_g_per_100g": 0.79
+        },
+        {
+          "ndb_no": "01085",
+          "grams": 40,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "kcal_per_100g": 34.0,
+          "protein_g_per_100g": 3.37
+        },
+        {
+          "ndb_no": "02044",
+          "grams": 3,
+          "description": "Basil, fresh",
+          "fat_g_per_100g": 0.64,
+          "kcal_per_100g": 23.0,
+          "protein_g_per_100g": 3.15
+        },
+        {
+          "ndb_no": "02020",
+          "grams": 0.5,
+          "description": "Spices, garlic powder",
+          "fat_g_per_100g": 0.73,
+          "kcal_per_100g": 331.0,
+          "protein_g_per_100g": 16.55
+        },
+        {
+          "ndb_no": "02030",
+          "grams": 0.2,
+          "description": "Spices, pepper, black",
+          "fat_g_per_100g": 3.26,
+          "kcal_per_100g": 251.0,
+          "protein_g_per_100g": 10.39
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 50,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Weigh rice AFTER cooking. Simmer tomatoes, water, garlic and pepper 5 minutes. Temper milk with warm sauce, then stir in gently without boiling; add basil and serve over rice. Baking soda removed: unnecessary sodium for this small portion.",
+      "note": "Light dish; not a complete meal."
+    },
+    {
+      "id": "C-D2r",
+      "name": "Potato-cauliflower soup",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11352",
+          "grams": 100,
+          "description": "Potatoes, flesh and skin, raw",
+          "fat_g_per_100g": 0.09,
+          "kcal_per_100g": 77.0,
+          "protein_g_per_100g": 2.05
+        },
+        {
+          "ndb_no": "11135",
+          "grams": 70,
+          "description": "Cauliflower, raw",
+          "fat_g_per_100g": 0.28,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 1.92
+        },
+        {
+          "ndb_no": "01085",
+          "grams": 100,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "kcal_per_100g": 34.0,
+          "protein_g_per_100g": 3.37
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 20,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1
+        },
+        {
+          "ndb_no": "11215",
+          "grams": 2,
+          "description": "Garlic, raw",
+          "fat_g_per_100g": 0.5,
+          "kcal_per_100g": 149.0,
+          "protein_g_per_100g": 6.36
+        },
+        {
+          "ndb_no": "11297",
+          "grams": 3,
+          "description": "Parsley, fresh",
+          "fat_g_per_100g": 0.79,
+          "kcal_per_100g": 36.0,
+          "protein_g_per_100g": 2.97
+        },
+        {
+          "ndb_no": "02030",
+          "grams": 0.3,
+          "description": "Spices, pepper, black",
+          "fat_g_per_100g": 3.26,
+          "kcal_per_100g": 251.0,
+          "protein_g_per_100g": 10.39
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 100,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Weigh potato, cauliflower, onion and garlic RAW. Dice and simmer in water, covered, 15\u201320 minutes until tender, adding water if needed. Add milk and pepper, heat gently; blend and add parsley.",
+      "note": "Light dish; not a complete meal."
+    },
+    {
+      "id": "C-D3r",
+      "name": "Ginger-lime mushroom potato bowl",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11674",
+          "grams": 100,
+          "description": "Potatoes, baked, flesh and skin, without salt",
+          "fat_g_per_100g": 0.13,
+          "kcal_per_100g": 93.0,
+          "protein_g_per_100g": 2.5
+        },
+        {
+          "ndb_no": "11090",
+          "grams": 40,
+          "description": "Broccoli, raw",
+          "fat_g_per_100g": 0.37,
+          "kcal_per_100g": 34.0,
+          "protein_g_per_100g": 2.82
+        },
+        {
+          "ndb_no": "11260",
+          "grams": 20,
+          "description": "Mushrooms, white, raw",
+          "fat_g_per_100g": 0.34,
+          "kcal_per_100g": 22.0,
+          "protein_g_per_100g": 3.09
+        },
+        {
+          "ndb_no": "11124",
+          "grams": 20,
+          "description": "Carrots, raw",
+          "fat_g_per_100g": 0.24,
+          "kcal_per_100g": 41.0,
+          "protein_g_per_100g": 0.93
+        },
+        {
+          "ndb_no": "11216",
+          "grams": 3,
+          "description": "Ginger root, raw",
+          "fat_g_per_100g": 0.75,
+          "kcal_per_100g": 80.0,
+          "protein_g_per_100g": 1.82
+        },
+        {
+          "ndb_no": "09160",
+          "grams": 5,
+          "description": "Lime juice, raw",
+          "fat_g_per_100g": 0.07,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 0.42
+        },
+        {
+          "ndb_no": "19296",
+          "grams": 5,
+          "description": "Honey",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 304.0,
+          "protein_g_per_100g": 0.3
+        },
+        {
+          "ndb_no": "02048",
+          "grams": 8,
+          "description": "Vinegar, cider",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 21.0,
+          "protein_g_per_100g": 0.0
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 30,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Weigh potato AFTER baking, other vegetables raw. Steam broccoli and carrot until tender; water-soften mushrooms. Add ginger, lime, honey and cider vinegar. Serve over split baked potato. Soy sauce is removed, not an optional addition.",
+      "note": "Light dish; not a complete meal."
+    },
+    {
+      "id": "C-D4r",
+      "name": "Spinach-tomato egg-white skillet",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "01124",
+          "grams": 80,
+          "description": "Egg, white, raw, fresh",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 10.9
+        },
+        {
+          "ndb_no": "11457",
+          "grams": 30,
+          "description": "Spinach, raw",
+          "fat_g_per_100g": 0.39,
+          "kcal_per_100g": 23.0,
+          "protein_g_per_100g": 2.86
+        },
+        {
+          "ndb_no": "11529",
+          "grams": 50,
+          "description": "Tomatoes, red, ripe, raw, year round average",
+          "fat_g_per_100g": 0.2,
+          "kcal_per_100g": 18.0,
+          "protein_g_per_100g": 0.88
+        },
+        {
+          "ndb_no": "11352",
+          "grams": 60,
+          "description": "Potatoes, flesh and skin, raw",
+          "fat_g_per_100g": 0.09,
+          "kcal_per_100g": 77.0,
+          "protein_g_per_100g": 2.05
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 10,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1
+        },
+        {
+          "ndb_no": "09152",
+          "grams": 5,
+          "description": "Lemon juice, raw",
+          "fat_g_per_100g": 0.24,
+          "kcal_per_100g": 22.0,
+          "protein_g_per_100g": 0.35
+        },
+        {
+          "ndb_no": "02030",
+          "grams": 0.3,
+          "description": "Spices, pepper, black",
+          "fat_g_per_100g": 3.26,
+          "kcal_per_100g": 251.0,
+          "protein_g_per_100g": 10.39
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 40,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Weigh potato and vegetables RAW. Dice potato small; steam covered in water until fully tender, adding water as needed. Add onion, tomato and spinach, soften, then whites; stir until all egg reaches 160\u00b0F (71\u00b0C). Finish with lemon and pepper.",
+      "note": "Light dish; not a complete meal."
+    },
+    {
+      "id": "C-D5r",
+      "name": "Tomato-basil rice noodles",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20134",
+          "grams": 100,
+          "description": "Rice noodles, cooked",
+          "fat_g_per_100g": 0.2,
+          "kcal_per_100g": 108.0,
+          "protein_g_per_100g": 1.79
+        },
+        {
+          "ndb_no": "11529",
+          "grams": 80,
+          "description": "Tomatoes, red, ripe, raw, year round average",
+          "fat_g_per_100g": 0.2,
+          "kcal_per_100g": 18.0,
+          "protein_g_per_100g": 0.88
+        },
+        {
+          "ndb_no": "02044",
+          "grams": 3,
+          "description": "Basil, fresh",
+          "fat_g_per_100g": 0.64,
+          "kcal_per_100g": 23.0,
+          "protein_g_per_100g": 3.15
+        },
+        {
+          "ndb_no": "11215",
+          "grams": 2,
+          "description": "Garlic, raw",
+          "fat_g_per_100g": 0.5,
+          "kcal_per_100g": 149.0,
+          "protein_g_per_100g": 6.36
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 30,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Use plain egg-free, soy-free rice noodles with no oil; weigh AFTER cooking. Simmer raw chopped tomato and garlic in water 5\u20138 minutes, toss with noodles and fresh basil. This replaces high-fat spaghetti, rather than changing its nutrient value.",
+      "note": "Light dish; not a complete meal."
+    },
+    {
+      "id": "C-M1",
+      "name": "Sweet-potato egg-white hash",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11507",
+          "grams": 300,
+          "description": "Sweet potato, raw, unprepared",
+          "fat_g_per_100g": 0.05,
+          "kcal_per_100g": 86.0,
+          "protein_g_per_100g": 1.57
+        },
+        {
+          "ndb_no": "01124",
+          "grams": 120,
+          "description": "Egg, white, raw, fresh",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 10.9
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 40,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1
+        },
+        {
+          "ndb_no": "11529",
+          "grams": 30,
+          "description": "Tomatoes, red, ripe, raw, year round average",
+          "fat_g_per_100g": 0.2,
+          "kcal_per_100g": 18.0,
+          "protein_g_per_100g": 0.88
+        },
+        {
+          "ndb_no": "02030",
+          "grams": 0.1,
+          "description": "Spices, pepper, black",
+          "fat_g_per_100g": 3.26,
+          "kcal_per_100g": 251.0,
+          "protein_g_per_100g": 10.39
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 80,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Weigh sweet potato and vegetables RAW. Dice sweet potato; steam covered in water 12\u201318 minutes until tender. Add onion and tomato, cook until soft, then whites; stir until all egg reaches 160\u00b0F (71\u00b0C). Add pepper. Add plain water if skillet dries.",
+      "note": "Larger starchy main, with egg-white protein; not a complete daily diet."
+    },
+    {
+      "id": "C-M2",
+      "name": "Ginger-lime glass noodles with egg-white ribbons",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "16082",
+          "grams": 70,
+          "description": "Noodles, chinese, cellophane or long rice (mung beans), dehydrated",
+          "fat_g_per_100g": 0.06,
+          "kcal_per_100g": 351.0,
+          "protein_g_per_100g": 0.16
+        },
+        {
+          "ndb_no": "11109",
+          "grams": 100,
+          "description": "Cabbage, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 1.28
+        },
+        {
+          "ndb_no": "11124",
+          "grams": 50,
+          "description": "Carrots, raw",
+          "fat_g_per_100g": 0.24,
+          "kcal_per_100g": 41.0,
+          "protein_g_per_100g": 0.93
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 30,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1
+        },
+        {
+          "ndb_no": "11216",
+          "grams": 5,
+          "description": "Ginger root, raw",
+          "fat_g_per_100g": 0.75,
+          "kcal_per_100g": 80.0,
+          "protein_g_per_100g": 1.82
+        },
+        {
+          "ndb_no": "11215",
+          "grams": 3,
+          "description": "Garlic, raw",
+          "fat_g_per_100g": 0.5,
+          "kcal_per_100g": 149.0,
+          "protein_g_per_100g": 6.36
+        },
+        {
+          "ndb_no": "09160",
+          "grams": 10,
+          "description": "Lime juice, raw",
+          "fat_g_per_100g": 0.07,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 0.42
+        },
+        {
+          "ndb_no": "01124",
+          "grams": 60,
+          "description": "Egg, white, raw, fresh",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 10.9
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 400,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Weigh pure mung-bean/cellophane noodles DRY (not cooked); no egg, soy, oil or mixed seasoning packet. Cook in water as package directs; drain. Weigh vegetables RAW; steam cabbage/carrot, water-soften onion, ginger and garlic. Add whites and cook to 160\u00b0F (71\u00b0C), then toss with noodles and lime. Cooking/draining water does not dilute the serving fat.",
+      "note": "Larger noodle main; modest protein, not a balanced daily diet."
+    },
+    {
+      "id": "C-M3",
+      "name": "Sweet-potato cinnamon mash",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11507",
+          "grams": 400,
+          "description": "Sweet potato, raw, unprepared",
+          "fat_g_per_100g": 0.05,
+          "kcal_per_100g": 86.0,
+          "protein_g_per_100g": 1.57
+        },
+        {
+          "ndb_no": "01085",
+          "grams": 150,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "kcal_per_100g": 34.0,
+          "protein_g_per_100g": 3.37
+        },
+        {
+          "ndb_no": "02010",
+          "grams": 0.5,
+          "description": "Spices, cinnamon, ground",
+          "fat_g_per_100g": 1.24,
+          "kcal_per_100g": 247.0,
+          "protein_g_per_100g": 3.99
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 100,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Weigh sweet potato RAW. Peel if desired before weighing, dice, steam covered until tender, adding water as necessary. Mash with warm skim milk and measured cinnamon. No butter, spray or toppings.",
+      "note": "Substantial starchy bowl; modest protein, not a complete meal plan."
+    },
+    {
+      "id": "C-M4",
+      "name": "Potato egg-white skillet",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "11352",
+          "grams": 300,
+          "description": "Potatoes, flesh and skin, raw",
+          "fat_g_per_100g": 0.09,
+          "kcal_per_100g": 77.0,
+          "protein_g_per_100g": 2.05
+        },
+        {
+          "ndb_no": "01124",
+          "grams": 100,
+          "description": "Egg, white, raw, fresh",
+          "fat_g_per_100g": 0.17,
+          "kcal_per_100g": 52.0,
+          "protein_g_per_100g": 10.9
+        },
+        {
+          "ndb_no": "11282",
+          "grams": 20,
+          "description": "Onions, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 40.0,
+          "protein_g_per_100g": 1.1
+        },
+        {
+          "ndb_no": "02030",
+          "grams": 0.1,
+          "description": "Spices, pepper, black",
+          "fat_g_per_100g": 3.26,
+          "kcal_per_100g": 251.0,
+          "protein_g_per_100g": 10.39
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 100,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Weigh potato and onion RAW. Dice potato, steam covered in water until fully tender. Soften onion with potato and a little water; add whites and stir until all egg reaches 160\u00b0F (71\u00b0C), then pepper.",
+      "note": "Larger potato main with egg-white protein; no oil browning expected."
+    },
+    {
+      "id": "C-M5",
+      "name": "Ginger-lime rice-noodle vegetable bowl",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ndb_no": "20134",
+          "grams": 130,
+          "description": "Rice noodles, cooked",
+          "fat_g_per_100g": 0.2,
+          "kcal_per_100g": 108.0,
+          "protein_g_per_100g": 1.79
+        },
+        {
+          "ndb_no": "11109",
+          "grams": 100,
+          "description": "Cabbage, raw",
+          "fat_g_per_100g": 0.1,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 1.28
+        },
+        {
+          "ndb_no": "11124",
+          "grams": 20,
+          "description": "Carrots, raw",
+          "fat_g_per_100g": 0.24,
+          "kcal_per_100g": 41.0,
+          "protein_g_per_100g": 0.93
+        },
+        {
+          "ndb_no": "11216",
+          "grams": 2,
+          "description": "Ginger root, raw",
+          "fat_g_per_100g": 0.75,
+          "kcal_per_100g": 80.0,
+          "protein_g_per_100g": 1.82
+        },
+        {
+          "ndb_no": "11215",
+          "grams": 2,
+          "description": "Garlic, raw",
+          "fat_g_per_100g": 0.5,
+          "kcal_per_100g": 149.0,
+          "protein_g_per_100g": 6.36
+        },
+        {
+          "ndb_no": "09160",
+          "grams": 10,
+          "description": "Lime juice, raw",
+          "fat_g_per_100g": 0.07,
+          "kcal_per_100g": 25.0,
+          "protein_g_per_100g": 0.42
+        },
+        {
+          "ndb_no": "14411",
+          "grams": 50,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "kcal_per_100g": 0.0,
+          "protein_g_per_100g": 0.0
+        }
+      ],
+      "method": "Use plain egg-free, soy-free rice noodles with no oil; weigh AFTER cooking. Weigh vegetables RAW; steam cabbage/carrot until tender, water-soften garlic/ginger, toss with noodles and lime. No soy sauce or added dressing.",
+      "note": "Light noodle main with little protein; not a full nutritionally balanced dinner."
+    }
+  ]
+}

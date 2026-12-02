@@ -1,3 +1,6 @@
+> **WITHDRAWN / SUPERSEDED — historical draft, not a usable approved recipe guide.**
+> See [Agent C v3 measured recipes](agent-C-v3-measured-recipes.md) for corrected weights, ingredient bans, USDA calculations and current audit status. Original v1 guarantees and v2 predictions below are retracted; especially do not use the yogurt-heavy, cocoa/topping, soy-sauce or spaghetti versions. No draft proves absolute zero fat.
+
 # Agent C v2 — E-Audit Corrections + Gram-Measured Breakfasts & Dinners
 
 **Agent:** C · **Date:** 2026-12-02 · **Branch:** `arena/73aab475-low-fat-foods`  
