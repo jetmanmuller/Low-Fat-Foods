@@ -1,0 +1,131 @@
+--- a/audit/tools/fat_audit.py
++++ b/audit/tools/fat_audit.py
+@@ -456,6 +456,17 @@
+     return "n/a" if x is None else f"{x:.{nd}f}"
+ 
+ 
++def screening_display(value):
++    """Screen estimates to 3 decimals without visually rounding a strict pass to 0.500.
++
++    This is a display of a modeled number, not a claim of laboratory precision.
++    """
++    if value is None:
++        return "n/a"
++    shown = g(value, 3)
++    return repr(value) if value < PASS_LIMIT <= float(shown) else shown
++
++
+ def badge(v):
+     return {"TRACE": "🟢 **TRACE** (< 0.10 g fat/serving)",
+             "FAT-FREE": "🟡 **FAT-FREE** (< 0.50 g fat/serving)",
+@@ -517,7 +528,7 @@
+     ns = nfs.screen(r, usda())
+     out = [f"# {r.title}", "", nfs.HOLD_BANNER.format(rel="../../"), "",
+            f"**Neutropenic screen:** {nfs.badge(ns)}. *(source: {ns['source']})*", ""]
+-    out.append(f"**Fat screen:** {badge(v)} — estimated **{g(t['fat'], 2)} g total fat** per serving "
++    out.append(f"**Fat screen:** {badge(v)} — estimated **{screening_display(r.screened_fat())} g screened fat** per serving "
+                f"· saturated fat {g(t['sat'], 2)} g · cholesterol "
+                f"{(g(t['chol'], 1) + ' mg') if t['chol'] is not None else 'not listed in USDA for every ingredient'}")
+     out.append("")
+@@ -588,7 +599,7 @@
+         "See [`../audit/AUDIT_STANDARD.md`](../audit/AUDIT_STANDARD.md).",
+         "",
+         "> **Do not combine dishes without re-adding.** Each recipe is audited on its own. Two FAT-FREE dishes "
+-        "eaten together can exceed 0.5 g (e.g. 0.45 g + 0.30 g = 0.75 g). Use the fat column to plan a meal.",
++        "eaten together can exceed 0.5 g (e.g. 0.45 g + 0.30 g = 0.75 g). The fat column shows the conservative screening estimate (the higher cooked/dry basis where applicable), not a lab assay. Per-ingredient, saturated-fat and cholesterol tables retain the original ingredient basis. Do not infer exact actual fat from this display.",
+         "",
+         "- 🟢 **TRACE** — computed < 0.10 g fat per serving (the leanest tier)",
+         "- 🟡 **FAT-FREE** — computed < 0.50 g fat per serving (same number as the FDA “fat free” cut-off)",
+@@ -604,7 +615,7 @@
+                 f"{cnt['N-HOLD']} N-HOLD.** N-OK means no raw-produce concern was found in the method under the stated "
+                 f"handling; it is **not** a clearance. N-HOLD recipes must not be used during neutropenia as written.", ""]
+     for cat, title in CATEGORY_TITLES.items():
+-        rs = sorted([r for r in approved if r.category == cat], key=lambda r: r.totals()["fat"])
++        rs = sorted([r for r in approved if r.category == cat], key=lambda r: r.screened_fat())
+         if not rs:
+             continue
+         out += [f"## {title}", "", "| Recipe | Neutropenic screen | Tier | Fat / serving | Sat fat | Serving | Proposed by |",
+@@ -615,7 +626,7 @@
+             tier = "🟢 TRACE" if v == "TRACE" else "🟡 FAT-FREE"
+             warn = " ⚠️" if r.screened_fat() >= NEAR_LIMIT else ""
+             nv = {"N-OK": "✅ N-OK (prelim.)", "N-CARE-TEAM": "🟠 N-CARE-TEAM", "N-HOLD": "⛔ N-HOLD"}[ns[r.slug]]
+-            out.append(f"| [{r.title}]({cat}/{r.slug}.md) | {nv} | {tier} | {g(t['fat'])} g{warn} | "
++            out.append(f"| [{r.title}]({cat}/{r.slug}.md) | {nv} | {tier} | {screening_display(r.screened_fat())} g{warn} | "
+                        f"{g(t['sat'])} g | {r.serving_desc} | {r.origin.split(' — ')[0]} |")
+         out.append("")
+     out += [DISCLAIMER, ""]
+@@ -639,7 +650,7 @@
+         for txt, why in r.banned():
+             reasons.append(f"⛔ {txt.split(',')[0]}: {why}")
+         if r.screened_fat() >= PASS_LIMIT and t["fat"] < PASS_LIMIT:
+-            reasons.append(f"Dry-basis cross-check {g(r.screened_fat(), 3)} g/serving ≥ 0.50 g "
++            reasons.append(f"Dry-basis cross-check {screening_display(r.screened_fat())} g/serving ≥ 0.50 g "
+                            f"(cooked basis {g(t['fat'], 3)} g)")
+         if t["fat"] >= PASS_LIMIT:
+             reasons.append(f"Computed {g(t['fat'])} g/serving ≥ 0.50 g "
+@@ -647,10 +658,10 @@
+         fix = ""
+         if r.fixed_by and r.fixed_by in by_slug:
+             fx = by_slug[r.fixed_by]
+-            fix = f"[{fx.title}](../approved-recipes/{fx.category}/{fx.slug}.md) — {g(fx.totals()['fat'])} g"
++            fix = f"[{fx.title}](../approved-recipes/{fx.category}/{fx.slug}.md) — {screening_display(fx.screened_fat())} g"
+         elif r.fixed_by:
+             fix = r.fixed_by
+-        out.append(f"| {r.title} | {r.origin} | {g(t['fat'])} g | {'<br>'.join(reasons)} | {fix or '—'} |")
++        out.append(f"| {r.title} | {r.origin} | {screening_display(r.screened_fat())} g | {'<br>'.join(reasons)} | {fix or '—'} |")
+     if EXTERNAL:
+         out += ["", "### Also rejected — computed by the submitting agent with the same SR28 data and confirmed by E", "",
+                 "| Submitted recipe | From | Reported fat / serving | Reason | Fixed version / alternative |",
+@@ -659,7 +670,7 @@
+             fix = e.get("fix", "")
+             if fix in by_slug:
+                 fx = by_slug[fix]
+-                fix = f"[{fx.title}](../approved-recipes/{fx.category}/{fx.slug}.md) — {g(fx.totals()['fat'])} g"
++                fix = f"[{fx.title}](../approved-recipes/{fx.category}/{fx.slug}.md) — {screening_display(fx.screened_fat())} g"
+             out.append(f"| {e['title']} | {e['origin']} | {e['fat']} | {e['reason']} | {fix or '—'} |")
+     out += ["", "## Detail", ""]
+     for r in rejected:
+@@ -686,11 +697,11 @@
+         "| Verdict | Recipe | Fat/serving | Sat fat | Chol. | Batch file | Proposed by |",
+         "|---|---|---:|---:|---:|---|---|",
+     ]
+-    for r in sorted(approved + rejected, key=lambda r: (r.verdict() == "REJECT", r.totals()["fat"])):
++    for r in sorted(approved + rejected, key=lambda r: (r.verdict() == "REJECT", r.screened_fat())):
+         t = r.totals()
+         v = r.verdict()
+         icon = {"TRACE": "🟢", "FAT-FREE": "🟡", "REJECT": "🔴", "NO-DATA": "⚫"}[v]
+-        out.append(f"| {icon} {v} | {r.title} | {g(t['fat'])} g | {g(t['sat'])} g | {g(t['chol'],1)} mg | "
++        out.append(f"| {icon} {v} | {r.title} | {screening_display(r.screened_fat())} g | {g(t['sat'])} g | {g(t['chol'],1)} mg | "
+                    f"`{r._batch}` | {r.origin.split(' — ')[0]} |")
+     out.append("")
+     return "\n".join(out)
+@@ -739,9 +750,9 @@
+     bad = [r for r in approved if r.verdict() in ("REJECT", "NO-DATA")]
+     slugs = [r.slug for r in approved]
+     dup = {s for s in slugs if slugs.count(s) > 1}
+-    for r in sorted(approved + rejected, key=lambda r: r.totals()["fat"]):
++    for r in sorted(approved + rejected, key=lambda r: r.screened_fat()):
+         t = r.totals()
+-        print(f"{r.verdict():9s} {t['fat']:.3f} g/serv  {r.title}  [{r._batch}]")
++        print(f"{r.verdict():9s} {r.screened_fat():.3f} g/serv  {r.title}  [{r._batch}]")
+     if bad or dup:
+         for r in bad:
+             print(f"!! APPROVED LIST CONTAINS FAILING RECIPE: {r.slug} ({r.verdict()}, {r.totals()['fat']:.3f} g) "
+--- /dev/null
++++ b/audit/tools/test_c_display_proposal.py
+@@ -0,0 +1,15 @@
++import unittest
++import fat_audit as fa
++class ConservativeDisplay(unittest.TestCase):
++ def setUp(self):
++  self.r=fa.Recipe(slug='test-c-display',title='Test C display',category='mains',servings=1,serving_desc='one',origin='C-test',ingredients=[fa.I('130 g cooked rice noodles','20134',130)])
++ def test_recipe_header_uses_dry_screen_value(self):
++  self.assertAlmostEqual(self.r.totals()['fat'],.26)
++  self.assertAlmostEqual(self.r.screened_fat(),.3033333333)
++  self.assertIn('**0.303 g screened fat**',fa.render_recipe(self.r))
++ def test_index_uses_dry_screen_value(self):
++  self.assertIn('| 0.303 g |',fa.render_index([self.r]))
++ def test_strict_pass_is_not_visually_rounded_to_half(self):
++  self.assertEqual(fa.screening_display(.49999), '0.49999')
++  self.assertEqual(fa.screening_display(.5), '0.500')
++if __name__=='__main__':unittest.main()
