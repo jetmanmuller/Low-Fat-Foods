@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.426 g total fat** per serving · saturated fat 0.07 g · cholesterol 0.0 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -20,7 +20,7 @@
 ## Ingredients
 
 - 2/3 cup cereals ready-to-eat, kellogg (15 g)
-- 5 small twists snacks, pretzels (10 g)
+- 5 small twists snacks, pretzels (10 g) 🟡
 - 1 1/2 Tbsp raisins, seedless (15 g) 🟡
 - pinch cinnamon, ground (0.3 g)
 
@@ -40,6 +40,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
+- 5 small twists snacks, pretzels (10 g) — other ingredient: hard pretzels — crunchy and salty; may be hard to eat with mouth sores or swallowing problems (D55, like popcorn)
 - 1 1/2 Tbsp raisins, seedless (15 g) — other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
 
 Handling:

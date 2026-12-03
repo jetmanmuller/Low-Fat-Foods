@@ -4,12 +4,12 @@
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.340 g total fat** per serving · saturated fat 0.07 g · cholesterol 0.7 mg
 
-**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 3 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
 | **Category** | Snacks — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 8 — ≈ ⅓ cup dip |
+| **Servings** | 8 — ≈ ⅓ cup dip (1/8 of the batch) |
 | **One serving is** | 1/8 of the whole batch (≈ 89 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.65 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B2) |
@@ -20,7 +20,7 @@
 ## Ingredients
 
 - 1 can (16 oz / 445 g) fat-free refried beans
-- 1/2 cup salsa
+- 1/2 cup salsa 🟡
 - 1/2 cup plain nonfat Greek yogurt 🟡
 - 2 Tbsp sliced scallions 🟡
 - 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed)
@@ -51,6 +51,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
+- 1/2 cup salsa — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
 - 1/2 cup plain nonfat Greek yogurt — other ingredient: live-culture yogurt is restricted by some neutropenia diets
 - 2 Tbsp sliced scallions — borderline produce: remove the outer layer and rinse; leafy tops are hard to scrub
 

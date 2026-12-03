@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.868 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 0.837 g) · saturated fat 0.17 g · cholesterol 0.0 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 > ⚠️ **Near the limit** (0.868 of 1 g). Measure portions and add nothing extra.
 
@@ -22,7 +22,7 @@
 ## Ingredients
 
 - 1/4 cup canned black beans, drained (60 g weighed after draining; counted at the cooked black-bean value as a drained-bean proxy)
-- 2 Tbsp jarred salsa, ready-to-serve (30 g)
+- 2 Tbsp jarred salsa, ready-to-serve (30 g) 🟡
 - 1 tsp bottled lime juice, canned or bottled (5 g)
 - 1/8 tsp garlic powder (0.3 g)
 - pinch ground cumin seed (0.2 g)
@@ -49,7 +49,9 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 2 Tbsp jarred salsa, ready-to-serve (30 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
 
 Handling:
 

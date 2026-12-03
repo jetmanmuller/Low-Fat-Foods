@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.448 g total fat** per serving · saturated fat 0.13 g · cholesterol 0.9 mg
 
-**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 3 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -21,7 +21,7 @@
 
 - 1 medium (173 g) baked russet potato
 - 3 Tbsp plain nonfat yogurt 🟡
-- 1/4 cup salsa
+- 1/4 cup salsa 🟡
 - 2 Tbsp sliced scallions 🟡
 - pinch salt + black pepper
 - 1 tsp (5 g) water
@@ -46,6 +46,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 3 Tbsp plain nonfat yogurt — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+- 1/4 cup salsa — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
 - 2 Tbsp sliced scallions — borderline produce: remove the outer layer and rinse; leafy tops are hard to scrub
 
 Handling:

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | **Category** | Sides & Salads — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 2 — about 1 cup |
+| **Servings** | 2 — about 1 cup (1/2 of the batch) |
 | **One serving is** | 1/2 of the whole batch (≈ 266 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.67 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B18, v2) |

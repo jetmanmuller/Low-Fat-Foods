@@ -9,17 +9,17 @@
 | | |
 |---|---|
 | **Category** | Sauces, Dressings & Condiments — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 6 — 1 tsp (~2 g) |
+| **Servings** | 6 — 1 tsp (1/6 of the batch) |
 | **One serving is** | 1/6 of the whole batch (≈ 2 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.98 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 tsp pepper (65%), 1 tsp garlic powder (3.1 g) (20%), 1 Tbsp zest (16%) |
+| **Biggest fat contributors** | 1 tsp pepper (65%), 1 tsp garlic powder (3.1 g) (20%), 6 g fresh lemon zest from a scrubbed lemon (weighed BEFORE drying; use all of it) (16%) |
 
 ## Ingredients
 
-- 1 Tbsp zest, dried lemon peel, raw (6 g)
+- 6 g fresh lemon zest from a scrubbed lemon (weighed BEFORE drying; use all of it)
 - 1 tsp pepper, black (2.3 g)
 - 1 tsp garlic powder (3.1 g)
 
@@ -48,7 +48,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 Tbsp zest, dried lemon peel, raw (6 g) | 6 | Lemon peel, raw (`09156`) | 0.30 | 0.018 |
+| 6 g fresh lemon zest from a scrubbed lemon (weighed BEFORE drying; use all of it) | 6 | Lemon peel, raw (`09156`) | 0.30 | 0.018 |
 | 1 tsp pepper, black (2.3 g) | 2.3 | Spices, pepper, black (`02030`) | 3.26 | 0.075 |
 | 1 tsp garlic powder (3.1 g) | 3.1 | Spices, garlic powder (`02020`) | 0.73 | 0.023 |
 | **Whole batch** | **11** | | | **0.116** |

@@ -48,7 +48,7 @@
 
 Handling:
 
-- **Honey:** commercially pasteurized honey only (check the label). Raw or unpasteurized honey is out.
+- **Honey:** this recipe was audited with commercially pasteurized honey (check the label). Whether raw or unpasteurized honey is acceptable is a question for the care team (it is on the user's double-check list), so use pasteurized honey unless they say otherwise.
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 

@@ -4,12 +4,12 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.446 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 0.377 g) · saturated fat 0.12 g · cholesterol 0.3 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
-| **Servings** | 4 — 1 stuffed pepper half |
+| **Servings** | 4 — 1 stuffed pepper half (1/4 of the batch) |
 | **One serving is** | 1/4 of the whole batch (≈ 242 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 2.55 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
@@ -22,7 +22,7 @@
 - 2 large green peppers (330 g)
 - 1 cup mashed sweet potato, cooked (200 g)
 - 1 cup cooked beans, adzuki (230 g)
-- 1/2 cup salsa, ready-to-serve (130 g)
+- 1/2 cup salsa, ready-to-serve (130 g) 🟡
 - 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (15 g)
 - 1/2 tsp garlic powder (1.6 g)
 - 1/4 cup yogurt, plain (61 g) 🟡
@@ -51,6 +51,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
+- 1/2 cup salsa, ready-to-serve (130 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
 - 1/4 cup yogurt, plain (61 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
 
 Handling:

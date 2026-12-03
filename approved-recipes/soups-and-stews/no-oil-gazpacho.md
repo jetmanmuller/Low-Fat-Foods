@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | **Category** | Soups & Stews — counts as a meal (limit ≤ 3 g) |
-| **Servings** | 8 — ¾ cup (≈ 210 g) |
+| **Servings** | 8 — ¾ cup (1/8 of the batch) |
 | **One serving is** | 1/8 of the whole batch (≈ 215 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 2.59 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B2) — auditor-revised |

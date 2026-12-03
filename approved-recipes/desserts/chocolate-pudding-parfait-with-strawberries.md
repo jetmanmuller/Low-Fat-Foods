@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.547 g total fat** per serving · saturated fat 0.01 g · cholesterol 1.1 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -19,7 +19,7 @@
 
 ## Ingredients
 
-- 1 fat-free chocolate pudding cup (4 oz) (113 g)
+- 1 fat-free chocolate pudding cup (4 oz) (113 g) 🟡
 - 80 g canned strawberries, weighed WITH their syrup (about 1/3 cup)
 
 ## Method
@@ -28,7 +28,9 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 1 fat-free chocolate pudding cup (4 oz) (113 g) — other ingredient: sealed commercial pudding cups (refrigerated or shelf-stable, as labeled); product fat varies, so check the label (D55)
 
 Handling:
 

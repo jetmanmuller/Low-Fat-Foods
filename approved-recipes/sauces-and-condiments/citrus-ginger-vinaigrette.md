@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | **Category** | Sauces, Dressings & Condiments — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 8 — 2 Tbsp (~30 g) |
+| **Servings** | 8 — 2 Tbsp (1/8 of the batch) |
 | **One serving is** | 1/8 of the whole batch (≈ 29 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.96 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
@@ -50,7 +50,7 @@
 
 Handling:
 
-- **Honey:** commercially pasteurized honey only (check the label). Raw or unpasteurized honey is out.
+- **Honey:** this recipe was audited with commercially pasteurized honey (check the label). Whether raw or unpasteurized honey is acceptable is a question for the care team (it is on the user's double-check list), so use pasteurized honey unless they say otherwise.
 - **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.

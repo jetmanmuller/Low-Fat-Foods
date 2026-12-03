@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.901 g total fat** per serving · saturated fat 0.14 g · cholesterol 2.0 mg
 
-**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 3 item(s) are on the user's double-check list (see below).
 
 > ⚠️ **Near the limit** (0.901 of 1 g). Measure portions and add nothing extra.
 
@@ -21,7 +21,7 @@
 
 ## Ingredients
 
-- ~3/4 oz (about 10 small twists) snacks, pretzels (22 g)
+- ~3/4 oz (about 10 small twists) snacks, pretzels (22 g) 🟡
 - 2 1/2 Tbsp nonfat Greek yogurt (40 g) 🟡
 - 1/2 tsp mustard, prepared (3 g)
 - 1 tsp pasteurized honey (7 g) 🟡
@@ -42,12 +42,13 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
+- ~3/4 oz (about 10 small twists) snacks, pretzels (22 g) — other ingredient: hard pretzels — crunchy and salty; may be hard to eat with mouth sores or swallowing problems (D55, like popcorn)
 - 2 1/2 Tbsp nonfat Greek yogurt (40 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
 - 1 tsp pasteurized honey (7 g) — other ingredient: raw/unpasteurized honey is a common neutropenia exclusion — buy pasteurized
 
 Handling:
 
-- **Honey:** commercially pasteurized honey only (check the label). Raw or unpasteurized honey is out.
+- **Honey:** this recipe was audited with commercially pasteurized honey (check the label). Whether raw or unpasteurized honey is acceptable is a question for the care team (it is on the user's double-check list), so use pasteurized honey unless they say otherwise.
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **No-cook dish:** assemble it right before eating and eat it right away. Don't leave it out more than 2 hours (1 hour above 90 °F). Refrigerate any leftovers at once and eat them within 1 day; frozen treats stay frozen.
 

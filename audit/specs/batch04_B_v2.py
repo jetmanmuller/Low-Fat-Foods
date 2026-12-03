@@ -454,7 +454,7 @@ RECIPES = [
             I("1 Tbsp parsley, dried (1.6 g)", "02029", 1.6),
             I("1 tsp basil, dried (0.7 g)", "02003", 0.7),
             I("1/2 tsp pepper, white (1.2 g)", "02032", 1.2),
-            I("1 tsp zest (dried) lemon peel, raw (2 g)", "09156", 2),
+            I("2 g fresh lemon zest from a scrubbed lemon (weighed BEFORE drying; use all of it)", "09156", 2),
         ],
         steps=["Mix and store airtight. Dry the lemon zest at 200 °F for 20 min first. The bulk is garlic powder (0.73 % fat) and onion powder (1.04 %), which are the lowest-fat dried seasonings.", "The dried herbs add flavor at about 4–5 % fat. Lemon peel is dried in a low oven.", "Avoid the seed spices: celery seed, mustard seed, cumin, coriander seed, nutmeg and mace are 15–36 % fat."],
     ),
@@ -489,7 +489,7 @@ RECIPES = [
         category="sauces-and-condiments", servings=6, serving_desc="1 tsp (~2 g)",
         origin="Agent B (B3–B8)", source_url="research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods",
         ingredients=[
-            I("1 Tbsp zest, dried lemon peel, raw (6 g)", "09156", 6),
+            I("6 g fresh lemon zest from a scrubbed lemon (weighed BEFORE drying; use all of it)", "09156", 6),
             I("1 tsp pepper, black (2.3 g)", "02030", 2.3),
             I("1 tsp garlic powder (3.1 g)", "02020", 3.1),
         ],

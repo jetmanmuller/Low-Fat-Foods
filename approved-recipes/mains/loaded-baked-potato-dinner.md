@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.304 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 1.954 g) · saturated fat 0.45 g · cholesterol 9.0 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -22,7 +22,7 @@
 - 1 large russet potatoes, russet (300 g)
 - 1/2 cup canned, with liquid beans, black turtle (130 g)
 - 1/4 cup canned whole-kernel corn, drained (60 g weighed after draining)
-- 1/4 cup jarred salsa, ready-to-serve (60 g)
+- 1/4 cup jarred salsa, ready-to-serve (60 g) 🟡
 - 1/4 cup shredded nonfat mozzarella cheese, mozzarella (30 g)
 - 2 1/2 Tbsp fat-free sour cream (40 g)
 - 1/8 tsp chili powder (0.3 g)
@@ -49,7 +49,9 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 1/4 cup jarred salsa, ready-to-serve (60 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
 
 Handling:
 

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
-| **Servings** | 4 — ≈ ¾ cup noodles + vegetables |
+| **Servings** | 4 — ≈ ¾ cup noodles + vegetables (1/4 of the batch) |
 | **One serving is** | 1/4 of the whole batch (≈ 242 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 2.54 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B2) — auditor-revised |
@@ -26,7 +26,7 @@
 - 1/4 cup sliced scallions 🟡
 - 3 garlic cloves
 - 1 Tbsp grated ginger
-- 3 Tbsp tamari or low-sodium soy sauce
+- 3 Tbsp tamari (the audited form; another soy sauce needs a new fat count)
 - 1 Tbsp rice vinegar
 - 1 tsp cornstarch
 - 1 tsp sugar or honey
@@ -42,7 +42,7 @@
 
 ## Label checks (when shopping)
 
-- **3 Tbsp tamari or low-sodium soy sauce** — low-sodium soy sauce, 0 g fat, no sesame oil
+- **3 Tbsp tamari (the audited form; another soy sauce needs a new fat count)** — low-sodium soy sauce, 0 g fat, no sesame oil
 
 ## Auditor changes vs. the submitted version
 
@@ -75,7 +75,7 @@ Handling:
 | 1/4 cup sliced scallions | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
 | 3 garlic cloves | 9 | Garlic, raw (`11215`) | 0.50 | 0.045 |
 | 1 Tbsp grated ginger | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
-| 3 Tbsp tamari or low-sodium soy sauce | 54.0 | Soy sauce made from soy (tamari) (`16124`) | 0.10 | 0.054 |
+| 3 Tbsp tamari (the audited form; another soy sauce needs a new fat count) | 54.0 | Soy sauce made from soy (tamari) (`16124`) | 0.10 | 0.054 |
 | 1 Tbsp rice vinegar | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 1 tsp cornstarch | 2.7 | Cornstarch (`20027`) | 0.05 | 0.001 |
 | 1 tsp sugar or honey | 4.2 | Sugars, granulated (`19335`) | 0.00 | 0.000 |

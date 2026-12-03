@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.170 g total fat** per serving · saturated fat 0.45 g · cholesterol 93.8 mg
 
-**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 3 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -52,6 +52,7 @@
 
 - 6 oz haddock fillet fish, haddock (170 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
 - 2 1/2 Tbsp nonfat Greek yogurt (40 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+- (recipe) — The thin egg-white coating on the fish can't be probed to 160 °F with a thermometer (D56/B23). 'Dry and crisp, no wet egg white' is only a cooking cue. The fish itself is checked to 145 °F. Allowed under 'all other ingredients are ok', but please confirm.
 
 Handling:
 

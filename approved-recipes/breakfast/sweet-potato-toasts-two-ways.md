@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.573 g total fat** per serving · saturated fat 0.19 g · cholesterol 6.0 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -24,7 +24,7 @@
 - 1 tsp syrups, maple (5 g)
 - pinch cinnamon, ground (0.3 g)
 - 3 large egg whites (99 g)
-- 2 Tbsp jarred salsa, ready-to-serve (30 g)
+- 2 Tbsp jarred salsa, ready-to-serve (30 g) 🟡
 
 ## Method
 
@@ -47,6 +47,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 1/3 cup nonfat cottage cheese (85 g) — other ingredient: nonfat cottage cheese — a soft cheese; pasteurized, sealed, refrigerated tubs only (some neutropenic diets limit soft cheeses)
+- 2 Tbsp jarred salsa, ready-to-serve (30 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
 
 Handling:
 

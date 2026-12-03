@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.913 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 2.814 g) · saturated fat 0.59 g · cholesterol 54.8 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
 
 > ⚠️ **Near the limit** (2.913 of 3 g). Measure portions and add nothing extra.
 
@@ -25,7 +25,7 @@
 - 1/4 cup raw rice, white (55 g)
 - 1/2 large red pepper (80 g)
 - 1/2 small onion (60 g)
-- 1/4 cup jarred salsa (60 g)
+- 1/4 cup jarred salsa (60 g) 🟡
 - 2 tsp bottled lime juice, canned or bottled (10 g)
 - scant 1/4 tsp chili powder (0.4 g)
 - scant 1/4 tsp garlic powder (0.5 g)
@@ -52,6 +52,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 2.6 oz raw chicken breast (75 g) — cholesterol: poultry — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+- 1/4 cup jarred salsa (60 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
 
 Handling:
 

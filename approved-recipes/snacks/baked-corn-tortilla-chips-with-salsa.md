@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.850 g total fat** per serving · saturated fat 0.13 g · cholesterol 0.0 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 > ⚠️ **Near the limit** (0.850 of 1 g). Measure portions and add nothing extra.
 
@@ -22,7 +22,7 @@
 ## Ingredients
 
 - 1 corn tortilla (6-inch) (26 g)
-- 1/4 cup jarred salsa, ready-to-serve (60 g)
+- 1/4 cup jarred salsa, ready-to-serve (60 g) 🟡
 - 1/2 tsp bottled lime juice, canned or bottled (3 g)
 - pinch salt, table (0.2 g)
 
@@ -40,7 +40,9 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 1/4 cup jarred salsa, ready-to-serve (60 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
 
 Handling:
 

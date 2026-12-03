@@ -238,7 +238,7 @@ HANDLING = [
     (lambda n, c: n == "16427", "**Tofu:** buy sealed, pasteurized tofu; cook it until steaming hot."),
     (lambda n, c: n[:2] == "12", "**Nuts:** use roasted, shelled nuts from a sealed package and cook or bake them into the dish, not sprinkled on raw afterwards."),
     (lambda n, c: n == "11439", "**Sauerkraut:** canned (heat-processed) only; refrigerated raw or live-culture sauerkraut is out."),
-    (lambda n, c: n == "19296", "**Honey:** commercially pasteurized honey only (check the label). Raw or unpasteurized honey is out."),
+    (lambda n, c: n == "19296", "**Honey:** this recipe was audited with commercially pasteurized honey (check the label). Whether raw or unpasteurized honey is acceptable is a question for the care team (it is on the user's double-check list), so use pasteurized honey unless they say otherwise."),
     (lambda n, c: n in ("01085", "01118", "01314", "01097", "01014", "01256", "01180", "19867", "01186", "42304", "19235"), "**Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ)."),
     (lambda n, c: n in ("09153", "09161", "09209", "09207", "09016", "09130", "09273", "11886", "43382"), "**Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs."),
     (lambda n, c: c == "PRECOOKED", "**Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F."),

@@ -11,7 +11,7 @@ Soft-serve texture from frozen fruit alone — no cocoa, no whipped topping.
 | | |
 |---|---|
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 3 — ½ cup (≈ 130 g) |
+| **Servings** | 3 — ½ cup (1/3 of the batch) |
 | **One serving is** | 1/3 of the whole batch (≈ 132 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.65 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent C (C2) (Recipe 8, plain alternative) — auditor-revised |

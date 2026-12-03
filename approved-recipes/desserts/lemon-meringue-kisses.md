@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 12 — 3 kisses |
+| **Servings** | 12 — 3 kisses (1/12 of the batch) |
 | **One serving is** | 1/12 of the whole batch (≈ 28 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.98 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B2) + Agent D (D5) |

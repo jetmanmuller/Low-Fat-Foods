@@ -4,12 +4,12 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.369 g total fat** per serving · saturated fat 0.03 g · cholesterol 0.0 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
 | **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
-| **Servings** | 1 — 1 plate (~240 g) |
+| **Servings** | 1 — 1 plate (the whole recipe) |
 | **One serving is** | 1/1 of the whole batch (≈ 224 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 2.63 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
@@ -23,7 +23,7 @@
 - 12 g canned spinach, drained (replaces fresh spinach)
 - 2 Tbsp chopped onions, raw (20 g)
 - 1/4 cup chopped tomatoes, red (45 g)
-- 1 Tbsp salsa, ready-to-serve (18 g)
+- 1 Tbsp salsa, ready-to-serve (18 g) 🟡
 - 2 Tbsp water for the pan (30 g)
 
 ## Method
@@ -45,7 +45,9 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 1 Tbsp salsa, ready-to-serve (18 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
 
 Handling:
 

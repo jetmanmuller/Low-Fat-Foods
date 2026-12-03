@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | **Category** | Sauces, Dressings & Condiments — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 13 — 1 tsp (~1.7 g) |
+| **Servings** | 13 — 1 tsp (1/13 of the batch) |
 | **One serving is** | 1/13 of the whole batch (≈ 2 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.97 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
@@ -24,7 +24,7 @@
 - 1 Tbsp parsley, dried (1.6 g)
 - 1 tsp basil, dried (0.7 g)
 - 1/2 tsp pepper, white (1.2 g)
-- 1 tsp zest (dried) lemon peel, raw (2 g)
+- 2 g fresh lemon zest from a scrubbed lemon (weighed BEFORE drying; use all of it)
 
 ## Method
 
@@ -57,7 +57,7 @@ Handling:
 | 1 Tbsp parsley, dried (1.6 g) | 1.6 | Spices, parsley, dried (`02029`) | 5.48 | 0.088 |
 | 1 tsp basil, dried (0.7 g) | 0.7 | Spices, basil, dried (`02003`) | 4.07 | 0.028 |
 | 1/2 tsp pepper, white (1.2 g) | 1.2 | Spices, pepper, white (`02032`) | 2.12 | 0.025 |
-| 1 tsp zest (dried) lemon peel, raw (2 g) | 2 | Lemon peel, raw (`09156`) | 0.30 | 0.006 |
+| 2 g fresh lemon zest from a scrubbed lemon (weighed BEFORE drying; use all of it) | 2 | Lemon peel, raw (`09156`) | 0.30 | 0.006 |
 | **Whole batch** | **22** | | | **0.290** |
 | **Per serving (÷ 13)** | **≈ 2** | | | **0.022** |
 

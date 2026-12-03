@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.480 g total fat** per serving · saturated fat 0.11 g · cholesterol 0.0 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -23,7 +23,7 @@
 - 120 g (⅔ cup) cooked red kidney beans, drained
 - 80 g (½ cup) chopped onion
 - 1/4 tsp salt
-- 1 Tbsp lime juice, squeezed at home from a washed whole lime and simmered in the pan (never added raw)
+- 1 Tbsp lime juice, squeezed at home from a washed whole lime and simmered in the pan (never added raw) 🟡
 - 1/2 tsp (2.4 g) plain hot sauce (e.g. Tabasco)
 - 1 Tbsp (15 g) water
 
@@ -49,7 +49,9 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 1 Tbsp lime juice, squeezed at home from a washed whole lime and simmered in the pan (never added raw) — other ingredient: juice squeezed at home from a scrubbed lime, then simmered in the dish; the user's rule names pasteurized juice, and bottled pasteurized lime juice is the swap (D55)
 
 Handling:
 

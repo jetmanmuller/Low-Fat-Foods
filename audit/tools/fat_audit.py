@@ -537,6 +537,29 @@ def badge(v, r=None):
             "NO-DATA": "⚫ **INSUFFICIENT DATA** (an ingredient has no USDA fat value)"}[v]
 
 
+_SERV_G = _re.compile(r"\s*\((?:about|~|≈)?\s*[\d.]+\s*g(?:,\s*|\))|(?:about|~|≈)\s*[\d.]+\s*g,?\s*", _re.I)
+
+
+def serving_text(r):
+    """A84: serving descriptions show volume/count/fraction only. Gram figures in them were raw-input
+    estimates, not finished weights, so they are removed. The 'How to portion' line gives the weigh-and-divide rule."""
+    if r.slug in SERVING_OVERRIDES:
+        return SERVING_OVERRIDES[r.slug]
+    t = _SERV_G.sub(lambda m: " (" if m.group(0).rstrip().endswith(",") and "(" in m.group(0) else "", r.serving_desc or "")
+    t = _re.sub(r"\(\s*\)", "", t)
+    t = _re.sub(r"\(\s*", "(", t)
+    t = _re.sub(r"\s{2,}", " ", t).strip(" ,") or f"1/{r.servings} of the batch"
+    if r.servings > 1 and not _re.search(r"of (the )?(batch|pot|pan|skillet|recipe|tray|loaf)|\b1/\d|[¼½⅓⅙⅛]\s*(of|the)", t):
+        t += f" (1/{r.servings} of the batch)"
+    return t
+
+
+SERVING_OVERRIDES = {
+    "adzuki-bean-rice-bowl-pico": "1/4 of the batch: divide the beans, the rice and the pico each into 4 equal parts",
+    "egg-white-garden-scramble": "1 plate (the whole recipe)",
+}
+
+
 def _grams_cell(x):
     """B21: weights under 10 g get 2 decimals so per-line fat can be reproduced from the table."""
     if x >= 10:
@@ -612,7 +635,7 @@ def render_recipe(r: Recipe):
     out += [
         "| | |", "|---|---|",
         f"| **Category** | {CATEGORY_TITLES.get(r.category, r.category)} — counts as a {course_label(r)} |",
-        f"| **Servings** | {r.servings} — {r.serving_desc} |",
+        f"| **Servings** | {r.servings} — {serving_text(r)} |",
         f"| **One serving is** | 1/{g(r.servings, 0) if float(r.servings).is_integer() else r.servings} of the whole batch "
         f"(≈ {g(t['g'], 0)} g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb "
         f"water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; "
@@ -704,7 +727,7 @@ def render_index(approved):
             warn = " ⚠️" if r.near_limit() else ""
             chk = " 🟡" if rules_v2.check_items(r, usda()) else ""
             out.append(f"| [{r.title}]({cat}/{r.slug}.md){chk} | {course_label(r)} | {tier} {r.screened_fat():.3f} g{warn} | "
-                       f"{g(t['sat'])} g | {g(t['chol'], 0)} mg | {r.serving_desc} | {r.origin.split(' — ')[0]} |")
+                       f"{g(t['sat'])} g | {g(t['chol'], 0)} mg | {serving_text(r)} | {r.origin.split(' — ')[0]} |")
         out.append("")
     out += [DISCLAIMER, ""]
     return "\n".join(out)
