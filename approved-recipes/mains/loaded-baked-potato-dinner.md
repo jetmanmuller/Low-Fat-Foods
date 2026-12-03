@@ -1,10 +1,10 @@
 # Loaded Baked Potato Dinner
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `5154d94`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `22931ef`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.684 g total fat** per serving · saturated fat 0.34 g · cholesterol 9.0 mg
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.304 g total fat** per serving (screened basis: cooked/dry cross-check and the 0.5 g/100 g floor for zero-listed fat-free products; as-listed basis 1.954 g) · saturated fat 0.45 g · cholesterol 9.0 mg
 
 **Food rules:** ✅ every ingredient is allowed under the user's rules.
 
@@ -13,17 +13,17 @@
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 1 — 1 large potato + toppings + green beans |
 | **One serving is** | 1/1 of the whole batch (≈ 720 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 1.32 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Fat budget left** | 0.70 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/4 cup canned corn (27%), 2/3 cup canned (27%), 1/2 cup canned (22%) |
+| **Biggest fat contributors** | 1/4 cup canned whole-kernel corn (37%), 2/3 cup canned (24%), 1/2 cup canned (19%) |
 
 ## Ingredients
 
 - 1 large russet potatoes, russet (300 g)
 - 1/2 cup canned, with liquid beans, black turtle (130 g)
-- 1/4 cup canned corn, sweet (60 g)
+- 1/4 cup canned whole-kernel corn, drained (60 g weighed after draining)
 - 1/4 cup jarred salsa, ready-to-serve (60 g)
 - 1/4 cup shredded nonfat mozzarella cheese, mozzarella (30 g)
 - 2 1/2 Tbsp fat-free sour cream (40 g)
@@ -40,6 +40,10 @@
 
 - **1/4 cup jarred salsa** — jarred salsa, 0 g fat, no oil in ingredient list
 - **2 1/2 Tbsp fat-free sour cream (40 g)** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)
+
+## Auditor changes vs. the submitted version
+
+- Auditor (A71): the method drains the corn, so it is now counted as drained canned corn (11172), weighed after draining.
 
 ## Notes
 
@@ -61,13 +65,15 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 large russet potatoes, russet (300 g) | 300.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.240 |
 | 1/2 cup canned, with liquid beans, black turtle (130 g) | 130.0 | Beans, black turtle, mature seeds, canned (`16018`) | 0.29 | 0.377 |
-| 1/4 cup canned corn, sweet (60 g) | 60.0 | Corn, sweet, yellow, canned, no salt added, solids and liquids (`11771`) | 0.77 | 0.462 |
+| 1/4 cup canned whole-kernel corn, drained (60 g weighed after draining) | 60.0 | Corn, sweet, yellow, canned, whole kernel, drained solids (`11172`) | 1.22 | 0.732 |
 | 1/4 cup jarred salsa, ready-to-serve (60 g) | 60.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.102 |
 | 1/4 cup shredded nonfat mozzarella cheese, mozzarella (30 g) | 30.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
 | 2 1/2 Tbsp fat-free sour cream (40 g) | 40.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
 | 1/8 tsp chili powder (0.3 g) | 0.3 | Spices, chili powder (`02009`) | 14.28 | 0.043 |
 | 2/3 cup canned, drained beans, snap (100 g) | 100.0 | Beans, snap, green, canned, regular pack, drained solids (`11056`) | 0.46 | 0.460 |
-| **Whole batch** | **720** | | | **1.684** |
-| **Per serving (÷ 1)** | **≈ 720** | | | **1.684** |
+| **Whole batch** | **720** | | | **1.954** |
+| **Per serving (÷ 1)** | **≈ 720** | | | **1.954** |
+
+**Cooked/dry cross-check:** 2.304 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

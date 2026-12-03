@@ -60,3 +60,4 @@ ndb,description,rule,reason
 09298,"Raisins, seedless",CHECK,"other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish"
 09291,"Plums, dried (prunes), uncooked",CHECK,"other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish"
 09032,"Apricots, dried, sulfured, uncooked",CHECK,"other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish"
+19867,"Ice creams, vanilla, fat free",CHECK,"other ingredient: fat-free ice cream — sealed, commercially packaged hard ice cream only (never soft-serve); fat is screened at 0.5 g/100 g because a 0 g label is rounded"

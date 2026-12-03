@@ -948,7 +948,7 @@ RECIPES = [
             I("1/2 Tbsp grated ginger root, raw (3 g)", "11216", 3),
             I("1/2 Tbsp cornstarch (4 g)", "20027", 4),
         ],
-        steps=["Simmer the crushed pineapple, brown sugar and grated ginger with the cornstarch slurry 3 min until glossy.", "Spoon it warm over the fat-free vanilla ice cream.", "Ice cream condition (E4 ruling): the label must say 0 g fat, and the ingredients must start with skim/nonfat milk, with no cream, oil or mono-/diglycerides.", "Proxy check: even counting the ice cream at 0.5 g/100 g, the total is 284 × 0.005 = 1.42 g, plus 0.22 g for the sauce, = 1.64 g / 4 ≈ 0.41 g per serving, so it still passes."],
+        steps=["Simmer the crushed pineapple, brown sugar and grated ginger 3 min, with the cornstarch stirred smooth into a few spoonfuls of the measured pineapple juice first (no extra water), until glossy.", "Spoon it warm over the fat-free vanilla ice cream.", "Ice cream condition (E4 ruling): the label must say 0 g fat, and the ingredients must start with skim/nonfat milk, with no cream, oil or mono-/diglycerides.", "Proxy check: even counting the ice cream at 0.5 g/100 g, the total is 284 × 0.005 = 1.42 g, plus 0.22 g for the sauce, = 1.64 g / 4 ≈ 0.41 g per serving, so it still passes."],
         changes=["Fat-free ice cream is conditional (E4): label 0 g fat, skim/nonfat milk first, no cream, oil or mono- and diglycerides. Stress test: counting the ice cream at 0.5 g/100 g instead of USDA 0.00 gives 0.41 g per serving — still passes."],
     ),
     Recipe(
@@ -1142,6 +1142,8 @@ RECIPES = [
             I("1/4 tsp salt, table (1.5 g)", "02047", 1.5),
             I("1/4 tsp garlic powder (0.8 g)", "02020", 0.8),
         ],
+        course="snack",
+        changes=['Auditor (A72): counted as a side dish (≤ 1 g), not a complete meal; add it to a meal and count both.'],
         steps=["Grate the russets and squeeze them very dry in a towel. Toss with the onion, salt and garlic powder.", "Press thin onto parchment and bake at 450 °F for 25 min. Flip in sections and bake 10 min more until crisp."],
     ),
     Recipe(
@@ -1156,6 +1158,8 @@ RECIPES = [
             I("1/2 cup diced tomatoes, red (90 g)", "11529", 90),
             I("1/4 tsp salt, table (1.5 g)", "02047", 1.5),
         ],
+        course="snack",
+        changes=['Auditor (A72): two small egg-white cups are counted as a side/snack (≤ 1 g), not a complete meal; add them to a meal and count both.'],
         steps=["Line a 12-cup muffin tin with parchment or silicone liners (no spray).", "Divide the spinach, red pepper, onion and tomato among the cups. Whisk the whites with the salt and pour over.", "Bake at 350 °F for 20 min until set."],
     ),
     Recipe(

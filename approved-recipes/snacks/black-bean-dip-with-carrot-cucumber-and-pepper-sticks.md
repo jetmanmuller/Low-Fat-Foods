@@ -1,27 +1,29 @@
 # Black Bean Dip with Carrot, Cucumber & Pepper Sticks
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `5154d94`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `22931ef`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.774 g total fat** per serving · saturated fat 0.15 g · cholesterol 0.0 mg
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.868 g total fat** per serving (screened basis: cooked/dry cross-check and the 0.5 g/100 g floor for zero-listed fat-free products; as-listed basis 0.837 g) · saturated fat 0.17 g · cholesterol 0.0 mg
 
 **Food rules:** ✅ every ingredient is allowed under the user's rules.
+
+> ⚠️ **Near the limit** (0.868 of 1 g). Measure portions and add nothing extra.
 
 | | |
 |---|---|
 | **Category** | Snacks — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 1 — 1/3 cup dip + 1 1/2 cups vegetables |
-| **One serving is** | 1/1 of the whole batch (≈ 336 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 0.23 g of this snack / dessert / side's 1 g |
+| **Servings** | 1 — about 1/4 cup dip + 1 1/2 cups vegetables |
+| **One serving is** | 1/1 of the whole batch (≈ 306 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.13 g of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/3 cup (34%), 1/3 pepper peppers (19%), 1 medium carrot (60 g) (19%) |
+| **Biggest fat contributors** | 1/4 cup canned black beans (39%), 1/3 pepper peppers (18%), 1 medium carrot (60 g) (17%) |
 
 ## Ingredients
 
-- 1/3 cup, drained beans, black turtle (90 g)
+- 1/4 cup canned black beans, drained (60 g weighed after draining; counted at the cooked black-bean value as a drained-bean proxy)
 - 2 Tbsp jarred salsa, ready-to-serve (30 g)
 - 1 tsp bottled lime juice, canned or bottled (5 g)
 - 1/8 tsp garlic powder (0.3 g)
@@ -39,6 +41,10 @@
 
 - **2 Tbsp jarred salsa** — jarred salsa, 0 g fat, no oil in ingredient list
 
+## Auditor changes vs. the submitted version
+
+- Auditor (A71 follow-up): drained black beans are now counted at the cooked black-bean value (16015) instead of 16018, which is canned beans with their liquid. Beans trimmed 90 → 60 g to keep a margin under the 1 g limit.
+
 ## Notes
 
 - Proposer's double-check notes: jarred salsa: shelf-stable only, not refrigerated fresh salsa
@@ -50,6 +56,7 @@
 Handling:
 
 - **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 
@@ -57,7 +64,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1/3 cup, drained beans, black turtle (90 g) | 90.0 | Beans, black turtle, mature seeds, canned (`16018`) | 0.29 | 0.261 |
+| 1/4 cup canned black beans, drained (60 g weighed after draining; counted at the cooked black-bean value as a drained-bean proxy) | 60.0 | Beans, black, mature seeds, cooked, boiled, without salt (`16015`) | 0.54 | 0.324 |
 | 2 Tbsp jarred salsa, ready-to-serve (30 g) | 30.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.051 |
 | 1 tsp bottled lime juice, canned or bottled (5 g) | 5.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.012 |
 | 1/8 tsp garlic powder (0.3 g) | 0.3 | Spices, garlic powder (`02020`) | 0.73 | 0.002 |
@@ -65,7 +72,9 @@ Handling:
 | 1 medium carrot (60 g) | 60.0 | Carrots, raw (`11124`) | 0.24 | 0.144 |
 | 1/2 cucumber (100 g) | 100.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.110 |
 | 1/3 pepper peppers, sweet (50 g) | 50.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.150 |
-| **Whole batch** | **336** | | | **0.774** |
-| **Per serving (÷ 1)** | **≈ 336** | | | **0.774** |
+| **Whole batch** | **306** | | | **0.837** |
+| **Per serving (÷ 1)** | **≈ 306** | | | **0.837** |
+
+**Cooked/dry cross-check:** 0.868 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.
