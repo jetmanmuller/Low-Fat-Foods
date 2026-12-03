@@ -35,16 +35,18 @@
 ## Method
 
 1. Heat the oven to 375 °F and line a pan with parchment (no oil or spray).
-2. Keep the raw meat cold and on its own board; wash hands, board, knife and the thermometer probe after touching it. Mix the fat-free ground turkey with the egg white, crushed corn flakes, finely chopped onion, grated carrot, garlic powder, pepper and half the salt. Shape into 4 equal mini loaves and brush the tops with the ketchup.
-3. Bake 25–30 min, until a thermometer in the center of the thickest loaf reads 165 °F (ground poultry with egg white).
-4. Scrub the produce under running water with a clean brush. Meanwhile cube the potatoes, skin on (weighed raw with skin, matching the USDA item), and boil them in a separate pot of plain water until tender. Drain (water discarded) and mash with the skim milk and the rest of the salt.
-5. Heat the drained canned green beans (canning liquid discarded) until steaming.
-6. Serve 2 loaves each, and divide the mash and the green beans into 2 equal portions by weight.
+2. Scrub the produce under running water with a clean brush. Finely chop the onion and grate the carrot, and set them aside. Cube the potatoes, skin on (weighed raw with skin, matching the USDA item), and keep them apart from the raw meat (A126: all produce is prepared before the raw turkey comes out).
+3. Keep the raw meat cold and on its own board, with its own bowl and tools. Mix the fat-free ground turkey with the egg white, crushed corn flakes, onion, carrot, garlic powder, pepper and half the salt. Shape into 4 equal mini loaves, brush the tops with the ketchup, and wash hands, bowl, board, tools and the thermometer probe.
+4. Bake 25–30 min, until a thermometer in the center of the thickest loaf reads 165 °F (ground poultry with egg white).
+5. Meanwhile boil the potatoes in a separate pot of plain water until tender. Drain (water discarded) and mash with the skim milk and the rest of the salt.
+6. Heat the drained canned green beans (canning liquid discarded) until steaming.
+7. Serve 2 loaves each, and divide the mash and the green beans into 2 equal portions by weight.
 
 **How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 2 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 
+- **170 g fat-free ground turkey breast (raw)** — fat-free ground turkey breast; check the package says fat free (SR28 05662 is a generic proxy, A126)
 - **33 g egg whites (raw weight)** — 100% egg whites — never whole eggs or yolk
 - **15 g corn flakes** — plain corn flakes (not frosted/with nuts)
 - **30 g ketchup** — ketchup, 0 g fat

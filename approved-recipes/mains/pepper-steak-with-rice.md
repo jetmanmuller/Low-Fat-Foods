@@ -33,12 +33,12 @@
 
 ## Method
 
-1. Cook the rice in the counted 150 g water until tender and absorbed (fresh, eat hot).
-2. Keep the raw meat cold and on its own board; wash hands, board, knife and the thermometer probe after touching it. Trim every bit of visible fat from the beef, weigh 55 g, and slice it across the grain into thin strips.
-3. Scrub the produce under running water with a clean brush. Slice the green pepper and onion; grate the ginger and mince the garlic.
-4. Simmer the pepper, onion, ginger and garlic in the broth in a nonstick pan, covered, 5 min.
-5. Add the beef strips in one layer and simmer, turning, 3–4 min, until no longer red and a thermometer pushed into a stack of strips reads 145 °F. Take the pan off the heat and let it stand 3 min.
-6. Stir the cornstarch into the counted 15 g cold water with the tamari and pepper, stir it in, and bring back to a boil until glossy. Serve over the rice.
+1. Heat the oven to 400 °F and line a small pan with parchment (no oil or spray). Cook the rice in the counted 150 g water until tender and absorbed (fresh, eat hot).
+2. Scrub the produce under running water with a clean brush. Slice the green pepper and onion; grate the ginger and mince the garlic. Set them aside before touching the raw meat.
+3. Keep the raw meat cold and on its own board. Trim every bit of visible fat from the beef, weigh 55 g as one piece about 1 inch thick, and lay it on the lined pan. Wash hands, board, knife and the thermometer probe afterwards.
+4. Roast the beef about 12–18 min, until a thermometer in the thickest part reads 145 °F (A126). Let it rest 3 min, then slice it thinly across the grain with a clean knife on a clean board.
+5. Meanwhile simmer the pepper, onion, ginger and garlic in the broth in a nonstick pan, covered, 5 min.
+6. Stir the cornstarch into the counted 15 g cold water with the tamari and pepper, stir it into the vegetables, and bring back to a boil until glossy. Add the sliced cooked beef, toss to warm through, and serve over the rice.
 
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
