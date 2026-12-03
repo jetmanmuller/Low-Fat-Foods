@@ -149,6 +149,7 @@ LEGUME_DRY = {
     "20029": ("20028", 3.03),   # couscous — SR28 household weight: 1 cup dry (173 g) yields 528 g cooked
     "20115": ("20114", 2.0),    # soba — ~2 oz dry -> 1 cup (114 g) cooked (B8); conservative
     "20134": ("20133", 2.4),    # rice noodles — no SR28 yield; 2.4 assumed (lower yield = more conservative)
+    "16326": ("16024", DRY_YIELD),  # canned low-sodium great northern: SR28 form (solids+liquid vs drained) unstated (A96/D67)
 }
 
 # Forward direction (v2, C23): a DRY input is also counted at its SR28 cooked value x yield, because for some
@@ -160,6 +161,7 @@ DRY_TO_COOKED = {
     "20028": ("20029", 3.03),   # couscous, from the SR28 household weights (see above)
     "16069": ("16070", DRY_YIELD), "16049": ("16050", DRY_YIELD), "16014": ("16015", DRY_YIELD),
     "16001": ("16002", DRY_YIELD), "16032": ("16033", DRY_YIELD), "16027": ("16028", DRY_YIELD),
+    "16085": ("16086", DRY_YIELD),  # split peas (B27)
 }
 
 CONDITIONAL_NDB = {

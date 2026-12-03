@@ -254,7 +254,7 @@
  },
  "tilapia-sweet-potato-tomato-bowl": {
   "notes": [
-   "**Lower-cholesterol option (C36, E-verified):** use 110 g raw Pacific cod (USDA 15019) in place of the tilapia, same weight, cooked to 145 °F. Per serving it then comes to **1.042 g fat, 0.233 g saturated fat and 52 mg cholesterol**, still within the limit. Cod also cuts the fat by more than half; whether to use it is your call or your care team's. Cook the cod by thermometer, not by the timing written for the original protein: cod pieces may need longer, so check that the thickest piece reaches 145 °F. Fish allergy and the raw-fish handling rules (cold, separate board, wash hands and tools) apply. (A92)"
+   "**Lower-cholesterol option (C36, E-verified):** use 110 g raw Pacific cod (USDA 15019) in place of the tilapia, same weight, cooked to 145 °F. Per serving it then comes to **1.042 g fat, 0.233 g saturated fat and 52 mg cholesterol**, still within the limit, and protein drops by about 5 g (B27). Cod also cuts the fat by more than half; whether to use it is your call or your care team's. Cook the cod by thermometer, not by the timing written for the original protein: cod pieces may need longer, so check that the thickest piece reaches 145 °F. Fish allergy and the raw-fish handling rules (cold, separate board, wash hands and tools) apply. (A92)"
   ]
  },
  "cajun-red-beans-and-rice-with-lean-smoked-ham": {
@@ -274,7 +274,7 @@
  },
  "egg-white-and-tomato-breakfast-bagel-with-a-pear": {
   "notes": [
-   "**Lower-saturated-fat option (C36, E-verified):** use 30 g pasteurized plain nonfat (skim) yogurt as a spread or dip in place of the fat-free cream cheese, without straining it. Per serving it then comes to **1.834 g fat, 0.436 g saturated fat and 0.6 mg cholesterol** It swaps the cream cheese for yogurt, which is itself on the double-check list: buy pasteurized, sealed, refrigerated yogurt and ask the care team about live cultures (A92)."
+   "**Lower-saturated-fat option (C36, E-verified):** use 30 g pasteurized plain nonfat (skim) yogurt as a spread or dip in place of the fat-free cream cheese, without straining it. Per serving it then comes to **1.834 g fat, 0.436 g saturated fat and 0.6 mg cholesterol**, and protein drops by about 3 g (B27). It swaps the cream cheese for yogurt, which is itself on the double-check list: buy pasteurized, sealed, refrigerated yogurt and ask the care team about live cultures (A92)."
   ]
  },
  "skim-latte-steamer": {
@@ -322,5 +322,35 @@
  },
  "spice-blend-taco": {
   "leftovers": "**Storage:** keep the blend in a clean, dry, airtight jar made only from sealed commercial spices, and use a clean dry spoon. Add it before cooking where you can. Follow the care team's rules for dried spices. No shelf-life claim is made."
+ },
+ "smoky-split-pea-and-potato-soup-with-whole-wheat-pita": {
+  "notes": [
+   "Sodium (B27/D65): the proposer estimates about 874 mg per serving from generic USDA data, not a product label. E does not audit sodium. If the care team gives a sodium limit, check the labels on the broth, canned foods and fish.",
+   "Fiber (A96/D66): about 25 g per serving (generic USDA estimate). That is a lot of fiber; during chemotherapy, ask the care team or oncology dietitian whether it suits current symptoms such as diarrhea or cramping. A smaller portion lowers fat and fiber together.",
+   "Portioning (A98): weigh the cooked soup alone and divide it by 2. Serve half of the 64 g pita (32 g) on the side; don't weigh the pita in with the soup."
+  ]
+ },
+ "mild-pacific-cod-and-zucchini-curry-with-rice": {
+  "notes": [
+   "Sodium (B27/D65): the proposer estimates about 909 mg per serving from generic USDA data, not a product label. E does not audit sodium. If the care team gives a sodium limit, check the labels on the broth, canned foods and fish."
+  ]
+ },
+ "ginger-steamed-pollock-with-rice-noodles-and-carrot-zucchini": {
+  "notes": [
+   "Sodium (B27/D65/D67): the proposer estimates about 1265 mg per serving from generic USDA data, not a product label. The pollock (USDA 15066) is the largest single source, about 530 mg (42 %). Sodium varies by product, so check the labels on the fish, tamari and broth if the care team sets a limit. E does not audit sodium."
+  ],
+  "step_edits": [
+   [
+    "Peel the carrot and zucchini into ribbons with a vegetable peeler.",
+    "Peel the carrot. Then shave the carrot and the unpeeled zucchini into ribbons with a vegetable peeler (keep the zucchini skin, which matches the USDA item; D67)."
+   ]
+  ]
+ },
+ "white-bean-and-carrot-cassoulet-style-bake": {
+  "notes": [
+   "Sodium (B27/D65): the proposer estimates about 902 mg per serving from generic USDA data, not a product label. E does not audit sodium. If the care team gives a sodium limit, check the labels on the broth, canned foods and fish.",
+   "Bean-form check (B27/A96/D67): USDA 16326 (canned low-sodium great northern beans) does not say whether it covers solids and liquid or drained beans, but this recipe uses the beans with their liquid. To be conservative, the headline uses a **sensitivity scenario** that also counts the beans as dry great northern beans (16024) ÷ 2.4 and keeps the higher result: about 2.42 g per serving, against 2.17 g on 16326. This is a second generic model, not a proven upper bound. A real can's fat and solids-to-liquid split may differ, so check the label.",
+   "Fiber (A96/D66): about 21 g per serving (generic USDA estimate). That is a lot of fiber; during chemotherapy, ask the care team or oncology dietitian whether it suits current symptoms such as diarrhea or cramping. A smaller portion lowers fat and fiber together."
+  ]
  }
 }

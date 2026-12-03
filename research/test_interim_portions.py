@@ -21,7 +21,7 @@ class InterimPortionTests(unittest.TestCase):
                 self.assertRegex(text, r'\*\*How to portion[^\n]*')
                 self.assertRegex(text, rf'\*\*How to portion[^\n]*(?:1/{n}|into {n} equal portions)')
                 self.assertNotRegex(text, r'\*\*One serving is\*\* \|[^\n]*≈\s*\d+\s*g')
-        self.assertEqual(count, 220)
+        self.assertEqual(count, 222)
 
     def test_local_markdown_links_resolve(self):
         pages = [ROOT / 'README.md']

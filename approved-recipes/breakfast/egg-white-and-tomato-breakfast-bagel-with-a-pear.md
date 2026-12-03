@@ -1,6 +1,6 @@
 # Egg-White & Tomato Breakfast Bagel with a Pear
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c776eb`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `35025d1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -42,7 +42,7 @@
 ## Notes
 
 - Proposer's double-check notes: fat-free cream cheese: soft cheese; must be pasteurized
-- **Lower-saturated-fat option (C36, E-verified):** use 30 g pasteurized plain nonfat (skim) yogurt as a spread or dip in place of the fat-free cream cheese, without straining it. Per serving it then comes to **1.834 g fat, 0.436 g saturated fat and 0.6 mg cholesterol** It swaps the cream cheese for yogurt, which is itself on the double-check list: buy pasteurized, sealed, refrigerated yogurt and ask the care team about live cultures (A92).
+- **Lower-saturated-fat option (C36, E-verified):** use 30 g pasteurized plain nonfat (skim) yogurt as a spread or dip in place of the fat-free cream cheese, without straining it. Per serving it then comes to **1.834 g fat, 0.436 g saturated fat and 0.6 mg cholesterol**, and protein drops by about 3 g (B27). It swaps the cream cheese for yogurt, which is itself on the double-check list: buy pasteurized, sealed, refrigerated yogurt and ask the care team about live cultures (A92).
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
