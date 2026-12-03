@@ -1,0 +1,78 @@
+# Lemon Pacific Cod over Soft Polenta with Eggplant-Tomato Stew
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.370 g total fat** per serving · saturated fat 0.39 g · cholesterol 84.6 mg
+
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+
+| | |
+|---|---|
+| **Category** | Soups & Stews — counts as a meal (limit ≤ 3 g) |
+| **Servings** | 1 — 1 portion (whole recipe) |
+| **One serving is** | 1/1 of the whole batch (≈ 942 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.63 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Proposed by** | Agent C (C29/C30, v7), C7-E1 |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/9ba9a84/recipes/agent-C-v7-current-rules.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 55 g dry degermed yellow cornmeal (not whole-grain; not prepared polenta) (41%), 180 g raw boneless Pacific cod fillet (fresh or thawed) (31%), 140 g no-salt-added canned tomatoes with their juice (15%) |
+
+## Ingredients
+
+- 180 g raw boneless Pacific cod fillet (fresh or thawed) 🟡
+- 55 g dry degermed yellow cornmeal (not whole-grain; not prepared polenta)
+- 150 g eggplant with skin, trimmed (raw weight)
+- 140 g no-salt-added canned tomatoes with their juice
+- 4 g garlic, peeled
+- 12 g bottled pasteurized lemon juice
+- 0.4 g dried basil
+- 0.15 g ground black pepper
+- 400 g water (350 g for the polenta + 50 g for the stew)
+
+## Method
+
+1. Scrub intact eggplant and wash it before trimming/dicing. Peel/rinse/mince garlic. Keep RAW cod sealed and separate from produce/ready-to-eat food; use separate utensils/board, wash hands and surfaces after handling. Do not rinse raw fish. Weigh 180 g raw boneless edible Pacific cod, matched to source 15019.
+2. Bring 350 g of the listed water to a boil. Whisk in ALL 55 g DRY degermed cornmeal slowly; cook fully per its package, stirring until smooth and tender. Add only potable water if needed to avoid scorching; no butter, cream, salt or cheese.
+3. In a separate covered pan, simmer ALL eggplant, garlic, canned tomatoes INCLUDING measured juice, dried basil and the remaining 50 g water until eggplant is fully tender. Include all measured sauce in the meal.
+4. Put cod in a clean parchment-lined baking dish with ALL measured pasteurized lemon and pepper. Bake at 400°F (204°C) until the thickest part reaches 145°F (63°C) on a food thermometer; fish thickness, starting temperature and oven change timing. Inspect/remove bones with clean utensils; do not reuse raw-fish plate or utensils.
+5. Serve ALL fish and its measured lemon/pepper juices over ALL polenta with ALL vegetable stew as ONE complete meal. No bread, oil, extra sauce or garnish included. Follow shared prompt serving/refrigeration/leftover guidance; treating-center fish rules prevail.
+
+## Label checks (when shopping)
+
+- **140 g no-salt-added canned tomatoes with their juice** — no-salt-added canned tomatoes, 0 g fat, no oil
+
+## Notes
+
+- Proposer's double-check notes: Raw Pacific cod, 15019, cooked through to 145°F (63°C) · Packaged DRIED basil, parsley, dill, mint, thyme, rosemary, cumin, paprika, cinnamon, garlic/onion powders and black pepper · Peeled onion, peeled garlic and scrubbed/peeled fresh ginger
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 180 g raw boneless Pacific cod fillet (fresh or thawed) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+
+Handling:
+
+- **Raw fish or shellfish:** keep it cold and separate; cook to 145 °F (63 °C) — fish until opaque and it flakes with a fork, shrimp and scallops until opaque and firm; wash hands and tools afterwards.
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 180 g raw boneless Pacific cod fillet (fresh or thawed) | 180.0 | Fish, cod, Pacific, raw (may have been previously frozen) (`15019`) | 0.41 | 0.738 |
+| 55 g dry degermed yellow cornmeal (not whole-grain; not prepared polenta) | 55.0 | Cornmeal, degermed, enriched, yellow (`20022`) | 1.75 | 0.963 |
+| 150 g eggplant with skin, trimmed (raw weight) | 150.0 | Eggplant, raw (`11209`) | 0.18 | 0.270 |
+| 140 g no-salt-added canned tomatoes with their juice | 140.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.350 |
+| 4 g garlic, peeled | 4.0 | Garlic, raw (`11215`) | 0.50 | 0.020 |
+| 12 g bottled pasteurized lemon juice | 12.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.008 |
+| 0.4 g dried basil | 0.4 | Spices, basil, dried (`02003`) | 4.07 | 0.016 |
+| 0.15 g ground black pepper | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.005 |
+| 400 g water (350 g for the polenta + 50 g for the stew) | 400.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **942** | | | **2.370** |
+| **Per serving (÷ 1)** | **≈ 942** | | | **2.370** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

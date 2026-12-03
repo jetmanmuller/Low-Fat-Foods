@@ -11,7 +11,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 - ⚠️ 80 % of the limit or more: measure portions carefully
 - 🟡 contains an item on the user's [double-check list](../audit/USER_DOUBLE_CHECK.md)
 
-**362 recipes passed**: 118 meals and 244 snacks, desserts, sides, sauces and drinks. **135** include an item on the double-check list.
+**364 recipes passed**: 120 meals and 244 snacks, desserts, sides, sauces and drinks. **136** include an item on the double-check list.
 
 ## Breakfast
 
@@ -107,6 +107,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Black Bean Potato Tomato Chili with Rice](soups-and-stews/black-bean-potato-tomato-chili-with-rice.md) | meal (limit ≤ 3 g) | ✅ 2.126 g | 0.46 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), black-bean-potato-tomato-chili-rice |
 | [Cumin Lentil-Rice Vegetable Stew](soups-and-stews/cumin-lentil-rice-vegetable-stew.md) | meal (limit ≤ 3 g) | ✅ 2.135 g | 0.38 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), cumin-lentil-rice-vegetable-stew |
 | [Alaska Pollock & Sweet Corn Chowder (meal bowl)](soups-and-stews/alaska-pollock-and-sweet-corn-chowder.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.227 g | 0.53 g | 74 mg | about 2 cups | Agent B (B18, v2) |
+| [Lemon Pacific Cod over Soft Polenta with Eggplant-Tomato Stew](soups-and-stews/lemon-pacific-cod-over-soft-polenta-with-eggplant-tomato-stew.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.370 g | 0.39 g | 85 mg | 1 portion (whole recipe) | Agent C (C29/C30, v7), C7-E1 |
 | [Hearty Lentil-Vegetable Soup with French Bread](soups-and-stews/hearty-lentil-vegetable-soup-with-french-bread.md) | meal (limit ≤ 3 g) | ✅ 2.452 g ⚠️ | 0.47 g | 0 mg | ~2 cups soup + 1 slice bread (1/4 of batch) | Agent B (B17, v2) |
 | [Chicken Lentil Tomato Soup](soups-and-stews/chicken-lentil-tomato-soup.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.685 g ⚠️ | 0.47 g | 38 mg | entire recipe; no extras | Agent A (A51–A53, v2), chicken-lentil-tomato-soup |
 | [Chicken & White Bean Chili](soups-and-stews/chicken-and-white-bean-chili.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.884 g ⚠️ | 0.54 g | 54 mg | ~1 3/4 cups (1/4 of pot) | Agent B (B17, v2) |
@@ -159,6 +160,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Cod Kidney-Bean and Potato Bowl](mains/cod-kidney-bean-and-potato-bowl.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.923 g | 0.46 g | 60 mg | entire recipe, no extras | Agent A (A62/A68, v2), cod-kidney-bean-potato-bowl |
 | [Lemon-Dill Baked Cod with Roasted Potatoes & Green Beans](mains/lemon-dill-baked-cod-with-roasted-potatoes-and-green-beans.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.972 g | 0.43 g | 73 mg | whole plate | Agent B (B17, v2) |
 | [Cod with Couscous, Carrot and Red Pepper](mains/cod-with-couscous-carrot-and-red-pepper.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.021 g | 0.35 g | 69 mg | entire recipe, no extras | Agent A (A66/A67, v2), cod-couscous-carrot-pepper |
+| [Savory Egg-White Semolina with White-Bean Tomato-Carrot Ragout](mains/savory-egg-white-semolina-with-white-bean-tomato-carrot-ragout.md) | meal (limit ≤ 3 g) | ✅ 2.028 g | 0.32 g | 0 mg | 1 portion (whole recipe) | Agent C (C29/C30, v7), C7-E2 |
 | [Egg-White Shakshuka with Whole-Wheat French Bread](mains/egg-white-shakshuka-with-whole-wheat-french-bread.md) | meal (limit ≤ 3 g) | ✅ 2.128 g | 0.17 g | 0 mg | 1 skillet + bread | Agent B (B18, v2) |
 | [Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce](mains/oven-fish-and-chips-with-peas-and-yogurt-tartar-sauce.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.170 g | 0.45 g | 94 mg | whole plate | Agent B (B17, v2) |
 | [Crab & Pea 'Fried' Rice (no oil)](mains/crab-and-pea-fried-rice.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.171 g | 0.46 g | 97 mg | 1 large bowl | Agent B (B18, v2) |
