@@ -9,30 +9,30 @@ Swaps change only the ingredient: use the dried or canned item in the same metho
 at one third the weight, fresh mushrooms become canned, and spinach becomes canned spinach.
 The fat-after-swap number already includes the higher fat of dried herbs.
 
-**Summary:** 41 OK as written · 48 OK but on the double-check list · 45 need a swap.
+**Summary:** 48 OK as written · 41 OK but on the double-check list · 45 need a swap.
 
 | Group | Recipe | Fat g/serving now | After swap | Status | Swaps | Double-check |
 |---|---|---:|---:|---|---|---|
-| meals | Egg-White Garden Scramble | 0.426 | 0.384 | NEEDS SWAP | spinach (fresh) (1 cup) → canned spinach, half the weight | jarred salsa |
+| meals | Egg-White Garden Scramble | 0.426 | 0.384 | NEEDS SWAP | spinach (fresh) (1 cup) → canned spinach, half the weight | — |
 | meals | Adzuki Bean & Rice Bowl with Pico de Gallo | 0.469 | 0.480 | NEEDS SWAP | cilantro (1/4 cup) → dried cilantro, 1/3 the weight | fresh-squeezed lime juice |
 | meals | Oil-Free Lentil & Vegetable Soup | 0.474 | 0.462 | NEEDS SWAP | spinach (fresh) (2 cups) → canned spinach, half the weight | celery, fresh-squeezed lemon juice |
-| meals | Loaded Baked Potato (no butter, no cheese) | 0.739 | 0.739 | OK, double-check | — | asparagus, scallions, fat-free sour cream, jarred salsa |
+| meals | Loaded Baked Potato (no butter, no cheese) | 0.739 | 0.739 | OK, double-check | — | asparagus, scallions, fat-free sour cream |
 | meals | Cellophane-Noodle Vegetable Stir-Fry (oil-free, soy-free) | 0.341 | 0.341 | OK, double-check | — | bok choy (pak-choi), snow peas, scallions |
 | meals | No-Oil Gazpacho | 0.487 | 0.487 | OK as written | — | — |
-| meals | Summer Breeze Smoothie (NHLBI Keep the Beat recipe, recalculated) | 0.416 | 0.406 | NEEDS SWAP | strawberries (6 medium) → canned strawberries | plain skim yogurt |
+| meals | Summer Breeze Smoothie (NHLBI Keep the Beat recipe, recalculated) | 0.416 | 0.406 | NEEDS SWAP | strawberries (6 medium) → canned strawberries | — |
 | meals | Meringue Kisses | 0.019 | 0.019 | OK as written | — | — |
 | meals | Angel Food Cake with Warm Berry Compote | 0.276 | 0.273 | NEEDS SWAP | strawberries (2 cups sliced) → canned strawberries; blueberries (1 cup) → canned blueberries | fresh-squeezed lemon juice |
-| meals | Two-Ingredient-Style Mango-Pineapple Sorbet | 0.368 | 0.368 | OK, double-check | — | fresh-squeezed lime juice, honey |
-| meals | Fat-Free Layered Bean Dip | 0.310 | 0.310 | OK, double-check | — | scallions, fresh-squeezed lime juice, jarred salsa, plain skim yogurt |
+| meals | Two-Ingredient-Style Mango-Pineapple Sorbet | 0.368 | 0.368 | OK, double-check | — | fresh-squeezed lime juice |
+| meals | Fat-Free Layered Bean Dip | 0.310 | 0.310 | OK, double-check | — | scallions, fresh-squeezed lime juice |
 | meals | Cream of Rice Apple-Cinnamon Bowl | 0.414 | 0.414 | OK as written | — | — |
 | meals | Red Bean & Green Chile Vegetable Chili (oil-free) | 0.475 | 0.475 | OK as written | — | — |
-| meals | Sweet Potato & Adzuki Bean Stuffed Peppers | 0.436 | 0.446 | NEEDS SWAP | cilantro (1/4 cup) → dried cilantro, 1/3 the weight | fresh-squeezed lime juice, jarred salsa, plain skim yogurt |
-| meals | Creamy Lemon-Dill Yogurt Dressing (zero oil) | 0.070 | 0.072 | NEEDS SWAP | fresh dill (2 Tbsp chopped fresh dill) → dried dill, 1/3 the weight | fresh-squeezed lemon juice, plain skim yogurt |
-| sauces_drinks_snacks | Skim-Yogurt Ranch Dressing / Dip | 0.080 | 0.082 | NEEDS SWAP | chives (2 Tbsp chopped) → onion powder, 1/4 the weight; fresh dill (1 Tbsp chopped) → dried dill, 1/3 the weight; fresh parsley (1 Tbsp chopped) → dried parsley, 1/3 the weight | fresh-squeezed lemon juice, plain skim yogurt, fat-free sour cream |
-| sauces_drinks_snacks | Raspberry-Balsamic Oil-Free Vinaigrette | 0.077 | 0.035 | NEEDS SWAP | raspberries (1/2 cup) → canned raspberries | fresh-squeezed orange juice, honey |
-| sauces_drinks_snacks | Citrus-Ginger Vinaigrette (oil-free, soy-free) | 0.041 | 0.041 | OK, double-check | — | fresh-squeezed orange juice, fresh-squeezed lime juice, honey |
-| sauces_drinks_snacks | Creamy Honey-Mustard Dressing (yogurt base) | 0.102 | 0.102 | OK, double-check | — | plain skim yogurt, honey |
-| sauces_drinks_snacks | Tzatziki-Style Cucumber Yogurt Sauce | 0.087 | 0.091 | NEEDS SWAP | fresh dill (1 Tbsp chopped) → dried dill, 1/3 the weight; fresh spearmint (1 Tbsp chopped) → dried mint, 1/3 the weight | fresh-squeezed lemon juice, plain skim yogurt |
+| meals | Sweet Potato & Adzuki Bean Stuffed Peppers | 0.436 | 0.446 | NEEDS SWAP | cilantro (1/4 cup) → dried cilantro, 1/3 the weight | fresh-squeezed lime juice |
+| meals | Creamy Lemon-Dill Yogurt Dressing (zero oil) | 0.070 | 0.072 | NEEDS SWAP | fresh dill (2 Tbsp chopped fresh dill) → dried dill, 1/3 the weight | fresh-squeezed lemon juice |
+| sauces_drinks_snacks | Skim-Yogurt Ranch Dressing / Dip | 0.080 | 0.082 | NEEDS SWAP | chives (2 Tbsp chopped) → onion powder, 1/4 the weight; fresh dill (1 Tbsp chopped) → dried dill, 1/3 the weight; fresh parsley (1 Tbsp chopped) → dried parsley, 1/3 the weight | fresh-squeezed lemon juice, fat-free sour cream |
+| sauces_drinks_snacks | Raspberry-Balsamic Oil-Free Vinaigrette | 0.077 | 0.035 | NEEDS SWAP | raspberries (1/2 cup) → canned raspberries | fresh-squeezed orange juice |
+| sauces_drinks_snacks | Citrus-Ginger Vinaigrette (oil-free, soy-free) | 0.041 | 0.041 | OK, double-check | — | fresh-squeezed orange juice, fresh-squeezed lime juice |
+| sauces_drinks_snacks | Creamy Honey-Mustard Dressing (yogurt base) | 0.102 | 0.102 | OK as written | — | — |
+| sauces_drinks_snacks | Tzatziki-Style Cucumber Yogurt Sauce | 0.087 | 0.091 | NEEDS SWAP | fresh dill (1 Tbsp chopped) → dried dill, 1/3 the weight; fresh spearmint (1 Tbsp chopped) → dried mint, 1/3 the weight | fresh-squeezed lemon juice |
 | sauces_drinks_snacks | Walden-Style Thousand Island (oil-free) | 0.097 | 0.097 | OK, double-check | — | fat-free sour cream |
 | sauces_drinks_snacks | ADA Fruit-Sweetened BBQ Sauce (recalculated) | 0.073 | 0.073 | OK as written | — | — |
 | sauces_drinks_snacks | Molasses-Tomato BBQ Sauce (big batch, no oil) | 0.072 | 0.072 | OK as written | — | — |
@@ -44,7 +44,7 @@ The fat-after-swap number already includes the higher fat of dried herbs.
 | sauces_drinks_snacks | Cinnamon Applesauce (no sugar added) | 0.182 | 0.182 | OK, double-check | — | fresh-squeezed lemon juice |
 | sauces_drinks_snacks | Quick Homemade Ketchup (no oil, lower sugar) | 0.052 | 0.052 | OK as written | — | — |
 | sauces_drinks_snacks | Horseradish Cream (sour-cream base) | 0.086 | 0.086 | OK, double-check | — | fresh-squeezed lemon juice, fat-free sour cream |
-| sauces_drinks_snacks | Balsamic-Citrus Vegetable Marinade (fish-free) | 0.022 | 0.022 | OK, double-check | — | fresh-squeezed lemon juice, fresh-squeezed orange juice, honey |
+| sauces_drinks_snacks | Balsamic-Citrus Vegetable Marinade (fish-free) | 0.022 | 0.022 | OK, double-check | — | fresh-squeezed lemon juice, fresh-squeezed orange juice |
 | sauces_drinks_snacks | Pico de Gallo | 0.112 | 0.117 | NEEDS SWAP | cilantro (1/4 cup chopped) → dried cilantro, 1/3 the weight | fresh-squeezed lime juice |
 | sauces_drinks_snacks | Mango-Pineapple Salsa | 0.134 | 0.139 | NEEDS SWAP | cilantro (1/4 cup) → dried cilantro, 1/3 the weight | fresh-squeezed lime juice |
 | sauces_drinks_snacks | Green Chile-Cucumber Salsa Verde | 0.078 | 0.093 | NEEDS SWAP | cilantro (1/2 cup) → dried cilantro, 1/3 the weight | scallions, fresh-squeezed lime juice |
@@ -55,13 +55,13 @@ The fat-after-swap number already includes the higher fat of dried herbs.
 | sauces_drinks_snacks | Spice Blend: Lemon-Pepper (salt-free) | 0.019 | 0.019 | OK as written | — | — |
 | sauces_drinks_snacks | Strawberry-Mint Infused Sparkling Water (ADA-style) | 0.061 | 0.059 | NEEDS SWAP | strawberries (1/2 cup sliced) → canned strawberries; fresh spearmint (6–8 leaves) → dried mint, 1/3 the weight | — |
 | sauces_drinks_snacks | Skim 'Latte' Steamer with Cinnamon-Ginger Spice | 0.181 | 0.181 | OK as written | — | — |
-| sauces_drinks_snacks | Iced Citrus Black-Tea Cooler | 0.049 | 0.049 | OK, double-check | — | fresh-squeezed orange juice, fresh-squeezed lemon juice, honey |
+| sauces_drinks_snacks | Iced Citrus Black-Tea Cooler | 0.049 | 0.049 | OK, double-check | — | fresh-squeezed orange juice, fresh-squeezed lemon juice |
 | sauces_drinks_snacks | Watermelon-Lime Granita | 0.153 | 0.153 | OK, double-check | — | watermelon, fresh-squeezed lime juice |
-| sauces_drinks_snacks | Skim Strawberry-Banana Smoothie | 0.407 | 0.392 | NEEDS SWAP | strawberries (1/2 cup) → canned strawberries | honey |
+| sauces_drinks_snacks | Skim Strawberry-Banana Smoothie | 0.407 | 0.392 | NEEDS SWAP | strawberries (1/2 cup) → canned strawberries | — |
 | sauces_drinks_snacks | Snack: Cinnamon Baked Apple Chips | 0.317 | 0.317 | OK as written | — | — |
 | sauces_drinks_snacks | Snack: Frozen Grapes & Melon Cup | 0.418 | 0.290 | NEEDS SWAP | cantaloupe (netted rind) (1/2 cup cubes) → canned peaches | grapes, honeydew |
-| sauces_drinks_snacks | Snack: Skim Yogurt Peach Parfait with Corn Flakes | 0.313 | 0.313 | OK, double-check | — | plain skim yogurt, honey |
-| sauces_drinks_snacks | Snack: Cucumber 'Chips' with Ranch | 0.178 | 0.178 | OK, double-check | — | plain skim yogurt, fat-free sour cream |
+| sauces_drinks_snacks | Snack: Skim Yogurt Peach Parfait with Corn Flakes | 0.313 | 0.313 | OK as written | — | — |
+| sauces_drinks_snacks | Snack: Cucumber 'Chips' with Ranch | 0.178 | 0.178 | OK, double-check | — | fat-free sour cream |
 | sauces_drinks_snacks | Snack: Sugar-Free Gelatin Fruit Cup | 0.009 | 0.009 | OK as written | — | — |
 | batch3 | Malt-O-Meal with Pears & Maple | 0.313 | 0.313 | OK as written | — | — |
 | batch3 | Potato, Pepper & Egg-White Breakfast Hash | 0.454 | 0.454 | OK as written | — | — |
@@ -83,22 +83,22 @@ The fat-after-swap number already includes the higher fat of dried herbs.
 | batch3 | Skim 'Eggnog' (yolk-free, cooked) | 0.286 | 0.286 | OK as written | — | — |
 | batch3 | Crustless Pumpkin Pie (no yolk, no cream) | 0.277 | 0.277 | OK as written | — | — |
 | batch3 | Peach-Blueberry Crisp with Corn-Flake Topping (no butter) | 0.138 | 0.155 | NEEDS SWAP | blueberries (1 cup) → canned blueberries | — |
-| batch3 | Lemon Yogurt Chiffon (sugar-free gelatin) | 0.121 | 0.121 | OK, double-check | — | fresh-squeezed lemon juice, plain skim yogurt |
+| batch3 | Lemon Yogurt Chiffon (sugar-free gelatin) | 0.121 | 0.121 | OK, double-check | — | fresh-squeezed lemon juice |
 | batch3 | Fat-Free Vanilla 'Sundae' with Warm Pineapple-Ginger Sauce | 0.411 | 0.411 | OK, double-check | — | fat-free ice cream |
 | batch4 | Cilantro-Lime White Rice | 0.232 | 0.246 | NEEDS SWAP | cilantro (1/2 cup chopped) → dried cilantro, 1/3 the weight | fresh-squeezed lime juice |
 | batch4 | Lemon-Mint Couscous with Peas | 0.235 | 0.244 | NEEDS SWAP | fresh spearmint (2 Tbsp chopped) → dried mint, 1/3 the weight | frozen peas, fresh-squeezed lemon juice |
 | batch4 | Tomato-Green Chile Rice (Spanish-style, no oil) | 0.277 | 0.277 | OK as written | — | — |
 | batch4 | German-Style Cucumber-Onion Vinegar Salad | 0.131 | 0.133 | NEEDS SWAP | fresh dill (2 Tbsp) → dried dill, 1/3 the weight | — |
-| batch4 | Creamy Skim-Yogurt Coleslaw | 0.122 | 0.122 | OK, double-check | — | cabbage, plain skim yogurt |
+| batch4 | Creamy Skim-Yogurt Coleslaw | 0.122 | 0.122 | OK, double-check | — | cabbage |
 | batch4 | Maple-Cinnamon Baked Acorn Squash | 0.210 | 0.210 | OK as written | — | — |
-| batch4 | Orange-Honey Glazed Carrots (no butter) | 0.228 | 0.235 | NEEDS SWAP | fresh parsley (1 Tbsp) → dried parsley, 1/3 the weight | fresh-squeezed orange juice, honey |
+| batch4 | Orange-Honey Glazed Carrots (no butter) | 0.228 | 0.235 | NEEDS SWAP | fresh parsley (1 Tbsp) → dried parsley, 1/3 the weight | fresh-squeezed orange juice |
 | batch4 | Lemon-Zest Steamed Asparagus | 0.147 | 0.147 | OK, double-check | — | asparagus, fresh-squeezed lemon juice |
 | batch4 | Herbed Boiled Red Potatoes | 0.183 | 0.192 | NEEDS SWAP | fresh parsley (2 Tbsp) → dried parsley, 1/3 the weight; chives (2 Tbsp) → onion powder, 1/4 the weight | fresh-squeezed lemon juice |
-| batch4 | Creamy Potato Salad (no mayo) | 0.294 | 0.295 | NEEDS SWAP | fresh dill (1 Tbsp) → dried dill, 1/3 the weight | celery, fat-free sour cream, plain skim yogurt |
+| batch4 | Creamy Potato Salad (no mayo) | 0.294 | 0.295 | NEEDS SWAP | fresh dill (1 Tbsp) → dried dill, 1/3 the weight | celery, fat-free sour cream |
 | batch4 | Cooked Whole-Berry Cranberry Sauce | 0.045 | 0.045 | OK, double-check | — | fresh cranberries |
 | batch4 | Savory Rice Congee (Jook) with Ginger & Scallion | 0.297 | 0.297 | OK, double-check | — | scallions |
-| batch4 | Maple-Cinnamon Breakfast Sweet Potato | 0.345 | 0.345 | OK, double-check | — | plain skim yogurt |
-| batch4 | Peach-Cinnamon Nonfat Cottage Cheese Bowl | 0.258 | 0.258 | OK, double-check | — | nonfat cottage cheese |
+| batch4 | Maple-Cinnamon Breakfast Sweet Potato | 0.345 | 0.345 | OK as written | — | — |
+| batch4 | Peach-Cinnamon Nonfat Cottage Cheese Bowl | 0.258 | 0.258 | OK as written | — | — |
 | batch4 | Oven Hash Browns (no oil) | 0.183 | 0.183 | OK as written | — | — |
 | batch4 | Baked Veggie Egg-White Cups | 0.205 | 0.198 | NEEDS SWAP | spinach (fresh) (1 cup chopped) → canned spinach, half the weight | — |
 | batch4 | Cold Soba Noodle Salad with Cucumber & Ginger | 0.424 | 0.424 | OK, double-check | — | scallions |
@@ -106,14 +106,14 @@ The fat-after-swap number already includes the higher fat of dried herbs.
 | batch4 | Baked Egg-White Foo Young with Ginger Gravy | 0.282 | 0.359 | NEEDS SWAP | raw sprouts (1 cup bean sprouts) → canned bamboo shoots | cabbage, scallions |
 | batch4 | Vegetable Shepherd's Pie with Skim Mashed Potato Top | 0.400 | 0.400 | OK, double-check | — | frozen peas, celery |
 | batch4 | Couscous-Stuffed Bell Peppers | 0.408 | 0.408 | OK as written | — | — |
-| batch4 | Mild Potato & Green Bean Curry | 0.334 | 0.334 | OK, double-check | — | fresh green beans, plain skim yogurt |
+| batch4 | Mild Potato & Green Bean Curry | 0.334 | 0.334 | OK, double-check | — | fresh green beans |
 | batch4 | Pineapple-Lime 'Whip' (soft-serve style) | 0.152 | 0.152 | OK, double-check | — | fresh-squeezed lime juice |
-| batch4 | Cantaloupe-Lime Sorbet | 0.231 | 0.039 | NEEDS SWAP | cantaloupe (netted rind) (3 cups frozen cubes) → canned peaches | fresh-squeezed lime juice, honey |
-| batch4 | Orange 'Creamsicle' Yogurt Pops | 0.119 | 0.119 | OK, double-check | — | fresh-squeezed orange juice, plain skim yogurt, honey |
+| batch4 | Cantaloupe-Lime Sorbet | 0.231 | 0.039 | NEEDS SWAP | cantaloupe (netted rind) (3 cups frozen cubes) → canned peaches | fresh-squeezed lime juice |
+| batch4 | Orange 'Creamsicle' Yogurt Pops | 0.119 | 0.119 | OK, double-check | — | fresh-squeezed orange juice |
 | batch4 | Coffee Granita | 0.024 | 0.024 | OK as written | — | — |
-| batch4 | Strawberry Skim-Yogurt Freezer Bark | 0.167 | 0.160 | NEEDS SWAP | strawberries (1/2 cup sliced) → canned strawberries | plain skim yogurt, honey |
+| batch4 | Strawberry Skim-Yogurt Freezer Bark | 0.167 | 0.160 | NEEDS SWAP | strawberries (1/2 cup sliced) → canned strawberries | — |
 | batch4 | Hot Spiced Apple Cider | 0.216 | 0.216 | OK as written | — | — |
-| batch4 | Skim Masala Chai Latte | 0.122 | 0.122 | OK, double-check | — | honey |
+| batch4 | Skim Masala Chai Latte | 0.122 | 0.122 | OK as written | — | — |
 | batch4 | Watermelon Agua Fresca | 0.153 | 0.153 | OK, double-check | — | watermelon, fresh-squeezed lime juice |
 | batch4 | Cucumber-Mint-Lime Agua Fresca | 0.108 | 0.118 | NEEDS SWAP | fresh spearmint (2 Tbsp leaves) → dried mint, 1/3 the weight | fresh-squeezed lime juice |
 | batch4 | Ginger-Maple Switchel | 0.046 | 0.046 | OK, double-check | — | fresh-squeezed lemon juice |
@@ -139,11 +139,11 @@ The fat-after-swap number already includes the higher fat of dried herbs.
 | batch6 | Maple-Brown-Sugar Hot Wheat Cereal with Warm Cinnamon Pears | 0.300 | 0.300 | OK as written | — | — |
 | batch6 | Pumpkin-Pie Farina | 0.347 | 0.347 | OK as written | — | — |
 | batch6 | Ginger-Scallion Congee (plain rice porridge) | 0.382 | 0.382 | OK, double-check | — | scallions |
-| batch6 | Maple-Cinnamon Baked Sweet Potato Breakfast Bowl | 0.221 | 0.221 | OK, double-check | — | plain skim yogurt |
+| batch6 | Maple-Cinnamon Baked Sweet Potato Breakfast Bowl | 0.221 | 0.221 | OK as written | — | — |
 | batch6 | Warm Skim-Milk Rice Pudding with Raisins | 0.337 | 0.337 | OK, double-check | — | raisins (dried fruit) |
 | batch6 | Warm Pineapple Tapioca | 0.047 | 0.047 | OK as written | — | — |
 | batch6 | Stewed Prune & Apricot Compote | 0.135 | 0.135 | OK, double-check | — | prunes (dried fruit, can't be scrubbed), dried apricots (dried fruit) |
 | batch6 | Cranberry-Glazed Baked Pears | 0.145 | 0.145 | OK as written | — | — |
 | batch6 | Sweet Cherry Kissel (cornstarch fruit pudding) | 0.025 | 0.025 | OK as written | — | — |
-| batch6 | Apricot-Yogurt Fool (cooked apricot, cold yogurt) | 0.143 | 0.143 | OK, double-check | — | plain skim yogurt |
+| batch6 | Apricot-Yogurt Fool (cooked apricot, cold yogurt) | 0.143 | 0.143 | OK as written | — | — |
 | batch6 | Cinnamon-Molasses Baked Apples | 0.317 | 0.317 | OK as written | — | — |

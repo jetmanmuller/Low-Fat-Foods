@@ -20,9 +20,7 @@
     "note": "canned spinach, half the weight"
    }
   ],
-  "double_check": [
-   "jarred salsa"
-  ],
+  "double_check": [],
   "withdraw_recommended": null,
   "ingredients": [
    {
@@ -273,9 +271,7 @@
     "note": "canned strawberries"
    }
   ],
-  "double_check": [
-   "plain skim yogurt"
-  ],
+  "double_check": [],
   "withdraw_recommended": null,
   "ingredients": [
    {
@@ -408,9 +404,7 @@
    }
   ],
   "double_check": [
-   "fresh-squeezed lime juice",
-   "jarred salsa",
-   "plain skim yogurt"
+   "fresh-squeezed lime juice"
   ],
   "withdraw_recommended": null,
   "ingredients": [
@@ -492,8 +486,7 @@
    }
   ],
   "double_check": [
-   "fresh-squeezed lemon juice",
-   "plain skim yogurt"
+   "fresh-squeezed lemon juice"
   ],
   "withdraw_recommended": null,
   "ingredients": [
@@ -574,7 +567,6 @@
   ],
   "double_check": [
    "fresh-squeezed lemon juice",
-   "plain skim yogurt",
    "fat-free sour cream"
   ],
   "withdraw_recommended": null,
@@ -676,8 +668,7 @@
    }
   ],
   "double_check": [
-   "fresh-squeezed orange juice",
-   "honey"
+   "fresh-squeezed orange juice"
   ],
   "withdraw_recommended": null,
   "ingredients": [
@@ -769,8 +760,7 @@
    }
   ],
   "double_check": [
-   "fresh-squeezed lemon juice",
-   "plain skim yogurt"
+   "fresh-squeezed lemon juice"
   ],
   "withdraw_recommended": null,
   "ingredients": [
@@ -1262,9 +1252,7 @@
     "note": "canned strawberries"
    }
   ],
-  "double_check": [
-   "honey"
-  ],
+  "double_check": [],
   "withdraw_recommended": null,
   "ingredients": [
    {
@@ -2236,8 +2224,7 @@
    }
   ],
   "double_check": [
-   "fresh-squeezed orange juice",
-   "honey"
+   "fresh-squeezed orange juice"
   ],
   "withdraw_recommended": null,
   "ingredients": [
@@ -2373,8 +2360,7 @@
   ],
   "double_check": [
    "celery",
-   "fat-free sour cream",
-   "plain skim yogurt"
+   "fat-free sour cream"
   ],
   "withdraw_recommended": null,
   "ingredients": [
@@ -2728,8 +2714,7 @@
    }
   ],
   "double_check": [
-   "fresh-squeezed lime juice",
-   "honey"
+   "fresh-squeezed lime juice"
   ],
   "withdraw_recommended": null,
   "ingredients": [
@@ -2778,10 +2763,7 @@
     "note": "canned strawberries"
    }
   ],
-  "double_check": [
-   "plain skim yogurt",
-   "honey"
-  ],
+  "double_check": [],
   "withdraw_recommended": null,
   "ingredients": [
    {

@@ -104,124 +104,116 @@
   "category": "breakfast",
   "batch": "B17",
   "kind": "meal",
-  "name": "Potato & Pepper Egg-White Frittata (one whole egg) with Whole-Wheat Toast",
+  "name": "Potato & Pepper Egg-White Frittata with Whole-Wheat Toast",
   "serves": 4,
   "serving": "1/4 frittata + 1 slice toast with jam",
-  "fat_g_per_serving": 2.791,
-  "fat_g_screened": 2.861,
+  "fat_g_per_serving": 1.623,
+  "fat_g_screened": 1.693,
   "limit_g": 3.0,
   "per_serving": {
-   "fat": 2.79,
-   "sat": 0.69,
-   "chol": 49.32,
-   "protein": 23.95,
-   "kcal": 323.58,
+   "fat": 1.62,
+   "sat": 0.3,
+   "chol": 2.82,
+   "protein": 23.74,
+   "kcal": 312.2,
    "fiber": 5.42,
-   "sodium": 659.18,
-   "screened": 2.86
+   "sodium": 662.18,
+   "screened": 1.69
   },
   "double_check": [
-   "whole egg: 372 mg cholesterol per 100 g (about 186 mg per large egg); cook to 160 °F",
    "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
   ],
   "ingredients": [
    {
-    "ndb": "01123",
-    "sr28_description": "Egg, whole, raw, fresh",
-    "grams": 50,
-    "household": "1 large egg",
-    "fat_g": 4.755
-   },
-   {
     "ndb": "01124",
     "sr28_description": "Egg, white, raw, fresh",
-    "grams": 396,
-    "household": "12 large egg whites (or 1 2/3 cups carton whites)",
-    "fat_g": 0.673
+    "grams": 446,
+    "household": "about 13–14 large egg whites (or 1 3/4 cups + 2 Tbsp pasteurized carton whites) (446 g)",
+    "fat_g": 0.758
    },
    {
     "ndb": "11355",
     "sr28_description": "Potatoes, red, flesh and skin, raw",
     "grams": 400,
-    "household": "3 medium red potatoes",
+    "household": "3 medium red potatoes (400 g)",
     "fat_g": 0.56
    },
    {
     "ndb": "11821",
     "sr28_description": "Peppers, sweet, red, raw",
     "grams": 150,
-    "household": "1 large red pepper",
+    "household": "1 large red pepper (150 g)",
     "fat_g": 0.45
    },
    {
     "ndb": "11282",
     "sr28_description": "Onions, raw",
     "grams": 110,
-    "household": "1 medium onion",
+    "household": "1 medium onion (110 g)",
     "fat_g": 0.11
-   },
-   {
-    "ndb": "14429",
-    "sr28_description": "Beverages, water, tap, municipal",
-    "grams": 45,
-    "household": "3 Tbsp water for the sauté",
-    "fat_g": 0.0
    },
    {
     "ndb": "01085",
     "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
     "grams": 60,
-    "household": "1/4 cup",
+    "household": "1/4 cup nonfat (skim) milk (60 g)",
     "fat_g": 0.048
    },
    {
     "ndb": "42304",
     "sr28_description": "Cheese, mozzarella, nonfat",
     "grams": 56,
-    "household": "1/2 cup shredded nonfat mozzarella",
+    "household": "1/2 cup shredded nonfat mozzarella cheese (56 g)",
     "fat_g": 0.0
    },
    {
     "ndb": "02027",
     "sr28_description": "Spices, oregano, dried",
     "grams": 0.5,
-    "household": "1/2 tsp",
+    "household": "1/2 tsp dried oregano (0.5 g)",
     "fat_g": 0.021
    },
    {
     "ndb": "02047",
     "sr28_description": "Salt, table",
     "grams": 2,
-    "household": "1/3 tsp",
+    "household": "1/3 tsp table salt (2 g)",
     "fat_g": 0.0
    },
    {
     "ndb": "02030",
     "sr28_description": "Spices, pepper, black",
     "grams": 0.3,
-    "household": "pinch",
+    "household": "pinch black pepper (0.3 g)",
     "fat_g": 0.01
    },
    {
     "ndb": "18075",
     "sr28_description": "Bread, whole-wheat, commercially prepared",
     "grams": 128,
-    "household": "4 slices whole-wheat bread",
+    "household": "4 slices whole-wheat bread (128 g)",
     "fat_g": 4.48
    },
    {
     "ndb": "19297",
     "sr28_description": "Jams and preserves",
     "grams": 80,
-    "household": "4 Tbsp jam",
+    "household": "4 Tbsp jam jams and preserves (80 g)",
     "fat_g": 0.056
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 45,
+    "household": "3 Tbsp water for softening the vegetables (45 g)",
+    "fat_g": 0.0
    }
   ],
   "method": [
-   "Scrub the produce under running water with a clean brush. Dice the potatoes and simmer them in a separate pot of plain water for 8 min, until just tender. Drain (that water is discarded and not counted).",
-   "In a nonstick ovenproof skillet, soften the onion and red pepper in the 3 Tbsp listed water (no oil), 5 min. Add the potatoes.",
-   "Whisk the whole egg, egg whites, skim milk, oregano, salt and pepper. Pour over the vegetables, sprinkle with the mozzarella, and cook on low 5 min.",
-   "Bake at 375 °F for 15–18 min, until fully set and 160 °F in the center. Cut into 4 and serve each piece with a slice of toast and 1 Tbsp jam."
+   "Scrub the produce under running water with a clean brush. Dice the potatoes and simmer them in water for 8 min, until just tender. Drain.",
+   "In a nonstick ovenproof skillet, soften the onion and red pepper in 3 Tbsp water (no oil), 5 min. Add the potatoes.",
+   "Whisk all the egg whites, skim milk, oregano, salt and pepper. Pour over the vegetables, sprinkle with the mozzarella, and cook on low 5 min.",
+   "Bake at 375 °F for 15–18 min, until fully set and 160 °F in the center. Cut into 4 and serve each piece with a slice of toast and 1 Tbsp jam. **How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat."
   ]
  },
  {
@@ -317,8 +309,7 @@
    "screened": 2.28
   },
   "double_check": [
-   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized",
-   "jarred salsa: shelf-stable only, not refrigerated fresh salsa"
+   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
   ],
   "ingredients": [
    {
@@ -396,24 +387,24 @@
   "category": "breakfast",
   "batch": "B17",
   "kind": "meal",
-  "name": "Canadian Bacon & Egg-White English Muffin with an Orange",
+  "name": "Deli Turkey & Egg-White English Muffin with an Orange",
   "serves": 1,
   "serving": "1 sandwich + 1 orange",
-  "fat_g_per_serving": 2.519,
-  "fat_g_screened": 2.624,
+  "fat_g_per_serving": 2.018,
+  "fat_g_screened": 2.123,
   "limit_g": 3.0,
   "per_serving": {
-   "fat": 2.52,
-   "sat": 0.5,
-   "chol": 17.22,
-   "protein": 30.53,
-   "kcal": 317.32,
-   "fiber": 8.55,
-   "sodium": 772.41,
-   "screened": 2.62
+   "fat": 2.02,
+   "sat": 0.31,
+   "chol": 16.1,
+   "protein": 30.95,
+   "kcal": 317.04,
+   "fiber": 8.69,
+   "sodium": 778.29,
+   "screened": 2.12
   },
   "double_check": [
-   "Canadian bacon: processed (cured) pork; high sodium; heat until steaming (165 °F)",
+   "deli turkey or chicken: low-fat only (no pork or beef deli meat); heat until steaming (165 °F)",
    "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
   ],
   "ingredients": [
@@ -421,56 +412,56 @@
     "ndb": "18266",
     "sr28_description": "English muffins, whole-wheat",
     "grams": 66,
-    "household": "1 whole-wheat English muffin",
+    "household": "1 whole-wheat English muffin (66 g)",
     "fat_g": 1.386
    },
    {
-    "ndb": "10130",
-    "sr28_description": "Canadian bacon, unprepared",
+    "ndb": "07046",
+    "sr28_description": "Turkey breast, low salt, prepackaged or deli, luncheon meat",
     "grams": 28,
-    "household": "1 slice (1 oz)",
-    "fat_g": 0.734
+    "household": "1 oz low-fat, low-salt deli turkey breast (28 g)",
+    "fat_g": 0.232
    },
    {
     "ndb": "01124",
     "sr28_description": "Egg, white, raw, fresh",
     "grams": 99,
-    "household": "3 large egg whites",
+    "household": "3 large egg whites (99 g)",
     "fat_g": 0.168
    },
    {
     "ndb": "42304",
     "sr28_description": "Cheese, mozzarella, nonfat",
     "grams": 21,
-    "household": "1 slice nonfat mozzarella",
+    "household": "1 slice nonfat mozzarella cheese (21 g)",
     "fat_g": 0.0
    },
    {
     "ndb": "11529",
     "sr28_description": "Tomatoes, red, ripe, raw, year round average",
     "grams": 30,
-    "household": "1 slice",
+    "household": "1 slice tomatoes (30 g)",
     "fat_g": 0.06
    },
    {
     "ndb": "02030",
     "sr28_description": "Spices, pepper, black",
     "grams": 0.1,
-    "household": "pinch",
+    "household": "pinch black pepper (0.1 g)",
     "fat_g": 0.003
    },
    {
     "ndb": "09200",
     "sr28_description": "Oranges, raw, all commercial varieties",
     "grams": 140,
-    "household": "1 medium orange",
+    "household": "1 medium orange (140 g)",
     "fat_g": 0.168
    }
   ],
   "method": [
-   "Brown the Canadian bacon in a dry nonstick pan until hot (165 °F).",
-   "Cook the egg whites as a flat round in the same pan until fully set (160 °F). Top with the mozzarella to melt.",
-   "Scrub the produce under running water with a clean brush. Toast the muffin and build the sandwich with the bacon, egg and tomato slice. Peel the orange to serve alongside."
+   "Heat the deli turkey in a dry nonstick pan until steaming hot (165 °F).",
+   "Move the turkey to a clean plate. Cook the egg whites as a flat round in the pan until fully set and 160 °F on a thermometer, without touching the cooked turkey (A105/D71 pattern). Top with the mozzarella to melt.",
+   "Scrub the produce under running water with a clean brush. Toast the muffin and build the sandwich with the turkey, egg and tomato slice. Peel the orange to serve alongside."
   ]
  },
  {
@@ -646,8 +637,7 @@
    "screened": 2.75
   },
   "double_check": [
-   "raisins (dried fruit)",
-   "nonfat Greek yogurt: live cultures (same question)"
+   "raisins (dried fruit)"
   ],
   "ingredients": [
    {
@@ -805,9 +795,7 @@
    "sodium": 460.83,
    "screened": 1.46
   },
-  "double_check": [
-   "nonfat Greek yogurt: live cultures (same question)"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "20080",
@@ -921,9 +909,7 @@
    "sodium": 669.78,
    "screened": 1.75
   },
-  "double_check": [
-   "nonfat cottage cheese: soft cheese; must be pasteurized"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "18075",
@@ -987,8 +973,7 @@
    "screened": 2.05
   },
   "double_check": [
-   "scallions: leafy tops are hard to scrub",
-   "poultry: cholesterol; cook to 165 °F"
+   "scallions: leafy tops are hard to scrub"
   ],
   "ingredients": [
    {
@@ -1075,9 +1060,7 @@
    "sodium": 408.81,
    "screened": 2.67
   },
-  "double_check": [
-   "poultry: cholesterol; cook to 165 °F"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "05710",
@@ -1170,10 +1153,7 @@
    "sodium": 207.18,
    "screened": 1.24
   },
-  "double_check": [
-   "nonfat Greek yogurt: live cultures (same question)",
-   "honey: raw or unpasteurized honey is often restricted with low white-cell counts; buy commercial pasteurized"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "01256",
@@ -1229,9 +1209,7 @@
    "sodium": 819.56,
    "screened": 1.91
   },
-  "double_check": [
-   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "15015",
@@ -1331,10 +1309,7 @@
    "sodium": 798.73,
    "screened": 2.91
   },
-  "double_check": [
-   "poultry: cholesterol; cook to 165 °F",
-   "jarred salsa: shelf-stable only, not refrigerated fresh salsa"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "05062",
@@ -1435,9 +1410,7 @@
    "sodium": 601.99,
    "screened": 2.68
   },
-  "double_check": [
-   "poultry: cholesterol; cook to 165 °F"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "05710",
@@ -1506,101 +1479,99 @@
   "category": "mains",
   "batch": "B17",
   "kind": "meal",
-  "name": "Garlic Shrimp Marinara Spaghetti",
+  "name": "Garlic Cod Marinara Spaghetti",
   "serves": 1,
   "serving": "1 large plate",
-  "fat_g_per_serving": 2.379,
-  "fat_g_screened": 2.828,
+  "fat_g_per_serving": 1.855,
+  "fat_g_screened": 2.263,
   "limit_g": 3.0,
   "per_serving": {
-   "fat": 2.38,
-   "sat": 0.5,
-   "chol": 107.1,
-   "protein": 23.11,
-   "kcal": 359.62,
-   "fiber": 6.88,
-   "sodium": 1054.6,
-   "screened": 2.83
+   "fat": 1.86,
+   "sat": 0.35,
+   "chol": 47.0,
+   "protein": 26.16,
+   "kcal": 349.72,
+   "fiber": 6.72,
+   "sodium": 876.19,
+   "screened": 2.26
   },
-  "double_check": [
-   "shrimp: about 126 mg cholesterol per 100 g raw (high for very high cholesterol); cook to 145 °F, opaque"
-  ],
+  "double_check": [],
   "ingredients": [
    {
-    "ndb": "15149",
-    "sr28_description": "Crustaceans, shrimp, mixed species, raw (may have been previously frozen)",
-    "grams": 85,
-    "household": "3 oz peeled raw shrimp",
-    "fat_g": 0.858
+    "ndb": "15019",
+    "sr28_description": "Fish, cod, Pacific, raw (may have been previously frozen)",
+    "grams": 100,
+    "household": "3.5 oz raw Pacific cod fillet (100 g)",
+    "fat_g": 0.41
    },
    {
     "ndb": "20120",
     "sr28_description": "Pasta, dry, enriched",
-    "grams": 55,
-    "household": "2 oz dry spaghetti",
-    "fat_g": 0.831
+    "grams": 50,
+    "household": "1.75 oz dry spaghetti (50 g)",
+    "fat_g": 0.755
    },
    {
     "ndb": "11693",
     "sr28_description": "Tomatoes, crushed, canned",
     "grams": 200,
-    "household": "3/4 cup",
+    "household": "3/4 cup tomatoes, crushed (200 g)",
     "fat_g": 0.56
    },
    {
     "ndb": "11282",
     "sr28_description": "Onions, raw",
     "grams": 50,
-    "household": "1/3 cup chopped",
+    "household": "1/3 cup chopped onions (50 g)",
     "fat_g": 0.05
    },
    {
     "ndb": "11215",
     "sr28_description": "Garlic, raw",
     "grams": 6,
-    "household": "2 cloves",
+    "household": "2 cloves garlic (6 g)",
     "fat_g": 0.03
    },
    {
     "ndb": "02003",
     "sr28_description": "Spices, basil, dried",
     "grams": 0.5,
-    "household": "1/2 tsp",
+    "household": "1/2 tsp dried basil (0.5 g)",
     "fat_g": 0.02
    },
    {
     "ndb": "02027",
     "sr28_description": "Spices, oregano, dried",
     "grams": 0.3,
-    "household": "1/4 tsp",
+    "household": "1/4 tsp dried oregano (0.3 g)",
     "fat_g": 0.013
    },
    {
     "ndb": "02031",
     "sr28_description": "Spices, pepper, red or cayenne",
     "grams": 0.1,
-    "household": "pinch",
+    "household": "pinch cayenne pepper (0.1 g)",
     "fat_g": 0.017
    },
    {
     "ndb": "02047",
     "sr28_description": "Salt, table",
     "grams": 0.5,
-    "household": "pinch",
+    "household": "pinch table salt (0.5 g)",
     "fat_g": 0.0
    },
    {
     "ndb": "14429",
     "sr28_description": "Beverages, water, tap, municipal",
     "grams": 30,
-    "household": "2 Tbsp",
+    "household": "2 Tbsp tap water (30 g)",
     "fat_g": 0.0
    }
   ],
   "method": [
-   "Boil the spaghetti in plenty of salted water per the package; drain (the cooking water is poured off and not counted).",
-   "Water-sauté the onion and garlic in 2 Tbsp of the water 3 min. Add the crushed tomatoes, basil, oregano and cayenne and simmer 10 min.",
-   "Add the peeled shrimp and simmer 3–4 min, until pink, opaque and 145 °F. Toss with the spaghetti."
+   "Boil the spaghetti in plenty of unsalted water per the package; drain (the cooking water is poured off and not counted).",
+   "Water-sauté the onion and garlic in 2 Tbsp of the water 3 min. Add the crushed tomatoes, basil, oregano, cayenne and the 0.5 g salt and simmer 10 min.",
+   "On a separate board, cut the cod into 1-inch chunks. Lay them in the simmering sauce, cover and cook 5–6 min without stirring hard, until opaque, flaking with a fork and 145 °F in the thickest piece. Toss gently with the spaghetti."
   ]
  },
  {
@@ -1624,10 +1595,7 @@
    "sodium": 576.77,
    "screened": 2.84
   },
-  "double_check": [
-   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky",
-   "nonfat Greek yogurt: live cultures (same question)"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "15121",
@@ -1858,7 +1826,6 @@
    "screened": 2.52
   },
   "double_check": [
-   "jarred salsa: shelf-stable only, not refrigerated fresh salsa",
    "fat-free sour cream: pasteurized cultured dairy",
    "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
   ],
@@ -1967,9 +1934,7 @@
    "sodium": 481.81,
    "screened": 2.74
   },
-  "double_check": [
-   "pork: cholesterol; cook to 145 °F with a 3-minute rest (cured pork: heat to 165 °F)"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "10060",
@@ -2069,9 +2034,7 @@
    "sodium": 836.71,
    "screened": 2.23
   },
-  "double_check": [
-   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "15066",
@@ -2293,7 +2256,6 @@
    "screened": 2.88
   },
   "double_check": [
-   "poultry: cholesterol; cook to 165 °F",
    "fat-free sour cream: pasteurized cultured dairy"
   ],
   "ingredients": [
@@ -2502,115 +2464,113 @@
   "category": "mains",
   "batch": "B17",
   "kind": "meal",
-  "name": "Ginger Scallop & Vegetable Rice (no oil)",
+  "name": "Ginger Cod & Vegetable Rice (no oil)",
   "serves": 1,
   "serving": "1 large bowl",
-  "fat_g_per_serving": 2.203,
-  "fat_g_screened": 2.329,
+  "fat_g_per_serving": 2.083,
+  "fat_g_screened": 2.209,
   "limit_g": 3.0,
   "per_serving": {
-   "fat": 2.2,
-   "sat": 0.51,
-   "chol": 36.0,
-   "protein": 28.39,
+   "fat": 2.08,
+   "sat": 0.44,
+   "chol": 70.5,
+   "protein": 33.2,
    "kcal": 494.6,
    "fiber": 6.32,
-   "sodium": 1231.96,
-   "screened": 2.33
+   "sodium": 1098.46,
+   "screened": 2.21
   },
-  "double_check": [
-   "scallops: shellfish; cook until opaque (145 °F)"
-  ],
+  "double_check": [],
   "ingredients": [
    {
-    "ndb": "15172",
-    "sr28_description": "Mollusks, scallop, mixed species, raw",
+    "ndb": "15019",
+    "sr28_description": "Fish, cod, Pacific, raw (may have been previously frozen)",
     "grams": 150,
-    "household": "5 oz sea scallops",
-    "fat_g": 0.735
+    "household": "5 oz raw Pacific cod fillet (150 g)",
+    "fat_g": 0.615
    },
    {
     "ndb": "20044",
     "sr28_description": "Rice, white, long-grain, regular, raw, enriched",
     "grams": 70,
-    "household": "1/3 cup + 1 Tbsp raw",
+    "household": "1/3 cup + 1 Tbsp raw white rice (70 g)",
     "fat_g": 0.462
    },
    {
     "ndb": "11821",
     "sr28_description": "Peppers, sweet, red, raw",
     "grams": 80,
-    "household": "1/2 pepper",
+    "household": "1/2 bell pepper (80 g)",
     "fat_g": 0.24
    },
    {
     "ndb": "11124",
     "sr28_description": "Carrots, raw",
     "grams": 60,
-    "household": "1 small",
+    "household": "1 small carrots (60 g)",
     "fat_g": 0.144
    },
    {
     "ndb": "11477",
     "sr28_description": "Squash, summer, zucchini, includes skin, raw",
     "grams": 80,
-    "household": "1/2 small",
+    "household": "1/2 small summer squash (80 g)",
     "fat_g": 0.256
    },
    {
     "ndb": "11028",
     "sr28_description": "Bamboo shoots, canned, drained solids",
     "grams": 60,
-    "household": "1/3 cup canned",
+    "household": "1/3 cup canned bamboo shoots (60 g)",
     "fat_g": 0.24
    },
    {
     "ndb": "11216",
     "sr28_description": "Ginger root, raw",
     "grams": 6,
-    "household": "1 Tbsp grated",
+    "household": "1 Tbsp grated fresh ginger (6 g)",
     "fat_g": 0.045
    },
    {
     "ndb": "11215",
     "sr28_description": "Garlic, raw",
     "grams": 6,
-    "household": "2 cloves",
+    "household": "2 cloves garlic (6 g)",
     "fat_g": 0.03
    },
    {
     "ndb": "16424",
     "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
     "grams": 16,
-    "household": "1 Tbsp low-sodium",
+    "household": "1 Tbsp low-sodium soy sauce made from soy and wheat (shoyu), low sodium (16 g)",
     "fat_g": 0.048
    },
    {
     "ndb": "19335",
     "sr28_description": "Sugars, granulated",
     "grams": 4,
-    "household": "1 tsp",
+    "household": "1 tsp granulated sugar (4 g)",
     "fat_g": 0.0
    },
    {
     "ndb": "20027",
     "sr28_description": "Cornstarch",
     "grams": 6,
-    "household": "2 tsp",
+    "household": "2 tsp cornstarch (6 g)",
     "fat_g": 0.003
    },
    {
     "ndb": "14429",
     "sr28_description": "Beverages, water, tap, municipal",
     "grams": 240,
-    "household": "3/4 cup + 4 Tbsp",
+    "household": "3/4 cup + 4 Tbsp tap water (240 g)",
     "fat_g": 0.0
    }
   ],
   "method": [
    "Simmer the rice in 3/4 cup of the water, covered, 18 min.",
-   "Scrub the produce under running water with a clean brush. Slice the red pepper, carrot and zucchini. Water-sauté them with the ginger and garlic and the drained bamboo shoots in 2 Tbsp of the water, 4 min.",
-   "Add the scallops and cook 2 min per side, until opaque and 145 °F. Stir the shoyu, sugar, cornstarch and the last 2 Tbsp of water together, pour it in, and boil 1 min until glossy. Serve over the rice."
+   "Scrub the produce under running water with a clean brush. Slice the bell pepper, carrot and summer squash. Water-sauté them with the ginger, garlic and drained bamboo shoots in 2 Tbsp of the water, 4 min.",
+   "On a separate board, cut the cod into 1-inch pieces. Lay them on the vegetables, cover and cook 4–5 min, turning once gently, until opaque, flaking with a fork and 145 °F. Stir the shoyu, sugar, cornstarch and the last 2 Tbsp of water together, pour it in, and boil 1 min until glossy. Serve over the rice."
   ]
  },
  {
@@ -2712,9 +2672,7 @@
    "sodium": 898.59,
    "screened": 2.08
   },
-  "double_check": [
-   "fat-free cream cheese: soft cheese; must be pasteurized"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "18001",
@@ -2800,7 +2758,6 @@
    "screened": 1.98
   },
   "double_check": [
-   "jarred salsa: shelf-stable only, not refrigerated fresh salsa",
    "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized",
    "fat-free sour cream: pasteurized cultured dairy"
   ],
@@ -2890,8 +2847,7 @@
    "screened": 2.74
   },
   "double_check": [
-   "celery: grooved stalks are harder to scrub",
-   "poultry: cholesterol; cook to 165 °F"
+   "celery: grooved stalks are harder to scrub"
   ],
   "ingredients": [
    {
@@ -2991,10 +2947,7 @@
    "sodium": 1287.51,
    "screened": 2.17
   },
-  "double_check": [
-   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky",
-   "nonfat Greek yogurt: live cultures (same question)"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "15033",
@@ -3157,10 +3110,7 @@
    "sodium": 320.6,
    "screened": 0.9
   },
-  "double_check": [
-   "nonfat Greek yogurt: live cultures (same question)",
-   "honey: raw or unpasteurized honey is often restricted with low white-cell counts; buy commercial pasteurized"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "19047",
@@ -3216,9 +3166,7 @@
    "sodium": 33.63,
    "screened": 0.65
   },
-  "double_check": [
-   "nonfat Greek yogurt: live cultures (same question)"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "09003",
@@ -3274,9 +3222,7 @@
    "sodium": 149.88,
    "screened": 0.71
   },
-  "double_check": [
-   "fat-free cream cheese: soft cheese; must be pasteurized"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "19816",
@@ -3395,9 +3341,7 @@
    "sodium": 516.3,
    "screened": 0.85
   },
-  "double_check": [
-   "jarred salsa: shelf-stable only, not refrigerated fresh salsa"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "18363",
@@ -3453,9 +3397,7 @@
    "sodium": 424.86,
    "screened": 0.35
   },
-  "double_check": [
-   "nonfat cottage cheese: soft cheese; must be pasteurized"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "01014",
@@ -3660,9 +3602,7 @@
    "sodium": 274.83,
    "screened": 0.34
   },
-  "double_check": [
-   "nonfat Greek yogurt: live cultures (same question)"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "18088",
@@ -3899,9 +3839,7 @@
    "sodium": 79.2,
    "screened": 0.56
   },
-  "double_check": [
-   "nonfat Greek yogurt: live cultures (same question)"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "09238",
@@ -3964,9 +3902,7 @@
    "sodium": 1057.78,
    "screened": 2.23
   },
-  "double_check": [
-   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "15033",
@@ -4067,7 +4003,6 @@
    "screened": 2.5
   },
   "double_check": [
-   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky",
    "fat-free sour cream: pasteurized cultured dairy"
   ],
   "ingredients": [
@@ -4170,7 +4105,6 @@
    "screened": 2.56
   },
   "double_check": [
-   "poultry: cholesterol; cook to 165 °F",
    "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
   ],
   "ingredients": [
@@ -4273,9 +4207,7 @@
    "sodium": 1417.23,
    "screened": 2.23
   },
-  "double_check": [
-   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "15066",
@@ -4366,94 +4298,93 @@
   "category": "mains",
   "batch": "B18",
   "kind": "meal",
-  "name": "Crab & Pea 'Fried' Rice (no oil)",
+  "name": "Cod & Pea 'Fried' Rice (no oil)",
   "serves": 1,
   "serving": "1 large bowl",
-  "fat_g_per_serving": 2.063,
-  "fat_g_screened": 2.171,
+  "fat_g_per_serving": 1.733,
+  "fat_g_screened": 1.841,
   "limit_g": 3.0,
   "per_serving": {
-   "fat": 2.06,
-   "sat": 0.46,
-   "chol": 97.0,
-   "protein": 33.65,
-   "kcal": 420.72,
+   "fat": 1.73,
+   "sat": 0.34,
+   "chol": 47.0,
+   "protein": 31.04,
+   "kcal": 406.72,
    "fiber": 2.87,
-   "sodium": 1405.21,
-   "screened": 2.17
+   "sodium": 1145.21,
+   "screened": 1.84
   },
-  "double_check": [
-   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"
-  ],
+  "double_check": [],
   "ingredients": [
    {
-    "ndb": "15141",
-    "sr28_description": "Crustaceans, crab, blue, canned",
+    "ndb": "15019",
+    "sr28_description": "Fish, cod, Pacific, raw (may have been previously frozen)",
     "grams": 100,
-    "household": "1 can (about 3.5 oz), drained",
-    "fat_g": 0.74
+    "household": "3.5 oz raw Pacific cod fillet (100 g)",
+    "fat_g": 0.41
    },
    {
     "ndb": "20044",
     "sr28_description": "Rice, white, long-grain, regular, raw, enriched",
     "grams": 60,
-    "household": "1/3 cup dry rice",
+    "household": "1/3 cup dry rice (60 g)",
     "fat_g": 0.396
    },
    {
     "ndb": "14429",
     "sr28_description": "Beverages, water, tap, municipal",
     "grams": 180,
-    "household": "3/4 cup (2/3 cup for the rice, 2 Tbsp for the vegetables)",
+    "household": "2/3 cup + 2 Tbsp water (180 g: 150 g for the rice, 30 g for the vegetables)",
     "fat_g": 0.0
    },
    {
     "ndb": "01124",
     "sr28_description": "Egg, white, raw, fresh",
     "grams": 66,
-    "household": "2 large egg whites",
+    "household": "2 large egg whites (66 g)",
     "fat_g": 0.112
    },
    {
     "ndb": "11311",
     "sr28_description": "Peas, green, canned, drained solids, rinsed in tap water",
     "grams": 60,
-    "household": "scant 1/2 cup",
+    "household": "scant 1/2 cup canned green peas, drained and rinsed (60 g, weighed after rinsing)",
     "fat_g": 0.57
    },
    {
     "ndb": "11124",
     "sr28_description": "Carrots, raw",
     "grams": 50,
-    "household": "1 small carrot",
+    "household": "1 small carrot (50 g)",
     "fat_g": 0.12
    },
    {
     "ndb": "11282",
     "sr28_description": "Onions, raw",
     "grams": 30,
-    "household": "3 Tbsp",
+    "household": "3 Tbsp onions (30 g)",
     "fat_g": 0.03
    },
    {
     "ndb": "11216",
     "sr28_description": "Ginger root, raw",
     "grams": 5,
-    "household": "1 tsp grated",
+    "household": "1 tsp grated fresh ginger (5 g)",
     "fat_g": 0.037
    },
    {
     "ndb": "16123",
     "sr28_description": "Soy sauce made from soy and wheat (shoyu)",
     "grams": 10,
-    "household": "2 tsp",
+    "household": "2 tsp soy sauce made from soy and wheat (shoyu) (10 g)",
     "fat_g": 0.057
    }
   ],
   "method": [
-   "Cook the rice in 2/3 cup of the water; spread it out to cool slightly (or use freshly cooked rice).",
-   "Scrub the produce under running water with a clean brush. Cook the diced carrot, onion and grated ginger in a nonstick pan with 2 Tbsp of the listed water, 4 min. Add the rice and the drained peas.",
-   "In a separate clean nonstick pan (no oil), scramble the egg whites until fully set (160 °F). Fold them into the rice with the crab and soy sauce and heat until steaming (165 °F)."
+   "Cook the rice in 150 g of the counted water; spread it out to cool slightly (or use freshly cooked rice).",
+   "Poach the cod in a covered pan with a little extra water (poured off and not counted) for 6–8 min, until opaque, flaking with a fork and 145 °F in the thickest part. Lift it onto a clean plate and flake it.",
+   "Scrub the produce under running water with a clean brush. Soften the diced carrot, onion and grated ginger in a nonstick pan with the remaining 30 g of the counted water, 4 min. Add the rice and the drained peas.",
+   "In a separate clean nonstick pan (no oil), scramble the egg whites until fully set and 160 °F on a thermometer, so raw white touches no other food (A106). Fold the cooked whites and the flaked cod into the rice with the soy sauce, and heat the whole mixture until steaming (165 °F)."
   ]
  },
  {
@@ -4561,107 +4492,107 @@
   "category": "mains",
   "batch": "B18",
   "kind": "meal",
-  "name": "Cajun Red Beans & Rice with Lean Smoked Ham",
+  "name": "Cajun Red Beans & Rice with Deli Turkey",
   "serves": 1,
   "serving": "1 bowl",
-  "fat_g_per_serving": 2.237,
-  "fat_g_screened": 2.318,
+  "fat_g_per_serving": 1.485,
+  "fat_g_screened": 1.566,
   "limit_g": 3.0,
   "per_serving": {
-   "fat": 2.24,
-   "sat": 1.05,
-   "chol": 20.0,
-   "protein": 19.21,
-   "kcal": 373.74,
-   "fiber": 9.45,
-   "sodium": 837.7,
-   "screened": 2.32
+   "fat": 1.48,
+   "sat": 0.42,
+   "chol": 17.6,
+   "protein": 20.52,
+   "kcal": 360.94,
+   "fiber": 9.65,
+   "sodium": 721.7,
+   "screened": 1.57
   },
   "double_check": [
-   "processed meat (deli or cured): sodium and processing; heat until steaming (165 °F)"
+   "deli turkey or chicken: low-fat only (no pork or beef deli meat); heat until steaming (165 °F)"
   ],
   "ingredients": [
    {
     "ndb": "16034",
     "sr28_description": "Beans, kidney, red, mature seeds, canned, solids and liquids",
     "grams": 130,
-    "household": "1/2 cup with liquid",
+    "household": "1/2 cup canned red kidney beans, with their liquid (130 g)",
     "fat_g": 0.468
    },
    {
     "ndb": "20044",
     "sr28_description": "Rice, white, long-grain, regular, raw, enriched",
     "grams": 45,
-    "household": "1/4 cup dry rice",
+    "household": "1/4 cup dry rice (45 g)",
     "fat_g": 0.297
    },
    {
     "ndb": "14429",
     "sr28_description": "Beverages, water, tap, municipal",
     "grams": 140,
-    "household": "1/2 cup + 2 Tbsp",
+    "household": "1/2 cup + 2 Tbsp water (140 g: 110 g for the rice, 30 g for the sauté)",
     "fat_g": 0.0
    },
    {
-    "ndb": "07977",
-    "sr28_description": "Ham, smoked, extra lean, low sodium",
+    "ndb": "07046",
+    "sr28_description": "Turkey breast, low salt, prepackaged or deli, luncheon meat",
     "grams": 40,
-    "household": "1.4 oz extra-lean ham",
-    "fat_g": 1.084
+    "household": "1.4 oz low-fat, low-salt deli turkey breast (40 g)",
+    "fat_g": 0.332
    },
    {
     "ndb": "11333",
     "sr28_description": "Peppers, sweet, green, raw",
     "grams": 60,
-    "household": "1/2 pepper",
+    "household": "1/2 bell pepper (60 g)",
     "fat_g": 0.102
    },
    {
     "ndb": "11282",
     "sr28_description": "Onions, raw",
     "grams": 50,
-    "household": "1/3 cup",
+    "household": "1/3 cup onions (50 g)",
     "fat_g": 0.05
    },
    {
     "ndb": "11215",
     "sr28_description": "Garlic, raw",
     "grams": 3,
-    "household": "1 clove",
+    "household": "1 clove garlic (3 g)",
     "fat_g": 0.015
    },
    {
     "ndb": "11531",
     "sr28_description": "Tomatoes, red, ripe, canned, packed in tomato juice",
     "grams": 60,
-    "household": "1/4 cup",
+    "household": "1/4 cup canned tomatoes, with their juice (60 g)",
     "fat_g": 0.15
    },
    {
     "ndb": "02028",
     "sr28_description": "Spices, paprika",
     "grams": 0.3,
-    "household": "1/8 tsp",
+    "household": "1/8 tsp paprika (0.3 g)",
     "fat_g": 0.039
    },
    {
     "ndb": "02031",
     "sr28_description": "Spices, pepper, red or cayenne",
     "grams": 0.1,
-    "household": "pinch",
+    "household": "pinch cayenne pepper (0.1 g)",
     "fat_g": 0.017
    },
    {
     "ndb": "02042",
     "sr28_description": "Spices, thyme, dried",
     "grams": 0.2,
-    "household": "pinch",
+    "household": "pinch dried thyme (0.2 g)",
     "fat_g": 0.015
    }
   ],
   "method": [
-   "Cook the rice in 1/2 cup of the water, covered, 18 min.",
-   "Scrub the produce under running water with a clean brush. Cook the diced ham, green pepper, onion and garlic with the remaining 2 Tbsp water in a nonstick pan, 5 min. Add the beans with their liquid, the canned tomatoes and the spices.",
+   "Cook the rice in 110 g of the counted water, covered, 18 min.",
+   "Scrub the produce under running water with a clean brush. Soften the diced deli turkey, green pepper, onion and garlic in the remaining 30 g of the counted water, 5 min. Add the beans with their liquid, the canned tomatoes and the spices.",
    "Simmer 12 min, mashing a few beans to thicken, until steaming hot (165 °F). Serve over the rice."
   ]
  },
@@ -4686,9 +4617,7 @@
    "sodium": 1261.34,
    "screened": 1.79
   },
-  "double_check": [
-   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "15019",
@@ -4795,9 +4724,7 @@
    "sodium": 605.62,
    "screened": 0.77
   },
-  "double_check": [
-   "jarred salsa: shelf-stable only, not refrigerated fresh salsa"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "16018",
@@ -5713,10 +5640,7 @@
    "sodium": 804.47,
    "screened": 0.57
   },
-  "double_check": [
-   "nonfat cottage cheese: soft cheese; must be pasteurized",
-   "jarred salsa: shelf-stable only, not refrigerated fresh salsa"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "11507",
@@ -5788,9 +5712,7 @@
    "sodium": 693.77,
    "screened": 1.87
   },
-  "double_check": [
-   "nonfat Greek yogurt: live cultures (same question)"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "18042",
@@ -5967,87 +5889,87 @@
   "category": "breakfast",
   "batch": "B20",
   "kind": "meal",
-  "name": "Breakfast 'Fried' Rice with Egg Whites & Lean Ham (no oil)",
+  "name": "Breakfast 'Fried' Rice with Egg Whites & Deli Turkey (no oil)",
   "serves": 1,
   "serving": "1 bowl",
-  "fat_g_per_serving": 1.869,
-  "fat_g_screened": 1.95,
+  "fat_g_per_serving": 1.305,
+  "fat_g_screened": 1.386,
   "limit_g": 3.0,
   "per_serving": {
-   "fat": 1.87,
-   "sat": 0.72,
-   "chol": 15.0,
-   "protein": 25.99,
-   "kcal": 334.64,
-   "fiber": 2.25,
-   "sodium": 940.32,
-   "screened": 1.95
+   "fat": 1.3,
+   "sat": 0.24,
+   "chol": 13.2,
+   "protein": 26.98,
+   "kcal": 325.04,
+   "fiber": 2.41,
+   "sodium": 853.32,
+   "screened": 1.39
   },
   "double_check": [
-   "processed meat (deli or cured): sodium and processing; heat until steaming (165 °F)"
+   "deli turkey or chicken: low-fat only (no pork or beef deli meat); heat until steaming (165 °F)"
   ],
   "ingredients": [
    {
     "ndb": "20044",
     "sr28_description": "Rice, white, long-grain, regular, raw, enriched",
     "grams": 45,
-    "household": "1/4 cup dry rice",
+    "household": "1/4 cup dry rice (45 g)",
     "fat_g": 0.297
    },
    {
     "ndb": "14429",
     "sr28_description": "Beverages, water, tap, municipal",
     "grams": 150,
-    "household": "1/2 cup + 2 Tbsp",
+    "household": "1/2 cup + 2 Tbsp tap water (150 g)",
     "fat_g": 0.0
    },
    {
-    "ndb": "07977",
-    "sr28_description": "Ham, smoked, extra lean, low sodium",
+    "ndb": "07046",
+    "sr28_description": "Turkey breast, low salt, prepackaged or deli, luncheon meat",
     "grams": 30,
-    "household": "1 oz extra-lean ham",
-    "fat_g": 0.813
+    "household": "1 oz low-fat, low-salt deli turkey breast (30 g)",
+    "fat_g": 0.249
    },
    {
     "ndb": "01124",
     "sr28_description": "Egg, white, raw, fresh",
     "grams": 132,
-    "household": "4 large egg whites",
+    "household": "4 large egg whites (132 g)",
     "fat_g": 0.224
    },
    {
     "ndb": "11311",
     "sr28_description": "Peas, green, canned, drained solids, rinsed in tap water",
     "grams": 40,
-    "household": "1/4 cup, drained and rinsed (weigh after rinsing)",
+    "household": "1/4 cup canned green peas, drained and rinsed (40 g weighed after rinsing)",
     "fat_g": 0.38
    },
    {
     "ndb": "11124",
     "sr28_description": "Carrots, raw",
     "grams": 40,
-    "household": "1/2 carrot",
+    "household": "1/2 carrot (40 g)",
     "fat_g": 0.096
    },
    {
     "ndb": "11282",
     "sr28_description": "Onions, raw",
     "grams": 30,
-    "household": "3 Tbsp",
+    "household": "3 Tbsp onions (30 g)",
     "fat_g": 0.03
    },
    {
     "ndb": "16123",
     "sr28_description": "Soy sauce made from soy and wheat (shoyu)",
     "grams": 5,
-    "household": "1 tsp",
+    "household": "1 tsp soy sauce made from soy and wheat (shoyu) (5 g)",
     "fat_g": 0.028
    }
   ],
   "method": [
    "Cook the rice in 1/2 cup of the water, covered, 18 min (or use freshly cooked rice).",
-   "Scrub the produce under running water with a clean brush. Cook the diced ham, carrot and onion in a nonstick pan with the remaining 2 Tbsp water, 4 min, until the ham is steaming (165 °F). Add the rice and the peas (drained and rinsed with tap water, weighed after rinsing).",
-   "In a separate clean nonstick pan (no oil), scramble the egg whites until fully set (160 °F). Fold them into the rice with the soy sauce and heat until steaming (165 °F)."
+   "Scrub the produce under running water with a clean brush. Cook the diced deli turkey, carrot and onion in a nonstick pan with the remaining 2 Tbsp water, 4 min, until the turkey is steaming (165 °F). Add the rice and the drained, rinsed peas.",
+   "In a separate clean nonstick pan (no oil), scramble the egg whites until fully set and 160 °F on a thermometer, so raw white touches no other food (A106). Fold the cooked whites into the rice with the soy sauce and heat until steaming (165 °F) (B31)."
   ]
  },
  {
@@ -6155,87 +6077,85 @@
   "category": "mains",
   "batch": "B20",
   "kind": "meal",
-  "name": "Sheet-Pan Lemon-Garlic Shrimp with Red Potatoes & Zucchini",
+  "name": "Sheet-Pan Lemon-Garlic Cod with Red Potatoes & Zucchini",
   "serves": 1,
   "serving": "whole pan",
-  "fat_g_per_serving": 1.948,
-  "fat_g_screened": 1.948,
+  "fat_g_per_serving": 1.348,
+  "fat_g_screened": 1.348,
   "limit_g": 3.0,
   "per_serving": {
-   "fat": 1.95,
-   "sat": 0.5,
-   "chol": 126.0,
-   "protein": 20.68,
-   "kcal": 284.65,
+   "fat": 1.35,
+   "sat": 0.32,
+   "chol": 47.0,
+   "protein": 22.34,
+   "kcal": 282.65,
    "fiber": 6.18,
-   "sodium": 860.53,
-   "screened": 1.95
+   "sodium": 597.53,
+   "screened": 1.35
   },
-  "double_check": [
-   "shrimp: about 126 mg cholesterol per 100 g raw (high for very high cholesterol); cook to 145 °F, opaque"
-  ],
+  "double_check": [],
   "ingredients": [
    {
-    "ndb": "15149",
-    "sr28_description": "Crustaceans, shrimp, mixed species, raw (may have been previously frozen)",
+    "ndb": "15019",
+    "sr28_description": "Fish, cod, Pacific, raw (may have been previously frozen)",
     "grams": 100,
-    "household": "3.5 oz peeled raw shrimp",
-    "fat_g": 1.01
+    "household": "3.5 oz raw Pacific cod fillet (100 g)",
+    "fat_g": 0.41
    },
    {
     "ndb": "11355",
     "sr28_description": "Potatoes, red, flesh and skin, raw",
     "grams": 250,
-    "household": "2 medium red potatoes",
+    "household": "2 medium red potatoes (250 g)",
     "fat_g": 0.35
    },
    {
     "ndb": "11477",
     "sr28_description": "Squash, summer, zucchini, includes skin, raw",
     "grams": 150,
-    "household": "1 small zucchini",
+    "household": "1 small zucchini (150 g)",
     "fat_g": 0.48
    },
    {
     "ndb": "11215",
     "sr28_description": "Garlic, raw",
     "grams": 6,
-    "household": "2 cloves, minced",
+    "household": "2 cloves, minced garlic (6 g)",
     "fat_g": 0.03
    },
    {
     "ndb": "09153",
     "sr28_description": "Lemon juice from concentrate, canned or bottled",
     "grams": 15,
-    "household": "1 Tbsp bottled",
+    "household": "1 Tbsp bottled lemon juice from concentrate (15 g)",
     "fat_g": 0.011
    },
    {
     "ndb": "02028",
     "sr28_description": "Spices, paprika",
     "grams": 0.5,
-    "household": "1/4 tsp",
+    "household": "1/4 tsp paprika (0.5 g)",
     "fat_g": 0.064
    },
    {
     "ndb": "02047",
     "sr28_description": "Salt, table",
     "grams": 0.6,
-    "household": "pinch",
+    "household": "pinch table salt (0.6 g)",
     "fat_g": 0.0
    },
    {
     "ndb": "02030",
     "sr28_description": "Spices, pepper, black",
     "grams": 0.1,
-    "household": "pinch",
+    "household": "pinch black pepper (0.1 g)",
     "fat_g": 0.003
    }
   ],
   "method": [
    "Scrub the produce under running water with a clean brush. Heat the oven to 425 °F and line a sheet pan with parchment (no oil or spray). Cut the potatoes into 3/4-inch pieces, toss with half the paprika and salt, and roast 20 min.",
    "Add the zucchini half-moons to the pan and roast 8 min.",
-   "Toss the shrimp with the garlic, lemon juice, the rest of the paprika and salt, and the pepper. Roast them on a SECOND parchment-lined pan, kept apart from the vegetables, 6–8 min, until pink, opaque and 145 °F. Combine only after the shrimp are cooked."
+   "On a separate board, toss the cod with the garlic, lemon juice, the rest of the paprika and salt, and the pepper. Lay it on a second parchment-lined pan, kept apart from the vegetables, and roast 10–12 min, until opaque, flaking with a fork and 145 °F in the thickest part. Then serve it with the hot vegetables (raw fish never touches the cooked vegetables)."
   ]
  },
  {
@@ -6259,9 +6179,7 @@
    "sodium": 1465.45,
    "screened": 1.5
   },
-  "double_check": [
-   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "15066",
@@ -6361,9 +6279,7 @@
    "sodium": 728.71,
    "screened": 2.29
   },
-  "double_check": [
-   "poultry: cholesterol; cook to 165 °F"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "05062",
@@ -6449,10 +6365,7 @@
    "sodium": 1168.97,
    "screened": 1.35
   },
-  "double_check": [
-   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky",
-   "nonfat Greek yogurt: live cultures (same question)"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "15019",
@@ -6567,9 +6480,7 @@
    "sodium": 1395.95,
    "screened": 2.34
   },
-  "double_check": [
-   "poultry: cholesterol; cook to 165 °F"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "05062",
@@ -7110,9 +7021,7 @@
    "sodium": 908.77,
    "screened": 2.12
   },
-  "double_check": [
-   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "15019",
@@ -7221,9 +7130,7 @@
    "sodium": 1265.48,
    "screened": 1.62
   },
-  "double_check": [
-   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "15066",
@@ -7435,9 +7342,7 @@
    "sodium": 982.95,
    "screened": 1.54
   },
-  "double_check": [
-   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "15019",
@@ -7873,9 +7778,7 @@
    "sodium": 549.89,
    "screened": 0.33
   },
-  "double_check": [
-   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "15066",

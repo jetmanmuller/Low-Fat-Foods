@@ -108,25 +108,45 @@ SWAPS = {
 
 # Non-produce items that are allowed under "assume all other ingredients are OK", but that the user
 # should double-check with the care team. NDB -> reason.
+# Standard v3 (#User decisions, issue #1, 2026-12-03T18:14:54Z; E53/E54): fat-free cottage cheese, cream cheese and
+# yogurt, honey, fish, jarred salsa, water-packed tuna and cooked meat are APPROVED, so they are no longer listed here.
 DOUBLE_CHECK = {
-    "19296": "honey: raw or unpasteurized honey is often restricted with low white-cell counts; buy commercial pasteurized",
-    "01118": "plain skim yogurt: live and active cultures; some care teams restrict them",
-    "01256": "nonfat Greek yogurt: live cultures (same question)",
     "42304": "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized",
-    "01186": "fat-free cream cheese: soft cheese; must be pasteurized",
-    "01014": "nonfat cottage cheese: soft cheese; must be pasteurized",
     "01180": "fat-free sour cream: pasteurized cultured dairy",
-    "15149": "shrimp: about 126 mg cholesterol per 100 g raw (high for very high cholesterol); cook to 145 °F, opaque",
-    "15270": "shrimp: cholesterol (same note)",
-    "15172": "scallops: shellfish; cook until opaque (145 °F)",
-    "15136": "king crab: shellfish; buy cooked or cook to 145 °F",
-    "01123": "whole egg: 372 mg cholesterol per 100 g (about 186 mg per large egg); cook to 160 °F",
-    "06164": "jarred salsa: shelf-stable only, not refrigerated fresh salsa",
     "19867": "fat-free ice cream: must be a sealed commercial carton, not soft-serve; SR28 lists 0 g, but it is screened at 0.5 g/100 g for product variation",
-    "10130": "Canadian bacon: processed (cured) pork; high sodium; heat until steaming (165 °F)",
-    "01125": "egg yolk: about 4.5 g fat and 184 mg cholesterol per large yolk",
     "19165": "cocoa powder: 13.7 % fat, so it is portioned carefully; its fat is mostly stearic acid, but it counts in full",
 }
+
+# Standard v3 NOT ALLOWED (user decisions 18:14:54Z): seafood other than fish, nuts (peanuts treated as nuts),
+# sauerkraut, whole egg or yolk (egg whites or egg substitute only), and deli/cured meat other than low-fat chicken or
+# turkey. The generator fails if a recipe contains one.
+V3_NO = {
+    "15149": "shrimp (seafood other than fish)", "15270": "shrimp (seafood other than fish)",
+    "15141": "crab (seafood other than fish)", "15136": "king crab (seafood other than fish)",
+    "15172": "scallops (seafood other than fish)", "12063": "almonds (nuts)", "16390": "peanuts (treated as nuts)",
+    "11439": "sauerkraut", "01123": "whole egg (whites or substitute only)", "01125": "egg yolk",
+    "07977": "ham (deli/cured pork)", "10130": "Canadian bacon (cured pork)",
+}
+
+
+def v3_no_reason(ndb: str, desc: str) -> str | None:
+    """E54 rules_v2.v3_rule(), applied by description as well as by NDB."""
+    if ndb in V3_NO:
+        return V3_NO[ndb]
+    d = desc.lower()
+    if d.startswith(("crustaceans", "mollusks")):
+        return "seafood other than fish"
+    if ndb.startswith("12") or "peanut" in d:
+        return "nuts or peanuts"
+    if "sauerkraut" in d:
+        return "sauerkraut"
+    if d.startswith("egg") and "white" not in d and "substitute" not in d:
+        return "egg other than whites or substitute"
+    if ndb.startswith("07") and not (("chicken" in d or "turkey" in d) and "pork" not in d and "beef" not in d):
+        return "deli or processed meat other than chicken or turkey"
+    if ndb.startswith("10") and any(w in d for w in ("cured", "ham", "bacon", "sausage")):
+        return "cured pork"
+    return None
 
 
 def produce_class(ndb: str) -> str:
@@ -139,14 +159,9 @@ def produce_class(ndb: str) -> str:
     return "OTHER"  # canned/bottled/pasteurized produce, juices, and non-produce: allowed
 
 
-# E's Standard v2 (V2-3) puts every meat, poultry and fish item on the double-check list automatically,
-# because of the cholesterol and the food-safety temperatures. NDB food-group prefixes:
+# Standard v3: cooked meat and fish are user-approved, so only deli meat keeps an automatic note.
 AUTO_CHECK_GROUPS = {
-    "05": "poultry: cholesterol; cook to 165 °F",
-    "07": "processed meat (deli or cured): sodium and processing; heat until steaming (165 °F)",
-    "10": "pork: cholesterol; cook to 145 °F with a 3-minute rest (cured pork: heat to 165 °F)",
-    "13": "beef: saturated fat and cholesterol; cook to 145 °F (ground beef 160 °F)",
-    "15": "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky",
+    "07": "deli turkey or chicken: low-fat only (no pork or beef deli meat); heat until steaming (165 °F)",
 }
 
 

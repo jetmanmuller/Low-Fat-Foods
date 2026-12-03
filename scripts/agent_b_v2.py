@@ -34,8 +34,10 @@ from agent_b_v2_batch3 import BATCH3  # noqa: E402
 from agent_b_v2_batch4 import BATCH4  # noqa: E402
 from agent_b_v2_batch5 import BATCH5  # noqa: E402
 from agent_b_v2_batch6 import BATCH6  # noqa: E402
+from agent_b_v3_overrides import apply_v3  # noqa: E402
 from agent_b_v2_rules import (BORDERLINE, DOUBLE_CHECK, MEAL_MAX_G, NOT, SCRUB, SNACK_MAX_G, SWAPS,  # noqa: E402
-                              COOKED_TO_DRY, DRY_TO_COOKED, SENSITIVITY_FLOOR, double_check_note, produce_class)
+                              COOKED_TO_DRY, DRY_TO_COOKED, SENSITIVITY_FLOOR, double_check_note, produce_class,
+                              v3_no_reason)
 
 REPO = Path(__file__).resolve().parent.parent
 RES = REPO / "research"
@@ -60,6 +62,7 @@ V2 = ([dict(r, category=_category(r), batch="B17") for r in BREAKFASTS + _V2]
       + [dict(r, category=_category(r), batch="B27") for r in BATCH4]
       + [dict(r, category=_category(r), batch="B29") for r in BATCH5]
       + [dict(r, category=_category(r), batch="B32") for r in BATCH6])
+V2 = apply_v3(V2)
 UPDATE = "#User UPDATE, issue #1, 2026-12-03T14:02:39Z"
 
 
@@ -110,6 +113,9 @@ def recipes_v2(by_desc, nut):
             errors.append(f"{r['name']}: screened {per['screened']:.3f} g (as listed {per['fat']:.3f}) > {lim} g ({r['kind']})")
         if bad:
             errors.append(f"{r['name']}: not-allowed produce {bad}")
+        v3 = [f"{i[0]} ({why})" for i in r["ingredients"] if (why := v3_no_reason(by_desc[i[0]], i[0]))]
+        if v3:
+            errors.append(f"{r['name']}: not allowed under the user's decisions of 18:14Z: {v3}")
         out.append(dict(r, per=per, rows=rows, limit=lim, border=border, dc=dc))
     if errors:
         raise SystemExit("v2 check failed:\n" + "\n".join(errors))

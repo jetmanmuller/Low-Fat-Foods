@@ -23,9 +23,9 @@ Ingredients marked ⚠️ are on the double-check list.
 | Fish, halibut, Atlantic and Pacific, raw (15036) | 4 oz raw | 1.50 | 50 % | 150 % | 0.33 | 55 | 21.0 | 103 | 14.0 |
 | Fish, tilapia, raw (15261) | 4 oz raw | 1.92 | 64 % | 192 % | 0.66 | 56 | 22.7 | 108 | 11.8 |
 | Fish, tuna, light, canned in water, drained solids (15121) | 4 oz drained (1 can ≈ 4 oz) | 1.08 | 36 % | 108 % | 0.24 | 41 | 22.0 | 97 | 20.3 |
-| Mollusks, scallop, mixed species, raw (15172) ⚠️ | 4 oz raw | 0.55 | 18 % | 55 % | 0.14 | 27 | 13.6 | 78 | 24.6 |
-| Crustaceans, shrimp, mixed species, raw (may have been previously frozen) (15149) ⚠️ | 4 oz raw | 1.14 | 38 % | 114 % | 0.29 | 142 | 15.4 | 80 | 13.5 |
-| Crustaceans, crab, alaska king, raw (15136) ⚠️ | 4 oz raw | 0.68 | 23 % | 68 % | 0.10 | 47 | 20.7 | 95 | 30.5 |
+| Mollusks, scallop, mixed species, raw (15172) | 4 oz raw | 0.55 | 18 % | 55 % | 0.14 | 27 | 13.6 | 78 | 24.6 |
+| Crustaceans, shrimp, mixed species, raw (may have been previously frozen) (15149) | 4 oz raw | 1.14 | 38 % | 114 % | 0.29 | 142 | 15.4 | 80 | 13.5 |
+| Crustaceans, crab, alaska king, raw (15136) | 4 oz raw | 0.68 | 23 % | 68 % | 0.10 | 47 | 20.7 | 95 | 30.5 |
 | Crustaceans, lobster, northern, raw (15147) | 4 oz raw | 0.85 | 28 % | 85 % | 0.20 | 144 | 18.7 | 87 | 22.0 |
 | Fish, Salmon, pink, canned, drained solids, without skin and bones (15265) | 3 oz drained | 3.58 | 119 % | 358 % | 0.64 | 71 | 20.9 | 116 | 5.8 |
 
@@ -43,15 +43,15 @@ Ingredients marked ⚠️ are on the double-check list.
 | Food | Serving | Fat g | % of 3 g meal | % of 1 g snack | Sat g | Chol mg | Protein g | kcal | Protein g per g fat |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Egg, white, raw, fresh (01124) | 3 large whites | 0.17 | 6 % | 17 % | 0.00 | 0 | 10.9 | 52 | 64.1 |
-| Egg, whole, raw, fresh (01123) ⚠️ | 1 large egg | 4.75 | 158 % | 476 % | 1.56 | 186 | 6.3 | 72 | 1.3 |
+| Egg, whole, raw, fresh (01123) | 1 large egg | 4.75 | 158 % | 476 % | 1.56 | 186 | 6.3 | 72 | 1.3 |
 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 1 cup | 0.20 | 7 % | 20 % | 0.14 | 5 | 8.3 | 83 | 42.1 |
 | Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D (01082) | 1 cup | 2.37 | 79 % | 237 % | 1.54 | 12 | 8.2 | 102 | 3.5 |
-| Yogurt, Greek, plain, nonfat (01256) ⚠️ | 6 oz | 0.66 | 22 % | 66 % | 0.20 | 8 | 17.3 | 100 | 26.1 |
-| Yogurt, plain, skim milk, 13 grams protein per 8 ounce (01118) ⚠️ | 1 cup | 0.41 | 14 % | 41 % | 0.26 | 5 | 13.0 | 127 | 31.8 |
-| Cheese, cottage, nonfat, uncreamed, dry, large or small curd (01014) ⚠️ | 1/2 cup | 0.33 | 11 % | 33 % | 0.19 | 8 | 11.7 | 81 | 35.7 |
+| Yogurt, Greek, plain, nonfat (01256) | 6 oz | 0.66 | 22 % | 66 % | 0.20 | 8 | 17.3 | 100 | 26.1 |
+| Yogurt, plain, skim milk, 13 grams protein per 8 ounce (01118) | 1 cup | 0.41 | 14 % | 41 % | 0.26 | 5 | 13.0 | 127 | 31.8 |
+| Cheese, cottage, nonfat, uncreamed, dry, large or small curd (01014) | 1/2 cup | 0.33 | 11 % | 33 % | 0.19 | 8 | 11.7 | 81 | 35.7 |
 | Cheese, cottage, lowfat, 1% milkfat (01016) | 1/2 cup | 1.15 | 38 % | 115 % | 0.73 | 5 | 14.0 | 81 | 12.1 |
 | Cheese, mozzarella, nonfat (42304) ⚠️ | 1 oz | 0.00 | 0 % | 0 % | 0.00 | 5 | 8.9 | 39 | — |
-| Cheese, cream, fat free (01186) ⚠️ | 2 Tbsp | 0.30 | 10 % | 30 % | 0.19 | 4 | 4.7 | 32 | 15.7 |
+| Cheese, cream, fat free (01186) | 2 Tbsp | 0.30 | 10 % | 30 % | 0.19 | 4 | 4.7 | 32 | 15.7 |
 | Sour cream, fat free (01180) ⚠️ | 2 Tbsp | 0.00 | 0 % | 0 % | 0.00 | 3 | 0.9 | 22 | — |
 | Ice creams, vanilla, fat free (19867) ⚠️ | 1/2 cup | 0.00 | 0 % | 0 % | 0.00 | 0 | 3.0 | 91 | — |
 | Cheese, mozzarella, part skim milk (01028) | 1 oz | 4.46 | 149 % | 446 % | 2.83 | 18 | 6.8 | 71 | 1.5 |
@@ -107,7 +107,7 @@ Ingredients marked ⚠️ are on the double-check list.
 
 | Food | Serving | Fat g | % of 3 g meal | % of 1 g snack | Sat g | Chol mg | Protein g | kcal | Protein g per g fat |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Sauce, salsa, ready-to-serve (06164) ⚠️ | 1/4 cup | 0.10 | 3 % | 10 % | 0.01 | 0 | 0.9 | 17 | 8.9 |
+| Sauce, salsa, ready-to-serve (06164) | 1/4 cup | 0.10 | 3 % | 10 % | 0.01 | 0 | 0.9 | 17 | 8.9 |
 | Sauce, barbecue (06150) | 2 Tbsp | 0.23 | 8 % | 23 % | 0.02 | 0 | 0.3 | 62 | 1.3 |
 | Sauce, teriyaki, ready-to-serve (06112) | 1 Tbsp | 0.00 | 0 % | 0 % | 0.00 | 0 | 1.1 | 16 | 296.5 |
 | Sauce, pasta, spaghetti/marinara, ready-to-serve (06931) | 1/2 cup | 2.01 | 67 % | 201 % | 0.27 | 2 | 1.7 | 62 | 0.9 |
