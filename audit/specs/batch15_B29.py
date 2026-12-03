@@ -52,7 +52,7 @@ RECIPES = [
             I("pinch black pepper (0.2 g)", "02030", 0.2),
             I("pinch table salt (0.3 g)", "02047", 0.3),
         ],
-        steps=["Heat the vegetarian baked beans in a small pan until bubbling all the way through (165 °F).", "Scrub the produce under running water with a clean brush. Halve the tomato and warm it cut-side down in a nonstick pan (no oil), 3–4 min.", "Scramble the egg whites with the pepper and salt in the same pan until fully set and 160 °F.", "Toast the bread and spoon the beans over it; serve with the eggs and tomato."],
+        steps=["Heat the vegetarian baked beans in a small pan until bubbling all the way through (165 °F).", "Scrub the produce under running water with a clean brush. Halve the tomato and warm it cut-side down in a nonstick pan (no oil), 3–4 min.", "Move the warm tomato to the plate. In a separate clean nonstick pan (no oil), scramble the egg whites with the pepper and salt until fully set and 160 °F on a thermometer, so raw white never touches the tomato (A105/D71).", "Toast the bread and spoon the beans over it; serve with the eggs and tomato."],
         course="meal",
     ),
 ]

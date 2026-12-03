@@ -32,7 +32,7 @@
 ## Method
 
 1. Brown the Canadian bacon in a dry nonstick pan until hot (165 °F).
-2. Cook the egg whites as a flat round in the same pan until fully set (160 °F). Top with the mozzarella to melt.
+2. Move the bacon to a clean plate. Cook the egg whites as a flat round in the pan until fully set and 160 °F on a thermometer, without touching the cooked bacon (A105/D71 pattern). Top with the mozzarella to melt.
 3. Scrub the produce under running water with a clean brush. Toast the muffin and build the sandwich with the bacon, egg and tomato slice. Peel the orange to serve alongside.
 
 ## Label checks (when shopping)
