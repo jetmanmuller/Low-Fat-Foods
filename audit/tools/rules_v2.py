@@ -27,7 +27,7 @@ import re
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 RULES_CSV = os.path.join(ROOT, "audit", "data", "user_rules_v2.csv")
 OVERLAY_DIR = os.path.join(ROOT, "audit", "specs", "user_rules_v2")
-UPDATE = "#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)"
+UPDATE = "#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions)"
 
 _RULES = None
 _OVERLAY = None
@@ -105,6 +105,22 @@ def v3_rule(ndb, d):
     return None
 
 
+# Standard v4 (#User, issue #1, 2026-12-03 20:44Z): "No cooked or frozen-then-cooked forms of hard-to-scrub produce
+# are allowed. For the Borderline produce, things like cabbage and peas where there are many individual parts that need
+# to be washed; do not include them. For things like watermelon ... include them." Canned forms stay allowed (14:02Z).
+V4_UPDATE = "#User decisions, issue #1, 2026-12-03 20:44Z"
+_V4_MANY = re.compile(r"^(cabbage|celery,|onions, spring|scallion|leeks|grapes,|cherries|asparagus|beans, snap|"
+                      r"peas, edible-podded|peas, green(?!, split)|okra|brussels|raisins|currants|cranberries)", re.I)
+
+
+def v4_rule(ndb, d):
+    """NO rule from the user's 20:44Z produce decision, or None. Canned forms are exempt."""
+    low = d.lower()
+    if ndb[:2] in ("09", "11") and _V4_MANY.search(low) and "canned" not in low:
+        return ("NO", f"many-part produce (or a dried or frozen form of it) is not allowed ({V4_UPDATE})")
+    return None
+
+
 def rule(ndb):
     r = rules().get(ndb)
     if r is not None:
@@ -113,6 +129,9 @@ def rule(ndb):
     v3 = v3_rule(ndb, d) if d else None
     if v3:
         return v3
+    v4 = v4_rule(ndb, d) if d else None
+    if v4:
+        return v4
     if d and HARD_TO_SCRUB.search(d) and "canned" not in d.lower():
         if re.search(r"dried|dehydrated", d, re.I):
             return ("CHECK", "commercially dried form of hard-to-scrub produce (auto-flagged, A75)")
@@ -200,9 +219,55 @@ GENERIC_SWAPS = {
               [(r"\bBroccoli\b", "Zucchini")], "frozen broccoli"),
     "11135": (_same("11564", "turnip, peeled and cubed (replaces cauliflower)"),
               [(r"\bcauliflower florets\b", "turnip chunks"), (r"\bcauliflower\b", "turnip")], [(r"\bCauliflower\b", "Turnip")], "cauliflower"),
-    "11252": (_same("11109", "green cabbage leaves (replaces lettuce)"),
-              [(r"\blettuce leaves\b", "cabbage leaves"), (r"\blettuce\b", "cabbage")], [(r"\bLettuce\b", "Cabbage")], "lettuce"),
+    "11252": (_same("11205", "cucumber, thinly sliced (replaces lettuce)"),
+              [(r"\blettuce leaves\b", "cucumber slices"), (r"\blettuce\b", "cucumber")], [(r"\bLettuce\b", "Cucumber")], "lettuce"),
+    # ---- v4 (#User 20:44Z): many-part produce ----
+    "11109": (_same("11564", "turnip, scrubbed, peeled and shredded or chopped (replaces cabbage)"),
+              [(r"\b(?:the )?outer (?:cabbage )?leaves\b", "the turnip peel"),
+               (r"\b(?:shredded |chopped |sliced )?(?:green |savoy |napa )?cabbage(?: leaves| head| wedges?| ribbons| shreds)?\b", "turnip")],
+              [(r"\bCabbage\b", "Turnip"), (r"\bcabbage\b", "turnip")], "v4:cabbage"),
+    "11112": (_same("11821", "red bell pepper, finely chopped (replaces red cabbage)"),
+              [(r"\b(?:shredded |chopped )?red cabbage\b", "red bell pepper"), (r"\bcabbage\b", "red pepper")],
+              [(r"\bRed Cabbage\b", "Red Pepper"), (r"\bCabbage\b", "Red Pepper")], "v4:red cabbage"),
+    "11116": (_same("11477", "zucchini, cut in half-moons (replaces bok choy)"),
+              [(r"\b(?:shredded )?bok choy(?: \(pak-choi\))?(?: leaves| stems| stalks)?\b", "zucchini"), (r"\bpak-choi\b", "zucchini")],
+              [(r"\bBok Choy\b", "Zucchini")], "v4:bok choy"),
+    "11143": (_same("11333", "green bell pepper, diced (replaces celery)"),
+              [(r"\b(?:chopped |diced |sliced )?celery(?: stalks?| ribs?)?\b", "green pepper")],
+              [(r"\bCelery\b", "Green Pepper")], "v4:celery"),
+    "11291": (_same("11282", "onion, peeled and finely chopped (replaces scallions)"),
+              [(r"\b(?:sliced |chopped )?(?:scallions?|green onions?)(?: \(?greens?\)?| \(?whites?\)?| tops?)?\b", "chopped onion")],
+              [(r"\bScallions?\b", "Onion"), (r"\bGreen Onions?\b", "Onion")], "v4:scallions"),
+    "11246": (_same("11282", "onion, peeled and sliced (replaces leeks)"),
+              [(r"\b(?:sliced )?leeks?\b", "onion")], [(r"\bLeeks?\b", "Onion")], "v4:leeks"),
+    "09132": (_same("09354", "canned pineapple chunks in juice, drained (replaces grapes)"),
+              [(r"\bgrapes\b", "pineapple chunks")], [(r"\bGrapes\b", "Pineapple")], "v4:grapes"),
+    "11011": (_same("11477", "zucchini, cut in 1-inch pieces (replaces asparagus)"),
+              [(r"\basparagus (?:spears|tips|pieces)\b", "zucchini"), (r"\basparagus\b", "zucchini")],
+              [(r"\bAsparagus\b", "Zucchini")], "v4:asparagus"),
+    "11052": (_same("11056", "canned green beans, drained (replaces fresh green beans; already cooked, so just heat through)"),
+              [(r"\b(?:raw |fresh )?green beans\b", "canned green beans")], [], "v4:fresh green beans"),
+    "11300": (_same("11821", "red bell pepper, cut in strips (replaces snow peas)"),
+              [(r"\b(?:snow|snap|sugar snap) peas\b", "red pepper strips")], [(r"\b(?:Snow|Snap) Peas\b", "Red Pepper")], "v4:snow peas"),
+    "11278": (_same("11477", "zucchini, sliced (replaces okra)"),
+              [(r"\b(?:sliced )?okra\b", "zucchini")], [(r"\bOkra\b", "Zucchini")], "v4:okra"),
+    "11280": (_same("11477", "zucchini, sliced (replaces frozen okra)"),
+              [(r"\b(?:frozen )?(?:sliced )?okra\b", "zucchini")], [(r"\bOkra\b", "Zucchini")], "v4:frozen okra"),
+    "11313": (_same("11813", "canned green peas, no salt added, drained (replaces frozen peas; already cooked, so just heat through)"),
+              [(r"\bfrozen (?:green )?peas\b", "canned peas")], [], "v4:frozen peas"),
+    "09298": (_same("09032", "dried apricots, chopped (replaces raisins)"),
+              [(r"\b(?:seedless )?raisins\b", "chopped dried apricots")], [(r"\bRaisins?\b", "Apricot")], "v4:raisins"),
+    "09079": (_same("09032", "dried apricots, chopped (replaces dried cranberries)"),
+              [(r"\b(?:sweetened )?dried cranberries\b", "chopped dried apricots"), (r"\bcranberries\b", "dried apricots")],
+              [(r"\bCranberry\b", "Apricot")], "v4:dried cranberries"),
 }
+
+# v4: when a swap changes the title, the page is renamed too (the ORIGINAL slug stays the overlay key)
+V4_SLUG = {"11109": [("cabbage", "turnip")], "11112": [("cabbage", "red-pepper")], "11116": [("bok-choy", "zucchini")],
+           "11143": [("celery", "green-pepper")], "11291": [("scallions", "onion"), ("scallion", "onion")],
+           "11246": [("leek", "onion")], "09132": [("grapes", "pineapple")], "11011": [("asparagus", "zucchini")],
+           "11278": [("okra", "zucchini")], "11280": [("okra", "zucchini")], "09298": [("raisin", "apricot")],
+           "09079": [("cranberry", "apricot")]}
 
 
 _HERB_NAME = {"02044": "basil", "02045": "dill", "02049": "thyme", "11297": "parsley", "11165": "cilantro", "11156": "chives"}
@@ -225,18 +290,36 @@ def apply(r, I):
     if o.get("withdraw"):
         return o["withdraw"]
     manual = set(o.get("swap", {}))
+    v4_subs = []
     for ing in list(r.ingredients):
         if ing.ndb in GENERIC_SWAPS and ing.ndb not in manual:
+            swapped_from = ing.ndb
             make, steps, titles, why = GENERIC_SWAPS[ing.ndb]
+            if why.startswith("v4:"):
+                v4_subs += steps
             new_ndb, grams, text = make(ing.grams)
             old = ing.text
             ing.ndb, ing.grams, ing.text, ing.label = new_ndb, float(grams), text, ""
-            r.changes.append(f"User rules v2: “{old}” → “{text}” (USDA `{new_ndb}`); {why} is not easy to scrub clean. "
-                             f"Fat recomputed.")
+            if why.startswith("v4:"):
+                r.changes.append(f"User rules v4 (20:44Z): “{old}” → “{text}” (USDA `{new_ndb}`); {why[3:]} is not allowed "
+                                 f"(many-part produce, or a dried or frozen form of it). Fat recomputed.")
+            else:
+                r.changes.append(f"User rules v2: “{old}” → “{text}” (USDA `{new_ndb}`); {why} is not easy to scrub clean. "
+                                 f"Fat recomputed.")
             herb = _HERB_NAME.get(ing.ndb)
             extra = ([(rf"\bchopped (?:fresh )?{herb}\b", f"dried {herb}")] if herb else []) + _CLEANUP
-            r.steps = [_sub_all(steps + extra, s.replace(old, text)) for s in r.steps]
+            if why.startswith("v4:"):   # don't let the regexes rewrite the new text's own "(replaces …)" note
+                r.steps = [_sub_all(steps + extra, s.replace(old, "\x00")).replace("\x00", text) for s in r.steps]
+            else:
+                r.steps = [_sub_all(steps + extra, s.replace(old, text)) for s in r.steps]
+            t0 = r.title
             r.title = _sub_all(titles, r.title)
+            if why.startswith("v4:") and r.title != t0 and not o.get("new_slug"):
+                s0 = r.slug
+                for a, b in V4_SLUG.get(swapped_from, []):
+                    r.slug = r.slug.replace(a, b)
+                if r.slug != s0:
+                    r.changes.append(f"User rules v4: page renamed from `{s0}`.")
             r.flavor = _sub_all(steps + titles, r.flavor or "")
             r.summary = _sub_all(steps + titles, r.summary or "")
     for old, new in o.get("swap", {}).items():
@@ -264,6 +347,10 @@ def apply(r, I):
             i.text = i.text.replace(old, new)
     for old, new in o.get("step_edits", []):
         idx = [k for k, st in enumerate(r.steps) if old in st]
+        if not idx and v4_subs:
+            # v4: the generic swap already rewrote the step text; rewrite the edit the same way
+            old, new = _sub_all(v4_subs, old), _sub_all(v4_subs, new)
+            idx = [k for k, st in enumerate(r.steps) if old in st]
         if not idx:
             raise ValueError(f"{r.slug}: v2 step edit {old!r} not found")
         for k in idx:
@@ -326,7 +413,7 @@ def check_items(r, usda):
 
 BANNER = ("> 🍽️ **Food rules ({upd}).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, "
           "sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice "
-          "are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and "
+          "are OK. **Approved by the user (18:14Z, 20:44Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, cooked meat, packaged herbs and spices (even added after cooking), local tap water, fat-free sour cream, nonfat mozzarella, paper-filtered coffee, hard fat-free ice cream, watermelon and honeydew. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), deli meat other than low-fat chicken or turkey, and many-part produce such as cabbage, celery, scallions, leeks, grapes, asparagus, fresh or frozen green beans and peas, and okra (canned forms are OK). All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and "
           "collected in [`audit/USER_DOUBLE_CHECK.md`]({rel}audit/USER_DOUBLE_CHECK.md) for the user to confirm. "
           "Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the "
           "final say.").replace("{upd}", UPDATE)

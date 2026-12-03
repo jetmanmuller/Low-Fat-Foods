@@ -1,17 +1,17 @@
 # Cold Soba Noodle Salad with Cucumber & Ginger
 
-> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z, 20:44Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, cooked meat, packaged herbs and spices (even added after cooking), local tap water, fat-free sour cream, nonfat mozzarella, paper-filtered coffee, hard fat-free ice cream, watermelon and honeydew. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), deli meat other than low-fat chicken or turkey, and many-part produce such as cabbage, celery, scallions, leeks, grapes, asparagus, fresh or frozen green beans and peas, and okra (canned forms are OK). All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.440 g total fat** per serving · saturated fat 0.08 g · cholesterol 0.0 mg
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.435 g total fat** per serving · saturated fat 0.08 g · cholesterol 0.0 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 4 — ~1 1/4 cups (1/4 of batch) |
 | **One serving is** | 1/4 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
-| **Fat budget left** | 2.55 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Fat budget left** | 2.56 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
@@ -22,7 +22,7 @@
 - 6 oz dry Japanese soba noodles (170 g)
 - 1 cup julienned cucumber, washed and peeled (133 g)
 - 1/2 cup julienned carrots (64 g)
-- 1/4 cup scallions (includes tops and bulb) (25 g) 🟡
+- 25 g onion, peeled and finely chopped (replaces scallions)
 - 2 Tbsp low-sodium soy sauce (32 g)
 - 2 Tbsp cider vinegar (30 g)
 - 2 tsp granulated sugar (8 g)
@@ -30,7 +30,7 @@
 
 ## Method
 
-1. Cook the soba, adding the carrot and scallions for the last minute; drain, rinse with cold water you would drink, and chill.
+1. Cook the soba, adding the carrot and chopped onion for the last minute; drain, rinse with cold water you would drink, and chill.
 2. Simmer the shoyu, vinegar, sugar and ginger for 1 minute and cool. Wash and peel the cucumber, then toss everything together, then divide each component evenly.
 3. Fat is counted on the DRY weight using SR28 dry soba 20114 (0.71 g/100 g). This is more conservative than the cooked proxy 0.10 (per A27/D17). Choose a standard wheat-buckwheat soba and check its label: some brands are higher, and E rules on whole-grain buckwheat.
 
@@ -45,16 +45,14 @@
 
 - Neutropenia: “1 cup julienned cucumber, with peel (133 g)” → “1 cup julienned cucumber, with peel (133 g)” (USDA `11206`).
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
+- User rules v4 (20:44Z): “1/4 cup onions, spring or scallions (includes tops and bulb) (25 g)” → “25 g onion, peeled and finely chopped (replaces scallions)” (USDA `11282`); scallions is not allowed (many-part produce, or a dried or frozen form of it). Fat recomputed.
 
-## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 1/4 cup scallions (includes tops and bulb) (25 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 
-- **Scallions (A103):** remove the outer layer and root, then rinse the bulb and the hollow green tops under running water, rubbing them with clean hands. Whether this counts as 'easy to scrub' is on the double-check list.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 - **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
@@ -66,13 +64,13 @@ Handling:
 | 6 oz dry Japanese soba noodles (170 g) | 170.0 | Noodles, japanese, soba, dry (`20114`) | 0.71 | 1.207 |
 | 1 cup julienned cucumber, washed and peeled (133 g) | 133.0 | Cucumber, peeled, raw (`11206`) | 0.16 | 0.213 |
 | 1/2 cup julienned carrots (64 g) | 64.0 | Carrots, raw (`11124`) | 0.24 | 0.154 |
-| 1/4 cup scallions (includes tops and bulb) (25 g) | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
+| 25 g onion, peeled and finely chopped (replaces scallions) | 25.0 | Onions, raw (`11282`) | 0.10 | 0.025 |
 | 2 Tbsp low-sodium soy sauce (32 g) | 32.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.096 |
 | 2 Tbsp cider vinegar (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 2 tsp granulated sugar (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 1 Tbsp grated fresh ginger (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
-| **Whole batch** | **468** | | | **1.762** |
-| **Per serving (÷ 4)** | **≈ 117** raw input | | | **0.440** |
+| **Whole batch** | **468** | | | **1.739** |
+| **Per serving (÷ 4)** | **≈ 117** raw input | | | **0.435** |
 
 *Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 

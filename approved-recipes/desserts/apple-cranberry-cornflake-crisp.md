@@ -1,26 +1,26 @@
 # Apple-Cranberry Corn-Flake Crisp
 
-> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z, 20:44Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, cooked meat, packaged herbs and spices (even added after cooking), local tap water, fat-free sour cream, nonfat mozzarella, paper-filtered coffee, hard fat-free ice cream, watermelon and honeydew. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), deli meat other than low-fat chicken or turkey, and many-part produce such as cabbage, celery, scallions, leeks, grapes, asparagus, fresh or frozen green beans and peas, and okra (canned forms are OK). All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.230 g total fat** per serving · saturated fat 0.03 g · cholesterol 0.0 mg
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.158 g total fat** per serving · saturated fat 0.03 g · cholesterol 0.0 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — 1/4 of the dish |
 | **One serving is** | 1/4 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
-| **Fat budget left** | 0.76 g (estimate, rounded down) of this snack / dessert / side's 1 g |
+| **Fat budget left** | 0.84 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent D (D19) |
 | **Original source** | `research/agent-D-additional-dessert-proposals.md` (D19), branch `arena/0df6a083-low-fat-foods` |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 300 g raw apple with skin (55%), 30 g (3 Tbsp) sweetened dried cranberries (36%), 20 g plain corn flakes (about ¾ cup) (9%) |
+| **Biggest fat contributors** | 300 g raw apple with skin (80%), 20 g plain corn flakes (about ¾ cup) (13%), 80 g (about ¼ cup) canned whole-berry cranberry sauce (v4: canned fruit; dried cranberries are no longer used) (6%) |
 
 ## Ingredients
 
 - 300 g raw apple with skin, cored and sliced
-- 30 g (3 Tbsp) sweetened dried cranberries 🟡
+- 80 g (about ¼ cup) canned whole-berry cranberry sauce (v4: canned fruit; dried cranberries are no longer used)
 - 20 g plain corn flakes (about ¾ cup)
 - 10 g (2½ tsp) granulated sugar
 - 0.3 g (⅛ tsp) ground cinnamon
@@ -29,7 +29,7 @@
 ## Method
 
 1. Scrub the whole apples under running water; core and slice them on a clean board.
-2. Toss the fruit, water, sugar and cinnamon in a small ungreased dish. Cover and bake at 350 °F until the apples are tender and the juices bubble and the dried cranberries are plump (about 30–35 minutes).
+2. Toss the fruit, water, sugar and cinnamon in a small ungreased dish. Cover and bake at 350 °F until the apples are tender and the juices bubble and the cranberry sauce has melted over the apples (about 30–35 minutes).
 3. Uncover, scatter the corn flakes evenly and bake about 5 minutes more.
 4. Divide the fruit and topping evenly into 4 portions.
 
@@ -42,21 +42,19 @@ Tart cranberries and cinnamon apples under a crunchy corn-flake top: a crisp wit
 ## Label checks (when shopping)
 
 - **20 g plain corn flakes (about ¾ cup)** — plain corn flakes (not frosted/with nuts); 0 g fat on label
-- **Ingredient list (v3, D82):** for 20 g plain corn flakes (about ¾ cup), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
+- **Ingredient list (v3, D82):** for 20 g plain corn flakes (about ¾ cup), 80 g (about ¼ cup) canned whole-berry cranberry sauce (v4: canned fruit; dried cranberries are no longer used), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Auditor changes vs. the submitted version
 
-- User rules v2: “80 g fresh cranberries” → “30 g (3 Tbsp) sweetened dried cranberries” (USDA `09079`).
+- User rules v2: “80 g fresh cranberries” → “80 g (about ¼ cup) canned whole-berry cranberry sauce (v4: canned fruit; dried cranberries are no longer used)” (USDA `09525`).
 
-## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 30 g (3 Tbsp) sweetened dried cranberries — dried berry product — berries themselves are not scrubbable; commercially dried
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 
-- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Water and ice:** local tap water is approved (user decision, 20:44Z). Follow any local boil-water notice.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 - **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
@@ -66,13 +64,13 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 300 g raw apple with skin, cored and sliced | 300.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.510 |
-| 30 g (3 Tbsp) sweetened dried cranberries | 30.0 | Cranberries, dried, sweetened (`09079`) | 1.09 | 0.327 |
+| 80 g (about ¼ cup) canned whole-berry cranberry sauce (v4: canned fruit; dried cranberries are no longer used) | 80.0 | Cranberry sauce, whole, canned, OCEAN SPRAY (`09525`) | 0.05 | 0.040 |
 | 20 g plain corn flakes (about ¾ cup) | 20.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.080 |
 | 10 g (2½ tsp) granulated sugar | 10.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 0.3 g (⅛ tsp) ground cinnamon | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | 40 g (2½ Tbsp) water | 40.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| **Whole batch** | **400** | | | **0.921** |
-| **Per serving (÷ 4)** | **≈ 100** raw input | | | **0.230** |
+| **Whole batch** | **450** | | | **0.634** |
+| **Per serving (÷ 4)** | **≈ 113** raw input | | | **0.158** |
 
 *Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 

@@ -485,6 +485,19 @@ def water_mismatches(r):
 WITHDRAWN = []   # (recipe, reason) removed under the user's v2 food rules
 
 
+_V4_NOTE_WORDS = re.compile(r"\b(cabbage|celery(?! seed)|scallions?|green onions?|leeks?|grapes|asparagus|snow peas|"
+                            r"snap peas|okra|raisins|dried cranberries|bok choy|pak-choi|frozen peas)\b", re.I)
+
+
+def _v4_note(n):
+    """v4: drop proposer double-check clauses about produce that has been swapped out (it is no longer on the page)."""
+    head = "Proposer's double-check notes: "
+    if not n.startswith(head):
+        return n
+    keep = [c for c in n[len(head):].split(" · ") if not _V4_NOTE_WORDS.search(c)]
+    return head + " · ".join(keep) if keep else None
+
+
 def load_specs():
     approved, rejected = [], []
     global EXTERNAL
@@ -506,6 +519,7 @@ def load_specs():
                 _ing.text = labels.tidy(_ing.text, _ing.ndb)
             r.notes = [n.replace("fish or shellfish: cholesterol;", "fish: cholesterol (fish is user-approved; shellfish is not allowed);")
                        for n in ([r.notes] if isinstance(r.notes, str) else r.notes)]
+            r.notes = [n for n in (_v4_note(n) for n in r.notes) if n]
             for _ndb, _txt in rules_v2.overlay().get(_orig_slug, {}).get("relabel", {}).items():
                 _hit = [i for i in r.ingredients if i.ndb == _ndb]
                 if not _hit:
@@ -850,43 +864,48 @@ def _cq_groups(approved):
 
 
 def care_team_questions(approved):
-    out = ["## Top questions for your care team (C44)", "",
-           "These are ranked by how many recipe pages use each item, **not by medical urgency**. Counts overlap and include "
-           "pages without a 🟡. Answer yes or no; for grouped foods, name any exceptions. A \u201cyes\u201d settles only that "
-           "question. It doesn't replace pasteurization, safe storage, thermometer checks, ingredient weights or the per-meal fat "
-           "limit, and these questions are not the whole list: the detailed rows below (thin egg-white coating, "
-           "home-squeezed lime, pretzels and mouth sores, capers and others) still apply.", "",
-           "**Already answered by you (#User, 2026-12-03 18:14Z):** approved: fat-free cottage cheese, fat-free cream cheese and "
-           "fat-free yogurt; honey; fish; jarred salsa; tuna canned in water; cooked meat (beef, chicken, pork and others). Not allowed: "
-           "seafood other than fish, nuts, sauerkraut, whole eggs (egg whites or egg substitute only), and deli meat other than "
-           "low-fat chicken or turkey. The 13 pages that conflicted were changed (shellfish → cod, nuts removed, whole egg → "
-           "egg whites, sauerkraut → braised cabbage, ham and Canadian bacon → low-fat deli turkey) and recounted. Produce "
-           "decisions are still to come.", "",
-           "| # | Yes/no question | Pages |", "|---:|---|---:|"]
-    for k, (q, n) in enumerate(_cq_groups(approved), 1):
-        out.append(f"| {k} | {q} | {n} |")
-    out += ["", "- **Spices:** if uncooked use is not allowed, ask whether cooking them into the dish is OK.",
-            "- **Produce:** this covers only the uncertain borderline items listed below. Produce that is known to be hard to "
-            "scrub stays excluded, and cooking or freezing doesn't change that. Washing doesn't sterilize produce.",
-            "- **Coffee:** the recipes specify paper-filtered coffee. Decaf alone isn't the same as filtering.",
-            "- **Fish and meat:** you approved them; none is cholesterol-free, so the care team's portion and frequency "
-            "advice still matters. Every page shows its cholesterol.", ""]
+    out = ["## Your answers so far", "",
+           "**18:14Z:** approved: fat-free cottage cheese, fat-free cream cheese and fat-free yogurt; honey; fish; jarred salsa; "
+           "tuna canned in water; cooked meat (beef, chicken, pork and others). Not allowed: seafood other than fish, nuts, "
+           "sauerkraut, whole eggs (egg whites or egg substitute only), and deli meat other than low-fat chicken or turkey. The "
+           "13 pages that conflicted were changed (shellfish → cod, nuts removed, whole egg → egg whites, sauerkraut → a tangy "
+           "braise, ham and Canadian bacon → low-fat deli turkey) and recounted.", "",
+           "**20:44Z:** approved: commercially packaged herbs and spices (even added after cooking), local tap water, sealed "
+           "pasteurized cultured fat-free sour cream, sealed nonfat mozzarella made with pasteurized milk, paper-filtered coffee "
+           "(including decaf) in the listed amounts, and sealed commercial hard fat-free ice cream. Produce: no cooked or "
+           "frozen-then-cooked forms of hard-to-scrub produce; many-part produce such as cabbage and peas is excluded; "
+           "few-part produce with an easily cleaned outside, such as watermelon, is included.", "",
+           f"**What E changed for 20:44Z (Standard v4):** {_v4_pages(approved)} pages were reworked and recounted. The build "
+           "now refuses cabbage (all kinds), bok choy, celery, scallions, leeks, grapes, cherries, asparagus, fresh or frozen "
+           "green beans and peas, snow peas and okra, and E also removed raisins and dried cranberries as dried forms of "
+           "excluded produce (tell E if commercially dried raisins are OK and they can come back). Canned forms stay allowed "
+           "under your 14:02Z rule. Swaps: cabbage → turnip (stuffed cabbage rolls → stuffed peppers; red cabbage → red bell "
+           "pepper), celery → green bell pepper, scallions and leeks → onion, bok choy, asparagus and okra → zucchini, snow "
+           "peas → red bell pepper, fresh green beans → canned green beans, frozen peas → canned peas, grapes → canned "
+           "pineapple, raisins → dried apricots, dried cranberries → canned whole-berry cranberry sauce. Watermelon and "
+           "honeydew no longer carry a 🟡.", "",
+           "**All seven earlier care-team questions are answered.** The rows under *Items in use* are the only open items.", ""]
     return out
+
+
+def _v4_pages(approved):
+    return sum(1 for r in approved if any(c.startswith("User rules v4") for c in r.changes)
+               or any(i.ndb == "09525" and "v4" in i.text for i in r.ingredients))
 
 
 def status_block(approved):
     flagged = sum(1 for r in approved if rules_v2.check_items(r, usda()))
     meals = sum(1 for r in approved if r.course_kind() == "meal")
-    return ["## Where things stand (updated 2026-12-03, after #User 18:46Z request)", "",
+    return ["## Where things stand (updated 2026-12-03, after your 20:44Z answers)", "",
             f"- **{len(approved)} approved recipes** ({meals} meals, {len(approved) - meals} snacks, desserts, sides, sauces "
             f"and drinks). **{flagged}** of them use at least one item in the *Items in use* table below (marked 🟡 on the page).",
             "- **Every page already follows your 18:14Z decisions.** The build refuses any page with shellfish, nuts or peanuts, "
             "sauerkraut, whole egg or yolk, or deli meat other than low-fat chicken or turkey.",
+            "- **Your 20:44Z answers are applied (Standard v4).** Every page follows them; see *Your answers so far* below.",
             "- **Newest meals (B35):** pepper steak (lean beef eye of round), pork tenderloin rice bowl, chicken souvlaki pita, "
-            "mini turkey meatloaves, and yellowfin tuna steak. All are cooked meat or fish, which you approved, so none of them "
-            "adds a question here. The yellowfin page asks the care team how often to eat it (mercury).",
-            "- **Still waiting on you:** your approved-produce list. Until it arrives, E keeps the scrub-clean rule and the "
-            "produce questions below.", ""]
+            "mini turkey meatloaves, and yellowfin tuna steak. All are cooked meat or fish, which you approved. The yellowfin "
+            "page asks the care team how often to eat it (mercury).",
+            "- **Still open:** the items in the *Items in use* table, plus the optional produce check below.", ""]
 
 
 def scrub_ok_produce(approved):
@@ -913,7 +932,7 @@ def scrub_ok_produce(approved):
     for n, s in cnt.items():
         names.setdefault(nm(n), set()).update(s)
     items = sorted(names.items(), key=lambda kv: (-len(kv[1]), kv[0]))
-    return ["4. **Fresh produce E treats as easy to scrub, so it carries no 🟡** (for your produce list to confirm or veto; "
+    return ["**Fresh produce E treats as few-part and easy to scrub, so it carries no 🟡** (for you to confirm or veto; "
             "number of pages in parentheses): " + "; ".join(f"{k} ({len(v)})" for k, v in items) + ". "
             "If any of these is not on your approved list, tell E and every page that uses it will be swapped or withdrawn."]
 
@@ -931,20 +950,7 @@ def render_double_check(approved):
            "in a list of ingredients for me to double check.”* Everything in **Items in use** below is used in approved recipes. If you rule "
            "an item out, tell Agent E, and every recipe that uses it will be swapped or withdrawn.", "",
            ] + status_block(approved) + care_team_questions(approved) + [
-           "## Questions about the produce rule", "",
-           "1. **Are cooked or frozen-then-cooked forms of hard-to-scrub produce allowed?** For example, strawberries simmered "
-           "into a compote, or steamed frozen broccoli. E currently treats them as **not allowed** and uses canned berries, "
-           "canned mushrooms, canned spinach, dried herbs, and zucchini or turnip in their place.",
-           "2. **Borderline produce:** cabbage, bok choy, celery, scallions, leeks, grapes, watermelon, honeydew, green beans, "
-           "snap peas, asparagus and okra are uncertain cases, not known failures. E judged that each can be cleaned in the form "
-           "the recipe uses (separated cabbage leaves, peeled outer layers, rinsed and rubbed pods, rinsed spears), so under your "
-           "rule \u201cassume it is allowed… but include it in a list\u201d they are **assumed allowed, pending your confirmation** (see the table; every such page is kept and marked 🟡, and your produce list is awaited). "
-           "Anything you consider **not easy to scrub** is not allowed under your rule. Tell E which ones, and E will swap them for "
-           "canned or other scrubbable produce and recount the fat (A102). Washing reduces but does not sterilize produce.",
-           "3. **Packaged dried herbs and spices** (cinnamon, cumin, paprika, dried basil, oregano, dill, mint and others) are used "
-           "in most recipes. Most recipes cook them into the dish, but some sprinkle them on at the end (for example, cinnamon on "
-           "fruit or yogurt, or pepper on a finished plate). They are assumed allowed. Some care teams restrict spices that are "
-           "not cooked. Say if they are not allowed, or allowed only when cooked.",
+           "## Produce in use (optional check)", "",
            ] + scrub_ok_produce(approved) + [
            "",
            "## Items in use", "", "| Item | Why it is on the list | Used in |", "|---|---|---|"]

@@ -1,32 +1,32 @@
-# Lemon-Zest Steamed Asparagus
+# Lemon-Zest Steamed Zucchini
 
-> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z, 20:44Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, cooked meat, packaged herbs and spices (even added after cooking), local tap water, fat-free sour cream, nonfat mozzarella, paper-filtered coffee, hard fat-free ice cream, watermelon and honeydew. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), deli meat other than low-fat chicken or turkey, and many-part produce such as cabbage, celery, scallions, leeks, grapes, asparagus, fresh or frozen green beans and peas, and okra (canned forms are OK). All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.140 g total fat** per serving · saturated fat 0.05 g · cholesterol 0.0 mg
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.367 g total fat** per serving · saturated fat 0.10 g · cholesterol 0.0 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
 | **Category** | Sides & Salads — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 4 — ~6 spears (1/4 of batch) |
+| **Servings** | 4 — about 1 cup (1/4 of batch) |
 | **One serving is** | 1/4 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
-| **Fat budget left** | 0.85 g (estimate, rounded down) of this snack / dessert / side's 1 g |
+| **Fat budget left** | 0.63 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 lb asparagus (454 g) (97%), 1 Tbsp bottled lemon juice (commercially pasteurized (2%), 1 tsp lemon zest (2 g) (1%) |
+| **Biggest fat contributors** | 454 g zucchini (99%), 1 Tbsp bottled lemon juice (commercially pasteurized (1%), 1 tsp lemon zest (2 g) (0%) |
 
 ## Ingredients
 
-- 1 lb asparagus (454 g) 🟡
+- 454 g zucchini, cut in 1-inch pieces (replaces asparagus)
 - 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g)
 - 1 tsp lemon zest (2 g)
 - 1/8 tsp table salt (0.75 g)
 
 ## Method
 
-1. Steam the asparagus in a basket over boiling water (the steaming water is poured off and not counted; B26) 4–5 min, scattering the lemon zest over it for the last 2 minutes. Toss with the bottled lemon juice and salt.
+1. Steam the zucchini in a basket over boiling water (the steaming water is poured off and not counted; B26) 4–5 min, scattering the lemon zest over it for the last 2 minutes. Toss with the bottled lemon juice and salt.
 
 **How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
@@ -34,18 +34,17 @@
 
 - Neutropenia: “1 Tbsp lemon juice, raw (15 g)” → bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (USDA `09153`); fat recomputed.
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
+- User rules v4 (20:44Z): “1 lb asparagus, raw (454 g)” → “454 g zucchini, cut in 1-inch pieces (replaces asparagus)” (USDA `11477`); asparagus is not allowed (many-part produce, or a dried or frozen form of it). Fat recomputed.
+- User rules v4: page renamed from `lemon-zest-steamed-asparagus`.
 
-## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 1 lb asparagus (454 g) — borderline produce (uncertain, A102): the stalks scrub easily but the scaly tips are harder to clean; rinse well; confirm
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 
 - **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Citrus zest:** the zest is the fruit's outer skin, so scrub the whole lemon or orange under running water with a clean brush and dry it before zesting (B26). Use an unbruised fruit.
-- **Asparagus (A103):** snap off the woody ends, scrub the stalks, and swish the tips under running water. Whether the tips count as 'easy to scrub' is on the double-check list; the asparagus is cooked.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 - **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
@@ -54,12 +53,12 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 lb asparagus (454 g) | 454.0 | Asparagus, raw (`11011`) | 0.12 | 0.545 |
+| 454 g zucchini, cut in 1-inch pieces (replaces asparagus) | 454.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 1.453 |
 | 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
 | 1 tsp lemon zest (2 g) | 2 | Lemon peel, raw (`09156`) | 0.30 | 0.006 |
 | 1/8 tsp table salt (0.75 g) | 0.75 | Salt, table (`02047`) | 0.00 | 0.000 |
-| **Whole batch** | **472** | | | **0.561** |
-| **Per serving (÷ 4)** | **≈ 118** raw input | | | **0.140** |
+| **Whole batch** | **472** | | | **1.469** |
+| **Per serving (÷ 4)** | **≈ 118** raw input | | | **0.367** |
 
 *Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 

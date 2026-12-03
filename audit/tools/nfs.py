@@ -249,7 +249,7 @@ HANDLING = [
     (lambda n, c: n == "14209", "**Coffee:** brew it through a paper filter (drip or pour-over). Unfiltered coffee (French press, boiled, Turkish, espresso-style) keeps coffee oils that can raise LDL cholesterol, decaf included (D62). This is on the double-check list."),
     (lambda n, c: n == "09160", "**Home-squeezed lime juice:** scrub the lime before cutting and squeeze it right before cooking, so the juice is simmered in the dish. Bottled pasteurized lime juice is the safer swap, but it has a different fat value (09161) and needs a new count. This is on the double-check list."),
     (lambda n, c: c == "PRECOOKED", "**Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F."),
-    (lambda n, c: n in ("14411", "14429"), "**Water and ice:** some centers require boiled or bottled water; follow the care team."),
+    (lambda n, c: n in ("14411", "14429"), "**Water and ice:** local tap water is approved (user decision, 20:44Z). Follow any local boil-water notice."),
     (lambda n, c: c in ("PEEL", "WASHED-RAW", "NEVER-RAW", "COOK") and n[:2] in ("09", "11"), "**Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives."),
 ]
 

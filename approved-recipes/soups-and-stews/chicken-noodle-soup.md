@@ -1,10 +1,10 @@
 # Chicken Noodle Soup
 
-> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z, 20:44Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, cooked meat, packaged herbs and spices (even added after cooking), local tap water, fat-free sour cream, nonfat mozzarella, paper-filtered coffee, hard fat-free ice cream, watermelon and honeydew. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), deli meat other than low-fat chicken or turkey, and many-part produce such as cabbage, celery, scallions, leeks, grapes, asparagus, fresh or frozen green beans and peas, and okra (canned forms are OK). All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.969 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 2.643 g) · saturated fat 0.55 g · cholesterol 51.1 mg
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.969 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 2.643 g) · saturated fat 0.56 g · cholesterol 51.1 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 > ⚠️ **Near the limit** (2.969 of 3 g). Measure portions and add nothing extra.
 
@@ -24,7 +24,7 @@
 - 10 oz raw chicken breast (280 g)
 - 2 cups dry egg-free noodles or rotini pasta, dry (160 g)
 - 2 medium carrots (150 g)
-- 2 stalks celery (100 g) 🟡
+- 100 g green bell pepper, diced (replaces celery)
 - 1 medium onions (150 g)
 - 3 cloves garlic (8 g)
 - 1/2 tsp dried thyme (0.5 g)
@@ -34,7 +34,7 @@
 
 ## Method
 
-1. Scrub the produce under running water with a clean brush. Dice the carrots, celery and onion. Simmer them with the garlic, thyme and pepper in the broth, covered, 10 min.
+1. Scrub the produce under running water with a clean brush. Dice the carrots, green pepper and onion. Simmer them with the garlic, thyme and pepper in the broth, covered, 10 min.
 2. Add the diced chicken and simmer 10 min, until it reaches 165 °F. Add the dry pasta and simmer 8–10 min until tender. Stir in the parsley.
 
 **How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
@@ -43,15 +43,17 @@
 
 - **Ingredient list (v3, D82):** for 2 cups dry egg-free noodles or rotini pasta, read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
+## Auditor changes vs. the submitted version
+
+- User rules v4 (20:44Z): “2 stalks celery, raw (100 g)” → “100 g green bell pepper, diced (replaces celery)” (USDA `11333`); celery is not allowed (many-part produce, or a dried or frozen form of it). Fat recomputed.
+
 ## Notes
 
-- Proposer's double-check notes: celery: grooved stalks are harder to scrub · poultry: cholesterol; cook to 165 °F
+- Proposer's double-check notes: poultry: cholesterol; cook to 165 °F
 
-## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 2 stalks celery (100 g) — borderline produce: grooved stalks — scrub with a brush
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
 
 Handling:
 
@@ -67,7 +69,7 @@ Handling:
 | 10 oz raw chicken breast (280 g) | 280.0 | Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (`05062`) | 2.62 | 7.336 |
 | 2 cups dry egg-free noodles or rotini pasta, dry (160 g) | 160.0 | Pasta, dry, enriched (`20120`) | 1.51 | 2.416 |
 | 2 medium carrots (150 g) | 150.0 | Carrots, raw (`11124`) | 0.24 | 0.360 |
-| 2 stalks celery (100 g) | 100.0 | Celery, raw (`11143`) | 0.17 | 0.170 |
+| 100 g green bell pepper, diced (replaces celery) | 100.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.170 |
 | 1 medium onions (150 g) | 150.0 | Onions, raw (`11282`) | 0.10 | 0.150 |
 | 3 cloves garlic (8 g) | 8 | Garlic, raw (`11215`) | 0.50 | 0.040 |
 | 1/2 tsp dried thyme (0.5 g) | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |

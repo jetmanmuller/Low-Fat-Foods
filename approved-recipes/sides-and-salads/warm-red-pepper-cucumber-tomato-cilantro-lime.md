@@ -1,26 +1,26 @@
-# Warm Cabbage, Cucumber & Tomato with Cilantro-Lime
+# Warm Red Pepper, Cucumber & Tomato with Cilantro-Lime
 
-> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z, 20:44Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, cooked meat, packaged herbs and spices (even added after cooking), local tap water, fat-free sour cream, nonfat mozzarella, paper-filtered coffee, hard fat-free ice cream, watermelon and honeydew. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), deli meat other than low-fat chicken or turkey, and many-part produce such as cabbage, celery, scallions, leeks, grapes, asparagus, fresh or frozen green beans and peas, and okra (canned forms are OK). All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.186 g total fat** per serving · saturated fat 0.03 g · cholesterol 0.0 mg
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.239 g total fat** per serving · saturated fat 0.04 g · cholesterol 0.0 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
 | **Category** | Sides & Salads — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — 1/4 of the batch (a small side portion) |
 | **One serving is** | 1/4 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
-| **Fat budget left** | 0.81 g (estimate, rounded down) of this snack / dessert / side's 1 g |
+| **Fat budget left** | 0.76 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent A (A28 #9 → A37 #2) |
 | **Original source** | `research/agent-a-international-soup-proposals.md` (A28–A31) and `research/agent-a-cooked-vegetable-variants.md` (A37–A42), branch `arena/68a9e45e-low-fat-foods` |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 150 g red cabbage (32%), 200 g cucumber with peel (30%), 100 g raw tomato (27%) |
+| **Biggest fat contributors** | 150 g red bell pepper (47%), 200 g cucumber with peel (23%), 100 g raw tomato (21%) |
 
 ## Ingredients
 
 - 200 g cucumber with peel, finely chopped
-- 150 g red cabbage, finely chopped 🟡
+- 150 g red bell pepper, finely chopped (replaces red cabbage)
 - 100 g raw tomato, chopped
 - 0.8 g (about 1.25 tsp) dried cilantro (coriander leaf)
 - 20 g (4 tsp) bottled lime juice (commercially pasteurized)
@@ -29,7 +29,7 @@
 ## Method
 
 1. Wash the whole vegetables under running water and chop finely.
-2. Simmer the cucumber, cabbage and tomato in the 150 g water, covered, until everything is tender (10–15 minutes).
+2. Simmer the cucumber, red pepper and tomato in the 150 g water, covered, until everything is tender (10–15 minutes).
 3. Add the cilantro and lime juice and simmer 2 minutes more.
 4. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid. These are small side portions, not a complete meal.
 
@@ -37,6 +37,8 @@
 
 ## Auditor changes vs. the submitted version
 
+- User rules v4 (20:44Z): “150 g red cabbage, finely chopped” → “150 g red bell pepper, finely chopped (replaces red cabbage)” (USDA `11821`); red cabbage is not allowed (many-part produce, or a dried or frozen form of it). Fat recomputed.
+- User rules v4: page renamed from `warm-cabbage-cucumber-tomato-cilantro-lime`.
 - User rules v2: “4 g fresh cilantro, chopped” → “0.8 g (about 1.25 tsp) dried cilantro (coriander leaf)” (USDA `02012`); fresh cilantro is not easy to scrub clean. Fat recomputed.
 
 ## Notes
@@ -44,17 +46,14 @@
 - Original, oil-free variation inspired by regional flavors (A), not a claim of traditional authenticity.
 - A's cooked replacement (A37 #2) for the raw cabbage-cucumber salad.
 
-## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 150 g red cabbage, finely chopped — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 
 - **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
-- **Cabbage (A103):** throw away the outer leaves, separate the leaves (or quarter the head and fan the layers apart), and rinse each leaf under running water, rubbing it with clean hands, before cutting. Whether this counts as 'easy to scrub' is a question on the double-check list. Rinsing lowers germs but doesn't remove them all, and the cabbage is cooked in every recipe.
-- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Water and ice:** local tap water is approved (user decision, 20:44Z). Follow any local boil-water notice.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 - **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
@@ -64,13 +63,13 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 200 g cucumber with peel, finely chopped | 200.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.220 |
-| 150 g red cabbage, finely chopped | 150.0 | Cabbage, red, raw (`11112`) | 0.16 | 0.240 |
+| 150 g red bell pepper, finely chopped (replaces red cabbage) | 150.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.450 |
 | 100 g raw tomato, chopped | 100.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.200 |
 | 0.8 g (about 1.25 tsp) dried cilantro (coriander leaf) | 0.8 | Spices, coriander leaf, dried (`02012`) | 4.78 | 0.038 |
 | 20 g (4 tsp) bottled lime juice (commercially pasteurized) | 20.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.046 |
 | 150 g water | 150.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| **Whole batch** | **621** | | | **0.744** |
-| **Per serving (÷ 4)** | **≈ 155** raw input | | | **0.186** |
+| **Whole batch** | **621** | | | **0.954** |
+| **Per serving (÷ 4)** | **≈ 155** raw input | | | **0.239** |
 
 *Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 

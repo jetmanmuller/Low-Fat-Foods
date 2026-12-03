@@ -23,28 +23,28 @@ ndb,description,rule,reason
 11260,"Mushrooms, white, raw",NO,porous — cannot be scrubbed clean (use canned mushrooms)
 11266,"Mushrooms, brown, italian, or crimini, raw",NO,porous — cannot be scrubbed clean (use canned mushrooms)
 11043,"Mung bean sprouts, raw",NO,sprouts — not easy to clean (and a classic neutropenia exclusion)
-11109,"Cabbage, raw",CHECK,"borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean"
-11112,"Cabbage, red, raw",CHECK,"borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean"
-11116,"Cabbage, chinese (pak-choi), raw",CHECK,borderline produce: leafy stalks with soil at the base
-11143,"Celery, raw",CHECK,borderline produce: grooved stalks — scrub with a brush
-11291,"Onions, spring or scallions, raw",CHECK,"borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm"
-11246,"Leeks, raw",CHECK,borderline produce: soil between layers — split and rinse well
-09132,"Grapes, red or green, raw",CHECK,borderline produce: smooth skins but small clustered fruit — rinse well
-09184,"Melons, honeydew, raw",CHECK,borderline produce: smooth rind — scrub before cutting
-09326,"Watermelon, raw",CHECK,borderline produce: smooth rind — scrub before cutting
-11011,"Asparagus, raw",CHECK,"borderline produce (uncertain, A102): the stalks scrub easily but the scaly tips are harder to clean; rinse well; confirm"
-11052,"Beans, snap, green, raw",CHECK,borderline produce: rinse and rub each pod
-11300,"Peas, edible-podded, raw",CHECK,borderline produce: rinse and rub each pod
-11278,"Okra, raw",CHECK,borderline produce: fuzzy skin — rinse and rub
+11109,"Cabbage, raw",NO,"many-part produce: many individual parts to wash, so not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
+11112,"Cabbage, red, raw",NO,"many-part produce: many individual parts to wash, so not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
+11116,"Cabbage, chinese (pak-choi), raw",NO,"many-part produce: many individual parts to wash, so not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
+11143,"Celery, raw",NO,"many-part produce: many individual parts to wash, so not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
+11291,"Onions, spring or scallions, raw",NO,"many-part produce: many individual parts to wash, so not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
+11246,"Leeks, raw",NO,"many-part produce: many individual parts to wash, so not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
+09132,"Grapes, red or green, raw",NO,"many-part produce: many individual parts to wash, so not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
+09184,"Melons, honeydew, raw",OK,"approved: honeydew (few parts; the rind is easy to clean) — scrub the rind before cutting (user decision, issue #1, 2026-12-03 20:44Z)"
+09326,"Watermelon, raw",OK,"approved: watermelon (few parts; the rind is easy to clean) — scrub the rind before cutting (user decision, issue #1, 2026-12-03 20:44Z)"
+11011,"Asparagus, raw",NO,"many-part produce: many individual parts to wash, so not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
+11052,"Beans, snap, green, raw",NO,"many-part produce: many individual parts to wash, so not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
+11300,"Peas, edible-podded, raw",NO,"many-part produce: many individual parts to wash, so not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
+11278,"Okra, raw",NO,"many-part produce: many individual parts to wash, so not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
 09236,"Peaches, raw",CHECK,borderline produce: fuzzy skin — scrub or peel
 09148,"Kiwifruit, raw",CHECK,borderline produce: fuzzy skin — peel
-09070,"Cherries, sweet, raw",CHECK,borderline produce: small fruit — rinse well
-09079,"Cranberries, dried, sweetened",CHECK,dried berry product — berries themselves are not scrubbable; commercially dried
+09070,"Cherries, sweet, raw",NO,"many-part produce: many individual parts to wash, so not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
+09079,"Cranberries, dried, sweetened",NO,"dried cranberries: a processed form of hard-to-scrub berries; E's conservative reading of user decision, issue #1, 2026-12-03 20:44Z"
 19296,Honey,OK,"approved by the user (#User, issue #1, 2026-12-03 18:14Z): honey; buy pasteurized"
 01118,"Yogurt, plain, skim milk",OK,"approved by the user (#User, issue #1, 2026-12-03 18:14Z): fat-free yogurt"
 01314,"Yogurt, Greek, nonfat (Chobani)",OK,"approved by the user (#User, issue #1, 2026-12-03 18:14Z): fat-free yogurt"
 11092,"Broccoli, frozen, chopped, unprepared",NO,florets cannot be scrubbed clean; frozen does not change that
-11280,"Okra, frozen, unprepared",CHECK,borderline produce: frozen okra was not scrubbed at home (fuzzy pods)
+11280,"Okra, frozen, unprepared",NO,"frozen many-part produce (okra): frozen-then-cooked forms are not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
 09072,"Cherries, sweet, canned, juice pack",OK,canned fruit
 12063,"Nuts, almonds, dry roasted, without salt added",NO,"not allowed by the user (#User, issue #1, 2026-12-03 18:14Z): nuts"
 16427,"Tofu, raw, regular, prepared with calcium sulfate",CHECK,other ingredient: some centers require pasteurized tofu and cooking it through
@@ -57,10 +57,10 @@ ndb,description,rule,reason
 15141,"Crustaceans, crab, blue, canned",NO,"not allowed by the user (#User, issue #1, 2026-12-03 18:14Z): seafood other than fish (crab)"
 19806,"Snacks, popcorn, air-popped (Unsalted)",CHECK,"other ingredient: popcorn — some care teams restrict it during treatment (hulls, mouth sores, swallowing)"
 19034,"Snacks, popcorn, air-popped",CHECK,"other ingredient: popcorn — some care teams restrict it during treatment (hulls, mouth sores, swallowing)"
-09298,"Raisins, seedless",CHECK,other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
+09298,"Raisins, seedless",NO,"raisins: a dried form of grapes (many-part produce); E's conservative reading of user decision, issue #1, 2026-12-03 20:44Z"
 09291,"Plums, dried (prunes), uncooked",CHECK,other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
 09032,"Apricots, dried, sulfured, uncooked",CHECK,other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
-19867,"Ice creams, vanilla, fat free",CHECK,"other ingredient: fat-free ice cream — sealed, commercially packaged hard ice cream only (never soft-serve); fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption, not a guaranteed maximum; real products vary)"
+19867,"Ice creams, vanilla, fat free",OK,"approved: sealed, commercial hard fat-free ice cream (not soft-serve) (user decision, issue #1, 2026-12-03 20:44Z)"
 01014,"Cheese, cottage, nonfat, uncreamed, dry, large or small curd",OK,"approved by the user (#User, issue #1, 2026-12-03 18:14Z): fat-free cottage cheese; pasteurized, sealed"
 01186,"Cheese, cream, fat free",OK,"approved by the user (#User, issue #1, 2026-12-03 18:14Z): fat-free cream cheese; pasteurized, sealed"
 06164,"Sauce, salsa, ready-to-serve",OK,"approved by the user (#User, issue #1, 2026-12-03 18:14Z): jarred salsa; shelf-stable heat-processed jars, refrigerate after opening"
@@ -69,9 +69,12 @@ ndb,description,rule,reason
 19235,"Puddings, chocolate flavor, low calorie, regular, ready-to-eat",CHECK,"other ingredient: sealed commercial pudding cups (refrigerated or shelf-stable, as labeled); product fat varies, so check the label (D55)"
 19047,"Snacks, pretzels, hard, plain, salted",CHECK,"other ingredient: hard pretzels — crunchy and salty; may be hard to eat with mouth sores or swallowing problems (D55, like popcorn)"
 02054,"Capers, canned",CHECK,other ingredient: capers in brine are high in sodium; use an intact commercial jar and refrigerate after opening as the label directs; a sodium question for the care team (D55)
-01180,"Cream, sour, fat free",CHECK,"other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)"
-42304,"Cheese, mozzarella, nonfat",CHECK,"other ingredient: nonfat mozzarella — a cheese whose softness and form vary by product (ask the care team's cheese policy); pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)"
-14209,"Beverages, coffee, brewed, prepared with tap water",CHECK,"other ingredient: coffee — unfiltered coffee (French press, boiled, Turkish, espresso-style) keeps coffee oils (cafestol) that can raise LDL cholesterol, decaf included; these recipes specify paper-filtered coffee and use 14209 (method not stated) as a generic fat stand-in; ask the care team about coffee and caffeine (D62)"
+01180,"Cream, sour, fat free",OK,"approved: sealed, pasteurized cultured fat-free sour cream (user decision, issue #1, 2026-12-03 20:44Z)"
+42304,"Cheese, mozzarella, nonfat",OK,"approved: sealed nonfat mozzarella made with pasteurized milk (user decision, issue #1, 2026-12-03 20:44Z)"
+14209,"Beverages, coffee, brewed, prepared with tap water",OK,"approved: paper-filtered coffee, including decaf, in the listed amounts (user decision, issue #1, 2026-12-03 20:44Z)"
 15172,"Mollusks, scallop, mixed species, raw",NO,"not allowed by the user (#User, issue #1, 2026-12-03 18:14Z): seafood other than fish (scallops)"
 01123,"Egg, whole, raw, fresh",NO,"not allowed by the user (#User, issue #1, 2026-12-03 18:14Z): eggs must be egg whites or egg substitute"
 01125,"Egg, yolk, raw, fresh",NO,"not allowed by the user (#User, issue #1, 2026-12-03 18:14Z): eggs must be egg whites or egg substitute"
+11304,"Peas, green, raw",NO,"many-part produce: many individual parts to wash, so not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
+11312,"Peas, green, frozen, unprepared",NO,"frozen peas: frozen-then-cooked forms of many-part produce are not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
+11313,"Peas, green, frozen, cooked, boiled, drained, without salt",NO,"frozen peas: frozen-then-cooked forms of many-part produce are not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
