@@ -35,6 +35,7 @@
 ## Notes
 
 - Proposer's double-check notes: canned tuna mercury and sodium; product actual fat · 1 g oil must be accurately weighed; raw tuna is not implied
+- Tuna fat varies by brand (A55): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g. The audit uses the SR28 average, 0.96 g/100 g. Choose a can whose label lists ≤ 1 g fat per can and weigh the drained tuna. Labels are rounded, so this keeps a margin rather than proving the total.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

@@ -15,11 +15,11 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 152 g canned strawberries with their syrup (82%), 1/2 cup bottled lemon juice (commercially pasteurized (18%) |
+| **Biggest fat contributors** | 152 g canned strawberries (82%), 1/2 cup bottled lemon juice (commercially pasteurized (18%) |
 
 ## Ingredients
 
-- 152 g canned strawberries with their syrup
+- 152 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
 - 1/2 cup bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (120 g)
 - 1/3 cup sugars, granulated (67 g)
 - 4 cups water, tap (948 g)
@@ -34,7 +34,7 @@
 - Neutropenia: “1/2 cup lemon juice, raw (120 g)” → bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (USDA `09153`); fat recomputed.
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - Neutropenia: retitled from “Fresh Strawberry Lemonade”.
-- User rules v2: “1 cup strawberries, raw (152 g)” → “152 g canned strawberries with their syrup” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
+- User rules v2: “1 cup strawberries, raw (152 g)” → “152 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -50,7 +50,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 152 g canned strawberries with their syrup | 152.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.395 |
+| 152 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 152.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.395 |
 | 1/2 cup bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (120 g) | 120.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.084 |
 | 1/3 cup sugars, granulated (67 g) | 67.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 4 cups water, tap (948 g) | 948.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |

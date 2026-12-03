@@ -15,12 +15,12 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 cups (57%), 148 g canned blueberries with their syrup (31%), 1 cup flakes (7%) |
+| **Biggest fat contributors** | 2 cups (57%), 148 g canned blueberries (31%), 1 cup flakes (7%) |
 
 ## Ingredients
 
 - 2 cups, drained (keep 1/4 cup juice) peaches, canned (500 g)
-- 148 g canned blueberries with their syrup
+- 148 g canned blueberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
 - 1 Tbsp cornstarch (8 g)
 - 2 Tbsp sugars, granulated (25 g)
 - 1 cup flakes, crushed cereals ready-to-eat, kellogg (28 g)
@@ -45,7 +45,7 @@
 - Neutropenia: “2 cups, drained (keep 1/4 cup juice) peaches, canned (500 g)” → “2 cups, drained (keep 1/4 cup juice) peaches, canned (500 g)” (USDA `09370`).
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - Neutropenia: Drained canned peaches are now audited with USDA's drained-solids entry 09370 (0.18 g/100 g) instead of solids-and-liquids 09238 (0.03) (A41).
-- User rules v2: “1 cup blueberries, raw (148 g)” → “148 g canned blueberries with their syrup” (USDA `09052`); fresh blueberries is not easy to scrub clean. Fat recomputed.
+- User rules v2: “1 cup blueberries, raw (148 g)” → “148 g canned blueberries, weighed WITH their syrup (fruit and syrup are used together; not drained)” (USDA `09052`); fresh blueberries is not easy to scrub clean. Fat recomputed.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -62,7 +62,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 2 cups, drained (keep 1/4 cup juice) peaches, canned (500 g) | 500.0 | Peaches, canned, heavy syrup, drained (`09370`) | 0.18 | 0.900 |
-| 148 g canned blueberries with their syrup | 148.0 | Blueberries, canned, heavy syrup, solids and liquids (`09052`) | 0.33 | 0.488 |
+| 148 g canned blueberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 148.0 | Blueberries, canned, heavy syrup, solids and liquids (`09052`) | 0.33 | 0.488 |
 | 1 Tbsp cornstarch (8 g) | 8.0 | Cornstarch (`20027`) | 0.05 | 0.004 |
 | 2 Tbsp sugars, granulated (25 g) | 25.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 1 cup flakes, crushed cereals ready-to-eat, kellogg (28 g) | 28.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.112 |

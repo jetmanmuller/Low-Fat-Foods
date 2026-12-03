@@ -15,12 +15,12 @@
 | **Proposed by** | Agent D (D16) |
 | **Original source** | Agent D, issue #1 comment D16 |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 100 g canned strawberries with their syrup (67%), two 106 g single-serve no-sugar-added peach fruit cups (33%) |
+| **Biggest fat contributors** | 100 g canned strawberries (67%), two 106 g single-serve no-sugar-added peach fruit cups (33%) |
 
 ## Ingredients
 
 - two 106 g single-serve no-sugar-added peach fruit cups, including liquid (212 g)
-- 100 g canned strawberries with their syrup
+- 100 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
 - 80 g (⅓ cup) water
 
 ## Method
@@ -37,7 +37,7 @@
 
 - Fat audit: no fat changes needed (passed as submitted). The later food-rule changes are listed below.
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
-- User rules v2: “100 g hulled raw strawberries” → “100 g canned strawberries with their syrup” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
+- User rules v2: “100 g hulled raw strawberries” → “100 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -53,7 +53,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | two 106 g single-serve no-sugar-added peach fruit cups, including liquid (212 g) | 212.0 | Peaches, canned, water pack, solids and liquids (`09237`) | 0.06 | 0.127 |
-| 100 g canned strawberries with their syrup | 100.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.260 |
+| 100 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 100.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.260 |
 | 80 g (⅓ cup) water | 80.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **392** | | | **0.387** |
 | **Per serving (÷ 4)** | **≈ 98** | | | **0.097** |

@@ -16,13 +16,13 @@ Tangy nonfat yogurt with sweet pineapple and strawberries.
 | **Fat budget left** | 2.53 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent C (C2) (Recipe 7) — auditor-revised |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/2 cup (122 g) plain nonfat yogurt (47%), 55 g canned strawberries with their syrup (drain and freeze them if the recipe needs frozen fruit) (31%), 1/2 cup fresh pineapple chunks (21%) |
+| **Biggest fat contributors** | 1/2 cup (122 g) plain nonfat yogurt (47%), 55 g canned strawberries (31%), 1/2 cup fresh pineapple chunks (21%) |
 
 ## Ingredients
 
 - 1/2 cup (122 g) plain nonfat yogurt 🟡
 - 1/2 cup fresh pineapple chunks
-- 55 g canned strawberries with their syrup (drain and freeze them if the recipe needs frozen fruit)
+- 55 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) (replaces frozen strawberries)
 - 1 tsp honey 🟡
 - pinch ground cinnamon (1/8 tsp)
 - 1/4 tsp vanilla extract
@@ -45,7 +45,7 @@ Pineapple's acidity + honey makes plain yogurt taste like dessert; thawed berrie
 - ¾ cup Fage 0% → ½ cup plain nonfat (regular) yogurt: USDA has generic nonfat Greek at 0.39 g/100 g vs 0.18 g/100 g for plain nonfat yogurt.
 - Raspberries and blueberries (0.65 / 0.33 g/100 g) replaced by pineapple (0.12) and strawberries.
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
-- User rules v2: “1/4 cup frozen unsweetened strawberries, thawed and chopped” → “55 g canned strawberries with their syrup (drain and freeze them if the recipe needs frozen fruit)” (USDA `09317`); frozen strawberries is not easy to scrub clean. Fat recomputed.
+- User rules v2: “1/4 cup frozen unsweetened strawberries, thawed and chopped” → “55 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) (replaces frozen strawberries)” (USDA `09317`); frozen strawberries is not easy to scrub clean. Fat recomputed.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -67,7 +67,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 1/2 cup (122 g) plain nonfat yogurt | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
 | 1/2 cup fresh pineapple chunks | 82.0 | Pineapple, raw, all varieties (`09266`) | 0.12 | 0.098 |
-| 55 g canned strawberries with their syrup (drain and freeze them if the recipe needs frozen fruit) | 55.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.143 |
+| 55 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) (replaces frozen strawberries) | 55.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.143 |
 | 1 tsp honey | 7.0 | Honey (`19296`) | 0.00 | 0.000 |
 | pinch ground cinnamon (1/8 tsp) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | 1/4 tsp vanilla extract | 1.0 | Vanilla extract (`02050`) | 0.06 | 0.001 |

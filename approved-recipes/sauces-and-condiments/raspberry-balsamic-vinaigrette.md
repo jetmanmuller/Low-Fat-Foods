@@ -15,11 +15,11 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/2 tsp mustard (36%), 62 g canned raspberries with their syrup (32%), 1/4 cup pasteurized carton orange juice (not fresh-squeezed) (62 g) (32%) |
+| **Biggest fat contributors** | 1/2 tsp mustard (36%), 62 g canned raspberries (32%), 1/4 cup pasteurized carton orange juice (not fresh-squeezed) (62 g) (32%) |
 
 ## Ingredients
 
-- 62 g canned raspberries with their syrup
+- 62 g canned raspberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
 - 1/4 cup pasteurized carton orange juice (not fresh-squeezed) (62 g)
 - 1 Tbsp honey (21 g) 🟡
 - 1/2 Tbsp cornstarch (4 g)
@@ -43,7 +43,7 @@
 
 - Neutropenia: “1/4 cup orange juice, raw (62 g)” → pasteurized carton orange juice (not fresh-squeezed) (USDA `09209`); fat recomputed.
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
-- User rules v2: “1/2 cup raspberries, raw (62 g)” → “62 g canned raspberries with their syrup” (USDA `09304`); fresh raspberries is not easy to scrub clean. Fat recomputed.
+- User rules v2: “1/2 cup raspberries, raw (62 g)” → “62 g canned raspberries, weighed WITH their syrup (fruit and syrup are used together; not drained)” (USDA `09304`); fresh raspberries is not easy to scrub clean. Fat recomputed.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -62,7 +62,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 62 g canned raspberries with their syrup | 62.0 | Raspberries, canned, red, heavy syrup pack, solids and liquids (`09304`) | 0.12 | 0.074 |
+| 62 g canned raspberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 62.0 | Raspberries, canned, red, heavy syrup pack, solids and liquids (`09304`) | 0.12 | 0.074 |
 | 1/4 cup pasteurized carton orange juice (not fresh-squeezed) (62 g) | 62.0 | Orange juice, chilled, includes from concentrate (`09209`) | 0.12 | 0.074 |
 | 1 Tbsp honey (21 g) | 21.0 | Honey (`19296`) | 0.00 | 0.000 |
 | 1/2 Tbsp cornstarch (4 g) | 4.0 | Cornstarch (`20027`) | 0.05 | 0.002 |

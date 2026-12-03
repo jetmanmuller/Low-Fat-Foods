@@ -15,11 +15,11 @@
 | **Proposed by** | Agent E variant of Agent C's C-B3 (C3, v2) — frozen strawberries; not C's v3 fresh-strawberry version |
 | **Original source** | C v2 (commit f27fbe0, branch `arena/73aab475-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 80 g canned strawberries with their syrup (drain and freeze them if the recipe needs frozen fruit) (63%), 150 g (⅔ cup) skim milk (37%), 1 g (¼ tsp) vanilla extract (0%) |
+| **Biggest fat contributors** | 80 g canned strawberries (63%), 150 g (⅔ cup) skim milk (37%), 1 g (¼ tsp) vanilla extract (0%) |
 
 ## Ingredients
 
-- 80 g canned strawberries with their syrup (drain and freeze them if the recipe needs frozen fruit)
+- 80 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) (replaces frozen strawberries)
 - 150 g (⅔ cup) skim milk
 - 10 g (1½ tsp) honey 🟡
 - 1 g (¼ tsp) vanilla extract
@@ -36,7 +36,7 @@
 
 - Fresh strawberries → frozen unsweetened (USDA 0.11 vs 0.30 g/100 g; also makes it thicker).
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
-- User rules v2: “80 g (½ cup) frozen unsweetened strawberries” → “80 g canned strawberries with their syrup (drain and freeze them if the recipe needs frozen fruit)” (USDA `09317`); frozen strawberries is not easy to scrub clean. Fat recomputed.
+- User rules v2: “80 g (½ cup) frozen unsweetened strawberries” → “80 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) (replaces frozen strawberries)” (USDA `09317`); frozen strawberries is not easy to scrub clean. Fat recomputed.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -54,7 +54,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 80 g canned strawberries with their syrup (drain and freeze them if the recipe needs frozen fruit) | 80.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.208 |
+| 80 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) (replaces frozen strawberries) | 80.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.208 |
 | 150 g (⅔ cup) skim milk | 150.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.120 |
 | 10 g (1½ tsp) honey | 10.0 | Honey (`19296`) | 0.00 | 0.000 |
 | 1 g (¼ tsp) vanilla extract | 1.0 | Vanilla extract (`02050`) | 0.06 | 0.001 |

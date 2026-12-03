@@ -2,16 +2,16 @@
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.416 g total fat** per serving (cooked/dry cross-check; as-listed basis 0.385 g) · saturated fat 0.08 g · cholesterol 0.0 mg
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.416 g total fat** per serving (cooked/dry cross-check; as-listed basis 0.385 g) · saturated fat 0.08 g · cholesterol 0.0 mg
 
 **Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
-| **Category** | Soups & Stews — counts as a meal (limit ≤ 3 g) |
+| **Category** | Soups & Stews — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — 1 bowl (≈ 1½ cups) |
 | **One serving is** | 1/4 of the whole batch (≈ 471 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 2.58 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Fat budget left** | 0.58 g of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent A (A8) |
 | **Original source** | `research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
@@ -49,6 +49,10 @@ Sweet potato (only 0.05 g fat/100 g) makes this filling; lime juice keeps it fro
 
 - Added salt, ⅛ tsp black pepper and 1 tbsp lime juice for flavor (+≈ 0.01 g fat per batch).
 - Neutropenia: “1 Tbsp lime juice, simmered in for the last 2 minutes” → bottled lime juice (commercially pasteurized — not fresh-squeezed) (USDA `09161`); fat recomputed.
+
+## Notes
+
+- Agent A proposed this soup as a light bowl to pair with other food, not a complete meal (A57). Count its fat toward the plate's 3 g.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

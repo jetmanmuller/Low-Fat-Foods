@@ -31,7 +31,7 @@
 
 ## Method
 
-1. Weigh potato AFTER baking and all other vegetables RAW. Steam zucchini/carrot until thoroughly tender. Water-simmer mushrooms, ginger, measured bottled lime juice, cider vinegar and sugar (replacing honey) until cooked; combine with vegetables and the baked potato and heat the entire portion thoroughly. No uncooked sauce or finisher; apply clinical leftover rules if potato was previously cooked.
+1. Weigh potato AFTER baking and the canned mushrooms drained, and all other vegetables RAW. Steam zucchini/carrot until thoroughly tender. Water-simmer mushrooms, ginger, measured bottled lime juice, cider vinegar and sugar (replacing honey) until cooked; combine with vegetables and the baked potato and heat the entire portion thoroughly. No uncooked sauce or finisher; apply clinical leftover rules if potato was previously cooked.
 
 ## Auditor changes vs. the submitted version
 

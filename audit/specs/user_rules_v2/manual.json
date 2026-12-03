@@ -146,5 +146,39 @@
   "check": [
    "Pasteurized egg whites in small dry meringues can't be checked with a thermometer to 160 °F. Allowed under 'all other ingredients are ok', but please confirm."
   ]
+ },
+ "ginger-lime-mushroom-potato-bowl": {
+  "step_edits": [
+   [
+    "all other vegetables RAW",
+    "the canned mushrooms drained, and all other vegetables RAW"
+   ]
+  ]
+ },
+ "spinach-potato-egg-white-skillet": {
+  "step_edits": [
+   [
+    "Weigh all vegetables including potato RAW",
+    "Weigh the potato and other fresh vegetables RAW, and the canned spinach drained"
+   ]
+  ]
+ },
+ "mushroom-gravy-canned": {
+  "step_edits": [
+   [
+    "until the mushrooms are soft and have released their liquid",
+    "until the onion is soft and everything is steaming"
+   ]
+  ]
+ },
+ "tuna-tomato-zucchini-pasta": {
+  "notes": [
+   "Tuna fat varies by brand (A55): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g. The audit uses the SR28 average, 0.96 g/100 g. Choose a can whose label lists ≤ 1 g fat per can and weigh the drained tuna. Labels are rounded, so this keeps a margin rather than proving the total."
+  ]
+ },
+ "tuna-tomato-potato-zucchini-plate": {
+  "notes": [
+   "Tuna fat varies by brand (A55): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g. The audit uses the SR28 average, 0.96 g/100 g. Choose a can whose label lists ≤ 1 g fat per can and weigh the drained tuna. Labels are rounded, so this keeps a margin rather than proving the total."
+  ]
  }
 }

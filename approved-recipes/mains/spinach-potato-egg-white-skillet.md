@@ -30,7 +30,7 @@
 
 ## Method
 
-1. Weigh all vegetables including potato RAW. Dice potato and onion small and simmer covered in water until fully tender. Add tomato, canned spinach, measured bottled lemon juice and pepper; cook all vegetables and finishers thoroughly. Add pasteurized whites and stir until all egg reaches at least 160°F (71°C). No lemon or pepper afterward.
+1. Weigh the potato and other fresh vegetables RAW, and the canned spinach drained. Dice potato and onion small and simmer covered in water until fully tender. Add tomato, canned spinach, measured bottled lemon juice and pepper; cook all vegetables and finishers thoroughly. Add pasteurized whites and stir until all egg reaches at least 160°F (71°C). No lemon or pepper afterward.
 
 ## Label checks (when shopping)
 

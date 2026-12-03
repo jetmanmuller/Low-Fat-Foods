@@ -15,7 +15,7 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/2 cup wheat flour (48%), 152 g canned strawberries with their syrup (31%), 3/4 cup milk (12%) |
+| **Biggest fat contributors** | 1/2 cup wheat flour (48%), 152 g canned strawberries (31%), 3/4 cup milk (12%) |
 
 ## Ingredients
 
@@ -24,7 +24,7 @@
 - 2 large egg whites (66 g)
 - 1 tsp sugars, granulated (4 g)
 - 1/8 tsp salt, table (0.75 g)
-- 152 g canned strawberries with their syrup
+- 152 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
 - 1 Tbsp sugars, powdered (8 g)
 - 2 Tbsp (30 g) water for cooking the strawberries
 
@@ -44,7 +44,7 @@
 
 - Neutropenia: added “2 Tbsp (30 g) water for cooking the strawberries” (USDA `14411`), used in the cooking step.
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
-- User rules v2: “1 cup sliced strawberries, raw (152 g)” → “152 g canned strawberries with their syrup” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
+- User rules v2: “1 cup sliced strawberries, raw (152 g)” → “152 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -69,7 +69,7 @@ Handling:
 | 2 large egg whites (66 g) | 66.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.112 |
 | 1 tsp sugars, granulated (4 g) | 4.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 1/8 tsp salt, table (0.75 g) | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 152 g canned strawberries with their syrup | 152.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.395 |
+| 152 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 152.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.395 |
 | 1 Tbsp sugars, powdered (8 g) | 8.0 | Sugars, powdered (`19336`) | 0.00 | 0.000 |
 | 2 Tbsp (30 g) water for cooking the strawberries | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **506** | | | **1.261** |

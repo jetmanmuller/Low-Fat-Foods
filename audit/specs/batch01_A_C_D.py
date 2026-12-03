@@ -147,7 +147,7 @@ REJECTED = [
 RECIPES = [
     # ------------------------------------------------------------------ soups
     Recipe(
-        slug="tomato-basil-soup", title="Creamy Tomato-Basil Soup",
+        slug="tomato-basil-soup", title="Creamy Tomato-Basil Soup", course="snack",
         category="soups-and-stews", servings=10, serving_desc="1/10 of the finished batch (about ¾ cup; volume varies with simmering)",
         origin=f"{ORIGIN_A} + {ORIGIN_C} — adapted from AHA", source_url=AHA_SOUP,
         summary="Bright, creamy tomato soup thickened only by puréed tomatoes and skim milk.",

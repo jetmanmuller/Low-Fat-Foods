@@ -29,7 +29,7 @@
 ## Method
 
 1. Put the 800 g water in a pot with: 400 g raw sweet potato, peeled and diced; 160 g no-salt-added canned tomatoes with juice; 80 g onion, chopped; 8 g fresh ginger, grated. Cover, bring to a boil and simmer 20–30 minutes until every vegetable is tender (no oil).
-2. Stir in 32 g canned canned spinach, drained (replaces canned spinach) and keep the soup at a steady simmer for 2 more minutes, so everything added is cooked (neutropenia rule: nothing raw is stirred in off the heat).
+2. Stir in 32 g canned spinach, drained (replaces fresh spinach) and keep the soup at a steady simmer for 2 more minutes, so everything added is cooked (neutropenia rule: nothing raw is stirred in off the heat).
 3. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid. These are small side portions, not a complete meal.
 
 ## Why it tastes good with so little fat

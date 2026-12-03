@@ -30,7 +30,7 @@
 
 ## Method
 
-1. Water-sauté the chopped onion, garlic and sliced canned mushrooms with the thyme and pepper in 1/4 cup of the measured water, covered, 6–8 min, until the mushrooms are soft and have released their liquid.
+1. Water-sauté the chopped onion, garlic and sliced canned mushrooms with the thyme and pepper in 1/4 cup of the measured water, covered, 6–8 min, until the onion is soft and everything is steaming.
 2. Add 1 1/2 cups more water and the shoyu; simmer 5 min.
 3. Whisk the cornstarch into the last 1/4 cup of cold water, stir it in and boil 1 min until thick and glossy. Use within 2 days; reheat to a boil.
 

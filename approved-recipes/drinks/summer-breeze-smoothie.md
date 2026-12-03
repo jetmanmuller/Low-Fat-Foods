@@ -20,7 +20,7 @@
 ## Ingredients
 
 - 1 cup plain nonfat yogurt 🟡
-- 72 g canned strawberries with their syrup
+- 72 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
 - 1 cup crushed pineapple in juice
 - 1 medium banana
 - 1 tsp vanilla extract
@@ -36,7 +36,7 @@
 - Fat audit: no fat changes needed (passed as submitted). The later food-rule changes are listed below.
 - Neutropenia: added “1 Tbsp (15 g) water for cooking the strawberries” (USDA `14411`), used in the cooking step.
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
-- User rules v2: “6 medium strawberries” → “72 g canned strawberries with their syrup” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
+- User rules v2: “6 medium strawberries” → “72 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -56,7 +56,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 cup plain nonfat yogurt | 245.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.441 |
-| 72 g canned strawberries with their syrup | 72.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.187 |
+| 72 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 72.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.187 |
 | 1 cup crushed pineapple in juice | 249.0 | Pineapple, canned, juice pack, solids and liquids (`09268`) | 0.08 | 0.199 |
 | 1 medium banana | 118.0 | Bananas, raw (`09040`) | 0.33 | 0.389 |
 | 1 tsp vanilla extract | 4.2 | Vanilla extract (`02050`) | 0.06 | 0.003 |

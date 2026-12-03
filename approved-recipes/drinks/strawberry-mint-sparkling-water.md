@@ -15,11 +15,11 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 76 g canned strawberries with their syrup (89%), 0.4 g (about 0.75 tsp) dried mint (spearmint) (11%) |
+| **Biggest fat contributors** | 76 g canned strawberries (89%), 0.4 g (about 0.75 tsp) dried mint (spearmint) (11%) |
 
 ## Ingredients
 
-- 76 g canned strawberries with their syrup
+- 76 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
 - 0.4 g (about 0.75 tsp) dried mint (spearmint)
 - 6 cups sparkling water (1420 g)
 - 2 Tbsp (30 g) water for cooking the strawberries
@@ -32,7 +32,7 @@
 
 - Neutropenia: added “2 Tbsp (30 g) water for cooking the strawberries” (USDA `14411`), used in the cooking step.
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
-- User rules v2: “1/2 cup sliced strawberries, raw (76 g)” → “76 g canned strawberries with their syrup” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
+- User rules v2: “1/2 cup sliced strawberries, raw (76 g)” → “76 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
 - User rules v2: “6–8 leaves spearmint, fresh (2 g)” → “0.4 g (about 0.75 tsp) dried mint (spearmint)” (USDA `02066`); fresh mint is not easy to scrub clean. Fat recomputed.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
@@ -49,7 +49,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 76 g canned strawberries with their syrup | 76.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.198 |
+| 76 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 76.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.198 |
 | 0.4 g (about 0.75 tsp) dried mint (spearmint) | 0.4 | Spearmint, dried (`02066`) | 6.03 | 0.024 |
 | 6 cups sparkling water (1420 g) | 1420.0 | Beverages, water, bottled, PERRIER (`14384`) | 0.00 | 0.000 |
 | 2 Tbsp (30 g) water for cooking the strawberries | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |

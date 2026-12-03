@@ -11,7 +11,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 - ⚠️ 80 % of the limit or more: measure portions carefully
 - 🟡 contains an item on the user's [double-check list](../audit/USER_DOUBLE_CHECK.md)
 
-**277 recipes passed**: 113 meals and 164 snacks, desserts, sides, sauces and drinks. **101** include an item on the double-check list.
+**277 recipes passed**: 94 meals and 183 snacks, desserts, sides, sauces and drinks. **101** include an item on the double-check list.
 
 ## Breakfast
 
@@ -47,44 +47,44 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 
 | Recipe | Counts as | Fat / serving | Sat fat | Chol. | Serving | Proposed by |
 |---|---|---:|---:|---:|---|---|
-| [Sweet Potato & Turnip Soup](soups-and-stews/sweet-potato-turnip-soup.md) | meal (limit ≤ 3 g) | ✅ 0.151 g | 0.04 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A8) |
+| [Sweet Potato & Turnip Soup](soups-and-stews/sweet-potato-turnip-soup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.151 g | 0.04 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A8) |
 | [Warm Cucumber-Mint Skim Milk Soup](soups-and-stews/warm-cucumber-mint-skim-soup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.167 g | 0.08 g | 2 mg | 1/4 of the batch (a small side portion) | Agent A (A28 #8 → A42 #1) |
 | [Sweet Potato, Tomato & Greens Stew (West African-inspired, no peanuts)](soups-and-stews/west-african-sweet-potato-tomato-greens.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.225 g | 0.05 g | 0 mg | 1/4 of the batch (a small side portion) | Agent A (A28–A31) |
 | [Silky Turnip-Potato Soup](soups-and-stews/turnip-potato-soup.md) | meal (limit ≤ 3 g) | ✅ 0.233 g | 0.10 g | 2 mg | about 1 cup (≈ 250 g) | Agent C (C2) (Recipe 10) |
 | [Cooked Garden Vegetable Soup (replaces cold gazpacho)](soups-and-stews/cooked-garden-vegetable-soup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.237 g | 0.06 g | 0 mg | 1/4 of the batch (a small side portion) | Agent A (A28 #7 → A37 #3) |
 | [Ginger-Mushroom Cabbage Soup (East Asian-inspired)](soups-and-stews/ginger-mushroom-cabbage-soup.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.245 g | 0.05 g | 0 mg | 1/4 of the batch (a small side portion) | Agent A (A28–A31) |
 | [Butternut Squash & Apple Soup](soups-and-stews/butternut-squash-apple-soup.md) | meal (limit ≤ 3 g) | ✅ 0.253 g | 0.06 g | 1 mg | ~1 cup | Agent B (B3–B8) |
-| [Asparagus-Turnip Soup](soups-and-stews/asparagus-turnip-soup.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.265 g | 0.07 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A8) |
+| [Asparagus-Turnip Soup](soups-and-stews/asparagus-turnip-soup.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.265 g | 0.07 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A8) |
 | [Creamy Potato-Leek Soup (skim milk, no butter)](soups-and-stews/creamy-potato-leek-soup.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.287 g | 0.08 g | 1 mg | ~1 1/4 cups | Agent B (B3–B8) |
-| [Cabbage & Green Bean Garden Soup](soups-and-stews/cabbage-green-bean-soup.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.297 g | 0.08 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A7) |
+| [Cabbage & Green Bean Garden Soup](soups-and-stews/cabbage-green-bean-soup.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.297 g | 0.08 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A7) |
 | [Lentil-Lemon Cabbage Soup (Lebanese-inspired)](soups-and-stews/lebanese-lentil-lemon-cabbage-soup.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.298 g | 0.06 g | 0 mg | 1/4 of the batch (a small side portion) | Agent A (A28–A31) |
 | [Meatless Borscht with Fat-Free Sour Cream](soups-and-stews/meatless-borscht.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.303 g | 0.07 g | 3 mg | ~1 1/2 cups + 2 Tbsp sour cream | Agent B (B3–B8) |
 | [Single-Serve Potato-Turnip Soup](soups-and-stews/single-serve-potato-turnip-soup.md) | meal (limit ≤ 3 g) | ✅ 0.313 g | 0.11 g | 2 mg | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-D2r-N |
-| [Mushroom, Tomato & Potato Soup](soups-and-stews/mushroom-tomato-potato-soup.md) | meal (limit ≤ 3 g) | ✅ 0.340 g | 0.07 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A7) |
-| [Ginger-Turmeric Sweet Potato & Lentil Soup](soups-and-stews/ginger-turmeric-sweet-potato-lentil-soup.md) | meal (limit ≤ 3 g) | ✅ 0.344 g | 0.08 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A11) |
+| [Mushroom, Tomato & Potato Soup](soups-and-stews/mushroom-tomato-potato-soup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.340 g | 0.07 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A7) |
+| [Ginger-Turmeric Sweet Potato & Lentil Soup](soups-and-stews/ginger-turmeric-sweet-potato-lentil-soup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.344 g | 0.08 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A11) |
 | [Hot & Sour Soup (egg-white ribbons)](soups-and-stews/hot-and-sour-soup-egg-white-ribbons.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.344 g | 0.06 g | 0 mg | ~1 1/4 cups (1/4 of pot) | Agent B (B12/B14, batches 5–6) |
 | [Pozole-Style Hominy & Tomato Soup (meatless)](soups-and-stews/pozole-style-vegetable-soup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.345 g | 0.05 g | 0 mg | 1/4 of the batch (a small side portion) | Agent A (A28–A31) |
 | [Ginger-Turmeric Sweet Potato Dal](soups-and-stews/ginger-turmeric-sweet-potato-dal.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.354 g | 0.06 g | 0 mg | 1/4 of the batch (a small side portion) | Agent A (A28–A31) |
-| [Ginger White Bean & Cabbage Soup](soups-and-stews/ginger-white-bean-cabbage-soup.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.355 g | 0.09 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A11) |
+| [Ginger White Bean & Cabbage Soup](soups-and-stews/ginger-white-bean-cabbage-soup.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.355 g | 0.09 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A11) |
 | [Cajun-Style No-Roux Okra Soup](soups-and-stews/cajun-no-roux-okra-soup.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.360 g | 0.07 g | 0 mg | 1/4 of the batch (a small side portion) | Agent A (A28–A31) |
-| [White Bean, Potato & Celery Soup](soups-and-stews/white-bean-potato-celery-soup.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.360 g | 0.10 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A7) |
-| [Sweet Potato, Kidney Bean & Cabbage Stew](soups-and-stews/sweet-potato-kidney-bean-stew.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.364 g | 0.08 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A8) |
-| [Cabbage, Potato & White Bean Soup](soups-and-stews/cabbage-white-bean-soup.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.364 g | 0.11 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A8) |
+| [White Bean, Potato & Celery Soup](soups-and-stews/white-bean-potato-celery-soup.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.360 g | 0.10 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A7) |
+| [Sweet Potato, Kidney Bean & Cabbage Stew](soups-and-stews/sweet-potato-kidney-bean-stew.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.364 g | 0.08 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A8) |
+| [Cabbage, Potato & White Bean Soup](soups-and-stews/cabbage-white-bean-soup.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.364 g | 0.11 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A8) |
 | [Rice-Noodle Vegetable Pho-Style Soup](soups-and-stews/rice-noodle-vegetable-pho-style-soup.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.365 g | 0.08 g | 0 mg | ~2 cups (1/4 of batch) | Agent B (B3–B8) |
-| [Creamy Tomato-Basil Soup](soups-and-stews/tomato-basil-soup.md) | meal (limit ≤ 3 g) | ✅ 0.376 g | 0.08 g | 1 mg | 1/10 of the finished batch (about ¾ cup; volume varies with simmering) | Agent A (A5) + Agent C (C2) |
-| [White Bean, Tomato & Basil Soup](soups-and-stews/white-bean-tomato-basil-soup.md) | meal (limit ≤ 3 g) | ✅ 0.378 g | 0.09 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A7) |
-| [Butternut-Tomato Soup](soups-and-stews/butternut-tomato-soup.md) | meal (limit ≤ 3 g) | ✅ 0.380 g | 0.07 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A7) |
+| [Creamy Tomato-Basil Soup](soups-and-stews/tomato-basil-soup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.376 g | 0.08 g | 1 mg | 1/10 of the finished batch (about ¾ cup; volume varies with simmering) | Agent A (A5) + Agent C (C2) |
+| [White Bean, Tomato & Basil Soup](soups-and-stews/white-bean-tomato-basil-soup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.378 g | 0.09 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A7) |
+| [Butternut-Tomato Soup](soups-and-stews/butternut-tomato-soup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.380 g | 0.07 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A7) |
 | [Eggplant, Zucchini & White Bean Soup (Mediterranean-inspired)](soups-and-stews/mediterranean-eggplant-zucchini-white-bean-soup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.385 g | 0.08 g | 0 mg | 1/4 of the batch (a small side portion) | Agent A (A28–A31) |
 | [Southern Okra & Tomato Stew (no bacon)](soups-and-stews/southern-okra-tomato-stew.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.392 g | 0.08 g | 0 mg | ~3/4 cup (1/5 of pot) | Agent B (B12/B14, batches 5–6) |
 | [Cooked Garden Gazpacho (no oil)](soups-and-stews/no-oil-gazpacho.md) | meal (limit ≤ 3 g) | ✅ 0.404 g | 0.07 g | n/a mg | ¾ cup (≈ 210 g) | Agent B (B2) |
-| [Sweet Potato & Lentil Stew](soups-and-stews/sweet-potato-lentil-stew.md) | meal (limit ≤ 3 g) | ✅ 0.416 g | 0.08 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A8) |
-| [Lentil, Potato & Carrot Stew](soups-and-stews/lentil-potato-carrot-soup.md) | meal (limit ≤ 3 g) | ✅ 0.419 g | 0.08 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A7) |
-| [Cilantro-Lime Black Bean & Tomato Soup](soups-and-stews/cilantro-lime-black-bean-tomato-soup.md) | meal (limit ≤ 3 g) | ✅ 0.431 g | 0.09 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A11) |
-| [Lentil, Carrot & Cabbage Soup](soups-and-stews/lentil-carrot-cabbage-soup.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.433 g | 0.08 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A7) |
-| [Turnip & Lentil Stew](soups-and-stews/turnip-lentil-stew.md) | meal (limit ≤ 3 g) | ✅ 0.438 g | 0.06 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A8) |
-| [Mild Kidney Bean & Butternut Chili](soups-and-stews/mild-kidney-bean-butternut-chili.md) | meal (limit ≤ 3 g) | ✅ 0.439 g | 0.07 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A11) |
+| [Sweet Potato & Lentil Stew](soups-and-stews/sweet-potato-lentil-stew.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.416 g | 0.08 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A8) |
+| [Lentil, Potato & Carrot Stew](soups-and-stews/lentil-potato-carrot-soup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.419 g | 0.08 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A7) |
+| [Cilantro-Lime Black Bean & Tomato Soup](soups-and-stews/cilantro-lime-black-bean-tomato-soup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.431 g | 0.09 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A11) |
+| [Lentil, Carrot & Cabbage Soup](soups-and-stews/lentil-carrot-cabbage-soup.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.433 g | 0.08 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A7) |
+| [Turnip & Lentil Stew](soups-and-stews/turnip-lentil-stew.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.438 g | 0.06 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A8) |
+| [Mild Kidney Bean & Butternut Chili](soups-and-stews/mild-kidney-bean-butternut-chili.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.439 g | 0.07 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A11) |
 | [Oil-Free Lentil & Vegetable Soup](soups-and-stews/lentil-vegetable-soup.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.454 g | 0.07 g | 0 mg | ~1 1/4 cups (~280 g) | Agent B (B3–B8) |
-| [Kidney Bean, Butternut & Tomato Soup](soups-and-stews/kidney-bean-butternut-tomato-soup.md) | meal (limit ≤ 3 g) | ✅ 0.455 g | 0.08 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A7) |
+| [Kidney Bean, Butternut & Tomato Soup](soups-and-stews/kidney-bean-butternut-tomato-soup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.455 g | 0.08 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent A (A7) |
 | [Silky Tomato Egg-Ribbon Soup (single serving)](soups-and-stews/tomato-egg-ribbon-soup.md) | meal (limit ≤ 3 g) | ✅ 0.475 g | 0.04 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent D (D2) (Recipe 1) |
 | [Red (Adzuki) Bean & Green Chile Vegetable Chili](soups-and-stews/adzuki-green-chile-vegetable-chili.md) | meal (limit ≤ 3 g) | ✅ 0.475 g | 0.08 g | 0 mg | ~1 1/4 cups (~300 g) | Agent B (B3–B8) |
 | [Ginger Egg-Ribbon Glass-Noodle Soup](soups-and-stews/ginger-egg-ribbon-glass-noodle-soup.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.492 g | 0.06 g | 0 mg | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-Q2-N |
