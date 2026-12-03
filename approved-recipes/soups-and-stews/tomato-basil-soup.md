@@ -1,24 +1,25 @@
 # Creamy Tomato-Basil Soup
 
-> **Interim snapshot:** This page is pinned to auditor commit `c5afa57`; unresolved corrections may remain. See the [live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). It is not cleared for the patient.
+> **Interim v2 snapshot:** Pinned to Agent E commit `dcdf70b`; further audit and corrections are pending, including food-state and serving-category issues. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E, cross-checked against Agent B's independent review ([`audit/NFS_CROSSCHECK.md`](../../audit/NFS_CROSSCHECK.md)). It is **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.376 g total fat** per serving · saturated fat 0.08 g · cholesterol 1.0 mg
 
-**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.39 g total fat** per serving · saturated fat 0.07 g · cholesterol 1.0 mg
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 Bright, creamy tomato soup thickened only by puréed tomatoes and skim milk.
 
 | | |
 |---|---|
-| **Category** | Soups & Stews |
+| **Category** | Soups & Stews — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 10 — 1/10 of the finished batch (about ¾ cup; volume varies with simmering) |
-| **One serving is** | 1/10 of the whole batch (≈ 179 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/10 of the whole batch (≈ 173 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 2.62 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent A (A5) + Agent C (C2) — adapted from AHA |
 | **Original source** | https://recipes.heart.org/en/recipes/tomato-basil-soup |
-| **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 3 cans (14.5 oz / 411 g each) no-salt-added diced tomatoes (79%), 2 cups fat-free (skim) milk (10%), 1 1/4 cups loosely packed fresh basil (10%) |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 3 cans (14.5 oz / 411 g each) no-salt-added diced tomatoes (82%), 2 cups fat-free (skim) milk (10%), 5.8 g (about 3 Tbsp) dried basil (6%) |
 
 ## Ingredients
 
@@ -27,7 +28,7 @@ Bright, creamy tomato soup thickened only by puréed tomatoes and skim milk.
 - 1/2 tsp garlic powder
 - 1/2 tsp ground black pepper
 - 1/8 tsp salt
-- 1 1/4 cups loosely packed fresh basil, coarsely chopped (+ 2 Tbsp minced for garnish)
+- 5.8 g (about 3 Tbsp) dried basil
 - 1/2 tsp baking soda
 
 ## Method
@@ -38,11 +39,11 @@ Bright, creamy tomato soup thickened only by puréed tomatoes and skim milk.
 4. Purée with an immersion blender (or in a vented blender, in batches) until smooth.
 5. Divide the batch into 10 equal portions (about ¾ cup each). All of the basil goes in at step 2; no raw basil garnish.
 
-## Why it tastes good without fat
+## Why it tastes good with so little fat
 
 Baking soda rounds off acidity so the soup tastes creamy rather than sharp; basil added at the end stays fresh and perfumed.
 
-## Label checks (required when shopping)
+## Label checks (when shopping)
 
 - **3 cans (14.5 oz / 411 g each) no-salt-added diced tomatoes** — label 0 g total fat; ingredients only tomatoes, tomato juice, calcium chloride, citric acid (no oil)
 - **2 cups fat-free (skim) milk** — must say fat free / skim, 0 g total fat
@@ -52,21 +53,21 @@ Baking soda rounds off acidity so the soup tastes creamy rather than sharp; basi
 - Portion changed from 6 × '1 cup' to **10 × ¾ cup**. The published batch weighs ≈ 1.8 kg, so AHA's 6 servings were really ≈ 300 g each and computed ≈ 0.66 g fat — over the line (see REJECTION_LOG).
 - Basil trimmed from 1½ cups to 1¼ cups (fresh basil is 0.64 g fat/100 g).
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
+- User rules v2: “1 1/4 cups loosely packed fresh basil, coarsely chopped (+ 2 Tbsp minced for garnish)” → “5.8 g (about 3 Tbsp) dried basil” (USDA `02003`); fresh basil is not easy to scrub clean. Fat recomputed.
 
 ## Notes
 
 - Freeze extra portions in ¾-cup containers so the portion stays honest.
 
-## Neutropenic food-safety screen (preliminary)
+## Food rules check (#User update, issue #1, 2026-12-03)
 
-Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
 
-
-Handling rules for this recipe:
+Handling:
 
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
-- **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
-- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -77,9 +78,9 @@ Handling rules for this recipe:
 | 1/2 tsp garlic powder | 1.6 | Spices, garlic powder (`02020`) | 0.73 | 0.011 |
 | 1/2 tsp ground black pepper | 1.1 | Spices, pepper, black (`02030`) | 3.26 | 0.037 |
 | 1/8 tsp salt | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1 1/4 cups loosely packed fresh basil, coarsely chopped (+ 2 Tbsp minced for garnish) | 58.3 | Basil, fresh (`02044`) | 0.64 | 0.373 |
+| 5.8 g (about 3 Tbsp) dried basil | 5.8 | Spices, basil, dried (`02003`) | 4.07 | 0.236 |
 | 1/2 tsp baking soda | 2.3 | Leavening agents, baking soda (`18372`) | 0.00 | 0.000 |
-| **Whole batch** | **1787** | | | **3.896** |
-| **Per serving (÷ 10)** | **≈ 179** | | | **0.390** |
+| **Whole batch** | **1735** | | | **3.759** |
+| **Per serving (÷ 10)** | **≈ 173** | | | **0.376** |
 
-> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

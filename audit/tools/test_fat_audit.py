@@ -18,21 +18,35 @@ def recipe(ings, servings=1):
 
 
 class Thresholds(unittest.TestCase):
+    """Standard v2 (#User 2026-12-03): at most 3 g per meal, at most 1 g per snack/dessert/etc."""
     def setUp(self):
         fa.usda()["T0050"] = {"desc": "Test food fifty", "fat": 0.50, "sat": 0.1, "chol": 0.0}
 
     def tearDown(self):
         fa.usda().pop("T0050", None)
 
-    def test_exactly_half_gram_fails(self):
-        self.assertEqual(recipe([I("100 g", "T0050", 100)]).verdict(), "REJECT")
+    def meal(self, grams):
+        return Recipe(slug="t", title="t", category="mains", servings=1, serving_desc="1 plate", origin="test",
+                      ingredients=[I("x", "T0050", grams)])
 
-    def test_just_under_half_gram_passes(self):
-        self.assertEqual(recipe([I("99.99 g", "T0050", 99.99)]).verdict(), "FAT-FREE")
+    def test_snack_limit_is_one_gram_inclusive(self):
+        self.assertEqual(recipe([I("200 g", "T0050", 200)]).verdict(), "PASS")      # exactly 1.00 g
+        self.assertEqual(recipe([I("201 g", "T0050", 201)]).verdict(), "REJECT")    # 1.005 g
+
+    def test_meal_limit_is_three_grams_inclusive(self):
+        self.assertEqual(self.meal(600).verdict(), "PASS")                           # exactly 3.00 g
+        self.assertEqual(self.meal(601).verdict(), "REJECT")
+        self.assertEqual(self.meal(600).course_kind(), "meal")
+
+    def test_side_portion_soup_counts_as_snack(self):
+        r = Recipe(slug="t", title="t", category="soups-and-stews", servings=4,
+                   serving_desc="1/4 of the batch (a small side portion)", origin="test", ingredients=[I("x", "T0050", 100)])
+        self.assertEqual(r.course_kind(), "snack")
+        self.assertEqual(r.limit(), 1.0)
 
     def test_trace_tier(self):
         self.assertEqual(recipe([I("19 g", "T0050", 19)]).verdict(), "TRACE")      # 0.095 g
-        self.assertEqual(recipe([I("20 g", "T0050", 20)]).verdict(), "FAT-FREE")   # 0.100 g
+        self.assertEqual(recipe([I("20 g", "T0050", 20)]).verdict(), "PASS")       # 0.100 g
 
 
 class FailClosed(unittest.TestCase):
@@ -69,62 +83,74 @@ class DryBasis(unittest.TestCase):
         r = recipe([I("adzuki", "16002", 220)])          # cooked basis 0.22 g; dry basis 220*0.53/100/2.4 = 0.486
         self.assertAlmostEqual(r.totals()["fat"], 0.22, places=3)
         self.assertAlmostEqual(r.legume_dry_basis_fat(), 220 * 0.53 / 100 / 2.4, places=3)
-        self.assertEqual(r.verdict(), "FAT-FREE")
-        self.assertEqual(recipe([I("adzuki", "16002", 230)]).verdict(), "REJECT")   # 0.508 on dry basis
+        self.assertEqual(r.verdict(), "PASS")
+        self.assertGreater(r.screened_fat(), r.totals()["fat"])       # the stricter basis is the one that counts
 
     def test_no_legumes_no_crosscheck(self):
         self.assertIsNone(recipe([I("water", "14411", 100)]).legume_dry_basis_fat())
 
 
 class Bans(unittest.TestCase):
+    """v2: ingredient-type bans are lifted; only the database-0.00 proxy rule remains. v1 bans are kept for the record."""
     def ban(self, ndb, label=""):
         return fa.auto_ban_reason(ndb, fa.usda()[ndb]["desc"], label)
 
-    def test_oils_group_banned(self):
-        self.assertTrue(self.ban("04660"))             # palm kernel oil
+    def v1(self, ndb, label=""):
+        return fa.v1_ban_reason(ndb, fa.usda()[ndb]["desc"], label)
 
-    def test_cocoa_banned(self):
-        self.assertTrue(self.ban("19165"))
+    def test_v2_lifts_type_bans(self):
+        for ndb in ("04053", "15015", "12061", "01123", "01077", "19165", "16112", "05062"):
+            self.assertFalse(self.ban(ndb), ndb)
 
-    def test_fat_free_whipped_topping_banned(self):
-        self.assertTrue(self.ban("01200"))             # Reddi Wip Fat Free
-
-    def test_fish_and_nuts_groups_banned(self):
-        self.assertTrue(self.ban("15269"))             # cod
-        self.assertTrue(self.ban("12061"))             # almonds
-
-    def test_whole_egg_and_full_fat_dairy_banned(self):
-        self.assertTrue(self.ban("01123"))             # egg, whole
-        self.assertTrue(self.ban("01077"))             # whole milk
-        self.assertTrue(self.ban("01293"))             # whole-milk Greek yogurt
-
-    def test_worcestershire_needs_fish_free_label(self):
-        self.assertTrue(self.ban("06971"))
-        self.assertFalse(self.ban("06971", "fish-free (vegan) Worcestershire only"))
+    def test_v1_record_still_knows_the_old_bans(self):
+        for ndb in ("04660", "19165", "01200", "15269", "12061", "01123", "01077", "16112"):
+            self.assertTrue(self.v1(ndb), ndb)
+        self.assertFalse(self.v1("16424"))            # low-sodium soy sauce was always allowed
 
     def test_database_zero_egg_products_need_proxy(self):
         self.assertTrue(self.ban("01226", "fat free egg substitute"))
         self.assertTrue(self.ban("01172", "frozen whites"))
 
-    def test_fat_free_ice_cream_conditional(self):
-        self.assertTrue(self.ban("19867"))
-        self.assertFalse(self.ban("19867", "skim milk first; no cream, oil or mono- and diglycerides"))
-
-    def test_broth_and_buttermilk_flagged(self):
-        self.assertTrue(fa.auto_ban_reason("06700", "Soup, vegetable broth, ready to serve", ""))
-        self.assertTrue(fa.auto_ban_reason("01088", "Milk, buttermilk, fluid, cultured, lowfat", ""))
-
-    def test_soy_foods_banned_but_soy_sauce_allowed(self):
-        self.assertTrue(self.ban("16112"))             # miso
-        self.assertFalse(self.ban("16424"))            # low-sodium soy sauce
-
-    def test_allowlisted_names_pass(self):
-        for ndb in ("18373", "08101", "01180", "42304", "16070", "02014", "01085", "01118", "19294"):
-            self.assertFalse(self.ban(ndb), ndb)
-
     def test_manual_ban_flag_rejects(self):
         r = recipe([I("water", "14411", 100, banned="test ban")])
         self.assertEqual(r.verdict(), "REJECT")
+
+
+class UserRulesV2(unittest.TestCase):
+    import rules_v2 as _v2
+
+    def _r(self, ings, steps=("Cook.",), slug="t-v2"):
+        return Recipe(slug=slug, title="Broccoli Test", category="sides-and-salads", servings=1, serving_desc="t",
+                      origin="test", ingredients=list(ings), steps=list(steps))
+
+    def test_not_easy_to_scrub_produce_is_swapped(self):
+        r = self._r([I("100 g broccoli florets", "11090", 100), I("4 g fresh basil", "02044", 4)],
+                    ["Steam the broccoli florets, then stir in the fresh basil."])
+        self._v2.apply(r, I)
+        self.assertEqual([i.ndb for i in r.ingredients], ["11477", "02003"])
+        self.assertNotIn("broccoli", r.steps[0].lower())
+        self.assertIn("dried basil", r.steps[0])
+        self.assertEqual(r.title, "Zucchini Test")
+
+    def test_unswappable_no_item_fails_loudly(self):
+        r = self._r([I("100 g blackberries", "09042", 100)])
+        with self.assertRaises(ValueError):
+            self._v2.apply(r, I)
+
+    def test_double_check_flags(self):
+        r = self._r([I("honey", "19296", 10), I("cabbage", "11109", 50), I("chicken breast", "05062", 50),
+                     I("apple", "09003", 100)])
+        self._v2.apply(r, I)
+        reasons = " ".join(w for _, w in self._v2.check_items(r, fa.usda()))
+        self.assertIn("honey", reasons)
+        self.assertIn("borderline", reasons)
+        self.assertIn("cholesterol", reasons)
+        self.assertEqual(len(self._v2.check_items(r, fa.usda())), 3)      # the apple is easy to scrub: not flagged
+
+    def test_no_published_recipe_contains_not_allowed_produce(self):
+        approved, _ = fa.load_specs()
+        for r in approved:
+            self.assertFalse([i.text for i in r.ingredients if self._v2.rule(i.ndb)[0] == "NO"], r.slug)
 
 
 class Specs(unittest.TestCase):
@@ -133,7 +159,8 @@ class Specs(unittest.TestCase):
         slugs = [r.slug for r in approved]
         self.assertEqual(len(slugs), len(set(slugs)))
         for r in approved:
-            self.assertIn(r.verdict(), ("TRACE", "FAT-FREE"), r.slug)
+            self.assertIn(r.verdict(), ("TRACE", "PASS"), r.slug)
+            self.assertLessEqual(r.screened_fat(), r.limit() + 1e-9, r.slug)
             self.assertIn(r.category, fa.CATEGORY_TITLES, r.slug)
 
 
@@ -177,15 +204,15 @@ class Neutropenic(unittest.TestCase):
             for k in ("t-a", "t-b", "t-c", "t-d", "t-e"):
                 h.pop(k, None)
 
-    def test_every_ingredient_classified_and_every_page_has_hold_banner(self):
+    def test_every_ingredient_classified_and_every_page_has_food_rules_banner(self):
         approved, _ = fa.load_specs()
         classes = self._nfs.classes()
         for r in approved:
             for i in r.ingredients:
                 self.assertIn(i.ndb, classes, f"{r.slug}: {i.ndb} has no NFS class")
             page = fa.render_recipe(r)
-            self.assertIn("NEUTROPENIA HOLD", page.split("\n", 3)[2], r.slug)
-        self.assertIn("NEUTROPENIA HOLD", fa.render_index(approved))
+            self.assertIn("Food rules", page.split("\n", 3)[2], r.slug)
+        self.assertIn("Food rules", fa.render_index(approved))
 
     def test_no_raw_juice_left(self):
         approved, _ = fa.load_specs()

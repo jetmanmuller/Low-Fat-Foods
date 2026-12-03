@@ -13,8 +13,14 @@ Usage:
 """
 import argparse
 import json
+
 import re
 import sys
+
+
+def _load(path):
+    with open(path, encoding="utf-8") as fh:
+        return json.load(fh)
 
 # Label conditions the auditor requires whenever these USDA foods are used.
 DEFAULT_LABELS = {
@@ -130,8 +136,8 @@ def main():
     ap.add_argument("--source", default="")
     ap.add_argument("--map", help="JSON {recipe name: {slug, category, skip, title}}")
     a = ap.parse_args()
-    data = json.load(open(a.json))
-    mp = json.load(open(a.map)) if a.map else {}
+    data = _load(a.json)
+    mp = _load(a.map) if a.map else {}
     out = [f'"""Auto-imported from {a.origin} JSON ({a.source}) by audit/tools/import_swarm_json.py,',
            'then reviewed by Agent E. Fat values are re-derived from USDA by the engine."""', "",
            "RECIPES = ["]

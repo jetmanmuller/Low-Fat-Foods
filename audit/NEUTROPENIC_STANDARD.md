@@ -1,3 +1,5 @@
+> **Superseded on 2026-12-03** by the user's simpler rules (Standard v2 in [`AUDIT_STANDARD.md`](AUDIT_STANDARD.md)): produce that is easy to scrub clean is allowed, hard-to-scrub produce is not, and canned produce and pasteurized juice are OK. Everything else is assumed OK, with doubtful items on [`USER_DOUBLE_CHECK.md`](USER_DOUBLE_CHECK.md). The cooked methods written under this screen are kept in the recipes. N-OK / N-CARE-TEAM / N-HOLD labels are no longer shown on pages.
+
 # Neutropenic Food-Safety Screen (NFS)
 
 > ⛔ **This is a preliminary risk screen, not a clinical clearance.** The person has chemotherapy-induced

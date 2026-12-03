@@ -1,0 +1,150 @@
+{
+ "cooked-whole-berry-cranberry-sauce": {
+  "withdraw": "It can only be made from fresh cranberries, and berries are not easy to scrub clean. Store-bought canned whole-berry cranberry sauce is allowed (canned fruit) and replaces it."
+ },
+ "cranberry-orange-relish": {
+  "swap": {
+   "09078": [
+    "09525",
+    "340 g (one 14 oz can, about 1¼ cups) canned whole-berry cranberry sauce",
+    340
+   ]
+  },
+  "remove": [
+   "19335"
+  ],
+  "title": "Orange–Cranberry Relish (from canned whole-berry sauce)",
+  "step_edits": [
+   [
+    "Wash the orange and cranberries. Pulse them (orange peel included, seeds removed) in a food processor until coarsely chopped, then simmer with the sugar in a covered pan for 8–10 minutes, until the berries pop and it bubbles all over.",
+    "Scrub the orange under running water. Pulse it (peel included, seeds removed) in a food processor until coarsely chopped. Simmer it with the canned cranberry sauce in a covered pan for 5 minutes, until it bubbles all over. No sugar is needed, because the canned sauce is already sweetened."
+   ],
+   [
+    "(care-team leftover rule), or as the care team allows; reheat only once.",
+    "; reheat only once."
+   ]
+  ],
+  "notes": [
+   "Fresh cranberries are not allowed under the user's rules because berries can't be scrubbed. Canned cranberry sauce is allowed."
+  ]
+ },
+ "cranberry-orange-compote": {
+  "swap": {
+   "09078": [
+    "09079",
+    "40 g (¼ cup) sweetened dried cranberries",
+    40
+   ]
+  },
+  "step_edits": [
+   [
+    "Simmer everything until the berries burst and the sauce thickens, 10–15 minutes.",
+    "Simmer everything until the dried cranberries are plump and the sauce thickens, about 10 minutes."
+   ]
+  ]
+ },
+ "apple-cranberry-cornflake-crisp": {
+  "swap": {
+   "09078": [
+    "09079",
+    "30 g (3 Tbsp) sweetened dried cranberries",
+    30
+   ]
+  },
+  "step_edits": [
+   [
+    "the cranberries have burst and bubble",
+    "the juices bubble and the dried cranberries are plump"
+   ]
+  ]
+ },
+ "skim-yogurt-ranch": {
+  "step_edits": [
+   [
+    "Fresh herbs replace the dried dill/parsley seed mixes in store ranch packets (packet mixes often contain oil/buttermilk solids).",
+    "Measured dried herbs replace store ranch packets, which often contain oil or buttermilk solids."
+   ]
+  ]
+ },
+ "spinach-tomato-egg-white-scramble": {
+  "flavor": "Acid (lime), heat (hot sauce) and herbs make egg whites taste savory instead of bland."
+ },
+ "creamy-crimini-couscous": {
+  "step_edits": [
+   [
+    "specified canned mushrooms/onion/garlic/parsley RAW",
+    "drained canned mushrooms, and the onion, garlic and dried parsley"
+   ],
+   [
+    ", no white-mushroom substitution",
+    ""
+   ]
+  ],
+  "new_slug": "creamy-mushroom-couscous"
+ },
+ "cauliflower-potato-soup": {
+  "new_slug": "turnip-potato-soup"
+ },
+ "sweet-potato-cauliflower-soup": {
+  "new_slug": "sweet-potato-turnip-soup"
+ },
+ "garlic-potato-cauliflower-mash": {
+  "new_slug": "garlic-potato-turnip-mash"
+ },
+ "single-serve-potato-cauliflower-soup": {
+  "new_slug": "single-serve-potato-turnip-soup"
+ },
+ "cantaloupe-lime-sorbet": {
+  "new_slug": "mango-lime-sorbet"
+ },
+ "frozen-grapes-and-melon-cup": {
+  "new_slug": "frozen-grapes-and-mango-cup"
+ },
+ "cooked-lettuce-glass-noodle-parcels": {
+  "new_slug": "cooked-cabbage-glass-noodle-parcels",
+  "step_edits": [
+   [
+    "This replaces raw cabbage cups. ",
+    ""
+   ],
+   [
+    "Cook noodles per package; steam the measured cabbage leaves until tender and pliable.",
+    "Cook the noodles per package in extra water and drain it away; steam the measured cabbage leaves over more water until tender and pliable, then discard the steaming water (neither water is counted). The listed 250 g water is for simmering the filling."
+   ],
+   [
+    "with cooking water until all are thoroughly cooked",
+    "in the listed 250 g water until all are thoroughly cooked"
+   ]
+  ]
+ },
+ "warm-cucumber-dill-skim-rice-noodles": {
+  "step_edits": [
+   [
+    "Cook/drain noodles according to package.",
+    "Cook the noodles in 200 g of the listed water (plus any extra the package asks for) and drain it away."
+   ],
+   [
+    "in a little measured water until fully cooked",
+    "in the remaining 50 g water until fully cooked"
+   ]
+  ]
+ },
+ "basil-tomatoes": {
+  "step_edits": [
+   [
+    "(Rice, potato or lettuce served with it",
+    "(Rice or potato served with it"
+   ]
+  ]
+ },
+ "egg-white-crepes-strawberries": {
+  "check": [
+   "Pasteurized egg whites in thin crêpes can't be checked with a thermometer to 160 °F. Allowed under 'all other ingredients are ok', but please confirm."
+  ]
+ },
+ "lemon-meringue-kisses": {
+  "check": [
+   "Pasteurized egg whites in small dry meringues can't be checked with a thermometer to 160 °F. Allowed under 'all other ingredients are ok', but please confirm."
+  ]
+ }
+}

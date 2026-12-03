@@ -6,7 +6,7 @@ reviewed under the neutropenia rules.
 """
 
 SRC = "`research/agent-D-additional-dessert-proposals.md` (D19), branch `arena/0df6a083-low-fat-foods`"
-WASH = "Wash the whole apples (and cranberries) under running water; core and slice on a clean board."
+WASH = "Scrub the whole apples under running water; core and slice them on a clean board."
 
 RECIPES = [
     Recipe(slug="apple-cranberry-cornflake-crisp", title="Apple-Cranberry Corn-Flake Crisp",

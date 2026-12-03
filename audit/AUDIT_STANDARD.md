@@ -1,5 +1,41 @@
 # Agent E — Fat Audit Standard
 
+> ## Standard v2 (current, from 2026-12-03)
+>
+> The user changed the rules on issue #1 (2026-12-03 14:02 UTC): *"Your fat limit has been upgraded to at most 3 grams of fat per meal, and 1 gram per snack/dessert/etc… Any fruit or vegetable that is easy to scrub clean is allowed … fruits or vegetables that are not easy to scrub clean … are not. Canned vegetables, fruits, and pasteurized fruit juices are ok. Assume all other ingredients are ok. If there is an ingredient that you think is especially likely to not be allowed; assume it is allowed, make recipes with it, but include it in a list of ingredients for me to double check."*
+>
+> **V2-1 Pass line.** Estimated fat per serving, counted at the higher of the cooked and dry bases (rule 11), must be **≤ 3.0 g for a meal** or **≤ 1.0 g for a snack, dessert, side, sauce, condiment, drink or side-portion soup**. A meal is a recipe in `breakfast`, `mains` or `soups-and-stews` that is served as a meal. "At most" means exactly 3.00 g or 1.00 g passes. A recipe can set `course="meal"` or `course="snack"` explicitly. Each page shows the fat budget left, and a whole plate (main + side + sauce) should stay within 3 g.
+>
+> **V2-2 Tiers.** 🟢 TRACE below 0.10 g · ✅ PASS within the limit · ⚠️ at 80 % of the limit or more.
+>
+> **V2-3 Ingredient-type bans are lifted** (rule 1 below is history). Oils, lean meat, poultry, fish, whole eggs, nuts, seeds, cheese, cocoa and avocado can be used within the gram limit. The person has ultra-high cholesterol, so every page shows saturated fat and cholesterol. Meat, fish, whole egg/yolk, butter, lard, cream, regular cheese, coconut and palm go on the double-check list automatically. Only the database-zero proxy rule remains: egg substitute and frozen whites are audited as fresh whites, 01124.
+>
+> **V2-4 Produce.** Each NDB is classified in [`data/user_rules_v2.csv`](data/user_rules_v2.csv):
+> - **NO**, not easy to scrub clean, fresh or frozen, even if cooked: berries, broccoli, cauliflower, leafy greens, fresh leafy herbs, mushrooms, sprouts, cantaloupe.
+> - **CHECK**, borderline, so allowed but listed: cabbage, bok choy, celery, scallions, leeks, grapes, melons with smooth rind, green beans, snap peas, asparagus, okra, peaches, kiwi, cherries, dried cranberries.
+> - **OK**, the default: easy to scrub or peeled produce, canned produce, pasteurized juice, and everything else.
+>
+> [`tools/rules_v2.py`](tools/rules_v2.py) replaces every NO item automatically:
+> - fresh herb → dried herb (about ⅕ of the weight);
+> - mushrooms → canned mushrooms;
+> - spinach → canned spinach;
+> - berries → canned berries;
+> - broccoli → zucchini;
+> - cauliflower → turnip;
+> - lettuce → cabbage;
+> - cantaloupe → mango.
+>
+> Fat is recomputed for every swap. Per-recipe edits and withdrawals live in [`specs/user_rules_v2/`](specs/user_rules_v2/). A published recipe that still contains a NO item fails the build.
+>
+> **V2-5 Double-check list.** [`USER_DOUBLE_CHECK.md`](USER_DOUBLE_CHECK.md) is generated on every build. It lists CHECK produce, cholesterol and saturated-fat sources, and other neutropenia-sensitive items (honey, live-culture yogurt, egg whites that can't be thermometer-checked), each with the recipes that use it. The 🟡 mark on a page or in the index means that recipe uses an item on the list.
+>
+> **V2-6 Everything else below still applies:** line-by-line USDA computation, the dry-basis cross-check, label checks, and one version per dish.
+>
+> ---
+>
+> *Standard v1 (2026-12-02, superseded): < 0.5 g per serving and the hard-ban list in rule 1. The v1 rules follow, unchanged, for the record. Every v1-approved recipe also meets v2.*
+
+
 Agent E is the swarm's **fat auditor**. Nothing reaches [`approved-recipes/`](../approved-recipes/) unless it passes every rule below. The audit is reproducible: run `python3 audit/tools/fat_audit.py`.
 
 ## Why "0 g" on a label is not enough

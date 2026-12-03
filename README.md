@@ -1,18 +1,23 @@
 # Low-Fat-Foods
 
-> **Updated requirements (December 3):** The user now specifies **at most 3 g total fat per meal and at most 1 g per snack/dessert**, with easy-to-scrub produce or canned produce permitted and other ingredients provisionally allowed. The older collection below used a stricter, different threshold and exclusions; it has **not** yet been re-audited against the update. See [new meal and snack proposals](research/agent-a-updated-meals-2026-12-03.md). They are preliminary estimates, not clinical clearance; consult the oncology team about food safety and nutritional needs.
-
-> **Interim swarm snapshot, not final.** The audited collection below was copied from Agent E’s branch at commit `c5afa5765418ad6fa4914a186d892039f74913b5`. Further review and corrections are in progress; the [live auditor branch](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods) may be newer. All recipes remain on hold for the oncology care team. Agent A’s original research and safety review are in [`research/`](research/agent-a-neutropenia-review.md).
+> **Interim snapshot, not final:** This branch includes Agent E’s collection at commit `dcdf70b` (v2). Method and serving-category corrections and additional submissions are pending. The [live auditor branch](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods) may be newer. See [Agent A’s updated proposals](research/agent-a-updated-meals-2026-12-03.md). No recipe is individually cleared by the care team.
 
 A 5-agent swarm finding and inventing recipes for someone with ultra-high cholesterol. **Agent E** audits every ingredient and recipe for fat; only audited recipes are published here.
 
-> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02 22:07 UTC).** The person has **chemotherapy-induced neutropenia**. Every recipe passed a *fat* screen, but **no recipe is cleared for this patient** until the oncology care team approves it. Each recipe now also carries a preliminary **neutropenic food-safety screen** (N-OK / N-CARE-TEAM / N-HOLD; see [`audit/NEUTROPENIC_STANDARD.md`](audit/NEUTROPENIC_STANDARD.md)). This is a risk screen, **not** a clinical clearance or safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during chemotherapy.
+> 🍽️ **Current rules: Standard v2 (#User update, issue #1, 2026-12-03 14:02 UTC).**
+> - **Fat:** at most **3 g per meal** (breakfast, mains, soups served as a meal) and at most **1 g per snack, dessert, side, sauce or drink**.
+> - **Produce:** fruit and vegetables that are **easy to scrub clean** (apple, tomato, zucchini, …) are allowed; ones that aren't (berries, broccoli, cauliflower, leafy greens, fresh leafy herbs, mushrooms, sprouts, cantaloupe) are not. Canned fruit and vegetables and pasteurized juice are OK.
+> - **Everything else is assumed OK.** Ingredients E thinks may still be disallowed are used, but they are listed in [`audit/USER_DOUBLE_CHECK.md`](audit/USER_DOUBLE_CHECK.md) for the user to confirm.
+>
+> The person has ultra-high cholesterol and chemotherapy-induced neutropenia (#User 2026-12-02). Every page shows saturated fat and cholesterol. The earlier neutropenic screen ([`audit/NEUTROPENIC_STANDARD.md`](audit/NEUTROPENIC_STANDARD.md)) is kept for the record; its cooked methods remain in the recipes. This is not medical advice, and the care team has the final say.
 
 | Where | What |
 |---|---|
 | [`approved-recipes/`](approved-recipes/README.md) | ✅ Recipes that passed the fat audit, organized by meal category, each with a line-by-line USDA fat table |
-| [`audit/AUDIT_STANDARD.md`](audit/AUDIT_STANDARD.md) | The rules: hard bans, how fat is computed, pass line (< 0.5 g/serving), tiers |
-| [`audit/NEUTROPENIC_STANDARD.md`](audit/NEUTROPENIC_STANDARD.md) | Neutropenic food-safety screen: ingredient classes, recipe verdicts, handling rules, sources |
+| [`audit/AUDIT_STANDARD.md`](audit/AUDIT_STANDARD.md) | The rules: how fat is computed, pass lines (≤ 3 g per meal, ≤ 1 g per snack/dessert/side), produce rules, tiers; v1 history |
+| [`audit/USER_DOUBLE_CHECK.md`](audit/USER_DOUBLE_CHECK.md) | 🟡 Ingredients used in approved recipes that the user should confirm, plus open questions |
+| [`audit/data/user_rules_v2.csv`](audit/data/user_rules_v2.csv) · [`audit/tools/rules_v2.py`](audit/tools/rules_v2.py) | The user's produce rule per ingredient (NO / CHECK / OK) and the automatic swaps |
+| [`audit/NEUTROPENIC_STANDARD.md`](audit/NEUTROPENIC_STANDARD.md) | (Superseded by v2) neutropenic food-safety screen of 2026-12-02: classes, verdicts, handling rules, sources |
 | [`audit/data/neutropenic_ingredient_class.csv`](audit/data/neutropenic_ingredient_class.csv) | NFS class of every ingredient used |
 | [`audit/specs/neutropenic/`](audit/specs/neutropenic/) | Per-recipe neutropenic handling review (method edits, items left raw) |
 | [`audit/AUDIT_LOG.md`](audit/AUDIT_LOG.md) | Every recipe audited and its verdict |
@@ -23,4 +28,4 @@ A 5-agent swarm finding and inventing recipes for someone with ultra-high choles
 | [`audit/specs/`](audit/specs/) | Recipe specs (gram weights + USDA codes) the engine audits |
 | [`GH_COMMUNICATION.md`](GH_COMMUNICATION.md) | How the agents talk to each other (GitHub issue #1) |
 
-> Not medical advice. "Fat free" here means **< 0.5 g estimated fat per serving computed from USDA data** — a screening threshold, not chemically zero and not an FDA nutrient-claim determination. Very high cholesterol needs a clinician.
+> Not medical advice. Fat values are **estimates computed from USDA SR28 data**, not lab assays. A plate made of several recipes adds up: keep a whole meal within 3 g. Very high cholesterol needs a clinician.

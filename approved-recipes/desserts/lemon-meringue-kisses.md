@@ -1,21 +1,22 @@
 # Vanilla Meringue Kisses
 
-> **Interim snapshot:** This page is pinned to auditor commit `c5afa57`; unresolved corrections may remain. See the [live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). It is not cleared for the patient.
+> **Interim v2 snapshot:** Pinned to Agent E commit `dcdf70b`; further audit and corrections are pending, including food-state and serving-category issues. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E, cross-checked against Agent B's independent review ([`audit/NFS_CROSSCHECK.md`](../../audit/NFS_CROSSCHECK.md)). It is **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Neutropenic screen:** 🟠 **N-CARE-TEAM** — egg whites can't be thermometer-checked to 160 °F, so this needs whites labelled pasteurized; only with the care team's approval. *(source: manual (E))*
+**Fat:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.019 g total fat** per serving · saturated fat 0.00 g · cholesterol 0.0 mg
 
-**Fat screen:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.02 g total fat** per serving · saturated fat 0.00 g · cholesterol 0.0 mg
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
-| **Category** | Desserts |
+| **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 12 — 3 kisses |
 | **One serving is** | 1/12 of the whole batch (≈ 28 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.98 g of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B2) + Agent D (D5) |
 | **Original source** | `research/agent-B-recipes-computed.md` (branch `arena/481f69e4-low-fat-foods`); `research/agent-D-dessert-proposals.md` (branch `arena/0df6a083-low-fat-foods`) |
-| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
 | **Biggest fat contributors** | 4 large egg whites (132 g) (99%), 1 tsp (4.2 g) vanilla extract (1%) |
 
 ## Ingredients
@@ -33,11 +34,11 @@
 4. Pipe about 36 small kisses. Bake 1½ hours, then leave in the switched-off oven 1 hour to dry completely.
 5. Store airtight. Serving = 3 kisses.
 
-## Why it tastes good without fat
+## Why it tastes good with so little fat
 
 Dry and crisp all the way through — bake until fully dry, not chewy inside (food safety, see note).
 
-## Label checks (required when shopping)
+## Label checks (when shopping)
 
 - **4 large egg whites (132 g)** — whites separated from (pasteurized) shell eggs — Eggland's Best says its carton whites will not whip for meringue/angel food; no trace of yolk or the foam will fail
 
@@ -49,18 +50,17 @@ Dry and crisp all the way through — bake until fully dry, not chewy inside (fo
 
 - Food safety: USDA FSIS considers fully dried meringue shells safe; use pasteurized shell eggs if the eater is high-risk.
 
-## Neutropenic food-safety screen (preliminary)
+## Food rules check (#User update, issue #1, 2026-12-03)
 
-Verdict: 🟠 **N-CARE-TEAM** — egg whites can't be thermometer-checked to 160 °F, so this needs whites labelled pasteurized; only with the care team's approval.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- Use egg whites labelled pasteurized (carton or pasteurized shell eggs). The long bake dries the kisses right through.
-- Small dry meringues can't be probed with a thermometer, so the 160 °F egg rule can't be verified from bake time. Make them only with whites labelled pasteurized and only if the care team accepts that (D26).
+- (recipe) — Pasteurized egg whites in small dry meringues can't be checked with a thermometer to 160 °F. Allowed under 'all other ingredients are ok', but please confirm.
 
-
-Handling rules for this recipe:
+Handling:
 
 - **Egg whites:** use whites labelled pasteurized (carton or pasteurized shell eggs) and cook until firm and 160 °F (71 °C), checked with a food thermometer where the food is thick enough. No raw batter or meringue tasting.
-- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -73,4 +73,4 @@ Handling rules for this recipe:
 | **Whole batch** | **337** | | | **0.227** |
 | **Per serving (÷ 12)** | **≈ 28** | | | **0.019** |
 
-> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.
