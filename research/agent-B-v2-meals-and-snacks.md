@@ -7,44 +7,44 @@ Written to the #User UPDATE, issue #1, 2026-12-03T14:02:39Z:
 - **Produce:** only fruit and vegetables that are easy to scrub clean, plus canned produce and pasteurized juice. Fresh herbs, berries, broccoli, leafy greens and fresh mushrooms are not used; dried herbs and canned versions stand in for them.
 - **Other ingredients:** lean fish, poultry, pork, egg whites and fat-free dairy are now used. Doubtful items are flagged ⚠️ and collected in [`agent-B-v2-double-check-list.md`](agent-B-v2-double-check-list.md).
 
-Fat is summed from USDA SR28 values for the exact gram weights, with nothing rounded. These are estimates, not lab assays, and brands vary, so pick products whose label shows 0 g fat or the lowest fat available. No oil, butter or spray is used.
+Fat is summed from USDA SR28 values for the exact gram weights, with nothing rounded. Following E's V2-1a, dry pasta, rice, oats, couscous and lentils are also counted on the SR28 cooked basis × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, lentils 2.4), and the higher figure is the one shown and checked. These are estimates, not lab assays, and brands vary, so pick products whose label shows 0 g fat or the lowest fat available. No oil, butter or spray is used.
 Because the person has very high cholesterol, saturated fat and cholesterol are shown too, and lean, low-saturated-fat choices are favored.
 Safe internal temperatures (USDA FSIS): poultry 165 °F; fish and shellfish 145 °F; pork 145 °F plus a 3-minute rest; egg dishes 160 °F.
 Chill leftovers within 2 h and follow the care team's time limit.
 
-| Category | Recipe | Serving | Fat g | Limit | Sat fat g | Chol mg | Protein g | kcal | Sodium mg | Notes |
+| Category | Recipe | Serving | Fat g (screened) | Limit | Sat fat g | Chol mg | Protein g | kcal | Sodium mg | Notes |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| breakfast | [Baked Pumpkin-Spice Oatmeal Squares](#baked-pumpkin-spice-oatmeal-squares) | 1/4 of an 8-inch pan | **2.58** | ≤ 3 | 0.53 | 2 | 11 | 228 | 261 |  |
+| breakfast | [Baked Pumpkin-Spice Oatmeal Squares](#baked-pumpkin-spice-oatmeal-squares) | 1/4 of an 8-inch pan | **2.50** (1.93 as listed) | ≤ 3 | 0.42 | 2 | 10 | 190 | 261 |  |
 | breakfast | [Potato & Pepper Egg-White Frittata (one whole egg) with Whole-Wheat Toast](#potato-pepper-egg-white-frittata-one-whole-egg-with-whole-wheat-toast) | 1/4 frittata + 1 slice toast with jam | **2.79** | ≤ 3 | 0.69 | 49 | 24 | 324 | 659 | ⚠️ double-check |
 | breakfast | [Cream of Wheat with Maple Peaches](#cream-of-wheat-with-maple-peaches) | 1 large bowl | **0.92** | ≤ 3 | 0.28 | 6 | 16 | 346 | 304 |  |
 | breakfast | [Egg-White, Potato & Black Bean Breakfast Tacos](#egg-white-potato-black-bean-breakfast-tacos) | 2 corn-tortilla tacos | **2.18** | ≤ 3 | 0.33 | 4 | 31 | 374 | 1171 | ⚠️ double-check |
 | breakfast | [Canadian Bacon & Egg-White English Muffin with an Orange](#canadian-bacon-egg-white-english-muffin-with-an-orange) | 1 sandwich + 1 orange | **2.52** | ≤ 3 | 0.50 | 17 | 31 | 317 | 772 | ⚠️ double-check |
 | breakfast | [Shredded Wheat with Skim Milk & Banana](#shredded-wheat-with-skim-milk-banana) | 1 bowl | **1.64** | ≤ 3 | 0.47 | 5 | 15 | 365 | 105 |  |
 | breakfast | [Savory Grits Bowl with Egg Whites, Tomato & Green Chiles](#savory-grits-bowl-with-egg-whites-tomato-green-chiles) | 1 bowl | **1.41** | ≤ 3 | 0.28 | 6 | 29 | 351 | 1151 | ⚠️ double-check |
-| breakfast | [Apple-Raisin Oat Porridge with Greek Yogurt](#apple-raisin-oat-porridge-with-greek-yogurt) | 1 bowl | **2.51** | ≤ 3 | 0.47 | 4 | 13 | 247 | 158 | ⚠️ double-check |
+| breakfast | [Apple-Raisin Oat Porridge with Greek Yogurt](#apple-raisin-oat-porridge-with-greek-yogurt) | 1 bowl | **2.75** (2.18 as listed) | ≤ 3 | 0.41 | 4 | 13 | 228 | 158 | ⚠️ double-check |
 | breakfast | [Whole-Wheat French Toast with Warm Peach Compote](#whole-wheat-french-toast-with-warm-peach-compote) | 2 slices + compote | **2.46** | ≤ 3 | 0.50 | 1 | 18 | 330 | 434 |  |
 | breakfast | [Whole-Wheat Egg-White Pancakes with Greek Yogurt & Pears](#whole-wheat-egg-white-pancakes-with-greek-yogurt-pears) | 3 pancakes + yogurt + pears | **1.46** | ≤ 3 | 0.31 | 6 | 20 | 386 | 461 | ⚠️ double-check |
 | breakfast | [Cottage Cheese & Pineapple Whole-Wheat Toast with Skim Milk](#cottage-cheese-pineapple-whole-wheat-toast-with-skim-milk) | 1 toast + 1 cup milk | **1.74** | ≤ 3 | 0.57 | 13 | 24 | 318 | 670 | ⚠️ double-check |
-| breakfast | [Ginger Chicken Rice Congee](#ginger-chicken-rice-congee) | about 2 cups | **1.96** | ≤ 3 | 0.44 | 44 | 22 | 273 | 1145 | ⚠️ double-check |
+| breakfast | [Ginger Chicken Rice Congee](#ginger-chicken-rice-congee) | about 2 cups | **2.05** (1.96 as listed) | ≤ 3 | 0.44 | 44 | 22 | 273 | 1145 | ⚠️ double-check |
 | breakfast | [Turkey & Red Potato Breakfast Hash with Egg Whites](#turkey-red-potato-breakfast-hash-with-egg-whites) | 1 plate | **2.67** | ≤ 3 | 0.41 | 45 | 32 | 311 | 407 | ⚠️ double-check |
 | breakfast | [Greek Yogurt Parfait with Mandarins & Grape-Nuts](#greek-yogurt-parfait-with-mandarins-grape-nuts) | 1 parfait | **1.24** | ≤ 3 | 0.30 | 8 | 21 | 276 | 207 | ⚠️ double-check |
 | mains | [Lemon-Dill Baked Cod with Roasted Potatoes & Green Beans](#lemon-dill-baked-cod-with-roasted-potatoes-green-beans) | whole plate | **1.91** | ≤ 3 | 0.41 | 73 | 37 | 369 | 820 | ⚠️ double-check |
-| mains | [Chicken Fajita Rice Bowl](#chicken-fajita-rice-bowl) | 1 large bowl | **2.81** | ≤ 3 | 0.59 | 55 | 23 | 362 | 799 | ⚠️ double-check |
+| mains | [Chicken Fajita Rice Bowl](#chicken-fajita-rice-bowl) | 1 large bowl | **2.91** (2.81 as listed) | ≤ 3 | 0.59 | 55 | 23 | 362 | 799 | ⚠️ double-check |
 | mains | [Turkey Breast & Sweet Potato Sheet-Pan Supper](#turkey-breast-sweet-potato-sheet-pan-supper) | whole plate | **2.68** | ≤ 3 | 0.47 | 48 | 27 | 342 | 602 | ⚠️ double-check |
-| mains | [Garlic Shrimp Marinara Spaghetti](#garlic-shrimp-marinara-spaghetti) | 1 large plate | **2.76** | ≤ 3 | 0.58 | 126 | 27 | 426 | 1140 | ⚠️ double-check |
-| mains | [Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing](#tuna-pasta-salad-with-lemon-dill-greek-yogurt-dressing) | ~2 cups | **2.62** | ≤ 3 | 0.53 | 46 | 38 | 379 | 577 | ⚠️ double-check |
+| mains | [Garlic Shrimp Marinara Spaghetti](#garlic-shrimp-marinara-spaghetti) | 1 large plate | **2.83** (2.38 as listed) | ≤ 3 | 0.50 | 107 | 23 | 360 | 1055 | ⚠️ double-check |
+| mains | [Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing](#tuna-pasta-salad-with-lemon-dill-greek-yogurt-dressing) | ~2 cups | **2.84** (2.47 as listed) | ≤ 3 | 0.51 | 46 | 37 | 341 | 577 | ⚠️ double-check |
 | breakfast | [Veggie Egg-White Omelet with English Muffin, Jam & an Orange](#veggie-egg-white-omelet-with-english-muffin-jam-an-orange) | whole plate | **1.91** | ≤ 3 | 0.51 | 5 | 39 | 429 | 1200 | ⚠️ double-check |
 | mains | [Black Bean & Sweet Potato Corn-Tortilla Tacos](#black-bean-sweet-potato-corn-tortilla-tacos) | 2 tacos | **2.27** | ≤ 3 | 0.41 | 6 | 22 | 451 | 1246 | ⚠️ double-check |
 | mains | [Pork Tenderloin with Cinnamon Apples & Roasted Red Potatoes](#pork-tenderloin-with-cinnamon-apples-roasted-red-potatoes) | whole plate | **2.74** | ≤ 3 | 0.82 | 65 | 25 | 350 | 482 | ⚠️ double-check |
-| mains | [Blackened Pollock with Rice & Sweet Corn](#blackened-pollock-with-rice-sweet-corn) | whole plate | **2.12** | ≤ 3 | 0.42 | 69 | 25 | 387 | 837 | ⚠️ double-check |
+| mains | [Blackened Pollock with Rice & Sweet Corn](#blackened-pollock-with-rice-sweet-corn) | whole plate | **2.23** (2.12 as listed) | ≤ 3 | 0.42 | 69 | 25 | 387 | 837 | ⚠️ double-check |
 | soups-and-stews | [Hearty Lentil-Vegetable Soup with French Bread](#hearty-lentil-vegetable-soup-with-french-bread) | ~2 cups soup + 1 slice bread (1/4 of batch) | **2.45** | ≤ 3 | 0.47 | 0 | 26 | 450 | 1238 |  |
 | soups-and-stews | [Chicken & White Bean Chili](#chicken-white-bean-chili) | ~1 3/4 cups (1/4 of pot) | **2.73** | ≤ 3 | 0.54 | 54 | 29 | 299 | 1198 | ⚠️ double-check |
-| mains | [Lentil Bolognese Spaghetti](#lentil-bolognese-spaghetti) | ~2 cups (1/4 of batch) | **2.22** | ≤ 3 | 0.38 | 4 | 30 | 537 | 744 | ⚠️ double-check |
-| mains | [Ginger Scallop & Vegetable Rice (no oil)](#ginger-scallop-vegetable-rice-no-oil) | 1 large bowl | **2.20** | ≤ 3 | 0.51 | 36 | 28 | 495 | 1232 | ⚠️ double-check |
-| breakfast | [Banana-Cinnamon Oatmeal with Skim Milk (breakfast)](#banana-cinnamon-oatmeal-with-skim-milk-breakfast) | 1 bowl | **2.81** | ≤ 3 | 0.64 | 5 | 14 | 327 | 224 |  |
+| mains | [Lentil Bolognese Spaghetti](#lentil-bolognese-spaghetti) | ~2 cups (1/4 of batch) | **2.83** (2.22 as listed) | ≤ 3 | 0.38 | 4 | 30 | 537 | 744 | ⚠️ double-check |
+| mains | [Ginger Scallop & Vegetable Rice (no oil)](#ginger-scallop-vegetable-rice-no-oil) | 1 large bowl | **2.33** (2.20 as listed) | ≤ 3 | 0.51 | 36 | 28 | 495 | 1232 | ⚠️ double-check |
+| breakfast | [Banana-Cinnamon Oatmeal with Skim Milk (breakfast)](#banana-cinnamon-oatmeal-with-skim-milk-breakfast) | 1 bowl | **2.72** (2.16 as listed) | ≤ 3 | 0.53 | 5 | 12 | 289 | 223 |  |
 | breakfast | [Egg-White & Tomato Breakfast Bagel with a Pear](#egg-white-tomato-breakfast-bagel-with-a-pear) | 1 bagel + 1 pear | **2.08** | ≤ 3 | 0.59 | 4 | 27 | 446 | 899 | ⚠️ double-check |
 | mains | [Loaded Baked Potato Dinner](#loaded-baked-potato-dinner) | 1 large potato + toppings + green beans | **1.63** | ≤ 3 | 0.33 | 9 | 28 | 503 | 1504 | ⚠️ double-check |
-| soups-and-stews | [Chicken Noodle Soup](#chicken-noodle-soup) | ~2 cups (1/4 of pot) | **2.64** | ≤ 3 | 0.55 | 51 | 27 | 296 | 914 | ⚠️ double-check |
+| soups-and-stews | [Chicken Noodle Soup](#chicken-noodle-soup) | ~2 cups (1/4 of pot) | **2.74** (2.49 as listed) | ≤ 3 | 0.53 | 51 | 26 | 259 | 914 | ⚠️ double-check |
 | mains | [Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce](#oven-fish-chips-with-peas-and-yogurt-tartar-sauce) | whole plate | **2.17** | ≤ 3 | 0.45 | 94 | 47 | 553 | 1288 | ⚠️ double-check |
 | snacks | [Cinnamon-Sugar Air-Popped Popcorn](#cinnamon-sugar-air-popped-popcorn) | ~2 1/2 cups popped | **0.82** | ≤ 1 | 0.12 | 0 | 2 | 86 | 118 |  |
 | snacks | [Pretzels with Honey-Mustard Yogurt Dip](#pretzels-with-honey-mustard-yogurt-dip) | ~3/4 oz pretzels + 3 Tbsp dip | **0.90** | ≤ 1 | 0.14 | 2 | 6 | 131 | 321 | ⚠️ double-check |
@@ -64,11 +64,11 @@ Chill leftovers within 2 h and follow the care team's time limit.
 
 ## Baked Pumpkin-Spice Oatmeal Squares
 
-**Meal** · serves 4 (1/4 of an 8-inch pan) · **2.58 g fat per serving** (limit 3 g) · 0.53 g sat fat · 2 mg cholesterol · 11 g protein · 228 kcal · 5.6 g fiber · 261 mg sodium
+**Meal** · serves 4 (1/4 of an 8-inch pan) · **2.50 g fat per serving** (cooked/dry screen; 1.93 g as listed) (limit 3 g) · 0.42 g sat fat · 2 mg cholesterol · 10 g protein · 190 kcal · 4.6 g fiber · 261 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
-| 1 1/2 cups dry oats | 140 g | Cereals, oats, regular and quick, not fortified, dry (08120) | 9.128 |
+| 1 1/4 cups dry oats (100 g) | 100 g | Cereals, oats, regular and quick, not fortified, dry (08120) | 6.520 |
 | 1 cup canned pumpkin | 240 g | Pumpkin, canned, without salt (11424) | 0.672 |
 | 1 1/2 cups | 360 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.288 |
 | 3 large egg whites | 99 g | Egg, white, raw, fresh (01124) | 0.168 |
@@ -85,7 +85,7 @@ Chill leftovers within 2 h and follow the care team's time limit.
 2. Whisk the pumpkin, skim milk, egg whites, maple syrup, vanilla, baking powder, cinnamon, ginger and salt. Stir in the oats.
 3. Spread in the pan and bake 35–40 min, until set in the middle and 160 °F inside. Cut into 4.
 
-_Largest fat source: Cereals, oats, regular and quick, not fortified, dry (2.28 g per serving). Every listed gram is used and nothing else is added._
+_Largest fat source: Cereals, oats, regular and quick, not fortified, dry (1.63 g per serving). Every listed gram is used and nothing else is added._
 
 ## Potato & Pepper Egg-White Frittata (one whole egg) with Whole-Wheat Toast
 
@@ -231,11 +231,11 @@ _Largest fat source: Cereals, corn grits, white, regular and quick, enriched, dr
 
 ## Apple-Raisin Oat Porridge with Greek Yogurt
 
-**Meal** · serves 1 (1 bowl) · **2.51 g fat per serving** (limit 3 g) · 0.47 g sat fat · 4 mg cholesterol · 13 g protein · 247 kcal · 6.1 g fiber · 158 mg sodium
+**Meal** · serves 1 (1 bowl) · **2.75 g fat per serving** (cooked/dry screen; 2.18 g as listed) (limit 3 g) · 0.41 g sat fat · 4 mg cholesterol · 13 g protein · 228 kcal · 5.6 g fiber · 158 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
-| 1/3 cup dry oats | 30 g | Cereals, oats, regular and quick, not fortified, dry (08120) | 1.956 |
+| 1/3 cup dry oats (25 g) | 25 g | Cereals, oats, regular and quick, not fortified, dry (08120) | 1.630 |
 | 1 cup | 240 g | Beverages, water, tap, municipal (14429) | 0.000 |
 | 1/2 large apple | 100 g | Apples, raw, with skin (09003) | 0.170 |
 | 1 Tbsp ⚠️ | 10 g | Raisins, seedless (09298) | 0.046 |
@@ -250,7 +250,7 @@ _Largest fat source: Cereals, corn grits, white, regular and quick, enriched, dr
 
 **Double-check:** raisins (dried fruit); nonfat Greek yogurt: live cultures (same question).
 
-_Largest fat source: Cereals, oats, regular and quick, not fortified, dry (1.96 g per serving). Every listed gram is used and nothing else is added._
+_Largest fat source: Cereals, oats, regular and quick, not fortified, dry (1.63 g per serving). Every listed gram is used and nothing else is added._
 
 ## Whole-Wheat French Toast with Warm Peach Compote
 
@@ -325,7 +325,7 @@ _Largest fat source: Bread, whole-wheat, commercially prepared (1.12 g per servi
 
 ## Ginger Chicken Rice Congee
 
-**Meal** · serves 2 (about 2 cups) · **1.96 g fat per serving** (limit 3 g) · 0.44 g sat fat · 44 mg cholesterol · 22 g protein · 273 kcal · 1.0 g fiber · 1145 mg sodium
+**Meal** · serves 2 (about 2 cups) · **2.05 g fat per serving** (cooked/dry screen; 1.96 g as listed) (limit 3 g) · 0.44 g sat fat · 44 mg cholesterol · 22 g protein · 273 kcal · 1.0 g fiber · 1145 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
@@ -421,7 +421,7 @@ _Largest fat source: Fish, cod, Atlantic, raw (1.14 g per serving). Every listed
 
 ## Chicken Fajita Rice Bowl
 
-**Meal** · serves 1 (1 large bowl) · **2.81 g fat per serving** (limit 3 g) · 0.59 g sat fat · 55 mg cholesterol · 23 g protein · 362 kcal · 4.8 g fiber · 799 mg sodium
+**Meal** · serves 1 (1 large bowl) · **2.91 g fat per serving** (cooked/dry screen; 2.81 g as listed) (limit 3 g) · 0.59 g sat fat · 55 mg cholesterol · 23 g protein · 362 kcal · 4.8 g fiber · 799 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
@@ -473,12 +473,12 @@ _Largest fat source: Turkey, retail parts, breast, meat only, raw (2.10 g per se
 
 ## Garlic Shrimp Marinara Spaghetti
 
-**Meal** · serves 1 (1 large plate) · **2.76 g fat per serving** (limit 3 g) · 0.58 g sat fat · 126 mg cholesterol · 27 g protein · 426 kcal · 7.4 g fiber · 1140 mg sodium
+**Meal** · serves 1 (1 large plate) · **2.83 g fat per serving** (cooked/dry screen; 2.38 g as listed) (limit 3 g) · 0.50 g sat fat · 107 mg cholesterol · 23 g protein · 360 kcal · 6.9 g fiber · 1055 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
-| 3.5 oz peeled raw shrimp ⚠️ | 100 g | Crustaceans, shrimp, mixed species, raw (may have been previously frozen) (15149) | 1.010 |
-| 2.5 oz dry spaghetti | 70 g | Pasta, dry, enriched (20120) | 1.057 |
+| 3 oz peeled raw shrimp ⚠️ | 85 g | Crustaceans, shrimp, mixed species, raw (may have been previously frozen) (15149) | 0.858 |
+| 2 oz dry spaghetti | 55 g | Pasta, dry, enriched (20120) | 0.831 |
 | 3/4 cup | 200 g | Tomatoes, crushed, canned (11693) | 0.560 |
 | 1/3 cup chopped | 50 g | Onions, raw (11282) | 0.050 |
 | 2 cloves | 6 g | Garlic, raw (11215) | 0.030 |
@@ -496,16 +496,16 @@ _Largest fat source: Turkey, retail parts, breast, meat only, raw (2.10 g per se
 
 **Double-check:** shrimp: about 126 mg cholesterol per 100 g raw (high for very high cholesterol); cook to 145 °F, opaque.
 
-_Largest fat source: Pasta, dry, enriched (1.06 g per serving). Every listed gram is used and nothing else is added._
+_Largest fat source: Crustaceans, shrimp, mixed species, raw (may have been previously frozen) (0.86 g per serving). Every listed gram is used and nothing else is added._
 
 ## Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing
 
-**Meal** · serves 1 (~2 cups) · **2.62 g fat per serving** (limit 3 g) · 0.53 g sat fat · 46 mg cholesterol · 38 g protein · 379 kcal · 3.6 g fiber · 577 mg sodium
+**Meal** · serves 1 (~2 cups) · **2.84 g fat per serving** (cooked/dry screen; 2.47 g as listed) (limit 3 g) · 0.51 g sat fat · 46 mg cholesterol · 37 g protein · 341 kcal · 3.3 g fiber · 577 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
 | 1 can (5 oz), drained ⚠️ | 120 g | Fish, tuna, light, canned in water, drained solids (15121) | 1.152 |
-| 2/3 cup dry rotini | 55 g | Pasta, dry, enriched (20120) | 0.831 |
+| 1/2 cup dry rotini (1.6 oz) | 45 g | Pasta, dry, enriched (20120) | 0.679 |
 | 1/4 cup nonfat Greek yogurt ⚠️ | 60 g | Yogurt, Greek, plain, nonfat (01256) | 0.234 |
 | 1/2 small | 60 g | Cucumber, with peel, raw (11205) | 0.066 |
 | 1/4 pepper | 40 g | Peppers, sweet, red, raw (11821) | 0.120 |
@@ -612,7 +612,7 @@ _Largest fat source: Pork, fresh, loin, tenderloin, separable lean only, raw (2.
 
 ## Blackened Pollock with Rice & Sweet Corn
 
-**Meal** · serves 1 (whole plate) · **2.12 g fat per serving** (limit 3 g) · 0.42 g sat fat · 69 mg cholesterol · 25 g protein · 387 kcal · 3.5 g fiber · 837 mg sodium
+**Meal** · serves 1 (whole plate) · **2.23 g fat per serving** (cooked/dry screen; 2.12 g as listed) (limit 3 g) · 0.42 g sat fat · 69 mg cholesterol · 25 g protein · 387 kcal · 3.5 g fiber · 837 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
@@ -695,7 +695,7 @@ _Largest fat source: Chicken, broiler or fryers, breast, skinless, boneless, mea
 
 ## Lentil Bolognese Spaghetti
 
-**Meal** · serves 4 (~2 cups (1/4 of batch)) · **2.22 g fat per serving** (limit 3 g) · 0.38 g sat fat · 4 mg cholesterol · 30 g protein · 537 kcal · 12.2 g fiber · 744 mg sodium
+**Meal** · serves 4 (~2 cups (1/4 of batch)) · **2.83 g fat per serving** (cooked/dry screen; 2.22 g as listed) (limit 3 g) · 0.38 g sat fat · 4 mg cholesterol · 30 g protein · 537 kcal · 12.2 g fiber · 744 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
@@ -724,7 +724,7 @@ _Largest fat source: Pasta, dry, enriched (1.13 g per serving). Every listed gra
 
 ## Ginger Scallop & Vegetable Rice (no oil)
 
-**Meal** · serves 1 (1 large bowl) · **2.20 g fat per serving** (limit 3 g) · 0.51 g sat fat · 36 mg cholesterol · 28 g protein · 495 kcal · 6.3 g fiber · 1232 mg sodium
+**Meal** · serves 1 (1 large bowl) · **2.33 g fat per serving** (cooked/dry screen; 2.20 g as listed) (limit 3 g) · 0.51 g sat fat · 36 mg cholesterol · 28 g protein · 495 kcal · 6.3 g fiber · 1232 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
@@ -753,11 +753,11 @@ _Largest fat source: Mollusks, scallop, mixed species, raw (0.73 g per serving).
 
 ## Banana-Cinnamon Oatmeal with Skim Milk (breakfast)
 
-**Meal** · serves 1 (1 bowl) · **2.81 g fat per serving** (limit 3 g) · 0.64 g sat fat · 5 mg cholesterol · 14 g protein · 327 kcal · 6.4 g fiber · 224 mg sodium
+**Meal** · serves 1 (1 bowl) · **2.72 g fat per serving** (cooked/dry screen; 2.16 g as listed) (limit 3 g) · 0.53 g sat fat · 5 mg cholesterol · 12 g protein · 289 kcal · 5.4 g fiber · 223 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
-| scant 1/2 cup dry oats | 35 g | Cereals, oats, regular and quick, not fortified, dry (08120) | 2.282 |
+| 1/3 cup dry oats (25 g) | 25 g | Cereals, oats, regular and quick, not fortified, dry (08120) | 1.630 |
 | 1 cup | 240 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.192 |
 | 1/4 cup | 60 g | Beverages, water, tap, municipal (14429) | 0.000 |
 | 1 small banana | 100 g | Bananas, raw (09040) | 0.330 |
@@ -770,7 +770,7 @@ _Largest fat source: Mollusks, scallop, mixed species, raw (0.73 g per serving).
 1. Bring the skim milk, water and salt to a simmer. Stir in the oats and cook 5 min (old-fashioned) or 1–2 min (quick), stirring.
 2. Stir in the cinnamon and brown sugar and top with the sliced banana.
 
-_Largest fat source: Cereals, oats, regular and quick, not fortified, dry (2.28 g per serving). Every listed gram is used and nothing else is added._
+_Largest fat source: Cereals, oats, regular and quick, not fortified, dry (1.63 g per serving). Every listed gram is used and nothing else is added._
 
 ## Egg-White & Tomato Breakfast Bagel with a Pear
 
@@ -823,12 +823,12 @@ _Largest fat source: Corn, sweet, yellow, canned, no salt added, solids and liqu
 
 ## Chicken Noodle Soup
 
-**Meal** · serves 4 (~2 cups (1/4 of pot)) · **2.64 g fat per serving** (limit 3 g) · 0.55 g sat fat · 51 mg cholesterol · 27 g protein · 296 kcal · 3.5 g fiber · 914 mg sodium
+**Meal** · serves 4 (~2 cups (1/4 of pot)) · **2.74 g fat per serving** (cooked/dry screen; 2.49 g as listed) (limit 3 g) · 0.53 g sat fat · 51 mg cholesterol · 26 g protein · 259 kcal · 3.2 g fiber · 914 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
 | 10 oz raw chicken breast ⚠️ | 280 g | Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (05062) | 7.336 |
-| 2 cups dry egg-free noodles or rotini | 160 g | Pasta, dry, enriched (20120) | 2.416 |
+| 1 1/2 cups dry egg-free noodles or rotini (120 g) | 120 g | Pasta, dry, enriched (20120) | 1.812 |
 | 2 medium | 150 g | Carrots, raw (11124) | 0.360 |
 | 2 stalks ⚠️ | 100 g | Celery, raw (11143) | 0.170 |
 | 1 medium | 150 g | Onions, raw (11282) | 0.150 |

@@ -6,25 +6,27 @@
   "name": "Baked Pumpkin-Spice Oatmeal Squares",
   "serves": 4,
   "serving": "1/4 of an 8-inch pan",
-  "fat_g_per_serving": 2.584,
+  "fat_g_per_serving": 1.932,
+  "fat_g_screened": 2.498,
   "limit_g": 3.0,
   "per_serving": {
-   "fat": 2.58,
-   "sat": 0.53,
+   "fat": 1.93,
+   "sat": 0.42,
    "chol": 1.8,
-   "protein": 11.04,
-   "kcal": 227.93,
-   "fiber": 5.64,
-   "sodium": 261.2
+   "protein": 9.72,
+   "kcal": 190.03,
+   "fiber": 4.63,
+   "sodium": 260.6,
+   "screened": 2.5
   },
   "double_check": [],
   "ingredients": [
    {
     "ndb": "08120",
     "sr28_description": "Cereals, oats, regular and quick, not fortified, dry",
-    "grams": 140,
-    "household": "1 1/2 cups dry oats",
-    "fat_g": 9.128
+    "grams": 100,
+    "household": "1 1/4 cups dry oats (100 g)",
+    "fat_g": 6.52
    },
    {
     "ndb": "11424",
@@ -104,6 +106,7 @@
   "serves": 4,
   "serving": "1/4 frittata + 1 slice toast with jam",
   "fat_g_per_serving": 2.791,
+  "fat_g_screened": 2.791,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 2.79,
@@ -112,7 +115,8 @@
    "protein": 23.95,
    "kcal": 323.58,
    "fiber": 5.42,
-   "sodium": 658.85
+   "sodium": 658.85,
+   "screened": 2.79
   },
   "double_check": [
    "whole egg: 372 mg cholesterol per 100 g (about 186 mg per large egg); cook to 160 °F",
@@ -219,6 +223,7 @@
   "serves": 1,
   "serving": "1 large bowl",
   "fat_g_per_serving": 0.924,
+  "fat_g_screened": 0.924,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 0.92,
@@ -227,7 +232,8 @@
    "protein": 16.14,
    "kcal": 345.8,
    "fiber": 3.77,
-   "sodium": 304.28
+   "sodium": 304.28,
+   "screened": 0.92
   },
   "double_check": [],
   "ingredients": [
@@ -287,6 +293,7 @@
   "serves": 1,
   "serving": "2 corn-tortilla tacos",
   "fat_g_per_serving": 2.182,
+  "fat_g_screened": 2.182,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 2.18,
@@ -295,7 +302,8 @@
    "protein": 30.76,
    "kcal": 373.6,
    "fiber": 11.06,
-   "sodium": 1170.99
+   "sodium": 1170.99,
+   "screened": 2.18
   },
   "double_check": [
    "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized",
@@ -373,6 +381,7 @@
   "serves": 1,
   "serving": "1 sandwich + 1 orange",
   "fat_g_per_serving": 2.519,
+  "fat_g_screened": 2.519,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 2.52,
@@ -381,7 +390,8 @@
    "protein": 30.53,
    "kcal": 317.32,
    "fiber": 8.55,
-   "sodium": 772.41
+   "sodium": 772.41,
+   "screened": 2.52
   },
   "double_check": [
    "Canadian bacon: processed (cured) pork; high sodium; heat until steaming (165 °F)",
@@ -452,6 +462,7 @@
   "serves": 1,
   "serving": "1 bowl",
   "fat_g_per_serving": 1.639,
+  "fat_g_screened": 1.639,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 1.64,
@@ -460,7 +471,8 @@
    "protein": 15.45,
    "kcal": 364.56,
    "fiber": 9.43,
-   "sodium": 105.11
+   "sodium": 105.11,
+   "screened": 1.64
   },
   "double_check": [],
   "ingredients": [
@@ -505,6 +517,7 @@
   "serves": 1,
   "serving": "1 bowl",
   "fat_g_per_serving": 1.408,
+  "fat_g_screened": 1.408,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 1.41,
@@ -513,7 +526,8 @@
    "protein": 29.18,
    "kcal": 350.98,
    "fiber": 8.17,
-   "sodium": 1151.23
+   "sodium": 1151.23,
+   "screened": 1.41
   },
   "double_check": [
    "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
@@ -596,16 +610,18 @@
   "name": "Apple-Raisin Oat Porridge with Greek Yogurt",
   "serves": 1,
   "serving": "1 bowl",
-  "fat_g_per_serving": 2.51,
+  "fat_g_per_serving": 2.184,
+  "fat_g_screened": 2.75,
   "limit_g": 3.0,
   "per_serving": {
-   "fat": 2.51,
-   "sat": 0.47,
+   "fat": 2.18,
+   "sat": 0.41,
    "chol": 4.25,
-   "protein": 13.19,
-   "kcal": 246.99,
-   "fiber": 6.07,
-   "sodium": 158.02
+   "protein": 12.54,
+   "kcal": 228.04,
+   "fiber": 5.56,
+   "sodium": 157.72,
+   "screened": 2.75
   },
   "double_check": [
    "raisins (dried fruit)",
@@ -615,9 +631,9 @@
    {
     "ndb": "08120",
     "sr28_description": "Cereals, oats, regular and quick, not fortified, dry",
-    "grams": 30,
-    "household": "1/3 cup dry oats",
-    "fat_g": 1.956
+    "grams": 25,
+    "household": "1/3 cup dry oats (25 g)",
+    "fat_g": 1.63
    },
    {
     "ndb": "14429",
@@ -675,6 +691,7 @@
   "serves": 1,
   "serving": "2 slices + compote",
   "fat_g_per_serving": 2.457,
+  "fat_g_screened": 2.457,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 2.46,
@@ -683,7 +700,8 @@
    "protein": 17.99,
    "kcal": 329.56,
    "fiber": 5.72,
-   "sodium": 433.55
+   "sodium": 433.55,
+   "screened": 2.46
   },
   "double_check": [],
   "ingredients": [
@@ -751,6 +769,7 @@
   "serves": 4,
   "serving": "3 pancakes + yogurt + pears",
   "fat_g_per_serving": 1.457,
+  "fat_g_screened": 1.457,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 1.46,
@@ -759,7 +778,8 @@
    "protein": 20.36,
    "kcal": 386.29,
    "fiber": 5.77,
-   "sodium": 460.83
+   "sodium": 460.83,
+   "screened": 1.46
   },
   "double_check": [
    "nonfat Greek yogurt: live cultures (same question)"
@@ -864,6 +884,7 @@
   "serves": 1,
   "serving": "1 toast + 1 cup milk",
   "fat_g_per_serving": 1.742,
+  "fat_g_screened": 1.742,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 1.74,
@@ -872,7 +893,8 @@
    "protein": 24.44,
    "kcal": 317.79,
    "fiber": 2.99,
-   "sodium": 670.08
+   "sodium": 670.08,
+   "screened": 1.74
   },
   "double_check": [
    "nonfat cottage cheese: soft cheese; must be pasteurized"
@@ -926,6 +948,7 @@
   "serves": 2,
   "serving": "about 2 cups",
   "fat_g_per_serving": 1.965,
+  "fat_g_screened": 2.046,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 1.96,
@@ -934,7 +957,8 @@
    "protein": 22.32,
    "kcal": 272.54,
    "fiber": 1.04,
-   "sodium": 1145.09
+   "sodium": 1145.09,
+   "screened": 2.05
   },
   "double_check": [
    "scallions: leafy tops are hard to scrub",
@@ -1012,6 +1036,7 @@
   "serves": 1,
   "serving": "1 plate",
   "fat_g_per_serving": 2.67,
+  "fat_g_screened": 2.67,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 2.67,
@@ -1020,7 +1045,8 @@
    "protein": 32.04,
    "kcal": 311.48,
    "fiber": 5.71,
-   "sodium": 407.01
+   "sodium": 407.01,
+   "screened": 2.67
   },
   "double_check": [
    "poultry: cholesterol; cook to 165 °F"
@@ -1097,6 +1123,7 @@
   "serves": 1,
   "serving": "1 parfait",
   "fat_g_per_serving": 1.243,
+  "fat_g_screened": 1.243,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 1.24,
@@ -1105,7 +1132,8 @@
    "protein": 21.48,
    "kcal": 275.76,
    "fiber": 4.78,
-   "sodium": 207.18
+   "sodium": 207.18,
+   "screened": 1.24
   },
   "double_check": [
    "nonfat Greek yogurt: live cultures (same question)",
@@ -1153,6 +1181,7 @@
   "serves": 1,
   "serving": "whole plate",
   "fat_g_per_serving": 1.912,
+  "fat_g_screened": 1.912,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 1.91,
@@ -1161,7 +1190,8 @@
    "protein": 37.2,
    "kcal": 368.92,
    "fiber": 5.9,
-   "sodium": 819.56
+   "sodium": 819.56,
+   "screened": 1.91
   },
   "double_check": [
    "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"
@@ -1252,6 +1282,7 @@
   "serves": 1,
   "serving": "1 large bowl",
   "fat_g_per_serving": 2.814,
+  "fat_g_screened": 2.913,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 2.81,
@@ -1260,7 +1291,8 @@
    "protein": 23.32,
    "kcal": 361.83,
    "fiber": 4.78,
-   "sodium": 798.73
+   "sodium": 798.73,
+   "screened": 2.91
   },
   "double_check": [
    "poultry: cholesterol; cook to 165 °F",
@@ -1353,6 +1385,7 @@
   "serves": 1,
   "serving": "whole plate",
   "fat_g_per_serving": 2.677,
+  "fat_g_screened": 2.677,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 2.68,
@@ -1361,7 +1394,8 @@
    "protein": 26.56,
    "kcal": 341.83,
    "fiber": 9.01,
-   "sodium": 601.99
+   "sodium": 601.99,
+   "screened": 2.68
   },
   "double_check": [
    "poultry: cholesterol; cook to 165 °F"
@@ -1436,16 +1470,18 @@
   "name": "Garlic Shrimp Marinara Spaghetti",
   "serves": 1,
   "serving": "1 large plate",
-  "fat_g_per_serving": 2.757,
+  "fat_g_per_serving": 2.379,
+  "fat_g_screened": 2.828,
   "limit_g": 3.0,
   "per_serving": {
-   "fat": 2.76,
-   "sat": 0.58,
-   "chol": 126.0,
-   "protein": 27.1,
-   "kcal": 425.92,
-   "fiber": 7.36,
-   "sodium": 1140.4
+   "fat": 2.38,
+   "sat": 0.5,
+   "chol": 107.1,
+   "protein": 23.11,
+   "kcal": 359.62,
+   "fiber": 6.88,
+   "sodium": 1054.6,
+   "screened": 2.83
   },
   "double_check": [
    "shrimp: about 126 mg cholesterol per 100 g raw (high for very high cholesterol); cook to 145 °F, opaque"
@@ -1454,16 +1490,16 @@
    {
     "ndb": "15149",
     "sr28_description": "Crustaceans, shrimp, mixed species, raw (may have been previously frozen)",
-    "grams": 100,
-    "household": "3.5 oz peeled raw shrimp",
-    "fat_g": 1.01
+    "grams": 85,
+    "household": "3 oz peeled raw shrimp",
+    "fat_g": 0.858
    },
    {
     "ndb": "20120",
     "sr28_description": "Pasta, dry, enriched",
-    "grams": 70,
-    "household": "2.5 oz dry spaghetti",
-    "fat_g": 1.057
+    "grams": 55,
+    "household": "2 oz dry spaghetti",
+    "fat_g": 0.831
    },
    {
     "ndb": "11693",
@@ -1535,16 +1571,18 @@
   "name": "Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing",
   "serves": 1,
   "serving": "~2 cups",
-  "fat_g_per_serving": 2.625,
+  "fat_g_per_serving": 2.474,
+  "fat_g_screened": 2.841,
   "limit_g": 3.0,
   "per_serving": {
-   "fat": 2.62,
-   "sat": 0.53,
+   "fat": 2.47,
+   "sat": 0.51,
    "chol": 46.2,
-   "protein": 37.97,
-   "kcal": 378.52,
-   "fiber": 3.63,
-   "sodium": 577.37
+   "protein": 36.67,
+   "kcal": 341.42,
+   "fiber": 3.31,
+   "sodium": 576.77,
+   "screened": 2.84
   },
   "double_check": [
    "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky",
@@ -1561,9 +1599,9 @@
    {
     "ndb": "20120",
     "sr28_description": "Pasta, dry, enriched",
-    "grams": 55,
-    "household": "2/3 cup dry rotini",
-    "fat_g": 0.831
+    "grams": 45,
+    "household": "1/2 cup dry rotini (1.6 oz)",
+    "fat_g": 0.679
    },
    {
     "ndb": "01256",
@@ -1643,6 +1681,7 @@
   "serves": 1,
   "serving": "whole plate",
   "fat_g_per_serving": 1.912,
+  "fat_g_screened": 1.912,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 1.91,
@@ -1651,7 +1690,8 @@
    "protein": 39.37,
    "kcal": 429.02,
    "fiber": 9.43,
-   "sodium": 1200.33
+   "sodium": 1200.33,
+   "screened": 1.91
   },
   "double_check": [
    "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
@@ -1763,6 +1803,7 @@
   "serves": 1,
   "serving": "2 tacos",
   "fat_g_per_serving": 2.27,
+  "fat_g_screened": 2.27,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 2.27,
@@ -1771,7 +1812,8 @@
    "protein": 22.18,
    "kcal": 450.77,
    "fiber": 19.52,
-   "sodium": 1245.93
+   "sodium": 1245.93,
+   "screened": 2.27
   },
   "double_check": [
    "jarred salsa: shelf-stable only, not refrigerated fresh salsa",
@@ -1870,6 +1912,7 @@
   "serves": 1,
   "serving": "whole plate",
   "fat_g_per_serving": 2.741,
+  "fat_g_screened": 2.741,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 2.74,
@@ -1878,7 +1921,8 @@
    "protein": 25.27,
    "kcal": 349.73,
    "fiber": 7.37,
-   "sodium": 481.81
+   "sodium": 481.81,
+   "screened": 2.74
   },
   "double_check": [
    "pork: cholesterol; cook to 145 °F with a 3-minute rest (cured pork: heat to 165 °F)"
@@ -1969,6 +2013,7 @@
   "serves": 1,
   "serving": "whole plate",
   "fat_g_per_serving": 2.125,
+  "fat_g_screened": 2.233,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 2.12,
@@ -1977,7 +2022,8 @@
    "protein": 25.32,
    "kcal": 387.44,
    "fiber": 3.48,
-   "sodium": 836.71
+   "sodium": 836.71,
+   "screened": 2.23
   },
   "double_check": [
    "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"
@@ -2075,6 +2121,7 @@
   "serves": 4,
   "serving": "~2 cups soup + 1 slice bread (1/4 of batch)",
   "fat_g_per_serving": 2.452,
+  "fat_g_screened": 2.452,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 2.45,
@@ -2083,7 +2130,8 @@
    "protein": 25.57,
    "kcal": 449.94,
    "fiber": 12.1,
-   "sodium": 1238.44
+   "sodium": 1238.44,
+   "screened": 2.45
   },
   "double_check": [],
   "ingredients": [
@@ -2186,6 +2234,7 @@
   "serves": 4,
   "serving": "~1 3/4 cups (1/4 of pot)",
   "fat_g_per_serving": 2.734,
+  "fat_g_screened": 2.734,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 2.73,
@@ -2194,7 +2243,8 @@
    "protein": 28.79,
    "kcal": 298.93,
    "fiber": 7.14,
-   "sodium": 1197.57
+   "sodium": 1197.57,
+   "screened": 2.73
   },
   "double_check": [
    "poultry: cholesterol; cook to 165 °F",
@@ -2293,6 +2343,7 @@
   "serves": 4,
   "serving": "~2 cups (1/4 of batch)",
   "fat_g_per_serving": 2.223,
+  "fat_g_screened": 2.835,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 2.22,
@@ -2301,7 +2352,8 @@
    "protein": 29.55,
    "kcal": 537.29,
    "fiber": 12.17,
-   "sodium": 744.26
+   "sodium": 744.26,
+   "screened": 2.83
   },
   "double_check": [
    "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
@@ -2406,6 +2458,7 @@
   "serves": 1,
   "serving": "1 large bowl",
   "fat_g_per_serving": 2.203,
+  "fat_g_screened": 2.329,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 2.2,
@@ -2414,7 +2467,8 @@
    "protein": 28.39,
    "kcal": 494.6,
    "fiber": 6.32,
-   "sodium": 1231.96
+   "sodium": 1231.96,
+   "screened": 2.33
   },
   "double_check": [
    "scallops: shellfish; cook until opaque (145 °F)"
@@ -2518,25 +2572,27 @@
   "name": "Banana-Cinnamon Oatmeal with Skim Milk (breakfast)",
   "serves": 1,
   "serving": "1 bowl",
-  "fat_g_per_serving": 2.81,
+  "fat_g_per_serving": 2.158,
+  "fat_g_screened": 2.725,
   "limit_g": 3.0,
   "per_serving": {
-   "fat": 2.81,
-   "sat": 0.64,
+   "fat": 2.16,
+   "sat": 0.53,
    "chol": 4.8,
-   "protein": 13.81,
-   "kcal": 327.29,
-   "fiber": 6.4,
-   "sodium": 223.7
+   "protein": 12.49,
+   "kcal": 289.39,
+   "fiber": 5.39,
+   "sodium": 223.1,
+   "screened": 2.72
   },
   "double_check": [],
   "ingredients": [
    {
     "ndb": "08120",
     "sr28_description": "Cereals, oats, regular and quick, not fortified, dry",
-    "grams": 35,
-    "household": "scant 1/2 cup dry oats",
-    "fat_g": 2.282
+    "grams": 25,
+    "household": "1/3 cup dry oats (25 g)",
+    "fat_g": 1.63
    },
    {
     "ndb": "01085",
@@ -2594,6 +2650,7 @@
   "serves": 1,
   "serving": "1 bagel + 1 pear",
   "fat_g_per_serving": 2.08,
+  "fat_g_screened": 2.08,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 2.08,
@@ -2602,7 +2659,8 @@
    "protein": 26.87,
    "kcal": 446.45,
    "fiber": 7.67,
-   "sodium": 898.59
+   "sodium": 898.59,
+   "screened": 2.08
   },
   "double_check": [
    "fat-free cream cheese: soft cheese; must be pasteurized"
@@ -2678,6 +2736,7 @@
   "serves": 1,
   "serving": "1 large potato + toppings + green beans",
   "fat_g_per_serving": 1.634,
+  "fat_g_screened": 1.634,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 1.63,
@@ -2686,7 +2745,8 @@
    "protein": 28.18,
    "kcal": 503.05,
    "fiber": 17.57,
-   "sodium": 1503.9
+   "sodium": 1503.9,
+   "screened": 1.63
   },
   "double_check": [
    "jarred salsa: shelf-stable only, not refrigerated fresh salsa",
@@ -2764,16 +2824,18 @@
   "name": "Chicken Noodle Soup",
   "serves": 4,
   "serving": "~2 cups (1/4 of pot)",
-  "fat_g_per_serving": 2.643,
+  "fat_g_per_serving": 2.492,
+  "fat_g_screened": 2.737,
   "limit_g": 3.0,
   "per_serving": {
-   "fat": 2.64,
-   "sat": 0.55,
+   "fat": 2.49,
+   "sat": 0.53,
    "chol": 51.1,
-   "protein": 27.01,
-   "kcal": 296.22,
-   "fiber": 3.54,
-   "sodium": 914.43
+   "protein": 25.7,
+   "kcal": 259.12,
+   "fiber": 3.22,
+   "sodium": 913.83,
+   "screened": 2.74
   },
   "double_check": [
    "celery: grooved stalks are harder to scrub",
@@ -2790,9 +2852,9 @@
    {
     "ndb": "20120",
     "sr28_description": "Pasta, dry, enriched",
-    "grams": 160,
-    "household": "2 cups dry egg-free noodles or rotini",
-    "fat_g": 2.416
+    "grams": 120,
+    "household": "1 1/2 cups dry egg-free noodles or rotini (120 g)",
+    "fat_g": 1.812
    },
    {
     "ndb": "11124",
@@ -2864,6 +2926,7 @@
   "serves": 1,
   "serving": "whole plate",
   "fat_g_per_serving": 2.17,
+  "fat_g_screened": 2.17,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 2.17,
@@ -2872,7 +2935,8 @@
    "protein": 46.92,
    "kcal": 552.96,
    "fiber": 4.86,
-   "sodium": 1287.51
+   "sodium": 1287.51,
+   "screened": 2.17
   },
   "double_check": [
    "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky",
@@ -2964,6 +3028,7 @@
   "serves": 1,
   "serving": "~2 1/2 cups popped",
   "fat_g_per_serving": 0.821,
+  "fat_g_screened": 0.821,
   "limit_g": 1.0,
   "per_serving": {
    "fat": 0.82,
@@ -2972,7 +3037,8 @@
    "protein": 2.34,
    "kcal": 85.88,
    "fiber": 2.77,
-   "sodium": 117.93
+   "sodium": 117.93,
+   "screened": 0.82
   },
   "double_check": [],
   "ingredients": [
@@ -3024,6 +3090,7 @@
   "serves": 1,
   "serving": "~3/4 oz pretzels + 3 Tbsp dip",
   "fat_g_per_serving": 0.901,
+  "fat_g_screened": 0.901,
   "limit_g": 1.0,
   "per_serving": {
    "fat": 0.9,
@@ -3032,7 +3099,8 @@
    "protein": 6.42,
    "kcal": 131.16,
    "fiber": 0.88,
-   "sodium": 320.6
+   "sodium": 320.6,
+   "screened": 0.9
   },
   "double_check": [
    "nonfat Greek yogurt: live cultures (same question)",
@@ -3080,6 +3148,7 @@
   "serves": 1,
   "serving": "1 apple + 1/3 cup dip",
   "fat_g_per_serving": 0.647,
+  "fat_g_screened": 0.647,
   "limit_g": 1.0,
   "per_serving": {
    "fat": 0.65,
@@ -3088,7 +3157,8 @@
    "protein": 9.15,
    "kcal": 170.49,
    "fiber": 4.48,
-   "sodium": 33.63
+   "sodium": 33.63,
+   "screened": 0.65
   },
   "double_check": [
    "nonfat Greek yogurt: live cultures (same question)"
@@ -3135,6 +3205,7 @@
   "serves": 1,
   "serving": "2 rice cakes",
   "fat_g_per_serving": 0.714,
+  "fat_g_screened": 0.714,
   "limit_g": 1.0,
   "per_serving": {
    "fat": 0.71,
@@ -3143,7 +3214,8 @@
    "protein": 4.67,
    "kcal": 132.36,
    "fiber": 0.92,
-   "sodium": 149.88
+   "sodium": 149.88,
+   "screened": 0.71
   },
   "double_check": [
    "fat-free cream cheese: soft cheese; must be pasteurized"
@@ -3183,6 +3255,7 @@
   "serves": 1,
   "serving": "2 small toasts",
   "fat_g_per_serving": 0.904,
+  "fat_g_screened": 0.904,
   "limit_g": 1.0,
   "per_serving": {
    "fat": 0.9,
@@ -3191,7 +3264,8 @@
    "protein": 4.13,
    "kcal": 103.85,
    "fiber": 1.74,
-   "sodium": 263.76
+   "sodium": 263.76,
+   "screened": 0.9
   },
   "double_check": [],
   "ingredients": [
@@ -3250,6 +3324,7 @@
   "serves": 1,
   "serving": "8 chips + 1/4 cup salsa",
   "fat_g_per_serving": 0.85,
+  "fat_g_screened": 0.85,
   "limit_g": 1.0,
   "per_serving": {
    "fat": 0.85,
@@ -3258,7 +3333,8 @@
    "protein": 2.4,
    "kcal": 74.71,
    "fiber": 2.79,
-   "sodium": 516.3
+   "sodium": 516.3,
+   "screened": 0.85
   },
   "double_check": [
    "jarred salsa: shelf-stable only, not refrigerated fresh salsa"
@@ -3305,6 +3381,7 @@
   "serves": 1,
   "serving": "1 cup",
   "fat_g_per_serving": 0.355,
+  "fat_g_screened": 0.355,
   "limit_g": 1.0,
   "per_serving": {
    "fat": 0.35,
@@ -3313,7 +3390,8 @@
    "protein": 12.24,
    "kcal": 114.66,
    "fiber": 0.63,
-   "sodium": 424.86
+   "sodium": 424.86,
+   "screened": 0.35
   },
   "double_check": [
    "nonfat cottage cheese: soft cheese; must be pasteurized"
@@ -3346,6 +3424,7 @@
   "serves": 1,
   "serving": "~1 1/2 cups",
   "fat_g_per_serving": 0.695,
+  "fat_g_screened": 0.695,
   "limit_g": 1.0,
   "per_serving": {
    "fat": 0.69,
@@ -3354,7 +3433,8 @@
    "protein": 2.56,
    "kcal": 66.73,
    "fiber": 2.79,
-   "sodium": 348.55
+   "sodium": 348.55,
+   "screened": 0.69
   },
   "double_check": [],
   "ingredients": [
@@ -3406,6 +3486,7 @@
   "serves": 1,
   "serving": "1 parfait",
   "fat_g_per_serving": 0.547,
+  "fat_g_screened": 0.547,
   "limit_g": 1.0,
   "per_serving": {
    "fat": 0.55,
@@ -3414,7 +3495,8 @@
    "protein": 2.63,
    "kcal": 178.69,
    "fiber": 1.7,
-   "sodium": 177.22
+   "sodium": 177.22,
+   "screened": 0.55
   },
   "double_check": [],
   "ingredients": [
@@ -3445,6 +3527,7 @@
   "serves": 1,
   "serving": "1 banana split",
   "fat_g_per_serving": 0.523,
+  "fat_g_screened": 0.523,
   "limit_g": 1.0,
   "per_serving": {
    "fat": 0.52,
@@ -3453,7 +3536,8 @@
    "protein": 4.51,
    "kcal": 239.03,
    "fiber": 3.74,
-   "sodium": 80.62
+   "sodium": 80.62,
+   "screened": 0.52
   },
   "double_check": [
    "fat-free ice cream: must be a sealed commercial carton, not soft-serve"
@@ -3500,6 +3584,7 @@
   "serves": 1,
   "serving": "1 slice + topping",
   "fat_g_per_serving": 0.343,
+  "fat_g_screened": 0.343,
   "limit_g": 1.0,
   "per_serving": {
    "fat": 0.34,
@@ -3508,7 +3593,8 @@
    "protein": 7.88,
    "kcal": 223.26,
    "fiber": 1.66,
-   "sodium": 274.83
+   "sodium": 274.83,
+   "screened": 0.34
   },
   "double_check": [
    "nonfat Greek yogurt: live cultures (same question)"
@@ -3562,6 +3648,7 @@
   "serves": 1,
   "serving": "~3/4 cup",
   "fat_g_per_serving": 0.837,
+  "fat_g_screened": 0.837,
   "limit_g": 1.0,
   "per_serving": {
    "fat": 0.84,
@@ -3570,7 +3657,8 @@
    "protein": 2.91,
    "kcal": 149.84,
    "fiber": 4.23,
-   "sodium": 15.63
+   "sodium": 15.63,
+   "screened": 0.84
   },
   "double_check": [
    "cocoa powder: 13.7 % fat, so it is portioned carefully; its fat is mostly stearic acid, but it counts in full"
@@ -3617,6 +3705,7 @@
   "serves": 1,
   "serving": "1 pear + 1/2 cup ice cream",
   "fat_g_per_serving": 0.244,
+  "fat_g_screened": 0.244,
   "limit_g": 1.0,
   "per_serving": {
    "fat": 0.24,
@@ -3625,7 +3714,8 @@
    "protein": 3.59,
    "kcal": 208.22,
    "fiber": 6.2,
-   "sodium": 67.17
+   "sodium": 67.17,
+   "screened": 0.24
   },
   "double_check": [
    "fat-free ice cream: must be a sealed commercial carton, not soft-serve"
@@ -3672,6 +3762,7 @@
   "serves": 1,
   "serving": "1 mug (1 cup)",
   "fat_g_per_serving": 0.878,
+  "fat_g_screened": 0.878,
   "limit_g": 1.0,
   "per_serving": {
    "fat": 0.88,
@@ -3680,7 +3771,8 @@
    "protein": 9.07,
    "kcal": 142.32,
    "fiber": 1.85,
-   "sodium": 102.06
+   "sodium": 102.06,
+   "screened": 0.88
   },
   "double_check": [
    "cocoa powder: 13.7 % fat, so it is portioned carefully; its fat is mostly stearic acid, but it counts in full"
@@ -3727,6 +3819,7 @@
   "serves": 1,
   "serving": "~1 1/2 cups",
   "fat_g_per_serving": 0.564,
+  "fat_g_screened": 0.564,
   "limit_g": 1.0,
   "per_serving": {
    "fat": 0.56,
@@ -3735,7 +3828,8 @@
    "protein": 11.57,
    "kcal": 182.4,
    "fiber": 3.12,
-   "sodium": 79.2
+   "sodium": 79.2,
+   "screened": 0.56
   },
   "double_check": [
    "nonfat Greek yogurt: live cultures (same question)"

@@ -30,7 +30,7 @@ from agent_b_recipe_fat_calc import load_nutrients, slug  # noqa: E402
 from agent_b_v2_recipes import V2 as _V2  # noqa: E402
 from agent_b_v2_breakfasts import BREAKFASTS  # noqa: E402
 from agent_b_v2_rules import (BORDERLINE, DOUBLE_CHECK, MEAL_MAX_G, NOT, SCRUB, SNACK_MAX_G, SWAPS,  # noqa: E402
-                              double_check_note, produce_class)
+                              COOKED_TO_DRY, DRY_TO_COOKED, double_check_note, produce_class)
 
 REPO = Path(__file__).resolve().parent.parent
 RES = REPO / "research"
@@ -64,7 +64,20 @@ def per_serving(ings, serves, by_desc, nut):
         for k in KEYS:
             tot[k] += v.get(k, 0) * g / 100
         rows.append((n, d, g, h, v.get("fat", 0) * g / 100))
-    return {k: x / serves for k, x in tot.items()}, rows
+    out = {k: x / serves for k, x in tot.items()}
+    out["screened"] = sum(screened_line(n, g, f, nut) for n, _d, g, _h, f in rows) / serves
+    return out, rows
+
+
+def screened_line(n, g, f, nut):
+    """E's V2-1a: max of the as-listed basis and the other USDA basis (cooked × yield, or dry ÷ yield)."""
+    if n in DRY_TO_COOKED:
+        ck, y = DRY_TO_COOKED[n]
+        return max(f, g * y * nut[ck]["fat"] / 100)
+    if n in COOKED_TO_DRY:
+        dr, y = COOKED_TO_DRY[n]
+        return max(f, g * nut[dr]["fat"] / 100 / y)
+    return f
 
 
 def flags(ndbs):
@@ -80,8 +93,8 @@ def recipes_v2(by_desc, nut):
         per, rows = per_serving(r["ingredients"], r["serves"], by_desc, nut)
         lim = LIMIT[r["kind"]]
         bad, border, dc = flags([x[0] for x in rows])
-        if per["fat"] > lim + 1e-9:
-            errors.append(f"{r['name']}: {per['fat']:.3f} g > {lim} g ({r['kind']})")
+        if per["screened"] > lim + 1e-9:
+            errors.append(f"{r['name']}: screened {per['screened']:.3f} g (as listed {per['fat']:.3f}) > {lim} g ({r['kind']})")
         if bad:
             errors.append(f"{r['name']}: not-allowed produce {bad}")
         out.append(dict(r, per=per, rows=rows, limit=lim, border=border, dc=dc))
@@ -98,20 +111,22 @@ def render_recipes(recs) -> str:
          "- **Produce:** only fruit and vegetables that are easy to scrub clean, plus canned produce and pasteurized juice. Fresh herbs, berries, broccoli, leafy greens and fresh mushrooms are not used; dried herbs and canned versions stand in for them.",
          "- **Other ingredients:** lean fish, poultry, pork, egg whites and fat-free dairy are now used. Doubtful items are flagged ⚠️ and collected in [`agent-B-v2-double-check-list.md`](agent-B-v2-double-check-list.md).",
          "",
-         "Fat is summed from USDA SR28 values for the exact gram weights, with nothing rounded. These are estimates, not lab assays, and brands vary, so pick products whose label shows 0 g fat or the lowest fat available. No oil, butter or spray is used.",
+         "Fat is summed from USDA SR28 values for the exact gram weights, with nothing rounded. Following E's V2-1a, dry pasta, rice, oats, couscous and lentils are also counted on the SR28 cooked basis × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, lentils 2.4), and the higher figure is the one shown and checked. These are estimates, not lab assays, and brands vary, so pick products whose label shows 0 g fat or the lowest fat available. No oil, butter or spray is used.",
          "Because the person has very high cholesterol, saturated fat and cholesterol are shown too, and lean, low-saturated-fat choices are favored.",
          "Safe internal temperatures (USDA FSIS): poultry 165 °F; fish and shellfish 145 °F; pork 145 °F plus a 3-minute rest; egg dishes 160 °F.",
          "Chill leftovers within 2 h and follow the care team's time limit.", "",
-         "| Category | Recipe | Serving | Fat g | Limit | Sat fat g | Chol mg | Protein g | kcal | Sodium mg | Notes |",
+         "| Category | Recipe | Serving | Fat g (screened) | Limit | Sat fat g | Chol mg | Protein g | kcal | Sodium mg | Notes |",
          "|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|"]
     body = []
     for r in recs:
         p = r["per"]
         note = "⚠️ double-check" if (r["border"] or r["dc"]) else ""
-        L.append(f"| {r['category']} | [{r['name']}](#{slug(r['name'])}) | {r['serving']} | **{p['fat']:.2f}** | ≤ {r['limit']:.0f} | "
+        aslisted = "" if p["screened"] - p["fat"] < 0.005 else " (%.2f as listed)" % p["fat"]
+        L.append(f"| {r['category']} | [{r['name']}](#{slug(r['name'])}) | {r['serving']} | **{p['screened']:.2f}**{aslisted} | ≤ {r['limit']:.0f} | "
                  f"{p['sat']:.2f} | {p['chol']:.0f} | {p['protein']:.0f} | {p['kcal']:.0f} | {p['sodium']:.0f} | {note} |")
         body += [f"## {r['name']}", "",
-                 f"**{r['kind'].capitalize()}** · serves {r['serves']} ({r['serving']}) · **{p['fat']:.2f} g fat per serving** "
+                 f"**{r['kind'].capitalize()}** · serves {r['serves']} ({r['serving']}) · **{p['screened']:.2f} g fat per serving** "
+                 + ("" if p['screened'] - p['fat'] < 0.0005 else f"(cooked/dry screen; {p['fat']:.2f} g as listed) ") +
                  f"(limit {r['limit']:.0f} g) · {p['sat']:.2f} g sat fat · {p['chol']:.0f} mg cholesterol · {p['protein']:.0f} g protein · "
                  f"{p['kcal']:.0f} kcal · {p['fiber']:.1f} g fiber · {p['sodium']:.0f} mg sodium", "",
                  "| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |", "|---|---:|---|---:|"]
@@ -299,7 +314,7 @@ def reclassify(by_desc, nut):
                 swapped.append((i["sr28_description"], i["grams"], i["household"]))
         per2, _ = per_serving(swapped, r["serves"], by_desc, nut)
         status = "NEEDS SWAP" if bad else ("OK, double-check" if (border or dc) else "OK as written")
-        out.append(dict(group=r["group"], name=r["name"], fat=per["fat"], fat_after=per2["fat"], status=status,
+        out.append(dict(group=r["group"], name=r["name"], fat=max(per["fat"], per["screened"]), fat_after=max(per2["fat"], per2["screened"]), status=status,
                         swaps=notes, border=[t.split(":")[0] for _n, t in border], dc=[t.split(":")[0] for _n, t in dc]))
     cnt = {s: sum(1 for o in out if o["status"] == s) for s in ("OK as written", "OK, double-check", "NEEDS SWAP")}
     L = ["# Agent B — the 134 earlier B recipes under the new rules", "",
@@ -378,7 +393,7 @@ def main() -> None:
     recs = recipes_v2(by_desc, nut)
     (RES / "agent-B-v2-meals-and-snacks.md").write_text(render_recipes(recs))
     spec = [{"course": "meal" if r["kind"] == "meal" else "snack", "category": r["category"], "kind": r["kind"], "name": r["name"], "serves": r["serves"], "serving": r["serving"],
-             "fat_g_per_serving": round(r["per"]["fat"], 3), "limit_g": r["limit"],
+             "fat_g_per_serving": round(r["per"]["fat"], 3), "fat_g_screened": round(r["per"]["screened"], 3), "limit_g": r["limit"],
              "per_serving": {k: round(v, 2) for k, v in r["per"].items()},
              "double_check": [t for _n, t in r["border"] + r["dc"]],
              "ingredients": [{"ndb": n, "sr28_description": d, "grams": g, "household": h, "fat_g": round(f, 3)}
@@ -389,8 +404,8 @@ def main() -> None:
     double_check_list(recs, old, gl)
     meals = [r for r in recs if r["kind"] == "meal"]
     snacks = [r for r in recs if r["kind"] != "meal"]
-    print(f"v2: {len(meals)} meals (max {max(r['per']['fat'] for r in meals):.2f} g), {len(snacks)} snacks/desserts/drinks "
-          f"(max {max(r['per']['fat'] for r in snacks):.2f} g); guide {len(gl)} items; old recipes {cnt}")
+    print(f"v2: {len(meals)} meals (max screened {max(r['per']['screened'] for r in meals):.3f} g), {len(snacks)} snacks/desserts/drinks "
+          f"(max screened {max(r['per']['screened'] for r in snacks):.3f} g); guide {len(gl)} items; old recipes {cnt}")
 
 
 if __name__ == "__main__":

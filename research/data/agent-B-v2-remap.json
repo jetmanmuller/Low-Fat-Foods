@@ -78,8 +78,8 @@
   "course_note": "≤ 1 g, so it passes as a meal or as a snack",
   "serves": 4,
   "serving": "1/4 of batch: ~29 g (2 Tbsp) beans + 79 g (1/2 cup) rice + ~100 g pico; divide each component equally",
-  "fat_g_per_serving_before": 0.434,
-  "fat_g_per_serving_after": 0.445,
+  "fat_g_per_serving_before": 0.469,
+  "fat_g_per_serving_after": 0.48,
   "swaps": [
    {
     "from_ndb": "11165",
@@ -165,8 +165,8 @@
   "course_note": "≤ 1 g, so it passes as a meal or as a snack",
   "serves": 7,
   "serving": "~1 1/4 cups (~280 g)",
-  "fat_g_per_serving_before": 0.447,
-  "fat_g_per_serving_after": 0.435,
+  "fat_g_per_serving_before": 0.474,
+  "fat_g_per_serving_after": 0.462,
   "swaps": [
    {
     "from_ndb": "11457",
@@ -394,8 +394,8 @@
   "course_note": "≤ 1 g, so it passes as a meal or as a snack",
   "serves": 4,
   "serving": "1 stuffed pepper half",
-  "fat_g_per_serving_before": 0.366,
-  "fat_g_per_serving_after": 0.377,
+  "fat_g_per_serving_before": 0.436,
+  "fat_g_per_serving_after": 0.446,
   "swaps": [
    {
     "from_ndb": "11165",

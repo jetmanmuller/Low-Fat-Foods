@@ -158,3 +158,20 @@ def double_check_note(ndb: str) -> str | None:
     if ndb[:2] in AUTO_CHECK_GROUPS:
         return AUTO_CHECK_GROUPS[ndb[:2]]
     return None
+
+
+# E's V2-1a (E11, audit/tools/fat_audit.py @1c8d4a6): count each grain or legume on both USDA bases and keep
+# the higher one.
+# - A dry input is also counted at its cooked SR28 value times the yield.
+# - A cooked input is also counted at its dry value divided by the yield.
+LEGUME_YIELD = 2.4
+DRY_TO_COOKED = {
+    "20120": ("20121", 2.5), "20044": ("20045", 3.0), "08120": ("08121", 5.78), "20028": ("20029", 3.03),
+    "16069": ("16070", LEGUME_YIELD), "16049": ("16050", LEGUME_YIELD), "16014": ("16015", LEGUME_YIELD),
+    "16001": ("16002", LEGUME_YIELD), "16032": ("16033", LEGUME_YIELD), "16027": ("16028", LEGUME_YIELD),
+}
+COOKED_TO_DRY = {
+    "16002": ("16001", LEGUME_YIELD), "16070": ("16069", LEGUME_YIELD), "16050": ("16049", LEGUME_YIELD),
+    "16015": ("16014", LEGUME_YIELD), "16033": ("16032", LEGUME_YIELD), "16028": ("16027", LEGUME_YIELD),
+    "20029": ("20028", 3.03), "20115": ("20114", 2.0), "20134": ("20133", 2.4),
+}

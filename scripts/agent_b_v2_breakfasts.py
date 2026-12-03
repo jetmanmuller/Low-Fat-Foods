@@ -10,6 +10,9 @@ the 3 g meal limit on its own, so a single-serving breakfast cannot include one.
 a whole egg is to spread one egg over a 4-serving bake (about 1.2 g fat and 47 mg cholesterol per
 serving). The frittata below does this, and the egg is on the double-check list.
 
+Oats are also screened on E's cooked basis (V2-1a: SR28 cooked oats × 5.78), which comes to about 8.8 g fat
+per 100 g dry, 35 % more than the dry value. That is why each serving uses about 25 g of dry oats.
+
 Egg dishes are cooked until set, to 160 °F. Poultry is cooked to 165 °F.
 """
 from agent_b_v2_recipes import (EW, GREEK, MOZZ, ONION, PEP, RED_PEP, RUSSET, SALSA, SALT, SCRUBN, SKIM,
@@ -31,7 +34,7 @@ BREAKFASTS = [
         "method": ["Heat the oven to 350 °F and line an 8-inch pan with parchment (no grease).",
                    "Whisk the pumpkin, skim milk, egg whites, maple syrup, vanilla, baking powder, cinnamon, ginger and salt. Stir in the oats.",
                    "Spread in the pan and bake 35–40 min, until set in the middle and 160 °F inside. Cut into 4."],
-        "ingredients": [(OATS, 140, "1 1/2 cups dry oats"), ("Pumpkin, canned, without salt", 240, "1 cup canned pumpkin"),
+        "ingredients": [(OATS, 100, "1 1/4 cups dry oats (100 g)"), ("Pumpkin, canned, without salt", 240, "1 cup canned pumpkin"),
                         (SKIM, 360, "1 1/2 cups"), (EW, 99, "3 large egg whites"), (MAPLE, 40, "2 Tbsp + 2 tsp"),
                         (VAN, 4, "1 tsp"), ("Leavening agents, baking powder, double-acting, straight phosphate", 4, "1 tsp"),
                         (CIN, 2.6, "1 tsp"), ("Spices, ginger, ground", 0.5, "1/4 tsp"), (SALT, 1, "1/8 tsp")],
@@ -103,7 +106,7 @@ BREAKFASTS = [
         "serves": 1, "serving": "1 bowl",
         "method": [SCRUBN + "Dice the apple (skin on). Simmer it with the water, raisins, cinnamon and salt for 3 min.",
                    "Stir in the oats and cook 5 min (old-fashioned) or 1–2 min (quick), stirring. Top with the Greek yogurt."],
-        "ingredients": [(OATS, 30, "1/3 cup dry oats"), (W, 240, "1 cup"), ("Apples, raw, with skin", 100, "1/2 large apple"),
+        "ingredients": [(OATS, 25, "1/3 cup dry oats (25 g)"), (W, 240, "1 cup"), ("Apples, raw, with skin", 100, "1/2 large apple"),
                         ("Raisins, seedless", 10, "1 Tbsp"), (CIN, 0.5, "1/4 tsp"), (SALT, 0.3, "pinch"), (GREEK, 85, "1/3 cup nonfat Greek yogurt")],
     },
     {

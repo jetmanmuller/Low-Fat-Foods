@@ -14,8 +14,8 @@ The fat-after-swap number already includes the higher fat of dried herbs.
 | Group | Recipe | Fat g/serving now | After swap | Status | Swaps | Double-check |
 |---|---|---:|---:|---|---|---|
 | meals | Egg-White Garden Scramble | 0.426 | 0.384 | NEEDS SWAP | spinach (fresh) (1 cup) → canned spinach, half the weight | jarred salsa |
-| meals | Adzuki Bean & Rice Bowl with Pico de Gallo | 0.434 | 0.445 | NEEDS SWAP | cilantro (1/4 cup) → dried cilantro, 1/3 the weight | fresh-squeezed lime juice |
-| meals | Oil-Free Lentil & Vegetable Soup | 0.447 | 0.435 | NEEDS SWAP | spinach (fresh) (2 cups) → canned spinach, half the weight | celery, fresh-squeezed lemon juice |
+| meals | Adzuki Bean & Rice Bowl with Pico de Gallo | 0.469 | 0.480 | NEEDS SWAP | cilantro (1/4 cup) → dried cilantro, 1/3 the weight | fresh-squeezed lime juice |
+| meals | Oil-Free Lentil & Vegetable Soup | 0.474 | 0.462 | NEEDS SWAP | spinach (fresh) (2 cups) → canned spinach, half the weight | celery, fresh-squeezed lemon juice |
 | meals | Loaded Baked Potato (no butter, no cheese) | 0.439 | 0.439 | OK, double-check | — | asparagus, scallions, fat-free sour cream, jarred salsa |
 | meals | Cellophane-Noodle Vegetable Stir-Fry (oil-free, soy-free) | 0.341 | 0.341 | OK, double-check | — | bok choy (pak-choi), snow peas, scallions |
 | meals | No-Oil Gazpacho | 0.487 | 0.487 | OK as written | — | — |
@@ -25,8 +25,8 @@ The fat-after-swap number already includes the higher fat of dried herbs.
 | meals | Two-Ingredient-Style Mango-Pineapple Sorbet | 0.368 | 0.368 | OK, double-check | — | fresh-squeezed lime juice, honey |
 | meals | Fat-Free Layered Bean Dip | 0.310 | 0.310 | OK, double-check | — | scallions, fresh-squeezed lime juice, jarred salsa, plain skim yogurt |
 | meals | Cream of Rice Apple-Cinnamon Bowl | 0.414 | 0.414 | OK as written | — | — |
-| meals | Red Bean & Green Chile Vegetable Chili (oil-free) | 0.405 | 0.405 | OK as written | — | — |
-| meals | Sweet Potato & Adzuki Bean Stuffed Peppers | 0.366 | 0.377 | NEEDS SWAP | cilantro (1/4 cup) → dried cilantro, 1/3 the weight | fresh-squeezed lime juice, jarred salsa, plain skim yogurt |
+| meals | Red Bean & Green Chile Vegetable Chili (oil-free) | 0.475 | 0.475 | OK as written | — | — |
+| meals | Sweet Potato & Adzuki Bean Stuffed Peppers | 0.436 | 0.446 | NEEDS SWAP | cilantro (1/4 cup) → dried cilantro, 1/3 the weight | fresh-squeezed lime juice, jarred salsa, plain skim yogurt |
 | meals | Creamy Lemon-Dill Yogurt Dressing (zero oil) | 0.070 | 0.072 | NEEDS SWAP | fresh dill (2 Tbsp chopped fresh dill) → dried dill, 1/3 the weight | fresh-squeezed lemon juice, plain skim yogurt |
 | sauces_drinks_snacks | Skim-Yogurt Ranch Dressing / Dip | 0.050 | 0.052 | NEEDS SWAP | chives (2 Tbsp chopped) → onion powder, 1/4 the weight; fresh dill (1 Tbsp chopped) → dried dill, 1/3 the weight; fresh parsley (1 Tbsp chopped) → dried parsley, 1/3 the weight | fresh-squeezed lemon juice, plain skim yogurt, fat-free sour cream |
 | sauces_drinks_snacks | Raspberry-Balsamic Oil-Free Vinaigrette | 0.077 | 0.035 | NEEDS SWAP | raspberries (1/2 cup) → canned raspberries | fresh-squeezed orange juice, honey |
@@ -73,7 +73,7 @@ The fat-after-swap number already includes the higher fat of dried herbs.
 | batch3 | Butternut Squash & Apple Soup | 0.253 | 0.253 | OK, double-check | — | fat-free sour cream |
 | batch3 | Meatless Borscht with Fat-Free Sour Cream | 0.305 | 0.307 | NEEDS SWAP | fresh dill (2 Tbsp) → dried dill, 1/3 the weight | cabbage, fat-free sour cream |
 | batch3 | Oil-Free Vegetable 'Fried' Rice with Egg Whites | 0.412 | 0.412 | OK, double-check | — | frozen peas, scallions |
-| batch3 | Rice & Adzuki Stuffed Cabbage Rolls | 0.372 | 0.372 | OK, double-check | — | cabbage |
+| batch3 | Rice & Adzuki Stuffed Cabbage Rolls | 0.395 | 0.395 | OK, double-check | — | cabbage |
 | batch3 | No-Oil Oven 'Fries' with Homemade Ketchup | 0.297 | 0.297 | OK as written | — | — |
 | batch3 | Garlic Potato-Cauliflower Mash (no butter) | 0.271 | 0.176 | NEEDS SWAP | cauliflower (3 cups florets) → potato; chives (2 Tbsp) → onion powder, 1/4 the weight | fat-free sour cream |
 | batch3 | Holiday Mashed Sweet Potatoes with Marshmallows (no butter) | 0.170 | 0.170 | OK, double-check | — | fresh-squeezed orange juice |
