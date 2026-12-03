@@ -1,16 +1,12 @@
 # Baked Egg-White Foo Young with Ginger Gravy
 
-> ⛔ **HOLD — newer user restrictions:** This snapshot predates the user’s 20:44 UTC produce and ingredient decisions. Do not use these recipes as written until the auditor rechecks and updates them. Fresh or frozen hard-to-scrub produce is not allowed even if cooked; the user excluded many-part produce such as cabbage and peas, and included easily scrubbed whole-rind produce such as watermelon. Previously allowed canned produce remains subject to clarification where the newer examples may conflict. Some older approval and pending-question labels below are out of date. Follow the treating team’s advice.
+> **Interim v4 snapshot:** Pinned to Agent E commit `94ae09b`; further audit and corrections may be pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> **Interim v3 snapshot:** Pinned to Agent E commit `fc90738`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z, 20:44Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, cooked meat, packaged herbs and spices (even added after cooking), local tap water, fat-free sour cream, nonfat mozzarella, paper-filtered coffee, hard fat-free ice cream, watermelon and honeydew. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), deli meat other than low-fat chicken or turkey, and many-part produce such as cabbage, celery, scallions, leeks, grapes, asparagus, fresh or frozen green beans and peas, and okra. Canned produce was previously approved; canned peas, green beans and cherries and dry split peas require user confirmation before use. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-> ⚠️ **Produce confirmation pending:** This page contains produce whose ease of scrubbing is uncertain. Confirm the specific produce and form with the user and oncology team before use; produce that is not easy to scrub is not allowed under the user’s rule. Washing does not sterilize it.
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.212 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
 
-> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
-
-**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.220 g total fat** per serving · saturated fat 0.02 g · cholesterol 0.0 mg
-
-**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
@@ -21,13 +17,13 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 8 large egg whites (264 g) (68%), 1 cup shredded cabbage (89 g) (13%), 1 Tbsp low-sodium soy sauce (16 g) (7%) |
+| **Biggest fat contributors** | 8 large egg whites (264 g) (70%), 89 g turnip (14%), 1 Tbsp low-sodium soy sauce (16 g) (8%) |
 
 ## Ingredients
 
 - 8 large egg whites (264 g)
-- 1 cup shredded cabbage (89 g) 🟡
-- 1/4 cup scallions (includes tops and bulb) (25 g) 🟡
+- 89 g turnip, scrubbed, peeled and shredded or chopped (replaces cabbage)
+- 25 g onion, peeled and finely chopped (replaces scallions)
 - 1/2 cup tap water (120 g)
 - 1 Tbsp low-sodium soy sauce (16 g)
 - 1 tsp grated fresh ginger (3 g)
@@ -35,7 +31,7 @@
 
 ## Method
 
-1. Whisk the whites and fold in the cabbage and scallions. Spoon 6 patties onto parchment and bake at 375 °F for 15–20 min, until firm and 160 °F in the center.
+1. Whisk the whites and fold in the turnip and chopped onion. Spoon 6 patties onto parchment and bake at 375 °F for 15–20 min, until firm and 160 °F in the center.
 2. Gravy: simmer the water, shoyu, ginger and cornstarch 1 min until thick, then spoon over the patties.
 
 **How to portion (A82):** this makes 3 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/3 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 3 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
@@ -49,20 +45,17 @@
 
 - Neutropenia: removed 1 cup bean sprouts mung beans, mature seeds (104 g).
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
+- User rules v4 (20:44Z): “1 cup shredded cabbage, raw (89 g)” → “89 g turnip, scrubbed, peeled and shredded or chopped (replaces cabbage)” (USDA `11564`); cabbage is not allowed (many-part produce, or a dried or frozen form of it). Fat recomputed.
+- User rules v4 (20:44Z): “1/4 cup onions, spring or scallions (includes tops and bulb) (25 g)” → “25 g onion, peeled and finely chopped (replaces scallions)” (USDA `11282`); scallions is not allowed (many-part produce, or a dried or frozen form of it). Fat recomputed.
 
-## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 1 cup shredded cabbage (89 g) — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
-- 1/4 cup scallions (includes tops and bulb) (25 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 
 - **Egg whites:** use whites labelled pasteurized (carton or pasteurized shell eggs) and cook until firm and 160 °F (71 °C), checked with a food thermometer where the food is thick enough. No raw batter or meringue tasting.
-- **Cabbage (A103):** throw away the outer leaves, separate the leaves (or quarter the head and fan the layers apart), and rinse each leaf under running water, rubbing it with clean hands, before cutting. Whether this counts as 'easy to scrub' is a question on the double-check list. Rinsing lowers germs but doesn't remove them all, and the cabbage is cooked in every recipe.
-- **Scallions (A103):** remove the outer layer and root, then rinse the bulb and the hollow green tops under running water, rubbing them with clean hands. Whether this counts as 'easy to scrub' is on the double-check list.
-- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Water and ice:** local tap water is approved (user decision, 20:44Z). Follow any local boil-water notice.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 - **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
@@ -72,14 +65,14 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 8 large egg whites (264 g) | 264.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.449 |
-| 1 cup shredded cabbage (89 g) | 89.0 | Cabbage, raw (`11109`) | 0.10 | 0.089 |
-| 1/4 cup scallions (includes tops and bulb) (25 g) | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
+| 89 g turnip, scrubbed, peeled and shredded or chopped (replaces cabbage) | 89.0 | Turnips, raw (`11564`) | 0.10 | 0.089 |
+| 25 g onion, peeled and finely chopped (replaces scallions) | 25.0 | Onions, raw (`11282`) | 0.10 | 0.025 |
 | 1/2 cup tap water (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 1 Tbsp low-sodium soy sauce (16 g) | 16.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.048 |
 | 1 tsp grated fresh ginger (3 g) | 3 | Ginger root, raw (`11216`) | 0.75 | 0.022 |
 | 1 Tbsp cornstarch (8 g) | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
-| **Whole batch** | **525** | | | **0.660** |
-| **Per serving (÷ 3)** | **≈ 175** raw input | | | **0.220** |
+| **Whole batch** | **525** | | | **0.637** |
+| **Per serving (÷ 3)** | **≈ 175** raw input | | | **0.212** |
 
 *Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 

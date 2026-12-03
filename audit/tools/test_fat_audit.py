@@ -140,13 +140,13 @@ class UserRulesV2(unittest.TestCase):
             self._v2.apply(r, I)
 
     def test_double_check_flags(self):
-        r = self._r([I("honey", "19296", 10), I("cabbage", "11109", 50), I("chicken breast", "05062", 50),
+        r = self._r([I("honey", "19296", 10), I("raisins", "09291", 20), I("chicken breast", "05062", 50),
                      I("apple", "09003", 100)])
         self._v2.apply(r, I)
         reasons = " ".join(w for _, w in self._v2.check_items(r, fa.usda()))
-        # v3 (18:14Z): honey and cooked meat are user-approved, so only the borderline cabbage stays flagged.
+        # v3 (18:14Z): honey and cooked meat are user-approved, so only the dried fruit (prunes) stays flagged.
         self.assertNotIn("honey", reasons)
-        self.assertIn("borderline", reasons)
+        self.assertIn("dried fruit", reasons)
         self.assertNotIn("cholesterol", reasons)
         self.assertEqual(len(self._v2.check_items(r, fa.usda())), 1)      # the apple is easy to scrub: not flagged
 
@@ -160,6 +160,22 @@ class UserRulesV2(unittest.TestCase):
             self.assertNotEqual(self._v2.rule(ndb)[0], "NO", ndb)
         for ndb in ("19296", "01014", "01186", "01118", "01256", "06164", "15121"):
             self.assertEqual(self._v2.rule(ndb)[0], "OK", ndb)
+
+    def test_v4_user_decisions(self):
+        """#User 2026-12-03 20:44Z: many-part produce is NO (canned exempt); the answered items are OK."""
+        for ndb in ("11109", "11112", "11116", "11143", "11291", "11246", "09132", "09070", "11011", "11052", "11300",
+                    "11278", "11280", "11313", "11312", "11304", "09298", "09079", "11098", "11061", "09078"):
+            self.assertEqual(self._v2.rule(ndb)[0], "NO", ndb)
+        for ndb in ("11056", "11813", "11311", "09525", "16085", "09326", "09184", "01180", "42304", "14209", "19867"):
+            self.assertNotEqual(self._v2.rule(ndb)[0], "NO", ndb)
+        for ndb in ("09326", "09184", "01180", "42304", "14209", "19867"):
+            self.assertEqual(self._v2.rule(ndb)[0], "OK", ndb)
+        r = self._r([I("2 cups shredded cabbage (140 g)", "11109", 140)])
+        r.steps = ["Simmer the shredded cabbage 10 min."]
+        self._v2.apply(r, I)
+        self.assertEqual(r.ingredients[0].ndb, "11564")
+        self.assertIn("(replaces cabbage)", r.ingredients[0].text)
+        self.assertNotIn("cabbage", r.steps[0].replace("(replaces cabbage)", ""))
 
     def test_no_published_recipe_contains_not_allowed_produce(self):
         approved, _ = fa.load_specs()

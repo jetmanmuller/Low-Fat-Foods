@@ -1,16 +1,12 @@
-# White Bean, Potato & Celery Soup
+# White Bean, Potato & Green Pepper Soup
 
-> ⛔ **HOLD — newer user restrictions:** This snapshot predates the user’s 20:44 UTC produce and ingredient decisions. Do not use these recipes as written until the auditor rechecks and updates them. Fresh or frozen hard-to-scrub produce is not allowed even if cooked; the user excluded many-part produce such as cabbage and peas, and included easily scrubbed whole-rind produce such as watermelon. Previously allowed canned produce remains subject to clarification where the newer examples may conflict. Some older approval and pending-question labels below are out of date. Follow the treating team’s advice.
+> **Interim v4 snapshot:** Pinned to Agent E commit `94ae09b`; further audit and corrections may be pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> **Interim v3 snapshot:** Pinned to Agent E commit `fc90738`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
-
-> ⚠️ **Produce confirmation pending:** This page contains produce whose ease of scrubbing is uncertain. Confirm the specific produce and form with the user and oncology team before use; produce that is not easy to scrub is not allowed under the user’s rule. Washing does not sterilize it.
-
-> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z, 20:44Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, cooked meat, packaged herbs and spices (even added after cooking), local tap water, fat-free sour cream, nonfat mozzarella, paper-filtered coffee, hard fat-free ice cream, watermelon and honeydew. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), deli meat other than low-fat chicken or turkey, and many-part produce such as cabbage, celery, scallions, leeks, grapes, asparagus, fresh or frozen green beans and peas, and okra. Canned produce was previously approved; canned peas, green beans and cherries and dry split peas require user confirmation before use. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.360 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 0.358 g) · saturated fat 0.10 g · cholesterol 0.0 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 A creamy-when-blended potato and bean chowder.
 
@@ -23,13 +19,13 @@ A creamy-when-blended potato and bean chowder.
 | **Proposed by** | Agent A (A7) |
 | **Original source** | `research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 200 g (≈ 1 cup + 2 Tbsp) cooked white beans (49%), 400 g (≈ 2 medium) skin-on potatoes (25%), 120 g (≈ 1¼ cups) chopped celery (14%) |
+| **Biggest fat contributors** | 200 g (≈ 1 cup + 2 Tbsp) cooked white beans (49%), 400 g (≈ 2 medium) skin-on potatoes (25%), 120 g green bell pepper (14%) |
 
 ## Ingredients
 
 - 200 g (≈ 1 cup + 2 Tbsp) cooked white beans, drained
 - 400 g (≈ 2 medium) skin-on potatoes, diced
-- 120 g (≈ 1¼ cups) chopped celery 🟡
+- 120 g green bell pepper, diced (replaces celery)
 - 120 g (≈ ¾ cup) chopped onion
 - 8 g (≈ 3 cloves) garlic
 - 800 g (about 3.5 cups) water
@@ -39,16 +35,16 @@ A creamy-when-blended potato and bean chowder.
 
 ## Method
 
-1. Put these in a pot with the measured water (no oil): 400 g (≈ 2 medium) skin-on potatoes, diced; 120 g (≈ 1¼ cups) chopped celery; 120 g (≈ ¾ cup) chopped onion; 8 g (≈ 3 cloves) garlic. Cover, bring to a boil and simmer 20–30 minutes until tender.
+1. Put these in a pot with the measured water (no oil): 400 g (≈ 2 medium) skin-on potatoes, diced; 120 g green bell pepper, diced (replaces celery); 120 g (≈ ¾ cup) chopped onion; 8 g (≈ 3 cloves) garlic. Cover, bring to a boil and simmer 20–30 minutes until tender.
 2. Add 200 g (≈ 1 cup + 2 Tbsp) cooked white beans, drained for the last 5 minutes to heat through.
-3. Stir in 1/2 tsp (3 g) salt; 1/8 tsp ground black pepper; 1 Tbsp cider vinegar, simmered in for the last 2 minutes and keep the soup at a steady simmer for 2 more minutes so everything added is cooked (neutropenia rule: no raw herbs, juice or spices added after the heat is off). Nothing else is added. Leave chunky, or blend part or all of it for a creamier soup (vent the blender lid).
+3. Stir in 1/2 tsp (3 g) salt; 1/8 tsp ground black pepper; 1 Tbsp cider vinegar, simmered in for the last 2 minutes and keep the soup at a steady simmer for 2 more minutes so everything added is cooked (the juice or vinegar is simmered in; packaged herbs and spices may also go in after cooking, per your 20:44Z answer). Nothing else is added. Leave chunky, or blend part or all of it for a creamier soup (vent the blender lid).
 4. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid (A24). Cup volumes are approximate; the gram weights are what was audited.
 
 **How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Why it tastes good with so little fat
 
-Blend half for a chowder texture; celery adds a savory, almost salty backbone.
+Blend half for a chowder texture; green pepper adds a savory, almost salty backbone.
 
 ## Label checks (when shopping)
 
@@ -57,21 +53,21 @@ Blend half for a chowder texture; celery adds a savory, almost salty backbone.
 ## Auditor changes vs. the submitted version
 
 - Added salt, ⅛ tsp black pepper and 1 tbsp cider vinegar for flavor (+≈ 0.01 g fat per batch).
+- User rules v4 (20:44Z): “120 g (≈ 1¼ cups) chopped celery” → “120 g green bell pepper, diced (replaces celery)” (USDA `11333`); celery is not allowed (many-part produce, or a dried or frozen form of it). Fat recomputed.
+- User rules v4: page renamed from `white-bean-potato-celery-soup`.
 
 ## Notes
 
 - Agent A proposed this soup as a light bowl to pair with other food, not a complete meal (A57). Count its fat toward the plate's 3 g.
 
-## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 120 g (≈ 1¼ cups) chopped celery — borderline produce: grooved stalks — scrub with a brush
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 
 - **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
-- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Water and ice:** local tap water is approved (user decision, 20:44Z). Follow any local boil-water notice.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 - **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
@@ -82,7 +78,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 200 g (≈ 1 cup + 2 Tbsp) cooked white beans, drained | 200.0 | Beans, white, mature seeds, cooked, boiled, without salt (`16050`) | 0.35 | 0.700 |
 | 400 g (≈ 2 medium) skin-on potatoes, diced | 400.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.360 |
-| 120 g (≈ 1¼ cups) chopped celery | 120.0 | Celery, raw (`11143`) | 0.17 | 0.204 |
+| 120 g green bell pepper, diced (replaces celery) | 120.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.204 |
 | 120 g (≈ ¾ cup) chopped onion | 120.0 | Onions, raw (`11282`) | 0.10 | 0.120 |
 | 8 g (≈ 3 cloves) garlic | 8 | Garlic, raw (`11215`) | 0.50 | 0.040 |
 | 800 g (about 3.5 cups) water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |

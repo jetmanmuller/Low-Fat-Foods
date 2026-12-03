@@ -1,16 +1,12 @@
 # Bread-Free Wild Rice & Apple 'Stuffing'
 
-> ⛔ **HOLD — newer user restrictions:** This snapshot predates the user’s 20:44 UTC produce and ingredient decisions. Do not use these recipes as written until the auditor rechecks and updates them. Fresh or frozen hard-to-scrub produce is not allowed even if cooked; the user excluded many-part produce such as cabbage and peas, and included easily scrubbed whole-rind produce such as watermelon. Previously allowed canned produce remains subject to clarification where the newer examples may conflict. Some older approval and pending-question labels below are out of date. Follow the treating team’s advice.
+> **Interim v4 snapshot:** Pinned to Agent E commit `94ae09b`; further audit and corrections may be pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> **Interim v3 snapshot:** Pinned to Agent E commit `fc90738`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
-
-> ⚠️ **Produce confirmation pending:** This page contains produce whose ease of scrubbing is uncertain. Confirm the specific produce and form with the user and oncology team before use; produce that is not easy to scrub is not allowed under the user’s rule. Washing does not sterilize it.
-
-> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z, 20:44Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, cooked meat, packaged herbs and spices (even added after cooking), local tap water, fat-free sour cream, nonfat mozzarella, paper-filtered coffee, hard fat-free ice cream, watermelon and honeydew. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), deli meat other than low-fat chicken or turkey, and many-part produce such as cabbage, celery, scallions, leeks, grapes, asparagus, fresh or frozen green beans and peas, and okra. Canned produce was previously approved; canned peas, green beans and cherries and dry split peas require user confirmation before use. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.302 g total fat** per serving · saturated fat 0.06 g · cholesterol 0.0 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
@@ -21,12 +17,12 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 cups cooked wild rice (492 g) (69%), 1 cup diced apples (125 g) (9%), 1 cup diced celery (101 g) (7%) |
+| **Biggest fat contributors** | 3 cups cooked wild rice (492 g) (69%), 1 cup diced apples (125 g) (9%), 101 g green bell pepper (7%) |
 
 ## Ingredients
 
 - 3 cups cooked wild rice (492 g)
-- 1 cup diced celery (101 g) 🟡
+- 101 g green bell pepper, diced (replaces celery)
 - 1 cup diced onions (160 g)
 - 1 cup diced apples (125 g)
 - 1 tsp poultry seasoning (1.5 g)
@@ -36,7 +32,7 @@
 
 ## Method
 
-1. Water-sauté the onion and celery 5 min. Add the apple and poultry seasoning and cook 2 min.
+1. Water-sauté the onion and green pepper 5 min. Add the apple and poultry seasoning and cook 2 min.
 2. Fold in the cooked wild rice, parsley and salt. Bake covered at 350 °F for 20–25 min, until 165 °F in the center.
 3. Regular bread stuffing runs 3–4 g of fat per 100 g even before butter, because bread itself is 3.3 %.
 
@@ -45,18 +41,17 @@
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
+- User rules v4 (20:44Z): “1 cup diced celery, raw (101 g)” → “101 g green bell pepper, diced (replaces celery)” (USDA `11333`); celery is not allowed (many-part produce, or a dried or frozen form of it). Fat recomputed.
 - User rules v2: “2 Tbsp parsley, fresh (8 g)” → “1.6 g (about 1 Tbsp) dried parsley” (USDA `02029`); fresh parsley is not easy to scrub clean. Fat recomputed.
 
-## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 1 cup diced celery (101 g) — borderline produce: grooved stalks — scrub with a brush
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 
 - **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
-- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Water and ice:** local tap water is approved (user decision, 20:44Z). Follow any local boil-water notice.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 - **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
@@ -66,7 +61,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 3 cups cooked wild rice (492 g) | 492.0 | Wild rice, cooked (`20089`) | 0.34 | 1.673 |
-| 1 cup diced celery (101 g) | 101.0 | Celery, raw (`11143`) | 0.17 | 0.172 |
+| 101 g green bell pepper, diced (replaces celery) | 101.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.172 |
 | 1 cup diced onions (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
 | 1 cup diced apples (125 g) | 125.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.212 |
 | 1 tsp poultry seasoning (1.5 g) | 1.5 | Spices, poultry seasoning (`02034`) | 7.53 | 0.113 |

@@ -60,7 +60,8 @@ class InterimPortionTests(unittest.TestCase):
         cups = (root / 'breakfast/baked-veggie-egg-white-cups.md').read_text()
         self.assertIn('2 muffin-size egg-white cups (1/6 of the batch)', cups)
         taco = (root / 'sauces-and-condiments/spice-blend-taco.md').read_text()
-        self.assertIn('2 tsp is 2 servings', taco)
+        self.assertIn('2 servings (about 4.7 g', taco)
+        self.assertIn('1/9 of the batch by weight', taco)
 
 
 if __name__ == '__main__':

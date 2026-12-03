@@ -1,57 +1,57 @@
 # Cranberry-Orange Compote
 
-> ⛔ **HOLD — newer user restrictions:** This snapshot predates the user’s 20:44 UTC produce and ingredient decisions. Do not use these recipes as written until the auditor rechecks and updates them. Fresh or frozen hard-to-scrub produce is not allowed even if cooked; the user excluded many-part produce such as cabbage and peas, and included easily scrubbed whole-rind produce such as watermelon. Previously allowed canned produce remains subject to clarification where the newer examples may conflict. Some older approval and pending-question labels below are out of date. Follow the treating team’s advice.
+> **Interim v4 snapshot:** Pinned to Agent E commit `94ae09b`; further audit and corrections may be pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> **Interim v3 snapshot:** Pinned to Agent E commit `fc90738`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z, 20:44Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, cooked meat, packaged herbs and spices (even added after cooking), local tap water, fat-free sour cream, nonfat mozzarella, paper-filtered coffee, hard fat-free ice cream, watermelon and honeydew. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), deli meat other than low-fat chicken or turkey, and many-part produce such as cabbage, celery, scallions, leeks, grapes, asparagus, fresh or frozen green beans and peas, and okra. Canned produce was previously approved; canned peas, green beans and cherries and dry split peas require user confirmation before use. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+**Fat:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.061 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
 
-**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.158 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
-
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — ¼ of the batch (≈ ⅓ cup) |
 | **One serving is** | 1/4 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
-| **Fat budget left** | 0.84 g (estimate, rounded down) of this snack / dessert / side's 1 g |
+| **Fat budget left** | 0.93 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent D (D11) |
 | **Original source** | `research/agent-D-additional-dessert-proposals.md` (branch `arena/0df6a083-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 40 g (¼ cup) sweetened dried cranberries (69%), 160 g (⅔ cup) 100% pasteurized carton orange juice (not fresh-squeezed) (30%), 0.2 g (a pinch) ground cinnamon (0%) |
+| **Biggest fat contributors** | 160 g (⅔ cup) 100% pasteurized carton orange juice (not fresh-squeezed) (79%), 100 g (about ⅓ cup) canned whole-berry cranberry sauce (v4: canned fruit; dried cranberries are no longer used) (20%), 0.2 g (a pinch) ground cinnamon (1%) |
 
 ## Ingredients
 
-- 40 g (¼ cup) sweetened dried cranberries 🟡
+- 100 g (about ⅓ cup) canned whole-berry cranberry sauce (v4: canned fruit; dried cranberries are no longer used)
 - 160 g (⅔ cup) 100% pasteurized carton orange juice (not fresh-squeezed)
 - 100 g (scant ½ cup) water
-- 20 g (5 tsp) granulated sugar
 - 0.2 g (a pinch) ground cinnamon
 
 ## Method
 
-1. Simmer everything until the dried cranberries are plump and the sauce thickens, about 10 minutes.
-2. Cool and divide into 4 portions. Contains added sugar.
+1. Simmer everything, stirring, until the cranberry sauce melts into the juice and the compote thickens, about 8–10 minutes. (No added sugar: the canned sauce is already sweetened.)
+2. Cool and divide into 4 portions. The canned cranberry sauce contains sugar.
 
 **How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
+
+## Label checks (when shopping)
+
+- **Ingredient list (v3, D82):** for 100 g (about ⅓ cup) canned whole-berry cranberry sauce (v4: canned fruit; dried cranberries are no longer used), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Auditor changes vs. the submitted version
 
 - Fresh-squeezed orange juice (USDA 09206, 0.20 g/100 g) is the chosen SR28 proxy — the highest of the USDA orange-juice entries. That is a database comparison, not a guarantee about any particular carton.
 - Neutropenia: “160 g (⅔ cup) 100% orange juice” → pasteurized carton orange juice (not fresh-squeezed) (USDA `09209`); fat recomputed.
-- User rules v2: “100 g (1 cup) fresh raw cranberries” → “40 g (¼ cup) sweetened dried cranberries” (USDA `09079`).
+- User rules v2: “100 g (1 cup) fresh raw cranberries” → “100 g (about ⅓ cup) canned whole-berry cranberry sauce (v4: canned fruit; dried cranberries are no longer used)” (USDA `09525`).
+- User rules v2: removed 20 g (5 tsp) granulated sugar.
 
-## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 40 g (¼ cup) sweetened dried cranberries — dried berry product — berries themselves are not scrubbable; commercially dried
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 
 - **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
-- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Water and ice:** local tap water is approved (user decision, 20:44Z). Follow any local boil-water notice.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 - **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
@@ -59,13 +59,12 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 40 g (¼ cup) sweetened dried cranberries | 40.0 | Cranberries, dried, sweetened (`09079`) | 1.09 | 0.436 |
+| 100 g (about ⅓ cup) canned whole-berry cranberry sauce (v4: canned fruit; dried cranberries are no longer used) | 100.0 | Cranberry sauce, whole, canned, OCEAN SPRAY (`09525`) | 0.05 | 0.050 |
 | 160 g (⅔ cup) 100% pasteurized carton orange juice (not fresh-squeezed) | 160.0 | Orange juice, chilled, includes from concentrate (`09209`) | 0.12 | 0.192 |
 | 100 g (scant ½ cup) water | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| 20 g (5 tsp) granulated sugar | 20.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 0.2 g (a pinch) ground cinnamon | 0.2 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.002 |
-| **Whole batch** | **320** | | | **0.630** |
-| **Per serving (÷ 4)** | **≈ 80** raw input | | | **0.158** |
+| **Whole batch** | **360** | | | **0.244** |
+| **Per serving (÷ 4)** | **≈ 90** raw input | | | **0.061** |
 
 *Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 

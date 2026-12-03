@@ -1,16 +1,12 @@
 # Creamy Potato Salad (no mayo)
 
-> ⛔ **HOLD — newer user restrictions:** This snapshot predates the user’s 20:44 UTC produce and ingredient decisions. Do not use these recipes as written until the auditor rechecks and updates them. Fresh or frozen hard-to-scrub produce is not allowed even if cooked; the user excluded many-part produce such as cabbage and peas, and included easily scrubbed whole-rind produce such as watermelon. Previously allowed canned produce remains subject to clarification where the newer examples may conflict. Some older approval and pending-question labels below are out of date. Follow the treating team’s advice.
+> **Interim v4 snapshot:** Pinned to Agent E commit `94ae09b`; further audit and corrections may be pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> **Interim v3 snapshot:** Pinned to Agent E commit `fc90738`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z, 20:44Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, cooked meat, packaged herbs and spices (even added after cooking), local tap water, fat-free sour cream, nonfat mozzarella, paper-filtered coffee, hard fat-free ice cream, watermelon and honeydew. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), deli meat other than low-fat chicken or turkey, and many-part produce such as cabbage, celery, scallions, leeks, grapes, asparagus, fresh or frozen green beans and peas, and okra. Canned produce was previously approved; canned peas, green beans and cherries and dry split peas require user confirmation before use. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-> ⚠️ **Produce confirmation pending:** This page contains produce whose ease of scrubbing is uncertain. Confirm the specific produce and form with the user and oncology team before use; produce that is not easy to scrub is not allowed under the user’s rule. Washing does not sterilize it.
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.293 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 0.198 g) · saturated fat 0.06 g · cholesterol 1.9 mg
 
-> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
-
-**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.293 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 0.198 g) · saturated fat 0.05 g · cholesterol 1.9 mg
-
-**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
@@ -21,14 +17,14 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 1/2 lb white potatoes (680 g) (57%), 1 cup diced celery (101 g) (14%), 1 tsp prepared mustard (5 g) (14%) |
+| **Biggest fat contributors** | 1 1/2 lb white potatoes (680 g) (57%), 101 g green bell pepper (14%), 1 tsp prepared mustard (5 g) (14%) |
 
 ## Ingredients
 
 - 1 1/2 lb white potatoes (680 g)
-- 1 cup diced celery (101 g) 🟡
+- 101 g green bell pepper, diced (replaces celery)
 - 1/4 cup minced onions (40 g)
-- 1/2 cup fat-free sour cream (115 g) 🟡
+- 1/2 cup fat-free sour cream (115 g)
 - 1/4 cup plain nonfat (skim) yogurt (61 g)
 - 1 tsp prepared mustard (5 g)
 - 1 Tbsp cider vinegar (15 g)
@@ -37,7 +33,7 @@
 
 ## Method
 
-1. Boil the cubed potatoes, adding the celery and onion for the last 3 minutes; drain, spread out and chill quickly.
+1. Boil the cubed potatoes, adding the green pepper and onion for the last 3 minutes; drain, spread out and chill quickly.
 2. Simmer the dill in the vinegar for 1 minute and cool. Whisk it with the sour cream, yogurt, mustard and salt, fold in the cooled vegetables, and chill. Eat within 2 days.
 
 **How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 6 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
@@ -51,14 +47,12 @@
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
+- User rules v4 (20:44Z): “1 cup diced celery, raw (101 g)” → “101 g green bell pepper, diced (replaces celery)” (USDA `11333`); celery is not allowed (many-part produce, or a dried or frozen form of it). Fat recomputed.
 - User rules v2: “1 Tbsp dill weed, fresh (2 g)” → “0.4 g (about 0.5 tsp) dried dill” (USDA `02017`); fresh dill is not easy to scrub clean. Fat recomputed.
 
-## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 1 cup diced celery (101 g) — borderline produce: grooved stalks — scrub with a brush
-- 1/2 cup fat-free sour cream (115 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 
@@ -72,7 +66,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 1/2 lb white potatoes (680 g) | 680.0 | Potatoes, white, flesh and skin, raw (`11354`) | 0.10 | 0.680 |
-| 1 cup diced celery (101 g) | 101.0 | Celery, raw (`11143`) | 0.17 | 0.172 |
+| 101 g green bell pepper, diced (replaces celery) | 101.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.172 |
 | 1/4 cup minced onions (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
 | 1/2 cup fat-free sour cream (115 g) | 115.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
 | 1/4 cup plain nonfat (skim) yogurt (61 g) | 61.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.110 |

@@ -31,30 +31,37 @@
  "cranberry-orange-compote": {
   "swap": {
    "09078": [
-    "09079",
-    "40 g (¼ cup) sweetened dried cranberries",
-    40
+    "09525",
+    "100 g (about ⅓ cup) canned whole-berry cranberry sauce (v4: canned fruit; dried cranberries are no longer used)",
+    100
    ]
   },
+  "remove": [
+   "19335"
+  ],
   "step_edits": [
    [
     "Simmer everything until the berries burst and the sauce thickens, 10–15 minutes.",
-    "Simmer everything until the dried cranberries are plump and the sauce thickens, about 10 minutes."
+    "Simmer everything, stirring, until the cranberry sauce melts into the juice and the compote thickens, about 8–10 minutes. (No added sugar: the canned sauce is already sweetened.)"
+   ],
+   [
+    "Contains added sugar.",
+    "The canned cranberry sauce contains sugar."
    ]
   ]
  },
  "apple-cranberry-cornflake-crisp": {
   "swap": {
    "09078": [
-    "09079",
-    "30 g (3 Tbsp) sweetened dried cranberries",
-    30
+    "09525",
+    "80 g (about ¼ cup) canned whole-berry cranberry sauce (v4: canned fruit; dried cranberries are no longer used)",
+    80
    ]
   },
   "step_edits": [
    [
     "the cranberries have burst and bubble",
-    "the juices bubble and the dried cranberries are plump"
+    "the juices bubble and the cranberry sauce has melted over the apples"
    ]
   ]
  },
@@ -118,7 +125,7 @@
   ]
  },
  "frozen-grapes-and-melon-cup": {
-  "new_slug": "frozen-grapes-and-mango-cup"
+  "new_slug": "frozen-pineapple-and-mango-cup"
  },
  "warm-cucumber-dill-skim-rice-noodles": {
   "step_edits": [
@@ -482,7 +489,8 @@
     "Steam the asparagus 4–5 min",
     "Steam the asparagus in a basket over boiling water (the steaming water is poured off and not counted; B26) 4–5 min"
    ]
-  ]
+  ],
+  "serving_desc": "about 1 cup (1/4 of batch)"
  },
  "spice-blend-garlic-herb": {
   "leftovers": "**Storage (D61):** home-oven-dried zest is not a tested shelf-stable product. Make a small batch, keep it in a clean, dry, airtight jar in the fridge, and use it within 2 days, or ask the care team about longer storage. Add the blend to food before cooking where you can. No shelf-life claim is made.",
@@ -490,15 +498,37 @@
    [
     "Mix and store airtight. Dry the lemon zest at 200 °F for 20 min first.",
     "Dry the weighed lemon zest at 200 °F for 20 min, then mix (storage below)."
+   ],
+   [
+    "Never sprinkle it on finished or uncooked food.",
+    "Never sprinkle it on finished or uncooked food: it contains home-dried lemon zest, which is produce, not a packaged spice, so your 20:44Z spice approval doesn't cover it."
    ]
   ],
   "serving_desc": "about ¾ tsp (1/13 of the batch by weight; the blend is about 11 tsp in all, D59)"
  },
  "spice-blend-lemon-pepper": {
-  "leftovers": "**Storage (D61):** home-oven-dried zest is not a tested shelf-stable product. Make a small batch, keep it in a clean, dry, airtight jar in the fridge, and use it within 2 days, or ask the care team about longer storage. Add the blend to food before cooking where you can. No shelf-life claim is made."
+  "leftovers": "**Storage (D61):** home-oven-dried zest is not a tested shelf-stable product. Make a small batch, keep it in a clean, dry, airtight jar in the fridge, and use it within 2 days, or ask the care team about longer storage. Add the blend to food before cooking where you can. No shelf-life claim is made.",
+  "step_edits": [
+   [
+    "Never sprinkle it on finished or uncooked food.",
+    "Never sprinkle it on finished or uncooked food: it contains home-dried lemon zest, which is produce, not a packaged spice, so your 20:44Z spice approval doesn't cover it."
+   ]
+  ],
+  "serving_desc": "1/6 of the finished (dried) blend by weight; drying changes the zest's weight, so no teaspoon equivalent is claimed (D90)"
  },
  "spice-blend-cinnamon-ginger": {
-  "leftovers": "**Storage:** keep the blend in a clean, dry, airtight jar made only from sealed commercial spices, and use a clean dry spoon. Add it before cooking where you can. Follow the care team's rules for dried spices. No shelf-life claim is made."
+  "leftovers": "**Storage:** keep the blend in a clean, dry, airtight jar made only from sealed commercial spices, and use a clean dry spoon. Add it before cooking where you can. Follow the care team's rules for dried spices. No shelf-life claim is made.",
+  "step_edits": [
+   [
+    "Cook it in only: stir it into",
+    "Stir it into"
+   ],
+   [
+    "and keep cooking at least 2 minutes after adding. Never sprinkle it on finished or uncooked food.",
+    "and keep cooking at least 2 minutes after adding, or sprinkle it on finished food: you approved packaged herbs and spices even when added after cooking (20:44Z)."
+   ]
+  ],
+  "serving_desc": "about 1 tsp (1/8 of the batch by weight; the blend is about 8¼ tsp, D90)"
  },
  "spice-blend-taco": {
   "leftovers": "**Storage:** keep the blend in a clean, dry, airtight jar made only from sealed commercial spices, and use a clean dry spoon. Add it before cooking where you can. Follow the care team's rules for dried spices. No shelf-life claim is made.",
@@ -506,8 +536,21 @@
    [
     "so count both in the meal's fat total (A82).",
     "so count both in the meal's fat total (A82). The beans are extra too: count their own fat (D75)."
+   ],
+   [
+    "Never sprinkle it on finished or uncooked food.",
+    "It may also go on finished food: you approved packaged herbs and spices even when added after cooking (20:44Z)."
+   ],
+   [
+    "Simmer 2 tsp per cup of beans with the beans",
+    "Simmer 2 servings (about 4.7 g, roughly 1½ tsp) per cup of beans with the beans"
+   ],
+   [
+    "2 tsp is 2 servings, so count both in the meal's fat total (A82).",
+    "Count both servings in the meal's fat total (A82)."
    ]
-  ]
+  ],
+  "serving_desc": "about 2.3 g, roughly ¾ tsp (1/9 of the batch by weight; the blend is about 21 g, or 7¾ tsp, D90)"
  },
  "smoky-split-pea-and-potato-soup-with-whole-wheat-pita": {
   "notes": [
@@ -674,7 +717,13 @@
   "flavor": "Blend smooth; the listed bottled lemon juice, simmered in as the method says, gives the classic asparagus brightness. Don't add extra lemon (D75)."
  },
  "cabbage-green-bean-soup": {
-  "flavor": "Simmering cabbage with onion builds a sweet broth. The measured vinegar and pepper are simmered in; use only the listed amounts (D75)."
+  "flavor": "Simmering cabbage with onion builds a sweet broth. The measured vinegar and pepper are simmered in; use only the listed amounts (D75).",
+  "step_edits": [
+   [
+    "200 g canned green beans, drained (replaces fresh green beans; already cooked, so just heat through); 100 g (≈ ¾ cup) chopped carrot; 100 g (⅔ cup) chopped onion. Cover, bring to a boil and simmer 20–30 minutes until tender.",
+    "100 g (≈ ¾ cup) chopped carrot; 100 g (⅔ cup) chopped onion. Cover, bring to a boil and simmer 20–30 minutes until tender, then add the 200 g drained canned green beans (already cooked) and simmer 5 minutes more (D90)."
+   ]
+  ]
  },
  "egg-drop-soup-cup-with-creamed-corn": {
   "notes": [
@@ -859,8 +908,8 @@
  "sauerkraut-apple-potato-skillet": {
   "swap": {
    "11439": [
-    "11109",
-    "about 3 cups shredded green cabbage (240 g)",
+    "11564",
+    "240 g turnip, scrubbed, peeled and shredded (about 2 medium)",
     240
    ]
   },
@@ -876,15 +925,15 @@
     1.5
    ]
   ],
-  "title": "Tangy Cabbage, Apple & Potato Skillet",
-  "new_slug": "tangy-cabbage-apple-and-potato-skillet",
+  "title": "Tangy Turnip, Apple & Potato Skillet",
+  "new_slug": "tangy-turnip-apple-and-potato-skillet",
   "replace_steps": [
    "Boil the diced red potatoes 10 min until just tender; drain. The cooking water is poured off and not counted (A45).",
-   "Remove the outer cabbage leaves. Separate the inner leaves, rinse and rub each one under running water, then shred 240 g.",
-   "Water-sauté the onion and the diced apple with the pepper in 1/4 cup of the water 5 min. Add the cabbage, vinegar, salt and the rest of the water. Cover and simmer 12 min, until the cabbage is tender. Add the potatoes and heat, stirring once, until everything is steaming hot."
+   "Scrub the turnips under running water with a clean brush, peel them, and shred 240 g.",
+   "Water-sauté the onion and the diced apple with the pepper in 1/4 cup of the water 5 min. Add the turnip, vinegar, salt and the rest of the water. Cover and simmer 12 min, until the turnip is tender. Add the potatoes and heat, stirring once, until everything is steaming hot."
   ],
   "replace_notes": [
-   "Changed under the user's decisions of 2026-12-03 18:14Z (sauerkraut is not allowed): the 240 g canned sauerkraut is replaced by 240 g fresh green cabbage, braised with 2 Tbsp cider vinegar and 1/4 tsp salt for the tang. This is a new count by E. Cabbage is on the borderline produce list, pending your produce decisions."
+   "Changed under the user's decisions of 2026-12-03 18:14Z (sauerkraut is not allowed) and 20:44Z (many-part produce such as cabbage is not allowed): the 240 g canned sauerkraut is replaced by 240 g peeled turnip, braised with 2 Tbsp cider vinegar and 1/4 tsp salt for the tang. This is a new count by E."
   ]
  },
  "apple-oat-and-almond-crisp": {
@@ -1006,6 +1055,72 @@
    [
     "For the last 15 min, put the cod on a parchment-lined pan.",
     "For the last 15 min, put the cod on a second, separate parchment-lined pan, kept away from the potatoes; use clean tools after touching the raw fish (A124)."
+   ]
+  ]
+ },
+ "rice-adzuki-stuffed-cabbage-rolls": {
+  "swap": {
+   "11109": [
+    "11333",
+    "3 large green bell peppers, halved lengthwise and seeded (about 450 g after trimming)",
+    450
+   ]
+  },
+  "title": "Rice & Adzuki Stuffed Peppers",
+  "new_slug": "rice-and-adzuki-stuffed-peppers",
+  "serving_desc": "1/6 of the cooked peppers and filling by weight (about 1 pepper half) + 1/6 of the sauce by weight",
+  "replace_steps": [
+   "Heat the oven to 350 °F. Scrub the peppers under running water with a clean brush, cut each in half lengthwise, and remove the stems, seeds and ribs (v4: cabbage leaves are no longer used). Peel and rinse the onion and garlic, then mince them.",
+   "Mix the cooked rice and cooked adzuki beans (both weighed after cooking) with the onion, garlic, paprika and salt. Fill the 6 pepper halves evenly and set them cut-side up in a baking dish.",
+   "Pour over the tomato sauce thinned with the water and vinegar, plus the brown sugar. Cover and bake 45–50 min, until the peppers are tender and the filling is 165 °F in the center.",
+   "To serve, weigh all the cooked peppers and filling together and give each person 1/6 of that weight (about one half; cut a half if needed). Divide the sauce separately into 6 equal portions by weight (A136)."
+  ]
+ },
+ "creamy-potato-leek-soup": {
+  "step_edits": [
+   [
+    "Simmer the potatoes, onion and onion in the water",
+    "Simmer the potatoes and all of the onion in the water"
+   ]
+  ]
+ },
+ "lemon-garlic-green-beans": {
+  "step_edits": [
+   [
+    "Steam the canned green beans 5 min.",
+    "Warm the drained canned green beans, covered, about 3 min, until steaming (they are already cooked)."
+   ]
+  ]
+ },
+ "tomato-garlic-green-beans": {
+  "step_edits": [
+   [
+    "until the beans are tender and the tomato has collapsed into a sauce, 12–15 minutes",
+    "until the tomato has collapsed into a sauce and the canned beans are steaming hot, 8–10 minutes"
+   ]
+  ]
+ },
+ "vegetable-fried-rice-egg-whites": {
+  "step_edits": [
+   [
+    "Use cold, day-old short-grain rice.",
+    "Cook the short-grain rice fresh, spread it on a clean tray to cool for no more than 30 minutes, and use it right away (no day-old rice; see the rice note, D90)."
+   ],
+   [
+    "Scramble the whites in a dry nonstick wok until firm (160 °F) and set aside.",
+    "Scramble the whites in a dry nonstick wok until firm (160 °F), move them to a clean plate, and wipe the wok."
+   ],
+   [
+    "Stir-fry the carrots, peas,",
+    "Stir-fry the carrots, the drained and weighed canned peas (134 g),"
+   ]
+  ]
+ },
+ "lemon-mint-couscous-with-peas": {
+  "step_edits": [
+   [
+    "then fold it and the hot peas into the couscous.",
+    "Meanwhile drain the canned peas, weigh 134 g, and heat them, covered, until steaming (about 2 min), stirring with a clean spoon (D90). Fold the mint mixture and the hot peas into the couscous."
    ]
   ]
  }
