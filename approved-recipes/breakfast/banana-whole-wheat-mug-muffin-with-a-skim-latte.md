@@ -1,12 +1,12 @@
 # Banana Whole-Wheat Mug Muffin with a Skim Latte
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `861e6a8`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `1c776eb`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.287 g total fat** per serving · saturated fat 0.36 g · cholesterol 5.4 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -30,7 +30,7 @@
 - pinch cinnamon, ground (0.3 g)
 - pinch salt, table (0.2 g)
 - 1 cup + 2 Tbsp milk, nonfat (270 g)
-- 1/2 cup brewed coffee (120 g)
+- 1/2 cup brewed coffee (120 g) 🟡
 
 ## Method
 
@@ -45,12 +45,15 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 1/2 cup brewed coffee (120 g) — cholesterol: unfiltered coffee (French press, boiled, Turkish, espresso-style) keeps coffee oils (cafestol) that can raise LDL cholesterol, decaf included; these recipes specify paper-filtered coffee and use 14209 (method not stated) as a generic fat stand-in; ask the care team about coffee and caffeine (D62)
 
 Handling:
 
 - **Egg whites:** use whites labelled pasteurized (carton or pasteurized shell eggs) and cook until firm and 160 °F (71 °C), checked with a food thermometer where the food is thick enough. No raw batter or meringue tasting.
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Coffee:** brew it through a paper filter (drip or pour-over). Unfiltered coffee (French press, boiled, Turkish, espresso-style) keeps coffee oils that can raise LDL cholesterol, decaf included (D62). This is on the double-check list.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 

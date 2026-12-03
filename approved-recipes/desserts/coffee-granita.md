@@ -1,12 +1,12 @@
 # Coffee Granita
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `861e6a8`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `1c776eb`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.024 g total fat** per serving · saturated fat 0.00 g · cholesterol 0.0 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -21,7 +21,7 @@
 
 ## Ingredients
 
-- 2 cups strong coffee (474 g)
+- 2 cups strong coffee (474 g) 🟡
 - 1/4 cup sugars, granulated (50 g)
 
 ## Method
@@ -32,10 +32,13 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 2 cups strong coffee (474 g) — cholesterol: unfiltered coffee (French press, boiled, Turkish, espresso-style) keeps coffee oils (cafestol) that can raise LDL cholesterol, decaf included; these recipes specify paper-filtered coffee and use 14209 (method not stated) as a generic fat stand-in; ask the care team about coffee and caffeine (D62)
 
 Handling:
 
+- **Coffee:** brew it through a paper filter (drip or pour-over). Unfiltered coffee (French press, boiled, Turkish, espresso-style) keeps coffee oils that can raise LDL cholesterol, decaf included (D62). This is on the double-check list.
 - **No-cook dish:** assemble it right before eating and eat it right away. Don't leave it out more than 2 hours (1 hour above 90 °F). Refrigerate any leftovers at once and eat them within 1 day; frozen treats stay frozen.
 
 ## Fat audit (USDA SR28, line by line)

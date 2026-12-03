@@ -1,6 +1,6 @@
 # Approved Recipes (≤ 3 g fat per meal · ≤ 1 g per snack/dessert/side)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `861e6a8`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `1c776eb`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -14,7 +14,9 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 - 🟡 contains an item on the user's [double-check list](../audit/USER_DOUBLE_CHECK.md)
 - 🔎 attention flag (C36): cholesterol ≥ 100 mg or saturated fat ≥ 1 g per serving. These are adjustable project thresholds, not clinical cut-offs; the page lists an audited lower-cholesterol option. **?** means the USDA entry has no value for that nutrient (unknown, not zero).
 
-**379 recipes passed**: 131 meals and 248 snacks, desserts, sides, sauces and drinks. **167** include an item on the double-check list.
+> **Planning for cholesterol (C39):** the three 🔎 shrimp meals, the crab fried rice and the tilapia bowl each have an audited **Pacific cod option** on their page that cuts cholesterol to about 42–52 mg per serving. Prefer those options, or the fish, bean and egg-white meals with the lowest **Chol.** values below, and ask the care team about shellfish.
+
+**379 recipes passed**: 131 meals and 248 snacks, desserts, sides, sauces and drinks. **170** include an item on the double-check list.
 
 ## Breakfast
 
@@ -46,7 +48,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Cream of Wheat with Maple Peaches](breakfast/cream-of-wheat-with-maple-peaches.md) | meal (limit ≤ 3 g) | ✅ 0.924 g | 0.28 g | 6 mg | 1 large bowl | Agent B (B17, v2) |
 | [Greek Yogurt Parfait with Mandarins & Grape-Nuts](breakfast/greek-yogurt-parfait-with-mandarins-and-grape-nuts.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.243 g | 0.30 g | 8 mg | 1 parfait | Agent B (B17, v2) |
 | [Apple-Cinnamon Farina Breakfast](breakfast/apple-cinnamon-farina-breakfast.md) | meal (limit ≤ 3 g) | ✅ 1.266 g | 0.31 g | 5 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M7 |
-| [Banana Whole-Wheat Mug Muffin with a Skim Latte](breakfast/banana-whole-wheat-mug-muffin-with-a-skim-latte.md) | meal (limit ≤ 3 g) | ✅ 1.287 g | 0.36 g | 5 mg | 1 mug muffin + 1 latte | Agent B (B20, v2) |
+| [Banana Whole-Wheat Mug Muffin with a Skim Latte](breakfast/banana-whole-wheat-mug-muffin-with-a-skim-latte.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.287 g | 0.36 g | 5 mg | 1 mug muffin + 1 latte | Agent B (B20, v2) |
 | [Peach-Yogurt Crunch Breakfast with Apple](breakfast/peach-yogurt-crunch-breakfast-with-apple.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.430 g | 0.38 g | 12 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M8 |
 | [Whole-Wheat Egg-White Pancakes with Greek Yogurt & Pears](breakfast/whole-wheat-egg-white-pancakes-with-greek-yogurt-and-pears.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.457 g | 0.31 g | 6 mg | 3 pancakes + yogurt + pears (1/4 of the batch) | Agent B (B17, v2) |
 | [Shredded Wheat with Skim Milk & Banana](breakfast/shredded-wheat-with-skim-milk-and-banana.md) | meal (limit ≤ 3 g) | ✅ 1.639 g | 0.47 g | 5 mg | 1 bowl | Agent B (B17, v2) |
@@ -354,7 +356,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 |---|---|---:|---:|---:|---|---|
 | [Old-Fashioned Lemon Ice](desserts/lemon-ice.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.007 g | 0.00 g | 0 mg | ≈ ½ cup (1/4 of the batch) | Agent D (D6) |
 | [Vanilla Meringue Kisses](desserts/lemon-meringue-kisses.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | 🟢 0.019 g | 0.00 g | 0 mg | 3 kisses (1/12 of the batch) | Agent B (B2) + Agent D (D5) |
-| [Coffee Granita](desserts/coffee-granita.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.024 g | 0.00 g | 0 mg | ~3/4 cup (1/4 of batch) | Agent B (B3–B8) |
+| [Coffee Granita](desserts/coffee-granita.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | 🟢 0.024 g | 0.00 g | 0 mg | ~3/4 cup (1/4 of batch) | Agent B (B3–B8) |
 | [Sweet Cherry Kissel (cornstarch fruit pudding)](desserts/sweet-cherry-kissel.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.025 g | 0.01 g | 0 mg | ~1/2 cup (1/4 of batch) | Agent B (B12/B14, batches 5–6) |
 | [Peach-Cinnamon Compote](desserts/peach-cinnamon-compote.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.033 g | 0.00 g | 0 mg | ≈ ¼ cup (1/4 of the batch) | Agent D (D5) |
 | [Warm Pineapple Tapioca](desserts/warm-pineapple-tapioca.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.047 g | 0.00 g | 0 mg | ~1/2 cup (1/4 of batch) | Agent B (B12/B14, batches 5–6) |
@@ -425,7 +427,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Skim Masala Chai Latte](drinks/skim-masala-chai-latte.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.122 g | 0.08 g | 2 mg | 1 mug (1/2 of batch) | Agent B (B3–B8) |
 | [Cucumber-Mint-Lime Agua Fresca](drinks/cucumber-mint-lime-agua-fresca.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.126 g | 0.01 g | 0 mg | ~1 cup (1/5 of batch) | Agent B (B3–B8) |
 | [Watermelon Agua Fresca](drinks/watermelon-agua-fresca.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.162 g | 0.02 g | 0 mg | ~1 cup (1/6 of batch) | Agent B (B3–B8) |
-| [Skim 'Latte' Steamer with Cinnamon-Ginger Spice](drinks/skim-latte-steamer.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.181 g | 0.11 g | 4 mg | 1 mug (~300 ml) | Agent B (B3–B8) |
+| [Skim 'Latte' Steamer with Cinnamon-Ginger Spice](drinks/skim-latte-steamer.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.181 g | 0.11 g | 4 mg | 1 mug (~300 ml) | Agent B (B3–B8) |
 | [Hot Spiced Apple Cider](drinks/hot-spiced-apple-cider.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.216 g | 0.04 g | 0 mg | ~2/3 cup (1/6 of batch) | Agent B (B3–B8) |
 | [Peach-Milk Slush](drinks/peach-milk-slush.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.260 g | 0.14 g | 5 mg | ≈ 1½ cups | Agent D (D2) (Recipe 5) |
 | [Skim 'Eggnog' (yolk-free, cooked)](drinks/skim-eggnog.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.286 g | 0.16 g | 5 mg | 1 cup (1/2 of the batch) | Agent B (B3–B8) |
