@@ -538,12 +538,6 @@
         "fat_g_per_100g": 0.32
       },
       {
-        "ndb": "04053",
-        "sr28_description": "Oil, olive, salad or cooking",
-        "grams": 1,
-        "fat_g_per_100g": 100.0
-      },
-      {
         "ndb": "14411",
         "sr28_description": "Beverages, water, tap, drinking",
         "grams": 150,
@@ -551,18 +545,18 @@
       }
     ],
     "method": [
-      "Simmer diced potato and zucchini in measured water until tender; gently warm drained canned tuna and tomato with exactly 1 g olive oil, and combine. Eat the full dish."
+      "Simmer diced potato and zucchini in measured water until tender; gently warm drained canned tuna and tomato and combine. Eat the full dish."
     ],
     "double_check": [
       "canned tuna mercury and sodium; product actual fat",
       "1 g oil must be accurately weighed; raw tuna is not implied"
     ],
-    "estimated_total_fat_g_per_serving": 2.869,
-    "estimated_saturated_fat_g_per_serving": 0.5544,
+    "estimated_total_fat_g_per_serving": 1.869,
+    "estimated_saturated_fat_g_per_serving": 0.4163,
     "estimated_cholesterol_mg_per_serving": 36.0,
     "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
     "course": "meal",
-    "estimated_conservative_fat_g_per_serving": 2.869
+    "estimated_conservative_fat_g_per_serving": 1.869
   },
   {
     "id": "tilapia-sweet-potato-tomato",
@@ -636,13 +630,13 @@
       {
         "ndb": "15121",
         "sr28_description": "Fish, tuna, light, canned in water, drained solids",
-        "grams": 100,
+        "grams": 85,
         "fat_g_per_100g": 0.96
       },
       {
         "ndb": "20120",
         "sr28_description": "Pasta, dry, enriched",
-        "grams": 50,
+        "grams": 45,
         "fat_g_per_100g": 1.51
       },
       {
@@ -677,12 +671,12 @@
       "canned tuna mercury, sodium and actual fat",
       "near 3 g; use unrounded product data"
     ],
-    "estimated_total_fat_g_per_serving": 2.51,
-    "estimated_saturated_fat_g_per_serving": 0.4991,
-    "estimated_cholesterol_mg_per_serving": 36.0,
+    "estimated_total_fat_g_per_serving": 2.2905,
+    "estimated_saturated_fat_g_per_serving": 0.4536,
+    "estimated_cholesterol_mg_per_serving": 30.6,
     "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
     "course": "meal",
-    "estimated_conservative_fat_g_per_serving": 2.9175
+    "estimated_conservative_fat_g_per_serving": 2.65725
   },
   {
     "id": "white-bean-cumin-rice",
