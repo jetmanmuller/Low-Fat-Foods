@@ -32,8 +32,8 @@
 ## Method
 
 1. Scrub carrot before finely dicing and peel/rinse garlic. Open intact clean commercial cans. Gently stir white beans in their packing liquid and weigh a representative 180 g mixture WITH liquid; do not drain or count 180 g drained beans against this as-packed source.
-2. Simmer ALL carrot, garlic, measured white beans WITH their liquid, canned tomatoes WITH juice, dried basil, pepper and 100 g of the listed water until carrot is tender. Keep all measured sauce; no uncounted oil, broth or seasonings.
-3. Bring the remaining 350 g of the counted water to a boil in another pan; whisk in ALL 55 g DRY semolina slowly. Cook fully per semolina package, stirring and adding only potable water if needed to prevent scorching. Do not taste raw cereal/batter.
+2. Simmer ALL carrot, garlic, measured white beans WITH their liquid, canned tomatoes WITH juice, dried basil, pepper and 100 g of the listed water until carrot is tender. Keep all measured sauce; no added oil, broth or seasonings.
+3. Bring the remaining 350 g water to a boil in another pan; whisk in ALL 55 g DRY semolina slowly. Cook fully per semolina package, stirring and adding only potable water if needed to prevent scorching. Do not taste raw cereal/batter.
 4. Gradually stir ALL measured pasteurized egg whites into the hot semolina. Continue cooking and stirring until egg throughout the thick mixture reaches at least 160°F (71°C), verified with a thermometer in several areas; color/time alone is not enough.
 5. Serve ALL semolina/egg base with ALL hot ragout as ONE meal. This is a savory porridge, not a cheese dish; no bread, garnish or extra sauce is counted. Follow shared prompt serving/refrigeration/leftover guidance.
 
