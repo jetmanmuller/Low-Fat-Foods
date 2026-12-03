@@ -13,7 +13,7 @@
 | | |
 |---|---|
 | **Category** | Breakfast — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 6 — 2 cups (1/6 of batch) |
+| **Servings** | 6 — 2 individual muffin-sized cups (1/6 of batch) |
 | **One serving is** | 1/6 of the finished batch. Weigh the finished batch and divide its weight by 6; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.80 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |

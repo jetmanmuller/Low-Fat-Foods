@@ -20,7 +20,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | Recipe | Counts as | Fat / serving | Sat fat | Chol. | Serving | Proposed by |
 |---|---|---:|---:|---:|---|---|
 | [Oven Hash Browns (no oil)](breakfast/oven-hash-browns.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.183 g | 0.06 g | 0 mg | ~3/4 cup (1/2 of batch) | Agent B (B3–B8) |
-| [Baked Veggie Egg-White Cups](breakfast/baked-veggie-egg-white-cups.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.196 g | 0.01 g | 0 mg | 2 cups (1/6 of batch) | Agent B (B3–B8) |
+| [Baked Veggie Egg-White Cups](breakfast/baked-veggie-egg-white-cups.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.196 g | 0.01 g | 0 mg | 2 individual muffin-sized cups (1/6 of batch) | Agent B (B3–B8) |
 | [Peach-Cinnamon Nonfat Cottage Cheese Bowl](breakfast/peach-cinnamon-nonfat-cottage-cheese-bowl.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.258 g | 0.13 g | 5 mg | 1 bowl | Agent B (B3–B8) |
 | [Savory Rice Congee (Jook) with Ginger & Scallion](breakfast/savory-rice-congee-with-ginger-and-scallion.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.297 g | 0.08 g | 0 mg | ~1 1/2 cups (1/3 of batch) | Agent B (B3–B8) |
 | [Maple-Brown-Sugar Hot Wheat Cereal with Warm Cinnamon Pears](breakfast/hot-wheat-cereal-cinnamon-pears.md) | meal (limit ≤ 3 g) | ✅ 0.300 g | 0.07 g | 1 mg | 1 bowl (~1 1/2 cups) | Agent B (B12/B14, batches 5–6) |
@@ -275,7 +275,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 
 | Recipe | Counts as | Fat / serving | Sat fat | Chol. | Serving | Proposed by |
 |---|---|---:|---:|---:|---|---|
-| [Balsamic-Citrus Vegetable Marinade (fish-free)](sauces-and-condiments/balsamic-citrus-vegetable-marinade.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | 🟢 0.012 g | 0.00 g | n/a mg | 2 Tbsp (enough for ~1 cup vegetables) | Agent B (B3–B8) |
+| [Balsamic-Citrus Vegetable Marinade (fish-free)](sauces-and-condiments/balsamic-citrus-vegetable-marinade.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | 🟢 0.012 g | 0.00 g | n/a mg | one sixth of finished marinade (vegetables additional) | Agent B (B3–B8) |
 | [Spice Blend: Lemon-Pepper (salt-free)](sauces-and-condiments/spice-blend-lemon-pepper.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.019 g | 0.01 g | 0 mg | 1 tsp (~2 g) | Agent B (B3–B8) |
 | [Spice Blend: All-Purpose Garlic-Herb](sauces-and-condiments/spice-blend-garlic-herb.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.022 g | 0.01 g | 0 mg | 1 tsp (~1.7 g) | Agent B (B3–B8) |
 | [Sweet-and-Sour Sauce (oil-free)](sauces-and-condiments/sweet-and-sour-sauce.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.024 g | 0.00 g | 0 mg | 2 Tbsp (~33 g) | Agent B (B3–B8) |
