@@ -1,4 +1,4 @@
-# No-Oil Oven 'Fries' with Homemade Ketchup
+# No-Oil Oven 'Fries' with Quick Ketchup
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -38,6 +38,10 @@
 ## Label checks (when shopping)
 
 - **2 Tbsp + 2 tsp no-salt-added tomato paste (42 g)** — no-salt-added tomato paste, 0 g fat, no oil
+
+## Auditor changes vs. the submitted version
+
+- User rules v2: retitled from “No-Oil Oven 'Fries' with Homemade Ketchup”.
 
 ## Notes
 
