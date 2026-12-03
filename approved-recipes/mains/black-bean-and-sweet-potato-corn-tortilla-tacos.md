@@ -53,7 +53,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 2 Tbsp fat-free sour cream (30 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
-- 2 Tbsp shredded nonfat mozzarella cheese (20 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
+- 2 Tbsp shredded nonfat mozzarella cheese (20 g) — other ingredient: nonfat mozzarella — a cheese whose softness and form vary by product (ask the care team's cheese policy); pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 
