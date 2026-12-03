@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.540 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 1.441 g) · saturated fat 0.28 g · cholesterol 51.7 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -24,7 +24,7 @@
 - 2/3 cup water for the rice (165 g)
 - 1/2 cup reduced-sodium chicken broth (for poaching; all used in the dish) (120 g)
 - 3 large egg whites (pasteurized) (99 g)
-- 1/3 cup canned no-salt-added peas, drained (50 g)
+- 1/3 cup canned no-salt-added peas, drained (50 g) 🟡
 - 1/2 small onion (60 g)
 - 3/4 tsp mild curry powder (1.5 g)
 - 2 tsp bottled lemon juice (commercially pasteurized) (10 g)
@@ -50,7 +50,9 @@
 
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 1/3 cup canned no-salt-added peas, drained (50 g) — canned form of many-part produce (pending your confirmation): your 14:02Z rule says canned fruit and vegetables are OK, and your 20:44Z answer excluded many-part produce such as peas without mentioning canned forms. E kept the canned form (commercially cooked and sealed); please confirm, or E will swap it out (D89/C59/A136)
 
 Handling:
 

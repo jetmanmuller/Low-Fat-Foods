@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.170 g total fat** per serving · saturated fat 0.45 g · cholesterol 93.8 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -28,7 +28,7 @@
 - 2 1/2 Tbsp nonfat Greek yogurt (40 g)
 - 1 Tbsp sweet pickle relish (15 g)
 - 1 tsp bottled lemon juice from concentrate (5 g)
-- 1/2 cup canned, drained green peas (80 g)
+- 1/2 cup canned, drained green peas (80 g) 🟡
 
 ## Method
 
@@ -51,6 +51,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
+- 1/2 cup canned, drained green peas (80 g) — canned form of many-part produce (pending your confirmation): your 14:02Z rule says canned fruit and vegetables are OK, and your 20:44Z answer excluded many-part produce such as peas without mentioning canned forms. E kept the canned form (commercially cooked and sealed); please confirm, or E will swap it out (D89/C59/A136)
 - (recipe) — The thin egg-white coating on the fish can't be probed to 160 °F with a thermometer (D56/B23). 'Dry and crisp, no wet egg white' is only a cooking cue. The fish itself is checked to 145 °F. You approved egg whites (18:14Z); please confirm this thin, unprobed use is OK.
 
 Handling:

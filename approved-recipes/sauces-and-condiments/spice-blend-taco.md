@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | **Category** | Sauces, Dressings & Condiments — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 9 — 1 tsp (1/9 of the batch) |
+| **Servings** | 9 — roughly ¾ tsp (1/9 of the batch by weight; the blend is or 7¾ tsp, D90) |
 | **One serving is** | 1/9 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
 | **Fat budget left** | 0.90 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
@@ -29,7 +29,7 @@
 
 ## Method
 
-1. Mix. Simmer 2 tsp per cup of beans with the beans for at least 5 minutes. It may also go on finished food: you approved packaged herbs and spices even when added after cooking (20:44Z). 2 tsp is 2 servings, so count both in the meal's fat total (A82). The beans are extra too: count their own fat (D75).
+1. Mix. Simmer 2 servings (about 4.7 g, roughly 1½ tsp) per cup of beans with the beans for at least 5 minutes. It may also go on finished food: you approved packaged herbs and spices even when added after cooking (20:44Z). Count both servings in the meal's fat total (A82). The beans are extra too: count their own fat (D75).
 2. Fat per tsp is far below plain chili powder (14 %) because half the blend is garlic and onion powder.
 3. Store-bought dry taco mix is listed at 0.00 in SR28, but check your brand's label.
 

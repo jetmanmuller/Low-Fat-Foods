@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
-| **Servings** | 6 — 1 stuffed pepper half with sauce (1/6 of the batch) |
+| **Servings** | 6 — 1/6 of the cooked peppers and filling by weight (about 1 pepper half) + 1/6 of the sauce by weight |
 | **One serving is** | 1/6 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
 | **Fat budget left** | 2.51 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
@@ -33,9 +33,10 @@
 
 ## Method
 
-1. Heat the oven to 350 °F. Scrub the peppers under running water with a clean brush, cut each in half lengthwise, and remove the stems, seeds and ribs (v4: cabbage leaves are no longer used).
-2. Mix the rice, adzuki beans, onion, garlic, paprika and salt. Fill the 6 pepper halves evenly and set them cut-side up in a baking dish.
+1. Heat the oven to 350 °F. Scrub the peppers under running water with a clean brush, cut each in half lengthwise, and remove the stems, seeds and ribs (v4: cabbage leaves are no longer used). Peel and rinse the onion and garlic, then mince them.
+2. Mix the cooked rice and cooked adzuki beans (both weighed after cooking) with the onion, garlic, paprika and salt. Fill the 6 pepper halves evenly and set them cut-side up in a baking dish.
 3. Pour over the tomato sauce thinned with the water and vinegar, plus the brown sugar. Cover and bake 45–50 min, until the peppers are tender and the filling is 165 °F in the center.
+4. To serve, weigh all the cooked peppers and filling together and give each person 1/6 of that weight (about one half; cut a half if needed). Divide the sauce separately into 6 equal portions by weight (A136).
 
 **How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 6 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 

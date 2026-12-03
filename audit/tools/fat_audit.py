@@ -520,6 +520,9 @@ def load_specs():
             r.notes = [n.replace("fish or shellfish: cholesterol;", "fish: cholesterol (fish is user-approved; shellfish is not allowed);")
                        for n in ([r.notes] if isinstance(r.notes, str) else r.notes)]
             r.notes = [n for n in (_v4_note(n) for n in r.notes) if n]
+            r.steps = [st.replace("(neutropenia rule: no raw herbs, juice or spices added after the heat is off)",
+                                  "(the juice or vinegar is simmered in; packaged herbs and spices may also go in after cooking, "
+                                  "per your 20:44Z answer)") for st in r.steps]
             for _ndb, _txt in rules_v2.overlay().get(_orig_slug, {}).get("relabel", {}).items():
                 _hit = [i for i in r.ingredients if i.ndb == _ndb]
                 if not _hit:
@@ -877,14 +880,27 @@ def care_team_questions(approved):
            "few-part produce with an easily cleaned outside, such as watermelon, is included.", "",
            f"**What E changed for 20:44Z (Standard v4):** {_v4_pages(approved)} pages were reworked and recounted. The build "
            "now refuses cabbage (all kinds), bok choy, celery, scallions, leeks, grapes, cherries, asparagus, fresh or frozen "
-           "green beans and peas, snow peas and okra, and E also removed raisins and dried cranberries as dried forms of "
-           "excluded produce (tell E if commercially dried raisins are OK and they can come back). Canned forms stay allowed "
-           "under your 14:02Z rule. Swaps: cabbage → turnip (stuffed cabbage rolls → stuffed peppers; red cabbage → red bell "
+           "green beans and peas, snow peas and okra. As a **conservative interim choice (not your explicit ban)**, E also "
+           "removed raisins and dried cranberries, as dried forms of excluded produce. Canned forms were kept under your 14:02Z "
+           "rule but are marked 🟡 where the fresh food is now excluded (see the questions below). Swaps: cabbage → turnip (stuffed cabbage rolls → stuffed peppers; red cabbage → red bell "
            "pepper), celery → green bell pepper, scallions and leeks → onion, bok choy, asparagus and okra → zucchini, snow "
            "peas → red bell pepper, fresh green beans → canned green beans, frozen peas → canned peas, grapes → canned "
            "pineapple, raisins → dried apricots, dried cranberries → canned whole-berry cranberry sauce. Watermelon and "
            "honeydew no longer carry a 🟡.", "",
-           "**All seven earlier care-team questions are answered.** The rows under *Items in use* are the only open items.", ""]
+           "**All seven earlier care-team questions are answered.** Three new questions follow from the 20:44Z wording:", "",
+           "| # | Yes/no question | Pages |", "|---:|---|---:|"]
+    U = usda()
+    def n_with(ndbs):
+        return sum(1 for r in approved if any(i.ndb in ndbs for i in r.ingredients))
+    qs = [("Are **canned** forms of many-part produce still OK (canned green peas, canned green beans, canned cherries)? "
+           "Your 14:02Z rule allows canned vegetables and fruit; your 20:44Z answer didn't mention canned forms.",
+           n_with({"11311", "11813", "11056", "11729", "09072"})),
+          ("Are **dried split peas** (a dried legume cooked like lentils) OK?", n_with({"16085"})),
+          ("Are commercially dried **raisins and dried cranberries** OK? E removed them for now (0 pages use them); a yes "
+           "lets them come back.", 0)]
+    out += [f"| {k} | {q} | {n} |" for k, (q, n) in enumerate(qs, 1)]
+    out += ["", "Canned berries, canned mushrooms and canned spinach are not on this list: your 20:44Z answer replied to a "
+            "question that described E using them in place of fresh, and it kept that approach.", ""]
     return out
 
 

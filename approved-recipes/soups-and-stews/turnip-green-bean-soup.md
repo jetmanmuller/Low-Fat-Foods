@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.417 g total fat** per serving · saturated fat 0.08 g · cholesterol 0.0 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 A light, brothy vegetable soup.
 
@@ -22,7 +22,7 @@ A light, brothy vegetable soup.
 ## Ingredients
 
 - 400 g turnip, scrubbed, peeled and shredded or chopped (replaces cabbage)
-- 200 g canned green beans, drained (replaces fresh green beans; already cooked, so just heat through)
+- 200 g canned green beans, drained (replaces fresh green beans; already cooked, so just heat through) 🟡
 - 100 g (≈ ¾ cup) chopped carrot
 - 100 g (⅔ cup) chopped onion
 - 800 g (about 3.5 cups) water
@@ -32,8 +32,8 @@ A light, brothy vegetable soup.
 
 ## Method
 
-1. Put these in a pot with the measured water (no oil): 400 g turnip, scrubbed, peeled and shredded or chopped (replaces cabbage); 200 g canned green beans, drained (replaces fresh green beans; already cooked, so just heat through); 100 g (≈ ¾ cup) chopped carrot; 100 g (⅔ cup) chopped onion. Cover, bring to a boil and simmer 20–30 minutes until tender.
-2. Stir in 1/2 tsp (3 g) salt; 1/8 tsp ground black pepper; 1 Tbsp cider vinegar, simmered in for the last 2 minutes and keep the soup at a steady simmer for 2 more minutes so everything added is cooked (neutropenia rule: no raw herbs, juice or spices added after the heat is off). Nothing else is added. Leave chunky, or blend part or all of it for a creamier soup (vent the blender lid).
+1. Put these in a pot with the measured water (no oil): 400 g turnip, scrubbed, peeled and shredded or chopped (replaces cabbage); 100 g (≈ ¾ cup) chopped carrot; 100 g (⅔ cup) chopped onion. Cover, bring to a boil and simmer 20–30 minutes until tender, then add the 200 g drained canned green beans (already cooked) and simmer 5 minutes more (D90).
+2. Stir in 1/2 tsp (3 g) salt; 1/8 tsp ground black pepper; 1 Tbsp cider vinegar, simmered in for the last 2 minutes and keep the soup at a steady simmer for 2 more minutes so everything added is cooked (the juice or vinegar is simmered in; packaged herbs and spices may also go in after cooking, per your 20:44Z answer). Nothing else is added. Leave chunky, or blend part or all of it for a creamier soup (vent the blender lid).
 3. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid (A24). Cup volumes are approximate; the gram weights are what was audited.
 
 **How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
@@ -55,7 +55,9 @@ Simmering cabbage with onion builds a sweet broth. The measured vinegar and pepp
 
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 200 g canned green beans, drained (replaces fresh green beans; already cooked, so just heat through) — canned form of many-part produce (pending your confirmation): your 14:02Z rule says canned fruit and vegetables are OK, and your 20:44Z answer excluded many-part produce such as peas without mentioning canned forms. E kept the canned form (commercially cooked and sealed); please confirm, or E will swap it out (D89/C59/A136)
 
 Handling:
 

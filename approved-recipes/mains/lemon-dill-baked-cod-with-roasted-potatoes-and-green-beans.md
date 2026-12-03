@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.972 g total fat** per serving · saturated fat 0.43 g · cholesterol 73.1 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -21,7 +21,7 @@
 
 - 6 oz cod fillet (170 g)
 - 1 large russet potatoes (250 g)
-- 3/4 cup canned, drained green beans (120 g)
+- 3/4 cup canned, drained green beans (120 g) 🟡
 - 1 Tbsp bottled lemon juice from concentrate (15 g)
 - 1/2 tsp dried dill (0.5 g)
 - 1/8 tsp paprika (0.3 g)
@@ -42,7 +42,9 @@
 
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 3/4 cup canned, drained green beans (120 g) — canned form of many-part produce (pending your confirmation): your 14:02Z rule says canned fruit and vegetables are OK, and your 20:44Z answer excluded many-part produce such as peas without mentioning canned forms. E kept the canned form (commercially cooked and sealed); please confirm, or E will swap it out (D89/C59/A136)
 
 Handling:
 

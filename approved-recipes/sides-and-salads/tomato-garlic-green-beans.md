@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.425 g total fat** per serving · saturated fat 0.09 g · cholesterol 0.0 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -19,7 +19,7 @@
 
 ## Ingredients
 
-- 300 g canned green beans, drained (replaces fresh green beans; already cooked, so just heat through)
+- 300 g canned green beans, drained (replaces fresh green beans; already cooked, so just heat through) 🟡
 - 150 g raw tomato, chopped
 - 4 g (1 large clove) garlic, minced
 - 100 g (scant ½ cup) water
@@ -38,7 +38,9 @@
 
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 300 g canned green beans, drained (replaces fresh green beans; already cooked, so just heat through) — canned form of many-part produce (pending your confirmation): your 14:02Z rule says canned fruit and vegetables are OK, and your 20:44Z answer excluded many-part produce such as peas without mentioning canned forms. E kept the canned form (commercially cooked and sealed); please confirm, or E will swap it out (D89/C59/A136)
 
 Handling:
 

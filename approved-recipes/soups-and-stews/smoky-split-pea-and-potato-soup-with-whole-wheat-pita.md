@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.832 g total fat** per serving · saturated fat 0.27 g · cholesterol 0.0 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -19,7 +19,7 @@
 
 ## Ingredients
 
-- 2/3 cup dry split peas (140 g)
+- 2/3 cup dry split peas (140 g) 🟡
 - 1 medium red potato (200 g)
 - 2 medium carrots (150 g)
 - 1 medium onion (120 g)
@@ -54,7 +54,9 @@
 
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 2/3 cup dry split peas (140 g) — dried split peas (pending your confirmation): a dried legume cooked like lentils, not fresh produce; your 20:44Z answer named peas as many-part produce, so E kept them only provisionally; please confirm (D89/C59)
 
 Handling:
 

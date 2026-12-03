@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.252 g total fat** per serving · saturated fat 0.05 g · cholesterol 0.0 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -20,7 +20,7 @@
 ## Ingredients
 
 - scant 1 cup dry couscous (≈3 cups cooked) (154 g)
-- 134 g canned green peas, no salt added, drained (replaces frozen peas; already cooked, so just heat through)
+- 134 g canned green peas, no salt added, drained (replaces frozen peas; already cooked, so just heat through) 🟡
 - 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g)
 - 0.8 g (about 1.5 tsp) dried mint (spearmint)
 - 1/4 tsp table salt (1.5 g)
@@ -30,7 +30,7 @@
 ## Method
 
 1. Cook the dry couscous in water only (the 296 g (1¼ cups) boiling water, covered 5 min), with no butter or oil, then fluff it. The fat is counted on the DRY weight (0.64 g/100 g), which is more conservative than the cooked proxy (per A27).
-2. Simmer the mint with the lemon juice, salt and the 30 g (2 Tbsp) water for 1 minute, then fold it and the hot peas into the couscous.
+2. Simmer the mint with the lemon juice, salt and the 30 g (2 Tbsp) water for 1 minute, Meanwhile drain the canned peas, weigh 134 g, and heat them, covered, until steaming (about 2 min), stirring with a clean spoon (D90). Fold the mint mixture and the hot peas into the couscous.
 
 **How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 6 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
@@ -45,7 +45,9 @@
 
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 134 g canned green peas, no salt added, drained (replaces frozen peas; already cooked, so just heat through) — canned form of many-part produce (pending your confirmation): your 14:02Z rule says canned fruit and vegetables are OK, and your 20:44Z answer excluded many-part produce such as peas without mentioning canned forms. E kept the canned form (commercially cooked and sealed); please confirm, or E will swap it out (D89/C59/A136)
 
 Handling:
 

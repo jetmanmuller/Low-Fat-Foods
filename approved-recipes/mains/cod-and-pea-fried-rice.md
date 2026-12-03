@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.841 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 1.733 g) · saturated fat 0.34 g · cholesterol 47.0 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -23,7 +23,7 @@
 - 1/3 cup dry rice (60 g)
 - 2/3 cup + 2 Tbsp water (180 g: 150 g for the rice, 30 g for the vegetables)
 - 2 large egg whites (66 g)
-- scant 1/2 cup canned green peas, drained and rinsed (60 g, weighed after rinsing)
+- scant 1/2 cup canned green peas, drained and rinsed (60 g, weighed after rinsing) 🟡
 - 1 small carrot (50 g)
 - 3 Tbsp onions (30 g)
 - 1 tsp grated fresh ginger (5 g)
@@ -53,7 +53,9 @@
 
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- scant 1/2 cup canned green peas, drained and rinsed (60 g, weighed after rinsing) — canned form of many-part produce (pending your confirmation): your 14:02Z rule says canned fruit and vegetables are OK, and your 20:44Z answer excluded many-part produce such as peas without mentioning canned forms. E kept the canned form (commercially cooked and sealed); please confirm, or E will swap it out (D89/C59/A136)
 
 Handling:
 

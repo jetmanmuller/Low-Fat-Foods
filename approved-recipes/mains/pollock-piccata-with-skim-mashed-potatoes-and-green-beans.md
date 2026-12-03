@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.555 g total fat** per serving · saturated fat 0.45 g · cholesterol 79.4 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -26,7 +26,7 @@
 - 1 Tbsp, drained canned capers (9 g) 🟡
 - 1 large russet potatoes (250 g)
 - 1/4 cup nonfat (skim) milk (60 g)
-- 2/3 cup canned, drained green beans (100 g)
+- 2/3 cup canned, drained green beans (100 g) 🟡
 - pinch table salt (0.5 g)
 - pinch black pepper (0.1 g)
 
@@ -53,6 +53,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 1 Tbsp, drained canned capers (9 g) — other ingredient: capers in brine are high in sodium; use an intact commercial jar and refrigerate after opening as the label directs; a sodium question for the care team (D55)
+- 2/3 cup canned, drained green beans (100 g) — canned form of many-part produce (pending your confirmation): your 14:02Z rule says canned fruit and vegetables are OK, and your 20:44Z answer excluded many-part produce such as peas without mentioning canned forms. E kept the canned form (commercially cooked and sealed); please confirm, or E will swap it out (D89/C59/A136)
 
 Handling:
 

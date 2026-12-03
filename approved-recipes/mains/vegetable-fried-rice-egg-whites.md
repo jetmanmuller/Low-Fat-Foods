@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.424 g total fat** per serving · saturated fat 0.08 g · cholesterol 0.0 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -21,7 +21,7 @@
 
 - 3 cups cooked white rice (474 g)
 - 4 large egg whites (132 g)
-- 134 g canned green peas, no salt added, drained (replaces frozen peas; already cooked, so just heat through)
+- 134 g canned green peas, no salt added, drained (replaces frozen peas; already cooked, so just heat through) 🟡
 - 1 cup diced carrots (128 g)
 - 50 g onion, peeled and finely chopped (replaces scallions)
 - 2 cloves garlic (6 g)
@@ -31,8 +31,8 @@
 
 ## Method
 
-1. Use cold, day-old short-grain rice. Scramble the whites in a dry nonstick wok until firm (160 °F) and set aside.
-2. Stir-fry the carrots, peas, garlic and ginger with splashes of water 3 min. Add the rice and low-sodium shoyu and toss until hot.
+1. Cook the short-grain rice fresh, spread it on a clean tray to cool for no more than 30 minutes, and use it right away (no day-old rice; see the rice note, D90). Scramble the whites in a dry nonstick wok until firm (160 °F), move them to a clean plate, and wipe the wok.
+2. Stir-fry the carrots, the drained and weighed canned peas (134 g), garlic and ginger with splashes of water 3 min. Add the rice and low-sodium shoyu and toss until hot.
 3. Add the egg and chopped onion and toss over the heat 1–2 minutes more, until everything is steaming.
 4. Low-sodium shoyu is counted at 0.30 g/100 g (allowed per E3).
 
@@ -51,7 +51,9 @@
 
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 134 g canned green peas, no salt added, drained (replaces frozen peas; already cooked, so just heat through) — canned form of many-part produce (pending your confirmation): your 14:02Z rule says canned fruit and vegetables are OK, and your 20:44Z answer excluded many-part produce such as peas without mentioning canned forms. E kept the canned form (commercially cooked and sealed); please confirm, or E will swap it out (D89/C59/A136)
 
 Handling:
 
