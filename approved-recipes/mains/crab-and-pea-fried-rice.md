@@ -1,6 +1,6 @@
 # Crab & Pea 'Fried' Rice (no oil)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `071bdbf`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -35,7 +35,7 @@
 
 1. Cook the rice in 150 g of the counted water; spread it out to cool slightly (or use freshly cooked rice).
 2. Scrub the produce under running water with a clean brush. Soften the diced carrot, onion and grated ginger in a nonstick pan with the remaining 30 g of the counted water, 4 min. Add the rice and the drained peas.
-3. Push to the side, scramble the egg whites until fully set (160 °F), then fold in the crab and soy sauce and heat until steaming (165 °F).
+3. In a separate clean nonstick pan (no oil), scramble the egg whites until fully set and 160 °F on a thermometer, so raw white touches no other food (A106). Fold the cooked whites into the rice, add the crab and soy sauce, and heat the whole mixture until steaming (165 °F) (D73).
 
 ## Label checks (when shopping)
 

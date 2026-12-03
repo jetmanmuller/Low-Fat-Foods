@@ -1,6 +1,6 @@
 # Cinnamon Baked Apples
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `071bdbf`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -22,7 +22,7 @@
 ## Ingredients
 
 - 2 large apples, cored and sliced
-- 1 Tbsp pure maple syrup (or sugar-free pancake syrup)
+- 1 Tbsp pure maple syrup
 - 1/2 tsp ground cinnamon
 - 1/8 tsp ground nutmeg
 - 2 Tbsp water
@@ -36,12 +36,12 @@
 
 ## Why it tastes good with so little fat
 
-Warm spice and caramelized apple juices; top with a spoon of plain nonfat yogurt if your total allows.
+Warm spice and caramelized apple juices. A yogurt topping is not included in this audited version; adding one needs its own count against the 1 g dessert limit (D75).
 
 ## Auditor changes vs. the submitted version
 
 - Nutmeg halved (¼ → ⅛ tsp): nutmeg is 36 g fat/100 g and was ~20% of this dish's fat.
-- Unspecified 'sugar-free multi-use syrup' → maple syrup (measurable in USDA); sugar-free pancake syrup also OK.
+- Unspecified 'sugar-free multi-use syrup' → maple syrup (measurable in USDA). Other syrups are not included in this audited version (A110).
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -58,7 +58,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 2 large apples, cored and sliced | 446.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.758 |
-| 1 Tbsp pure maple syrup (or sugar-free pancake syrup) | 20.0 | Syrups, maple (`19353`) | 0.06 | 0.012 |
+| 1 Tbsp pure maple syrup | 20.0 | Syrups, maple (`19353`) | 0.06 | 0.012 |
 | 1/2 tsp ground cinnamon | 1.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.016 |
 | 1/8 tsp ground nutmeg | 0.28 | Spices, nutmeg, ground (`02025`) | 36.31 | 0.102 |
 | 2 Tbsp water | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |

@@ -1,6 +1,6 @@
 # Spice Blend: Low-Fat Taco Seasoning
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `071bdbf`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -31,11 +31,13 @@
 
 ## Method
 
-1. Mix. Simmer 2 tsp per cup of beans with the beans for at least 5 minutes. Never sprinkle it on finished or uncooked food. 2 tsp is 2 servings, so count both in the meal's fat total (A82).
+1. Mix. Simmer 2 tsp per cup of beans with the beans for at least 5 minutes. Never sprinkle it on finished or uncooked food. 2 tsp is 2 servings, so count both in the meal's fat total (A82). The beans are extra too: count their own fat (D75).
 2. Fat per tsp is far below plain chili powder (14 %) because half the blend is garlic and onion powder.
 3. Store-bought dry taco mix is listed at 0.00 in SR28, but check your brand's label.
 
 **How to portion (A82):** this makes 9 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/9 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 9 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
+
+**Serving it with something (D74):** the fat figure covers only this sauce or seasoning. Anything you put it on or dip into it is extra; add that food's own fat to the plate.
 
 ## Auditor changes vs. the submitted version
 

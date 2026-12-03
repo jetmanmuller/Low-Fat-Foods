@@ -91,7 +91,7 @@ RECIPES = [
             I("pinch pepper, black (0.1 g)", "02030", 0.1),
             I("1 medium orange (140 g)", "09200", 140),
         ],
-        steps=["Brown the Canadian bacon in a dry nonstick pan until hot (165 °F).", "Cook the egg whites as a flat round in the same pan until fully set (160 °F). Top with the mozzarella to melt.", "Scrub the produce under running water with a clean brush. Toast the muffin and build the sandwich with the bacon, egg and tomato slice. Peel the orange to serve alongside."],
+        steps=["Brown the Canadian bacon in a dry nonstick pan until hot (165 °F).", "Move the bacon to a clean plate. Cook the egg whites as a flat round in the pan until fully set and 160 °F on a thermometer, without touching the cooked bacon (A105/D71 pattern). Top with the mozzarella to melt.", "Scrub the produce under running water with a clean brush. Toast the muffin and build the sandwich with the bacon, egg and tomato slice. Peel the orange to serve alongside."],
         notes=["Proposer's double-check notes: Canadian bacon: processed (cured) pork; high sodium; heat until steaming (165 °F) · nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"],
         course="meal",
     ),

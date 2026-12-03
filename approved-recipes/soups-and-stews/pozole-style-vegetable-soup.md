@@ -1,6 +1,6 @@
 # Pozole-Style Hominy & Tomato Soup (meatless)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `071bdbf`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -51,6 +51,7 @@ Hominy gives the chewy corn character of pozole; cumin and lime carry the flavor
 
 - Original, oil-free variation inspired by regional flavors (A), not a claim of traditional authenticity.
 - Hominy varies by brand (A31): Hill Country Fare lists 0 g fat per 130 g, Bush's 0.5 g. The generic SR28 value 0.88 g/100 g is used. Check the label.
+- Hominy form (A112/A114/D79): USDA 20030 ('Hominy, canned, white') is a generic stand-in of unspecified form; it doesn't say whether it covers solids plus liquid or drained hominy. This recipe weighs the hominy with its packing liquid. Actual solids, liquid and fat vary by product, so no direction of error and no bound is established. Check the can's whole-product nutrition and recalculate.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

@@ -558,9 +558,13 @@ def serving_text(r):
 
 
 SERVING_OVERRIDES = {
+    "ginger-pollock-fish-balls-with-tamari-lime-dip": "half the cooked balls by weight (about 4) + half the dip",
     "adzuki-bean-rice-bowl-pico": "1/4 of the batch: divide the beans, the rice and the pico each into 4 equal parts",
     "egg-white-garden-scramble": "1 plate (the whole recipe)",
     "smoky-split-pea-and-potato-soup-with-whole-wheat-pita": "1/2 of the cooked soup by weight + 1/2 pita (32 g) on the side",
+    "cucumber-chips-with-ranch": "1 cup cucumber + all of the quick yogurt-onion dip",
+    "no-oil-oven-fries-ketchup": "1/2 of the fries + 1/2 of the quick ketchup",
+    "fat-free-layered-bean-dip": "1/8 of the layered dip + 1/8 of the steamed carrots (from 480 g raw)",
     "balsamic-citrus-vegetable-marinade": "1/6 of the mixed marinade (about 1 Tbsp, not a measured yield); the vegetables are counted separately",
 }
 
@@ -622,6 +626,9 @@ DISCLAIMER = (
 
 
 PORTION_OVERRIDES = {
+    "ginger-pollock-fish-balls-with-tamari-lime-dip": (
+        "**How to portion (D78/D79):** this makes 2 servings. Divide the cooked fish balls into 2 equal shares by weight "
+        "(about 4 balls each) and the simmered dip into 2 equal shares by weight, keeping them separate. Eating both portions doubles the fat."),
     "smoky-split-pea-and-potato-soup-with-whole-wheat-pita": (
         "**How to portion (A82/A98/A99):** this makes 2 servings. Weigh the cooked soup alone and serve half of it; "
         "serve half of the pita (32 g) on the side, and don't weigh the pita in with the soup. Eating two portions doubles the fat."),
@@ -687,6 +694,9 @@ def render_recipe(r: Recipe):
                     "evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by "
                     f"{r.servings} on its own rather than weighing them together (A102). Cup and count amounts are approximate. "
                     "Eating two portions doubles the fat."]
+    if r.category == "sauces-and-condiments":
+        out += ["", "**Serving it with something (D74):** the fat figure covers only this sauce or seasoning. Anything you put it "
+                    "on or dip into it is extra; add that food's own fat to the plate."]
     if r.flavor:
         out += ["", "## Why it tastes good with so little fat", "", r.flavor]
     label_lines = [f"- **{ing.text.split(',')[0]}** — {ing.label or DEFAULT_LABELS[ing.ndb]}" for ing in r.ingredients
@@ -774,6 +784,60 @@ def render_index(approved):
     return "\n".join(out)
 
 
+_SPICE_EXCL = ("mustard", "vinegar", "salt", "vanilla", "capers")
+
+
+def _cq_groups(approved):
+    """C44 selectors: unique recipe slugs per care-team question (live counts)."""
+    U = usda()
+    def has(r, pred):
+        return any(pred(i) for i in r.ingredients)
+    sel = [
+        ("May commercially packaged dried herbs and spices be used, including those added after cooking?",
+         lambda r: has(r, lambda i: (U[i.ndb]["desc"].startswith("Spices,") or i.ndb == "02066")
+                       and not any(k in U[i.ndb]["desc"].lower() for k in _SPICE_EXCL))),
+        ("Is our local tap water acceptable for these recipes, including any use without a final boil? "
+         "(Counts only recipes that list water as an ingredient; washing and discarded cooking water are not counted.)",
+         lambda r: has(r, lambda i: i.ndb == "14429")),
+        ("May sealed, pasteurized live-culture yogurt and cultured fat-free sour cream be used?",
+         lambda r: has(r, lambda i: i.ndb in ("01118", "01256", "01180"))),
+        ("Do these fish and shellfish portions fit the cholesterol plan? (Lower-cholesterol cod options are offered where noted.)",
+         lambda r: has(r, lambda i: i.ndb[:2] == "15")),
+        ("Do the listed borderline produce items, in the forms used, meet your 'easy to scrub' rule? (Please name any exceptions.)",
+         lambda r: any(w.startswith("borderline produce") for _, w in rules_v2.check_items(r, U))),
+        ("May commercially pasteurized honey be used during this treatment?",
+         lambda r: has(r, lambda i: i.ndb == "19296")),
+        ("May sealed cheeses made with pasteurized milk be used (nonfat cottage cheese, fat-free cream cheese, nonfat mozzarella)?",
+         lambda r: has(r, lambda i: i.ndb in ("01014", "01186", "42304"))),
+        ("May paper-filtered coffee, including decaf, be used in the listed amounts?",
+         lambda r: has(r, lambda i: i.ndb == "14209")),
+        ("May sealed, commercial hard fat-free ice cream be used (not soft-serve)?",
+         lambda r: has(r, lambda i: i.ndb == "19867")),
+        ("May the listed cured ham and Canadian bacon be used when heated to 165 °F?",
+         lambda r: has(r, lambda i: i.ndb in ("07977", "10130"))),
+    ]
+    rows = [(q, sum(1 for r in approved if f(r))) for q, f in sel]
+    return sorted(rows, key=lambda x: -x[1])
+
+
+def care_team_questions(approved):
+    out = ["## Top questions for your care team (C44)", "",
+           "These are ranked by how many recipe pages use each item, **not by medical urgency**. Counts overlap and include "
+           "pages without a 🟡. Answer yes or no; for grouped foods, name any exceptions. A \u201cyes\u201d settles only that "
+           "question. It doesn't replace pasteurization, safe storage, thermometer checks, ingredient weights or the per-meal fat "
+           "limit, and these ten questions are not the whole list: the detailed rows below (thin egg-white coating, "
+           "home-squeezed lime, nuts, pretzels and mouth sores, salsa, sauerkraut, capers and others) still apply.", "",
+           "| # | Yes/no question | Pages |", "|---:|---|---:|"]
+    for k, (q, n) in enumerate(_cq_groups(approved), 1):
+        out.append(f"| {k} | {q} | {n} |")
+    out += ["", "- **Spices:** if uncooked use is not allowed, ask whether cooking them into the dish is OK.",
+            "- **Produce:** this covers only the uncertain borderline items listed below. Produce that is known to be hard to "
+            "scrub stays excluded, and cooking or freezing doesn't change that. Washing doesn't sterilize produce.",
+            "- **Coffee:** the recipes specify paper-filtered coffee. Decaf alone isn't the same as filtering.",
+            "- **Fish and shellfish:** none of these foods is cholesterol-free; portion and frequency advice matters.", ""]
+    return out
+
+
 def render_double_check(approved):
     by_item = {}
     for r in approved:
@@ -786,6 +850,7 @@ def render_double_check(approved):
            "that you think is especially likely to not be allowed; assume it is allowed, make recipes with it, but include it "
            "in a list of ingredients for me to double check.”* Everything below **is used** in approved recipes. If you rule "
            "an item out, tell Agent E, and every recipe that uses it will be swapped or withdrawn.", "",
+           ] + care_team_questions(approved) + [
            "## Questions about the produce rule", "",
            "1. **Are cooked or frozen-then-cooked forms of hard-to-scrub produce allowed?** For example, strawberries simmered "
            "into a compote, or steamed frozen broccoli. E currently treats them as **not allowed** and uses canned berries, "
@@ -793,7 +858,7 @@ def render_double_check(approved):
            "2. **Borderline produce:** cabbage, bok choy, celery, scallions, leeks, grapes, watermelon, honeydew, green beans, "
            "snap peas, asparagus and okra are uncertain cases, not known failures. E judged that each can be cleaned in the form "
            "the recipe uses (separated cabbage leaves, peeled outer layers, rinsed and rubbed pods, rinsed spears), so under your "
-           "rule \u201cassume it is allowed… but include it in a list\u201d they are **assumed allowed and listed** (see the table). "
+           "rule \u201cassume it is allowed… but include it in a list\u201d they are **assumed allowed, pending your confirmation** (see the table; A has argued for treating them as pending, and the two readings differ only in wording: every such page is kept and marked 🟡). "
            "Anything you consider **not easy to scrub** is not allowed under your rule. Tell E which ones, and E will swap them for "
            "canned or other scrubbable produce and recount the fat (A102). Washing reduces but does not sterilize produce.",
            "3. **Packaged dried herbs and spices** (cinnamon, cumin, paprika, dried basil, oregano, dill, mint and others) are used "

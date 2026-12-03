@@ -1,6 +1,6 @@
-# Cucumber 'Chips' with Skim Ranch
+# Cucumber 'Chips' with Quick Yogurt-Onion Dip
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `071bdbf`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -11,58 +11,63 @@
 | | |
 |---|---|
 | **Category** | Snacks — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 1 — 1 cup cucumber + 2 Tbsp ranch |
+| **Servings** | 1 — 1 cup cucumber + all of the quick yogurt-onion dip |
 | **One serving is** | 1/1 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.77 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 cup slices cucumber (83%), ranch: yogurt share (17 g) (15%), ranch: seasoning share onion powder (0.25 g) (1%) |
+| **Biggest fat contributors** | 1 cup slices cucumber (83%), 1 Tbsp plain nonfat yogurt (17 g) (15%), pinch onion powder (0.25 g) (1%) |
 
 ## Ingredients
 
 - 1 cup slices cucumber, washed and peeled (104 g)
-- ranch: yogurt share (17 g) 🟡
-- ranch: sour cream share (6 g) 🟡
-- ranch: seasoning share onion powder (0.25 g)
+- 1 Tbsp plain nonfat yogurt (17 g) 🟡
+- 1 tsp fat-free sour cream (6 g) 🟡
+- pinch onion powder (0.25 g)
+- 1 tsp water for heating the onion powder (5 g)
 
 ## Method
 
-1. Wash the whole cucumber under running water, peel it, and slice into rounds and serve with 2 Tbsp of the Skim-Yogurt Ranch above. That is the yogurt and sour-cream portion of one serving.
+1. Wash the whole cucumber under running water, peel it, and slice into rounds . Stir the onion powder into the 1 tsp water, microwave until bubbling (about 10 seconds) and cool. Then stir in the yogurt and sour cream to make a quick dip, and eat all of it with the cucumber. This is its own three-ingredient dip, not the full Skim-Yogurt Ranch recipe (A107/D74/D76).
 
 ## Label checks (when shopping)
 
-- **ranch: yogurt share (17 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
-- **ranch: sour cream share (6 g)** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)
+- **1 Tbsp plain nonfat yogurt (17 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **1 tsp fat-free sour cream (6 g)** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)
 
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “1 cup slices cucumber, with peel (104 g)” → “1 cup slices cucumber, with peel (104 g)” (USDA `11206`).
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
+- User rules v2: added “1 tsp water for heating the onion powder (5 g)” (USDA `14411`).
+- User rules v2: retitled from “Cucumber 'Chips' with Skim Ranch”.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- ranch: yogurt share (17 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
-- ranch: sour cream share (6 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
+- 1 Tbsp plain nonfat yogurt (17 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+- 1 tsp fat-free sour cream (6 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
-- **No-cook dish:** assemble it right before eating and eat it right away. Don't leave it out more than 2 hours (1 hour above 90 °F). Refrigerate any leftovers at once and eat them within 1 day; frozen treats stay frozen.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 cup slices cucumber, washed and peeled (104 g) | 104.0 | Cucumber, peeled, raw (`11206`) | 0.16 | 0.166 |
-| ranch: yogurt share (17 g) | 17.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.031 |
-| ranch: sour cream share (6 g) | 6 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
-| ranch: seasoning share onion powder (0.25 g) | 0.25 | Spices, onion powder (`02026`) | 1.04 | 0.003 |
-| **Whole batch** | **127** | | | **0.200** |
-| **Per serving (÷ 1)** | **≈ 127** raw input | | | **0.200** |
+| 1 Tbsp plain nonfat yogurt (17 g) | 17.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.031 |
+| 1 tsp fat-free sour cream (6 g) | 6 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
+| pinch onion powder (0.25 g) | 0.25 | Spices, onion powder (`02026`) | 1.04 | 0.003 |
+| 1 tsp water for heating the onion powder (5 g) | 5 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **132** | | | **0.200** |
+| **Per serving (÷ 1)** | **≈ 132** raw input | | | **0.200** |
 
 *Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 

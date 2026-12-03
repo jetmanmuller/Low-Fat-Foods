@@ -1,6 +1,6 @@
 # Green Chile-Cucumber Salsa Verde
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `071bdbf`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > ⚠️ **Produce confirmation pending:** This page contains produce whose ease of scrubbing is uncertain. Confirm the specific produce and form with the user and oncology team before use; produce that is not easy to scrub is not allowed under the user’s rule. Washing does not sterilize it.
 
@@ -35,6 +35,8 @@
 1. Simmer the green chiles, cucumber, scallions, cilantro, lime and salt in a covered pan for 6–8 minutes, until soft. Cool, then blend to a coarse sauce. No oil. Use within 2 days.
 
 **How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 6 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
+
+**Serving it with something (D74):** the fat figure covers only this sauce or seasoning. Anything you put it on or dip into it is extra; add that food's own fat to the plate.
 
 ## Auditor changes vs. the submitted version
 

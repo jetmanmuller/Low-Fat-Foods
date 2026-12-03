@@ -1,6 +1,6 @@
 # Single-Portion Creamy Lemon-Garlic Dressing
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `071bdbf`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -34,6 +34,8 @@
 1. Simmer listed water, garlic powder, onion powder and pepper together in a small microwave-safe cup or pan; if microwaving, cover/vent and take care with hot liquid. Cool promptly.
 2. Whisk all cooled seasoning with measured pasteurized skim yogurt, skim milk and bottled lemon. The WHOLE batch, about 45 g before losses, is one dressing portion.
 3. No salad, potato, crackers or dippers are included in this condiment’s figure. Weigh/add their fat separately for the entire plate; keep dressing cold at or below 40°F (4°C).
+
+**Serving it with something (D74):** the fat figure covers only this sauce or seasoning. Anything you put it on or dip into it is extra; add that food's own fat to the plate.
 
 ## Label checks (when shopping)
 

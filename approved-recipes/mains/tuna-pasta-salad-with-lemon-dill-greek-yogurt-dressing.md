@@ -1,6 +1,6 @@
 # Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `071bdbf`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -53,7 +53,7 @@
 ## Notes
 
 - Proposer's double-check notes: fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky · nonfat Greek yogurt: live cultures (same question)
-- Tuna fat varies by brand (A55/A63): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g, and labels are rounded (a '1 g' label can mean up to about 1.3 g in 100 g). The audit uses the SR28 average of 0.96 g/100 g, and the portion was reduced so the plate stays under 3 g even at that worst case. For a strict total, use the brand's unrounded data (ask the maker) and recompute.
+- Tuna fat varies by brand (A55/A63/A112): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g. Labels are rounded: under FDA rounding, a '1 g per 113 g' label means about 0.75 to under 1.25 g, or under about 1.11 g per 100 g. The audit uses the SR28 average of 0.96 g/100 g. The portion was reduced so that, in an illustrative sensitivity scenario at 1.33 g/100 g tuna with every other ingredient held at its generic estimate, the plate still comes in under 3 g. That scenario is not a guaranteed upper bound for a real can or a real plate. For a strict total, use the brand's unrounded data (ask the maker) and recompute.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

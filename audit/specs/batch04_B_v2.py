@@ -174,7 +174,7 @@ RECIPES = [
             I("1/2 tsp mustard, prepared (2.5 g)", "02046", 2.5, label="prepared yellow mustard (mustard seed is fatty — measure it)"),
             I("1/8 tsp salt, table (0.75 g)", "02047", 0.75),
         ],
-        steps=["Simmer raspberries, orange juice and honey 3 min; mash and strain out seeds (removes most of the berry-seed fat).", "Whisk the cornstarch into the cold water, add to the pan and boil 30 s until it thickens slightly. This replaces the body that oil normally gives.", "Cool, then whisk in balsamic, the Dijon-style yellow mustard, and salt.", "Fat shown includes the seeds, so it is a worst case; straining lowers it further."],
+        steps=["Simmer raspberries, orange juice and honey 3 min; mash and strain out seeds (removes most of the berry-seed fat).", "Whisk the cornstarch into the cold water, add to the pan and boil 30 s until it thickens slightly. This replaces the body that oil normally gives.", "Cool, then whisk in balsamic, the Dijon-style yellow mustard, and salt.", "Fat shown counts the seeds as if eaten; straining may remove some, but no credit is taken for it."],
     ),
     Recipe(
         slug="citrus-ginger-vinaigrette", title="Citrus-Ginger Vinaigrette (oil-free, soy-free)",
@@ -799,7 +799,7 @@ RECIPES = [
             I("ketchup share: brown sugar (4.5 g)", "19334", 4.5),
         ],
         steps=["Cut the russets into 1/2-inch sticks. Soak 30 min, dry very well, and toss with salt, garlic powder and paprika.", "Bake on parchment at 425 °F for 35–40 min, flipping once, until crisp. There is no oil or spray.", "Serve with 2 Tbsp of B's quick homemade ketchup (its ingredients are prorated below)."],
-        notes="The 2 Tbsp ketchup is the prorated share of B's Quick Homemade Ketchup and is counted.",
+        notes="The quick ketchup here is its own three-ingredient sauce (tomato paste, vinegar, brown sugar), all counted; it is not the full Homemade Ketchup recipe (A108).",
     ),
     Recipe(
         slug="garlic-potato-cauliflower-mash", title="Garlic Potato-Cauliflower Mash (no butter)",

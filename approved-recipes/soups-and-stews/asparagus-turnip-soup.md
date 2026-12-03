@@ -1,6 +1,6 @@
 # Asparagus-Turnip Soup
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `071bdbf`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > ⚠️ **Produce confirmation pending:** This page contains produce whose ease of scrubbing is uncertain. Confirm the specific produce and form with the user and oncology team before use; produce that is not easy to scrub is not allowed under the user’s rule. Washing does not sterilize it.
 
@@ -44,7 +44,7 @@ A spring-green purée; turnip gives body like potato.
 
 ## Why it tastes good with so little fat
 
-Blend smooth and finish with lemon — the classic asparagus pairing.
+Blend smooth; the listed bottled lemon juice, simmered in as the method says, gives the classic asparagus brightness. Don't add extra lemon (D75).
 
 ## Auditor changes vs. the submitted version
 

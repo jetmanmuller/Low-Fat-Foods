@@ -1,6 +1,6 @@
 # Cabbage & Green Bean Garden Soup
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `071bdbf`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > ⚠️ **Produce confirmation pending:** This page contains produce whose ease of scrubbing is uncertain. Confirm the specific produce and form with the user and oncology team before use; produce that is not easy to scrub is not allowed under the user’s rule. Washing does not sterilize it.
 
@@ -44,7 +44,7 @@ A light, brothy vegetable soup.
 
 ## Why it tastes good with so little fat
 
-Simmering cabbage with onion builds a sweet broth; finish with plenty of vinegar and pepper.
+Simmering cabbage with onion builds a sweet broth. The measured vinegar and pepper are simmered in; use only the listed amounts (D75).
 
 ## Auditor changes vs. the submitted version
 

@@ -1,6 +1,6 @@
 # Rice-Noodle Vegetable Stir-Fry
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `071bdbf`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > ⚠️ **Produce confirmation pending:** This page contains produce whose ease of scrubbing is uncertain. Confirm the specific produce and form with the user and oncology team before use; produce that is not easy to scrub is not allowed under the user’s rule. Washing does not sterilize it.
 
@@ -33,7 +33,7 @@
 - 3 Tbsp tamari (the audited form; another soy sauce needs a new fat count)
 - 1 Tbsp rice vinegar
 - 1 tsp cornstarch
-- 1 tsp sugar or honey
+- 1 tsp sugar
 - 1/4 cup water
 
 ## Method
@@ -84,7 +84,7 @@ Handling:
 | 3 Tbsp tamari (the audited form; another soy sauce needs a new fat count) | 54.0 | Soy sauce made from soy (tamari) (`16124`) | 0.10 | 0.054 |
 | 1 Tbsp rice vinegar | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 1 tsp cornstarch | 2.7 | Cornstarch (`20027`) | 0.05 | 0.001 |
-| 1 tsp sugar or honey | 4.2 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 tsp sugar | 4.2 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 1/4 cup water | 59.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **967** | | | **1.661** |
 | **Per serving (÷ 4)** | **≈ 242** raw input | | | **0.415** |

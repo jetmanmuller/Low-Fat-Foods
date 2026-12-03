@@ -1,6 +1,6 @@
 # Egg-White Potato Tomato Bowl
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `071bdbf`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -28,7 +28,7 @@
 
 ## Method
 
-1. Simmer diced potato and tomato until tender, add pasteurized egg white and cook until dish reaches 160 F by thermometer.
+1. Simmer diced potato and tomato until tender, add pasteurized egg white and cook until dish reaches 160 °F by thermometer.
 
 ## Label checks (when shopping)
 
@@ -36,7 +36,7 @@
 
 ## Notes
 
-- Proposer's double-check notes: egg product pasteurization, 160 F and actual composition · tomato acidity
+- Proposer's double-check notes: egg product pasteurization, 160 °F and actual composition · tomato acidity
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

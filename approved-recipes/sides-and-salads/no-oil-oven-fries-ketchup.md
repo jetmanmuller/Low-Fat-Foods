@@ -1,6 +1,6 @@
-# No-Oil Oven 'Fries' with Homemade Ketchup
+# No-Oil Oven 'Fries' with Quick Ketchup
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `071bdbf`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -11,13 +11,13 @@
 | | |
 |---|---|
 | **Category** | Sides & Salads — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 2 — ~1 cup fries + 2 Tbsp ketchup (1/2 of the batch) |
+| **Servings** | 2 — 1/2 of the fries + 1/2 of the quick ketchup |
 | **One serving is** | 1/2 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.70 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 medium russets potatoes (54%), ketchup share: tomato paste canned (33%), scant 1/4 tsp paprika (0.5 g) (11%) |
+| **Biggest fat contributors** | 2 medium russets potatoes (54%), 2 Tbsp + 2 tsp no-salt-added tomato paste (42 g) (33%), scant 1/4 tsp paprika (0.5 g) (11%) |
 
 ## Ingredients
 
@@ -25,25 +25,29 @@
 - 1/4 tsp salt, table (1.5 g)
 - 1/2 tsp garlic powder (1.6 g)
 - scant 1/4 tsp paprika (0.5 g)
-- ketchup share: tomato paste canned, paste (42 g)
-- ketchup share: vinegar (11 g)
-- ketchup share: brown sugar (4.5 g)
+- 2 Tbsp + 2 tsp no-salt-added tomato paste (42 g)
+- 2 tsp vinegar (11 g)
+- 1 tsp brown sugar (4.5 g)
 
 ## Method
 
 1. Cut the russets into 1/2-inch sticks. Soak 30 min, dry very well, and toss with salt, garlic powder and paprika.
 2. Bake on parchment at 425 °F for 35–40 min, flipping once, until crisp. There is no oil or spray.
-3. Serve with 2 Tbsp of B's quick homemade ketchup (its ingredients are prorated below).
+3. Stir the tomato paste, vinegar and brown sugar into a quick ketchup and split it evenly between the 2 servings. This is its own three-ingredient ketchup, not the full Homemade Ketchup recipe (A108).
 
 **How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 2 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 
-- **ketchup share: tomato paste canned** — no-salt-added tomato paste, 0 g fat, no oil
+- **2 Tbsp + 2 tsp no-salt-added tomato paste (42 g)** — no-salt-added tomato paste, 0 g fat, no oil
+
+## Auditor changes vs. the submitted version
+
+- User rules v2: retitled from “No-Oil Oven 'Fries' with Homemade Ketchup”.
 
 ## Notes
 
-- The 2 Tbsp ketchup is the prorated share of B's Quick Homemade Ketchup and is counted.
+- The quick ketchup here is its own three-ingredient sauce (tomato paste, vinegar, brown sugar), all counted; it is not the full Homemade Ketchup recipe (A108).
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -62,9 +66,9 @@ Handling:
 | 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/2 tsp garlic powder (1.6 g) | 1.6 | Spices, garlic powder (`02020`) | 0.73 | 0.012 |
 | scant 1/4 tsp paprika (0.5 g) | 0.5 | Spices, paprika (`02028`) | 12.89 | 0.064 |
-| ketchup share: tomato paste canned, paste (42 g) | 42.0 | Tomato products, canned, paste, without salt added (`11546`) | 0.47 | 0.197 |
-| ketchup share: vinegar (11 g) | 11.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| ketchup share: brown sugar (4.5 g) | 4.5 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 2 Tbsp + 2 tsp no-salt-added tomato paste (42 g) | 42.0 | Tomato products, canned, paste, without salt added (`11546`) | 0.47 | 0.197 |
+| 2 tsp vinegar (11 g) | 11.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 1 tsp brown sugar (4.5 g) | 4.5 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | **Whole batch** | **461** | | | **0.594** |
 | **Per serving (÷ 2)** | **≈ 231** raw input | | | **0.297** |
 

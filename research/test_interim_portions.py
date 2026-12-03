@@ -23,11 +23,14 @@ class InterimPortionTests(unittest.TestCase):
                 elif page.name == 'smoky-split-pea-and-potato-soup-with-whole-wheat-pita.md':
                     self.assertIn('1/2 of the cooked soup by weight + 1/2 pita (32 g)', text)
                     self.assertIn('Weigh the cooked soup alone', text)
+                elif page.name == 'ginger-pollock-fish-balls-with-tamari-lime-dip.md':
+                    self.assertIn('half the cooked balls by weight', text)
+                    self.assertIn('the simmered dip into 2 equal shares by weight', text)
                 else:
                     self.assertIn(f'1/{n} of the whole batch (by finished weight', text)
                     self.assertRegex(text, rf'\*\*How to portion[^\n]*1/{n}')
                 self.assertNotRegex(text, r'\*\*One serving is\*\* \|[^\n]*≈\s*\d+\s*g')
-        self.assertEqual(count, 222)
+        self.assertEqual(count, 223)
 
     def test_local_markdown_links_resolve(self):
         pages = [ROOT / 'README.md']

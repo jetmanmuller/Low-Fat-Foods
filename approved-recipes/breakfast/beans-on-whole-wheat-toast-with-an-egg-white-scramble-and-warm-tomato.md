@@ -1,6 +1,6 @@
 # Beans on Whole-Wheat Toast with an Egg-White Scramble & Warm Tomato
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `071bdbf`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -32,7 +32,7 @@
 
 1. Heat the vegetarian baked beans in a small pan until bubbling all the way through (165 °F).
 2. Scrub the produce under running water with a clean brush. Halve the tomato and warm it cut-side down in a nonstick pan (no oil), 3–4 min.
-3. Scramble the egg whites with the pepper and salt in the same pan until fully set and 160 °F.
+3. Move the warm tomato to the plate. In a separate clean nonstick pan (no oil), scramble the egg whites with the pepper and salt until fully set and 160 °F on a thermometer, so raw white never touches the tomato (A105/D71).
 4. Toast the bread and spoon the beans over it; serve with the eggs and tomato.
 
 ## Label checks (when shopping)
