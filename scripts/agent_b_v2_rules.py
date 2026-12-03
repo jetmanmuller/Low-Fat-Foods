@@ -21,6 +21,8 @@ How B applies this:
 """
 from __future__ import annotations
 
+import re
+
 MEAL_MAX_G = 3.00   # "at most 3 grams of fat per meal": inclusive
 SNACK_MAX_G = 1.00  # "1 gram per snack/dessert/etc.": inclusive
 
@@ -37,35 +39,22 @@ SCRUB = {
     "11482": "acorn squash", "11485": "butternut squash", "11493": "spaghetti squash", "11507": "sweet potato",
     "11508": "sweet potato (baked)", "11510": "sweet potato (boiled)", "11529": "tomato",
     "11527": "green tomato", "11603": "jicama (peeled)", "09266": "pineapple (rind cut off)",
+    # Standard v4 (#User 2026-12-03T20:44:14Z): watermelon and honeydew are allowed (easily cleaned rind)
+    "09326": "watermelon (rind scrubbed)", "09184": "honeydew (rind scrubbed)",
+    "11564": "turnip (peeled)",
 }
 
+# Still borderline (pending the user / care team). The v4 many-part produce (cabbage, bok choy, celery, scallions,
+# leeks, grapes, cherries, asparagus, okra, fresh or frozen green beans and peas, snow peas, raisins, dried
+# cranberries) moved to NOT on 2026-12-03T20:44:14Z; watermelon and honeydew moved to SCRUB.
 BORDERLINE = {
-    "09326": "watermelon: smooth rind that can be scrubbed, but melons are a classic risk food",
-    "09184": "honeydew: smooth rind, but melons are a classic risk food",
-    "11143": "celery: grooved stalks are harder to scrub",
-    "11052": "fresh green beans: small, rinse rather than scrub",
-    "11300": "snow peas: small, rinse rather than scrub",
-    "11011": "asparagus: tips can trap grit",
-    "09132": "grapes: smooth but small and in clusters",
-    "09078": "fresh cranberries: firm and smooth, but they are berries",
     "11487": "frozen butternut cubes: frozen, so they can't be scrubbed (commercially blanched)",
-    "11280": "frozen okra: frozen, can't be scrubbed",
-    "11313": "frozen peas: frozen, can't be scrubbed",
-    "09291": "prunes (dried fruit, can't be scrubbed)", "09298": "raisins (dried fruit)",
+    "09291": "prunes (dried fruit, can't be scrubbed)",
     "09032": "dried apricots (dried fruit)",
     "09152": "fresh-squeezed lemon juice: from a scrubbed lemon, but not pasteurized",
     "09160": "fresh-squeezed lime juice: not pasteurized", "09206": "fresh-squeezed orange juice: not pasteurized",
-    # aligned with E's Standard v2 CHECK class (audit/data/user_rules_v2.csv @dcdf70b)
-    "11109": "cabbage: remove outer leaves and rinse; a tight head is hard to scrub",
-    "11112": "red cabbage: remove outer leaves and rinse",
-    "11116": "bok choy (pak-choi): leafy stalks with soil at the base",
-    "11291": "scallions: leafy tops are hard to scrub",
-    "11246": "leeks: soil between layers; split and rinse",
-    "11278": "okra: fuzzy skin; rinse and rub",
     "09236": "fresh peaches: fuzzy skin; scrub or peel",
     "09148": "kiwi: fuzzy skin; peel",
-    "09070": "cherries: small fruit; rinse well",
-    "09079": "dried cranberries: a commercially dried berry product",
 }
 
 NOT = {
@@ -76,6 +65,13 @@ NOT = {
     "11266": "crimini mushrooms (fresh)", "11260": "white mushrooms (fresh)", "11043": "raw sprouts",
     "11156": "chives", "11165": "cilantro", "02044": "fresh basil", "02045": "fresh dill", "11297": "fresh parsley",
     "02065": "fresh spearmint", "02049": "fresh thyme",
+    # Standard v4 (#User 2026-12-03T20:44:14Z): many-part produce, fresh, frozen, cooked or dried; canned is exempt.
+    # (Dried raisins/cranberries: E65 conservative interim reading, per D89, not an explicit user ban.)
+    "11109": "cabbage", "11112": "red cabbage", "11116": "bok choy", "11143": "celery", "11291": "scallions",
+    "11246": "leeks", "09132": "grapes", "09070": "cherries", "11011": "asparagus", "11278": "okra",
+    "11280": "frozen okra", "11052": "fresh green beans", "11300": "snow peas", "11313": "frozen peas",
+    "11312": "frozen peas (cooked)", "11304": "fresh green peas", "11098": "Brussels sprouts", "09078": "fresh cranberries",
+    "09298": "raisins (interim)", "09079": "dried cranberries (interim)",
 }
 
 # NOT item -> (replacement SR28 description, gram factor, note)
@@ -104,16 +100,35 @@ SWAPS = {
     "09042": ("Raspberries, canned, red, heavy syrup pack, solids and liquids", 1.0, "canned raspberries"),
     "11233": ("Spinach, canned, regular pack, drained solids", 0.5, "canned spinach, half the weight"),
     "11147": ("Spinach, canned, regular pack, drained solids", 0.5, "canned spinach, half the weight"),
+    # v4 swaps, following E65's table
+    "11109": ("Turnips, raw", 1.0, "peeled turnip"), "11112": ("Peppers, sweet, red, raw", 1.0, "red bell pepper"),
+    "11116": ("Squash, summer, zucchini, includes skin, raw", 1.0, "zucchini"),
+    "11011": ("Squash, summer, zucchini, includes skin, raw", 1.0, "zucchini"),
+    "11278": ("Squash, summer, zucchini, includes skin, raw", 1.0, "zucchini"),
+    "11280": ("Squash, summer, zucchini, includes skin, raw", 1.0, "zucchini"),
+    "11098": ("Squash, summer, zucchini, includes skin, raw", 1.0, "zucchini"),
+    "11143": ("Peppers, sweet, green, raw", 1.0, "green bell pepper"),
+    "11291": ("Onions, raw", 1.0, "onion"), "11246": ("Onions, raw", 1.0, "onion"),
+    "11052": ("Beans, snap, green, canned, regular pack, drained solids", 1.0, "canned green beans"),
+    "11300": ("Peppers, sweet, red, raw", 1.0, "red bell pepper strips"),
+    "11313": ("Peas, green, canned, no salt added, drained solids", 1.0, "canned no-salt peas"),
+    "11312": ("Peas, green, canned, no salt added, drained solids", 1.0, "canned no-salt peas"),
+    "11304": ("Peas, green, canned, no salt added, drained solids", 1.0, "canned no-salt peas"),
+    "09132": ("Pineapple, canned, juice pack, drained", 1.0, "canned pineapple"),
+    "09070": ("Cherries, sweet, canned, juice pack, solids and liquids", 1.0, "canned sweet cherries"),
+    "09078": ("Cranberry sauce, canned, sweetened", 1.0, "canned cranberry sauce"),
+    "09298": ("Apricots, dried, sulfured, uncooked", 1.0, "chopped dried apricots"),
+    "09079": ("Apricots, dried, sulfured, uncooked", 1.0, "chopped dried apricots"),
 }
 
 # Non-produce items that are allowed under "assume all other ingredients are OK", but that the user
 # should double-check with the care team. NDB -> reason.
 # Standard v3 (#User decisions, issue #1, 2026-12-03T18:14:54Z; E53/E54): fat-free cottage cheese, cream cheese and
 # yogurt, honey, fish, jarred salsa, water-packed tuna and cooked meat are APPROVED, so they are no longer listed here.
+# Standard v4 (#User 20:44:14Z) also approved packaged spices and herbs, local tap water, sealed pasteurized fat-free
+# sour cream (01180), sealed pasteurized nonfat mozzarella (42304), paper-filtered coffee (14209) and sealed commercial
+# hard fat-free ice cream (19867). Their 0.5 g/100 g fat sensitivity floors stay (that is fat screening, not permission).
 DOUBLE_CHECK = {
-    "42304": "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized",
-    "01180": "fat-free sour cream: pasteurized cultured dairy",
-    "19867": "fat-free ice cream: must be a sealed commercial carton, not soft-serve; SR28 lists 0 g, but it is screened at 0.5 g/100 g for product variation",
     "19165": "cocoa powder: 13.7 % fat, so it is portioned carefully; its fat is mostly stearic acid, but it counts in full",
 }
 
@@ -127,6 +142,11 @@ V3_NO = {
     "11439": "sauerkraut", "01123": "whole egg (whites or substitute only)", "01125": "egg yolk",
     "07977": "ham (deli/cured pork)", "10130": "Canadian bacon (cured pork)",
 }
+
+
+# E66 rules_v2._V4_MANY (canned forms exempt)
+V4_MANY = re.compile(r"^(cabbage|celery,|onions, spring|scallion|leeks|grapes,|cherries|asparagus|beans, snap|"
+                     r"peas, edible-podded|peas, green(?!, split)|okra|brussels|raisins|currants|cranberries)", re.I)
 
 
 def v3_no_reason(ndb: str, desc: str) -> str | None:
@@ -146,6 +166,8 @@ def v3_no_reason(ndb: str, desc: str) -> str | None:
         return "deli or processed meat other than chicken or turkey"
     if ndb.startswith("10") and any(w in d for w in ("cured", "ham", "bacon", "sausage")):
         return "cured pork"
+    if ndb[:2] in ("09", "11") and V4_MANY.search(d) and "canned" not in d:
+        return "many-part produce (or a dried or frozen form of it), user decision 20:44Z"
     return None
 
 

@@ -9,7 +9,7 @@ Lean white fish, egg whites, nonfat dairy and canned beans give the most protein
 pork tenderloin fit a meal only at about 3 oz. Oats, corn tortillas and bread are fine in a meal but cost a lot of a snack's budget.
 Ingredients marked ⚠️ are on the double-check list.
 
-## Lean fish & shellfish
+## Lean fish
 
 | Food | Serving | Fat g | % of 3 g meal | % of 1 g snack | Sat g | Chol mg | Protein g | kcal | Protein g per g fat |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -23,10 +23,6 @@ Ingredients marked ⚠️ are on the double-check list.
 | Fish, halibut, Atlantic and Pacific, raw (15036) | 4 oz raw | 1.50 | 50 % | 150 % | 0.33 | 55 | 21.0 | 103 | 14.0 |
 | Fish, tilapia, raw (15261) | 4 oz raw | 1.92 | 64 % | 192 % | 0.66 | 56 | 22.7 | 108 | 11.8 |
 | Fish, tuna, light, canned in water, drained solids (15121) | 4 oz drained (1 can ≈ 4 oz) | 1.08 | 36 % | 108 % | 0.24 | 41 | 22.0 | 97 | 20.3 |
-| Mollusks, scallop, mixed species, raw (15172) | 4 oz raw | 0.55 | 18 % | 55 % | 0.14 | 27 | 13.6 | 78 | 24.6 |
-| Crustaceans, shrimp, mixed species, raw (may have been previously frozen) (15149) | 4 oz raw | 1.14 | 38 % | 114 % | 0.29 | 142 | 15.4 | 80 | 13.5 |
-| Crustaceans, crab, alaska king, raw (15136) | 4 oz raw | 0.68 | 23 % | 68 % | 0.10 | 47 | 20.7 | 95 | 30.5 |
-| Crustaceans, lobster, northern, raw (15147) | 4 oz raw | 0.85 | 28 % | 85 % | 0.20 | 144 | 18.7 | 87 | 22.0 |
 | Fish, Salmon, pink, canned, drained solids, without skin and bones (15265) | 3 oz drained | 3.58 | 119 % | 358 % | 0.64 | 71 | 20.9 | 116 | 5.8 |
 
 ## Poultry & meat
@@ -43,18 +39,15 @@ Ingredients marked ⚠️ are on the double-check list.
 | Food | Serving | Fat g | % of 3 g meal | % of 1 g snack | Sat g | Chol mg | Protein g | kcal | Protein g per g fat |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Egg, white, raw, fresh (01124) | 3 large whites | 0.17 | 6 % | 17 % | 0.00 | 0 | 10.9 | 52 | 64.1 |
-| Egg, whole, raw, fresh (01123) | 1 large egg | 4.75 | 158 % | 476 % | 1.56 | 186 | 6.3 | 72 | 1.3 |
 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 1 cup | 0.20 | 7 % | 20 % | 0.14 | 5 | 8.3 | 83 | 42.1 |
 | Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D (01082) | 1 cup | 2.37 | 79 % | 237 % | 1.54 | 12 | 8.2 | 102 | 3.5 |
 | Yogurt, Greek, plain, nonfat (01256) | 6 oz | 0.66 | 22 % | 66 % | 0.20 | 8 | 17.3 | 100 | 26.1 |
 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (01118) | 1 cup | 0.41 | 14 % | 41 % | 0.26 | 5 | 13.0 | 127 | 31.8 |
 | Cheese, cottage, nonfat, uncreamed, dry, large or small curd (01014) | 1/2 cup | 0.33 | 11 % | 33 % | 0.19 | 8 | 11.7 | 81 | 35.7 |
-| Cheese, cottage, lowfat, 1% milkfat (01016) | 1/2 cup | 1.15 | 38 % | 115 % | 0.73 | 5 | 14.0 | 81 | 12.1 |
-| Cheese, mozzarella, nonfat (42304) ⚠️ | 1 oz | 0.00 | 0 % | 0 % | 0.00 | 5 | 8.9 | 39 | — |
+| Cheese, mozzarella, nonfat (42304) | 1 oz | 0.00 | 0 % | 0 % | 0.00 | 5 | 8.9 | 39 | — |
 | Cheese, cream, fat free (01186) | 2 Tbsp | 0.30 | 10 % | 30 % | 0.19 | 4 | 4.7 | 32 | 15.7 |
-| Sour cream, fat free (01180) ⚠️ | 2 Tbsp | 0.00 | 0 % | 0 % | 0.00 | 3 | 0.9 | 22 | — |
-| Ice creams, vanilla, fat free (19867) ⚠️ | 1/2 cup | 0.00 | 0 % | 0 % | 0.00 | 0 | 3.0 | 91 | — |
-| Cheese, mozzarella, part skim milk (01028) | 1 oz | 4.46 | 149 % | 446 % | 2.83 | 18 | 6.8 | 71 | 1.5 |
+| Sour cream, fat free (01180) | 2 Tbsp | 0.00 | 0 % | 0 % | 0.00 | 3 | 0.9 | 22 | — |
+| Ice creams, vanilla, fat free (19867) | 1/2 cup | 0.00 | 0 % | 0 % | 0.00 | 0 | 3.0 | 91 | — |
 
 ## Beans & lentils
 
@@ -155,11 +148,10 @@ Ingredients marked ⚠️ are on the double-check list.
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Oil, olive, salad or cooking (04053) | 1 tsp | 4.50 | 150 % | 450 % | 0.62 | 0 | 0.0 | 40 | — |
 | Avocados, raw, all commercial varieties (09037) | 2 Tbsp mashed | 4.40 | 147 % | 440 % | 0.64 | 0 | 0.6 | 48 | 0.1 |
-| Peanut butter, smooth style, without salt (16398) | 1 Tbsp | 8.22 | 274 % | 822 % | 1.65 | 0 | 3.6 | 96 | 0.4 |
 
 ## Produce rule (user update)
 
-- **Allowed: scrub-clean whole produce.** acorn squash, apple, apple (peeled), baked potato, baked russet potato, banana (peeled), beet, boiled potato, butternut squash, carrot, cucumber, cucumber (peeled), daikon radish, eggplant, garlic (peeled), ginger root (scrubbed/peeled), green bell pepper, green chili pepper, green tomato, jalapeño, jicama (peeled), kohlrabi (peeled), lemon peel (from a scrubbed lemon), mango (smooth skin, peeled), onion (peeled), orange (peeled), orange peel (from a scrubbed orange), parsnip, pear, pineapple (rind cut off), potato, radish, red bell pepper, red potato, russet potato, rutabaga, spaghetti squash, sweet potato, sweet potato (baked), sweet potato (boiled), tomato, white potato, zucchini.
+- **Allowed: scrub-clean whole produce.** acorn squash, apple, apple (peeled), baked potato, baked russet potato, banana (peeled), beet, boiled potato, butternut squash, carrot, cucumber, cucumber (peeled), daikon radish, eggplant, garlic (peeled), ginger root (scrubbed/peeled), green bell pepper, green chili pepper, green tomato, honeydew (rind scrubbed), jalapeño, jicama (peeled), kohlrabi (peeled), lemon peel (from a scrubbed lemon), mango (smooth skin, peeled), onion (peeled), orange (peeled), orange peel (from a scrubbed orange), parsnip, pear, pineapple (rind cut off), potato, radish, red bell pepper, red potato, russet potato, rutabaga, spaghetti squash, sweet potato, sweet potato (baked), sweet potato (boiled), tomato, turnip (peeled), watermelon (rind scrubbed), white potato, zucchini.
 - **Allowed: canned fruit and vegetables, and pasteurized juices.**
-- **Not allowed: hard-to-clean produce, fresh or frozen.** Swiss chard, blackberries, blueberries, broccoli, cantaloupe (netted rind), cauliflower, chives, cilantro, crimini mushrooms (fresh), fresh basil, fresh dill, fresh parsley, fresh spearmint, fresh thyme, frozen blueberries, frozen broccoli, frozen strawberries, iceberg lettuce, kale, raspberries, raw sprouts, spinach (fresh), strawberries, white mushrooms (fresh). Use the canned or dried swaps in the reclassification file.
-- **Borderline: we allow these, but they are on the double-check list.** asparagus, bok choy (pak-choi), cabbage, celery, cherries, dried apricots (dried fruit), dried cranberries, fresh cranberries, fresh green beans, fresh peaches, fresh-squeezed lemon juice, fresh-squeezed lime juice, fresh-squeezed orange juice, frozen butternut cubes, frozen okra, frozen peas, grapes, honeydew, kiwi, leeks, okra, prunes (dried fruit, can't be scrubbed), raisins (dried fruit), red cabbage, scallions, snow peas, watermelon.
+- **Not allowed: hard-to-clean produce, fresh or frozen.** Brussels sprouts, Swiss chard, asparagus, blackberries, blueberries, bok choy, broccoli, cabbage, cantaloupe (netted rind), cauliflower, celery, cherries, chives, cilantro, crimini mushrooms (fresh), dried cranberries (interim), fresh basil, fresh cranberries, fresh dill, fresh green beans, fresh green peas, fresh parsley, fresh spearmint, fresh thyme, frozen blueberries, frozen broccoli, frozen okra, frozen peas, frozen peas (cooked), frozen strawberries, grapes, iceberg lettuce, kale, leeks, okra, raisins (interim), raspberries, raw sprouts, red cabbage, scallions, snow peas, spinach (fresh), strawberries, white mushrooms (fresh). Use the canned or dried swaps in the reclassification file.
+- **Borderline: we allow these, but they are on the double-check list.** dried apricots (dried fruit), fresh peaches, fresh-squeezed lemon juice, fresh-squeezed lime juice, fresh-squeezed orange juice, frozen butternut cubes, kiwi, prunes (dried fruit, can't be scrubbed).

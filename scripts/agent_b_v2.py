@@ -117,7 +117,7 @@ def recipes_v2(by_desc, nut):
             errors.append(f"{r['name']}: not-allowed produce {bad}")
         v3 = [f"{i[0]} ({why})" for i in r["ingredients"] if (why := v3_no_reason(by_desc[i[0]], i[0]))]
         if v3:
-            errors.append(f"{r['name']}: not allowed under the user's decisions of 18:14Z: {v3}")
+            errors.append(f"{r['name']}: not allowed under the user's decisions (18:14Z / 20:44Z): {v3}")
         out.append(dict(r, per=per, rows=rows, limit=lim, border=border, dc=dc))
     if errors:
         raise SystemExit("v2 check failed:\n" + "\n".join(errors))
@@ -130,7 +130,8 @@ def render_recipes(recs) -> str:
          f"- **Meal: at most {MEAL_MAX_G:.0f} g fat for the whole plate.** Every component listed is counted: protein, starch, vegetables, sauce, bread and fruit.",
          f"- **Snack, dessert or drink: at most {SNACK_MAX_G:.0f} g fat.**",
          "- **Produce:** only fruit and vegetables that are easy to scrub clean, plus canned produce and pasteurized juice. Fresh herbs, berries, broccoli, leafy greens and fresh mushrooms are not used; dried herbs and canned versions stand in for them.",
-         "- **Other ingredients:** lean fish, poultry, pork, egg whites and fat-free dairy are now used. Doubtful items are flagged ⚠️ and collected in [`agent-B-v2-double-check-list.md`](agent-B-v2-double-check-list.md).",
+         "- **Standard v3/v4 (the user's decisions of 18:14Z and 20:44Z):** fish only (no shrimp, crab, scallops or other seafood); egg whites or egg substitute only; deli meat only if low-fat chicken or turkey; cooked lean meat is fine; no nuts or peanuts; no sauerkraut. No many-part produce (cabbage, bok choy, celery, scallions, leeks, grapes, cherries, asparagus, okra, Brussels sprouts, fresh or frozen green beans and peas, snow peas); canned forms stay allowed. Raisins and dried cranberries are out as a conservative interim choice, not an explicit user ban. Watermelon and honeydew are allowed. Packaged spices, tap water, fat-free sour cream, nonfat mozzarella, paper-filtered coffee and hard fat-free ice cream are approved. The generator fails if a recipe contains a banned item. The pages replaced under these rules are E's recounted versions, copied exactly (`scripts/agent_b_v3_overrides.py`).",
+         "- **Other ingredients:** lean fish, lean cooked meat and poultry, egg whites and fat-free dairy are used. Items still uncertain are flagged ⚠️ and collected in [`agent-B-v2-double-check-list.md`](agent-B-v2-double-check-list.md).",
          "",
          "Fat is summed from USDA SR28 values for the exact gram weights, with nothing rounded. Following E's V2-1a, dry pasta, rice, oats, couscous and lentils are also counted on the SR28 cooked basis × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, lentils 2.4), and the higher figure is the one shown and checked. These are estimates, not lab assays, and brands vary, so pick products whose label shows 0 g fat or the lowest fat available. No oil, butter or spray is used.",
          "Because the person has very high cholesterol, saturated fat and cholesterol are shown too, and lean, low-saturated-fat choices are favored.",
@@ -163,40 +164,35 @@ def render_recipes(recs) -> str:
 
 
 # ----------------------------------------------------------------------------- ingredient guide
+# Standard v3/v4 (#User 18:14Z and 20:44Z): shellfish, whole egg, nuts/peanut butter and non-fat-free cheese rows were
+# removed from the guide; fish only, egg whites only, fat-free cottage cheese and nonfat mozzarella.
 GUIDE = [
     # (group, SR28 description, serving grams, serving label)
-    ("Lean fish & shellfish", "Fish, cod, Pacific, raw (may have been previously frozen)", 113, "4 oz raw"),
-    ("Lean fish & shellfish", "Fish, cod, Atlantic, raw", 113, "4 oz raw"),
-    ("Lean fish & shellfish", "Fish, pollock, Alaska, raw (may have been previously frozen)", 113, "4 oz raw"),
-    ("Lean fish & shellfish", "Fish, haddock, raw", 113, "4 oz raw"),
-    ("Lean fish & shellfish", "Fish, mahimahi, raw", 113, "4 oz raw"),
-    ("Lean fish & shellfish", "Fish, pike, northern, raw", 113, "4 oz raw"),
-    ("Lean fish & shellfish", "Fish, grouper, mixed species, raw", 113, "4 oz raw"),
-    ("Lean fish & shellfish", "Fish, halibut, Atlantic and Pacific, raw", 113, "4 oz raw"),
-    ("Lean fish & shellfish", "Fish, tilapia, raw", 113, "4 oz raw"),
-    ("Lean fish & shellfish", "Fish, tuna, light, canned in water, drained solids", 113, "4 oz drained (1 can ≈ 4 oz)"),
-    ("Lean fish & shellfish", "Mollusks, scallop, mixed species, raw", 113, "4 oz raw"),
-    ("Lean fish & shellfish", "Crustaceans, shrimp, mixed species, raw (may have been previously frozen)", 113, "4 oz raw"),
-    ("Lean fish & shellfish", "Crustaceans, crab, alaska king, raw", 113, "4 oz raw"),
-    ("Lean fish & shellfish", "Crustaceans, lobster, northern, raw", 113, "4 oz raw"),
-    ("Lean fish & shellfish", "Fish, Salmon, pink, canned, drained solids, without skin and bones", 85, "3 oz drained"),
+    ("Lean fish", "Fish, cod, Pacific, raw (may have been previously frozen)", 113, "4 oz raw"),
+    ("Lean fish", "Fish, cod, Atlantic, raw", 113, "4 oz raw"),
+    ("Lean fish", "Fish, pollock, Alaska, raw (may have been previously frozen)", 113, "4 oz raw"),
+    ("Lean fish", "Fish, haddock, raw", 113, "4 oz raw"),
+    ("Lean fish", "Fish, mahimahi, raw", 113, "4 oz raw"),
+    ("Lean fish", "Fish, pike, northern, raw", 113, "4 oz raw"),
+    ("Lean fish", "Fish, grouper, mixed species, raw", 113, "4 oz raw"),
+    ("Lean fish", "Fish, halibut, Atlantic and Pacific, raw", 113, "4 oz raw"),
+    ("Lean fish", "Fish, tilapia, raw", 113, "4 oz raw"),
+    ("Lean fish", "Fish, tuna, light, canned in water, drained solids", 113, "4 oz drained (1 can ≈ 4 oz)"),
+    ("Lean fish", "Fish, Salmon, pink, canned, drained solids, without skin and bones", 85, "3 oz drained"),
     ("Poultry & meat", "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw", 85, "3 oz raw"),
     ("Poultry & meat", "Turkey, retail parts, breast, meat only, raw", 85, "3 oz raw"),
     ("Poultry & meat", "Pork, fresh, loin, tenderloin, separable lean only, raw", 85, "3 oz raw"),
     ("Poultry & meat", "Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0\" fat, select, raw", 85, "3 oz raw"),
     ("Eggs & dairy", "Egg, white, raw, fresh", 100, "3 large whites"),
-    ("Eggs & dairy", "Egg, whole, raw, fresh", 50, "1 large egg"),
     ("Eggs & dairy", "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)", 245, "1 cup"),
     ("Eggs & dairy", "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D", 244, "1 cup"),
     ("Eggs & dairy", "Yogurt, Greek, plain, nonfat", 170, "6 oz"),
     ("Eggs & dairy", "Yogurt, plain, skim milk, 13 grams protein per 8 ounce", 227, "1 cup"),
     ("Eggs & dairy", "Cheese, cottage, nonfat, uncreamed, dry, large or small curd", 113, "1/2 cup"),
-    ("Eggs & dairy", "Cheese, cottage, lowfat, 1% milkfat", 113, "1/2 cup"),
     ("Eggs & dairy", "Cheese, mozzarella, nonfat", 28, "1 oz"),
     ("Eggs & dairy", "Cheese, cream, fat free", 30, "2 Tbsp"),
     ("Eggs & dairy", "Sour cream, fat free", 30, "2 Tbsp"),
     ("Eggs & dairy", "Ice creams, vanilla, fat free", 66, "1/2 cup"),
-    ("Eggs & dairy", "Cheese, mozzarella, part skim milk", 28, "1 oz"),
     ("Beans & lentils", "Lentils, raw", 50, "1/4 cup dry (~1/2 cup cooked)"),
     ("Beans & lentils", "Beans, black turtle, mature seeds, canned", 130, "1/2 cup with liquid"),
     ("Beans & lentils", "Beans, white, mature seeds, canned", 130, "1/2 cup with liquid"),
@@ -262,7 +258,6 @@ GUIDE = [
     ("Canned produce (allowed)", "Blueberries, canned, light syrup, drained", 122, "1/2 cup"),
     ("Fats (for scale only)", "Oil, olive, salad or cooking", 4.5, "1 tsp"),
     ("Fats (for scale only)", "Avocados, raw, all commercial varieties", 30, "2 Tbsp mashed"),
-    ("Fats (for scale only)", "Peanut butter, smooth style, without salt", 16, "1 Tbsp"),
 ]
 
 
@@ -403,9 +398,12 @@ def double_check_list(recs, old, gl):
     L += [f"| {n} | {t} |" for n, t in BORDERLINE.items()]
     L += ["", "## Other allowed ingredients worth confirming", "", "| NDB | Item and reason |", "|---|---|"]
     L += [f"| {n} | {t} |" for n, t in DOUBLE_CHECK.items() if not any(k[0] == n for k in used)]
-    L += ["", "## Treated as NOT allowed (hard to scrub clean): tell us if any should be allowed", "",
+    L += ["", "## Not allowed (hard to scrub clean, or many-part produce per your 20:44Z decision)", "",
           ", ".join(sorted(set(NOT.values()))) + ".",
-          "", "Cabbage (with its outer leaves removed) and celery are the most common items people consider fine; say so and we will add them back.", ""]
+          "", "Canned forms of these stay allowed. Raisins and dried cranberries are excluded as a conservative interim choice (your",
+          "20:44Z message did not name dried fruit); say if they should come back. Also not allowed under your 18:14Z decisions:",
+          "shellfish and other non-fish seafood, nuts and peanuts, sauerkraut, whole egg or yolk, and deli meat other than",
+          "low-fat chicken or turkey.", ""]
     (RES / "agent-B-v2-double-check-list.md").write_text("\n".join(L))
 
 

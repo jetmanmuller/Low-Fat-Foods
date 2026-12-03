@@ -446,6 +446,129 @@ V3_REPLACEMENTS = {'Garlic Shrimp Marinara Spaghetti': {'name': 'Garlic Cod Mari
                                               'source': 'E54 94f27c3 '
                                                         'approved-recipes/mains/ginger-cod-and-vegetable-rice.md'}}
 
+# Standard v4 (#User 2026-12-03T20:44:14Z, many-part produce): E66 @4abb915 versions of the 4 B-origin pages that
+# used raisins, scallions or celery, copied verbatim the same way.
+V4_REPLACEMENTS = {'Apple-Raisin Oat Porridge with Greek Yogurt': {'name': 'Apple-Apricot Oat Porridge with Greek Yogurt',
+                                                 'serves': 1,
+                                                 'serving': '1 bowl',
+                                                 'method': ['Scrub the produce under running water with a clean '
+                                                            'brush. Dice the apple (skin on). Simmer it with the '
+                                                            'water, dried apricots, cinnamon and salt for 3 min.',
+                                                            'Stir in the oats and cook 5 min (old-fashioned) or 1–2 '
+                                                            'min (quick), stirring. Top with the Greek yogurt.'],
+                                                 'ingredients': [('Cereals, oats, regular and quick, not fortified, '
+                                                                  'dry',
+                                                                  25,
+                                                                  'scant 1/3 cup dry oats (25 g)'),
+                                                                 ('Beverages, water, tap, municipal',
+                                                                  240,
+                                                                  '1 cup tap water (240 g)'),
+                                                                 ('Apples, raw, with skin',
+                                                                  100,
+                                                                  '1/2 large apple (100 g)'),
+                                                                 ('Apricots, dried, sulfured, uncooked',
+                                                                  10,
+                                                                  '10 g dried apricots, chopped (replaces raisins)'),
+                                                                 ('Spices, cinnamon, ground',
+                                                                  0.5,
+                                                                  '1/4 tsp ground cinnamon (0.5 g)'),
+                                                                 ('Salt, table', 0.3, 'pinch table salt (0.3 g)'),
+                                                                 ('Yogurt, Greek, plain, nonfat',
+                                                                  85,
+                                                                  '1/3 cup nonfat Greek yogurt (85 g)')],
+                                                 'source': 'E66 4abb915 '
+                                                           'approved-recipes/breakfast/apple-apricot-oat-porridge-with-greek-yogurt.md'},
+ 'Ginger Chicken Rice Congee': {'name': 'Ginger Chicken Rice Congee',
+                                'serves': 2,
+                                'serving': 'about 2 cups',
+                                'method': ['Rinse the rice. Simmer it with the broth, water and ginger, partly '
+                                           'covered, for 45–60 min, stirring now and then, until creamy.',
+                                           'Dice the chicken small and stir it in for the last 10 min, until it '
+                                           'reaches 165 °F.',
+                                           'Season with the soy sauce and white pepper and top with the thinly '
+                                           'chopped onion (simmer them 1 min if you prefer them cooked). **How to '
+                                           'portion (A82):** this makes 2 servings, and the fat figures are per '
+                                           'serving. Divide the finished dish evenly: weigh it and serve 1/2 of the '
+                                           'weight, splitting sauces, toppings and liquid evenly too. If the serving '
+                                           'lists separate items (toast, bread, fruit, jam), divide each one by 2 on '
+                                           'its own rather than weighing them together (A102). Cup and count amounts '
+                                           'are approximate. Eating two portions doubles the fat.'],
+                                'ingredients': [('Rice, white, long-grain, regular, raw, enriched',
+                                                 90,
+                                                 '1/2 cup dry rice (90 g)'),
+                                                ('Soup, chicken broth, less/reduced sodium, ready to serve',
+                                                 720,
+                                                 '3 cups reduced-sodium chicken broth (720 g)'),
+                                                ('Beverages, water, tap, municipal', 480, '2 cups tap water (480 g)'),
+                                                ('Ginger root, raw',
+                                                 12,
+                                                 '1-inch piece, peeled and sliced fresh ginger (12 g)'),
+                                                ('Chicken, broiler or fryers, breast, skinless, boneless, meat only, '
+                                                 'raw',
+                                                 120,
+                                                 '4 oz chicken breast (120 g)'),
+                                                ('Soy sauce made from soy and wheat (shoyu)',
+                                                 10,
+                                                 '2 tsp soy sauce made from soy and wheat (shoyu) (10 g)'),
+                                                ('Spices, pepper, white', 0.3, 'pinch white pepper (0.3 g)'),
+                                                ('Onions, raw',
+                                                 20,
+                                                 '20 g onion, peeled and finely chopped (replaces scallions)')],
+                                'source': 'E66 4abb915 approved-recipes/breakfast/ginger-chicken-rice-congee.md'},
+ 'Chicken Noodle Soup': {'name': 'Chicken Noodle Soup',
+                         'serves': 4,
+                         'serving': '~2 cups (1/4 of pot)',
+                         'method': ['Scrub the produce under running water with a clean brush. Dice the carrots, '
+                                    'green pepper and onion. Simmer them with the garlic, thyme and pepper in the '
+                                    'broth, covered, 10 min.',
+                                    'Add the diced chicken and simmer 10 min, until it reaches 165 °F. Add the dry '
+                                    'pasta and simmer 8–10 min until tender. Stir in the parsley. **How to portion '
+                                    '(A82):** this makes 4 servings, and the fat figures are per serving. Divide the '
+                                    'finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, '
+                                    'toppings and liquid evenly too. If the serving lists separate items (toast, '
+                                    'bread, fruit, jam), divide each one by 4 on its own rather than weighing them '
+                                    'together (A102). Cup and count amounts are approximate. Eating two portions '
+                                    'doubles the fat.'],
+                         'ingredients': [('Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw',
+                                          280,
+                                          '10 oz raw chicken breast (280 g)'),
+                                         ('Pasta, dry, enriched',
+                                          160,
+                                          '2 cups dry egg-free noodles or rotini pasta, dry (160 g)'),
+                                         ('Carrots, raw', 150, '2 medium carrots (150 g)'),
+                                         ('Peppers, sweet, green, raw',
+                                          100,
+                                          '100 g green bell pepper, diced (replaces celery)'),
+                                         ('Onions, raw', 150, '1 medium onions (150 g)'),
+                                         ('Garlic, raw', 8, '3 cloves garlic (8 g)'),
+                                         ('Spices, thyme, dried', 0.5, '1/2 tsp dried thyme (0.5 g)'),
+                                         ('Spices, parsley, dried', 1, '1 Tbsp dried parsley (1 g)'),
+                                         ('Spices, pepper, black', 0.3, '1/8 tsp black pepper (0.3 g)'),
+                                         ('Soup, chicken broth, less/reduced sodium, ready to serve',
+                                          1440,
+                                          '6 cups reduced-sodium chicken broth (1440 g)')],
+                         'source': 'E66 4abb915 approved-recipes/soups-and-stews/chicken-noodle-soup.md'},
+ 'Corn Flake, Pretzel & Raisin Crunch Mix': {'name': 'Corn Flake, Pretzel & Apricot Crunch Mix',
+                                             'serves': 1,
+                                             'serving': 'about 1 cup',
+                                             'method': ['Toss the cereal, broken pretzels, dried apricots and '
+                                                        'cinnamon together. Store sealed.'],
+                                             'ingredients': [("Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes",
+                                                              15,
+                                                              '2/3 cup plain corn flakes (15 g)'),
+                                                             ('Snacks, pretzels, hard, plain, salted',
+                                                              10,
+                                                              '5 small twists snacks, pretzels (10 g)'),
+                                                             ('Apricots, dried, sulfured, uncooked',
+                                                              15,
+                                                              '15 g dried apricots, chopped (replaces raisins)'),
+                                                             ('Spices, cinnamon, ground',
+                                                              0.3,
+                                                              'pinch ground cinnamon (0.3 g)')],
+                                             'source': 'E66 4abb915 '
+                                                       'approved-recipes/snacks/corn-flake-pretzel-and-apricot-crunch-mix.md'}}
+V3_REPLACEMENTS.update(V4_REPLACEMENTS)
+
 
 def apply_v3(recipes):
     """Swap each affected recipe (matched by its old name) for the E54 version, keeping kind/category/batch."""

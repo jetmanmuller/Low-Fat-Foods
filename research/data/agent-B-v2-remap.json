@@ -167,6 +167,15 @@
   "fat_g_per_serving_after": 0.462,
   "swaps": [
    {
+    "from_ndb": "11143",
+    "from": "Celery, raw",
+    "from_grams": 101,
+    "to_ndb": "11333",
+    "to": "Peppers, sweet, green, raw",
+    "to_grams": 101.0,
+    "note": "green bell pepper"
+   },
+   {
     "from_ndb": "11457",
     "from": "Spinach, raw",
     "from_grams": 60,
@@ -177,7 +186,6 @@
    }
   ],
   "double_check": [
-   "celery",
    "fresh-squeezed lemon juice"
   ],
   "withdraw_recommended": null,
@@ -195,10 +203,10 @@
     "household": "1 cup chopped"
    },
    {
-    "ndb": "11143",
-    "sr28_description": "Celery, raw",
-    "grams": 101,
-    "household": "1 cup chopped"
+    "ndb": "11333",
+    "sr28_description": "Peppers, sweet, green, raw",
+    "grams": 101.0,
+    "household": "green bell pepper (replaces 1 cup chopped celery)"
    },
    {
     "ndb": "11282",
@@ -244,10 +252,215 @@
    }
   ],
   "method": [
-   "v2 produce swap: spinach (fresh) → canned spinach, half the weight. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "v2 produce swap: celery → green bell pepper; spinach (fresh) → canned spinach, half the weight. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
    "In a pot, 'water-sauté' onion, carrot, celery and garlic in 1/4 cup water for 5 min.",
    "Add cooked lentils (1/2 cup dry ≈ 1 1/2 cups cooked), tomatoes, water and thyme.",
    "Simmer 20 min; stir in spinach and lemon juice. Salt to taste."
+  ]
+ },
+ {
+  "replaces": "Loaded Baked Potato (no butter, no cheese)",
+  "name": "Loaded Baked Potato (no butter, no cheese)",
+  "group": "meals",
+  "course": "snack",
+  "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+  "serves": 1,
+  "serving": "1 potato, topped",
+  "fat_g_per_serving_before": 0.739,
+  "fat_g_per_serving_after": 0.862,
+  "swaps": [
+   {
+    "from_ndb": "11011",
+    "from": "Asparagus, raw",
+    "from_grams": 67,
+    "to_ndb": "11477",
+    "to": "Squash, summer, zucchini, includes skin, raw",
+    "to_grams": 67.0,
+    "note": "zucchini"
+   },
+   {
+    "from_ndb": "11291",
+    "from": "Onions, spring or scallions (includes tops and bulb), raw",
+    "from_grams": 12,
+    "to_ndb": "11282",
+    "to": "Onions, raw",
+    "to_grams": 12.0,
+    "note": "onion"
+   }
+  ],
+  "double_check": [],
+  "withdraw_recommended": null,
+  "ingredients": [
+   {
+    "ndb": "11674",
+    "sr28_description": "Potatoes, baked, flesh and skin, without salt",
+    "grams": 173,
+    "household": "1 medium"
+   },
+   {
+    "ndb": "11477",
+    "sr28_description": "Squash, summer, zucchini, includes skin, raw",
+    "grams": 67.0,
+    "household": "zucchini (replaces 1/2 cup tips, steamed asparagus)"
+   },
+   {
+    "ndb": "01180",
+    "sr28_description": "Sour cream, fat free",
+    "grams": 60,
+    "household": "1/4 cup fat-free sour cream"
+   },
+   {
+    "ndb": "06164",
+    "sr28_description": "Sauce, salsa, ready-to-serve",
+    "grams": 65,
+    "household": "1/4 cup"
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 12.0,
+    "household": "onion (replaces 2 Tbsp scallions)"
+   }
+  ],
+  "method": [
+   "v2 produce swap: asparagus → zucchini; scallions → onion. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "Bake potato at 425 °F for 45–60 min (no oil rub; pierce skin).",
+   "Split, fluff, top with steamed asparagus tips, fat-free sour cream, salsa and scallions."
+  ]
+ },
+ {
+  "replaces": "Cellophane-Noodle Vegetable Stir-Fry (oil-free, soy-free)",
+  "name": "Cellophane-Noodle Vegetable Stir-Fry (oil-free, soy-free)",
+  "group": "meals",
+  "course": "snack",
+  "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+  "serves": 4,
+  "serving": "~1 1/2 cups",
+  "fat_g_per_serving_before": 0.341,
+  "fat_g_per_serving_after": 0.388,
+  "swaps": [
+   {
+    "from_ndb": "11116",
+    "from": "Cabbage, chinese (pak-choi), raw",
+    "from_grams": 140,
+    "to_ndb": "11477",
+    "to": "Squash, summer, zucchini, includes skin, raw",
+    "to_grams": 140.0,
+    "note": "zucchini"
+   },
+   {
+    "from_ndb": "11300",
+    "from": "Peas, edible-podded, raw",
+    "from_grams": 63,
+    "to_ndb": "11821",
+    "to": "Peppers, sweet, red, raw",
+    "to_grams": 63.0,
+    "note": "red bell pepper strips"
+   },
+   {
+    "from_ndb": "11291",
+    "from": "Onions, spring or scallions (includes tops and bulb), raw",
+    "from_grams": 50,
+    "to_ndb": "11282",
+    "to": "Onions, raw",
+    "to_grams": 50.0,
+    "note": "onion"
+   }
+  ],
+  "double_check": [],
+  "withdraw_recommended": null,
+  "ingredients": [
+   {
+    "ndb": "16082",
+    "sr28_description": "Noodles, chinese, cellophane or long rice (mung beans), dehydrated",
+    "grams": 112,
+    "household": "4 oz dry noodles"
+   },
+   {
+    "ndb": "11477",
+    "sr28_description": "Squash, summer, zucchini, includes skin, raw",
+    "grams": 140.0,
+    "household": "zucchini (replaces 2 cups shredded bok choy bok choy)"
+   },
+   {
+    "ndb": "11821",
+    "sr28_description": "Peppers, sweet, red, raw",
+    "grams": 63.0,
+    "household": "red bell pepper strips (replaces 1 cup snow peas snow peas)"
+   },
+   {
+    "ndb": "11821",
+    "sr28_description": "Peppers, sweet, red, raw",
+    "grams": 92,
+    "household": "1 cup sliced"
+   },
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 122,
+    "household": "1 cup strips"
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 50.0,
+    "household": "onion (replaces 1/2 cup scallions)"
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 6,
+    "household": "2 cloves"
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 6,
+    "household": "1 Tbsp grated"
+   },
+   {
+    "ndb": "09273",
+    "sr28_description": "Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid",
+    "grams": 125,
+    "household": "1/2 cup"
+   },
+   {
+    "ndb": "02048",
+    "sr28_description": "Vinegar, cider",
+    "grams": 30,
+    "household": "2 Tbsp"
+   },
+   {
+    "ndb": "19334",
+    "sr28_description": "Sugars, brown",
+    "grams": 9,
+    "household": "2 tsp"
+   },
+   {
+    "ndb": "20027",
+    "sr28_description": "Cornstarch",
+    "grams": 8,
+    "household": "1 Tbsp"
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp"
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 120,
+    "household": "1/2 cup water (sauce + pan)"
+   }
+  ],
+  "method": [
+   "v2 produce swap: bok choy → zucchini; snow peas → red bell pepper strips; scallions → onion. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "Soak dry cellophane (mung-bean) noodles in hot water 10 min; drain.",
+   "Sauce: whisk pineapple juice, cider vinegar, brown sugar, ginger, garlic, cornstarch, fish-sauce-free pinch of salt and 1/4 cup water.",
+   "In a hot nonstick wok, stir-fry vegetables in splashes of water 4–5 min.",
+   "Add noodles and sauce; toss 1–2 min until glossy. Top with scallions. (No tamari/soy sauce, per auditor E.)"
   ]
  },
  {
@@ -380,6 +593,69 @@
    "v2 produce swap: strawberries → canned strawberries; blueberries → canned blueberries. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
    "Bake a boxed angel food cake mix per package (it uses only water — check your box).",
    "Simmer berries, sugar and lemon juice 5 min until saucy. Spoon over slices."
+  ]
+ },
+ {
+  "replaces": "Fat-Free Layered Bean Dip",
+  "name": "Fat-Free Layered Bean Dip",
+  "group": "meals",
+  "course": "snack",
+  "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+  "serves": 8,
+  "serving": "~1/3 cup (88 g), with raw veg dippers",
+  "fat_g_per_serving_before": 0.31,
+  "fat_g_per_serving_after": 0.308,
+  "swaps": [
+   {
+    "from_ndb": "11291",
+    "from": "Onions, spring or scallions (includes tops and bulb), raw",
+    "from_grams": 12,
+    "to_ndb": "11282",
+    "to": "Onions, raw",
+    "to_grams": 12.0,
+    "note": "onion"
+   }
+  ],
+  "double_check": [
+   "fresh-squeezed lime juice"
+  ],
+  "withdraw_recommended": null,
+  "ingredients": [
+   {
+    "ndb": "16172",
+    "sr28_description": "Refried beans, canned, fat-free",
+    "grams": 445,
+    "household": "1 can (16 oz)"
+   },
+   {
+    "ndb": "06164",
+    "sr28_description": "Sauce, salsa, ready-to-serve",
+    "grams": 130,
+    "household": "1/2 cup"
+   },
+   {
+    "ndb": "01118",
+    "sr28_description": "Yogurt, plain, skim milk, 13 grams protein per 8 ounce",
+    "grams": 122,
+    "household": "1/2 cup plain skim yogurt"
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 12.0,
+    "household": "onion (replaces 2 Tbsp scallions)"
+   },
+   {
+    "ndb": "09160",
+    "sr28_description": "Lime juice, raw",
+    "grams": 15,
+    "household": "1 Tbsp"
+   }
+  ],
+  "method": [
+   "v2 produce swap: scallions → onion. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "Spread fat-free refried beans in a dish; layer plain skim yogurt (mixed with lime), then salsa and scallions.",
+   "Serve with raw vegetables (jicama, peppers, cucumber) instead of chips."
   ]
  },
  {
@@ -566,8 +842,7 @@
    }
   ],
   "double_check": [
-   "fresh-squeezed lemon juice",
-   "fat-free sour cream"
+   "fresh-squeezed lemon juice"
   ],
   "withdraw_recommended": null,
   "ingredients": [
@@ -901,6 +1176,61 @@
   ]
  },
  {
+  "replaces": "Fresh Cranberry-Orange Relish",
+  "name": "Fresh Cranberry-Orange Relish",
+  "group": "sauces_drinks_snacks",
+  "course": "snack",
+  "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+  "serves": 10,
+  "serving": "1/4 cup (~50 g)",
+  "fat_g_per_serving_before": 0.064,
+  "fat_g_per_serving_after": 0.071,
+  "swaps": [
+   {
+    "from_ndb": "09078",
+    "from": "Cranberries, raw",
+    "from_grams": 340,
+    "to_ndb": "09081",
+    "to": "Cranberry sauce, canned, sweetened",
+    "to_grams": 340.0,
+    "note": "canned cranberry sauce"
+   }
+  ],
+  "double_check": [],
+  "withdraw_recommended": null,
+  "ingredients": [
+   {
+    "ndb": "09081",
+    "sr28_description": "Cranberry sauce, canned, sweetened",
+    "grams": 340.0,
+    "household": "canned cranberry sauce (replaces 12 oz bag fresh cranberries)"
+   },
+   {
+    "ndb": "09200",
+    "sr28_description": "Oranges, raw, all commercial varieties",
+    "grams": 131,
+    "household": "1 medium orange, flesh"
+   },
+   {
+    "ndb": "09216",
+    "sr28_description": "Orange peel, raw",
+    "grams": 20,
+    "household": "peel of 1 orange"
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 100,
+    "household": "1/2 cup"
+   }
+  ],
+  "method": [
+   "v2 produce swap: fresh cranberries → canned cranberry sauce. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "Pulse the cranberries and the orange (peel included, seeds removed) in a food processor until coarsely chopped.",
+   "Stir in the sugar and rest 1 h. Keeps 1 week."
+  ]
+ },
+ {
   "replaces": "Pico de Gallo",
   "name": "Pico de Gallo",
   "group": "sauces_drinks_snacks",
@@ -1051,8 +1381,17 @@
   "serves": 6,
   "serving": "1/4 cup (~50 g)",
   "fat_g_per_serving_before": 0.078,
-  "fat_g_per_serving_after": 0.093,
+  "fat_g_per_serving_after": 0.085,
   "swaps": [
+   {
+    "from_ndb": "11291",
+    "from": "Onions, spring or scallions (includes tops and bulb), raw",
+    "from_grams": 50,
+    "to_ndb": "11282",
+    "to": "Onions, raw",
+    "to_grams": 50.0,
+    "note": "onion"
+   },
    {
     "from_ndb": "11165",
     "from": "Coriander (cilantro) leaves, raw",
@@ -1064,7 +1403,6 @@
    }
   ],
   "double_check": [
-   "scallions",
    "fresh-squeezed lime juice"
   ],
   "withdraw_recommended": null,
@@ -1082,10 +1420,10 @@
     "household": "1 cup chopped"
    },
    {
-    "ndb": "11291",
-    "sr28_description": "Onions, spring or scallions (includes tops and bulb), raw",
-    "grams": 50,
-    "household": "1/2 cup"
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 50.0,
+    "household": "onion (replaces 1/2 cup scallions)"
    },
    {
     "ndb": "02012",
@@ -1107,7 +1445,7 @@
    }
   ],
   "method": [
-   "v2 produce swap: cilantro → dried cilantro, 1/3 the weight. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "v2 produce swap: scallions → onion; cilantro → dried cilantro, 1/3 the weight. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
    "Blend the green chiles, cucumber, scallions, cilantro, lime and salt to a coarse sauce. No oil."
   ]
  },
@@ -1133,7 +1471,6 @@
    }
   ],
   "double_check": [
-   "watermelon",
    "fresh-squeezed lime juice"
   ],
   "withdraw_recommended": null,
@@ -1294,8 +1631,17 @@
   "serves": 1,
   "serving": "1 1/2 cups",
   "fat_g_per_serving_before": 0.418,
-  "fat_g_per_serving_after": 0.29,
+  "fat_g_per_serving_after": 0.244,
   "swaps": [
+   {
+    "from_ndb": "09132",
+    "from": "Grapes, red or green (European type, such as Thompson seedless), raw",
+    "from_grams": 92,
+    "to_ndb": "09354",
+    "to": "Pineapple, canned, juice pack, drained",
+    "to_grams": 92.0,
+    "note": "canned pineapple"
+   },
    {
     "from_ndb": "09181",
     "from": "Melons, cantaloupe, raw",
@@ -1306,17 +1652,14 @@
     "note": "canned peaches"
    }
   ],
-  "double_check": [
-   "grapes",
-   "honeydew"
-  ],
+  "double_check": [],
   "withdraw_recommended": null,
   "ingredients": [
    {
-    "ndb": "09132",
-    "sr28_description": "Grapes, red or green (European type, such as Thompson seedless), raw",
-    "grams": 92,
-    "household": "~2/3 cup grapes"
+    "ndb": "09354",
+    "sr28_description": "Pineapple, canned, juice pack, drained",
+    "grams": 92.0,
+    "household": "canned pineapple (replaces ~2/3 cup grapes grapes)"
    },
    {
     "ndb": "09184",
@@ -1332,7 +1675,7 @@
    }
   ],
   "method": [
-   "v2 produce swap: cantaloupe (netted rind) → canned peaches. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "v2 produce swap: grapes → canned pineapple; cantaloupe (netted rind) → canned peaches. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
    "Freeze the grapes 2 h. Serve with chilled honeydew and cantaloupe cubes."
   ]
  },
@@ -1409,6 +1752,73 @@
    "Heat a very good nonstick 8-inch pan (no oil or spray). Pour in 3 Tbsp batter and swirl. Cook 1 min, flip, and cook 20 s more. This makes 6.",
    "Fill with sliced strawberries and dust with powdered sugar.",
    "White flour is 0.98 g/100 g. That is why bread and pancakes are hard: one slice of white bread is about 0.9 g."
+  ]
+ },
+ {
+  "replaces": "Cinnamon-Raisin Skim-Milk Rice Pudding",
+  "name": "Cinnamon-Raisin Skim-Milk Rice Pudding",
+  "group": "batch3",
+  "course": "snack",
+  "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+  "serves": 6,
+  "serving": "~2/3 cup",
+  "fat_g_per_serving_before": 0.223,
+  "fat_g_per_serving_after": 0.226,
+  "swaps": [
+   {
+    "from_ndb": "09298",
+    "from": "Raisins, seedless",
+    "from_grams": 36,
+    "to_ndb": "09032",
+    "to": "Apricots, dried, sulfured, uncooked",
+    "to_grams": 36.0,
+    "note": "chopped dried apricots"
+   }
+  ],
+  "double_check": [],
+  "withdraw_recommended": null,
+  "ingredients": [
+   {
+    "ndb": "20053",
+    "sr28_description": "Rice, white, short-grain, enriched, cooked",
+    "grams": 300,
+    "household": "~1 3/4 cups cooked"
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 732,
+    "household": "3 cups"
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 50,
+    "household": "1/4 cup"
+   },
+   {
+    "ndb": "09032",
+    "sr28_description": "Apricots, dried, sulfured, uncooked",
+    "grams": 36.0,
+    "household": "chopped dried apricots (replaces 1/4 cup raisins (interim))"
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 1.3,
+    "household": "1/2 tsp"
+   },
+   {
+    "ndb": "02050",
+    "sr28_description": "Vanilla extract",
+    "grams": 4.2,
+    "household": "1 tsp"
+   }
+  ],
+  "method": [
+   "v2 produce swap: raisins (interim) → chopped dried apricots. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "Simmer cooked short-grain rice with skim milk and sugar, stirring often, 25 min until creamy.",
+   "Stir in the raisins, cinnamon and vanilla. Serve warm or cold."
   ]
  },
  {
@@ -1512,8 +1922,17 @@
   "serves": 5,
   "serving": "~1 1/4 cups",
   "fat_g_per_serving_before": 0.293,
-  "fat_g_per_serving_after": 0.287,
+  "fat_g_per_serving_after": 0.216,
   "swaps": [
+   {
+    "from_ndb": "11246",
+    "from": "Leeks, (bulb and lower leaf-portion), raw",
+    "from_grams": 178,
+    "to_ndb": "11282",
+    "to": "Onions, raw",
+    "to_grams": 178.0,
+    "note": "onion"
+   },
    {
     "from_ndb": "11156",
     "from": "Chives, raw",
@@ -1524,9 +1943,7 @@
     "note": "onion powder, 1/4 the weight"
    }
   ],
-  "double_check": [
-   "leeks"
-  ],
+  "double_check": [],
   "withdraw_recommended": null,
   "ingredients": [
    {
@@ -1536,10 +1953,10 @@
     "household": "4 medium, peeled & cubed"
    },
    {
-    "ndb": "11246",
-    "sr28_description": "Leeks, (bulb and lower leaf-portion), raw",
-    "grams": 178,
-    "household": "2 leeks, white & light green, sliced"
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 178.0,
+    "household": "onion (replaces 2 leeks, white & light green, sliced leeks)"
    },
    {
     "ndb": "11282",
@@ -1579,7 +1996,7 @@
    }
   ],
   "method": [
-   "v2 produce swap: chives → onion powder, 1/4 the weight. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "v2 produce swap: leeks → onion; chives → onion powder, 1/4 the weight. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
    "Simmer the potatoes, leeks and onion in the water 20 min until soft.",
    "Purée half the soup and stir in the skim milk, then reheat without boiling.",
    "Season with salt and white pepper and top with chives."
@@ -1597,6 +2014,15 @@
   "fat_g_per_serving_after": 0.457,
   "swaps": [
    {
+    "from_ndb": "11109",
+    "from": "Cabbage, raw",
+    "from_grams": 280,
+    "to_ndb": "11564",
+    "to": "Turnips, raw",
+    "to_grams": 280.0,
+    "note": "peeled turnip"
+   },
+   {
     "from_ndb": "02045",
     "from": "Dill weed, fresh",
     "from_grams": 4,
@@ -1606,10 +2032,7 @@
     "note": "dried dill, 1/3 the weight"
    }
   ],
-  "double_check": [
-   "cabbage",
-   "fat-free sour cream"
-  ],
+  "double_check": [],
   "withdraw_recommended": null,
   "ingredients": [
    {
@@ -1619,10 +2042,10 @@
     "household": "3 medium, grated"
    },
    {
-    "ndb": "11109",
-    "sr28_description": "Cabbage, raw",
-    "grams": 280,
-    "household": "4 cups shredded"
+    "ndb": "11564",
+    "sr28_description": "Turnips, raw",
+    "grams": 280.0,
+    "household": "peeled turnip (replaces 4 cups shredded cabbage)"
    },
    {
     "ndb": "11124",
@@ -1686,9 +2109,203 @@
    }
   ],
   "method": [
-   "v2 produce swap: fresh dill → dried dill, 1/3 the weight. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "v2 produce swap: cabbage → peeled turnip; fresh dill → dried dill, 1/3 the weight. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
    "Simmer the beets, carrots, potato and onion in the water 20 min. Add the cabbage, tomato paste, sugar and vinegar and simmer 15 min more.",
    "Season, then top with fat-free sour cream and fresh dill."
+  ]
+ },
+ {
+  "replaces": "Oil-Free Vegetable 'Fried' Rice with Egg Whites",
+  "name": "Oil-Free Vegetable 'Fried' Rice with Egg Whites",
+  "group": "batch3",
+  "course": "snack",
+  "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+  "serves": 5,
+  "serving": "~1 cup",
+  "fat_g_per_serving_before": 0.412,
+  "fat_g_per_serving_after": 0.424,
+  "swaps": [
+   {
+    "from_ndb": "11313",
+    "from": "Peas, green, frozen, cooked, boiled, drained, without salt",
+    "from_grams": 134,
+    "to_ndb": "11813",
+    "to": "Peas, green, canned, no salt added, drained solids",
+    "to_grams": 134.0,
+    "note": "canned no-salt peas"
+   },
+   {
+    "from_ndb": "11291",
+    "from": "Onions, spring or scallions (includes tops and bulb), raw",
+    "from_grams": 50,
+    "to_ndb": "11282",
+    "to": "Onions, raw",
+    "to_grams": 50.0,
+    "note": "onion"
+   }
+  ],
+  "double_check": [],
+  "withdraw_recommended": null,
+  "ingredients": [
+   {
+    "ndb": "20053",
+    "sr28_description": "Rice, white, short-grain, enriched, cooked",
+    "grams": 474,
+    "household": "3 cups cooked"
+   },
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 132,
+    "household": "4 large egg whites"
+   },
+   {
+    "ndb": "11813",
+    "sr28_description": "Peas, green, canned, no salt added, drained solids",
+    "grams": 134.0,
+    "household": "canned no-salt peas (replaces ~3/4 cup frozen peas)"
+   },
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 128,
+    "household": "1 cup diced"
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 50.0,
+    "household": "onion (replaces 1/2 cup scallions)"
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 6,
+    "household": "2 cloves"
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 6,
+    "household": "1 Tbsp grated"
+   },
+   {
+    "ndb": "16424",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "grams": 32,
+    "household": "2 Tbsp low-sodium soy sauce"
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 45,
+    "household": "3 Tbsp water for the wok"
+   }
+  ],
+  "method": [
+   "v2 produce swap: frozen peas → canned no-salt peas; scallions → onion. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "Use cold, day-old short-grain rice. Scramble the whites in a dry nonstick wok and set aside.",
+   "Stir-fry the carrots, peas, garlic and ginger with splashes of water 3 min. Add the rice and low-sodium shoyu and toss until hot.",
+   "Fold in the egg and scallions.",
+   "Low-sodium shoyu is counted at 0.30 g/100 g (allowed per E3)."
+  ]
+ },
+ {
+  "replaces": "Rice & Adzuki Stuffed Cabbage Rolls",
+  "name": "Rice & Adzuki Stuffed Cabbage Rolls",
+  "group": "batch3",
+  "course": "snack",
+  "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+  "serves": 6,
+  "serving": "2 small rolls with sauce",
+  "fat_g_per_serving_before": 0.395,
+  "fat_g_per_serving_after": 0.395,
+  "swaps": [
+   {
+    "from_ndb": "11109",
+    "from": "Cabbage, raw",
+    "from_grams": 240,
+    "to_ndb": "11564",
+    "to": "Turnips, raw",
+    "to_grams": 240.0,
+    "note": "peeled turnip"
+   }
+  ],
+  "double_check": [],
+  "withdraw_recommended": null,
+  "ingredients": [
+   {
+    "ndb": "11564",
+    "sr28_description": "Turnips, raw",
+    "grams": 240.0,
+    "household": "peeled turnip (replaces 12 large leaves cabbage)"
+   },
+   {
+    "ndb": "20045",
+    "sr28_description": "Rice, white, long-grain, regular, enriched, cooked",
+    "grams": 316,
+    "household": "2 cups cooked"
+   },
+   {
+    "ndb": "16002",
+    "sr28_description": "Beans, adzuki, mature seeds, cooked, boiled, without salt",
+    "grams": 115,
+    "household": "1/2 cup cooked"
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 80,
+    "household": "1/2 cup minced"
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 6,
+    "household": "2 cloves"
+   },
+   {
+    "ndb": "02028",
+    "sr28_description": "Spices, paprika",
+    "grams": 1.15,
+    "household": "1/2 tsp"
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp"
+   },
+   {
+    "ndb": "11549",
+    "sr28_description": "Tomato products, canned, sauce",
+    "grams": 245,
+    "household": "1 cup"
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 120,
+    "household": "1/2 cup"
+   },
+   {
+    "ndb": "02048",
+    "sr28_description": "Vinegar, cider",
+    "grams": 15,
+    "household": "1 Tbsp"
+   },
+   {
+    "ndb": "19334",
+    "sr28_description": "Sugars, brown",
+    "grams": 9,
+    "household": "2 tsp"
+   }
+  ],
+  "method": [
+   "v2 produce swap: cabbage → peeled turnip. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "Blanch 12 cabbage leaves 2 min. Mix the rice, adzuki beans, onion, garlic, paprika and salt.",
+   "Roll about 1/4 cup of filling in each leaf and pack the rolls seam-down in a dish.",
+   "Pour over the tomato sauce thinned with water and the vinegar, plus the brown sugar. Cover and bake at 350 °F for 45 min."
   ]
  },
  {
@@ -1721,9 +2338,7 @@
     "note": "onion powder, 1/4 the weight"
    }
   ],
-  "double_check": [
-   "fat-free sour cream"
-  ],
+  "double_check": [],
   "withdraw_recommended": null,
   "ingredients": [
    {
@@ -1773,6 +2388,75 @@
    "v2 produce swap: cauliflower → potato; chives → onion powder, 1/4 the weight. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
    "Boil the potatoes, cauliflower and garlic cloves together 18 min, then drain.",
    "Mash with hot skim milk and fat-free sour cream. Season with salt and chives."
+  ]
+ },
+ {
+  "replaces": "Lemon-Garlic Steamed Green Beans",
+  "name": "Lemon-Garlic Steamed Green Beans",
+  "group": "batch3",
+  "course": "snack",
+  "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+  "serves": 6,
+  "serving": "~3/4 cup",
+  "fat_g_per_serving_before": 0.183,
+  "fat_g_per_serving_after": 0.326,
+  "swaps": [
+   {
+    "from_ndb": "11052",
+    "from": "Beans, snap, green, raw",
+    "from_grams": 450,
+    "to_ndb": "11056",
+    "to": "Beans, snap, green, canned, regular pack, drained solids",
+    "to_grams": 450.0,
+    "note": "canned green beans"
+   }
+  ],
+  "double_check": [
+   "fresh-squeezed lemon juice"
+  ],
+  "withdraw_recommended": null,
+  "ingredients": [
+   {
+    "ndb": "11056",
+    "sr28_description": "Beans, snap, green, canned, regular pack, drained solids",
+    "grams": 450.0,
+    "household": "canned green beans (replaces 1 lb fresh green beans)"
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 6,
+    "household": "2 cloves"
+   },
+   {
+    "ndb": "09152",
+    "sr28_description": "Lemon juice, raw",
+    "grams": 30,
+    "household": "2 Tbsp"
+   },
+   {
+    "ndb": "09156",
+    "sr28_description": "Lemon peel, raw",
+    "grams": 2,
+    "household": "1 tsp zest"
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp"
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 30,
+    "household": "2 Tbsp"
+   }
+  ],
+  "method": [
+   "v2 produce swap: fresh green beans → canned green beans. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "Steam the green beans 5 min. Toss them hot in a dry skillet with the garlic and 2 Tbsp water for 1 min.",
+   "Off the heat, add the lemon juice, zest and salt. There is no butter and no almonds."
   ]
  },
  {
@@ -1866,6 +2550,15 @@
   "fat_g_per_serving_after": 0.31,
   "swaps": [
    {
+    "from_ndb": "11143",
+    "from": "Celery, raw",
+    "from_grams": 101,
+    "to_ndb": "11333",
+    "to": "Peppers, sweet, green, raw",
+    "to_grams": 101.0,
+    "note": "green bell pepper"
+   },
+   {
     "from_ndb": "11297",
     "from": "Parsley, fresh",
     "from_grams": 8,
@@ -1875,9 +2568,7 @@
     "note": "dried parsley, 1/3 the weight"
    }
   ],
-  "double_check": [
-   "celery"
-  ],
+  "double_check": [],
   "withdraw_recommended": null,
   "ingredients": [
    {
@@ -1887,10 +2578,10 @@
     "household": "3 cups cooked"
    },
    {
-    "ndb": "11143",
-    "sr28_description": "Celery, raw",
-    "grams": 101,
-    "household": "1 cup diced"
+    "ndb": "11333",
+    "sr28_description": "Peppers, sweet, green, raw",
+    "grams": 101.0,
+    "household": "green bell pepper (replaces 1 cup diced celery)"
    },
    {
     "ndb": "11282",
@@ -1930,7 +2621,7 @@
    }
   ],
   "method": [
-   "v2 produce swap: fresh parsley → dried parsley, 1/3 the weight. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "v2 produce swap: celery → green bell pepper; fresh parsley → dried parsley, 1/3 the weight. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
    "Water-sauté the onion and celery 5 min. Add the apple and poultry seasoning and cook 2 min.",
    "Fold in the cooked wild rice, parsley and salt. Bake covered at 350 °F for 20 min.",
    "Regular bread stuffing runs 3–4 g of fat per 100 g even before butter, because bread itself is 3.3 %."
@@ -2081,8 +2772,17 @@
   "serves": 6,
   "serving": "~2/3 cup (1/6 of batch)",
   "fat_g_per_serving_before": 0.235,
-  "fat_g_per_serving_after": 0.244,
+  "fat_g_per_serving_after": 0.262,
   "swaps": [
+   {
+    "from_ndb": "11313",
+    "from": "Peas, green, frozen, cooked, boiled, drained, without salt",
+    "from_grams": 134,
+    "to_ndb": "11813",
+    "to": "Peas, green, canned, no salt added, drained solids",
+    "to_grams": 134.0,
+    "note": "canned no-salt peas"
+   },
    {
     "from_ndb": "02065",
     "from": "Spearmint, fresh",
@@ -2094,7 +2794,6 @@
    }
   ],
   "double_check": [
-   "frozen peas",
    "fresh-squeezed lemon juice"
   ],
   "withdraw_recommended": null,
@@ -2106,10 +2805,10 @@
     "household": "scant 1 cup dry couscous (≈3 cups cooked)"
    },
    {
-    "ndb": "11313",
-    "sr28_description": "Peas, green, frozen, cooked, boiled, drained, without salt",
-    "grams": 134,
-    "household": "~3/4 cup"
+    "ndb": "11813",
+    "sr28_description": "Peas, green, canned, no salt added, drained solids",
+    "grams": 134.0,
+    "household": "canned no-salt peas (replaces ~3/4 cup frozen peas)"
    },
    {
     "ndb": "09152",
@@ -2131,7 +2830,7 @@
    }
   ],
   "method": [
-   "v2 produce swap: fresh spearmint → dried mint, 1/3 the weight. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "v2 produce swap: frozen peas → canned no-salt peas; fresh spearmint → dried mint, 1/3 the weight. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
    "Cook the dry couscous in water only (about 1 1/4 cups boiling water, covered 5 min), with no butter or oil, then fluff it. The fat is counted on the DRY weight (0.64 g/100 g), which is more conservative than the cooked proxy (per A27).",
    "Fold in the hot peas, lemon juice, mint and salt."
   ]
@@ -2203,6 +2902,73 @@
   ]
  },
  {
+  "replaces": "Creamy Skim-Yogurt Coleslaw",
+  "name": "Creamy Skim-Yogurt Coleslaw",
+  "group": "batch4",
+  "course": "snack",
+  "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+  "serves": 6,
+  "serving": "~2/3 cup (1/6 of batch)",
+  "fat_g_per_serving_before": 0.122,
+  "fat_g_per_serving_after": 0.122,
+  "swaps": [
+   {
+    "from_ndb": "11109",
+    "from": "Cabbage, raw",
+    "from_grams": 356,
+    "to_ndb": "11564",
+    "to": "Turnips, raw",
+    "to_grams": 356.0,
+    "note": "peeled turnip"
+   }
+  ],
+  "double_check": [],
+  "withdraw_recommended": null,
+  "ingredients": [
+   {
+    "ndb": "11564",
+    "sr28_description": "Turnips, raw",
+    "grams": 356.0,
+    "household": "peeled turnip (replaces 4 cups shredded cabbage)"
+   },
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 64,
+    "household": "1/2 cup shredded"
+   },
+   {
+    "ndb": "01118",
+    "sr28_description": "Yogurt, plain, skim milk, 13 grams protein per 8 ounce",
+    "grams": 122,
+    "household": "1/2 cup"
+   },
+   {
+    "ndb": "02048",
+    "sr28_description": "Vinegar, cider",
+    "grams": 15,
+    "household": "1 Tbsp"
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 8,
+    "household": "2 tsp"
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp"
+   }
+  ],
+  "method": [
+   "v2 produce swap: cabbage → peeled turnip. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "Whisk the yogurt, vinegar, sugar and salt together, then toss with the cabbage and carrot.",
+   "Celery seed (25 % fat) is deliberately left out."
+  ]
+ },
+ {
   "replaces": "Orange-Honey Glazed Carrots (no butter)",
   "name": "Orange-Honey Glazed Carrots (no butter)",
   "group": "batch4",
@@ -2263,6 +3029,62 @@
    "v2 produce swap: fresh parsley → dried parsley, 1/3 the weight. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
    "Simmer the sliced carrots in the orange juice, covered, 8 min.",
    "Uncover, add the honey and salt, and reduce until glazed. Finish with parsley."
+  ]
+ },
+ {
+  "replaces": "Lemon-Zest Steamed Asparagus",
+  "name": "Lemon-Zest Steamed Asparagus",
+  "group": "batch4",
+  "course": "snack",
+  "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+  "serves": 4,
+  "serving": "~6 spears (1/4 of batch)",
+  "fat_g_per_serving_before": 0.147,
+  "fat_g_per_serving_after": 0.374,
+  "swaps": [
+   {
+    "from_ndb": "11011",
+    "from": "Asparagus, raw",
+    "from_grams": 454,
+    "to_ndb": "11477",
+    "to": "Squash, summer, zucchini, includes skin, raw",
+    "to_grams": 454.0,
+    "note": "zucchini"
+   }
+  ],
+  "double_check": [
+   "fresh-squeezed lemon juice"
+  ],
+  "withdraw_recommended": null,
+  "ingredients": [
+   {
+    "ndb": "11477",
+    "sr28_description": "Squash, summer, zucchini, includes skin, raw",
+    "grams": 454.0,
+    "household": "zucchini (replaces 1 lb asparagus)"
+   },
+   {
+    "ndb": "09152",
+    "sr28_description": "Lemon juice, raw",
+    "grams": 15,
+    "household": "1 Tbsp"
+   },
+   {
+    "ndb": "09156",
+    "sr28_description": "Lemon peel, raw",
+    "grams": 2,
+    "household": "1 tsp zest"
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.75,
+    "household": "1/8 tsp"
+   }
+  ],
+  "method": [
+   "v2 produce swap: asparagus → zucchini. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "Steam the asparagus 4–5 min. Toss with the lemon juice, zest and salt."
   ]
  },
  {
@@ -2349,6 +3171,15 @@
   "fat_g_per_serving_after": 0.295,
   "swaps": [
    {
+    "from_ndb": "11143",
+    "from": "Celery, raw",
+    "from_grams": 101,
+    "to_ndb": "11333",
+    "to": "Peppers, sweet, green, raw",
+    "to_grams": 101.0,
+    "note": "green bell pepper"
+   },
+   {
     "from_ndb": "02045",
     "from": "Dill weed, fresh",
     "from_grams": 2,
@@ -2358,10 +3189,7 @@
     "note": "dried dill, 1/3 the weight"
    }
   ],
-  "double_check": [
-   "celery",
-   "fat-free sour cream"
-  ],
+  "double_check": [],
   "withdraw_recommended": null,
   "ingredients": [
    {
@@ -2371,10 +3199,10 @@
     "household": "1 1/2 lb"
    },
    {
-    "ndb": "11143",
-    "sr28_description": "Celery, raw",
-    "grams": 101,
-    "household": "1 cup diced"
+    "ndb": "11333",
+    "sr28_description": "Peppers, sweet, green, raw",
+    "grams": 101.0,
+    "household": "green bell pepper (replaces 1 cup diced celery)"
    },
    {
     "ndb": "11282",
@@ -2420,9 +3248,130 @@
    }
   ],
   "method": [
-   "v2 produce swap: fresh dill → dried dill, 1/3 the weight. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "v2 produce swap: celery → green bell pepper; fresh dill → dried dill, 1/3 the weight. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
    "Boil and cool the cubed potatoes.",
    "Whisk the sour cream, yogurt, mustard, vinegar, dill and salt together. Fold in the potatoes, celery and onion, then chill."
+  ]
+ },
+ {
+  "replaces": "Cooked Whole-Berry Cranberry Sauce",
+  "name": "Cooked Whole-Berry Cranberry Sauce",
+  "group": "batch4",
+  "course": "snack",
+  "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+  "serves": 10,
+  "serving": "1/4 cup (1/10 of batch)",
+  "fat_g_per_serving_before": 0.045,
+  "fat_g_per_serving_after": 0.052,
+  "swaps": [
+   {
+    "from_ndb": "09078",
+    "from": "Cranberries, raw",
+    "from_grams": 340,
+    "to_ndb": "09081",
+    "to": "Cranberry sauce, canned, sweetened",
+    "to_grams": 340.0,
+    "note": "canned cranberry sauce"
+   }
+  ],
+  "double_check": [],
+  "withdraw_recommended": null,
+  "ingredients": [
+   {
+    "ndb": "09081",
+    "sr28_description": "Cranberry sauce, canned, sweetened",
+    "grams": 340.0,
+    "household": "canned cranberry sauce (replaces 12 oz bag fresh cranberries)"
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 200,
+    "household": "1 cup"
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 237,
+    "household": "1 cup"
+   },
+   {
+    "ndb": "09216",
+    "sr28_description": "Orange peel, raw",
+    "grams": 4,
+    "household": "2 tsp zest"
+   }
+  ],
+  "method": [
+   "v2 produce swap: fresh cranberries → canned cranberry sauce. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "Boil the water, sugar and orange zest. Add the cranberries and simmer 10 min until they pop. Cool; it thickens as it sets."
+  ]
+ },
+ {
+  "replaces": "Savory Rice Congee (Jook) with Ginger & Scallion",
+  "name": "Savory Rice Congee (Jook) with Ginger & Scallion",
+  "group": "batch4",
+  "course": "snack",
+  "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+  "serves": 3,
+  "serving": "~1 1/2 cups (1/3 of batch)",
+  "fat_g_per_serving_before": 0.297,
+  "fat_g_per_serving_after": 0.29,
+  "swaps": [
+   {
+    "from_ndb": "11291",
+    "from": "Onions, spring or scallions (includes tops and bulb), raw",
+    "from_grams": 25,
+    "to_ndb": "11282",
+    "to": "Onions, raw",
+    "to_grams": 25.0,
+    "note": "onion"
+   }
+  ],
+  "double_check": [],
+  "withdraw_recommended": null,
+  "ingredients": [
+   {
+    "ndb": "20053",
+    "sr28_description": "Rice, white, short-grain, enriched, cooked",
+    "grams": 372,
+    "household": "2 cups cooked"
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 950,
+    "household": "4 cups"
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 12,
+    "household": "2 Tbsp julienned"
+   },
+   {
+    "ndb": "16424",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "grams": 16,
+    "household": "1 Tbsp low-sodium soy sauce"
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp"
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 25.0,
+    "household": "onion (replaces 1/4 cup scallions)"
+   }
+  ],
+  "method": [
+   "v2 produce swap: scallions → onion. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "Simmer the cooked rice in the water with the ginger 40 min, stirring, until creamy.",
+   "Stir in the shoyu and salt and top with scallions. Stir well and divide evenly."
   ]
  },
  {
@@ -2494,6 +3443,86 @@
   ]
  },
  {
+  "replaces": "Cold Soba Noodle Salad with Cucumber & Ginger",
+  "name": "Cold Soba Noodle Salad with Cucumber & Ginger",
+  "group": "batch4",
+  "course": "snack",
+  "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+  "serves": 4,
+  "serving": "~1 1/4 cups (1/4 of batch)",
+  "fat_g_per_serving_before": 0.424,
+  "fat_g_per_serving_after": 0.418,
+  "swaps": [
+   {
+    "from_ndb": "11291",
+    "from": "Onions, spring or scallions (includes tops and bulb), raw",
+    "from_grams": 25,
+    "to_ndb": "11282",
+    "to": "Onions, raw",
+    "to_grams": 25.0,
+    "note": "onion"
+   }
+  ],
+  "double_check": [],
+  "withdraw_recommended": null,
+  "ingredients": [
+   {
+    "ndb": "20114",
+    "sr28_description": "Noodles, japanese, soba, dry",
+    "grams": 170,
+    "household": "6 oz dry soba"
+   },
+   {
+    "ndb": "11205",
+    "sr28_description": "Cucumber, with peel, raw",
+    "grams": 133,
+    "household": "1 cup julienned"
+   },
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 64,
+    "household": "1/2 cup julienned"
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 25.0,
+    "household": "onion (replaces 1/4 cup scallions)"
+   },
+   {
+    "ndb": "16424",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "grams": 32,
+    "household": "2 Tbsp low-sodium soy sauce"
+   },
+   {
+    "ndb": "02048",
+    "sr28_description": "Vinegar, cider",
+    "grams": 30,
+    "household": "2 Tbsp"
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 8,
+    "household": "2 tsp"
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 6,
+    "household": "1 Tbsp grated"
+   }
+  ],
+  "method": [
+   "v2 produce swap: scallions → onion. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "Cook the soba, rinse it cold, and drain.",
+   "Whisk the shoyu, vinegar, sugar and ginger together. Toss with the noodles, cucumber, carrot and scallions, then divide each component evenly.",
+   "Fat is counted on the DRY weight using SR28 dry soba 20114 (0.71 g/100 g). This is more conservative than the cooked proxy 0.10 (per A27/D17). Choose a standard wheat-buckwheat soba and check its label: some brands are higher, and E rules on whole-grain buckwheat."
+  ]
+ },
+ {
   "replaces": "Rice-Noodle Vegetable Pho-Style Soup",
   "name": "Rice-Noodle Vegetable Pho-Style Soup",
   "group": "batch4",
@@ -2502,8 +3531,17 @@
   "serves": 4,
   "serving": "~2 cups (1/4 of batch)",
   "fat_g_per_serving_before": 0.391,
-  "fat_g_per_serving_after": 0.47,
+  "fat_g_per_serving_after": 0.506,
   "swaps": [
+   {
+    "from_ndb": "11116",
+    "from": "Cabbage, chinese (pak-choi), raw",
+    "from_grams": 140,
+    "to_ndb": "11477",
+    "to": "Squash, summer, zucchini, includes skin, raw",
+    "to_grams": 140.0,
+    "note": "zucchini"
+   },
    {
     "from_ndb": "11043",
     "from": "Mung beans, mature seeds, sprouted, raw",
@@ -2512,6 +3550,15 @@
     "to": "Bamboo shoots, canned, drained solids",
     "to_grams": 104.0,
     "note": "canned bamboo shoots"
+   },
+   {
+    "from_ndb": "11291",
+    "from": "Onions, spring or scallions (includes tops and bulb), raw",
+    "from_grams": 25,
+    "to_ndb": "11282",
+    "to": "Onions, raw",
+    "to_grams": 25.0,
+    "note": "onion"
    },
    {
     "from_ndb": "11165",
@@ -2524,8 +3571,6 @@
    }
   ],
   "double_check": [
-   "bok choy (pak-choi)",
-   "scallions",
    "fresh-squeezed lime juice"
   ],
   "withdraw_recommended": null,
@@ -2573,10 +3618,10 @@
     "household": "1/4 tsp"
    },
    {
-    "ndb": "11116",
-    "sr28_description": "Cabbage, chinese (pak-choi), raw",
-    "grams": 140,
-    "household": "2 cups bok choy"
+    "ndb": "11477",
+    "sr28_description": "Squash, summer, zucchini, includes skin, raw",
+    "grams": 140.0,
+    "household": "zucchini (replaces 2 cups bok choy bok choy)"
    },
    {
     "ndb": "11028",
@@ -2585,10 +3630,10 @@
     "household": "canned bamboo shoots (replaces 1 cup bean sprouts raw sprouts)"
    },
    {
-    "ndb": "11291",
-    "sr28_description": "Onions, spring or scallions (includes tops and bulb), raw",
-    "grams": 25,
-    "household": "1/4 cup"
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 25.0,
+    "household": "onion (replaces 1/4 cup scallions)"
    },
    {
     "ndb": "02012",
@@ -2604,7 +3649,7 @@
    }
   ],
   "method": [
-   "v2 produce swap: raw sprouts → canned bamboo shoots; cilantro → dried cilantro, 1/3 the weight. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "v2 produce swap: bok choy → zucchini; raw sprouts → canned bamboo shoots; scallions → onion; cilantro → dried cilantro, 1/3 the weight. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
    "Simmer the water with the onion, ginger and cinnamon 20 min to make a quick broth. Add the shoyu and salt.",
    "Soak or boil the dry rice noodles per the package and drain. Divide them, the bok choy and bean sprouts among 4 bowls, then ladle the hot broth over them.",
    "Top with the scallions, cilantro and lime."
@@ -2619,7 +3664,7 @@
   "serves": 3,
   "serving": "2 patties + 2 Tbsp gravy (1/3 of batch)",
   "fat_g_per_serving_before": 0.282,
-  "fat_g_per_serving_after": 0.359,
+  "fat_g_per_serving_after": 0.351,
   "swaps": [
    {
     "from_ndb": "11043",
@@ -2629,12 +3674,27 @@
     "to": "Bamboo shoots, canned, drained solids",
     "to_grams": 104.0,
     "note": "canned bamboo shoots"
+   },
+   {
+    "from_ndb": "11109",
+    "from": "Cabbage, raw",
+    "from_grams": 89,
+    "to_ndb": "11564",
+    "to": "Turnips, raw",
+    "to_grams": 89.0,
+    "note": "peeled turnip"
+   },
+   {
+    "from_ndb": "11291",
+    "from": "Onions, spring or scallions (includes tops and bulb), raw",
+    "from_grams": 25,
+    "to_ndb": "11282",
+    "to": "Onions, raw",
+    "to_grams": 25.0,
+    "note": "onion"
    }
   ],
-  "double_check": [
-   "cabbage",
-   "scallions"
-  ],
+  "double_check": [],
   "withdraw_recommended": null,
   "ingredients": [
    {
@@ -2650,16 +3710,16 @@
     "household": "canned bamboo shoots (replaces 1 cup bean sprouts raw sprouts)"
    },
    {
-    "ndb": "11109",
-    "sr28_description": "Cabbage, raw",
-    "grams": 89,
-    "household": "1 cup shredded"
+    "ndb": "11564",
+    "sr28_description": "Turnips, raw",
+    "grams": 89.0,
+    "household": "peeled turnip (replaces 1 cup shredded cabbage)"
    },
    {
-    "ndb": "11291",
-    "sr28_description": "Onions, spring or scallions (includes tops and bulb), raw",
-    "grams": 25,
-    "household": "1/4 cup"
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 25.0,
+    "household": "onion (replaces 1/4 cup scallions)"
    },
    {
     "ndb": "14429",
@@ -2687,9 +3747,202 @@
    }
   ],
   "method": [
-   "v2 produce swap: raw sprouts → canned bamboo shoots. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "v2 produce swap: raw sprouts → canned bamboo shoots; cabbage → peeled turnip; scallions → onion. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
    "Whisk the whites and fold in the bean sprouts, cabbage and scallions. Spoon 6 patties onto parchment and bake at 375 °F for 15 min.",
    "Gravy: simmer the water, shoyu, ginger and cornstarch 1 min until thick, then spoon over the patties."
+  ]
+ },
+ {
+  "replaces": "Vegetable Shepherd's Pie with Skim Mashed Potato Top",
+  "name": "Vegetable Shepherd's Pie with Skim Mashed Potato Top",
+  "group": "batch4",
+  "course": "snack",
+  "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+  "serves": 6,
+  "serving": "1/6 of the pan",
+  "fat_g_per_serving_before": 0.4,
+  "fat_g_per_serving_after": 0.417,
+  "swaps": [
+   {
+    "from_ndb": "11313",
+    "from": "Peas, green, frozen, cooked, boiled, drained, without salt",
+    "from_grams": 134,
+    "to_ndb": "11813",
+    "to": "Peas, green, canned, no salt added, drained solids",
+    "to_grams": 134.0,
+    "note": "canned no-salt peas"
+   },
+   {
+    "from_ndb": "11143",
+    "from": "Celery, raw",
+    "from_grams": 101,
+    "to_ndb": "11333",
+    "to": "Peppers, sweet, green, raw",
+    "to_grams": 101.0,
+    "note": "green bell pepper"
+   }
+  ],
+  "double_check": [],
+  "withdraw_recommended": null,
+  "ingredients": [
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 256,
+    "household": "2 cups diced"
+   },
+   {
+    "ndb": "11813",
+    "sr28_description": "Peas, green, canned, no salt added, drained solids",
+    "grams": 134.0,
+    "household": "canned no-salt peas (replaces ~3/4 cup frozen peas)"
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 160,
+    "household": "1 cup"
+   },
+   {
+    "ndb": "11333",
+    "sr28_description": "Peppers, sweet, green, raw",
+    "grams": 101.0,
+    "household": "green bell pepper (replaces 1 cup celery)"
+   },
+   {
+    "ndb": "11546",
+    "sr28_description": "Tomato products, canned, paste, without salt added",
+    "grams": 33,
+    "household": "2 Tbsp"
+   },
+   {
+    "ndb": "02042",
+    "sr28_description": "Spices, thyme, dried",
+    "grams": 0.5,
+    "household": "1/2 tsp"
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 180,
+    "household": "3/4 cup"
+   },
+   {
+    "ndb": "11354",
+    "sr28_description": "Potatoes, white, flesh and skin, raw",
+    "grams": 800,
+    "household": "~5 medium, peeled"
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 122,
+    "household": "1/2 cup"
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 3,
+    "household": "1/2 tsp"
+   }
+  ],
+  "method": [
+   "v2 produce swap: frozen peas → canned no-salt peas; celery → green bell pepper. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "Filling: water-sauté the onion, carrot and celery 6 min. Add the peas, tomato paste, thyme and the measured water and simmer 5 min.",
+   "Topping: boil and mash the potatoes with the skim milk and salt. Spread over the filling.",
+   "Bake at 400 °F for 25 min. Cut into 6 equal portions."
+  ]
+ },
+ {
+  "replaces": "Mild Potato & Green Bean Curry",
+  "name": "Mild Potato & Green Bean Curry",
+  "group": "batch4",
+  "course": "snack",
+  "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+  "serves": 6,
+  "serving": "~1 cup (1/6 of batch)",
+  "fat_g_per_serving_before": 0.334,
+  "fat_g_per_serving_after": 0.397,
+  "swaps": [
+   {
+    "from_ndb": "11052",
+    "from": "Beans, snap, green, raw",
+    "from_grams": 200,
+    "to_ndb": "11056",
+    "to": "Beans, snap, green, canned, regular pack, drained solids",
+    "to_grams": 200.0,
+    "note": "canned green beans"
+   }
+  ],
+  "double_check": [],
+  "withdraw_recommended": null,
+  "ingredients": [
+   {
+    "ndb": "11354",
+    "sr28_description": "Potatoes, white, flesh and skin, raw",
+    "grams": 600,
+    "household": "4 medium, cubed"
+   },
+   {
+    "ndb": "11056",
+    "sr28_description": "Beans, snap, green, canned, regular pack, drained solids",
+    "grams": 200.0,
+    "household": "canned green beans (replaces 2 cups cut fresh green beans)"
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 160,
+    "household": "1 cup"
+   },
+   {
+    "ndb": "11537",
+    "sr28_description": "Tomatoes, red, ripe, canned, with green chilies",
+    "grams": 283,
+    "household": "1 can (10 oz)"
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 6,
+    "household": "2 cloves"
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 6,
+    "household": "1 Tbsp"
+   },
+   {
+    "ndb": "02015",
+    "sr28_description": "Spices, curry powder",
+    "grams": 2,
+    "household": "1 tsp"
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 240,
+    "household": "1 cup"
+   },
+   {
+    "ndb": "01118",
+    "sr28_description": "Yogurt, plain, skim milk, 13 grams protein per 8 ounce",
+    "grams": 122,
+    "household": "1/2 cup"
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 3,
+    "household": "1/2 tsp"
+   }
+  ],
+  "method": [
+   "v2 produce swap: fresh green beans → canned green beans. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "Water-sauté the onion, garlic and ginger 4 min. Stir in the curry powder for 30 s.",
+   "Add the potatoes, green beans, tomatoes with green chilies, measured water and salt. Simmer covered 20 min.",
+   "Off the heat, stir in the skim yogurt. Curry powder is 14 % fat, so it is capped at 2 g."
   ]
  },
  {
@@ -3221,7 +4474,7 @@
   "serves": 4,
   "serving": "~1 1/4 cups (1/4 of pot)",
   "fat_g_per_serving_before": 0.291,
-  "fat_g_per_serving_after": 0.344,
+  "fat_g_per_serving_after": 0.339,
   "swaps": [
    {
     "from_ndb": "11266",
@@ -3231,11 +4484,18 @@
     "to": "Mushrooms, canned, drained solids",
     "to_grams": 113.0,
     "note": "canned mushrooms"
+   },
+   {
+    "from_ndb": "11291",
+    "from": "Onions, spring or scallions (includes tops and bulb), raw",
+    "from_grams": 25,
+    "to_ndb": "11282",
+    "to": "Onions, raw",
+    "to_grams": 25.0,
+    "note": "onion"
    }
   ],
-  "double_check": [
-   "scallions"
-  ],
+  "double_check": [],
   "withdraw_recommended": null,
   "ingredients": [
    {
@@ -3305,14 +4565,14 @@
     "household": "3 large egg whites (pasteurized)"
    },
    {
-    "ndb": "11291",
-    "sr28_description": "Onions, spring or scallions (includes tops and bulb), raw",
-    "grams": 25,
-    "household": "1/4 cup sliced"
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 25.0,
+    "household": "onion (replaces 1/4 cup sliced scallions)"
    }
   ],
   "method": [
-   "v2 produce swap: crimini mushrooms (fresh) → canned mushrooms. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "v2 produce swap: crimini mushrooms (fresh) → canned mushrooms; scallions → onion. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
    "Simmer the water with the sliced mushrooms, bamboo shoots, julienned carrot, ginger and white pepper 8 min.",
    "Add the shoyu, vinegar and sugar. Whisk the cornstarch into 1/4 cup of the soup (cooled a little in a cup), stir it back in and simmer 1 min until lightly thickened.",
    "Lower to a gentle simmer and slowly pour in the pasteurized egg whites, stirring once to form ribbons. Add the sliced scallions and simmer 2 min more, until the egg is firm (160 °F). Serve hot."
@@ -3402,6 +4662,293 @@
    "Water-sauté the onion, garlic, sliced mushrooms and thyme in 1/4 cup of the measured water 6 min.",
    "Add the RAW medium-grain rice and stir 1 min. Add the hot water 1/2 cup at a time, stirring often, until the rice is creamy and tender (about 20 min).",
    "Stir in the skim milk and pepper and simmer 2 min more, stirring. Serve hot; chill leftovers within 2 h."
+  ]
+ },
+ {
+  "replaces": "Southern Okra & Tomato Stew (no bacon)",
+  "name": "Southern Okra & Tomato Stew (no bacon)",
+  "group": "batch5",
+  "course": "snack",
+  "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+  "serves": 5,
+  "serving": "~3/4 cup (1/5 of pot)",
+  "fat_g_per_serving_before": 0.392,
+  "fat_g_per_serving_after": 0.434,
+  "swaps": [
+   {
+    "from_ndb": "11280",
+    "from": "Okra, frozen, unprepared",
+    "from_grams": 300,
+    "to_ndb": "11477",
+    "to": "Squash, summer, zucchini, includes skin, raw",
+    "to_grams": 300.0,
+    "note": "zucchini"
+   }
+  ],
+  "double_check": [],
+  "withdraw_recommended": null,
+  "ingredients": [
+   {
+    "ndb": "11477",
+    "sr28_description": "Squash, summer, zucchini, includes skin, raw",
+    "grams": 300.0,
+    "household": "zucchini (replaces 10 oz bag, sliced frozen okra)"
+   },
+   {
+    "ndb": "11885",
+    "sr28_description": "Tomatoes, red, ripe, canned, packed in tomato juice, no salt added",
+    "grams": 411,
+    "household": "1 can (14.5 oz)"
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 120,
+    "household": "3/4 cup chopped"
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 6,
+    "household": "2 cloves"
+   },
+   {
+    "ndb": "02042",
+    "sr28_description": "Spices, thyme, dried",
+    "grams": 0.3,
+    "household": "1/4 tsp"
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.3,
+    "household": "1/8 tsp"
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp"
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 120,
+    "household": "1/2 cup, divided"
+   }
+  ],
+  "method": [
+   "v2 produce swap: frozen okra → zucchini. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "Water-sauté the onion and garlic with the thyme and pepper in 1/4 cup of the water, 4 min.",
+   "Add the frozen okra, tomatoes with their juice, the rest of the water and the salt. Simmer covered 20 min, until the okra is tender."
+  ]
+ },
+ {
+  "replaces": "Simmered Daikon with Ginger & Scallion (nimono-style)",
+  "name": "Simmered Daikon with Ginger & Scallion (nimono-style)",
+  "group": "batch5",
+  "course": "snack",
+  "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+  "serves": 4,
+  "serving": "~3/4 cup (1/4 of batch)",
+  "fat_g_per_serving_before": 0.172,
+  "fat_g_per_serving_after": 0.167,
+  "swaps": [
+   {
+    "from_ndb": "11291",
+    "from": "Onions, spring or scallions (includes tops and bulb), raw",
+    "from_grams": 25,
+    "to_ndb": "11282",
+    "to": "Onions, raw",
+    "to_grams": 25.0,
+    "note": "onion"
+   }
+  ],
+  "double_check": [],
+  "withdraw_recommended": null,
+  "ingredients": [
+   {
+    "ndb": "11430",
+    "sr28_description": "Radishes, oriental, raw",
+    "grams": 500,
+    "household": "1 medium daikon, peeled"
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 360,
+    "household": "1 1/2 cups"
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 6,
+    "household": "1 Tbsp sliced"
+   },
+   {
+    "ndb": "16424",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "grams": 32,
+    "household": "2 Tbsp low-sodium soy sauce"
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 8,
+    "household": "2 tsp"
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 25.0,
+    "household": "onion (replaces 1/4 cup sliced scallions)"
+   }
+  ],
+  "method": [
+   "v2 produce swap: scallions → onion. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "Peel the daikon and cut it into 3/4-inch half-moons. Simmer covered in the water with the ginger, shoyu and sugar 25–30 min, until a knife slides through.",
+   "Add the sliced scallions and simmer 2 min more. Serve hot with the cooking liquid."
+  ]
+ },
+ {
+  "replaces": "Ginger-Scallion Congee (plain rice porridge)",
+  "name": "Ginger-Scallion Congee (plain rice porridge)",
+  "group": "batch6",
+  "course": "snack",
+  "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+  "serves": 1,
+  "serving": "1 large bowl (~2 cups)",
+  "fat_g_per_serving_before": 0.382,
+  "fat_g_per_serving_after": 0.368,
+  "swaps": [
+   {
+    "from_ndb": "11291",
+    "from": "Onions, spring or scallions (includes tops and bulb), raw",
+    "from_grams": 15,
+    "to_ndb": "11282",
+    "to": "Onions, raw",
+    "to_grams": 15.0,
+    "note": "onion"
+   }
+  ],
+  "double_check": [],
+  "withdraw_recommended": null,
+  "ingredients": [
+   {
+    "ndb": "20050",
+    "sr28_description": "Rice, white, medium-grain, raw, enriched",
+    "grams": 50,
+    "household": "1/4 cup raw (weighed DRY)"
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 720,
+    "household": "3 cups"
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 6,
+    "household": "1 Tbsp thin slices"
+   },
+   {
+    "ndb": "16424",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "grams": 6,
+    "household": "1 tsp low-sodium soy sauce"
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 15.0,
+    "household": "onion (replaces 2 Tbsp sliced scallions)"
+   }
+  ],
+  "method": [
+   "v2 produce swap: scallions → onion. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "Rinse the RAW rice. Simmer it with the water and the sliced ginger, partly covered, 45–60 min, stirring now and then, until the grains break down into a thick porridge. Add a splash more water from the kettle only if you must; it is not counted.",
+   "Stir in the shoyu and sliced scallion and simmer 2 min more. Eat hot."
+  ]
+ },
+ {
+  "replaces": "Warm Skim-Milk Rice Pudding with Raisins",
+  "name": "Warm Skim-Milk Rice Pudding with Raisins",
+  "group": "batch6",
+  "course": "snack",
+  "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+  "serves": 2,
+  "serving": "~3/4 cup (1/2 of batch)",
+  "fat_g_per_serving_before": 0.337,
+  "fat_g_per_serving_after": 0.342,
+  "swaps": [
+   {
+    "from_ndb": "09298",
+    "from": "Raisins, seedless",
+    "from_grams": 20,
+    "to_ndb": "09032",
+    "to": "Apricots, dried, sulfured, uncooked",
+    "to_grams": 20.0,
+    "note": "chopped dried apricots"
+   }
+  ],
+  "double_check": [],
+  "withdraw_recommended": null,
+  "ingredients": [
+   {
+    "ndb": "20050",
+    "sr28_description": "Rice, white, medium-grain, raw, enriched",
+    "grams": 50,
+    "household": "1/4 cup raw (weighed DRY)"
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 120,
+    "household": "1/2 cup"
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 360,
+    "household": "1 1/2 cups"
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 25,
+    "household": "2 Tbsp"
+   },
+   {
+    "ndb": "09032",
+    "sr28_description": "Apricots, dried, sulfured, uncooked",
+    "grams": 20.0,
+    "household": "chopped dried apricots (replaces 2 Tbsp raisins (interim))"
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.3,
+    "household": "1/8 tsp"
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.3,
+    "household": "pinch"
+   },
+   {
+    "ndb": "02050",
+    "sr28_description": "Vanilla extract",
+    "grams": 2,
+    "household": "1/2 tsp"
+   }
+  ],
+  "method": [
+   "v2 produce swap: raisins (interim) → chopped dried apricots. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "Simmer the RAW rice in the water, covered, 10 min until the water is absorbed.",
+   "Add the skim milk, sugar, raisins, cinnamon and salt. Simmer gently, uncovered, stirring often, 20–25 min until creamy and the rice is very soft.",
+   "Stir in the vanilla. Eat warm, or chill within 2 h and eat within 2 days."
   ]
  }
 ]

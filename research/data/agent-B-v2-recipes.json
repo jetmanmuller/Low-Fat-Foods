@@ -120,9 +120,7 @@
    "sodium": 662.18,
    "screened": 1.69
   },
-  "double_check": [
-   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "01124",
@@ -308,9 +306,7 @@
    "sodium": 1172.34,
    "screened": 2.28
   },
-  "double_check": [
-   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "18363",
@@ -404,8 +400,7 @@
    "screened": 2.12
   },
   "double_check": [
-   "deli turkey or chicken: low-fat only (no pork or beef deli meat); heat until steaming (165 °F)",
-   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
+   "deli turkey or chicken: low-fat only (no pork or beef deli meat); heat until steaming (165 °F)"
   ],
   "ingredients": [
    {
@@ -541,9 +536,7 @@
    "sodium": 1151.23,
    "screened": 1.51
   },
-  "double_check": [
-   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "08090",
@@ -620,78 +613,78 @@
   "category": "breakfast",
   "batch": "B17",
   "kind": "meal",
-  "name": "Apple-Raisin Oat Porridge with Greek Yogurt",
+  "name": "Apple-Apricot Oat Porridge with Greek Yogurt",
   "serves": 1,
   "serving": "1 bowl",
-  "fat_g_per_serving": 2.184,
-  "fat_g_screened": 2.75,
+  "fat_g_per_serving": 2.189,
+  "fat_g_screened": 2.755,
   "limit_g": 3.0,
   "per_serving": {
-   "fat": 2.18,
+   "fat": 2.19,
    "sat": 0.41,
    "chol": 4.25,
-   "protein": 12.54,
-   "kcal": 228.04,
-   "fiber": 5.56,
-   "sodium": 157.72,
-   "screened": 2.75
+   "protein": 12.57,
+   "kcal": 222.24,
+   "fiber": 5.92,
+   "sodium": 157.62,
+   "screened": 2.76
   },
   "double_check": [
-   "raisins (dried fruit)"
+   "dried apricots (dried fruit)"
   ],
   "ingredients": [
    {
     "ndb": "08120",
     "sr28_description": "Cereals, oats, regular and quick, not fortified, dry",
     "grams": 25,
-    "household": "1/3 cup dry oats (25 g)",
+    "household": "scant 1/3 cup dry oats (25 g)",
     "fat_g": 1.63
    },
    {
     "ndb": "14429",
     "sr28_description": "Beverages, water, tap, municipal",
     "grams": 240,
-    "household": "1 cup",
+    "household": "1 cup tap water (240 g)",
     "fat_g": 0.0
    },
    {
     "ndb": "09003",
     "sr28_description": "Apples, raw, with skin",
     "grams": 100,
-    "household": "1/2 large apple",
+    "household": "1/2 large apple (100 g)",
     "fat_g": 0.17
    },
    {
-    "ndb": "09298",
-    "sr28_description": "Raisins, seedless",
+    "ndb": "09032",
+    "sr28_description": "Apricots, dried, sulfured, uncooked",
     "grams": 10,
-    "household": "1 Tbsp",
-    "fat_g": 0.046
+    "household": "10 g dried apricots, chopped (replaces raisins)",
+    "fat_g": 0.051
    },
    {
     "ndb": "02010",
     "sr28_description": "Spices, cinnamon, ground",
     "grams": 0.5,
-    "household": "1/4 tsp",
+    "household": "1/4 tsp ground cinnamon (0.5 g)",
     "fat_g": 0.006
    },
    {
     "ndb": "02047",
     "sr28_description": "Salt, table",
     "grams": 0.3,
-    "household": "pinch",
+    "household": "pinch table salt (0.3 g)",
     "fat_g": 0.0
    },
    {
     "ndb": "01256",
     "sr28_description": "Yogurt, Greek, plain, nonfat",
     "grams": 85,
-    "household": "1/3 cup nonfat Greek yogurt",
+    "household": "1/3 cup nonfat Greek yogurt (85 g)",
     "fat_g": 0.331
    }
   ],
   "method": [
-   "Scrub the produce under running water with a clean brush. Dice the apple (skin on). Simmer it with the water, raisins, cinnamon and salt for 3 min.",
+   "Scrub the produce under running water with a clean brush. Dice the apple (skin on). Simmer it with the water, dried apricots, cinnamon and salt for 3 min.",
    "Stir in the oats and cook 5 min (old-fashioned) or 1–2 min (quick), stirring. Top with the Greek yogurt."
   ]
  },
@@ -959,84 +952,82 @@
   "name": "Ginger Chicken Rice Congee",
   "serves": 2,
   "serving": "about 2 cups",
-  "fat_g_per_serving": 1.965,
-  "fat_g_screened": 2.046,
+  "fat_g_per_serving": 1.956,
+  "fat_g_screened": 2.037,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 1.96,
    "sat": 0.44,
    "chol": 43.8,
-   "protein": 22.32,
-   "kcal": 272.54,
-   "fiber": 1.04,
-   "sodium": 1145.09,
-   "screened": 2.05
+   "protein": 22.25,
+   "kcal": 273.34,
+   "fiber": 0.95,
+   "sodium": 1143.89,
+   "screened": 2.04
   },
-  "double_check": [
-   "scallions: leafy tops are hard to scrub"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "20044",
     "sr28_description": "Rice, white, long-grain, regular, raw, enriched",
     "grams": 90,
-    "household": "1/2 cup dry rice",
+    "household": "1/2 cup dry rice (90 g)",
     "fat_g": 0.594
    },
    {
     "ndb": "06183",
     "sr28_description": "Soup, chicken broth, less/reduced sodium, ready to serve",
     "grams": 720,
-    "household": "3 cups reduced-sodium broth",
+    "household": "3 cups reduced-sodium chicken broth (720 g)",
     "fat_g": 0.0
    },
    {
     "ndb": "14429",
     "sr28_description": "Beverages, water, tap, municipal",
     "grams": 480,
-    "household": "2 cups",
+    "household": "2 cups tap water (480 g)",
     "fat_g": 0.0
    },
    {
     "ndb": "11216",
     "sr28_description": "Ginger root, raw",
     "grams": 12,
-    "household": "1-inch piece, peeled and sliced",
+    "household": "1-inch piece, peeled and sliced fresh ginger (12 g)",
     "fat_g": 0.09
    },
    {
     "ndb": "05062",
     "sr28_description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
     "grams": 120,
-    "household": "4 oz chicken breast",
+    "household": "4 oz chicken breast (120 g)",
     "fat_g": 3.144
    },
    {
     "ndb": "16123",
     "sr28_description": "Soy sauce made from soy and wheat (shoyu)",
     "grams": 10,
-    "household": "2 tsp",
+    "household": "2 tsp soy sauce made from soy and wheat (shoyu) (10 g)",
     "fat_g": 0.057
    },
    {
     "ndb": "02032",
     "sr28_description": "Spices, pepper, white",
     "grams": 0.3,
-    "household": "pinch",
+    "household": "pinch white pepper (0.3 g)",
     "fat_g": 0.006
    },
    {
-    "ndb": "11291",
-    "sr28_description": "Onions, spring or scallions (includes tops and bulb), raw",
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
     "grams": 20,
-    "household": "2 scallions",
-    "fat_g": 0.038
+    "household": "20 g onion, peeled and finely chopped (replaces scallions)",
+    "fat_g": 0.02
    }
   ],
   "method": [
    "Rinse the rice. Simmer it with the broth, water and ginger, partly covered, for 45–60 min, stirring now and then, until creamy.",
    "Dice the chicken small and stir it in for the last 10 min, until it reaches 165 °F.",
-   "Season with the soy sauce and white pepper and top with the thinly sliced scallions (simmer them 1 min if you prefer them cooked)."
+   "Season with the soy sauce and white pepper and top with the thinly chopped onion (simmer them 1 min if you prefer them cooked). **How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 2 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat."
   ]
  },
  {
@@ -1702,9 +1693,7 @@
    "sodium": 1200.33,
    "screened": 2.05
   },
-  "double_check": [
-   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "01124",
@@ -1825,10 +1814,7 @@
    "sodium": 1245.93,
    "screened": 2.52
   },
-  "double_check": [
-   "fat-free sour cream: pasteurized cultured dairy",
-   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "18363",
@@ -2255,9 +2241,7 @@
    "sodium": 1197.57,
    "screened": 2.88
   },
-  "double_check": [
-   "fat-free sour cream: pasteurized cultured dairy"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "05062",
@@ -2364,9 +2348,7 @@
    "sodium": 744.26,
    "screened": 2.93
   },
-  "double_check": [
-   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "16069",
@@ -2757,10 +2739,7 @@
    "sodium": 1503.9,
    "screened": 1.98
   },
-  "double_check": [
-   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized",
-   "fat-free sour cream: pasteurized cultured dairy"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "11353",
@@ -2833,97 +2812,95 @@
   "name": "Chicken Noodle Soup",
   "serves": 4,
   "serving": "~2 cups (1/4 of pot)",
-  "fat_g_per_serving": 2.492,
-  "fat_g_screened": 2.737,
+  "fat_g_per_serving": 2.643,
+  "fat_g_screened": 2.969,
   "limit_g": 3.0,
   "per_serving": {
-   "fat": 2.49,
-   "sat": 0.53,
+   "fat": 2.64,
+   "sat": 0.56,
    "chol": 51.1,
-   "protein": 25.7,
-   "kcal": 259.12,
-   "fiber": 3.22,
-   "sodium": 913.83,
-   "screened": 2.74
+   "protein": 27.05,
+   "kcal": 297.22,
+   "fiber": 3.57,
+   "sodium": 895.18,
+   "screened": 2.97
   },
-  "double_check": [
-   "celery: grooved stalks are harder to scrub"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "05062",
     "sr28_description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
     "grams": 280,
-    "household": "10 oz raw chicken breast",
+    "household": "10 oz raw chicken breast (280 g)",
     "fat_g": 7.336
    },
    {
     "ndb": "20120",
     "sr28_description": "Pasta, dry, enriched",
-    "grams": 120,
-    "household": "1 1/2 cups dry egg-free noodles or rotini (120 g)",
-    "fat_g": 1.812
+    "grams": 160,
+    "household": "2 cups dry egg-free noodles or rotini pasta, dry (160 g)",
+    "fat_g": 2.416
    },
    {
     "ndb": "11124",
     "sr28_description": "Carrots, raw",
     "grams": 150,
-    "household": "2 medium",
+    "household": "2 medium carrots (150 g)",
     "fat_g": 0.36
    },
    {
-    "ndb": "11143",
-    "sr28_description": "Celery, raw",
+    "ndb": "11333",
+    "sr28_description": "Peppers, sweet, green, raw",
     "grams": 100,
-    "household": "2 stalks",
+    "household": "100 g green bell pepper, diced (replaces celery)",
     "fat_g": 0.17
    },
    {
     "ndb": "11282",
     "sr28_description": "Onions, raw",
     "grams": 150,
-    "household": "1 medium",
+    "household": "1 medium onions (150 g)",
     "fat_g": 0.15
    },
    {
     "ndb": "11215",
     "sr28_description": "Garlic, raw",
     "grams": 8,
-    "household": "3 cloves",
+    "household": "3 cloves garlic (8 g)",
     "fat_g": 0.04
    },
    {
     "ndb": "02042",
     "sr28_description": "Spices, thyme, dried",
     "grams": 0.5,
-    "household": "1/2 tsp",
+    "household": "1/2 tsp dried thyme (0.5 g)",
     "fat_g": 0.037
    },
    {
     "ndb": "02029",
     "sr28_description": "Spices, parsley, dried",
     "grams": 1,
-    "household": "1 Tbsp",
+    "household": "1 Tbsp dried parsley (1 g)",
     "fat_g": 0.055
    },
    {
     "ndb": "02030",
     "sr28_description": "Spices, pepper, black",
     "grams": 0.3,
-    "household": "1/8 tsp",
+    "household": "1/8 tsp black pepper (0.3 g)",
     "fat_g": 0.01
    },
    {
     "ndb": "06183",
     "sr28_description": "Soup, chicken broth, less/reduced sodium, ready to serve",
     "grams": 1440,
-    "household": "6 cups reduced-sodium chicken broth",
+    "household": "6 cups reduced-sodium chicken broth (1440 g)",
     "fat_g": 0.0
    }
   ],
   "method": [
-   "Scrub the produce under running water with a clean brush. Dice the carrots, celery and onion. Simmer them with the garlic, thyme and pepper in the broth, covered, 10 min.",
-   "Add the diced chicken and simmer 10 min, until it reaches 165 °F. Add the dry pasta and simmer 8–10 min until tender. Stir in the parsley."
+   "Scrub the produce under running water with a clean brush. Dice the carrots, green pepper and onion. Simmer them with the garlic, thyme and pepper in the broth, covered, 10 min.",
+   "Add the diced chicken and simmer 10 min, until it reaches 165 °F. Add the dry pasta and simmer 8–10 min until tender. Stir in the parsley. **How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat."
   ]
  },
  {
@@ -3544,9 +3521,7 @@
    "sodium": 80.62,
    "screened": 0.85
   },
-  "double_check": [
-   "fat-free ice cream: must be a sealed commercial carton, not soft-serve; SR28 lists 0 g, but it is screened at 0.5 g/100 g for product variation"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "19867",
@@ -3723,9 +3698,7 @@
    "sodium": 67.17,
    "screened": 0.57
   },
-  "double_check": [
-   "fat-free ice cream: must be a sealed commercial carton, not soft-serve; SR28 lists 0 g, but it is screened at 0.5 g/100 g for product variation"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "09252",
@@ -4002,9 +3975,7 @@
    "sodium": 647.04,
    "screened": 2.5
   },
-  "double_check": [
-   "fat-free sour cream: pasteurized cultured dairy"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "15019",
@@ -4104,9 +4075,7 @@
    "sodium": 531.57,
    "screened": 2.56
   },
-  "double_check": [
-   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "05662",
@@ -5104,57 +5073,57 @@
   "category": "snacks",
   "batch": "B18",
   "kind": "snack",
-  "name": "Corn Flake, Pretzel & Raisin Crunch Mix",
+  "name": "Corn Flake, Pretzel & Apricot Crunch Mix",
   "serves": 1,
   "serving": "about 1 cup",
-  "fat_g_per_serving": 0.426,
-  "fat_g_screened": 0.426,
+  "fat_g_per_serving": 0.433,
+  "fat_g_screened": 0.433,
   "limit_g": 1.0,
   "per_serving": {
    "fat": 0.43,
-   "sat": 0.07,
+   "sat": 0.06,
    "chol": 0.0,
-   "protein": 2.6,
-   "kcal": 137.54,
-   "fiber": 1.55,
-   "sodium": 235.03,
+   "protein": 2.65,
+   "kcal": 128.84,
+   "fiber": 2.09,
+   "sodium": 234.88,
    "screened": 0.43
   },
   "double_check": [
-   "raisins (dried fruit)"
+   "dried apricots (dried fruit)"
   ],
   "ingredients": [
    {
     "ndb": "08020",
     "sr28_description": "Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes",
     "grams": 15,
-    "household": "2/3 cup",
+    "household": "2/3 cup plain corn flakes (15 g)",
     "fat_g": 0.06
    },
    {
     "ndb": "19047",
     "sr28_description": "Snacks, pretzels, hard, plain, salted",
     "grams": 10,
-    "household": "5 small twists",
+    "household": "5 small twists snacks, pretzels (10 g)",
     "fat_g": 0.293
    },
    {
-    "ndb": "09298",
-    "sr28_description": "Raisins, seedless",
+    "ndb": "09032",
+    "sr28_description": "Apricots, dried, sulfured, uncooked",
     "grams": 15,
-    "household": "1 1/2 Tbsp",
-    "fat_g": 0.069
+    "household": "15 g dried apricots, chopped (replaces raisins)",
+    "fat_g": 0.076
    },
    {
     "ndb": "02010",
     "sr28_description": "Spices, cinnamon, ground",
     "grams": 0.3,
-    "household": "pinch",
+    "household": "pinch ground cinnamon (0.3 g)",
     "fat_g": 0.004
    }
   ],
   "method": [
-   "Toss the cereal, broken pretzels, raisins and cinnamon together. Store sealed."
+   "Toss the cereal, broken pretzels, dried apricots and cinnamon together. Store sealed."
   ]
  },
  {
@@ -6594,9 +6563,7 @@
    "sodium": 1129.22,
    "screened": 2.31
   },
-  "double_check": [
-   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "18363",
@@ -7710,9 +7677,7 @@
    "sodium": 386.06,
    "screened": 0.69
   },
-  "double_check": [
-   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
-  ],
+  "double_check": [],
   "ingredients": [
    {
     "ndb": "18437",
