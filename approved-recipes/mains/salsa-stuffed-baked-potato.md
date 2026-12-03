@@ -12,7 +12,7 @@ Hot fluffy potato under cool, spicy, lime-bright salsa.
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 4 — 1 small baked potato + ½ cup salsa (1/4 of the batch) |
-| **One serving is** | 1/4 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
 | **Fat budget left** | 2.60 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent C (C2) (Recipe 2) — salsa from ADA |
 | **Original source** | https://diabetesfoodhub.org/recipes/tomato-and-zucchini-salsa |

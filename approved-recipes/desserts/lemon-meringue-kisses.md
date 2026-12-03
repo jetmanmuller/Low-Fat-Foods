@@ -10,7 +10,7 @@
 |---|---|
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 12 — 3 kisses (1/12 of the batch) |
-| **One serving is** | 1/12 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/12 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
 | **Fat budget left** | 0.98 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B2) + Agent D (D5) |
 | **Original source** | `research/agent-B-recipes-computed.md` (branch `arena/481f69e4-low-fat-foods`); `research/agent-D-dessert-proposals.md` (branch `arena/0df6a083-low-fat-foods`) |

@@ -10,7 +10,7 @@
 |---|---|
 | **Category** | Sides & Salads — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 1 — 1 portion (whole recipe) |
-| **One serving is** | 1/1 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | the whole recipe: eat all of it; anything added (a side, sauce or topping) counts toward the limit (D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size) |
 | **Fat budget left** | 0.37 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent C (C27, v7 replacement of v6), C7-V6-G4 |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/73aab475-low-fat-foods/recipes/agent-C-v7-current-rules.json |

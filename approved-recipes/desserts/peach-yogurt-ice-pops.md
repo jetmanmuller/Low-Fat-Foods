@@ -10,7 +10,7 @@
 |---|---|
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 2 — 1 pop (1/2 of the batch) |
-| **One serving is** | 1/2 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/2 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
 | **Fat budget left** | 0.78 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent D (D2) (Recipe 4) |
 | **Original source** | `research/agent-D-original-recipes.md` on branch `arena/0df6a083-low-fat-foods` |

@@ -666,10 +666,13 @@ def render_recipe(r: Recipe):
         f"| **Servings** | {r.servings} — {serving_text(r)} |",
         (f"| **One serving is** | {serving_text(r)}; see **How to portion** under the method (the gram total in the audit "
          f"table is raw/dry input weight, not a portion size) |" if r.slug in PORTION_OVERRIDES else
-         f"| **One serving is** | 1/{g(r.servings, 0) if float(r.servings).is_integer() else r.servings} of the whole batch "
-         f"(by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked "
-         f"portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are "
-         f"approximate |"),
+         (f"| **One serving is** | the whole recipe: eat all of it; anything added (a side, sauce or topping) counts toward the limit (D59/A84: the gram total in the audit "
+          f"table below is the raw/dry input weight, not a cooked portion size) |" if r.servings == 1 else
+          f"| **One serving is** | 1/{g(r.servings, 0) if float(r.servings).is_integer() else r.servings} of the whole batch "
+          f"(by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked "
+          f"portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items "
+          f"(parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are "
+          f"approximate |")),
         f"| **Fat budget left** | {math.floor(max(0.0, r.limit() - sf) * 100) / 100:.2f} g (estimate, rounded down) of this {course_label(r).split(' (')[0]}'s {r.limit():g} g"
         + (" — room for a side or sauce, as long as the whole plate stays ≤ 3 g" if r.course_kind() == "meal" else "") + " |",
         f"| **Proposed by** | {r.origin} |",
