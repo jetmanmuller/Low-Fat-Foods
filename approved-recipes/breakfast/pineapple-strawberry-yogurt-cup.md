@@ -34,7 +34,7 @@ Tangy nonfat yogurt with sweet pineapple and strawberries.
 
 ## Why it tastes good with so little fat
 
-Pineapple's acidity + honey makes plain yogurt taste like dessert; thawed berries make their own syrup.
+Pineapple's acidity plus honey makes plain yogurt taste like dessert, and the canned strawberries bring their own syrup.
 
 ## Label checks (when shopping)
 

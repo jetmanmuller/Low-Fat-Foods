@@ -250,7 +250,7 @@ RECIPES = [
                "Whisk whites, salt and cream of tartar to soft peaks; gradually whisk in two-thirds of the sugar to stiff, glossy peaks.",
                "Sift the flour with the remaining sugar; fold it in gently in three additions with the vanilla.",
                "Bake 25–35 minutes until springy and the center reaches 160 °F. Cool upside-down, then cut into 8."],
-        flavor="Toppings (compote, berries, ice) are extra and not counted here — add their own per-serving fat.",
+        flavor="Toppings (a cooked compote or canned berries, ice) are extra and not counted here — add their own per-serving fat.",
         changes=["Added a pinch of salt."],
     ),
     # ------------------------------------------------------------- Agent B

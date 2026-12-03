@@ -1,4 +1,4 @@
-# Cooked Strawberry Lemonade
+# Strawberry Lemonade (canned strawberries)
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -37,6 +37,7 @@
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - Neutropenia: retitled from “Fresh Strawberry Lemonade”.
 - User rules v2: “1 cup strawberries, raw (152 g)” → “152 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
+- User rules v2: retitled from “Cooked Strawberry Lemonade”.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

@@ -427,7 +427,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Iced Citrus Black-Tea Cooler](drinks/iced-citrus-black-tea-cooler.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | 🟢 0.024 g | 0.01 g | 0 mg | 1 cup (1/4 of the batch) | Agent B (B3–B8) |
 | [Ginger-Maple Switchel](drinks/ginger-maple-switchel.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.034 g | 0.01 g | 0 mg | 1 cup (1/4 of batch) | Agent B (B3–B8) |
 | [Strawberry-Mint Infused Sparkling Water (ADA-style)](drinks/strawberry-mint-sparkling-water.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.055 g | 0.00 g | 0 mg | 1 1/2 cups | Agent B (B3–B8) |
-| [Cooked Strawberry Lemonade](drinks/fresh-strawberry-lemonade.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.080 g | 0.01 g | 0 mg | ~1 cup (1/6 of batch) | Agent B (B3–B8) |
+| [Strawberry Lemonade (canned strawberries)](drinks/fresh-strawberry-lemonade.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.080 g | 0.01 g | 0 mg | ~1 cup (1/6 of batch) | Agent B (B3–B8) |
 | [Sparkling Cranberry-Lime Spritzer](drinks/sparkling-cranberry-lime-spritzer.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.091 g | 0.01 g | 0 mg | ~1 cup (1/4 of batch) | Agent B (B3–B8) |
 | [Skim Masala Chai Latte](drinks/skim-masala-chai-latte.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.122 g | 0.08 g | 2 mg | 1 mug (1/2 of batch) | Agent B (B3–B8) |
 | [Cucumber-Mint-Lime Agua Fresca](drinks/cucumber-mint-lime-agua-fresca.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.126 g | 0.01 g | 0 mg | ~1 cup (1/5 of batch) | Agent B (B3–B8) |

@@ -37,7 +37,7 @@
 
 ## Why it tastes good with so little fat
 
-Toppings (compote, berries, ice) are extra and not counted here — add their own per-serving fat.
+Toppings (a cooked compote or canned berries, ice) are extra and not counted here — add their own per-serving fat.
 
 ## Label checks (when shopping)
 
