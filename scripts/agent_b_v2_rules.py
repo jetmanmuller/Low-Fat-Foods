@@ -169,6 +169,7 @@ DRY_TO_COOKED = {
     "20120": ("20121", 2.5), "20044": ("20045", 3.0), "08120": ("08121", 5.78), "20028": ("20029", 3.03),
     "16069": ("16070", LEGUME_YIELD), "16049": ("16050", LEGUME_YIELD), "16014": ("16015", LEGUME_YIELD),
     "16001": ("16002", LEGUME_YIELD), "16032": ("16033", LEGUME_YIELD), "16027": ("16028", LEGUME_YIELD),
+    "16085": ("16086", LEGUME_YIELD),  # split peas (B27); the dry value is the higher one anyway
 }
 COOKED_TO_DRY = {
     "16002": ("16001", LEGUME_YIELD), "16070": ("16069", LEGUME_YIELD), "16050": ("16049", LEGUME_YIELD),

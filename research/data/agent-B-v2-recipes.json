@@ -6972,5 +6972,446 @@
    "Whisk the pumpkin, egg whites, maple syrup, pineapple juice, cornstarch, cinnamon, ginger, vanilla and salt until smooth.",
    "Divide among 4 ramekins, set them in a pan of hot water, and bake at 350 °F for 35–40 min, until set; the center of each cup must read 160 °F on a thermometer. (The water bath is preparation water, not food, and is not counted.) Serve warm or chilled."
   ]
+ },
+ {
+  "course": "meal",
+  "category": "soups-and-stews",
+  "batch": "B27",
+  "kind": "meal",
+  "name": "Smoky Split Pea & Potato Soup (no ham) with Whole-Wheat Pita",
+  "serves": 2,
+  "serving": "about 2 cups soup + 1/2 pita",
+  "fat_g_per_serving": 1.832,
+  "fat_g_screened": 1.832,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 1.83,
+   "sat": 0.27,
+   "chol": 0.0,
+   "protein": 25.87,
+   "kcal": 476.19,
+   "fiber": 24.95,
+   "sodium": 873.93,
+   "screened": 1.83
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "16085",
+    "sr28_description": "Peas, green, split, mature seeds, raw",
+    "grams": 140,
+    "household": "2/3 cup dry split peas",
+    "fat_g": 1.624
+   },
+   {
+    "ndb": "11355",
+    "sr28_description": "Potatoes, red, flesh and skin, raw",
+    "grams": 200,
+    "household": "1 medium red potato",
+    "fat_g": 0.28
+   },
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 150,
+    "household": "2 medium carrots",
+    "fat_g": 0.36
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 120,
+    "household": "1 medium onion",
+    "fat_g": 0.12
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 8,
+    "household": "2 cloves",
+    "fat_g": 0.04
+   },
+   {
+    "ndb": "06183",
+    "sr28_description": "Soup, chicken broth, less/reduced sodium, ready to serve",
+    "grams": 360,
+    "household": "1 1/2 cups reduced-sodium chicken broth",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 720,
+    "household": "3 cups water (simmered and eaten as part of the soup)",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02028",
+    "sr28_description": "Spices, paprika",
+    "grams": 1,
+    "household": "1/2 tsp smoked or sweet paprika",
+    "fat_g": 0.129
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.3,
+    "household": "pinch",
+    "fat_g": 0.01
+   },
+   {
+    "ndb": "09153",
+    "sr28_description": "Lemon juice from concentrate, canned or bottled",
+    "grams": 10,
+    "household": "2 tsp bottled",
+    "fat_g": 0.007
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1,
+    "household": "scant 1/4 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "18042",
+    "sr28_description": "Bread, pita, whole-wheat",
+    "grams": 64,
+    "household": "1 large whole-wheat pita (6.5-inch), shared",
+    "fat_g": 1.094
+   }
+  ],
+  "method": [
+   "Rinse the dry split peas in a strainer and pick out any stones; the rinse water is poured off and not counted.",
+   "Scrub the produce under running water with a clean brush. Dice the potato (skin on, matching the USDA item), carrots and onion; mince the garlic.",
+   "Put the peas, vegetables, garlic, broth, the counted 720 g water, smoked paprika and pepper in a pot. Bring to a full boil, then cover and simmer 50–60 min, stirring now and then, until the peas fall apart.",
+   "Mash or blend part of the soup for a thick texture. Stir in the lemon juice and salt and bring back to a boil before serving.",
+   "Warm the pita and cut it in half; serve half a pita with each bowl. Divide the soup into 2 equal portions by weight."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "mains",
+  "batch": "B27",
+  "kind": "meal",
+  "name": "Mild Pacific Cod & Zucchini Curry with Rice",
+  "serves": 1,
+  "serving": "1 plate",
+  "fat_g_per_serving": 2.029,
+  "fat_g_screened": 2.119,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.03,
+   "sat": 0.47,
+   "chol": 72.9,
+   "protein": 34.44,
+   "kcal": 410.73,
+   "fiber": 6.32,
+   "sodium": 908.77,
+   "screened": 2.12
+  },
+  "double_check": [
+   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"
+  ],
+  "ingredients": [
+   {
+    "ndb": "15019",
+    "sr28_description": "Fish, cod, Pacific, raw (may have been previously frozen)",
+    "grams": 150,
+    "household": "5 oz Pacific cod fillet",
+    "fat_g": 0.615
+   },
+   {
+    "ndb": "20044",
+    "sr28_description": "Rice, white, long-grain, regular, raw, enriched",
+    "grams": 50,
+    "household": "1/4 cup dry long-grain rice",
+    "fat_g": 0.33
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 180,
+    "household": "3/4 cup water (150 g for the rice, 30 g for the vegetables)",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "11531",
+    "sr28_description": "Tomatoes, red, ripe, canned, packed in tomato juice",
+    "grams": 150,
+    "household": "2/3 cup canned tomatoes with their juice",
+    "fat_g": 0.375
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 60,
+    "household": "1/2 small onion",
+    "fat_g": 0.06
+   },
+   {
+    "ndb": "11477",
+    "sr28_description": "Squash, summer, zucchini, includes skin, raw",
+    "grams": 80,
+    "household": "1/2 small zucchini",
+    "fat_g": 0.256
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 5,
+    "household": "1 tsp grated",
+    "fat_g": 0.037
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 5,
+    "household": "1 clove",
+    "fat_g": 0.025
+   },
+   {
+    "ndb": "02015",
+    "sr28_description": "Spices, curry powder",
+    "grams": 1.5,
+    "household": "3/4 tsp mild curry powder",
+    "fat_g": 0.21
+   },
+   {
+    "ndb": "01097",
+    "sr28_description": "Milk, canned, evaporated, nonfat, with added vitamin A and vitamin D",
+    "grams": 60,
+    "household": "1/4 cup evaporated skim milk",
+    "fat_g": 0.12
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.5,
+    "household": "pinch",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Cook the rice in 150 g of the counted water until tender and all the water is absorbed (fresh, eat hot).",
+   "Scrub the produce under running water with a clean brush. Dice the onion and zucchini; grate the ginger and mince the garlic.",
+   "In a nonstick pan, soften the onion, ginger and garlic in the remaining 30 g of the counted water, 4 min. Stir in the curry powder for 30 seconds, then add the canned tomatoes with their juice and the zucchini. Simmer 8 min.",
+   "Cut the cod into chunks, add it with the salt, cover and simmer gently 6–8 min, until it flakes and reaches 145 °F on a thermometer.",
+   "Stir in the evaporated skim milk and heat until steaming (do not boil hard). Serve over the rice."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "mains",
+  "batch": "B27",
+  "kind": "meal",
+  "name": "Ginger-Steamed Pollock with Rice Noodles & Carrot-Zucchini Ribbons",
+  "serves": 1,
+  "serving": "1 bowl",
+  "fat_g_per_serving": 1.617,
+  "fat_g_screened": 1.617,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 1.62,
+   "sat": 0.43,
+   "chol": 73.6,
+   "protein": 27.67,
+   "kcal": 401.68,
+   "fiber": 4.55,
+   "sodium": 1265.48,
+   "screened": 1.62
+  },
+  "double_check": [
+   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"
+  ],
+  "ingredients": [
+   {
+    "ndb": "15066",
+    "sr28_description": "Fish, pollock, Alaska, raw (may have been previously frozen)",
+    "grams": 160,
+    "household": "about 5.5 oz Alaska pollock fillet",
+    "fat_g": 0.656
+   },
+   {
+    "ndb": "20133",
+    "sr28_description": "Rice noodles, dry",
+    "grams": 60,
+    "household": "2 oz dry rice noodles",
+    "fat_g": 0.336
+   },
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 80,
+    "household": "1 medium carrot",
+    "fat_g": 0.192
+   },
+   {
+    "ndb": "11477",
+    "sr28_description": "Squash, summer, zucchini, includes skin, raw",
+    "grams": 100,
+    "household": "1/2 medium zucchini",
+    "fat_g": 0.32
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 8,
+    "household": "2 tsp grated",
+    "fat_g": 0.06
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 5,
+    "household": "1 clove",
+    "fat_g": 0.025
+   },
+   {
+    "ndb": "06183",
+    "sr28_description": "Soup, chicken broth, less/reduced sodium, ready to serve",
+    "grams": 120,
+    "household": "1/2 cup reduced-sodium chicken broth",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "16124",
+    "sr28_description": "Soy sauce made from soy (tamari)",
+    "grams": 5,
+    "household": "1 tsp tamari",
+    "fat_g": 0.005
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 4,
+    "household": "1 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02048",
+    "sr28_description": "Vinegar, cider",
+    "grams": 5,
+    "household": "1 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "09161",
+    "sr28_description": "Lime juice, canned or bottled, unsweetened",
+    "grams": 10,
+    "household": "2 tsp bottled",
+    "fat_g": 0.023
+   }
+  ],
+  "method": [
+   "Soak or boil the rice noodles in plain water as the package directs; drain (the water is discarded and not counted).",
+   "Scrub the produce under running water with a clean brush. Peel the carrot and zucchini into ribbons with a vegetable peeler. Grate the ginger and mince the garlic.",
+   "Lay the pollock on a heatproof plate, scatter half the ginger over it, and steam over boiling water in a covered pot 8–10 min, until it flakes and reaches 145 °F on a thermometer (the steaming water is poured off and not counted).",
+   "Meanwhile simmer the broth with the rest of the ginger, the garlic, tamari, sugar and vinegar for 2 min. Add the ribbons and simmer 2–3 min until tender.",
+   "Put the noodles in a bowl, top with the vegetables and broth, lay the fish on top, and finish with the lime juice."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "mains",
+  "batch": "B27",
+  "kind": "meal",
+  "name": "White Bean & Carrot Cassoulet-Style Bake (no sausage)",
+  "serves": 2,
+  "serving": "1/2 of the dish (about 1 1/2 cups)",
+  "fat_g_per_serving": 2.166,
+  "fat_g_screened": 2.166,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.17,
+   "sat": 0.56,
+   "chol": 0.0,
+   "protein": 26.7,
+   "kcal": 466.83,
+   "fiber": 21.35,
+   "sodium": 901.88,
+   "screened": 2.17
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "16326",
+    "sr28_description": "Beans, great northern, mature seeds, canned, low sodium",
+    "grams": 600,
+    "household": "about 1 1/2 cans (15 oz) low-sodium great northern beans, with their liquid",
+    "fat_g": 2.34
+   },
+   {
+    "ndb": "11531",
+    "sr28_description": "Tomatoes, red, ripe, canned, packed in tomato juice",
+    "grams": 200,
+    "household": "3/4 cup canned tomatoes with their juice",
+    "fat_g": 0.5
+   },
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 200,
+    "household": "3 medium carrots",
+    "fat_g": 0.48
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 150,
+    "household": "1 medium onion",
+    "fat_g": 0.15
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 10,
+    "household": "3 cloves",
+    "fat_g": 0.05
+   },
+   {
+    "ndb": "06183",
+    "sr28_description": "Soup, chicken broth, less/reduced sodium, ready to serve",
+    "grams": 120,
+    "household": "1/2 cup reduced-sodium chicken broth",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02042",
+    "sr28_description": "Spices, thyme, dried",
+    "grams": 0.5,
+    "household": "1/2 tsp",
+    "fat_g": 0.037
+   },
+   {
+    "ndb": "02028",
+    "sr28_description": "Spices, paprika",
+    "grams": 1,
+    "household": "1/2 tsp smoked or sweet paprika",
+    "fat_g": 0.129
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.3,
+    "household": "pinch",
+    "fat_g": 0.01
+   },
+   {
+    "ndb": "18079",
+    "sr28_description": "Bread crumbs, dry, grated, plain",
+    "grams": 12,
+    "household": "2 Tbsp plain dry breadcrumbs",
+    "fat_g": 0.636
+   }
+  ],
+  "method": [
+   "Heat the oven to 375 °F.",
+   "Scrub the produce under running water with a clean brush. Dice the carrots and onion; mince the garlic.",
+   "Simmer the carrots, onion and garlic in the broth in an ovenproof pan, covered, 8 min.",
+   "Stir in the beans WITH their canning liquid, the canned tomatoes with juice, thyme, paprika and pepper. Bring to a boil.",
+   "Cover and bake 25 min. Uncover, scatter the breadcrumbs over the top, and bake 15 min more, until bubbling and 165 °F in the center.",
+   "Divide into 2 equal portions by weight, sharing the crumb topping evenly."
+  ]
  }
 ]

@@ -97,6 +97,10 @@ Chill leftovers within 2 h and follow the care team's time limit.
 | desserts | [Butter-Free Bananas Foster](#butter-free-bananas-foster) | 1 banana with sauce | **0.39** | ≤ 1 | 0.13 | 0 | 1 | 157 | 5 |  |
 | desserts | [Frozen Cocoa-Glazed Banana Coins](#frozen-cocoa-glazed-banana-coins) | about 12 coins | **0.60** | ≤ 1 | 0.27 | 0 | 1 | 125 | 2 | ⚠️ double-check |
 | desserts | [Dairy-Free Baked Pumpkin Custard Cups](#dairy-free-baked-pumpkin-custard-cups) | 1 ramekin | **0.41** | ≤ 1 | 0.16 | 0 | 5 | 133 | 160 |  |
+| soups-and-stews | [Smoky Split Pea & Potato Soup (no ham) with Whole-Wheat Pita](#smoky-split-pea-potato-soup-no-ham-with-whole-wheat-pita) | about 2 cups soup + 1/2 pita | **1.83** | ≤ 3 | 0.27 | 0 | 26 | 476 | 874 |  |
+| mains | [Mild Pacific Cod & Zucchini Curry with Rice](#mild-pacific-cod-zucchini-curry-with-rice) | 1 plate | **2.12** (2.03 as listed) | ≤ 3 | 0.47 | 73 | 34 | 411 | 909 | ⚠️ double-check |
+| mains | [Ginger-Steamed Pollock with Rice Noodles & Carrot-Zucchini Ribbons](#ginger-steamed-pollock-with-rice-noodles-carrot-zucchini-ribbons) | 1 bowl | **1.62** | ≤ 3 | 0.43 | 74 | 28 | 402 | 1265 | ⚠️ double-check |
+| mains | [White Bean & Carrot Cassoulet-Style Bake (no sausage)](#white-bean-carrot-cassoulet-style-bake-no-sausage) | 1/2 of the dish (about 1 1/2 cups) | **2.17** | ≤ 3 | 0.56 | 0 | 27 | 467 | 902 |  |
 
 ## Baked Pumpkin-Spice Oatmeal Squares
 
@@ -2026,3 +2030,120 @@ _Largest fat source: Bananas, raw (0.33 g per serving). Every listed gram is use
 2. Divide among 4 ramekins, set them in a pan of hot water, and bake at 350 °F for 35–40 min, until set; the center of each cup must read 160 °F on a thermometer. (The water bath is preparation water, not food, and is not counted.) Serve warm or chilled.
 
 _Largest fat source: Pumpkin, canned, without salt (0.30 g per serving). Every listed gram is used and nothing else is added._
+
+## Smoky Split Pea & Potato Soup (no ham) with Whole-Wheat Pita
+
+**Meal** · serves 2 (about 2 cups soup + 1/2 pita) · **1.83 g fat per serving** (limit 3 g) · 0.27 g sat fat · 0 mg cholesterol · 26 g protein · 476 kcal · 25.0 g fiber · 874 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 2/3 cup dry split peas | 140 g | Peas, green, split, mature seeds, raw (16085) | 1.624 |
+| 1 medium red potato | 200 g | Potatoes, red, flesh and skin, raw (11355) | 0.280 |
+| 2 medium carrots | 150 g | Carrots, raw (11124) | 0.360 |
+| 1 medium onion | 120 g | Onions, raw (11282) | 0.120 |
+| 2 cloves | 8 g | Garlic, raw (11215) | 0.040 |
+| 1 1/2 cups reduced-sodium chicken broth | 360 g | Soup, chicken broth, less/reduced sodium, ready to serve (06183) | 0.000 |
+| 3 cups water (simmered and eaten as part of the soup) | 720 g | Beverages, water, tap, municipal (14429) | 0.000 |
+| 1/2 tsp smoked or sweet paprika | 1 g | Spices, paprika (02028) | 0.129 |
+| pinch | 0.3 g | Spices, pepper, black (02030) | 0.010 |
+| 2 tsp bottled | 10 g | Lemon juice from concentrate, canned or bottled (09153) | 0.007 |
+| scant 1/4 tsp | 1 g | Salt, table (02047) | 0.000 |
+| 1 large whole-wheat pita (6.5-inch), shared | 64 g | Bread, pita, whole-wheat (18042) | 1.094 |
+
+**Method**
+
+1. Rinse the dry split peas in a strainer and pick out any stones; the rinse water is poured off and not counted.
+2. Scrub the produce under running water with a clean brush. Dice the potato (skin on, matching the USDA item), carrots and onion; mince the garlic.
+3. Put the peas, vegetables, garlic, broth, the counted 720 g water, smoked paprika and pepper in a pot. Bring to a full boil, then cover and simmer 50–60 min, stirring now and then, until the peas fall apart.
+4. Mash or blend part of the soup for a thick texture. Stir in the lemon juice and salt and bring back to a boil before serving.
+5. Warm the pita and cut it in half; serve half a pita with each bowl. Divide the soup into 2 equal portions by weight.
+
+_Largest fat source: Peas, green, split, mature seeds, raw (0.81 g per serving). Every listed gram is used and nothing else is added._
+
+## Mild Pacific Cod & Zucchini Curry with Rice
+
+**Meal** · serves 1 (1 plate) · **2.12 g fat per serving** (cooked/dry screen; 2.03 g as listed) (limit 3 g) · 0.47 g sat fat · 73 mg cholesterol · 34 g protein · 411 kcal · 6.3 g fiber · 909 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 5 oz Pacific cod fillet ⚠️ | 150 g | Fish, cod, Pacific, raw (may have been previously frozen) (15019) | 0.615 |
+| 1/4 cup dry long-grain rice | 50 g | Rice, white, long-grain, regular, raw, enriched (20044) | 0.330 |
+| 3/4 cup water (150 g for the rice, 30 g for the vegetables) | 180 g | Beverages, water, tap, municipal (14429) | 0.000 |
+| 2/3 cup canned tomatoes with their juice | 150 g | Tomatoes, red, ripe, canned, packed in tomato juice (11531) | 0.375 |
+| 1/2 small onion | 60 g | Onions, raw (11282) | 0.060 |
+| 1/2 small zucchini | 80 g | Squash, summer, zucchini, includes skin, raw (11477) | 0.256 |
+| 1 tsp grated | 5 g | Ginger root, raw (11216) | 0.037 |
+| 1 clove | 5 g | Garlic, raw (11215) | 0.025 |
+| 3/4 tsp mild curry powder | 1.5 g | Spices, curry powder (02015) | 0.210 |
+| 1/4 cup evaporated skim milk | 60 g | Milk, canned, evaporated, nonfat, with added vitamin A and vitamin D (01097) | 0.120 |
+| pinch | 0.5 g | Salt, table (02047) | 0.000 |
+
+**Method**
+
+1. Cook the rice in 150 g of the counted water until tender and all the water is absorbed (fresh, eat hot).
+2. Scrub the produce under running water with a clean brush. Dice the onion and zucchini; grate the ginger and mince the garlic.
+3. In a nonstick pan, soften the onion, ginger and garlic in the remaining 30 g of the counted water, 4 min. Stir in the curry powder for 30 seconds, then add the canned tomatoes with their juice and the zucchini. Simmer 8 min.
+4. Cut the cod into chunks, add it with the salt, cover and simmer gently 6–8 min, until it flakes and reaches 145 °F on a thermometer.
+5. Stir in the evaporated skim milk and heat until steaming (do not boil hard). Serve over the rice.
+
+**Double-check:** fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky.
+
+_Largest fat source: Fish, cod, Pacific, raw (may have been previously frozen) (0.61 g per serving). Every listed gram is used and nothing else is added._
+
+## Ginger-Steamed Pollock with Rice Noodles & Carrot-Zucchini Ribbons
+
+**Meal** · serves 1 (1 bowl) · **1.62 g fat per serving** (limit 3 g) · 0.43 g sat fat · 74 mg cholesterol · 28 g protein · 402 kcal · 4.5 g fiber · 1265 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| about 5.5 oz Alaska pollock fillet ⚠️ | 160 g | Fish, pollock, Alaska, raw (may have been previously frozen) (15066) | 0.656 |
+| 2 oz dry rice noodles | 60 g | Rice noodles, dry (20133) | 0.336 |
+| 1 medium carrot | 80 g | Carrots, raw (11124) | 0.192 |
+| 1/2 medium zucchini | 100 g | Squash, summer, zucchini, includes skin, raw (11477) | 0.320 |
+| 2 tsp grated | 8 g | Ginger root, raw (11216) | 0.060 |
+| 1 clove | 5 g | Garlic, raw (11215) | 0.025 |
+| 1/2 cup reduced-sodium chicken broth | 120 g | Soup, chicken broth, less/reduced sodium, ready to serve (06183) | 0.000 |
+| 1 tsp tamari | 5 g | Soy sauce made from soy (tamari) (16124) | 0.005 |
+| 1 tsp | 4 g | Sugars, granulated (19335) | 0.000 |
+| 1 tsp | 5 g | Vinegar, cider (02048) | 0.000 |
+| 2 tsp bottled | 10 g | Lime juice, canned or bottled, unsweetened (09161) | 0.023 |
+
+**Method**
+
+1. Soak or boil the rice noodles in plain water as the package directs; drain (the water is discarded and not counted).
+2. Scrub the produce under running water with a clean brush. Peel the carrot and zucchini into ribbons with a vegetable peeler. Grate the ginger and mince the garlic.
+3. Lay the pollock on a heatproof plate, scatter half the ginger over it, and steam over boiling water in a covered pot 8–10 min, until it flakes and reaches 145 °F on a thermometer (the steaming water is poured off and not counted).
+4. Meanwhile simmer the broth with the rest of the ginger, the garlic, tamari, sugar and vinegar for 2 min. Add the ribbons and simmer 2–3 min until tender.
+5. Put the noodles in a bowl, top with the vegetables and broth, lay the fish on top, and finish with the lime juice.
+
+**Double-check:** fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky.
+
+_Largest fat source: Fish, pollock, Alaska, raw (may have been previously frozen) (0.66 g per serving). Every listed gram is used and nothing else is added._
+
+## White Bean & Carrot Cassoulet-Style Bake (no sausage)
+
+**Meal** · serves 2 (1/2 of the dish (about 1 1/2 cups)) · **2.17 g fat per serving** (limit 3 g) · 0.56 g sat fat · 0 mg cholesterol · 27 g protein · 467 kcal · 21.4 g fiber · 902 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| about 1 1/2 cans (15 oz) low-sodium great northern beans, with their liquid | 600 g | Beans, great northern, mature seeds, canned, low sodium (16326) | 2.340 |
+| 3/4 cup canned tomatoes with their juice | 200 g | Tomatoes, red, ripe, canned, packed in tomato juice (11531) | 0.500 |
+| 3 medium carrots | 200 g | Carrots, raw (11124) | 0.480 |
+| 1 medium onion | 150 g | Onions, raw (11282) | 0.150 |
+| 3 cloves | 10 g | Garlic, raw (11215) | 0.050 |
+| 1/2 cup reduced-sodium chicken broth | 120 g | Soup, chicken broth, less/reduced sodium, ready to serve (06183) | 0.000 |
+| 1/2 tsp | 0.5 g | Spices, thyme, dried (02042) | 0.037 |
+| 1/2 tsp smoked or sweet paprika | 1 g | Spices, paprika (02028) | 0.129 |
+| pinch | 0.3 g | Spices, pepper, black (02030) | 0.010 |
+| 2 Tbsp plain dry breadcrumbs | 12 g | Bread crumbs, dry, grated, plain (18079) | 0.636 |
+
+**Method**
+
+1. Heat the oven to 375 °F.
+2. Scrub the produce under running water with a clean brush. Dice the carrots and onion; mince the garlic.
+3. Simmer the carrots, onion and garlic in the broth in an ovenproof pan, covered, 8 min.
+4. Stir in the beans WITH their canning liquid, the canned tomatoes with juice, thyme, paprika and pepper. Bring to a boil.
+5. Cover and bake 25 min. Uncover, scatter the breadcrumbs over the top, and bake 15 min more, until bubbling and 165 °F in the center.
+6. Divide into 2 equal portions by weight, sharing the crumb topping evenly.
+
+_Largest fat source: Beans, great northern, mature seeds, canned, low sodium (1.17 g per serving). Every listed gram is used and nothing else is added._
