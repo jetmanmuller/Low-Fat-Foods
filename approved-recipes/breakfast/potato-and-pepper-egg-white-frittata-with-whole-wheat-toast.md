@@ -15,12 +15,11 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 4 slices whole-wheat bread (128 g) (69%), 12 large egg whites (or 1 2/3 cups carton whites) (396 g) (10%), 3 medium red potatoes (400 g) (9%) |
+| **Biggest fat contributors** | 4 slices whole-wheat bread (128 g) (69%), about 13–14 large egg whites (or 1 3/4 cups + 2 Tbsp pasteurized carton whites) (446 g) (12%), 3 medium red potatoes (400 g) (9%) |
 
 ## Ingredients
 
-- about 1/4 cup more pasteurized carton egg whites, in place of the original whole egg per C36 (50 g)
-- 12 large egg whites (or 1 2/3 cups carton whites) (396 g)
+- about 13–14 large egg whites (or 1 3/4 cups + 2 Tbsp pasteurized carton whites) (446 g)
 - 3 medium red potatoes (400 g)
 - 1 large red pepper (150 g)
 - 1 medium onion (110 g)
@@ -44,8 +43,7 @@
 
 ## Label checks (when shopping)
 
-- **about 1/4 cup more pasteurized carton egg whites** — 100% egg whites — never whole eggs or yolk
-- **12 large egg whites (or 1 2/3 cups carton whites) (396 g)** — 100% egg whites — never whole eggs or yolk
+- **about 13–14 large egg whites (or 1 3/4 cups + 2 Tbsp pasteurized carton whites) (446 g)** — 100% egg whites — never whole eggs or yolk
 - **1/4 cup milk** — fat free / skim, 0 g total fat
 
 ## Auditor changes vs. the submitted version
@@ -75,8 +73,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| about 1/4 cup more pasteurized carton egg whites, in place of the original whole egg per C36 (50 g) | 50.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.085 |
-| 12 large egg whites (or 1 2/3 cups carton whites) (396 g) | 396.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.673 |
+| about 13–14 large egg whites (or 1 3/4 cups + 2 Tbsp pasteurized carton whites) (446 g) | 446.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.758 |
 | 3 medium red potatoes (400 g) | 400.0 | Potatoes, red, flesh and skin, raw (`11355`) | 0.14 | 0.560 |
 | 1 large red pepper (150 g) | 150.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.450 |
 | 1 medium onion (110 g) | 110.0 | Onions, raw (`11282`) | 0.10 | 0.110 |

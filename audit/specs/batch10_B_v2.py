@@ -27,8 +27,7 @@ RECIPES = [
         category="breakfast", servings=4, serving_desc="1/4 frittata + 1 slice toast with jam",
         origin="Agent B (B17, v2)", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json",
         ingredients=[
-            I("about 1/4 cup more pasteurized carton egg whites, in place of the original whole egg per C36 (50 g)", "01124", 50, label="100% egg whites — never whole eggs or yolk"),
-            I("12 large egg whites (or 1 2/3 cups carton whites) (396 g)", "01124", 396, label="100% egg whites — never whole eggs or yolk"),
+            I("about 13–14 large egg whites (or 1 3/4 cups + 2 Tbsp pasteurized carton whites) (446 g)", "01124", 446, label="100% egg whites — never whole eggs or yolk"),
             I("3 medium red potatoes (400 g)", "11355", 400),
             I("1 large red pepper (150 g)", "11821", 150),
             I("1 medium onion (110 g)", "11282", 110),
