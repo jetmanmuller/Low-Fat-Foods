@@ -1,4 +1,4 @@
-# Agent C current-rules collection — 23 new formulations plus 29 explicit v6 replacements
+# Agent C current-rules collection — 25 new formulations plus 29 explicit v6 replacements
 
 > **Current project rules: ≤3 g total fat per whole meal; ≤1 g per snack, dessert, side, drink or condiment.** These replace the original zero-fat request and the earlier <0.50 g project screen. This is a new, untested recipe synthesis, **pending Agent E audit**, not a claim of literal zero fat, FDA fat-free certification or patient-specific clinical clearance.
 
@@ -6,12 +6,12 @@
 
 ## How this version applies the update
 
-- Use whole produce that can be cleaned as specified: apple, tomato, zucchini, potato, sweet potato, carrot, cucumber, beet, radish and pear; whole oranges are washed before peeling. Wash under running water before cutting; scrub firm produce and gently rub tomatoes rather than damage their skin. Peel/rinse onion and garlic; scrub/peel ginger. The latter three are explicitly on the user double-check list.
+- Use whole produce that can be cleaned as specified: apple, tomato, zucchini, potato, sweet potato, carrot, cucumber, beet, radish, eggplant and pear; whole oranges are washed before peeling. Wash under running water before cutting; scrub firm produce and gently rub tomatoes rather than damage their skin. Peel/rinse onion and garlic; scrub/peel ginger. The latter three are explicitly on the user double-check list.
 - **No fresh/frozen berries, broccoli, cauliflower, leafy greens, fresh leafy herbs, fresh mushrooms, sprouts or raw lettuce wrappers.** Cooking/freezing is not used to bypass the difficult-to-clean produce exclusion. Canned spinach, canned mushrooms and canned green beans use the user’s explicit canned-produce allowance.
 - Pasteurized bottled juices and commercially canned produce are allowed as stated. Other ingredients are assumed allowed under the update; uncertain items are used and listed below for double-check, not silently banned. This does not authorize unpasteurized products or raw eggs: dairy is pasteurized and egg dishes are fully cooked in these recipes.
 - All ingredient weights are **edible input weights in grams**, with DRY, RAW, DRAINED or WITH PACKING LIQUID states explicit. Cook the entire listed dry starch/legume amount; do not substitute a cooked weight. Drain only where stated. Numeric nutrient estimates use the stated ingredient basis, not rounded Nutrition Facts zeros.
 - Fat sensitivity: compare the actual dry-input estimate against a cooked-food proxy at explicitly assumed yields (pasta/couscous 2.5, rice 3.0, lentils/rice noodles 2.4 g cooked per g dry) and count the higher contribution for screening. These are sensitivity assumptions, not measured brand yields; other nutrients stay on the dry-input basis. The JSON records each comparison NDB/value. Canned-drained solids are matched directly, not converted using a dry-bean yield.
-- This collection has 23 new formulations (10 meals, 7 snacks/desserts, 6 salads/dressings) and 29 explicitly mapped revisions of the older v6 drafts, NOT 52 independently distinct recipe concepts. V6 revisions retain small component portions and use the 1 g side/snack limit rather than inflating them into complete meals. The originals remain historical.
+- This collection has 25 new formulations (12 meals, 7 snacks/desserts, 6 salads/dressings) and 29 explicitly mapped revisions of the older v6 drafts, NOT 54 independently distinct recipe concepts. V6 revisions retain small component portions and use the 1 g side/snack limit rather than inflating them into complete meals. The originals remain historical.
 - All recipes yield **one whole serving**. The meal amount includes its sauce, dippers, vegetables and any stated accompaniment. Extra food or a dessert eaten as part of the meal must be added before comparing with 3 g. The separate 1 g snack/dessert limit does not make it a free meal add-on.
 - These versions use no oil/spray, butter, yolk or uncounted garnish by design; C7-N3 includes a counted 0.7 g roasted-peanut portion, not because every prior blanket ingredient ban remains active. No food is labeled inherently forbidden for high LDL just because it contains fat.
 - Approximate calories/protein help distinguish a meal from a small component; they are not a tailored oncology meal plan. Cancer treatment may require extra energy/protein. The treating clinician/dietitian should balance cholesterol, symptoms and nutrition; citrus may irritate mouth sores and allergens are product-specific.
@@ -72,27 +72,30 @@
 | C7-N1 | Two-bean lemon hummus with counted cucumber dippers | snack | 0.836 | ≤1 | 106 | 5.9 |
 | C7-N2 | Lime-paprika air-popped popcorn snack | snack | 0.706 | ≤1 | 63 | 2.0 |
 | C7-N3 | Ginger-peanut rice-noodle egg-white snack bowl | snack | 0.767 | ≤1 | 165 | 9.3 |
+| C7-E1 | Lemon Pacific cod over soft polenta with eggplant-tomato stew | meal | 2.370 | ≤3 | 397 | 34.4 |
+| C7-E2 | Savory egg-white semolina with white-bean tomato-carrot ragout | meal | 2.028 | ≤3 | 559 | 40.0 |
 
 ## Ingredients for you to double-check
 
 All are **assumed allowed for recipe development**, as requested. This list asks for confirmation; it does not impose new blanket prohibitions. Pasteurization, current labels, allergies, oral symptoms and individual oncology instructions still matter.
 
-- **Peeled onion, peeled garlic and scrubbed/peeled fresh ginger:** Firm peeled produce is assumed usable here; confirm the care team accepts peeling/cleaning these under the scrub-clean rule. They are cooked except the explicitly raw onion in C7-R1; confirm tolerance and the care team’s handling instructions. Used in C7-M1, C7-M2, C7-M3, C7-M4, C7-M5, C7-M6, C7-M10, C7-R1, C7-R3, C7-R6, C7-V6-B1r, C7-V6-D2r, C7-V6-D3r, C7-V6-D4r, C7-V6-D5r, C7-V6-M1, C7-V6-M2, C7-V6-M4, C7-V6-M5, C7-V6-G3, C7-V6-G4, C7-V6-G6, C7-V6-P2, C7-V6-Q1, C7-V6-Q2, C7-V6-Q3, C7-V6-S4, C7-N1, C7-N3.
+- **Peeled onion, peeled garlic and scrubbed/peeled fresh ginger:** Firm peeled produce is assumed usable here; confirm the care team accepts peeling/cleaning these under the scrub-clean rule. They are cooked except the explicitly raw onion in C7-R1; confirm tolerance and the care team’s handling instructions. Used in C7-M1, C7-M2, C7-M3, C7-M4, C7-M5, C7-M6, C7-M10, C7-R1, C7-R3, C7-R6, C7-V6-B1r, C7-V6-D2r, C7-V6-D3r, C7-V6-D4r, C7-V6-D5r, C7-V6-M1, C7-V6-M2, C7-V6-M4, C7-V6-M5, C7-V6-G3, C7-V6-G4, C7-V6-G6, C7-V6-P2, C7-V6-Q1, C7-V6-Q2, C7-V6-Q3, C7-V6-S4, C7-N1, C7-N3, C7-E1, C7-E2.
 - **Pasteurized skim milk, plain skim yogurt and nonfat Greek yogurt:** Assumed allowed, including cultured products. Confirm chosen pasteurized product, live-culture policy, refrigeration and personal tolerance; do not silently replace nonfat with 1%/whole dairy. Used in C7-M3, C7-M5, C7-M7, C7-M8, C7-M9, C7-M10, C7-S1, C7-S2, C7-S3, C7-R2, C7-R5, C7-V6-B2r, C7-V6-B3r, C7-V6-D1r, C7-V6-D2r, C7-V6-M3, C7-V6-G1, C7-V6-G2, C7-V6-P3, C7-V6-Q3.
-- **Pasteurized egg whites:** Assumed allowed ONLY fully cooked in these recipes; confirm package and thermometer practice. Fresh-egg-white USDA 0.17 g/100 g is the conservative project proxy, not proof every carton matches. Used in C7-M1, C7-M3, C7-M4, C7-M10, C7-V6-B1r, C7-V6-D4r, C7-V6-M1, C7-V6-M2, C7-V6-M4, C7-V6-Q1, C7-V6-Q2, C7-N3.
-- **Packaged DRIED basil, parsley, dill, mint, thyme, rosemary, cumin, paprika, cinnamon, garlic/onion powders and black pepper:** Assumed allowed as other ingredients under the update. All are heated in the method. Fresh leafy herbs are NOT substituted; confirm any care-team spice restrictions. Used in C7-M1, C7-M2, C7-M3, C7-M5, C7-M6, C7-M7, C7-M9, C7-M10, C7-S1, C7-S2, C7-S3, C7-S4, C7-R1, C7-R2, C7-R3, C7-R4, C7-R5, C7-V6-B1r, C7-V6-B2r, C7-V6-D1r, C7-V6-D2r, C7-V6-D4r, C7-V6-D5r, C7-V6-M1, C7-V6-M3, C7-V6-M4, C7-V6-G1, C7-V6-G2, C7-V6-G3, C7-V6-G4, C7-V6-G5, C7-V6-G6, C7-V6-P1, C7-V6-P2, C7-V6-P3, C7-V6-Q1, C7-V6-Q3, C7-V6-S1, C7-V6-S2, C7-V6-S3, C7-N1, C7-N2.
+- **Pasteurized egg whites:** Assumed allowed ONLY fully cooked in these recipes; confirm package and thermometer practice. Fresh-egg-white USDA 0.17 g/100 g is the conservative project proxy, not proof every carton matches. Used in C7-M1, C7-M3, C7-M4, C7-M10, C7-V6-B1r, C7-V6-D4r, C7-V6-M1, C7-V6-M2, C7-V6-M4, C7-V6-Q1, C7-V6-Q2, C7-N3, C7-E2.
+- **Packaged DRIED basil, parsley, dill, mint, thyme, rosemary, cumin, paprika, cinnamon, garlic/onion powders and black pepper:** Assumed allowed as other ingredients under the update. All are heated in the method. Fresh leafy herbs are NOT substituted; confirm any care-team spice restrictions. Used in C7-M1, C7-M2, C7-M3, C7-M5, C7-M6, C7-M7, C7-M9, C7-M10, C7-S1, C7-S2, C7-S3, C7-S4, C7-R1, C7-R2, C7-R3, C7-R4, C7-R5, C7-V6-B1r, C7-V6-B2r, C7-V6-D1r, C7-V6-D2r, C7-V6-D4r, C7-V6-D5r, C7-V6-M1, C7-V6-M3, C7-V6-M4, C7-V6-G1, C7-V6-G2, C7-V6-G3, C7-V6-G4, C7-V6-G5, C7-V6-G6, C7-V6-P1, C7-V6-P2, C7-V6-P3, C7-V6-Q1, C7-V6-Q3, C7-V6-S1, C7-V6-S2, C7-V6-S3, C7-N1, C7-N2, C7-E1, C7-E2.
 - **Low-sodium shoyu (soy sauce), without sesame oil:** Assumed allowed under the new scope; confirm soy/wheat allergy or medication/sodium restrictions and the current product ingredients. Used in C7-M4, C7-N3.
 - **Plain packaged cornflakes:** Assumed allowed ready-to-eat cereal. Verify the current product label; calculation uses the specific generic SR28 Kellogg original entry, not Rice Krispies/granola. Used in C7-M8.
 - **Whole pear and whole orange handling:** Whole pears are washed/rubbed before coring and oranges are washed before peeling; use clean intact fruit, no deli/pre-cut segments. These accepted produce forms are not permission for berries/melons. Personal symptoms and clinical food handling still matter. Used in C7-V6-G1, C7-V6-G5, C7-V6-P1, C7-V6-S4.
 - **Commercially dry-roasted unsalted peanuts in a 0.7 g measured portion:** Assumed allowed under the new rules, but confirm peanut allergy and care-team nut restrictions. Use a sealed commercial roasted product, reheat in the dish, and a 0.1 g-resolution scale. No raw bulk-bin nuts or larger uncounted garnish. Generic fat values do not guarantee a product. Used in C7-N3.
 - **Plain air-popped unsalted popcorn:** Assumed allowed; confirm dry crunchy food is appropriate with mouth sores, swallowing/chewing difficulty or any low-residue instruction. No oil-popped/microwave butter product substitution. Weigh after popping and discard hard kernels. Used in C7-N2.
-- **Canned white beans weighed WITH their packing liquid:** Source 16051 is canned as packed, not drained. Use a representative bean/liquid mixture; current beans/products vary in fat/sodium and should be checked. This state must not be silently replaced by drained beans. Used in C7-N1.
+- **Canned white beans weighed WITH their packing liquid:** Source 16051 is canned as packed, not drained. Use a representative bean/liquid mixture; current beans/products vary in fat/sodium and should be checked. This state must not be silently replaced by drained beans. Used in C7-N1, C7-E2.
+- **Raw Pacific cod, 15019, cooked through to 145°F (63°C):** Assumed allowed within the fat budget; confirm fish allergy, species/current product fat and individual oncology raw-fish handling/cooking requirements. Keep raw fish separate and cook with a thermometer; previously frozen does not mean safe to eat raw. Dietary cholesterol and product variation still matter. Used in C7-E1.
 
 ## Food preparation and handling assumptions
 
 Use clean hands, boards and utensils; prevent raw-egg cross-contamination. Wash whole produce before peeling/cutting. Use intact, undamaged commercial cans and clean their tops before opening; follow storage directions after opening. Do not use deli/pre-cut vegetables. Use potable water; any special water rule comes from the treating center.
 
-For egg dishes, verify pasteurized egg whites and cook the egg throughout to **160°F (71°C)** using a thermometer; time/color alone are not sufficient. Serve freshly prepared hot dishes promptly. For cold meals, hold at **≤40°F (4°C)** with ice packs. Refrigerate perishables in shallow containers within **2 hours**, or **1 hour above 90°F (32°C)**. General project leftover default: use within **2 days**, reheat only once to **165°F (74°C)** (reheated soups/gravy to a boil), then discard uneaten reheated portions; the treating center may require stricter limits. Transport/cold holding is not guaranteed by a recipe.
+For C7-E1, keep raw fish separate from produce/ready-to-eat food and cook the Pacific cod throughout to **145°F (63°C)** using a thermometer; do not eat raw fish, reuse raw-fish utensils or assume freezing sanitized it. For egg dishes, verify pasteurized egg whites and cook the egg throughout to **160°F (71°C)** using a thermometer; time/color alone are not sufficient. Serve freshly prepared hot dishes promptly. For cold meals, hold at **≤40°F (4°C)** with ice packs. Refrigerate perishables in shallow containers within **2 hours**, or **1 hour above 90°F (32°C)**. General project leftover default: use within **2 days**, reheat only once to **165°F (74°C)** (reheated soups/gravy to a boil), then discard uneaten reheated portions; the treating center may require stricter limits. Transport/cold holding is not guaranteed by a recipe.
 
 The updated scrub-clean/canned assumptions guide this project but are not evidence that every food is free of pathogens. No frozen food is treated as sanitized by freezing. Do not interpret E’s eventual project audit as medical clearance.
 
@@ -1466,6 +1469,66 @@ The updated scrub-clean/canned assumptions guide this project but are not eviden
 **A/B synthesis:** E11 requested distinct non-yogurt/non-peach/non-apple snacks; C synthesis of A/B bean, noodle and exact-gram seasoning techniques. Checked against E approved index at 1c8d4a6 before drafting.
 
 **Note:** Peanut allergy, packaged roasted-nut handling, small scale weights and soy/wheat are on the user double-check list. Not Thai peanut sauce by ordinary portions: only 0.7 g nuts is counted. This deliberately small noodle/egg portion is a snack, not a complete meal.
+
+## C7-E1 — Lemon Pacific cod over soft polenta with eggplant-tomato stew
+
+**Category:** meal · **Yield:** 1 whole serving · **Approximate preparation/cooking:** 40 min (equipment and package directions vary).
+
+| Ingredient / exact state | Input g | SR28 NDB | Fat g/100 g | Screened fat contribution g |
+|---|---:|---|---:|---:|
+| Pacific cod, RAW boneless edible fillet, may have been previously frozen; not Atlantic cod | 180 | 15019 | 0.41 | 0.73800 |
+| DEGERMED enriched yellow cornmeal, DRY; not whole-grain cornmeal or prepared polenta | 55 | 20022 | 1.75 | 0.96250 |
+| Whole eggplant WITH skin, RAW edible weight after trimming | 150 | 11209 | 0.18 | 0.27000 |
+| No-salt canned tomatoes WITH packing juice | 140 | 11885 | 0.25 | 0.35000 |
+| Peeled garlic, RAW | 4 | 11215 | 0.50 | 0.02000 |
+| Pasteurized bottled lemon juice | 12 | 09153 | 0.07 | 0.00840 |
+| Packaged DRIED basil | 0.4 | 02003 | 4.07 | 0.01628 |
+| Ground black pepper | 0.15 | 02030 | 3.26 | 0.00489 |
+| Potable water: 350 g polenta +50 g vegetable stew | 400 | 14411 | 0.00 | 0.00000 |
+
+**Whole-serving estimates:** **2.37007 g screened total fat** (limit ≤3 g; actual-input database sum 2.37007 g). Other nutrients on the actual input basis: 0.390 g saturated fat; 84.6 mg cholesterol; 397 kcal; 34.4 g protein; 9.7 g fiber; 586 mg sodium. Values are generic estimates; sodium/brands in particular vary. Unknown fields stay unknown, not zero.
+
+**Method**
+
+1. Scrub intact eggplant and wash it before trimming/dicing. Peel/rinse/mince garlic. Keep RAW cod sealed and separate from produce/ready-to-eat food; use separate utensils/board, wash hands and surfaces after handling. Do not rinse raw fish. Weigh 180 g raw boneless edible Pacific cod, matched to source 15019.
+2. Bring 350 g of the listed water to a boil. Whisk in ALL 55 g DRY degermed cornmeal slowly; cook fully per its package, stirring until smooth and tender. Add only potable water if needed to avoid scorching; no butter, cream, salt or cheese.
+3. In a separate covered pan, simmer ALL eggplant, garlic, canned tomatoes INCLUDING measured juice, dried basil and the remaining 50 g water until eggplant is fully tender. Include all measured sauce in the meal.
+4. Put cod in a clean parchment-lined baking dish with ALL measured pasteurized lemon and pepper. Bake at 400°F (204°C) until the thickest part reaches 145°F (63°C) on a food thermometer; fish thickness, starting temperature and oven change timing. Inspect/remove bones with clean utensils; do not reuse raw-fish plate or utensils.
+5. Serve ALL fish and its measured lemon/pepper juices over ALL polenta with ALL vegetable stew as ONE complete meal. No bread, oil, extra sauce or garnish included. Follow shared prompt serving/refrigeration/leftover guidance; treating-center fish rules prevail.
+
+**A/B synthesis:** C response to E13: protein + dry starch + scrub-clean/canned vegetables, checked against approved index at the current E branch (including B18). Uses A lean-fish/whole-meal concepts and B dry-state/skim-free sauce techniques; no published rounded-zero claim.
+
+**Note:** Raw-fish handling, Pacific-cod species/product fat, allergies and any medication-related dietary rules must be double-checked. No oil/spray used. Finished polenta weight is not inferred from dry grams; all prepared polenta is this serving.
+
+## C7-E2 — Savory egg-white semolina with white-bean tomato-carrot ragout
+
+**Category:** meal · **Yield:** 1 whole serving · **Approximate preparation/cooking:** 40 min (equipment and package directions vary).
+
+| Ingredient / exact state | Input g | SR28 NDB | Fat g/100 g | Screened fat contribution g |
+|---|---:|---|---:|---:|
+| Plain enriched semolina, DRY | 55 | 20066 | 1.05 | 0.57750 |
+| Verified pasteurized egg whites, BEFORE cooking | 160 | 01124 | 0.17 | 0.27200 |
+| Commercially canned white beans, SOLIDS AND PACKING LIQUID; NOT drained | 180 | 16051 | 0.29 | 0.52200 |
+| No-salt canned tomatoes WITH packing juice | 150 | 11885 | 0.25 | 0.37500 |
+| Whole carrot, RAW edible input | 100 | 11124 | 0.24 | 0.24000 |
+| Peeled garlic, RAW | 4 | 11215 | 0.50 | 0.02000 |
+| Packaged DRIED basil | 0.4 | 02003 | 4.07 | 0.01628 |
+| Ground black pepper | 0.15 | 02030 | 3.26 | 0.00489 |
+| Potable water: 350 g semolina +100 g ragout | 450 | 14411 | 0.00 | 0.00000 |
+
+**Whole-serving estimates:** **2.02767 g screened total fat** (limit ≤3 g; actual-input database sum 2.02767 g). Other nutrients on the actual input basis: 0.318 g saturated fat; 0.0 mg cholesterol; 559 kcal; 40.0 g protein; 16.7 g fiber; 981 mg sodium. Values are generic estimates; sodium/brands in particular vary. Unknown fields stay unknown, not zero.
+
+**Method**
+
+1. Scrub carrot before finely dicing and peel/rinse garlic. Open intact clean commercial cans. Gently stir white beans in their packing liquid and weigh a representative 180 g mixture WITH liquid; do not drain or count 180 g drained beans against this as-packed source.
+2. Simmer ALL carrot, garlic, measured white beans WITH their liquid, canned tomatoes WITH juice, dried basil, pepper and 100 g of the listed water until carrot is tender. Keep all measured sauce; no uncounted oil, broth or seasonings.
+3. Bring the remaining 350 g water to a boil in another pan; whisk in ALL 55 g DRY semolina slowly. Cook fully per semolina package, stirring and adding only potable water if needed to prevent scorching. Do not taste raw cereal/batter.
+4. Gradually stir ALL measured pasteurized egg whites into the hot semolina. Continue cooking and stirring until egg throughout the thick mixture reaches at least 160°F (71°C), verified with a thermometer in several areas; color/time alone is not enough.
+5. Serve ALL semolina/egg base with ALL hot ragout as ONE meal. This is a savory porridge, not a cheese dish; no bread, garnish or extra sauce is counted. Follow shared prompt serving/refrigeration/leftover guidance.
+
+**A/B synthesis:** C response to E13: protein + dry starch + scrub-clean/canned vegetables, checked against approved index at the current E branch (including B18). Uses A lean-fish/whole-meal concepts and B dry-state/skim-free sauce techniques; no published rounded-zero claim.
+
+**Note:** No dairy, meat, yolk, oil or nuts; egg/wheat allergens still apply. Whole prepared semolina plus whole ragout is the serving; thickness/texture is kitchen-untested. This is the as-packed canned-white-bean state, not a dry-to-cooked inference.
 
 ## Whole-meal combination examples
 

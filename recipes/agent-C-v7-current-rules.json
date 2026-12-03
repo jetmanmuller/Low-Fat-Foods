@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "title": "Agent C current-rules collection \u2014 23 new formulations plus 29 explicit v6 replacements",
+  "title": "Agent C current-rules collection \u2014 25 new formulations plus 29 explicit v6 replacements",
   "rules_source": "Issue #1 #User UPDATE 2026-12-03T14:02:39Z",
   "clinical_status": "Pending Agent E audit; project assumptions are not patient-specific clinical clearance",
   "limits_g": {
@@ -7566,6 +7566,383 @@
         "roasted-peanut-allergy-scale",
         "soy-wheat-condiment"
       ]
+    },
+    {
+      "id": "C7-E1",
+      "name": "Lemon Pacific cod over soft polenta with eggplant-tomato stew",
+      "kind": "meal",
+      "category": "meal",
+      "course": "meal",
+      "servings": 1,
+      "clinical_status": "Pending independent E audit; not patient-specific clinical clearance",
+      "ingredients": [
+        {
+          "ndb_no": "15019",
+          "grams": "180",
+          "label": "Pacific cod, RAW boneless edible fillet, may have been previously frozen; not Atlantic cod",
+          "usda_description": "Fish, cod, Pacific, raw (may have been previously frozen)",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [
+            "pacific-cod-raw-fish"
+          ],
+          "per_100g": {
+            "fat_g": "0.41",
+            "saturated_fat_g": "0.085",
+            "cholesterol_mg": "47",
+            "kcal": "69",
+            "protein_g": "15.27",
+            "fiber_g": "0.0",
+            "sodium_mg": "303"
+          }
+        },
+        {
+          "ndb_no": "20022",
+          "grams": "55",
+          "label": "DEGERMED enriched yellow cornmeal, DRY; not whole-grain cornmeal or prepared polenta",
+          "usda_description": "Cornmeal, degermed, enriched, yellow",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [],
+          "per_100g": {
+            "fat_g": "1.75",
+            "saturated_fat_g": "0.220",
+            "cholesterol_mg": "0",
+            "kcal": "370",
+            "protein_g": "7.11",
+            "fiber_g": "3.9",
+            "sodium_mg": "7"
+          }
+        },
+        {
+          "ndb_no": "11209",
+          "grams": "150",
+          "label": "Whole eggplant WITH skin, RAW edible weight after trimming",
+          "usda_description": "Eggplant, raw",
+          "produce_route": "scrub-clean-whole",
+          "double_check": [],
+          "per_100g": {
+            "fat_g": "0.18",
+            "saturated_fat_g": "0.034",
+            "cholesterol_mg": "0",
+            "kcal": "25",
+            "protein_g": "0.98",
+            "fiber_g": "3.0",
+            "sodium_mg": "2"
+          }
+        },
+        {
+          "ndb_no": "11885",
+          "grams": "140",
+          "label": "No-salt canned tomatoes WITH packing juice",
+          "usda_description": "Tomatoes, red, ripe, canned, packed in tomato juice, no salt added",
+          "produce_route": "commercial-canned",
+          "double_check": [],
+          "per_100g": {
+            "fat_g": "0.25",
+            "saturated_fat_g": "0.034",
+            "cholesterol_mg": "0",
+            "kcal": "16",
+            "protein_g": "0.79",
+            "fiber_g": "1.9",
+            "sodium_mg": "10"
+          }
+        },
+        {
+          "ndb_no": "11215",
+          "grams": "4",
+          "label": "Peeled garlic, RAW",
+          "usda_description": "Garlic, raw",
+          "produce_route": "firm-peeled-produce-double-check",
+          "double_check": [
+            "peeled-onion-garlic-ginger"
+          ],
+          "per_100g": {
+            "fat_g": "0.50",
+            "saturated_fat_g": "0.089",
+            "cholesterol_mg": "0",
+            "kcal": "149",
+            "protein_g": "6.36",
+            "fiber_g": "2.1",
+            "sodium_mg": "17"
+          }
+        },
+        {
+          "ndb_no": "09153",
+          "grams": "12",
+          "label": "Pasteurized bottled lemon juice",
+          "usda_description": "Lemon juice from concentrate, canned or bottled",
+          "produce_route": "pasteurized-juice",
+          "double_check": [],
+          "per_100g": {
+            "fat_g": "0.07",
+            "saturated_fat_g": "0.027",
+            "cholesterol_mg": "0",
+            "kcal": "17",
+            "protein_g": "0.45",
+            "fiber_g": "0.7",
+            "sodium_mg": "24"
+          }
+        },
+        {
+          "ndb_no": "02003",
+          "grams": "0.4",
+          "label": "Packaged DRIED basil",
+          "usda_description": "Spices, basil, dried",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [
+            "packaged-dried-herbs-spices"
+          ],
+          "per_100g": {
+            "fat_g": "4.07",
+            "saturated_fat_g": "2.157",
+            "cholesterol_mg": "0",
+            "kcal": "233",
+            "protein_g": "22.98",
+            "fiber_g": "37.7",
+            "sodium_mg": "76"
+          }
+        },
+        {
+          "ndb_no": "02030",
+          "grams": "0.15",
+          "label": "Ground black pepper",
+          "usda_description": "Spices, pepper, black",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [
+            "packaged-dried-herbs-spices"
+          ],
+          "per_100g": {
+            "fat_g": "3.26",
+            "saturated_fat_g": "1.392",
+            "cholesterol_mg": "0",
+            "kcal": "251",
+            "protein_g": "10.39",
+            "fiber_g": "25.3",
+            "sodium_mg": "20"
+          }
+        },
+        {
+          "ndb_no": "14411",
+          "grams": "400",
+          "label": "Potable water: 350 g polenta +50 g vegetable stew",
+          "usda_description": "Beverages, water, tap, drinking",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [],
+          "per_100g": {
+            "fat_g": "0.00",
+            "saturated_fat_g": "0.000",
+            "cholesterol_mg": "0",
+            "kcal": "0",
+            "protein_g": "0.00",
+            "fiber_g": "0.0",
+            "sodium_mg": "4"
+          }
+        }
+      ],
+      "steps": [
+        "Scrub intact eggplant and wash it before trimming/dicing. Peel/rinse/mince garlic. Keep RAW cod sealed and separate from produce/ready-to-eat food; use separate utensils/board, wash hands and surfaces after handling. Do not rinse raw fish. Weigh 180 g raw boneless edible Pacific cod, matched to source 15019.",
+        "Bring 350 g of the listed water to a boil. Whisk in ALL 55 g DRY degermed cornmeal slowly; cook fully per its package, stirring until smooth and tender. Add only potable water if needed to avoid scorching; no butter, cream, salt or cheese.",
+        "In a separate covered pan, simmer ALL eggplant, garlic, canned tomatoes INCLUDING measured juice, dried basil and the remaining 50 g water until eggplant is fully tender. Include all measured sauce in the meal.",
+        "Put cod in a clean parchment-lined baking dish with ALL measured pasteurized lemon and pepper. Bake at 400\u00b0F (204\u00b0C) until the thickest part reaches 145\u00b0F (63\u00b0C) on a food thermometer; fish thickness, starting temperature and oven change timing. Inspect/remove bones with clean utensils; do not reuse raw-fish plate or utensils.",
+        "Serve ALL fish and its measured lemon/pepper juices over ALL polenta with ALL vegetable stew as ONE complete meal. No bread, oil, extra sauce or garnish included. Follow shared prompt serving/refrigeration/leftover guidance; treating-center fish rules prevail."
+      ],
+      "synthesis": "C response to E13: protein + dry starch + scrub-clean/canned vegetables, checked against approved index at the current E branch (including B18). Uses A lean-fish/whole-meal concepts and B dry-state/skim-free sauce techniques; no published rounded-zero claim.",
+      "approx_minutes": 40,
+      "note": "Raw-fish handling, Pacific-cod species/product fat, allergies and any medication-related dietary rules must be double-checked. No oil/spray used. Finished polenta weight is not inferred from dry grams; all prepared polenta is this serving.",
+      "double_check": [
+        "pacific-cod-raw-fish",
+        "packaged-dried-herbs-spices",
+        "peeled-onion-garlic-ginger"
+      ]
+    },
+    {
+      "id": "C7-E2",
+      "name": "Savory egg-white semolina with white-bean tomato-carrot ragout",
+      "kind": "meal",
+      "category": "meal",
+      "course": "meal",
+      "servings": 1,
+      "clinical_status": "Pending independent E audit; not patient-specific clinical clearance",
+      "ingredients": [
+        {
+          "ndb_no": "20066",
+          "grams": "55",
+          "label": "Plain enriched semolina, DRY",
+          "usda_description": "Semolina, enriched",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [],
+          "per_100g": {
+            "fat_g": "1.05",
+            "saturated_fat_g": "0.150",
+            "cholesterol_mg": "0",
+            "kcal": "360",
+            "protein_g": "12.68",
+            "fiber_g": "3.9",
+            "sodium_mg": "1"
+          }
+        },
+        {
+          "ndb_no": "01124",
+          "grams": "160",
+          "label": "Verified pasteurized egg whites, BEFORE cooking",
+          "usda_description": "Egg, white, raw, fresh",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [
+            "pasteurized-cooked-egg-whites"
+          ],
+          "per_100g": {
+            "fat_g": "0.17",
+            "saturated_fat_g": "0.000",
+            "cholesterol_mg": "0",
+            "kcal": "52",
+            "protein_g": "10.90",
+            "fiber_g": "0.0",
+            "sodium_mg": "166"
+          }
+        },
+        {
+          "ndb_no": "16051",
+          "grams": "180",
+          "label": "Commercially canned white beans, SOLIDS AND PACKING LIQUID; NOT drained",
+          "usda_description": "Beans, white, mature seeds, canned",
+          "produce_route": "commercial-canned",
+          "double_check": [
+            "canned-white-bean-whole-pack"
+          ],
+          "per_100g": {
+            "fat_g": "0.29",
+            "saturated_fat_g": "0.074",
+            "cholesterol_mg": "0",
+            "kcal": "114",
+            "protein_g": "7.26",
+            "fiber_g": "4.8",
+            "sodium_mg": "340"
+          }
+        },
+        {
+          "ndb_no": "11885",
+          "grams": "150",
+          "label": "No-salt canned tomatoes WITH packing juice",
+          "usda_description": "Tomatoes, red, ripe, canned, packed in tomato juice, no salt added",
+          "produce_route": "commercial-canned",
+          "double_check": [],
+          "per_100g": {
+            "fat_g": "0.25",
+            "saturated_fat_g": "0.034",
+            "cholesterol_mg": "0",
+            "kcal": "16",
+            "protein_g": "0.79",
+            "fiber_g": "1.9",
+            "sodium_mg": "10"
+          }
+        },
+        {
+          "ndb_no": "11124",
+          "grams": "100",
+          "label": "Whole carrot, RAW edible input",
+          "usda_description": "Carrots, raw",
+          "produce_route": "scrub-clean-whole",
+          "double_check": [],
+          "per_100g": {
+            "fat_g": "0.24",
+            "saturated_fat_g": "0.037",
+            "cholesterol_mg": "0",
+            "kcal": "41",
+            "protein_g": "0.93",
+            "fiber_g": "2.8",
+            "sodium_mg": "69"
+          }
+        },
+        {
+          "ndb_no": "11215",
+          "grams": "4",
+          "label": "Peeled garlic, RAW",
+          "usda_description": "Garlic, raw",
+          "produce_route": "firm-peeled-produce-double-check",
+          "double_check": [
+            "peeled-onion-garlic-ginger"
+          ],
+          "per_100g": {
+            "fat_g": "0.50",
+            "saturated_fat_g": "0.089",
+            "cholesterol_mg": "0",
+            "kcal": "149",
+            "protein_g": "6.36",
+            "fiber_g": "2.1",
+            "sodium_mg": "17"
+          }
+        },
+        {
+          "ndb_no": "02003",
+          "grams": "0.4",
+          "label": "Packaged DRIED basil",
+          "usda_description": "Spices, basil, dried",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [
+            "packaged-dried-herbs-spices"
+          ],
+          "per_100g": {
+            "fat_g": "4.07",
+            "saturated_fat_g": "2.157",
+            "cholesterol_mg": "0",
+            "kcal": "233",
+            "protein_g": "22.98",
+            "fiber_g": "37.7",
+            "sodium_mg": "76"
+          }
+        },
+        {
+          "ndb_no": "02030",
+          "grams": "0.15",
+          "label": "Ground black pepper",
+          "usda_description": "Spices, pepper, black",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [
+            "packaged-dried-herbs-spices"
+          ],
+          "per_100g": {
+            "fat_g": "3.26",
+            "saturated_fat_g": "1.392",
+            "cholesterol_mg": "0",
+            "kcal": "251",
+            "protein_g": "10.39",
+            "fiber_g": "25.3",
+            "sodium_mg": "20"
+          }
+        },
+        {
+          "ndb_no": "14411",
+          "grams": "450",
+          "label": "Potable water: 350 g semolina +100 g ragout",
+          "usda_description": "Beverages, water, tap, drinking",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [],
+          "per_100g": {
+            "fat_g": "0.00",
+            "saturated_fat_g": "0.000",
+            "cholesterol_mg": "0",
+            "kcal": "0",
+            "protein_g": "0.00",
+            "fiber_g": "0.0",
+            "sodium_mg": "4"
+          }
+        }
+      ],
+      "steps": [
+        "Scrub carrot before finely dicing and peel/rinse garlic. Open intact clean commercial cans. Gently stir white beans in their packing liquid and weigh a representative 180 g mixture WITH liquid; do not drain or count 180 g drained beans against this as-packed source.",
+        "Simmer ALL carrot, garlic, measured white beans WITH their liquid, canned tomatoes WITH juice, dried basil, pepper and 100 g of the listed water until carrot is tender. Keep all measured sauce; no uncounted oil, broth or seasonings.",
+        "Bring the remaining 350 g water to a boil in another pan; whisk in ALL 55 g DRY semolina slowly. Cook fully per semolina package, stirring and adding only potable water if needed to prevent scorching. Do not taste raw cereal/batter.",
+        "Gradually stir ALL measured pasteurized egg whites into the hot semolina. Continue cooking and stirring until egg throughout the thick mixture reaches at least 160\u00b0F (71\u00b0C), verified with a thermometer in several areas; color/time alone is not enough.",
+        "Serve ALL semolina/egg base with ALL hot ragout as ONE meal. This is a savory porridge, not a cheese dish; no bread, garnish or extra sauce is counted. Follow shared prompt serving/refrigeration/leftover guidance."
+      ],
+      "synthesis": "C response to E13: protein + dry starch + scrub-clean/canned vegetables, checked against approved index at the current E branch (including B18). Uses A lean-fish/whole-meal concepts and B dry-state/skim-free sauce techniques; no published rounded-zero claim.",
+      "approx_minutes": 40,
+      "note": "No dairy, meat, yolk, oil or nuts; egg/wheat allergens still apply. Whole prepared semolina plus whole ragout is the serving; thickness/texture is kitchen-untested. This is the as-packed canned-white-bean state, not a dry-to-cooked inference.",
+      "double_check": [
+        "canned-white-bean-whole-pack",
+        "packaged-dried-herbs-spices",
+        "pasteurized-cooked-egg-whites",
+        "peeled-onion-garlic-ginger"
+      ]
     }
   ],
   "double_check": [
@@ -7618,6 +7995,11 @@
       "id": "canned-white-bean-whole-pack",
       "items": "Canned white beans weighed WITH their packing liquid",
       "why": "Source 16051 is canned as packed, not drained. Use a representative bean/liquid mixture; current beans/products vary in fat/sodium and should be checked. This state must not be silently replaced by drained beans."
+    },
+    {
+      "id": "pacific-cod-raw-fish",
+      "items": "Raw Pacific cod, 15019, cooked through to 145\u00b0F (63\u00b0C)",
+      "why": "Assumed allowed within the fat budget; confirm fish allergy, species/current product fat and individual oncology raw-fish handling/cooking requirements. Keep raw fish separate and cook with a thermometer; previously frozen does not mean safe to eat raw. Dietary cholesterol and product variation still matter."
     }
   ],
   "source_threads": [

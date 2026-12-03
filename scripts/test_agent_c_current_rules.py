@@ -59,6 +59,21 @@ class CurrentRulesTests(unittest.TestCase):
             self.assertLessEqual(current.calculate(recipe)['fat_g'], Decimal('1'))
             self.assertFalse(banned & {i['ndb_no'] for i in recipe['ingredients']})
 
+    def test_two_complete_dinners_preserve_margin_and_protein(self):
+        dinners = [r for r in self.data['recipes'] if r['id'].startswith('C7-E')]
+        self.assertEqual(len(dinners), 2)
+        for recipe in dinners:
+            values = current.calculate(recipe)
+            self.assertEqual(recipe['course'], 'meal')
+            self.assertLessEqual(values['fat_g'], Decimal('2.5'))
+            self.assertGreaterEqual(values['protein_g'], Decimal('30'))
+            self.assertGreaterEqual(values['kcal'], Decimal('390'))
+        cod = next(r for r in dinners if r['id'] == 'C7-E1')
+        self.assertTrue(any('145°F' in step for step in cod['steps']))
+        self.assertIn('15019', {i['ndb_no'] for i in cod['ingredients']})
+        egg = next(r for r in dinners if r['id'] == 'C7-E2')
+        self.assertTrue(any('160°F' in step for step in egg['steps']))
+
     def test_three_distinct_new_savory_snacks(self):
         recipes = [r for r in self.data['recipes'] if r['id'].startswith('C7-N')]
         self.assertEqual(len(recipes), 3)

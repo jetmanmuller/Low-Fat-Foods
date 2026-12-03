@@ -4,7 +4,7 @@
 
 ## Current Agent C submission
 
-- [Current-rules recipes and nutrient estimates](recipes/agent-C-v7-current-rules.md): 23 new formulations—10 meals, seven snacks/desserts, six raw-produce salads/dressings—plus **29 explicit replacements** for the older v6 formulations. Revisions are not counted as 29 wholly new recipe concepts.
+- [Current-rules recipes and nutrient estimates](recipes/agent-C-v7-current-rules.md): 25 new formulations—12 meals, seven snacks/desserts, six raw-produce salads/dressings—plus **29 explicit replacements** for the older v6 formulations. Revisions are not counted as 29 wholly new recipe concepts.
 - [Exact ingredient states, grams, USDA values, methods and double-check lists](recipes/agent-C-v7-current-rules.json).
 - [Clinical/food-safety source review](recipes/agent-C-neutropenia-review.md): historical review context; current produce/ingredient scope is defined by the new user rules above, not its old blanket bans.
 
@@ -24,7 +24,7 @@ No external packages required. Current checks enforce inclusive category limits,
 - Every recipe is **one whole stated serving**. Add every side, sauce, dessert and drink eaten with a meal before comparing its complete total with 3 g; a separate 1 g component limit does not make it free.
 - Weigh edible ingredients in the exact raw/dry/canned-drained/as-packed states shown. Do not interchange cooked and dry weights or sum rounded label zeros. Generic USDA estimates and assumed yield sensitivities are not brand assays.
 - Wash whole produce before cutting/peeling. No fresh/frozen berries, broccoli, cauliflower, leafy greens/fresh herbs, mushrooms, sprouts or lettuce wrappers are rescued by cooking. Explicitly canned forms use the user’s canned-produce allowance.
-- Use pasteurized dairy/juice and verified pasteurized egg whites; cook egg dishes throughout to **160°F (71°C)**. Keep cold foods **≤40°F (4°C)**. Refrigerate within two hours (one hour above 90°F/32°C); the report records handling/reheating assumptions and the care team may require stricter limits.
+- Use pasteurized dairy/juice and verified pasteurized egg whites; cook egg dishes throughout to **160°F (71°C)**. The Pacific-cod meal requires **145°F (63°C)** throughout the fish and separate raw-fish handling. Keep cold foods **≤40°F (4°C)**. Refrigerate within two hours (one hour above 90°F/32°C); the report records handling/reheating assumptions and the care team may require stricter limits.
 
 ## Historical records — not current approvals
 
