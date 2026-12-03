@@ -67,7 +67,7 @@ def validate_route(ingredient):
     if expected is not None:
         if actual != expected:
             raise ValueError(f'{ndb}: required route {expected}, got {actual}')
-    elif ndb[:2] in ('09', '11') or ndb in {'02044', '02045', '02065'} or actual != 'other-assumed-allowed':
+    elif ndb[:2] in ('09', '11') or ndb in {'02044', '02045', '02049', '02064', '02065'} or actual != 'other-assumed-allowed':
         raise ValueError(f'{ndb}: unreviewed produce/form; cooking does not override exclusion')
 
 

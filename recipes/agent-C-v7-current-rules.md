@@ -59,15 +59,15 @@
 | C7-V6-G4 | Apple-balsamic zucchini | side | 0.621 | ≤1 | 79 | 2.3 |
 | C7-V6-G5 | Orange-thyme beet side | side | 0.346 | ≤1 | 100 | 3.1 |
 | C7-V6-G6 | Tomato-zucchini couscous bowl, no cabbage wrapper | side | 0.802 | ≤1 | 142 | 5.9 |
-| C7-V6-P1 | Hot citrus-rice cucumber side with dried mint | side | 0.406 | ≤1 | 163 | 3.3 |
-| C7-V6-P2 | Glass-noodle zucchini bowl, no lettuce wrappers | side | 0.489 | ≤1 | 214 | 1.9 |
+| C7-V6-P1 | Hot citrus-rice cucumber side with dried mint | side | 0.411 | ≤1 | 163 | 3.3 |
+| C7-V6-P2 | Glass-noodle zucchini bowl, no lettuce wrappers | side | 0.494 | ≤1 | 214 | 1.9 |
 | C7-V6-P3 | Warm cucumber rice noodles with dried dill | side | 0.384 | ≤1 | 184 | 5.3 |
 | C7-V6-Q1 | Stovetop potato-zucchini egg-white component | side | 0.514 | ≤1 | 258 | 16.6 |
 | C7-V6-Q2 | Ginger egg-ribbon glass-noodle side soup | side | 0.612 | ≤1 | 288 | 10.5 |
 | C7-V6-Q3 | Canned-mushroom couscous with dried parsley | side | 0.511 | ≤1 | 212 | 9.8 |
-| C7-V6-S1 | Cucumber-radish side with dried spearmint | side | 0.209 | ≤1 | 29 | 1.2 |
+| C7-V6-S1 | Cucumber-radish side with dried spearmint | side | 0.214 | ≤1 | 29 | 1.2 |
 | C7-V6-S2 | Rosemary-paprika sweet-potato wedges | side | 0.171 | ≤1 | 174 | 3.2 |
-| C7-V6-S3 | Warm apple-lime cup with dried mint | snack | 0.194 | ≤1 | 54 | 0.3 |
+| C7-V6-S3 | Warm apple-lime cup with dried mint | snack | 0.199 | ≤1 | 54 | 0.3 |
 | C7-V6-S4 | Orange-carrot ginger puree | side | 0.291 | ≤1 | 88 | 1.8 |
 
 ## Ingredients for you to double-check
@@ -1121,12 +1121,12 @@ The updated scrub-clean/canned assumptions guide this project but are not eviden
 | White long-grain rice, DRY | 30 | 20044 | 0.66 | 0.25200 |
 | Whole orange, peeled, RAW edible segments; remove seeds | 100 | 09200 | 0.12 | 0.12000 |
 | Whole cucumber WITH peel, RAW; replaces celery | 30 | 11205 | 0.11 | 0.03300 |
-| Packaged DRIED spearmint; no fresh mint | 0.1 | 02064 | 0.94 | 0.00094 |
+| Packaged DRIED spearmint; no fresh mint | 0.1 | 02066 | 6.03 | 0.00603 |
 | Vinegar, cider | 10 | 02048 | 0.00 | 0.00000 |
 | Potable water retained in dish; see starch preparation water note | 50 | 14411 | 0.00 | 0.00000 |
 - Screening cross-check for NDB 20044: max(input density, cooked NDB 20045 at 0.28 g fat/100 g × assumed cooked/dry yield 3). The table's contribution is the higher estimate, not necessarily the adjacent input-density product.
 
-**Whole-serving estimates:** **0.40594 g screened total fat** (limit ≤1 g; actual-input database sum 0.35194 g). Other nutrients on the actual input basis: 0.080 g saturated fat; 0.0 mg cholesterol; 163 kcal; 3.3 g protein; 2.9 g fiber; 5 mg sodium. Values are generic estimates; sodium/brands in particular vary. Unknown fields stay unknown, not zero.
+**Whole-serving estimates:** **0.41103 g screened total fat** (limit ≤1 g; actual-input database sum 0.35703 g). Other nutrients on the actual input basis: 0.082 g saturated fat; 0.0 mg cholesterol; 163 kcal; 3.3 g protein; 3.0 g fiber; 5 mg sodium. Values are generic estimates; sodium/brands in particular vary. Unknown fields stay unknown, not zero.
 
 **Method**
 
@@ -1138,7 +1138,7 @@ The updated scrub-clean/canned assumptions guide this project but are not eviden
 
 **A/B synthesis:** Revision of C-P1-N from C v6; original A ingredient research + B portion/state corrections. This is a new weighed formulation, not a retroactive approval of v6.
 
-**Note:** Replaces C-P1-N. Changes: 20445 cooked input replaced by 30 g DRY 20044; not a measured yield conversion; 11143 → 11205, 30 g; 02065 → 02064, 0.1 g. All original v6 files stay historical.
+**Note:** Replaces C-P1-N. Changes: 20445 cooked input replaced by 30 g DRY 20044; not a measured yield conversion; 11143 → 11205, 30 g; 02065 → 02066, 0.1 g. All original v6 files stay historical.
 
 ## C7-V6-P2 — Glass-noodle zucchini bowl, no lettuce wrappers
 
@@ -1150,13 +1150,13 @@ The updated scrub-clean/canned assumptions guide this project but are not eviden
 | Whole zucchini WITH skin, RAW total after replacing lettuce/cabbage | 100 | 11477 | 0.32 | 0.32000 |
 | Carrots, raw; weighed RAW after washing/trimming | 20 | 11124 | 0.24 | 0.04800 |
 | Cucumber, with peel, raw; weighed RAW after washing/trimming | 50 | 11205 | 0.11 | 0.05500 |
-| Packaged DRIED spearmint; no fresh mint | 0.1 | 02064 | 0.94 | 0.00094 |
+| Packaged DRIED spearmint; no fresh mint | 0.1 | 02066 | 6.03 | 0.00603 |
 | Commercially PASTEURIZED bottled lime juice | 10 | 09161 | 0.23 | 0.02300 |
 | Sugars, granulated | 5 | 19335 | 0.00 | 0.00000 |
 | Ginger root, raw; peeled/rinsed, RAW edible input | 2 | 11216 | 0.75 | 0.01500 |
 | Potable water retained in dish; see starch preparation water note | 250 | 14411 | 0.00 | 0.00000 |
 
-**Whole-serving estimates:** **0.48894 g screened total fat** (limit ≤1 g; actual-input database sum 0.48894 g). Other nutrients on the actual input basis: 0.124 g saturated fat; 0.0 mg cholesterol; 214 kcal; 1.9 g protein; 2.1 g fiber; 39 mg sodium. Values are generic estimates; sodium/brands in particular vary. Unknown fields stay unknown, not zero.
+**Whole-serving estimates:** **0.49403 g screened total fat** (limit ≤1 g; actual-input database sum 0.49403 g). Other nutrients on the actual input basis: 0.126 g saturated fat; 0.0 mg cholesterol; 214 kcal; 1.9 g protein; 2.1 g fiber; 40 mg sodium. Values are generic estimates; sodium/brands in particular vary. Unknown fields stay unknown, not zero.
 
 **Method**
 
@@ -1168,7 +1168,7 @@ The updated scrub-clean/canned assumptions guide this project but are not eviden
 
 **A/B synthesis:** Revision of C-P2-N from C v6; original A ingredient research + B portion/state corrections. This is a new weighed formulation, not a retroactive approval of v6.
 
-**Note:** Replaces C-P2-N. Changes: 11252 → 11477, 60 g; 11109 → 11477, 40 g; 02065 → 02064, 0.1 g; 09160 → 09161, 10 g. All original v6 files stay historical.
+**Note:** Replaces C-P2-N. Changes: 11252 → 11477, 60 g; 11109 → 11477, 40 g; 02065 → 02066, 0.1 g; 09160 → 09161, 10 g. All original v6 files stay historical.
 
 ## C7-V6-P3 — Warm cucumber rice noodles with dried dill
 
@@ -1295,11 +1295,11 @@ The updated scrub-clean/canned assumptions guide this project but are not eviden
 |---|---:|---|---:|---:|
 | Cucumber, with peel, raw; weighed RAW after washing/trimming | 100 | 11205 | 0.11 | 0.11000 |
 | Radishes, raw; weighed RAW after washing/trimming | 75 | 11429 | 0.10 | 0.07500 |
-| Packaged DRIED spearmint; no fresh mint | 0.1 | 02064 | 0.94 | 0.00094 |
+| Packaged DRIED spearmint; no fresh mint | 0.1 | 02066 | 6.03 | 0.00603 |
 | Commercially PASTEURIZED bottled lime juice | 10 | 09161 | 0.23 | 0.02300 |
 | Potable water retained in dish; see starch preparation water note | 100 | 14411 | 0.00 | 0.00000 |
 
-**Whole-serving estimates:** **0.20894 g screened total fat** (limit ≤1 g; actual-input database sum 0.20894 g). Other nutrients on the actual input basis: 0.064 g saturated fat; 0.0 mg cholesterol; 29 kcal; 1.2 g protein; 1.7 g fiber; 37 mg sodium. Values are generic estimates; sodium/brands in particular vary. Unknown fields stay unknown, not zero.
+**Whole-serving estimates:** **0.21403 g screened total fat** (limit ≤1 g; actual-input database sum 0.21403 g). Other nutrients on the actual input basis: 0.065 g saturated fat; 0.0 mg cholesterol; 29 kcal; 1.2 g protein; 1.8 g fiber; 37 mg sodium. Values are generic estimates; sodium/brands in particular vary. Unknown fields stay unknown, not zero.
 
 **Method**
 
@@ -1309,7 +1309,7 @@ The updated scrub-clean/canned assumptions guide this project but are not eviden
 
 **A/B synthesis:** Revision of C-S1-N from C v6; original A ingredient research + B portion/state corrections. This is a new weighed formulation, not a retroactive approval of v6.
 
-**Note:** Replaces C-S1-N. Changes: 02065 → 02064, 0.1 g; 09160 → 09161, 10 g. All original v6 files stay historical.
+**Note:** Replaces C-S1-N. Changes: 02065 → 02066, 0.1 g; 09160 → 09161, 10 g. All original v6 files stay historical.
 
 ## C7-V6-S2 — Rosemary-paprika sweet-potato wedges
 
@@ -1341,11 +1341,11 @@ The updated scrub-clean/canned assumptions guide this project but are not eviden
 | Ingredient / exact state | Input g | SR28 NDB | Fat g/100 g | Screened fat contribution g |
 |---|---:|---|---:|---:|
 | Apples, raw, with skin; weighed RAW after washing/trimming | 100 | 09003 | 0.17 | 0.17000 |
-| Packaged DRIED spearmint; no fresh mint | 0.1 | 02064 | 0.94 | 0.00094 |
+| Packaged DRIED spearmint; no fresh mint | 0.1 | 02066 | 6.03 | 0.00603 |
 | Commercially PASTEURIZED bottled lime juice | 10 | 09161 | 0.23 | 0.02300 |
 | Potable water retained in dish; see starch preparation water note | 150 | 14411 | 0.00 | 0.00000 |
 
-**Whole-serving estimates:** **0.19394 g screened total fat** (limit ≤1 g; actual-input database sum 0.19394 g). Other nutrients on the actual input basis: 0.031 g saturated fat; 0.0 mg cholesterol; 54 kcal; 0.3 g protein; 2.4 g fiber; 9 mg sodium. Values are generic estimates; sodium/brands in particular vary. Unknown fields stay unknown, not zero.
+**Whole-serving estimates:** **0.19903 g screened total fat** (limit ≤1 g; actual-input database sum 0.19903 g). Other nutrients on the actual input basis: 0.032 g saturated fat; 0.0 mg cholesterol; 54 kcal; 0.3 g protein; 2.5 g fiber; 9 mg sodium. Values are generic estimates; sodium/brands in particular vary. Unknown fields stay unknown, not zero.
 
 **Method**
 
@@ -1355,7 +1355,7 @@ The updated scrub-clean/canned assumptions guide this project but are not eviden
 
 **A/B synthesis:** Revision of C-S3-N from C v6; original A ingredient research + B portion/state corrections. This is a new weighed formulation, not a retroactive approval of v6.
 
-**Note:** Replaces C-S3-N. Changes: 02065 → 02064, 0.1 g; 09160 → 09161, 10 g. All original v6 files stay historical.
+**Note:** Replaces C-S3-N. Changes: 02065 → 02066, 0.1 g; 09160 → 09161, 10 g. All original v6 files stay historical.
 
 ## C7-V6-S4 — Orange-carrot ginger puree
 

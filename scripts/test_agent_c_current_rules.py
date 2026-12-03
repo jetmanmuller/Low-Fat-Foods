@@ -52,12 +52,21 @@ class CurrentRulesTests(unittest.TestCase):
         self.assertEqual({r['replaces_recipe_id'] for r in replacements},
                          {r['id'] for r in original['recipes']})
         self.assertEqual(len(replacements), 29)
-        banned = {'09316', '02044', '11297', '02045', '02065', '11135',
+        banned = {'09316', '02044', '11297', '02045', '02049', '02064', '02065', '11135',
                   '11090', '11260', '11266', '11457', '11252', '11116'}
         for recipe in replacements:
             self.assertIn(recipe['kind'], ('side', 'snack'))
             self.assertLessEqual(current.calculate(recipe)['fat_g'], Decimal('1'))
             self.assertFalse(banned & {i['ndb_no'] for i in recipe['ingredients']})
+
+    def test_dried_mint_is_not_fresh_peppermint_proxy(self):
+        mint = [i for r in self.data['recipes'] for i in r['ingredients']
+                if 'DRIED spearmint' in i['label']]
+        self.assertEqual(len(mint), 4)
+        for ingredient in mint:
+            self.assertEqual(ingredient['ndb_no'], '02066')
+            self.assertEqual(ingredient['usda_description'], 'Spearmint, dried')
+            self.assertEqual(ingredient['per_100g']['fat_g'], '6.03')
 
     def test_six_assigned_salads_dressings_include_whole_portion(self):
         assigned = [r for r in self.data['recipes'] if r['id'].startswith('C7-R')]
@@ -91,7 +100,7 @@ class CurrentRulesTests(unittest.TestCase):
                 current.calculate(recipe)
 
     def test_raw_or_frozen_hard_to_clean_produce_is_not_allowed(self):
-        for ndb in ('09316', '11090', '11135', '11457', '02044', '11260'):
+        for ndb in ('09316', '11090', '11135', '11457', '02044', '02049', '02064', '02065', '11260'):
             recipe = copy.deepcopy(self.data['recipes'][0])
             ingredient = recipe['ingredients'][0]
             ingredient['ndb_no'] = ndb
