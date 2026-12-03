@@ -170,11 +170,16 @@ DRY_TO_COOKED = {
     "16069": ("16070", LEGUME_YIELD), "16049": ("16050", LEGUME_YIELD), "16014": ("16015", LEGUME_YIELD),
     "16001": ("16002", LEGUME_YIELD), "16032": ("16033", LEGUME_YIELD), "16027": ("16028", LEGUME_YIELD),
     "16085": ("16086", LEGUME_YIELD),  # split peas (B27); the dry value is the higher one anyway
+    # Barley (B29): SR28 gives no household yield; 2.86 is the energy ratio raw 352 / cooked 123 kcal per 100 g.
+    "20005": ("20006", 2.86),
 }
 COOKED_TO_DRY = {
     "16002": ("16001", LEGUME_YIELD), "16070": ("16069", LEGUME_YIELD), "16050": ("16049", LEGUME_YIELD),
     "16015": ("16014", LEGUME_YIELD), "16033": ("16032", LEGUME_YIELD), "16028": ("16027", LEGUME_YIELD),
     "20029": ("20028", 3.03), "20115": ("20114", 2.0), "20134": ("20133", 2.4),
+    # E35: canned low-sodium great northern beans (form unspecified in SR28) also counted at dry 16024 / 2.4 as a
+    # sensitivity scenario, not a proven upper bound.
+    "16326": ("16024", LEGUME_YIELD),
 }
 
 # Product-variation floors in the screen. E4/D44: a "fat free" label means < 0.5 g per serving, so fat-free ice

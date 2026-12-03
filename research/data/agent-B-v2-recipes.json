@@ -7086,7 +7086,7 @@
    "Scrub the produce under running water with a clean brush. Dice the potato (skin on, matching the USDA item), carrots and onion; mince the garlic.",
    "Put the peas, vegetables, garlic, broth, the counted 720 g water, smoked paprika and pepper in a pot. Bring to a full boil, then cover and simmer 50–60 min, stirring now and then, until the peas fall apart.",
    "Mash or blend part of the soup for a thick texture. Stir in the lemon juice and salt and bring back to a boil before serving.",
-   "Warm the pita and cut it in half; serve half a pita with each bowl. Divide the soup into 2 equal portions by weight."
+   "Divide the cooked soup alone into 2 equal portions by weight. Warm the pita, cut it in half, and serve 32 g (half) on the side of each bowl; do not weigh it in with the soup."
   ]
  },
  {
@@ -7305,7 +7305,7 @@
   ],
   "method": [
    "Soak or boil the rice noodles in plain water as the package directs; drain (the water is discarded and not counted).",
-   "Scrub the produce under running water with a clean brush. Peel the carrot and zucchini into ribbons with a vegetable peeler. Grate the ginger and mince the garlic.",
+   "Scrub the produce under running water with a clean brush. Peel the carrot, then shave the carrot and the UNPEELED zucchini into ribbons with a vegetable peeler (keep the zucchini skin; it is counted). Grate the ginger and mince the garlic.",
    "Lay the pollock on a heatproof plate, scatter half the ginger over it, and steam over boiling water in a covered pot 8–10 min, until it flakes and reaches 145 °F on a thermometer (the steaming water is poured off and not counted).",
    "Meanwhile simmer the broth with the rest of the ginger, the garlic, tamari, sugar and vinegar for 2 min. Add the ribbons and simmer 2–3 min until tender.",
    "Put the noodles in a bowl, top with the vegetables and broth, lay the fish on top, and finish with the lime juice."
@@ -7320,7 +7320,7 @@
   "serves": 2,
   "serving": "1/2 of the dish (about 1 1/2 cups)",
   "fat_g_per_serving": 2.166,
-  "fat_g_screened": 2.166,
+  "fat_g_screened": 2.421,
   "limit_g": 3.0,
   "per_serving": {
    "fat": 2.17,
@@ -7330,7 +7330,7 @@
    "kcal": 466.83,
    "fiber": 21.35,
    "sodium": 901.88,
-   "screened": 2.17
+   "screened": 2.42
   },
   "double_check": [],
   "ingredients": [
@@ -7412,6 +7412,276 @@
    "Stir in the beans WITH their canning liquid, the canned tomatoes with juice, thyme, paprika and pepper. Bring to a boil.",
    "Cover and bake 25 min. Uncover, scatter the breadcrumbs over the top, and bake 15 min more, until bubbling and 165 °F in the center.",
    "Divide into 2 equal portions by weight, sharing the crumb topping evenly."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "breakfast",
+  "batch": "B29",
+  "kind": "meal",
+  "name": "Cod Kedgeree (curried rice with flaked cod, egg whites & peas)",
+  "serves": 1,
+  "serving": "1 bowl",
+  "fat_g_per_serving": 1.441,
+  "fat_g_screened": 1.54,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 1.44,
+   "sat": 0.28,
+   "chol": 51.7,
+   "protein": 36.29,
+   "kcal": 402.11,
+   "fiber": 4.7,
+   "sodium": 982.95,
+   "screened": 1.54
+  },
+  "double_check": [
+   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"
+  ],
+  "ingredients": [
+   {
+    "ndb": "15019",
+    "sr28_description": "Fish, cod, Pacific, raw (may have been previously frozen)",
+    "grams": 110,
+    "household": "about 4 oz Pacific cod fillet",
+    "fat_g": 0.451
+   },
+   {
+    "ndb": "20044",
+    "sr28_description": "Rice, white, long-grain, regular, raw, enriched",
+    "grams": 55,
+    "household": "generous 1/4 cup dry long-grain rice",
+    "fat_g": 0.363
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 165,
+    "household": "2/3 cup water for the rice",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "06183",
+    "sr28_description": "Soup, chicken broth, less/reduced sodium, ready to serve",
+    "grams": 120,
+    "household": "1/2 cup reduced-sodium chicken broth (for poaching; all used in the dish)",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 99,
+    "household": "3 large egg whites (pasteurized)",
+    "fat_g": 0.168
+   },
+   {
+    "ndb": "11813",
+    "sr28_description": "Peas, green, canned, no salt added, drained solids",
+    "grams": 50,
+    "household": "1/3 cup canned no-salt-added peas, drained",
+    "fat_g": 0.175
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 60,
+    "household": "1/2 small onion",
+    "fat_g": 0.06
+   },
+   {
+    "ndb": "02015",
+    "sr28_description": "Spices, curry powder",
+    "grams": 1.5,
+    "household": "3/4 tsp mild curry powder",
+    "fat_g": 0.21
+   },
+   {
+    "ndb": "09153",
+    "sr28_description": "Lemon juice from concentrate, canned or bottled",
+    "grams": 10,
+    "household": "2 tsp bottled",
+    "fat_g": 0.007
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.5,
+    "household": "pinch",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.2,
+    "household": "pinch",
+    "fat_g": 0.007
+   }
+  ],
+  "method": [
+   "Rinse the rice, then cook it in the counted 165 g water until tender and the water is absorbed (fresh, eat hot).",
+   "Meanwhile bring the broth to a simmer in a small covered pan, add the cod and poach gently 6–8 min, until it flakes and reaches 145 °F on a thermometer. Lift out the fish and keep the broth.",
+   "Scrub the produce under running water with a clean brush. Dice the onion and soften it in a nonstick pan with 2 Tbsp of the poaching broth, 4 min. Stir in the curry powder for 30 seconds.",
+   "Add the rice, the drained peas (canning liquid discarded) and the rest of the poaching broth; stir until hot and the broth is absorbed.",
+   "Push the rice aside and scramble the egg whites in the pan until fully set and 160 °F. Flake in the cod, add the lemon juice, salt and pepper, and fold together."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "breakfast",
+  "batch": "B29",
+  "kind": "meal",
+  "name": "Warm Pearled-Barley Breakfast Porridge with Apple, Cinnamon & Skim Milk",
+  "serves": 1,
+  "serving": "1 large bowl",
+  "fat_g_per_serving": 1.037,
+  "fat_g_screened": 1.082,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 1.04,
+   "sat": 0.35,
+   "chol": 7.6,
+   "protein": 18.32,
+   "kcal": 395.19,
+   "fiber": 10.17,
+   "sodium": 201.97,
+   "screened": 1.08
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "20005",
+    "sr28_description": "Barley, pearled, raw",
+    "grams": 45,
+    "household": "scant 1/4 cup dry pearled barley",
+    "fat_g": 0.522
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 300,
+    "household": "1 1/4 cups water (simmered and absorbed)",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "09003",
+    "sr28_description": "Apples, raw, with skin",
+    "grams": 120,
+    "household": "1 small apple",
+    "fat_g": 0.204
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.5,
+    "household": "1/4 tsp",
+    "fat_g": 0.006
+   },
+   {
+    "ndb": "19334",
+    "sr28_description": "Sugars, brown",
+    "grams": 8,
+    "household": "2 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 245,
+    "household": "1 cup skim milk",
+    "fat_g": 0.196
+   },
+   {
+    "ndb": "01092",
+    "sr28_description": "Milk, dry, nonfat, instant, with added vitamin A and vitamin D",
+    "grams": 15,
+    "household": "3 Tbsp instant nonfat dry milk",
+    "fat_g": 0.108
+   },
+   {
+    "ndb": "02050",
+    "sr28_description": "Vanilla extract",
+    "grams": 2,
+    "household": "1/2 tsp",
+    "fat_g": 0.001
+   }
+  ],
+  "method": [
+   "Rinse the barley (rinse water poured off, not counted). Simmer it in the counted 300 g water, covered, 40–45 min, stirring now and then, until tender and most of the water is absorbed. Cook it fresh; do not hold cooked barley warm.",
+   "Scrub the produce under running water with a clean brush. Core and dice the apple, skin on. Add it with the cinnamon and brown sugar for the last 10 min.",
+   "Whisk the dry milk into the skim milk, stir it into the barley, and heat until steaming (165 °F), stirring. Add the vanilla and eat hot."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "breakfast",
+  "batch": "B29",
+  "kind": "meal",
+  "name": "Beans on Whole-Wheat Toast with an Egg-White Scramble & Warm Tomato",
+  "serves": 1,
+  "serving": "1 plate",
+  "fat_g_per_serving": 2.135,
+  "fat_g_screened": 2.135,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.13,
+   "sat": 0.38,
+   "chol": 0.0,
+   "protein": 24.85,
+   "kcal": 332.14,
+   "fiber": 11.37,
+   "sodium": 1100.05,
+   "screened": 2.13
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "16006",
+    "sr28_description": "Beans, baked, canned, plain or vegetarian",
+    "grams": 200,
+    "household": "3/4 cup vegetarian baked beans (with their sauce)",
+    "fat_g": 0.74
+   },
+   {
+    "ndb": "18075",
+    "sr28_description": "Bread, whole-wheat, commercially prepared",
+    "grams": 28,
+    "household": "1 slice whole-wheat bread",
+    "fat_g": 0.98
+   },
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 99,
+    "household": "3 large egg whites (pasteurized)",
+    "fat_g": 0.168
+   },
+   {
+    "ndb": "11529",
+    "sr28_description": "Tomatoes, red, ripe, raw, year round average",
+    "grams": 120,
+    "household": "1 medium tomato",
+    "fat_g": 0.24
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.2,
+    "household": "pinch",
+    "fat_g": 0.007
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.3,
+    "household": "pinch",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Heat the vegetarian baked beans in a small pan until bubbling all the way through (165 °F).",
+   "Scrub the produce under running water with a clean brush. Halve the tomato and warm it cut-side down in a nonstick pan (no oil), 3–4 min.",
+   "Scramble the egg whites with the pepper and salt in the same pan until fully set and 160 °F.",
+   "Toast the bread and spoon the beans over it; serve with the eggs and tomato."
   ]
  }
 ]

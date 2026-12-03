@@ -100,7 +100,10 @@ Chill leftovers within 2 h and follow the care team's time limit.
 | soups-and-stews | [Smoky Split Pea & Potato Soup (no ham) with Whole-Wheat Pita](#smoky-split-pea-potato-soup-no-ham-with-whole-wheat-pita) | about 2 cups soup + 1/2 pita | **1.83** | ≤ 3 | 0.27 | 0 | 26 | 476 | 874 |  |
 | mains | [Mild Pacific Cod & Zucchini Curry with Rice](#mild-pacific-cod-zucchini-curry-with-rice) | 1 plate | **2.12** (2.03 as listed) | ≤ 3 | 0.47 | 73 | 34 | 411 | 909 | ⚠️ double-check |
 | mains | [Ginger-Steamed Pollock with Rice Noodles & Carrot-Zucchini Ribbons](#ginger-steamed-pollock-with-rice-noodles-carrot-zucchini-ribbons) | 1 bowl | **1.62** | ≤ 3 | 0.43 | 74 | 28 | 402 | 1265 | ⚠️ double-check |
-| mains | [White Bean & Carrot Cassoulet-Style Bake (no sausage)](#white-bean-carrot-cassoulet-style-bake-no-sausage) | 1/2 of the dish (about 1 1/2 cups) | **2.17** | ≤ 3 | 0.56 | 0 | 27 | 467 | 902 |  |
+| mains | [White Bean & Carrot Cassoulet-Style Bake (no sausage)](#white-bean-carrot-cassoulet-style-bake-no-sausage) | 1/2 of the dish (about 1 1/2 cups) | **2.42** (2.17 as listed) | ≤ 3 | 0.56 | 0 | 27 | 467 | 902 |  |
+| breakfast | [Cod Kedgeree (curried rice with flaked cod, egg whites & peas)](#cod-kedgeree-curried-rice-with-flaked-cod-egg-whites-peas) | 1 bowl | **1.54** (1.44 as listed) | ≤ 3 | 0.28 | 52 | 36 | 402 | 983 | ⚠️ double-check |
+| breakfast | [Warm Pearled-Barley Breakfast Porridge with Apple, Cinnamon & Skim Milk](#warm-pearled-barley-breakfast-porridge-with-apple-cinnamon-skim-milk) | 1 large bowl | **1.08** (1.04 as listed) | ≤ 3 | 0.35 | 8 | 18 | 395 | 202 |  |
+| breakfast | [Beans on Whole-Wheat Toast with an Egg-White Scramble & Warm Tomato](#beans-on-whole-wheat-toast-with-an-egg-white-scramble-warm-tomato) | 1 plate | **2.13** | ≤ 3 | 0.38 | 0 | 25 | 332 | 1100 |  |
 
 ## Baked Pumpkin-Spice Oatmeal Squares
 
@@ -2056,7 +2059,7 @@ _Largest fat source: Pumpkin, canned, without salt (0.30 g per serving). Every l
 2. Scrub the produce under running water with a clean brush. Dice the potato (skin on, matching the USDA item), carrots and onion; mince the garlic.
 3. Put the peas, vegetables, garlic, broth, the counted 720 g water, smoked paprika and pepper in a pot. Bring to a full boil, then cover and simmer 50–60 min, stirring now and then, until the peas fall apart.
 4. Mash or blend part of the soup for a thick texture. Stir in the lemon juice and salt and bring back to a boil before serving.
-5. Warm the pita and cut it in half; serve half a pita with each bowl. Divide the soup into 2 equal portions by weight.
+5. Divide the cooked soup alone into 2 equal portions by weight. Warm the pita, cut it in half, and serve 32 g (half) on the side of each bowl; do not weigh it in with the soup.
 
 _Largest fat source: Peas, green, split, mature seeds, raw (0.81 g per serving). Every listed gram is used and nothing else is added._
 
@@ -2111,7 +2114,7 @@ _Largest fat source: Fish, cod, Pacific, raw (may have been previously frozen) (
 **Method**
 
 1. Soak or boil the rice noodles in plain water as the package directs; drain (the water is discarded and not counted).
-2. Scrub the produce under running water with a clean brush. Peel the carrot and zucchini into ribbons with a vegetable peeler. Grate the ginger and mince the garlic.
+2. Scrub the produce under running water with a clean brush. Peel the carrot, then shave the carrot and the UNPEELED zucchini into ribbons with a vegetable peeler (keep the zucchini skin; it is counted). Grate the ginger and mince the garlic.
 3. Lay the pollock on a heatproof plate, scatter half the ginger over it, and steam over boiling water in a covered pot 8–10 min, until it flakes and reaches 145 °F on a thermometer (the steaming water is poured off and not counted).
 4. Meanwhile simmer the broth with the rest of the ginger, the garlic, tamari, sugar and vinegar for 2 min. Add the ribbons and simmer 2–3 min until tender.
 5. Put the noodles in a bowl, top with the vegetables and broth, lay the fish on top, and finish with the lime juice.
@@ -2122,7 +2125,7 @@ _Largest fat source: Fish, pollock, Alaska, raw (may have been previously frozen
 
 ## White Bean & Carrot Cassoulet-Style Bake (no sausage)
 
-**Meal** · serves 2 (1/2 of the dish (about 1 1/2 cups)) · **2.17 g fat per serving** (limit 3 g) · 0.56 g sat fat · 0 mg cholesterol · 27 g protein · 467 kcal · 21.4 g fiber · 902 mg sodium
+**Meal** · serves 2 (1/2 of the dish (about 1 1/2 cups)) · **2.42 g fat per serving** (cooked/dry screen; 2.17 g as listed) (limit 3 g) · 0.56 g sat fat · 0 mg cholesterol · 27 g protein · 467 kcal · 21.4 g fiber · 902 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
@@ -2147,3 +2150,78 @@ _Largest fat source: Fish, pollock, Alaska, raw (may have been previously frozen
 6. Divide into 2 equal portions by weight, sharing the crumb topping evenly.
 
 _Largest fat source: Beans, great northern, mature seeds, canned, low sodium (1.17 g per serving). Every listed gram is used and nothing else is added._
+
+## Cod Kedgeree (curried rice with flaked cod, egg whites & peas)
+
+**Meal** · serves 1 (1 bowl) · **1.54 g fat per serving** (cooked/dry screen; 1.44 g as listed) (limit 3 g) · 0.28 g sat fat · 52 mg cholesterol · 36 g protein · 402 kcal · 4.7 g fiber · 983 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| about 4 oz Pacific cod fillet ⚠️ | 110 g | Fish, cod, Pacific, raw (may have been previously frozen) (15019) | 0.451 |
+| generous 1/4 cup dry long-grain rice | 55 g | Rice, white, long-grain, regular, raw, enriched (20044) | 0.363 |
+| 2/3 cup water for the rice | 165 g | Beverages, water, tap, municipal (14429) | 0.000 |
+| 1/2 cup reduced-sodium chicken broth (for poaching; all used in the dish) | 120 g | Soup, chicken broth, less/reduced sodium, ready to serve (06183) | 0.000 |
+| 3 large egg whites (pasteurized) | 99 g | Egg, white, raw, fresh (01124) | 0.168 |
+| 1/3 cup canned no-salt-added peas, drained | 50 g | Peas, green, canned, no salt added, drained solids (11813) | 0.175 |
+| 1/2 small onion | 60 g | Onions, raw (11282) | 0.060 |
+| 3/4 tsp mild curry powder | 1.5 g | Spices, curry powder (02015) | 0.210 |
+| 2 tsp bottled | 10 g | Lemon juice from concentrate, canned or bottled (09153) | 0.007 |
+| pinch | 0.5 g | Salt, table (02047) | 0.000 |
+| pinch | 0.2 g | Spices, pepper, black (02030) | 0.007 |
+
+**Method**
+
+1. Rinse the rice, then cook it in the counted 165 g water until tender and the water is absorbed (fresh, eat hot).
+2. Meanwhile bring the broth to a simmer in a small covered pan, add the cod and poach gently 6–8 min, until it flakes and reaches 145 °F on a thermometer. Lift out the fish and keep the broth.
+3. Scrub the produce under running water with a clean brush. Dice the onion and soften it in a nonstick pan with 2 Tbsp of the poaching broth, 4 min. Stir in the curry powder for 30 seconds.
+4. Add the rice, the drained peas (canning liquid discarded) and the rest of the poaching broth; stir until hot and the broth is absorbed.
+5. Push the rice aside and scramble the egg whites in the pan until fully set and 160 °F. Flake in the cod, add the lemon juice, salt and pepper, and fold together.
+
+**Double-check:** fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky.
+
+_Largest fat source: Fish, cod, Pacific, raw (may have been previously frozen) (0.45 g per serving). Every listed gram is used and nothing else is added._
+
+## Warm Pearled-Barley Breakfast Porridge with Apple, Cinnamon & Skim Milk
+
+**Meal** · serves 1 (1 large bowl) · **1.08 g fat per serving** (cooked/dry screen; 1.04 g as listed) (limit 3 g) · 0.35 g sat fat · 8 mg cholesterol · 18 g protein · 395 kcal · 10.2 g fiber · 202 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| scant 1/4 cup dry pearled barley | 45 g | Barley, pearled, raw (20005) | 0.522 |
+| 1 1/4 cups water (simmered and absorbed) | 300 g | Beverages, water, tap, municipal (14429) | 0.000 |
+| 1 small apple | 120 g | Apples, raw, with skin (09003) | 0.204 |
+| 1/4 tsp | 0.5 g | Spices, cinnamon, ground (02010) | 0.006 |
+| 2 tsp | 8 g | Sugars, brown (19334) | 0.000 |
+| 1 cup skim milk | 245 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.196 |
+| 3 Tbsp instant nonfat dry milk | 15 g | Milk, dry, nonfat, instant, with added vitamin A and vitamin D (01092) | 0.108 |
+| 1/2 tsp | 2 g | Vanilla extract (02050) | 0.001 |
+
+**Method**
+
+1. Rinse the barley (rinse water poured off, not counted). Simmer it in the counted 300 g water, covered, 40–45 min, stirring now and then, until tender and most of the water is absorbed. Cook it fresh; do not hold cooked barley warm.
+2. Scrub the produce under running water with a clean brush. Core and dice the apple, skin on. Add it with the cinnamon and brown sugar for the last 10 min.
+3. Whisk the dry milk into the skim milk, stir it into the barley, and heat until steaming (165 °F), stirring. Add the vanilla and eat hot.
+
+_Largest fat source: Barley, pearled, raw (0.52 g per serving). Every listed gram is used and nothing else is added._
+
+## Beans on Whole-Wheat Toast with an Egg-White Scramble & Warm Tomato
+
+**Meal** · serves 1 (1 plate) · **2.13 g fat per serving** (limit 3 g) · 0.38 g sat fat · 0 mg cholesterol · 25 g protein · 332 kcal · 11.4 g fiber · 1100 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 3/4 cup vegetarian baked beans (with their sauce) | 200 g | Beans, baked, canned, plain or vegetarian (16006) | 0.740 |
+| 1 slice whole-wheat bread | 28 g | Bread, whole-wheat, commercially prepared (18075) | 0.980 |
+| 3 large egg whites (pasteurized) | 99 g | Egg, white, raw, fresh (01124) | 0.168 |
+| 1 medium tomato | 120 g | Tomatoes, red, ripe, raw, year round average (11529) | 0.240 |
+| pinch | 0.2 g | Spices, pepper, black (02030) | 0.007 |
+| pinch | 0.3 g | Salt, table (02047) | 0.000 |
+
+**Method**
+
+1. Heat the vegetarian baked beans in a small pan until bubbling all the way through (165 °F).
+2. Scrub the produce under running water with a clean brush. Halve the tomato and warm it cut-side down in a nonstick pan (no oil), 3–4 min.
+3. Scramble the egg whites with the pepper and salt in the same pan until fully set and 160 °F.
+4. Toast the bread and spoon the beans over it; serve with the eggs and tomato.
+
+_Largest fat source: Bread, whole-wheat, commercially prepared (0.98 g per serving). Every listed gram is used and nothing else is added._
