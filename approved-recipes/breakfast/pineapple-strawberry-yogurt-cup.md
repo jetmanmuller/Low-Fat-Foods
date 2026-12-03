@@ -13,7 +13,7 @@ Tangy nonfat yogurt with sweet pineapple and strawberries.
 | **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 1 — 1 cup / bowl |
 | **One serving is** | 1/1 of the whole batch (≈ 267 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 2.53 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Fat budget left** | 2.53 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent C (C2) (Recipe 7) — auditor-revised |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
 | **Biggest fat contributors** | 1/2 cup (122 g) plain nonfat yogurt (47%), 55 g canned strawberries (31%), 1/2 cup fresh pineapple chunks (21%) |

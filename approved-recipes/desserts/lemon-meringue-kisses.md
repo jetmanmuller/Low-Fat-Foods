@@ -11,7 +11,7 @@
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 12 — 3 kisses |
 | **One serving is** | 1/12 of the whole batch (≈ 28 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 0.98 g of this snack / dessert / side's 1 g |
+| **Fat budget left** | 0.98 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B2) + Agent D (D5) |
 | **Original source** | `research/agent-B-recipes-computed.md` (branch `arena/481f69e4-low-fat-foods`); `research/agent-D-dessert-proposals.md` (branch `arena/0df6a083-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-03 |

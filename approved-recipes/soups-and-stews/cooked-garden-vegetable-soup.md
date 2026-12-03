@@ -11,7 +11,7 @@
 | **Category** | Soups & Stews — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — 1/4 of the batch (a small side portion) |
 | **One serving is** | 1/4 of the whole batch (≈ 258 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 0.76 g of this snack / dessert / side's 1 g |
+| **Fat budget left** | 0.76 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent A (A28 #7 → A37 #3) |
 | **Original source** | `research/agent-a-international-soup-proposals.md` (A28–A31) and `research/agent-a-cooked-vegetable-variants.md` (A37–A42), branch `arena/68a9e45e-low-fat-foods` |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
@@ -41,7 +41,7 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No item on the user's double-check list. All produce is easy to scrub clean, peeled, or canned.
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 

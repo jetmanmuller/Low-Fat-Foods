@@ -11,7 +11,7 @@
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 8 — 1 slice (⅛ cake) |
 | **One serving is** | 1/8 of the whole batch (≈ 58 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 0.85 g of this snack / dessert / side's 1 g |
+| **Fat budget left** | 0.85 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent D (D6) |
 | **Original source** | `research/agent-D-dessert-proposals.md` (branch `arena/0df6a083-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
@@ -47,7 +47,7 @@ Toppings (compote, berries, ice) are extra and not counted here — add their ow
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No item on the user's double-check list. All produce is easy to scrub clean, peeled, or canned.
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 

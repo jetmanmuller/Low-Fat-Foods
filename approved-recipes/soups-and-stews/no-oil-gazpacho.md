@@ -11,7 +11,7 @@
 | **Category** | Soups & Stews — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 8 — ¾ cup (≈ 210 g) |
 | **One serving is** | 1/8 of the whole batch (≈ 215 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 2.60 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Fat budget left** | 2.59 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B2) — auditor-revised |
 | **Original source** | `research/agent-B-recipes-computed.md` (branch `arena/481f69e4-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
@@ -46,7 +46,7 @@ Classic gazpacho uses ¼ cup olive oil — the vinegar and very ripe tomatoes ca
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No item on the user's double-check list. All produce is easy to scrub clean, peeled, or canned.
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 

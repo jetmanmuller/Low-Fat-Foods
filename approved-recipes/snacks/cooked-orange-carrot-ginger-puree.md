@@ -11,7 +11,7 @@
 | **Category** | Snacks — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 1 — 1 portion (whole recipe) |
 | **One serving is** | 1/1 of the whole batch (≈ 342 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 0.71 g of this snack / dessert / side's 1 g |
+| **Fat budget left** | 0.70 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent C (C16, v6 cooked), C-S4-N |
 | **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
@@ -35,7 +35,7 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No item on the user's double-check list. All produce is easy to scrub clean, peeled, or canned.
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 

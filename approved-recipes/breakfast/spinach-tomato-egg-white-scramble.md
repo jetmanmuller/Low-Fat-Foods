@@ -13,7 +13,7 @@ Fluffy egg whites with wilted canned spinach, tomato, lime and hot sauce — coo
 | **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 2 — ½ of the pan (≈ 1 cup) |
 | **One serving is** | 1/2 of the whole batch (≈ 224 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 2.60 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Fat budget left** | 2.59 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent C (C2) (Recipe 4) — auditor-revised |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
 | **Biggest fat contributors** | 1 cup (243 g) 100% liquid egg whites (51%), 1/2 cup diced fresh tomato (22%), 12 g canned spinach (7%) |
@@ -60,7 +60,7 @@ Acid (lime), heat (hot sauce) and herbs make egg whites taste savory instead of 
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No item on the user's double-check list. All produce is easy to scrub clean, peeled, or canned.
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 

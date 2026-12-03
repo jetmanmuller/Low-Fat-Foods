@@ -90,7 +90,7 @@ RECIPES = [
         ingredients=[
             I("1 can (about 3.5 oz), drained crustaceans, crab (100 g)", "15141", 100),
             I("1/3 cup dry rice (60 g)", "20044", 60),
-            I("2/3 cup water, tap (150 g)", "14429", 150),
+            I("2/3 cup + 2 Tbsp water (180 g: 150 g for the rice, 30 g for the vegetables)", "14429", 180),
             I("2 large egg whites (66 g)", "01124", 66, label="100% egg whites — never whole eggs or yolk"),
             I("scant 1/2 cup peas, green (60 g)", "11311", 60),
             I("1 small carrot (50 g)", "11124", 50),
@@ -98,7 +98,7 @@ RECIPES = [
             I("1 tsp grated ginger root, raw (5 g)", "11216", 5),
             I("2 tsp soy sauce made from soy and wheat (shoyu) (10 g)", "16123", 10),
         ],
-        steps=["Cook the rice in the water; spread it out to cool slightly (or use freshly cooked rice).", "Scrub the produce under running water with a clean brush. Water-sauté the diced carrot, onion and grated ginger in a nonstick pan, 4 min. Add the rice and the drained peas.", "Push to the side, scramble the egg whites until fully set (160 °F), then fold in the crab and soy sauce and heat until steaming (165 °F)."],
+        steps=["Cook the rice in 150 g of the counted water; spread it out to cool slightly (or use freshly cooked rice).", "Scrub the produce under running water with a clean brush. Soften the diced carrot, onion and grated ginger in a nonstick pan with the remaining 30 g of the counted water, 4 min. Add the rice and the drained peas.", "Push to the side, scramble the egg whites until fully set (160 °F), then fold in the crab and soy sauce and heat until steaming (165 °F)."],
         notes=["Proposer's double-check notes: fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"],
         course="meal",
     ),
@@ -116,8 +116,9 @@ RECIPES = [
             I("1/8 tsp ground cumin seed (0.3 g)", "02014", 0.3),
             I("pinch salt, table (0.5 g)", "02047", 0.5),
             I("2-inch piece whole-wheat baguette bread, french or vienna (50 g)", "28318", 50),
+            I("3 Tbsp water for the sauté (45 g)", "14429", 45),
         ],
-        steps=["Scrub the produce under running water with a clean brush. Water-sauté the onion, red pepper and garlic in a small nonstick skillet, 5 min. Add the paprika, cumin and canned tomatoes and simmer 10 min until thick.", "Make 3 wells and pour in the egg whites. Cover and cook on low 6–8 min, until the whites are fully set (160 °F).", "Serve with the bread for dipping."],
+        steps=["Scrub the produce under running water with a clean brush. Soften the onion, red pepper and garlic in the 45 g measured water in a small nonstick skillet, 5 min. Add the paprika, cumin and canned tomatoes and simmer 10 min until thick.", "Make 3 wells and pour in the egg whites. Cover and cook on low 6–8 min, until the whites are fully set (160 °F).", "Serve with the bread for dipping."],
         course="meal",
     ),
     Recipe(
@@ -127,7 +128,7 @@ RECIPES = [
         ingredients=[
             I("1/2 cup with liquid beans, kidney (130 g)", "16034", 130),
             I("1/4 cup dry rice (45 g)", "20044", 45),
-            I("1/2 cup water, tap (110 g)", "14429", 110),
+            I("1/2 cup + 2 Tbsp water (140 g: 110 g for the rice, 30 g for the sauté)", "14429", 140),
             I("1.4 oz extra-lean ham (40 g)", "07977", 40),
             I("1/2 pepper peppers, sweet (60 g)", "11333", 60),
             I("1/3 cup onions, raw (50 g)", "11282", 50),
@@ -137,7 +138,7 @@ RECIPES = [
             I("pinch pepper, red or cayenne (0.1 g)", "02031", 0.1),
             I("pinch thyme, dried (0.2 g)", "02042", 0.2),
         ],
-        steps=["Cook the rice in the water, covered, 18 min.", "Scrub the produce under running water with a clean brush. Water-sauté the diced ham, green pepper, onion and garlic 5 min. Add the beans with their liquid, the canned tomatoes and the spices.", "Simmer 12 min, mashing a few beans to thicken, until steaming hot (165 °F). Serve over the rice."],
+        steps=["Cook the rice in 110 g of the counted water, covered, 18 min.", "Scrub the produce under running water with a clean brush. Soften the diced ham, green pepper, onion and garlic in the remaining 30 g of the counted water, 5 min. Add the beans with their liquid, the canned tomatoes and the spices.", "Simmer 12 min, mashing a few beans to thicken, until steaming hot (165 °F). Serve over the rice."],
         notes=["Proposer's double-check notes: processed meat (deli or cured): sodium and processing; heat until steaming (165 °F)"],
         course="meal",
     ),
@@ -162,7 +163,7 @@ RECIPES = [
         course="snack",
     ),
     Recipe(
-        slug="chili-lime-pineapple-spears", title="Chili-Lime Pineapple Spears",
+        slug="chili-lime-pineapple-spears", title="Warm Chili-Lime Pineapple Spears",
         category="snacks", servings=1, serving_desc="about 1 cup",
         origin="Agent B (B18, v2)", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json",
         ingredients=[
@@ -171,7 +172,7 @@ RECIPES = [
             I("1/8 tsp chili powder (0.3 g)", "02009", 0.3),
             I("pinch salt, table (0.2 g)", "02047", 0.2),
         ],
-        steps=["Weigh 160 g of pineapple spears together with their juice, then drain off the juice into a cup and drink all of it with the snack (it is counted). Sprinkle with the lime juice, chili powder and a pinch of salt."],
+        steps=["Weigh 160 g of pineapple spears together with their juice, then drain the juice into a cup (drink all of it with the snack; it is counted). Sprinkle the spears with the chili powder and salt and warm them in a dry nonstick skillet 2–3 min per side, so the spice is heated (D47/B19). Drizzle with the lime juice."],
         course="snack",
     ),
     Recipe(

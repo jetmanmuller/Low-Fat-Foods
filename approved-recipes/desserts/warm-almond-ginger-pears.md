@@ -11,7 +11,7 @@
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — 1/4 of the recipe |
 | **One serving is** | 1/4 of the whole batch (≈ 142 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 0.33 g of this snack / dessert / side's 1 g |
+| **Fat budget left** | 0.32 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent D (D33, v2), D-v2-07 |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/0df6a083-low-fat-foods/research/agent-D-v2-desserts.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |

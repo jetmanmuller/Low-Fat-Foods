@@ -10,8 +10,8 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 1 — 1 skillet + bread |
-| **One serving is** | 1/1 of the whole batch (≈ 715 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 0.87 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **One serving is** | 1/1 of the whole batch (≈ 760 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.87 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
@@ -28,10 +28,11 @@
 - 1/8 tsp ground cumin seed (0.3 g)
 - pinch salt, table (0.5 g)
 - 2-inch piece whole-wheat baguette bread, french or vienna (50 g)
+- 3 Tbsp water for the sauté (45 g)
 
 ## Method
 
-1. Scrub the produce under running water with a clean brush. Water-sauté the onion, red pepper and garlic in a small nonstick skillet, 5 min. Add the paprika, cumin and canned tomatoes and simmer 10 min until thick.
+1. Scrub the produce under running water with a clean brush. Soften the onion, red pepper and garlic in the 45 g measured water in a small nonstick skillet, 5 min. Add the paprika, cumin and canned tomatoes and simmer 10 min until thick.
 2. Make 3 wells and pour in the egg whites. Cover and cook on low 6–8 min, until the whites are fully set (160 °F).
 3. Serve with the bread for dipping.
 
@@ -41,11 +42,12 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No item on the user's double-check list. All produce is easy to scrub clean, peeled, or canned.
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 
 - **Egg whites:** use whites labelled pasteurized (carton or pasteurized shell eggs) and cook until firm and 160 °F (71 °C), checked with a food thermometer where the food is thick enough. No raw batter or meringue tasting.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 
@@ -62,7 +64,8 @@ Handling:
 | 1/8 tsp ground cumin seed (0.3 g) | 0.3 | Spices, cumin seed (`02014`) | 22.27 | 0.067 |
 | pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 2-inch piece whole-wheat baguette bread, french or vienna (50 g) | 50.0 | Bread, french or vienna, whole wheat (`28318`) | 1.04 | 0.520 |
-| **Whole batch** | **715** | | | **2.128** |
-| **Per serving (÷ 1)** | **≈ 715** | | | **2.128** |
+| 3 Tbsp water for the sauté (45 g) | 45.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| **Whole batch** | **760** | | | **2.128** |
+| **Per serving (÷ 1)** | **≈ 760** | | | **2.128** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

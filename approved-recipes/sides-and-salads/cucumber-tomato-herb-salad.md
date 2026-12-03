@@ -11,7 +11,7 @@
 | **Category** | Sides & Salads — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — ≈ 1 cup |
 | **One serving is** | 1/4 of the whole batch (≈ 233 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 0.60 g of this snack / dessert / side's 1 g |
+| **Fat budget left** | 0.59 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent C (C2) (Recipe 6) |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
 | **Biggest fat contributors** | 2 cucumbers (8 in) (60%), 2 medium tomatoes (31%), 1.5 g (about 1 Tbsp) dried parsley (5%) |

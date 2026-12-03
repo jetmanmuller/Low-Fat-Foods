@@ -13,7 +13,7 @@ Cream of Rice cooked in water is only 0.10 g fat/100 g (Cream of Wheat is 0.21),
 | **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 1 — 1 bowl |
 | **One serving is** | 1/1 of the whole batch (≈ 432 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 2.63 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Fat budget left** | 2.62 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent E (auditor) — replacement for B's Cream of Wheat bowl |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
 | **Biggest fat contributors** | 1 cup (244 g) Cream of Rice cooked with water (66%), 1/2 cup (122 g) diced peaches canned in water/juice (20%), 1/4 cup (61 g) skim milk (13%) |
@@ -46,7 +46,7 @@ Tastes like peach cobbler for breakfast.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No item on the user's double-check list. All produce is easy to scrub clean, peeled, or canned.
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 

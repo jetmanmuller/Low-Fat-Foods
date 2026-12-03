@@ -13,7 +13,7 @@ Glass noodles (cellophane / mung-bean thread) are 0.06 g fat/100 g dry versus 0.
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 2 — ½ the batch (≈ 1½ cups) |
 | **One serving is** | 1/2 of the whole batch (≈ 210 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 2.60 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Fat budget left** | 2.60 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent E (auditor) — replacement for C-D5 |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
 | **Biggest fat contributors** | 2 medium tomatoes (62%), 1/4 cup no-salt-added canned tomatoes (19%), 1.6 g (about 2.25 tsp) dried basil (8%) |
@@ -30,7 +30,7 @@ Glass noodles (cellophane / mung-bean thread) are 0.06 g fat/100 g dry versus 0.
 
 ## Method
 
-1. Soak the noodles in very hot water 10–12 minutes until soft and clear; drain and snip into shorter lengths.
+1. Soak the noodles in a separate bowl of very hot water 10–12 minutes until soft and clear; drain and discard the soaking water (not counted), then snip into shorter lengths.
 2. Simmer the fresh and canned tomatoes with garlic, salt and sugar in a nonstick pan 8–10 minutes until saucy.
 3. Stir the basil into the sauce, then toss the noodles in it over the heat for 1–2 minutes until steaming.
 
@@ -50,7 +50,7 @@ Glass noodles soak up the garlicky tomato sauce like angel-hair pasta.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No item on the user's double-check list. All produce is easy to scrub clean, peeled, or canned.
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 

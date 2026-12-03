@@ -4,14 +4,14 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.258 g total fat** per serving · saturated fat 0.13 g · cholesterol 5.2 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
 | **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 1 — 1 bowl |
 | **One serving is** | 1/1 of the whole batch (≈ 199 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 2.74 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Fat budget left** | 2.74 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
@@ -19,7 +19,7 @@
 
 ## Ingredients
 
-- 1/3 cup nonfat cottage cheese (75 g)
+- 1/3 cup nonfat cottage cheese (75 g) 🟡
 - 1/2 cup peaches, canned (124 g)
 - 1/8 tsp cinnamon, ground (0.3 g)
 
@@ -39,7 +39,9 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No item on the user's double-check list. All produce is easy to scrub clean, peeled, or canned.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 1/3 cup nonfat cottage cheese (75 g) — other ingredient: nonfat cottage cheese — a soft cheese; pasteurized, sealed, refrigerated tubs only (some neutropenic diets limit soft cheeses)
 
 Handling:
 
