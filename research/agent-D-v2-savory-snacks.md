@@ -1,4 +1,4 @@
-# New savory snacks and pumpkin couscous
+# Non-dairy snacks and pumpkin couscous
 
 **Preliminary, untested and pending independent audit and individualized oncology advice.** Each snack is a complete serving with estimated fat ≤1 g. SR28 averages are not product assays; products, preparation and portions may vary. No extras are included. Scrub whole produce before cutting, use clean equipment and intact canned goods, and serve promptly or follow the treating team’s storage advice.
 
@@ -66,3 +66,18 @@ Generic USDA SR28 nutrient 204 total fat, 606 saturated fat, 601 cholesterol, mi
 **Method:** Cook the entire weighed dry couscous in the measured water according to its package, using no oil; retain all cooking water. Separately heat canned plain pumpkin, pasteurized skim milk, sugar and cinnamon while stirring; fold the cooked couscous into the warm pumpkin mixture. Divide into two equal portions.
 
 **Double-check:** Use intact canned plain pumpkin (not pie filling); verify milk is pasteurized; confirm wheat and milk allergies.
+
+## D-v2-S5 — Warm cocoa-orange cup
+
+**Yield:** 1 equal servings. **Per serving (estimated):** 0.6270 g fat, 0.2691 g saturated fat, 0.00 mg cholesterol.
+
+**Ingredients, whole batch:**
+
+- 180 g Oranges, raw, all commercial varieties (SR28 09200, 0.12 g fat per 100 g)
+- 3 g Cocoa, dry powder, unsweetened (SR28 19165, 13.7 g fat per 100 g)
+- 6 g Sugars, granulated (SR28 19335, 0.0 g fat per 100 g)
+- 50 g Beverages, water, tap, drinking (SR28 14411, 0.0 g fat per 100 g)
+
+**Method:** Wash whole unblemished orange under running water before peeling. Weigh 180 g peeled orange flesh, removing any seeds. Whisk cocoa and sugar into the measured water and bring to a simmer; add the orange segments and gently heat through. Serve the whole measured portion warm.
+
+**Double-check:** Citrus and cocoa can irritate mouth sores; ask the oncology team. Cocoa fat varies by brand. Ask about safe handling of whole oranges and commercially packaged cocoa.

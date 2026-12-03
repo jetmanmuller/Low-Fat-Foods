@@ -214,6 +214,57 @@
         "cholesterol_mg": 1.0
       },
       "screened_fat_per_serving_g": 0.32248
+    },
+    {
+      "id": "D-v2-S5",
+      "name": "Warm cocoa-orange cup",
+      "servings": 1,
+      "category": "snack",
+      "course": "snack",
+      "method": "Wash whole unblemished orange under running water before peeling. Weigh 180 g peeled orange flesh, removing any seeds. Whisk cocoa and sugar into the measured water and bring to a simmer; add the orange segments and gently heat through. Serve the whole measured portion warm.",
+      "double_check": [
+        "Citrus and cocoa can irritate mouth sores; ask the oncology team. Cocoa fat varies by brand. Ask about safe handling of whole oranges and commercially packaged cocoa."
+      ],
+      "ingredients": [
+        {
+          "ndb": "09200",
+          "grams": 180,
+          "description": "Oranges, raw, all commercial varieties",
+          "fat_g_per_100g": 0.12,
+          "saturated_fat_g_per_100g": 0.015,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "19165",
+          "grams": 3,
+          "description": "Cocoa, dry powder, unsweetened",
+          "fat_g_per_100g": 13.7,
+          "saturated_fat_g_per_100g": 8.07,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "19335",
+          "grams": 6,
+          "description": "Sugars, granulated",
+          "fat_g_per_100g": 0.0,
+          "saturated_fat_g_per_100g": 0.0,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "14411",
+          "grams": 50,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "saturated_fat_g_per_100g": 0.0,
+          "cholesterol_mg_per_100g": 0.0
+        }
+      ],
+      "estimates_per_serving": {
+        "fat_g": 0.627,
+        "saturated_fat_g": 0.2691,
+        "cholesterol_mg": 0.0
+      },
+      "screened_fat_per_serving_g": 0.627
     }
   ]
 }
