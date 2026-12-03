@@ -46,6 +46,7 @@
 ## Notes
 
 - Dippers are extra: ½ cup jicama sticks adds 0.06 g; ½ cup cucumber 0.06 g.
+- **Dippers are not in the fat figure (E42):** count them separately toward the 1 g snack limit. About ½ cup (60 g) steamed carrot sticks adds 0.14 g (USDA 11124), and ½ cup (50 g) steamed green beans adds 0.11 g (11052; green beans are on the double-check list). One serving of dip plus ½ cup of carrot sticks is still under 1 g.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

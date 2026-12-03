@@ -397,5 +397,10 @@
   "notes": [
    "Barley yield (B29): SR28 gives no cooked yield for pearled barley, so the engine assumes 2.86 (the ratio of raw to cooked energy) and counts the higher of the dry and cooked bases. At an assumed yield of 3.5, a serving would be about 1.14 g."
   ]
+ },
+ "fat-free-layered-bean-dip": {
+  "notes": [
+   "**Dippers are not in the fat figure (E42):** count them separately toward the 1 g snack limit. About ½ cup (60 g) steamed carrot sticks adds 0.14 g (USDA 11124), and ½ cup (50 g) steamed green beans adds 0.11 g (11052; green beans are on the double-check list). One serving of dip plus ½ cup of carrot sticks is still under 1 g."
+  ]
  }
 }
