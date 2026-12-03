@@ -69,7 +69,7 @@ Chill leftovers within 2 h and follow the care team's time limit.
 | mains | [Cod & Pea 'Fried' Rice (no oil)](#cod-pea-fried-rice-no-oil) | 1 large bowl | **1.84** (1.73 as listed) | ≤ 3 | 0.34 | 47 | 31 | 407 | 1145 | ⚠️ double-check |
 | mains | [Egg-White Shakshuka with Whole-Wheat French Bread](#egg-white-shakshuka-with-whole-wheat-french-bread) | 1 skillet + bread | **2.13** | ≤ 3 | 0.17 | 0 | 30 | 337 | 1065 |  |
 | mains | [Cajun Red Beans & Rice with Deli Turkey](#cajun-red-beans-rice-with-deli-turkey) | 1 bowl | **1.57** (1.48 as listed) | ≤ 3 | 0.42 | 18 | 21 | 361 | 722 | ⚠️ double-check |
-| mains | [Lemon-Pepper Pacific Cod with Couscous & Maple Carrots](#lemon-pepper-pacific-cod-with-couscous-maple-carrots) | whole plate | **1.79** | ≤ 3 | 0.36 | 80 | 36 | 400 | 1261 | ⚠️ double-check |
+| mains | [Lemon-Pepper Pacific Cod with Couscous & Maple Carrots](#lemon-pepper-pacific-cod-with-couscous-maple-carrots) | whole plate | **1.79** | ≤ 3 | 0.36 | 80 | 36 | 400 | 1261 | ⚠️ double-check · **not imported (E skip)** |
 | snacks | [Black Bean Dip with Carrot, Cucumber & Pepper Sticks](#black-bean-dip-with-carrot-cucumber-pepper-sticks) | 1/3 cup dip + 1 1/2 cups vegetables | **0.77** | ≤ 1 | 0.15 | 0 | 8 | 148 | 606 |  |
 | snacks | [Warm Chili-Lime Pineapple Spears](#warm-chili-lime-pineapple-spears) | about 1 cup | **0.21** | ≤ 1 | 0.02 | 0 | 1 | 86 | 88 |  |
 | snacks | [Quick-Pickled Cucumber & Carrot Ribbons](#quick-pickled-cucumber-carrot-ribbons) | about 3/4 cup | **0.21** | ≤ 1 | 0.05 | 0 | 1 | 54 | 226 |  |
@@ -1329,6 +1329,8 @@ _Largest fat source: Tomatoes, red, ripe, canned, packed in tomato juice (0.75 g
 _Largest fat source: Beans, kidney, red, mature seeds, canned, solids and liquids (0.47 g per serving). Every listed gram is used and nothing else is added._
 
 ## Lemon-Pepper Pacific Cod with Couscous & Maple Carrots
+
+> **NOT IMPORTED (E skip, E69): near-duplicate of A66 cod-with-couscous-carrot-and-red-pepper; see E batch12_B18.py line 145 and audit/SUPERSEDED.md row 29. Not a published page.**
 
 **Meal** · serves 1 (whole plate) · **1.79 g fat per serving** (limit 3 g) · 0.36 g sat fat · 80 mg cholesterol · 36 g protein · 400 kcal · 8.6 g fiber · 1261 mg sodium
 

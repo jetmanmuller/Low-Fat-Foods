@@ -116,6 +116,7 @@ BATCH2 = [
     },
     {
         "kind": "meal", "category": "mains", "name": "Lemon-Pepper Pacific Cod with Couscous & Maple Carrots",
+        "e_status": "NOT IMPORTED (E skip, E69): near-duplicate of A66 cod-with-couscous-carrot-and-red-pepper; see E batch12_B18.py line 145 and audit/SUPERSEDED.md row 29. Not a published page.",
         "serves": 1, "serving": "whole plate",
         "method": [SCRUBN + "Slice the carrots and simmer in a covered pan with the 3 Tbsp listed water and the maple syrup for 8–10 min, uncovering at the end to glaze.",
                    "Bring the broth to a boil, stir in the couscous, cover, and let stand 5 min off the heat. Fluff with the parsley.",

@@ -143,10 +143,13 @@ def render_recipes(recs) -> str:
     for r in recs:
         p = r["per"]
         note = "⚠️ double-check" if (r["border"] or r["dc"]) else ""
+        if r.get("e_status"):
+            note = (note + " · " if note else "") + "**not imported (E skip)**"
         aslisted = "" if p["screened"] - p["fat"] < 0.005 else " (%.2f as listed)" % p["fat"]
         L.append(f"| {r['category']} | [{r['name']}](#{slug(r['name'])}) | {r['serving']} | **{p['screened']:.2f}**{aslisted} | ≤ {r['limit']:.0f} | "
                  f"{p['sat']:.2f} | {p['chol']:.0f} | {p['protein']:.0f} | {p['kcal']:.0f} | {p['sodium']:.0f} | {note} |")
         body += [f"## {r['name']}", "",
+                 *( [f"> **{r['e_status']}**", ""] if r.get("e_status") else [] ),
                  f"**{r['kind'].capitalize()}** · serves {r['serves']} ({r['serving']}) · **{p['screened']:.2f} g fat per serving** "
                  + ("" if p['screened'] - p['fat'] < 0.0005 else f"(cooked/dry screen; {p['fat']:.2f} g as listed) ") +
                  f"(limit {r['limit']:.0f} g) · {p['sat']:.2f} g sat fat · {p['chol']:.0f} mg cholesterol · {p['protein']:.0f} g protein · "
@@ -411,7 +414,7 @@ def main() -> None:
     by_desc, nut = load_nutrients()
     recs = recipes_v2(by_desc, nut)
     (RES / "agent-B-v2-meals-and-snacks.md").write_text(render_recipes(recs))
-    spec = [{"course": "meal" if r["kind"] == "meal" else "snack", "category": r["category"], "batch": r["batch"], "kind": r["kind"], "name": r["name"], "serves": r["serves"], "serving": r["serving"],
+    spec = [{"course": "meal" if r["kind"] == "meal" else "snack", "category": r["category"], "batch": r["batch"], **({"e_status": r["e_status"]} if r.get("e_status") else {}), "kind": r["kind"], "name": r["name"], "serves": r["serves"], "serving": r["serving"],
              "fat_g_per_serving": round(r["per"]["fat"], 3), "fat_g_screened": round(r["per"]["screened"], 3), "limit_g": r["limit"],
              "per_serving": {k: round(v, 2) for k, v in r["per"].items()},
              "double_check": [t for _n, t in r["border"] + r["dc"]],

@@ -4577,6 +4577,7 @@
   "course": "meal",
   "category": "mains",
   "batch": "B18",
+  "e_status": "NOT IMPORTED (E skip, E69): near-duplicate of A66 cod-with-couscous-carrot-and-red-pepper; see E batch12_B18.py line 145 and audit/SUPERSEDED.md row 29. Not a published page.",
   "kind": "meal",
   "name": "Lemon-Pepper Pacific Cod with Couscous & Maple Carrots",
   "serves": 1,
