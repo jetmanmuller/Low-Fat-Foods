@@ -33,7 +33,7 @@
 ## Method
 
 1. Mash the banana in a large microwave-safe mug. Whisk in the egg white, 2 Tbsp of the milk, the maple syrup and vanilla, then stir in the flour, baking powder, cinnamon and salt.
-2. Microwave on high 90 seconds to 2 min, until risen and set in the center (160 °F).
+2. Microwave on high 90 seconds to 2 min, until risen. Let it stand 1 minute, then check the center with a food thermometer: it must read 160 °F. If not, microwave in 15-second bursts and check again.
 3. Heat the rest of the milk until steaming, froth it, and pour it over the coffee.
 
 ## Label checks (when shopping)

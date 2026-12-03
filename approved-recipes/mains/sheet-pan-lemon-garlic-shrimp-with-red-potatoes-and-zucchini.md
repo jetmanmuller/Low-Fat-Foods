@@ -32,7 +32,7 @@
 
 1. Scrub the produce under running water with a clean brush. Heat the oven to 425 °F and line a sheet pan with parchment (no oil or spray). Cut the potatoes into 3/4-inch pieces, toss with half the paprika and salt, and roast 20 min.
 2. Add the zucchini half-moons to the pan and roast 8 min.
-3. Toss the shrimp with the garlic, lemon juice, the rest of the paprika and salt, and the pepper. Add to the pan and roast 6–8 min, until pink, opaque and 145 °F.
+3. Toss the shrimp with the garlic, lemon juice, the rest of the paprika and salt, and the pepper. Spread them on a second parchment-lined pan, kept apart from the vegetables, and roast 6–8 min, until pink, opaque and 145 °F. Then combine them with the hot vegetables (A80: raw shrimp never touches the cooked vegetables).
 
 ## Notes
 

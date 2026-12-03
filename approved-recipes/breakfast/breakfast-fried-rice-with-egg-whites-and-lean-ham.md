@@ -15,7 +15,7 @@
 | **Proposed by** | Agent B (B20, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/9a3487b/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 oz extra-lean ham (30 g) (44%), 1/4 cup (20%), 1/4 cup dry rice (45 g) (16%) |
+| **Biggest fat contributors** | 1 oz extra-lean ham (30 g) (44%), 1/4 cup canned green peas (20%), 1/4 cup dry rice (45 g) (16%) |
 
 ## Ingredients
 
@@ -23,7 +23,7 @@
 - 1/2 cup + 2 Tbsp water, tap (150 g)
 - 1 oz extra-lean ham (30 g) 🟡
 - 4 large egg whites (132 g)
-- 1/4 cup, drained peas, green (40 g)
+- 1/4 cup canned green peas, drained and rinsed (40 g weighed after rinsing)
 - 1/2 carrot (40 g)
 - 3 Tbsp onions, raw (30 g)
 - 1 tsp soy sauce made from soy and wheat (shoyu) (5 g)
@@ -31,7 +31,7 @@
 ## Method
 
 1. Cook the rice in 1/2 cup of the water, covered, 18 min (or use freshly cooked rice).
-2. Scrub the produce under running water with a clean brush. Cook the diced ham, carrot and onion in a nonstick pan with the remaining 2 Tbsp water, 4 min, until the ham is steaming (165 °F). Add the rice and the drained peas.
+2. Scrub the produce under running water with a clean brush. Cook the diced ham, carrot and onion in a nonstick pan with the remaining 2 Tbsp water, 4 min, until the ham is steaming (165 °F). Add the rice and the drained, rinsed peas.
 3. Push to one side, scramble the egg whites until fully set (160 °F), then fold together with the soy sauce.
 
 ## Label checks (when shopping)
@@ -65,7 +65,7 @@ Handling:
 | 1/2 cup + 2 Tbsp water, tap (150 g) | 150.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 1 oz extra-lean ham (30 g) | 30.0 | Ham, smoked, extra lean, low sodium (`07977`) | 2.71 | 0.813 |
 | 4 large egg whites (132 g) | 132.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.224 |
-| 1/4 cup, drained peas, green (40 g) | 40.0 | Peas, green, canned, drained solids, rinsed in tap water (`11311`) | 0.95 | 0.380 |
+| 1/4 cup canned green peas, drained and rinsed (40 g weighed after rinsing) | 40.0 | Peas, green, canned, drained solids, rinsed in tap water (`11311`) | 0.95 | 0.380 |
 | 1/2 carrot (40 g) | 40.0 | Carrots, raw (`11124`) | 0.24 | 0.096 |
 | 3 Tbsp onions, raw (30 g) | 30.0 | Onions, raw (`11282`) | 0.10 | 0.030 |
 | 1 tsp soy sauce made from soy and wheat (shoyu) (5 g) | 5.0 | Soy sauce made from soy and wheat (shoyu) (`16123`) | 0.57 | 0.028 |

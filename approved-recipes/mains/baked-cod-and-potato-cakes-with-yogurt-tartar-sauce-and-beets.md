@@ -34,7 +34,7 @@
 
 ## Method
 
-1. Scrub the produce under running water with a clean brush. Peel and cube the potatoes and boil them in a separate pot of plain water until tender. Drain (discarded) and mash.
+1. Scrub the produce under running water with a clean brush. Cube the scrubbed potatoes with their skins on (the audited entry is flesh and skin) and boil them in a separate pot of plain water until tender. Drain (discarded) and mash.
 2. Poach the cod in barely simmering water (a separate pan, discarded) for 6–8 min, until it flakes and reaches 145 °F. Flake it into the potatoes.
 3. Mix in the egg whites, half the corn flakes (crushed), the onion, lemon juice, parsley, paprika and salt. Shape into 4 cakes, press into the rest of the crushed corn flakes, and bake on parchment at 425 °F for 18–20 min, turning once, until 160 °F inside.
 4. Stir the yogurt with the relish for the tartar sauce. Serve with the drained canned beets.
@@ -44,6 +44,10 @@
 - **2 large egg whites (66 g)** — 100% egg whites — never whole eggs or yolk
 - **1 1/4 cups (crushed) cereals ready-to-eat** — plain corn flakes (not frosted/with nuts)
 - **2 Tbsp sweet relish pickle relish** — sweet pickle relish, 0 g fat, no oil
+
+## Auditor changes vs. the submitted version
+
+- Auditor (C34): the potatoes are used skin-on, matching the audited SR28 entry (russet, flesh and skin, 300 g raw).
 
 ## Notes
 

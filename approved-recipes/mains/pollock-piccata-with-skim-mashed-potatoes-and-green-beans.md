@@ -32,13 +32,17 @@
 
 ## Method
 
-1. Scrub the produce under running water with a clean brush. Peel and cube the potato and boil it in a separate pot of plain water until tender, 12–15 min. Drain (that water is discarded), then mash with the hot skim milk and half the salt.
+1. Scrub the produce under running water with a clean brush. Cube the scrubbed potato with its skin on (the audited entry is flesh and skin) and boil it in a separate pot of plain water until tender, 12–15 min. Drain (that water is discarded), then mash with the hot skim milk and half the salt.
 2. Dust the pollock with the flour and cook in a hot nonstick skillet (no oil) 3 min per side. Add the broth, lemon juice and capers, cover, and simmer 3–4 min, until the fish flakes and reaches 145 °F and the sauce thickens.
 3. Heat the drained green beans and plate everything, spooning the sauce over the fish.
 
 ## Label checks (when shopping)
 
 - **1/4 cup milk** — fat free / skim, 0 g total fat
+
+## Auditor changes vs. the submitted version
+
+- Auditor (C34): the potato is mashed skin-on, matching the audited SR28 entry (russet, flesh and skin, 250 g raw).
 
 ## Notes
 
