@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
-| **Servings** | 2 — 2 mini meatloaves + half the mash + half the green beans (1/2 of the batch) |
+| **Servings** | 2 — half the cooked meatloaf by weight (about 2 loaves) + half the mash by weight + half the green beans by weight (1/2 of the batch) |
 | **One serving is** | 1/2 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
 | **Fat budget left** | 0.62 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B35, v2) |
@@ -40,7 +40,7 @@
 4. Bake 25–30 min, until a thermometer in the center of the thickest loaf reads 165 °F. Turkey mixed with egg white follows the poultry temperature, 165 °F, not the egg 160 °F (D85). Lift the loaves with a clean spatula.
 5. Meanwhile boil the potatoes in a separate pot of plain water until tender. Drain (water discarded) and mash with the skim milk and the rest of the salt.
 6. Heat the drained canned green beans (canning liquid discarded) until steaming.
-7. Serve 2 loaves each, and divide the mash and the green beans into 2 equal portions by weight.
+7. Weigh the 4 cooked loaves together and give each person half of that weight (about 2 loaves; cut a slice from one if needed). Divide the mash and the green beans separately, each into 2 equal portions by weight (A128).
 
 **How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 2 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
