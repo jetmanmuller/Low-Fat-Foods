@@ -207,5 +207,19 @@
     45
    ]
   ]
+ },
+ "chocolate-pudding-parfait-with-strawberries": {
+  "text": [
+   [
+    "1/3 cup canned strawberries, canned (80 g)",
+    "80 g canned strawberries, weighed WITH their syrup (about 1/3 cup)"
+   ]
+  ],
+  "step_edits": [
+   [
+    "the drained canned strawberries",
+    "the 80 g canned strawberries and their syrup (D35/A56: the audited NDB 09317 includes the syrup, so don't drain)"
+   ]
+  ]
  }
 }

@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 fat-free chocolate pudding cup (4 oz) (113 g) (62%), 1/3 cup canned strawberries (38%) |
+| **Biggest fat contributors** | 1 fat-free chocolate pudding cup (4 oz) (113 g) (62%), 80 g canned strawberries (38%) |
 
 ## Ingredients
 
 - 1 fat-free chocolate pudding cup (4 oz) (113 g)
-- 1/3 cup canned strawberries, canned (80 g)
+- 80 g canned strawberries, weighed WITH their syrup (about 1/3 cup)
 
 ## Method
 
-1. Layer the pudding cup with the drained canned strawberries.
+1. Layer the pudding cup with the 80 g canned strawberries and their syrup (D35/A56: the audited NDB 09317 includes the syrup, so don't drain).
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -40,7 +40,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 fat-free chocolate pudding cup (4 oz) (113 g) | 113.0 | Puddings, chocolate, ready-to-eat, fat free (`19235`) | 0.30 | 0.339 |
-| 1/3 cup canned strawberries, canned (80 g) | 80.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.208 |
+| 80 g canned strawberries, weighed WITH their syrup (about 1/3 cup) | 80.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.208 |
 | **Whole batch** | **193** | | | **0.547** |
 | **Per serving (÷ 1)** | **≈ 193** | | | **0.547** |
 
