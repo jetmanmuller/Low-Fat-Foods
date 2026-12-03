@@ -41,7 +41,7 @@
 ## Notes
 
 - Proposer's double-check notes: pork: cholesterol; cook to 145 °F with a 3-minute rest (cured pork: heat to 165 °F)
-- **Lower-saturated-fat option (C36, E-verified):** use 75 g raw pork tenderloin in place of 100 g; still cook to 145 °F with a 3-minute rest. Per serving it then comes to **2.199 g fat, 0.649 g saturated fat and 48.8 mg cholesterol**. Protein drops by about 5 g.
+- **Lower-saturated-fat option (C36, E-verified):** use 75 g raw pork tenderloin in place of 100 g; still cook to 145 °F with a 3-minute rest. Per serving it then comes to **2.199 g fat, 0.649 g saturated fat and 48.8 mg cholesterol**. Protein drops by about 5 g and energy by about 27 kcal (C42).
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
