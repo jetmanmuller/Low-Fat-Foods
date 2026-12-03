@@ -541,8 +541,8 @@
   "course_note": "≤ 1 g, so it passes as a meal or as a snack",
   "serves": 10,
   "serving": "2 Tbsp (~30 g)",
-  "fat_g_per_serving_before": 0.05,
-  "fat_g_per_serving_after": 0.052,
+  "fat_g_per_serving_before": 0.08,
+  "fat_g_per_serving_after": 0.082,
   "swaps": [
    {
     "from_ndb": "11156",
@@ -1605,8 +1605,8 @@
   "course_note": "≤ 1 g, so it passes as a meal or as a snack",
   "serves": 6,
   "serving": "~1 1/2 cups + 2 Tbsp sour cream",
-  "fat_g_per_serving_before": 0.305,
-  "fat_g_per_serving_after": 0.307,
+  "fat_g_per_serving_before": 0.455,
+  "fat_g_per_serving_after": 0.457,
   "swaps": [
    {
     "from_ndb": "02045",
@@ -1711,8 +1711,8 @@
   "course_note": "≤ 1 g, so it passes as a meal or as a snack",
   "serves": 6,
   "serving": "~3/4 cup",
-  "fat_g_per_serving_before": 0.271,
-  "fat_g_per_serving_after": 0.176,
+  "fat_g_per_serving_before": 0.321,
+  "fat_g_per_serving_after": 0.226,
   "swaps": [
    {
     "from_ndb": "11135",
@@ -2358,8 +2358,8 @@
   "course_note": "≤ 1 g, so it passes as a meal or as a snack",
   "serves": 6,
   "serving": "~3/4 cup (1/6 of batch)",
-  "fat_g_per_serving_before": 0.198,
-  "fat_g_per_serving_after": 0.2,
+  "fat_g_per_serving_before": 0.294,
+  "fat_g_per_serving_after": 0.295,
   "swaps": [
    {
     "from_ndb": "02045",

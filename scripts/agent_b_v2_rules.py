@@ -178,4 +178,4 @@ COOKED_TO_DRY = {
 
 # Product-variation floors in the screen. E4/D44: a "fat free" label means < 0.5 g per serving, so fat-free ice
 # cream (SR28 0.00) is also screened at 0.5 g per 100 g.
-SENSITIVITY_FLOOR = {"19867": 0.5}
+SENSITIVITY_FLOOR = {"19867": 0.5, "01180": 0.5, "42304": 0.5}  # ice cream, sour cream, mozzarella (E16)
