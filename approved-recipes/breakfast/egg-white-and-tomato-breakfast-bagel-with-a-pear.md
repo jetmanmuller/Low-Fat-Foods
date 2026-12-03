@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.080 g total fat** per serving · saturated fat 0.59 g · cholesterol 3.6 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -20,7 +20,7 @@
 ## Ingredients
 
 - 1 medium plain bagel (95 g)
-- 2 Tbsp fat-free cream cheese (30 g)
+- 2 Tbsp fat-free cream cheese (30 g) 🟡
 - 3 large egg whites (100 g)
 - 2 slices tomatoes, red (50 g)
 - 1 Tbsp onions, raw (15 g)
@@ -43,7 +43,9 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 2 Tbsp fat-free cream cheese (30 g) — other ingredient: fat-free cream cheese — a soft cheese; pasteurized, sealed, refrigerated packages only (some neutropenic diets limit soft cheeses)
 
 Handling:
 

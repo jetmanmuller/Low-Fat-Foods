@@ -43,7 +43,7 @@ Handling:
 
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
-- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **No-cook dish:** assemble it right before eating and eat it right away. Don't leave it out more than 2 hours (1 hour above 90 °F). Refrigerate any leftovers at once and eat them within 1 day; frozen treats stay frozen.
 
 ## Fat audit (USDA SR28, line by line)
 

@@ -37,7 +37,7 @@
 Handling:
 
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
-- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **No-cook dish:** assemble it right before eating and eat it right away. Don't leave it out more than 2 hours (1 hour above 90 °F). Refrigerate any leftovers at once and eat them within 1 day; frozen treats stay frozen.
 
 ## Fat audit (USDA SR28, line by line)
 

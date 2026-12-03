@@ -282,7 +282,9 @@ LEFTOVERS = ("**Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); e
              "to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.")
 
 
-DRY_SNACK_NDBS = {"19806", "19034", "19047", "08020", "19816", "18217", "08038", "08148"}
+DRY_SNACK_NDBS = {"19806", "19034", "19047", "08020", "19816", "18217", "08038", "08148",
+                  "09298", "09291", "09032", "09079"}
+_DRY_EXTRAS = {"19335", "19334", "19336", "19340", "14411", "14429"}   # sugars, misting water: don't make a dry snack perishable
 LEFTOVERS_DRY = ("**Storage:** eat it promptly. Keep the dry ingredients sealed and dry, and follow the care team's rules for "
                  "packaged snacks. No shelf-life claim is made.")
 
@@ -292,7 +294,18 @@ def leftovers(r):
     o = overlay().get(r.slug, {})
     if o.get("leftovers"):
         return o["leftovers"]
-    wet = [i for i in r.ingredients if i.ndb not in DRY_SNACK_NDBS and i.grams >= 5 and i.ndb[:2] != "02"]
+    wet = [i for i in r.ingredients if i.ndb not in DRY_SNACK_NDBS and i.ndb not in _DRY_EXTRAS and i.grams >= 5
+           and i.ndb[:2] != "02"]
     if any(i.ndb in DRY_SNACK_NDBS for i in r.ingredients) and not wet:
         return LEFTOVERS_DRY
+    if not any(_HEAT.search(st) for st in r.steps):
+        return LEFTOVERS_COLD
     return LEFTOVERS
+
+
+# D53: no-cook dishes (assembled cold) shouldn't be told to "reheat to 165 °F".
+_HEAT = re.compile(r"\b(simmer|boil|bake|baked|cook|roast|microwave|heat|heated|toast|toasted|warm|warmed|saut[eé]|poach|"
+                   r"grill|broil|steam|brew|scald|scramble|fry)", re.I)
+LEFTOVERS_COLD = ("**No-cook dish:** assemble it right before eating and eat it right away. Don't leave it out more than "
+                  "2 hours (1 hour above 90 °F). Refrigerate any leftovers at once and eat them within 1 day; frozen treats stay "
+                  "frozen.")

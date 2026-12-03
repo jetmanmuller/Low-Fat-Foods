@@ -11,7 +11,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 - ⚠️ 80 % of the limit or more: measure portions carefully
 - 🟡 contains an item on the user's [double-check list](../audit/USER_DOUBLE_CHECK.md)
 
-**379 recipes passed**: 131 meals and 248 snacks, desserts, sides, sauces and drinks. **148** include an item on the double-check list.
+**379 recipes passed**: 131 meals and 248 snacks, desserts, sides, sauces and drinks. **150** include an item on the double-check list.
 
 ## Breakfast
 
@@ -53,7 +53,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Breakfast 'Fried' Rice with Egg Whites & Lean Ham (no oil)](breakfast/breakfast-fried-rice-with-egg-whites-and-lean-ham.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.950 g | 0.72 g | 15 mg | 1 bowl | Agent B (B20, v2) |
 | [Ginger Chicken Rice Congee](breakfast/ginger-chicken-rice-congee.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.046 g | 0.44 g | 44 mg | about 2 cups | Agent B (B17, v2) |
 | [Veggie Egg-White Omelet with English Muffin, Jam & an Orange](breakfast/veggie-egg-white-omelet-with-english-muffin-jam-and-an-orange.md) | meal (limit ≤ 3 g) | ✅ 2.052 g | 0.51 g | 5 mg | whole plate | Agent B (B17, v2) |
-| [Egg-White & Tomato Breakfast Bagel with a Pear](breakfast/egg-white-and-tomato-breakfast-bagel-with-a-pear.md) | meal (limit ≤ 3 g) | ✅ 2.080 g | 0.59 g | 4 mg | 1 bagel + 1 pear | Agent B (B17, v2) |
+| [Egg-White & Tomato Breakfast Bagel with a Pear](breakfast/egg-white-and-tomato-breakfast-bagel-with-a-pear.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.080 g | 0.59 g | 4 mg | 1 bagel + 1 pear | Agent B (B17, v2) |
 | [Whole-Wheat French Toast with Warm Peach Compote](breakfast/whole-wheat-french-toast-with-warm-peach-compote.md) | meal (limit ≤ 3 g) | ✅ 2.457 g ⚠️ | 0.50 g | 1 mg | 2 slices + compote | Agent B (B17, v2) |
 | [Egg-White, Potato & Black Bean Breakfast Tacos](breakfast/egg-white-potato-and-black-bean-breakfast-tacos.md) | meal (limit ≤ 3 g) | ✅ 2.463 g ⚠️ | 0.37 g | 4 mg | 2 corn-tortilla tacos | Agent B (B17, v2) |
 | [Apple-Cinnamon Oats with Skim Milk](breakfast/apple-cinnamon-oats-with-skim-milk.md) | meal (limit ≤ 3 g) | ✅ 2.530 g ⚠️ | 0.42 g | 4 mg | entire recipe; no extras | Agent A (A51–A53, v2; oats 30→25 g in A61), apple-cinnamon-oats-skim-milk |
@@ -296,7 +296,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Green Chile-Cucumber Salsa Verde](sauces-and-condiments/green-chile-cucumber-salsa-verde.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | 🟢 0.096 g | 0.01 g | 0 mg | 1/4 cup (~50 g) | Agent B (B3–B8) |
 | [Thousand Island Dressing (oil-free)](sauces-and-condiments/thousand-island-dressing.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.097 g | 0.00 g | 1 mg | 2 Tbsp (~30 g) | Agent B (B3–B8) |
 | [Creamy Honey-Mustard Dressing (yogurt base)](sauces-and-condiments/honey-mustard-yogurt-dressing.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.102 g | 0.03 g | 0 mg | 2 Tbsp (~32 g) | Agent B (B3–B8) |
-| [Mushroom Gravy (canned mushrooms, fat-free, no broth)](sauces-and-condiments/mushroom-gravy-canned.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.109 g | 0.02 g | 0 mg | 1/4 cup (1/8 of batch) | Agent B (B12/B14, batches 5–6) |
+| [Mushroom Gravy (canned mushrooms, no broth)](sauces-and-condiments/mushroom-gravy-canned.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.109 g | 0.02 g | 0 mg | 1/4 cup (1/8 of batch) | Agent B (B12/B14, batches 5–6) |
 | [Cooked Pico de Gallo (salsa cocida)](sauces-and-condiments/pico-de-gallo.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.120 g | 0.02 g | 0 mg | 1/4 cup (~55 g) | Agent B (B3–B8) |
 | [Watermelon-Cucumber-Mint Salsa](sauces-and-condiments/watermelon-cucumber-mint-salsa.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.125 g | 0.02 g | 0 mg | 1/2 cup (~75 g) | Agent B (B3–B8) |
 | [Warm Mango-Pineapple Salsa](sauces-and-condiments/mango-pineapple-salsa.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.142 g | 0.03 g | 0 mg | 1/4 cup (~50 g) | Agent B (B3–B8) |
@@ -334,7 +334,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Cucumber-Tomato Salad with Fat-Free Italian](snacks/cucumber-tomato-salad-with-fat-free-italian.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.695 g | 0.19 g | 1 mg | ~1 1/2 cups | Agent B (B17, v2) |
 | [Smoky Paprika Popcorn](snacks/smoky-paprika-popcorn.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.698 g | 0.10 g | 0 mg | 1 portion (whole recipe) | Agent D (D39/D40/D43/D49, v2), D-v2-S1 |
 | [Warm Paprika Chickpea Bites](snacks/warm-paprika-chickpea-bites.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.710 g | 0.06 g | 0 mg | 1/4 of the recipe | Agent D (D39/D40/D43/D49, v2), D-v2-S2 |
-| [Rice Cakes with Fat-Free Cream Cheese & Jam](snacks/rice-cakes-with-fat-free-cream-cheese-and-jam.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.714 g | 0.23 g | 2 mg | 2 rice cakes | Agent B (B17, v2) |
+| [Rice Cakes with Fat-Free Cream Cheese & Jam](snacks/rice-cakes-with-fat-free-cream-cheese-and-jam.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.714 g | 0.23 g | 2 mg | 2 rice cakes | Agent B (B17, v2) |
 | [Ginger-Peanut Rice-Noodle Egg-White Snack Bowl](snacks/ginger-peanut-rice-noodle-egg-white-snack-bowl.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.767 g | 0.12 g | 0 mg | 1 portion (whole recipe) | Agent C (C28, v7), C7-N3 |
 | [Sweet Pepper and Warm Corn Cups](snacks/sweet-pepper-and-warm-corn-cups.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.775 g | 0.14 g | 0 mg | 1/2 of the recipe | Agent D (D39/D40/D43/D49, v2), D-v2-S3 |
 | [Cinnamon-Sugar Air-Popped Popcorn](snacks/cinnamon-sugar-air-popped-popcorn.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.821 g ⚠️ | 0.12 g | 0 mg | ~2 1/2 cups popped | Agent B (B17, v2) |
@@ -393,7 +393,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Dark Cocoa Vanilla Pudding](desserts/dark-cocoa-vanilla-pudding.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.373 g | 0.23 g | 2 mg | 1/4 of the recipe | Agent D (D33, v2), D-v2-01 |
 | [Cooked Mango-Pineapple Sorbet](desserts/mango-pineapple-sorbet.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.380 g | 0.08 g | 0 mg | ½ cup | Agent B (B2) |
 | [Butter-Free Bananas Foster](desserts/butter-free-bananas-foster.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.394 g | 0.13 g | 0 mg | 1 banana with sauce | Agent B (B20, v2) |
-| [Fat-Free Vanilla 'Sundae' with Warm Pineapple-Ginger Sauce](desserts/fat-free-vanilla-sundae-pineapple-ginger.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.411 g | 0.01 g | 0 mg | 1/2 cup ice cream + 1/4 cup sauce | Agent B (B3–B8) |
+| [Vanilla 'Sundae' with Fat-Free Ice Cream and Warm Pineapple-Ginger Sauce](desserts/vanilla-sundae-with-fat-free-ice-cream-and-pineapple-ginger-sauce.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.411 g | 0.01 g | 0 mg | 1/2 cup ice cream + 1/4 cup sauce | Agent B (B3–B8) |
 | [Dairy-Free Baked Pumpkin Custard Cups](desserts/dairy-free-baked-pumpkin-custard-cups.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.415 g | 0.16 g | 0 mg | 1 ramekin | Agent B (B20, v2) |
 | [Mango-Lime Sorbet](desserts/mango-lime-sorbet.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.465 g | 0.11 g | 0 mg | ~1/2 cup (1/4 of batch) | Agent B (B3–B8) |
 | [Baked Pears with Cocoa-Prune Sauce](desserts/baked-pears-with-cocoa-prune-sauce.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.491 g | 0.17 g | 0 mg | 1/2 of the recipe | Agent D (D39/D40/D43/D49, v2), D-v2-S6 |
@@ -408,7 +408,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Small Vanilla Celebration Cake with One Whole Egg](desserts/small-vanilla-celebration-cake-with-one-whole-egg.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.694 g | 0.22 g | 24 mg | 1/8 of the recipe | Agent D (D33, v2), D-v2-03 |
 | [Apple, Oat and Almond Crisp](desserts/apple-oat-and-almond-crisp.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.764 g | 0.09 g | 0 mg | 1/4 of the recipe | Agent D (D33, v2; revised D37), D-v2-02 |
 | [Frozen Banana-Cocoa 'Nice Cream'](desserts/frozen-banana-cocoa-nice-cream.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.837 g ⚠️ | 0.39 g | 1 mg | ~3/4 cup | Agent B (B17, v2) |
-| [Banana Split with Fat-Free Ice Cream](desserts/fat-free-banana-split.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.871 g ⚠️ | 0.12 g | 0 mg | 1 banana split | Agent B (B17, v2) |
+| [Banana Split with Fat-Free Ice Cream](desserts/banana-split-with-fat-free-ice-cream.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.871 g ⚠️ | 0.12 g | 0 mg | 1 banana split | Agent B (B17, v2) |
 
 ## Drinks
 
