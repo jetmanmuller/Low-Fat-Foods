@@ -1,0 +1,152 @@
+import copy
+import json
+import unittest
+from decimal import Decimal
+
+import agent_c_current_rules as current
+
+
+class CurrentRulesTests(unittest.TestCase):
+    def setUp(self):
+        self.data = json.loads(current.DATA.read_text())
+
+    def test_generated_report_matches(self):
+        self.assertEqual(current.build(self.data), current.REPORT.read_text())
+
+    def test_meal_three_grams_is_inclusive(self):
+        self.assertTrue(current.within_limit('3.000000', 'meal'))
+        self.assertFalse(current.within_limit('3.000001', 'meal'))
+
+    def test_snack_dessert_other_one_gram_is_inclusive(self):
+        for category in ('snack', 'dessert', 'side', 'drink', 'condiment'):
+            self.assertTrue(current.within_limit('1', category))
+            self.assertFalse(current.within_limit('1.000001', category))
+
+    def test_unknown_category_cannot_gain_meal_budget(self):
+        with self.assertRaises(ValueError):
+            current.within_limit('.8', 'misc')
+
+    def test_missing_fat_is_not_zero(self):
+        recipe = copy.deepcopy(self.data['recipes'][0])
+        recipe['ingredients'][0]['per_100g']['fat_g'] = None
+        with self.assertRaises(ValueError):
+            current.calculate(recipe)
+
+    def test_missing_secondary_nutrient_stays_unknown(self):
+        recipe = copy.deepcopy(self.data['recipes'][0])
+        recipe['ingredients'][0]['per_100g']['saturated_fat_g'] = None
+        self.assertIsNone(current.calculate(recipe)['saturated_fat_g'])
+
+    def test_no_prerounding_of_ingredient_fat(self):
+        recipe = copy.deepcopy(self.data['recipes'][0])
+        recipe['ingredients'] = [copy.deepcopy(recipe['ingredients'][0])] * 2
+        for item in recipe['ingredients']:
+            item['grams'] = '100'
+            item.pop('cooked_sensitivity', None)
+            item['per_100g']['fat_g'] = '.500001'
+        self.assertEqual(current.calculate(recipe)['fat_g'], Decimal('1.000002'))
+
+    def test_all_29_v6_recipes_have_explicit_current_replacements(self):
+        original = json.loads((current.ROOT / 'recipes/agent-C-v6-cooked-review.json').read_text())
+        replacements = [r for r in self.data['recipes'] if r['id'].startswith('C7-V6-')]
+        self.assertEqual({r['replaces_recipe_id'] for r in replacements},
+                         {r['id'] for r in original['recipes']})
+        self.assertEqual(len(replacements), 29)
+        banned = {'09316', '02044', '11297', '02045', '02065', '11135',
+                  '11090', '11260', '11266', '11457', '11252', '11116'}
+        for recipe in replacements:
+            self.assertIn(recipe['kind'], ('side', 'snack'))
+            self.assertLessEqual(current.calculate(recipe)['fat_g'], Decimal('1'))
+            self.assertFalse(banned & {i['ndb_no'] for i in recipe['ingredients']})
+
+    def test_six_assigned_salads_dressings_include_whole_portion(self):
+        assigned = [r for r in self.data['recipes'] if r['id'].startswith('C7-R')]
+        self.assertEqual(len(assigned), 6)
+        for recipe in assigned:
+            self.assertEqual(recipe['servings'], 1)
+            self.assertIn(recipe['kind'], ('side', 'condiment'))
+            self.assertLessEqual(current.calculate(recipe)['fat_g'], Decimal('1'))
+
+    def test_higher_cooked_sensitivity_is_used(self):
+        recipe = copy.deepcopy(self.data['recipes'][0])
+        recipe['ingredients'] = [recipe['ingredients'][0]]
+        recipe['ingredients'][0]['grams'] = '100'
+        values = current.calculate(recipe)
+        self.assertEqual(values['base_fat_g'], Decimal('1.51'))
+        self.assertEqual(values['fat_g'], Decimal('2.325'))
+        recipe['ingredients'][0]['cooked_sensitivity']['assumed_cooked_grams_per_dry_gram'] = '0'
+        with self.assertRaises(ValueError):
+            current.calculate(recipe)
+
+    def test_invalid_weights_and_servings_fail_closed(self):
+        for bad in ('-1', 'NaN', 'Infinity', None, True, 'bad'):
+            recipe = copy.deepcopy(self.data['recipes'][0])
+            recipe['ingredients'][0]['grams'] = bad
+            with self.assertRaises(ValueError):
+                current.calculate(recipe)
+        for bad in (0, -1, '.5'):
+            recipe = copy.deepcopy(self.data['recipes'][0])
+            recipe['servings'] = bad
+            with self.assertRaises(ValueError):
+                current.calculate(recipe)
+
+    def test_raw_or_frozen_hard_to_clean_produce_is_not_allowed(self):
+        for ndb in ('09316', '11090', '11135', '11457', '02044', '11260'):
+            recipe = copy.deepcopy(self.data['recipes'][0])
+            ingredient = recipe['ingredients'][0]
+            ingredient['ndb_no'] = ndb
+            ingredient['produce_route'] = 'other-assumed-allowed'
+            recipe['steps'] = ['Cook thoroughly; freezing is not an exemption.']
+            with self.assertRaises(ValueError):
+                current.calculate(recipe)
+
+    def test_canned_produce_route_is_form_specific(self):
+        ingredient = next(i for r in self.data['recipes'] for i in r['ingredients']
+                          if i['ndb_no'] == '11264')
+        current.validate_route(ingredient)
+        altered = copy.deepcopy(ingredient)
+        altered['produce_route'] = 'scrub-clean-whole'
+        with self.assertRaises(ValueError):
+            current.validate_route(altered)
+
+    def test_duplicate_id_and_unknown_double_check_rejected(self):
+        data = copy.deepcopy(self.data)
+        data['recipes'][1]['id'] = data['recipes'][0]['id']
+        with self.assertRaises(ValueError):
+            current.build(data)
+        data = copy.deepcopy(self.data)
+        data['recipes'][0]['ingredients'][0]['double_check'] = ['not-listed']
+        with self.assertRaises(ValueError):
+            current.build(data)
+
+    def test_old_limit_cannot_silently_replace_updated_rules(self):
+        data = copy.deepcopy(self.data)
+        data['limits_g']['meal'] = '.5'
+        with self.assertRaises(ValueError):
+            current.build(data)
+
+    def test_pending_status_is_not_clinical_clearance(self):
+        data = copy.deepcopy(self.data)
+        data['recipes'][0]['clinical_status'] = 'Safe for the patient'
+        with self.assertRaises(ValueError):
+            current.build(data)
+
+    def test_all_current_recipes_pass_and_canned_states_are_explicit(self):
+        for recipe in self.data['recipes']:
+            self.assertTrue(current.calculate(recipe)['passes'], recipe['id'])
+        pinto = [i for r in self.data['recipes'] for i in r['ingredients']
+                 if i['ndb_no'] == '16345']
+        self.assertTrue(pinto)
+        self.assertTrue(all('DRAINED' in i['label'] for i in pinto))
+
+    def test_combined_plate_can_fail_although_components_pass(self):
+        recipes = {r['id']: r for r in self.data['recipes']}
+        pasta = current.calculate(recipes['C7-M1'])['fat_g']
+        dessert = current.calculate(recipes['C7-S3'])['fat_g']
+        self.assertTrue(current.within_limit(pasta, 'meal'))
+        self.assertTrue(current.within_limit(dessert, 'dessert'))
+        self.assertFalse(current.within_limit(pasta + dessert, 'meal'))
+
+
+if __name__ == '__main__':
+    unittest.main()
