@@ -14,7 +14,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 
 > **Planning for cholesterol (C39):** the three 🔎 shrimp meals, the crab fried rice and the tilapia bowl each have an audited **Pacific cod option** on their page that cuts cholesterol to about 42–52 mg per serving. Prefer those options, or the fish, bean and egg-white meals with the lowest **Chol.** values below, and ask the care team about shellfish.
 
-**379 recipes passed**: 131 meals and 248 snacks, desserts, sides, sauces and drinks. **170** include an item on the double-check list.
+**383 recipes passed**: 135 meals and 248 snacks, desserts, sides, sauces and drinks. **172** include an item on the double-check list.
 
 ## Breakfast
 
@@ -112,6 +112,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Silky Tomato Egg-Ribbon Soup (single serving)](soups-and-stews/tomato-egg-ribbon-soup.md) | meal (limit ≤ 3 g) | ✅ 0.475 g | 0.04 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent D (D2) (Recipe 1) |
 | [Red (Adzuki) Bean & Green Chile Vegetable Chili](soups-and-stews/adzuki-green-chile-vegetable-chili.md) | meal (limit ≤ 3 g) | ✅ 0.475 g | 0.08 g | 0 mg | ~1 1/4 cups | Agent B (B3–B8) |
 | [Ginger Egg-Ribbon Glass-Noodle Side Soup](soups-and-stews/ginger-egg-ribbon-glass-noodle-side-soup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.612 g | 0.11 g | 0 mg | 1 portion (whole recipe) | Agent C (C27, v7 replacement of v6), C7-V6-Q2 |
+| [Smoky Split Pea & Potato Soup (no ham) with Whole-Wheat Pita](soups-and-stews/smoky-split-pea-and-potato-soup-with-whole-wheat-pita.md) | meal (limit ≤ 3 g) | ✅ 1.832 g | 0.27 g | 0 mg | about 2 cups soup + 1/2 pita | Agent B (B27, v2) |
 | [Black Bean Potato Tomato Chili with Rice](soups-and-stews/black-bean-potato-tomato-chili-with-rice.md) | meal (limit ≤ 3 g) | ✅ 2.126 g | 0.46 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), black-bean-potato-tomato-chili-rice |
 | [Cumin Lentil-Rice Vegetable Stew](soups-and-stews/cumin-lentil-rice-vegetable-stew.md) | meal (limit ≤ 3 g) | ✅ 2.135 g | 0.38 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), cumin-lentil-rice-vegetable-stew |
 | [Alaska Pollock & Sweet Corn Chowder (meal bowl)](soups-and-stews/alaska-pollock-and-sweet-corn-chowder.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.227 g | 0.53 g | 74 mg | about 2 cups (1/2 of the batch) | Agent B (B18, v2) |
@@ -166,6 +167,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Sweet-and-Sour Rice Noodles with Egg-White Ribbons](mains/sweet-and-sour-rice-noodles-with-egg-white-ribbons.md) | meal (limit ≤ 3 g) | ✅ 1.545 g | 0.30 g | 0 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M4 |
 | [Pollock Piccata with Skim Mashed Potatoes & Green Beans](mains/pollock-piccata-with-skim-mashed-potatoes-and-green-beans.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.555 g | 0.45 g | 79 mg | whole plate | Agent B (B20, v2) |
 | [Succotash Potato and Egg-White Bowl](mains/succotash-potato-and-egg-white-bowl.md) | meal (limit ≤ 3 g) | ✅ 1.561 g | 0.27 g | 0 mg | entire recipe, no extras | Agent A (A62/A68, v2), succotash-potato-egg-white-bowl |
+| [Ginger-Steamed Pollock with Rice Noodles & Carrot-Zucchini Ribbons](mains/ginger-steamed-pollock-with-rice-noodles-and-carrot-zucchini.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.617 g | 0.43 g | 74 mg | 1 bowl | Agent B (B27, v2) |
 | [Cod, Potatoes and Zucchini](mains/cod-potatoes-and-zucchini.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.625 g | 0.37 g | 64 mg | entire recipe; no extras | Agent A (A51–A53, v2), cod-potato-zucchini |
 | [Tuna Tomato Potato Zucchini Plate](mains/tuna-tomato-potato-zucchini-plate.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.869 g | 0.42 g | 36 mg | entire recipe; no extras | Agent A (A51–A53, v2), tuna-tomato-potato-zucchini |
 | [Cod Kidney-Bean and Potato Bowl](mains/cod-kidney-bean-and-potato-bowl.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.923 g | 0.46 g | 60 mg | entire recipe, no extras | Agent A (A62/A68, v2), cod-kidney-bean-potato-bowl |
@@ -173,7 +175,9 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Lemon-Dill Baked Cod with Roasted Potatoes & Green Beans](mains/lemon-dill-baked-cod-with-roasted-potatoes-and-green-beans.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.972 g | 0.43 g | 73 mg | whole plate | Agent B (B17, v2) |
 | [Cod with Couscous, Carrot and Red Pepper](mains/cod-with-couscous-carrot-and-red-pepper.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.021 g | 0.35 g | 69 mg | entire recipe, no extras | Agent A (A66/A67, v2), cod-couscous-carrot-pepper |
 | [Savory Egg-White Semolina with White-Bean Tomato-Carrot Ragout](mains/savory-egg-white-semolina-with-white-bean-tomato-carrot-ragout.md) | meal (limit ≤ 3 g) | ✅ 2.028 g | 0.32 g | 0 mg | 1 portion (whole recipe) | Agent C (C29/C30, v7), C7-E2 |
+| [Mild Pacific Cod & Zucchini Curry with Rice](mains/mild-pacific-cod-and-zucchini-curry-with-rice.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.119 g | 0.47 g | 73 mg | 1 plate | Agent B (B27, v2) |
 | [Egg-White Shakshuka with Whole-Wheat French Bread](mains/egg-white-shakshuka-with-whole-wheat-french-bread.md) | meal (limit ≤ 3 g) | ✅ 2.128 g | 0.17 g | 0 mg | 1 skillet + bread | Agent B (B18, v2) |
+| [White Bean & Carrot Cassoulet-Style Bake (no sausage)](mains/white-bean-and-carrot-cassoulet-style-bake.md) | meal (limit ≤ 3 g) | ✅ 2.166 g | 0.56 g | 0 mg | 1/2 of the dish (about 1 1/2 cups) | Agent B (B27, v2) |
 | [Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce](mains/oven-fish-and-chips-with-peas-and-yogurt-tartar-sauce.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.170 g | 0.45 g | 94 mg | whole plate | Agent B (B17, v2) |
 | [Crab & Pea 'Fried' Rice (no oil)](mains/crab-and-pea-fried-rice.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.171 g | 0.46 g | 97 mg | 1 large bowl | Agent B (B18, v2) |
 | [Tomato-Lentil Rice Supper](mains/tomato-lentil-rice-supper.md) | meal (limit ≤ 3 g) | ✅ 2.210 g | 0.37 g | 0 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M2 |
