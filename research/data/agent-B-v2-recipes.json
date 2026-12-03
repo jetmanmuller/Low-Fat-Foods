@@ -1,5 +1,1153 @@
 [
  {
+  "course": "meal",
+  "category": "breakfast",
+  "kind": "meal",
+  "name": "Baked Pumpkin-Spice Oatmeal Squares",
+  "serves": 4,
+  "serving": "1/4 of an 8-inch pan",
+  "fat_g_per_serving": 2.584,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.58,
+   "sat": 0.53,
+   "chol": 1.8,
+   "protein": 11.04,
+   "kcal": 227.93,
+   "fiber": 5.64,
+   "sodium": 261.2
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "08120",
+    "sr28_description": "Cereals, oats, regular and quick, not fortified, dry",
+    "grams": 140,
+    "household": "1 1/2 cups dry oats",
+    "fat_g": 9.128
+   },
+   {
+    "ndb": "11424",
+    "sr28_description": "Pumpkin, canned, without salt",
+    "grams": 240,
+    "household": "1 cup canned pumpkin",
+    "fat_g": 0.672
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 360,
+    "household": "1 1/2 cups",
+    "fat_g": 0.288
+   },
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 99,
+    "household": "3 large egg whites",
+    "fat_g": 0.168
+   },
+   {
+    "ndb": "19353",
+    "sr28_description": "Syrups, maple",
+    "grams": 40,
+    "household": "2 Tbsp + 2 tsp",
+    "fat_g": 0.024
+   },
+   {
+    "ndb": "02050",
+    "sr28_description": "Vanilla extract",
+    "grams": 4,
+    "household": "1 tsp",
+    "fat_g": 0.002
+   },
+   {
+    "ndb": "18370",
+    "sr28_description": "Leavening agents, baking powder, double-acting, straight phosphate",
+    "grams": 4,
+    "household": "1 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 2.6,
+    "household": "1 tsp",
+    "fat_g": 0.032
+   },
+   {
+    "ndb": "02021",
+    "sr28_description": "Spices, ginger, ground",
+    "grams": 0.5,
+    "household": "1/4 tsp",
+    "fat_g": 0.021
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1,
+    "household": "1/8 tsp",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Heat the oven to 350 °F and line an 8-inch pan with parchment (no grease).",
+   "Whisk the pumpkin, skim milk, egg whites, maple syrup, vanilla, baking powder, cinnamon, ginger and salt. Stir in the oats.",
+   "Spread in the pan and bake 35–40 min, until set in the middle and 160 °F inside. Cut into 4."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "breakfast",
+  "kind": "meal",
+  "name": "Potato & Pepper Egg-White Frittata (one whole egg) with Whole-Wheat Toast",
+  "serves": 4,
+  "serving": "1/4 frittata + 1 slice toast with jam",
+  "fat_g_per_serving": 2.791,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.79,
+   "sat": 0.69,
+   "chol": 49.32,
+   "protein": 23.95,
+   "kcal": 323.58,
+   "fiber": 5.42,
+   "sodium": 658.85
+  },
+  "double_check": [
+   "whole egg: 372 mg cholesterol per 100 g (about 186 mg per large egg); cook to 160 °F",
+   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
+  ],
+  "ingredients": [
+   {
+    "ndb": "01123",
+    "sr28_description": "Egg, whole, raw, fresh",
+    "grams": 50,
+    "household": "1 large egg",
+    "fat_g": 4.755
+   },
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 396,
+    "household": "12 large egg whites (or 1 2/3 cups carton whites)",
+    "fat_g": 0.673
+   },
+   {
+    "ndb": "11355",
+    "sr28_description": "Potatoes, red, flesh and skin, raw",
+    "grams": 400,
+    "household": "3 medium red potatoes",
+    "fat_g": 0.56
+   },
+   {
+    "ndb": "11821",
+    "sr28_description": "Peppers, sweet, red, raw",
+    "grams": 150,
+    "household": "1 large red pepper",
+    "fat_g": 0.45
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 110,
+    "household": "1 medium onion",
+    "fat_g": 0.11
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 60,
+    "household": "1/4 cup",
+    "fat_g": 0.048
+   },
+   {
+    "ndb": "42304",
+    "sr28_description": "Cheese, mozzarella, nonfat",
+    "grams": 56,
+    "household": "1/2 cup shredded nonfat mozzarella",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02027",
+    "sr28_description": "Spices, oregano, dried",
+    "grams": 0.5,
+    "household": "1/2 tsp",
+    "fat_g": 0.021
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 2,
+    "household": "1/3 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.3,
+    "household": "pinch",
+    "fat_g": 0.01
+   },
+   {
+    "ndb": "18075",
+    "sr28_description": "Bread, whole-wheat, commercially prepared",
+    "grams": 128,
+    "household": "4 slices whole-wheat bread",
+    "fat_g": 4.48
+   },
+   {
+    "ndb": "19297",
+    "sr28_description": "Jams and preserves",
+    "grams": 80,
+    "household": "4 Tbsp jam",
+    "fat_g": 0.056
+   }
+  ],
+  "method": [
+   "Scrub the produce under running water with a clean brush. Dice the potatoes and simmer them in water for 8 min, until just tender. Drain.",
+   "In a nonstick ovenproof skillet, soften the onion and red pepper in 3 Tbsp water (no oil), 5 min. Add the potatoes.",
+   "Whisk the whole egg, egg whites, skim milk, oregano, salt and pepper. Pour over the vegetables, sprinkle with the mozzarella, and cook on low 5 min.",
+   "Bake at 375 °F for 15–18 min, until fully set and 160 °F in the center. Cut into 4 and serve each piece with a slice of toast and 1 Tbsp jam."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "breakfast",
+  "kind": "meal",
+  "name": "Cream of Wheat with Maple Peaches",
+  "serves": 1,
+  "serving": "1 large bowl",
+  "fat_g_per_serving": 0.924,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 0.92,
+   "sat": 0.28,
+   "chol": 6.0,
+   "protein": 16.14,
+   "kcal": 345.8,
+   "fiber": 3.77,
+   "sodium": 304.28
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "08104",
+    "sr28_description": "Cereals, farina, enriched, assorted brands including CREAM OF WHEAT, quick (1-3 minutes), dry",
+    "grams": 45,
+    "household": "3 Tbsp + 1 tsp dry farina",
+    "fat_g": 0.634
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 300,
+    "household": "1 1/4 cups",
+    "fat_g": 0.24
+   },
+   {
+    "ndb": "09238",
+    "sr28_description": "Peaches, canned, juice pack, solids and liquids",
+    "grams": 124,
+    "household": "1/2 cup canned in juice",
+    "fat_g": 0.037
+   },
+   {
+    "ndb": "19353",
+    "sr28_description": "Syrups, maple",
+    "grams": 10,
+    "household": "2 tsp",
+    "fat_g": 0.006
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.5,
+    "household": "1/4 tsp",
+    "fat_g": 0.006
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.3,
+    "household": "pinch",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Bring the skim milk and salt to a gentle simmer. Whisk in the farina and cook 2–3 min, stirring, until thick.",
+   "Top with the canned peaches (and a spoonful of their juice), the maple syrup and the cinnamon."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "breakfast",
+  "kind": "meal",
+  "name": "Egg-White, Potato & Black Bean Breakfast Tacos",
+  "serves": 1,
+  "serving": "2 corn-tortilla tacos",
+  "fat_g_per_serving": 2.182,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.18,
+   "sat": 0.33,
+   "chol": 3.6,
+   "protein": 30.76,
+   "kcal": 373.6,
+   "fiber": 11.06,
+   "sodium": 1170.99
+  },
+  "double_check": [
+   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized",
+   "jarred salsa: shelf-stable only, not refrigerated fresh salsa"
+  ],
+  "ingredients": [
+   {
+    "ndb": "18363",
+    "sr28_description": "Tortillas, ready-to-bake or -fry, corn",
+    "grams": 52,
+    "household": "2 corn tortillas (6-inch)",
+    "fat_g": 1.482
+   },
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 132,
+    "household": "4 large egg whites",
+    "fat_g": 0.224
+   },
+   {
+    "ndb": "11353",
+    "sr28_description": "Potatoes, russet, flesh and skin, raw",
+    "grams": 100,
+    "household": "1 small potato",
+    "fat_g": 0.08
+   },
+   {
+    "ndb": "11821",
+    "sr28_description": "Peppers, sweet, red, raw",
+    "grams": 40,
+    "household": "1/3 pepper",
+    "fat_g": 0.12
+   },
+   {
+    "ndb": "16018",
+    "sr28_description": "Beans, black turtle, mature seeds, canned",
+    "grams": 60,
+    "household": "1/4 cup canned, drained",
+    "fat_g": 0.174
+   },
+   {
+    "ndb": "42304",
+    "sr28_description": "Cheese, mozzarella, nonfat",
+    "grams": 20,
+    "household": "3 Tbsp shredded nonfat mozzarella",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "06164",
+    "sr28_description": "Sauce, salsa, ready-to-serve",
+    "grams": 60,
+    "household": "1/4 cup jarred",
+    "fat_g": 0.102
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.3,
+    "household": "pinch",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Scrub the produce under running water with a clean brush. Dice the potato and red pepper. Cook them covered in a nonstick pan with 3 Tbsp water for 8–10 min, until the potato is tender.",
+   "Add the drained beans, then pour in the egg whites and scramble until fully set (160 °F).",
+   "Warm the tortillas in a dry pan. Fill with the eggs, mozzarella and salsa."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "breakfast",
+  "kind": "meal",
+  "name": "Canadian Bacon & Egg-White English Muffin with an Orange",
+  "serves": 1,
+  "serving": "1 sandwich + 1 orange",
+  "fat_g_per_serving": 2.519,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.52,
+   "sat": 0.5,
+   "chol": 17.22,
+   "protein": 30.53,
+   "kcal": 317.32,
+   "fiber": 8.55,
+   "sodium": 772.41
+  },
+  "double_check": [
+   "Canadian bacon: processed (cured) pork; high sodium; heat until steaming (165 °F)",
+   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
+  ],
+  "ingredients": [
+   {
+    "ndb": "18266",
+    "sr28_description": "English muffins, whole-wheat",
+    "grams": 66,
+    "household": "1 whole-wheat English muffin",
+    "fat_g": 1.386
+   },
+   {
+    "ndb": "10130",
+    "sr28_description": "Canadian bacon, unprepared",
+    "grams": 28,
+    "household": "1 slice (1 oz)",
+    "fat_g": 0.734
+   },
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 99,
+    "household": "3 large egg whites",
+    "fat_g": 0.168
+   },
+   {
+    "ndb": "42304",
+    "sr28_description": "Cheese, mozzarella, nonfat",
+    "grams": 21,
+    "household": "1 slice nonfat mozzarella",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "11529",
+    "sr28_description": "Tomatoes, red, ripe, raw, year round average",
+    "grams": 30,
+    "household": "1 slice",
+    "fat_g": 0.06
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.1,
+    "household": "pinch",
+    "fat_g": 0.003
+   },
+   {
+    "ndb": "09200",
+    "sr28_description": "Oranges, raw, all commercial varieties",
+    "grams": 140,
+    "household": "1 medium orange",
+    "fat_g": 0.168
+   }
+  ],
+  "method": [
+   "Brown the Canadian bacon in a dry nonstick pan until hot (165 °F).",
+   "Cook the egg whites as a flat round in the same pan until fully set (160 °F). Top with the mozzarella to melt.",
+   "Scrub the produce under running water with a clean brush. Toast the muffin and build the sandwich with the bacon, egg and tomato slice. Peel the orange to serve alongside."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "breakfast",
+  "kind": "meal",
+  "name": "Shredded Wheat with Skim Milk & Banana",
+  "serves": 1,
+  "serving": "1 bowl",
+  "fat_g_per_serving": 1.639,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 1.64,
+   "sat": 0.47,
+   "chol": 4.9,
+   "protein": 15.45,
+   "kcal": 364.56,
+   "fiber": 9.43,
+   "sodium": 105.11
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "08148",
+    "sr28_description": "Cereals ready-to-eat, POST, Shredded Wheat, original spoon-size",
+    "grams": 50,
+    "household": "1 cup",
+    "fat_g": 1.05
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 245,
+    "household": "1 cup",
+    "fat_g": 0.196
+   },
+   {
+    "ndb": "09040",
+    "sr28_description": "Bananas, raw",
+    "grams": 118,
+    "household": "1 medium banana",
+    "fat_g": 0.389
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.3,
+    "household": "pinch",
+    "fat_g": 0.004
+   }
+  ],
+  "method": [
+   "Put the cereal in a bowl, slice the peeled banana over it, sprinkle with the cinnamon, and pour on the skim milk."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "breakfast",
+  "kind": "meal",
+  "name": "Savory Grits Bowl with Egg Whites, Tomato & Green Chiles",
+  "serves": 1,
+  "serving": "1 bowl",
+  "fat_g_per_serving": 1.408,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 1.41,
+   "sat": 0.28,
+   "chol": 6.0,
+   "protein": 29.18,
+   "kcal": 350.98,
+   "fiber": 8.17,
+   "sodium": 1151.23
+  },
+  "double_check": [
+   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
+  ],
+  "ingredients": [
+   {
+    "ndb": "08090",
+    "sr28_description": "Cereals, corn grits, white, regular and quick, enriched, dry",
+    "grams": 40,
+    "household": "1/4 cup dry grits",
+    "fat_g": 0.7
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 180,
+    "household": "3/4 cup",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 120,
+    "household": "1/2 cup",
+    "fat_g": 0.096
+   },
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 99,
+    "household": "3 large egg whites",
+    "fat_g": 0.168
+   },
+   {
+    "ndb": "11529",
+    "sr28_description": "Tomatoes, red, ripe, raw, year round average",
+    "grams": 120,
+    "household": "1 medium, diced",
+    "fat_g": 0.24
+   },
+   {
+    "ndb": "11329",
+    "sr28_description": "Peppers, hot chili, green, canned, pods, excluding seeds, solids and liquids",
+    "grams": 30,
+    "household": "2 Tbsp canned chiles",
+    "fat_g": 0.03
+   },
+   {
+    "ndb": "16018",
+    "sr28_description": "Beans, black turtle, mature seeds, canned",
+    "grams": 60,
+    "household": "1/4 cup, drained",
+    "fat_g": 0.174
+   },
+   {
+    "ndb": "42304",
+    "sr28_description": "Cheese, mozzarella, nonfat",
+    "grams": 20,
+    "household": "3 Tbsp shredded nonfat mozzarella",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.5,
+    "household": "pinch",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Bring the water, skim milk and salt to a boil. Whisk in the grits, cover and simmer on low 5–7 min (quick grits), stirring often.",
+   "Meanwhile scramble the egg whites in a nonstick pan until fully set (160 °F). Warm the drained beans and chiles.",
+   "Scrub the produce under running water with a clean brush. Spoon the grits into a bowl and top with the eggs, beans, chiles, diced tomato and mozzarella."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "breakfast",
+  "kind": "meal",
+  "name": "Apple-Raisin Oat Porridge with Greek Yogurt",
+  "serves": 1,
+  "serving": "1 bowl",
+  "fat_g_per_serving": 2.51,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.51,
+   "sat": 0.47,
+   "chol": 4.25,
+   "protein": 13.19,
+   "kcal": 246.99,
+   "fiber": 6.07,
+   "sodium": 158.02
+  },
+  "double_check": [
+   "raisins (dried fruit)",
+   "nonfat Greek yogurt: live cultures (same question)"
+  ],
+  "ingredients": [
+   {
+    "ndb": "08120",
+    "sr28_description": "Cereals, oats, regular and quick, not fortified, dry",
+    "grams": 30,
+    "household": "1/3 cup dry oats",
+    "fat_g": 1.956
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 240,
+    "household": "1 cup",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "09003",
+    "sr28_description": "Apples, raw, with skin",
+    "grams": 100,
+    "household": "1/2 large apple",
+    "fat_g": 0.17
+   },
+   {
+    "ndb": "09298",
+    "sr28_description": "Raisins, seedless",
+    "grams": 10,
+    "household": "1 Tbsp",
+    "fat_g": 0.046
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.5,
+    "household": "1/4 tsp",
+    "fat_g": 0.006
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.3,
+    "household": "pinch",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "01256",
+    "sr28_description": "Yogurt, Greek, plain, nonfat",
+    "grams": 85,
+    "household": "1/3 cup nonfat Greek yogurt",
+    "fat_g": 0.331
+   }
+  ],
+  "method": [
+   "Scrub the produce under running water with a clean brush. Dice the apple (skin on). Simmer it with the water, raisins, cinnamon and salt for 3 min.",
+   "Stir in the oats and cook 5 min (old-fashioned) or 1–2 min (quick), stirring. Top with the Greek yogurt."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "breakfast",
+  "kind": "meal",
+  "name": "Whole-Wheat French Toast with Warm Peach Compote",
+  "serves": 1,
+  "serving": "2 slices + compote",
+  "fat_g_per_serving": 2.457,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.46,
+   "sat": 0.5,
+   "chol": 1.2,
+   "protein": 17.99,
+   "kcal": 329.56,
+   "fiber": 5.72,
+   "sodium": 433.55
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "18075",
+    "sr28_description": "Bread, whole-wheat, commercially prepared",
+    "grams": 64,
+    "household": "2 slices whole-wheat bread",
+    "fat_g": 2.24
+   },
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 66,
+    "household": "2 large egg whites",
+    "fat_g": 0.112
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 60,
+    "household": "1/4 cup",
+    "fat_g": 0.048
+   },
+   {
+    "ndb": "02050",
+    "sr28_description": "Vanilla extract",
+    "grams": 2,
+    "household": "1/2 tsp",
+    "fat_g": 0.001
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.5,
+    "household": "1/4 tsp",
+    "fat_g": 0.006
+   },
+   {
+    "ndb": "09238",
+    "sr28_description": "Peaches, canned, juice pack, solids and liquids",
+    "grams": 124,
+    "household": "1/2 cup canned in juice",
+    "fat_g": 0.037
+   },
+   {
+    "ndb": "19353",
+    "sr28_description": "Syrups, maple",
+    "grams": 20,
+    "household": "1 Tbsp",
+    "fat_g": 0.012
+   }
+  ],
+  "method": [
+   "Whisk the egg whites, skim milk, vanilla and cinnamon. Soak the bread 20 seconds per side.",
+   "Cook in a nonstick pan over medium heat, 3–4 min per side, until golden and no liquid egg remains (160 °F).",
+   "Warm the canned peaches with their juice and the maple syrup for 3 min and spoon over the toast."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "breakfast",
+  "kind": "meal",
+  "name": "Whole-Wheat Egg-White Pancakes with Greek Yogurt & Pears",
+  "serves": 4,
+  "serving": "3 pancakes + yogurt + pears",
+  "fat_g_per_serving": 1.457,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 1.46,
+   "sat": 0.31,
+   "chol": 6.05,
+   "protein": 20.36,
+   "kcal": 386.29,
+   "fiber": 5.77,
+   "sodium": 460.83
+  },
+  "double_check": [
+   "nonfat Greek yogurt: live cultures (same question)"
+  ],
+  "ingredients": [
+   {
+    "ndb": "20080",
+    "sr28_description": "Wheat flour, whole-grain",
+    "grams": 120,
+    "household": "1 cup whole-wheat flour",
+    "fat_g": 3.0
+   },
+   {
+    "ndb": "20081",
+    "sr28_description": "Wheat flour, white, all-purpose, enriched, bleached",
+    "grams": 60,
+    "household": "1/2 cup all-purpose flour",
+    "fat_g": 0.588
+   },
+   {
+    "ndb": "18370",
+    "sr28_description": "Leavening agents, baking powder, double-acting, straight phosphate",
+    "grams": 10,
+    "household": "2 1/2 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 12,
+    "household": "1 Tbsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1.5,
+    "household": "1/4 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 360,
+    "household": "1 1/2 cups",
+    "fat_g": 0.288
+   },
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 99,
+    "household": "3 large egg whites",
+    "fat_g": 0.168
+   },
+   {
+    "ndb": "09019",
+    "sr28_description": "Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity)",
+    "grams": 60,
+    "household": "1/4 cup",
+    "fat_g": 0.06
+   },
+   {
+    "ndb": "02050",
+    "sr28_description": "Vanilla extract",
+    "grams": 4,
+    "household": "1 tsp",
+    "fat_g": 0.002
+   },
+   {
+    "ndb": "01256",
+    "sr28_description": "Yogurt, Greek, plain, nonfat",
+    "grams": 340,
+    "household": "1 1/3 cups nonfat Greek yogurt",
+    "fat_g": 1.326
+   },
+   {
+    "ndb": "09254",
+    "sr28_description": "Pears, canned, juice pack, solids and liquids",
+    "grams": 496,
+    "household": "2 cups canned in juice",
+    "fat_g": 0.347
+   },
+   {
+    "ndb": "19353",
+    "sr28_description": "Syrups, maple",
+    "grams": 80,
+    "household": "1/4 cup",
+    "fat_g": 0.048
+   }
+  ],
+  "method": [
+   "Whisk the flours, baking powder, sugar and salt. Separately whisk the skim milk, egg whites, applesauce and vanilla, then stir into the dry mix until just combined.",
+   "Cook 1/4-cup pours on a hot nonstick griddle (no oil) for 2–3 min per side, until cooked through. Makes 12.",
+   "Serve 3 pancakes with 1/3 cup Greek yogurt, 1/2 cup canned pears and 1 Tbsp maple syrup each."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "breakfast",
+  "kind": "meal",
+  "name": "Cottage Cheese & Pineapple Whole-Wheat Toast with Skim Milk",
+  "serves": 1,
+  "serving": "1 toast + 1 cup milk",
+  "fat_g_per_serving": 1.742,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 1.74,
+   "sat": 0.57,
+   "chol": 12.81,
+   "protein": 24.44,
+   "kcal": 317.79,
+   "fiber": 2.99,
+   "sodium": 670.08
+  },
+  "double_check": [
+   "nonfat cottage cheese: soft cheese; must be pasteurized"
+  ],
+  "ingredients": [
+   {
+    "ndb": "18075",
+    "sr28_description": "Bread, whole-wheat, commercially prepared",
+    "grams": 32,
+    "household": "1 slice whole-wheat bread",
+    "fat_g": 1.12
+   },
+   {
+    "ndb": "01014",
+    "sr28_description": "Cheese, cottage, nonfat, uncreamed, dry, large or small curd",
+    "grams": 113,
+    "household": "1/2 cup nonfat cottage cheese",
+    "fat_g": 0.328
+   },
+   {
+    "ndb": "09268",
+    "sr28_description": "Pineapple, canned, juice pack, solids and liquids",
+    "grams": 120,
+    "household": "1/2 cup canned in juice",
+    "fat_g": 0.096
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.2,
+    "household": "pinch",
+    "fat_g": 0.002
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 245,
+    "household": "1 cup",
+    "fat_g": 0.196
+   }
+  ],
+  "method": [
+   "Toast the bread. Top with the cottage cheese, the drained pineapple and a pinch of cinnamon. Serve with a glass of cold skim milk."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "breakfast",
+  "kind": "meal",
+  "name": "Ginger Chicken Rice Congee",
+  "serves": 2,
+  "serving": "about 2 cups",
+  "fat_g_per_serving": 1.965,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 1.96,
+   "sat": 0.44,
+   "chol": 43.8,
+   "protein": 22.32,
+   "kcal": 272.54,
+   "fiber": 1.04,
+   "sodium": 1145.09
+  },
+  "double_check": [
+   "scallions: leafy tops are hard to scrub",
+   "poultry: cholesterol; cook to 165 °F"
+  ],
+  "ingredients": [
+   {
+    "ndb": "20044",
+    "sr28_description": "Rice, white, long-grain, regular, raw, enriched",
+    "grams": 90,
+    "household": "1/2 cup dry rice",
+    "fat_g": 0.594
+   },
+   {
+    "ndb": "06183",
+    "sr28_description": "Soup, chicken broth, less/reduced sodium, ready to serve",
+    "grams": 720,
+    "household": "3 cups reduced-sodium broth",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 480,
+    "household": "2 cups",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 12,
+    "household": "1-inch piece, peeled and sliced",
+    "fat_g": 0.09
+   },
+   {
+    "ndb": "05062",
+    "sr28_description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+    "grams": 120,
+    "household": "4 oz chicken breast",
+    "fat_g": 3.144
+   },
+   {
+    "ndb": "16123",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu)",
+    "grams": 10,
+    "household": "2 tsp",
+    "fat_g": 0.057
+   },
+   {
+    "ndb": "02032",
+    "sr28_description": "Spices, pepper, white",
+    "grams": 0.3,
+    "household": "pinch",
+    "fat_g": 0.006
+   },
+   {
+    "ndb": "11291",
+    "sr28_description": "Onions, spring or scallions (includes tops and bulb), raw",
+    "grams": 20,
+    "household": "2 scallions",
+    "fat_g": 0.038
+   }
+  ],
+  "method": [
+   "Rinse the rice. Simmer it with the broth, water and ginger, partly covered, for 45–60 min, stirring now and then, until creamy.",
+   "Dice the chicken small and stir it in for the last 10 min, until it reaches 165 °F.",
+   "Season with the soy sauce and white pepper and top with the thinly sliced scallions (simmer them 1 min if you prefer them cooked)."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "breakfast",
+  "kind": "meal",
+  "name": "Turkey & Red Potato Breakfast Hash with Egg Whites",
+  "serves": 1,
+  "serving": "1 plate",
+  "fat_g_per_serving": 2.67,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.67,
+   "sat": 0.41,
+   "chol": 45.05,
+   "protein": 32.04,
+   "kcal": 311.48,
+   "fiber": 5.71,
+   "sodium": 407.01
+  },
+  "double_check": [
+   "poultry: cholesterol; cook to 165 °F"
+  ],
+  "ingredients": [
+   {
+    "ndb": "05710",
+    "sr28_description": "Turkey, retail parts, breast, meat only, raw",
+    "grams": 85,
+    "household": "3 oz turkey breast",
+    "fat_g": 1.981
+   },
+   {
+    "ndb": "11355",
+    "sr28_description": "Potatoes, red, flesh and skin, raw",
+    "grams": 200,
+    "household": "2 small red potatoes",
+    "fat_g": 0.28
+   },
+   {
+    "ndb": "11821",
+    "sr28_description": "Peppers, sweet, red, raw",
+    "grams": 60,
+    "household": "1/2 pepper",
+    "fat_g": 0.18
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 50,
+    "household": "1/2 small onion",
+    "fat_g": 0.05
+   },
+   {
+    "ndb": "02028",
+    "sr28_description": "Spices, paprika",
+    "grams": 0.5,
+    "household": "1/4 tsp",
+    "fat_g": 0.064
+   },
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 66,
+    "household": "2 large egg whites",
+    "fat_g": 0.112
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.5,
+    "household": "pinch",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.1,
+    "household": "pinch",
+    "fat_g": 0.003
+   }
+  ],
+  "method": [
+   "Scrub the produce under running water with a clean brush. Dice the potato and simmer it 6 min. Drain.",
+   "Brown the diced turkey in a dry nonstick pan with 2 Tbsp water until 165 °F. Add the potato, onion, red pepper and paprika and cook 6–8 min, adding a splash of water as needed.",
+   "Push to one side, scramble the egg whites until fully set (160 °F), and fold together."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "breakfast",
+  "kind": "meal",
+  "name": "Greek Yogurt Parfait with Mandarins & Grape-Nuts",
+  "serves": 1,
+  "serving": "1 parfait",
+  "fat_g_per_serving": 1.243,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 1.24,
+   "sat": 0.3,
+   "chol": 8.5,
+   "protein": 21.48,
+   "kcal": 275.76,
+   "fiber": 4.78,
+   "sodium": 207.18
+  },
+  "double_check": [
+   "nonfat Greek yogurt: live cultures (same question)",
+   "honey: raw or unpasteurized honey is often restricted with low white-cell counts; buy commercial pasteurized"
+  ],
+  "ingredients": [
+   {
+    "ndb": "01256",
+    "sr28_description": "Yogurt, Greek, plain, nonfat",
+    "grams": 170,
+    "household": "6 oz nonfat Greek yogurt",
+    "fat_g": 0.663
+   },
+   {
+    "ndb": "09219",
+    "sr28_description": "Tangerines, (mandarin oranges), canned, juice pack",
+    "grams": 124,
+    "household": "1/2 cup canned",
+    "fat_g": 0.037
+   },
+   {
+    "ndb": "08038",
+    "sr28_description": "Cereals ready-to-eat, POST, GRAPE-NUTS Cereal",
+    "grams": 30,
+    "household": "1/4 cup",
+    "fat_g": 0.543
+   },
+   {
+    "ndb": "19296",
+    "sr28_description": "Honey",
+    "grams": 7,
+    "household": "1 tsp",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Layer the yogurt, drained mandarins and cereal in a glass and drizzle with the honey. Eat right away so the cereal stays crunchy."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "mains",
   "kind": "meal",
   "name": "Lemon-Dill Baked Cod with Roasted Potatoes & Green Beans",
   "serves": 1,
@@ -15,7 +1163,9 @@
    "fiber": 5.9,
    "sodium": 819.56
   },
-  "double_check": [],
+  "double_check": [
+   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"
+  ],
   "ingredients": [
    {
     "ndb": "15015",
@@ -95,6 +1245,8 @@
   ]
  },
  {
+  "course": "meal",
+  "category": "mains",
   "kind": "meal",
   "name": "Chicken Fajita Rice Bowl",
   "serves": 1,
@@ -111,6 +1263,7 @@
    "sodium": 798.73
   },
   "double_check": [
+   "poultry: cholesterol; cook to 165 °F",
    "jarred salsa: shelf-stable only, not refrigerated fresh salsa"
   ],
   "ingredients": [
@@ -193,6 +1346,8 @@
   ]
  },
  {
+  "course": "meal",
+  "category": "mains",
   "kind": "meal",
   "name": "Turkey Breast & Sweet Potato Sheet-Pan Supper",
   "serves": 1,
@@ -208,7 +1363,9 @@
    "fiber": 9.01,
    "sodium": 601.99
   },
-  "double_check": [],
+  "double_check": [
+   "poultry: cholesterol; cook to 165 °F"
+  ],
   "ingredients": [
    {
     "ndb": "05710",
@@ -273,6 +1430,8 @@
   ]
  },
  {
+  "course": "meal",
+  "category": "mains",
   "kind": "meal",
   "name": "Garlic Shrimp Marinara Spaghetti",
   "serves": 1,
@@ -370,6 +1529,8 @@
   ]
  },
  {
+  "course": "meal",
+  "category": "mains",
   "kind": "meal",
   "name": "Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing",
   "serves": 1,
@@ -386,6 +1547,7 @@
    "sodium": 577.37
   },
   "double_check": [
+   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky",
    "nonfat Greek yogurt: live cultures (same question)"
   ],
   "ingredients": [
@@ -474,6 +1636,8 @@
   ]
  },
  {
+  "course": "meal",
+  "category": "breakfast",
   "kind": "meal",
   "name": "Veggie Egg-White Omelet with English Muffin, Jam & an Orange",
   "serves": 1,
@@ -592,6 +1756,8 @@
   ]
  },
  {
+  "course": "meal",
+  "category": "mains",
   "kind": "meal",
   "name": "Black Bean & Sweet Potato Corn-Tortilla Tacos",
   "serves": 1,
@@ -697,6 +1863,8 @@
   ]
  },
  {
+  "course": "meal",
+  "category": "mains",
   "kind": "meal",
   "name": "Pork Tenderloin with Cinnamon Apples & Roasted Red Potatoes",
   "serves": 1,
@@ -712,7 +1880,9 @@
    "fiber": 7.37,
    "sodium": 481.81
   },
-  "double_check": [],
+  "double_check": [
+   "pork: cholesterol; cook to 145 °F with a 3-minute rest (cured pork: heat to 165 °F)"
+  ],
   "ingredients": [
    {
     "ndb": "10060",
@@ -792,6 +1962,8 @@
   ]
  },
  {
+  "course": "meal",
+  "category": "mains",
   "kind": "meal",
   "name": "Blackened Pollock with Rice & Sweet Corn",
   "serves": 1,
@@ -807,7 +1979,9 @@
    "fiber": 3.48,
    "sodium": 836.71
   },
-  "double_check": [],
+  "double_check": [
+   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"
+  ],
   "ingredients": [
    {
     "ndb": "15066",
@@ -894,6 +2068,8 @@
   ]
  },
  {
+  "course": "meal",
+  "category": "soups-and-stews",
   "kind": "meal",
   "name": "Hearty Lentil-Vegetable Soup with French Bread",
   "serves": 4,
@@ -1003,6 +2179,8 @@
   ]
  },
  {
+  "course": "meal",
+  "category": "soups-and-stews",
   "kind": "meal",
   "name": "Chicken & White Bean Chili",
   "serves": 4,
@@ -1019,6 +2197,7 @@
    "sodium": 1197.57
   },
   "double_check": [
+   "poultry: cholesterol; cook to 165 °F",
    "fat-free sour cream: pasteurized cultured dairy"
   ],
   "ingredients": [
@@ -1107,6 +2286,8 @@
   ]
  },
  {
+  "course": "meal",
+  "category": "mains",
   "kind": "meal",
   "name": "Lentil Bolognese Spaghetti",
   "serves": 4,
@@ -1218,6 +2399,8 @@
   ]
  },
  {
+  "course": "meal",
+  "category": "mains",
   "kind": "meal",
   "name": "Ginger Scallop & Vegetable Rice (no oil)",
   "serves": 1,
@@ -1329,6 +2512,8 @@
   ]
  },
  {
+  "course": "meal",
+  "category": "breakfast",
   "kind": "meal",
   "name": "Banana-Cinnamon Oatmeal with Skim Milk (breakfast)",
   "serves": 1,
@@ -1402,6 +2587,8 @@
   ]
  },
  {
+  "course": "meal",
+  "category": "breakfast",
   "kind": "meal",
   "name": "Egg-White & Tomato Breakfast Bagel with a Pear",
   "serves": 1,
@@ -1484,6 +2671,8 @@
   ]
  },
  {
+  "course": "meal",
+  "category": "mains",
   "kind": "meal",
   "name": "Loaded Baked Potato Dinner",
   "serves": 1,
@@ -1569,6 +2758,8 @@
   ]
  },
  {
+  "course": "meal",
+  "category": "soups-and-stews",
   "kind": "meal",
   "name": "Chicken Noodle Soup",
   "serves": 4,
@@ -1585,7 +2776,8 @@
    "sodium": 914.43
   },
   "double_check": [
-   "celery: grooved stalks are harder to scrub"
+   "celery: grooved stalks are harder to scrub",
+   "poultry: cholesterol; cook to 165 °F"
   ],
   "ingredients": [
    {
@@ -1665,6 +2857,8 @@
   ]
  },
  {
+  "course": "meal",
+  "category": "mains",
   "kind": "meal",
   "name": "Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce",
   "serves": 1,
@@ -1681,6 +2875,7 @@
    "sodium": 1287.51
   },
   "double_check": [
+   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky",
    "nonfat Greek yogurt: live cultures (same question)"
   ],
   "ingredients": [
@@ -1762,6 +2957,8 @@
   ]
  },
  {
+  "course": "snack",
+  "category": "snacks",
   "kind": "snack",
   "name": "Cinnamon-Sugar Air-Popped Popcorn",
   "serves": 1,
@@ -1820,6 +3017,8 @@
   ]
  },
  {
+  "course": "snack",
+  "category": "snacks",
   "kind": "snack",
   "name": "Pretzels with Honey-Mustard Yogurt Dip",
   "serves": 1,
@@ -1874,6 +3073,8 @@
   ]
  },
  {
+  "course": "snack",
+  "category": "snacks",
   "kind": "snack",
   "name": "Apple Slices with Maple-Cinnamon Yogurt Dip",
   "serves": 1,
@@ -1927,6 +3128,8 @@
   ]
  },
  {
+  "course": "snack",
+  "category": "snacks",
   "kind": "snack",
   "name": "Rice Cakes with Fat-Free Cream Cheese & Jam",
   "serves": 1,
@@ -1973,6 +3176,8 @@
   ]
  },
  {
+  "course": "snack",
+  "category": "snacks",
   "kind": "snack",
   "name": "Tomato & Dried-Basil Bruschetta",
   "serves": 1,
@@ -2038,6 +3243,8 @@
   ]
  },
  {
+  "course": "snack",
+  "category": "snacks",
   "kind": "snack",
   "name": "Baked Corn-Tortilla Chips with Salsa",
   "serves": 1,
@@ -2091,6 +3298,8 @@
   ]
  },
  {
+  "course": "snack",
+  "category": "snacks",
   "kind": "snack",
   "name": "Mandarin Cottage-Cheese Cup",
   "serves": 1,
@@ -2130,6 +3339,8 @@
   ]
  },
  {
+  "course": "snack",
+  "category": "snacks",
   "kind": "snack",
   "name": "Cucumber-Tomato Salad with Fat-Free Italian",
   "serves": 1,
@@ -2188,6 +3399,8 @@
   ]
  },
  {
+  "course": "snack",
+  "category": "desserts",
   "kind": "dessert",
   "name": "Chocolate Pudding Parfait with Strawberries",
   "serves": 1,
@@ -2225,6 +3438,8 @@
   ]
  },
  {
+  "course": "snack",
+  "category": "desserts",
   "kind": "dessert",
   "name": "Fat-Free Banana Split",
   "serves": 1,
@@ -2278,6 +3493,8 @@
   ]
  },
  {
+  "course": "snack",
+  "category": "desserts",
   "kind": "dessert",
   "name": "Angel Food Cake with Peaches & Vanilla Yogurt Cream",
   "serves": 1,
@@ -2338,6 +3555,8 @@
   ]
  },
  {
+  "course": "snack",
+  "category": "desserts",
   "kind": "dessert",
   "name": "Frozen Banana-Cocoa 'Nice Cream'",
   "serves": 1,
@@ -2391,6 +3610,8 @@
   ]
  },
  {
+  "course": "snack",
+  "category": "desserts",
   "kind": "dessert",
   "name": "Warm Cinnamon Baked Pear with Fat-Free Ice Cream",
   "serves": 1,
@@ -2444,6 +3665,8 @@
   ]
  },
  {
+  "course": "snack",
+  "category": "drinks",
   "kind": "drink",
   "name": "Skim Hot Cocoa",
   "serves": 1,
@@ -2497,6 +3720,8 @@
   ]
  },
  {
+  "course": "snack",
+  "category": "drinks",
   "kind": "drink",
   "name": "Peach-Banana Yogurt Smoothie",
   "serves": 1,

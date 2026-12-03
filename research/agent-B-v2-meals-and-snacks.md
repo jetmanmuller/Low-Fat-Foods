@@ -12,41 +12,385 @@ Because the person has very high cholesterol, saturated fat and cholesterol are 
 Safe internal temperatures (USDA FSIS): poultry 165 °F; fish and shellfish 145 °F; pork 145 °F plus a 3-minute rest; egg dishes 160 °F.
 Chill leftovers within 2 h and follow the care team's time limit.
 
-| Type | Recipe | Serving | Fat g | Limit | Sat fat g | Chol mg | Protein g | kcal | Sodium mg | Notes |
+| Category | Recipe | Serving | Fat g | Limit | Sat fat g | Chol mg | Protein g | kcal | Sodium mg | Notes |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| meal | [Lemon-Dill Baked Cod with Roasted Potatoes & Green Beans](#lemon-dill-baked-cod-with-roasted-potatoes-green-beans) | whole plate | **1.91** | ≤ 3 | 0.41 | 73 | 37 | 369 | 820 |  |
-| meal | [Chicken Fajita Rice Bowl](#chicken-fajita-rice-bowl) | 1 large bowl | **2.81** | ≤ 3 | 0.59 | 55 | 23 | 362 | 799 | ⚠️ double-check |
-| meal | [Turkey Breast & Sweet Potato Sheet-Pan Supper](#turkey-breast-sweet-potato-sheet-pan-supper) | whole plate | **2.68** | ≤ 3 | 0.47 | 48 | 27 | 342 | 602 |  |
-| meal | [Garlic Shrimp Marinara Spaghetti](#garlic-shrimp-marinara-spaghetti) | 1 large plate | **2.76** | ≤ 3 | 0.58 | 126 | 27 | 426 | 1140 | ⚠️ double-check |
-| meal | [Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing](#tuna-pasta-salad-with-lemon-dill-greek-yogurt-dressing) | ~2 cups | **2.62** | ≤ 3 | 0.53 | 46 | 38 | 379 | 577 | ⚠️ double-check |
-| meal | [Veggie Egg-White Omelet with English Muffin, Jam & an Orange](#veggie-egg-white-omelet-with-english-muffin-jam-an-orange) | whole plate | **1.91** | ≤ 3 | 0.51 | 5 | 39 | 429 | 1200 | ⚠️ double-check |
-| meal | [Black Bean & Sweet Potato Corn-Tortilla Tacos](#black-bean-sweet-potato-corn-tortilla-tacos) | 2 tacos | **2.27** | ≤ 3 | 0.41 | 6 | 22 | 451 | 1246 | ⚠️ double-check |
-| meal | [Pork Tenderloin with Cinnamon Apples & Roasted Red Potatoes](#pork-tenderloin-with-cinnamon-apples-roasted-red-potatoes) | whole plate | **2.74** | ≤ 3 | 0.82 | 65 | 25 | 350 | 482 |  |
-| meal | [Blackened Pollock with Rice & Sweet Corn](#blackened-pollock-with-rice-sweet-corn) | whole plate | **2.12** | ≤ 3 | 0.42 | 69 | 25 | 387 | 837 |  |
-| meal | [Hearty Lentil-Vegetable Soup with French Bread](#hearty-lentil-vegetable-soup-with-french-bread) | ~2 cups soup + 1 slice bread (1/4 of batch) | **2.45** | ≤ 3 | 0.47 | 0 | 26 | 450 | 1238 |  |
-| meal | [Chicken & White Bean Chili](#chicken-white-bean-chili) | ~1 3/4 cups (1/4 of pot) | **2.73** | ≤ 3 | 0.54 | 54 | 29 | 299 | 1198 | ⚠️ double-check |
-| meal | [Lentil Bolognese Spaghetti](#lentil-bolognese-spaghetti) | ~2 cups (1/4 of batch) | **2.22** | ≤ 3 | 0.38 | 4 | 30 | 537 | 744 | ⚠️ double-check |
-| meal | [Ginger Scallop & Vegetable Rice (no oil)](#ginger-scallop-vegetable-rice-no-oil) | 1 large bowl | **2.20** | ≤ 3 | 0.51 | 36 | 28 | 495 | 1232 | ⚠️ double-check |
-| meal | [Banana-Cinnamon Oatmeal with Skim Milk (breakfast)](#banana-cinnamon-oatmeal-with-skim-milk-breakfast) | 1 bowl | **2.81** | ≤ 3 | 0.64 | 5 | 14 | 327 | 224 |  |
-| meal | [Egg-White & Tomato Breakfast Bagel with a Pear](#egg-white-tomato-breakfast-bagel-with-a-pear) | 1 bagel + 1 pear | **2.08** | ≤ 3 | 0.59 | 4 | 27 | 446 | 899 | ⚠️ double-check |
-| meal | [Loaded Baked Potato Dinner](#loaded-baked-potato-dinner) | 1 large potato + toppings + green beans | **1.63** | ≤ 3 | 0.33 | 9 | 28 | 503 | 1504 | ⚠️ double-check |
-| meal | [Chicken Noodle Soup](#chicken-noodle-soup) | ~2 cups (1/4 of pot) | **2.64** | ≤ 3 | 0.55 | 51 | 27 | 296 | 914 | ⚠️ double-check |
-| meal | [Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce](#oven-fish-chips-with-peas-and-yogurt-tartar-sauce) | whole plate | **2.17** | ≤ 3 | 0.45 | 94 | 47 | 553 | 1288 | ⚠️ double-check |
-| snack | [Cinnamon-Sugar Air-Popped Popcorn](#cinnamon-sugar-air-popped-popcorn) | ~2 1/2 cups popped | **0.82** | ≤ 1 | 0.12 | 0 | 2 | 86 | 118 |  |
-| snack | [Pretzels with Honey-Mustard Yogurt Dip](#pretzels-with-honey-mustard-yogurt-dip) | ~3/4 oz pretzels + 3 Tbsp dip | **0.90** | ≤ 1 | 0.14 | 2 | 6 | 131 | 321 | ⚠️ double-check |
-| snack | [Apple Slices with Maple-Cinnamon Yogurt Dip](#apple-slices-with-maple-cinnamon-yogurt-dip) | 1 apple + 1/3 cup dip | **0.65** | ≤ 1 | 0.15 | 4 | 9 | 170 | 34 | ⚠️ double-check |
-| snack | [Rice Cakes with Fat-Free Cream Cheese & Jam](#rice-cakes-with-fat-free-cream-cheese-jam) | 2 rice cakes | **0.71** | ≤ 1 | 0.23 | 2 | 5 | 132 | 150 | ⚠️ double-check |
-| snack | [Tomato & Dried-Basil Bruschetta](#tomato-dried-basil-bruschetta) | 2 small toasts | **0.90** | ≤ 1 | 0.19 | 0 | 4 | 104 | 264 |  |
-| snack | [Baked Corn-Tortilla Chips with Salsa](#baked-corn-tortilla-chips-with-salsa) | 8 chips + 1/4 cup salsa | **0.85** | ≤ 1 | 0.13 | 0 | 2 | 75 | 516 | ⚠️ double-check |
-| snack | [Mandarin Cottage-Cheese Cup](#mandarin-cottage-cheese-cup) | 1 cup | **0.35** | ≤ 1 | 0.19 | 8 | 12 | 115 | 425 | ⚠️ double-check |
-| snack | [Cucumber-Tomato Salad with Fat-Free Italian](#cucumber-tomato-salad-with-fat-free-italian) | ~1 1/2 cups | **0.69** | ≤ 1 | 0.19 | 1 | 3 | 67 | 349 |  |
-| dessert | [Chocolate Pudding Parfait with Strawberries](#chocolate-pudding-parfait-with-strawberries) | 1 parfait | **0.55** | ≤ 1 | 0.01 | 1 | 3 | 179 | 177 |  |
-| dessert | [Fat-Free Banana Split](#fat-free-banana-split) | 1 banana split | **0.52** | ≤ 1 | 0.12 | 0 | 5 | 239 | 81 | ⚠️ double-check |
-| dessert | [Angel Food Cake with Peaches & Vanilla Yogurt Cream](#angel-food-cake-with-peaches-vanilla-yogurt-cream) | 1 slice + topping | **0.34** | ≤ 1 | 0.07 | 2 | 8 | 223 | 275 | ⚠️ double-check |
-| dessert | [Frozen Banana-Cocoa 'Nice Cream'](#frozen-banana-cocoa-nice-cream) | ~3/4 cup | **0.84** | ≤ 1 | 0.39 | 1 | 3 | 150 | 16 | ⚠️ double-check |
-| dessert | [Warm Cinnamon Baked Pear with Fat-Free Ice Cream](#warm-cinnamon-baked-pear-with-fat-free-ice-cream) | 1 pear + 1/2 cup ice cream | **0.24** | ≤ 1 | 0.04 | 0 | 4 | 208 | 67 | ⚠️ double-check |
-| drink | [Skim Hot Cocoa](#skim-hot-cocoa) | 1 mug (1 cup) | **0.88** | ≤ 1 | 0.54 | 5 | 9 | 142 | 102 | ⚠️ double-check |
-| drink | [Peach-Banana Yogurt Smoothie](#peach-banana-yogurt-smoothie) | ~1 1/2 cups | **0.56** | ≤ 1 | 0.21 | 5 | 12 | 182 | 79 | ⚠️ double-check |
+| breakfast | [Baked Pumpkin-Spice Oatmeal Squares](#baked-pumpkin-spice-oatmeal-squares) | 1/4 of an 8-inch pan | **2.58** | ≤ 3 | 0.53 | 2 | 11 | 228 | 261 |  |
+| breakfast | [Potato & Pepper Egg-White Frittata (one whole egg) with Whole-Wheat Toast](#potato-pepper-egg-white-frittata-one-whole-egg-with-whole-wheat-toast) | 1/4 frittata + 1 slice toast with jam | **2.79** | ≤ 3 | 0.69 | 49 | 24 | 324 | 659 | ⚠️ double-check |
+| breakfast | [Cream of Wheat with Maple Peaches](#cream-of-wheat-with-maple-peaches) | 1 large bowl | **0.92** | ≤ 3 | 0.28 | 6 | 16 | 346 | 304 |  |
+| breakfast | [Egg-White, Potato & Black Bean Breakfast Tacos](#egg-white-potato-black-bean-breakfast-tacos) | 2 corn-tortilla tacos | **2.18** | ≤ 3 | 0.33 | 4 | 31 | 374 | 1171 | ⚠️ double-check |
+| breakfast | [Canadian Bacon & Egg-White English Muffin with an Orange](#canadian-bacon-egg-white-english-muffin-with-an-orange) | 1 sandwich + 1 orange | **2.52** | ≤ 3 | 0.50 | 17 | 31 | 317 | 772 | ⚠️ double-check |
+| breakfast | [Shredded Wheat with Skim Milk & Banana](#shredded-wheat-with-skim-milk-banana) | 1 bowl | **1.64** | ≤ 3 | 0.47 | 5 | 15 | 365 | 105 |  |
+| breakfast | [Savory Grits Bowl with Egg Whites, Tomato & Green Chiles](#savory-grits-bowl-with-egg-whites-tomato-green-chiles) | 1 bowl | **1.41** | ≤ 3 | 0.28 | 6 | 29 | 351 | 1151 | ⚠️ double-check |
+| breakfast | [Apple-Raisin Oat Porridge with Greek Yogurt](#apple-raisin-oat-porridge-with-greek-yogurt) | 1 bowl | **2.51** | ≤ 3 | 0.47 | 4 | 13 | 247 | 158 | ⚠️ double-check |
+| breakfast | [Whole-Wheat French Toast with Warm Peach Compote](#whole-wheat-french-toast-with-warm-peach-compote) | 2 slices + compote | **2.46** | ≤ 3 | 0.50 | 1 | 18 | 330 | 434 |  |
+| breakfast | [Whole-Wheat Egg-White Pancakes with Greek Yogurt & Pears](#whole-wheat-egg-white-pancakes-with-greek-yogurt-pears) | 3 pancakes + yogurt + pears | **1.46** | ≤ 3 | 0.31 | 6 | 20 | 386 | 461 | ⚠️ double-check |
+| breakfast | [Cottage Cheese & Pineapple Whole-Wheat Toast with Skim Milk](#cottage-cheese-pineapple-whole-wheat-toast-with-skim-milk) | 1 toast + 1 cup milk | **1.74** | ≤ 3 | 0.57 | 13 | 24 | 318 | 670 | ⚠️ double-check |
+| breakfast | [Ginger Chicken Rice Congee](#ginger-chicken-rice-congee) | about 2 cups | **1.96** | ≤ 3 | 0.44 | 44 | 22 | 273 | 1145 | ⚠️ double-check |
+| breakfast | [Turkey & Red Potato Breakfast Hash with Egg Whites](#turkey-red-potato-breakfast-hash-with-egg-whites) | 1 plate | **2.67** | ≤ 3 | 0.41 | 45 | 32 | 311 | 407 | ⚠️ double-check |
+| breakfast | [Greek Yogurt Parfait with Mandarins & Grape-Nuts](#greek-yogurt-parfait-with-mandarins-grape-nuts) | 1 parfait | **1.24** | ≤ 3 | 0.30 | 8 | 21 | 276 | 207 | ⚠️ double-check |
+| mains | [Lemon-Dill Baked Cod with Roasted Potatoes & Green Beans](#lemon-dill-baked-cod-with-roasted-potatoes-green-beans) | whole plate | **1.91** | ≤ 3 | 0.41 | 73 | 37 | 369 | 820 | ⚠️ double-check |
+| mains | [Chicken Fajita Rice Bowl](#chicken-fajita-rice-bowl) | 1 large bowl | **2.81** | ≤ 3 | 0.59 | 55 | 23 | 362 | 799 | ⚠️ double-check |
+| mains | [Turkey Breast & Sweet Potato Sheet-Pan Supper](#turkey-breast-sweet-potato-sheet-pan-supper) | whole plate | **2.68** | ≤ 3 | 0.47 | 48 | 27 | 342 | 602 | ⚠️ double-check |
+| mains | [Garlic Shrimp Marinara Spaghetti](#garlic-shrimp-marinara-spaghetti) | 1 large plate | **2.76** | ≤ 3 | 0.58 | 126 | 27 | 426 | 1140 | ⚠️ double-check |
+| mains | [Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing](#tuna-pasta-salad-with-lemon-dill-greek-yogurt-dressing) | ~2 cups | **2.62** | ≤ 3 | 0.53 | 46 | 38 | 379 | 577 | ⚠️ double-check |
+| breakfast | [Veggie Egg-White Omelet with English Muffin, Jam & an Orange](#veggie-egg-white-omelet-with-english-muffin-jam-an-orange) | whole plate | **1.91** | ≤ 3 | 0.51 | 5 | 39 | 429 | 1200 | ⚠️ double-check |
+| mains | [Black Bean & Sweet Potato Corn-Tortilla Tacos](#black-bean-sweet-potato-corn-tortilla-tacos) | 2 tacos | **2.27** | ≤ 3 | 0.41 | 6 | 22 | 451 | 1246 | ⚠️ double-check |
+| mains | [Pork Tenderloin with Cinnamon Apples & Roasted Red Potatoes](#pork-tenderloin-with-cinnamon-apples-roasted-red-potatoes) | whole plate | **2.74** | ≤ 3 | 0.82 | 65 | 25 | 350 | 482 | ⚠️ double-check |
+| mains | [Blackened Pollock with Rice & Sweet Corn](#blackened-pollock-with-rice-sweet-corn) | whole plate | **2.12** | ≤ 3 | 0.42 | 69 | 25 | 387 | 837 | ⚠️ double-check |
+| soups-and-stews | [Hearty Lentil-Vegetable Soup with French Bread](#hearty-lentil-vegetable-soup-with-french-bread) | ~2 cups soup + 1 slice bread (1/4 of batch) | **2.45** | ≤ 3 | 0.47 | 0 | 26 | 450 | 1238 |  |
+| soups-and-stews | [Chicken & White Bean Chili](#chicken-white-bean-chili) | ~1 3/4 cups (1/4 of pot) | **2.73** | ≤ 3 | 0.54 | 54 | 29 | 299 | 1198 | ⚠️ double-check |
+| mains | [Lentil Bolognese Spaghetti](#lentil-bolognese-spaghetti) | ~2 cups (1/4 of batch) | **2.22** | ≤ 3 | 0.38 | 4 | 30 | 537 | 744 | ⚠️ double-check |
+| mains | [Ginger Scallop & Vegetable Rice (no oil)](#ginger-scallop-vegetable-rice-no-oil) | 1 large bowl | **2.20** | ≤ 3 | 0.51 | 36 | 28 | 495 | 1232 | ⚠️ double-check |
+| breakfast | [Banana-Cinnamon Oatmeal with Skim Milk (breakfast)](#banana-cinnamon-oatmeal-with-skim-milk-breakfast) | 1 bowl | **2.81** | ≤ 3 | 0.64 | 5 | 14 | 327 | 224 |  |
+| breakfast | [Egg-White & Tomato Breakfast Bagel with a Pear](#egg-white-tomato-breakfast-bagel-with-a-pear) | 1 bagel + 1 pear | **2.08** | ≤ 3 | 0.59 | 4 | 27 | 446 | 899 | ⚠️ double-check |
+| mains | [Loaded Baked Potato Dinner](#loaded-baked-potato-dinner) | 1 large potato + toppings + green beans | **1.63** | ≤ 3 | 0.33 | 9 | 28 | 503 | 1504 | ⚠️ double-check |
+| soups-and-stews | [Chicken Noodle Soup](#chicken-noodle-soup) | ~2 cups (1/4 of pot) | **2.64** | ≤ 3 | 0.55 | 51 | 27 | 296 | 914 | ⚠️ double-check |
+| mains | [Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce](#oven-fish-chips-with-peas-and-yogurt-tartar-sauce) | whole plate | **2.17** | ≤ 3 | 0.45 | 94 | 47 | 553 | 1288 | ⚠️ double-check |
+| snacks | [Cinnamon-Sugar Air-Popped Popcorn](#cinnamon-sugar-air-popped-popcorn) | ~2 1/2 cups popped | **0.82** | ≤ 1 | 0.12 | 0 | 2 | 86 | 118 |  |
+| snacks | [Pretzels with Honey-Mustard Yogurt Dip](#pretzels-with-honey-mustard-yogurt-dip) | ~3/4 oz pretzels + 3 Tbsp dip | **0.90** | ≤ 1 | 0.14 | 2 | 6 | 131 | 321 | ⚠️ double-check |
+| snacks | [Apple Slices with Maple-Cinnamon Yogurt Dip](#apple-slices-with-maple-cinnamon-yogurt-dip) | 1 apple + 1/3 cup dip | **0.65** | ≤ 1 | 0.15 | 4 | 9 | 170 | 34 | ⚠️ double-check |
+| snacks | [Rice Cakes with Fat-Free Cream Cheese & Jam](#rice-cakes-with-fat-free-cream-cheese-jam) | 2 rice cakes | **0.71** | ≤ 1 | 0.23 | 2 | 5 | 132 | 150 | ⚠️ double-check |
+| snacks | [Tomato & Dried-Basil Bruschetta](#tomato-dried-basil-bruschetta) | 2 small toasts | **0.90** | ≤ 1 | 0.19 | 0 | 4 | 104 | 264 |  |
+| snacks | [Baked Corn-Tortilla Chips with Salsa](#baked-corn-tortilla-chips-with-salsa) | 8 chips + 1/4 cup salsa | **0.85** | ≤ 1 | 0.13 | 0 | 2 | 75 | 516 | ⚠️ double-check |
+| snacks | [Mandarin Cottage-Cheese Cup](#mandarin-cottage-cheese-cup) | 1 cup | **0.35** | ≤ 1 | 0.19 | 8 | 12 | 115 | 425 | ⚠️ double-check |
+| snacks | [Cucumber-Tomato Salad with Fat-Free Italian](#cucumber-tomato-salad-with-fat-free-italian) | ~1 1/2 cups | **0.69** | ≤ 1 | 0.19 | 1 | 3 | 67 | 349 |  |
+| desserts | [Chocolate Pudding Parfait with Strawberries](#chocolate-pudding-parfait-with-strawberries) | 1 parfait | **0.55** | ≤ 1 | 0.01 | 1 | 3 | 179 | 177 |  |
+| desserts | [Fat-Free Banana Split](#fat-free-banana-split) | 1 banana split | **0.52** | ≤ 1 | 0.12 | 0 | 5 | 239 | 81 | ⚠️ double-check |
+| desserts | [Angel Food Cake with Peaches & Vanilla Yogurt Cream](#angel-food-cake-with-peaches-vanilla-yogurt-cream) | 1 slice + topping | **0.34** | ≤ 1 | 0.07 | 2 | 8 | 223 | 275 | ⚠️ double-check |
+| desserts | [Frozen Banana-Cocoa 'Nice Cream'](#frozen-banana-cocoa-nice-cream) | ~3/4 cup | **0.84** | ≤ 1 | 0.39 | 1 | 3 | 150 | 16 | ⚠️ double-check |
+| desserts | [Warm Cinnamon Baked Pear with Fat-Free Ice Cream](#warm-cinnamon-baked-pear-with-fat-free-ice-cream) | 1 pear + 1/2 cup ice cream | **0.24** | ≤ 1 | 0.04 | 0 | 4 | 208 | 67 | ⚠️ double-check |
+| drinks | [Skim Hot Cocoa](#skim-hot-cocoa) | 1 mug (1 cup) | **0.88** | ≤ 1 | 0.54 | 5 | 9 | 142 | 102 | ⚠️ double-check |
+| drinks | [Peach-Banana Yogurt Smoothie](#peach-banana-yogurt-smoothie) | ~1 1/2 cups | **0.56** | ≤ 1 | 0.21 | 5 | 12 | 182 | 79 | ⚠️ double-check |
+
+## Baked Pumpkin-Spice Oatmeal Squares
+
+**Meal** · serves 4 (1/4 of an 8-inch pan) · **2.58 g fat per serving** (limit 3 g) · 0.53 g sat fat · 2 mg cholesterol · 11 g protein · 228 kcal · 5.6 g fiber · 261 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 1 1/2 cups dry oats | 140 g | Cereals, oats, regular and quick, not fortified, dry (08120) | 9.128 |
+| 1 cup canned pumpkin | 240 g | Pumpkin, canned, without salt (11424) | 0.672 |
+| 1 1/2 cups | 360 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.288 |
+| 3 large egg whites | 99 g | Egg, white, raw, fresh (01124) | 0.168 |
+| 2 Tbsp + 2 tsp | 40 g | Syrups, maple (19353) | 0.024 |
+| 1 tsp | 4 g | Vanilla extract (02050) | 0.002 |
+| 1 tsp | 4 g | Leavening agents, baking powder, double-acting, straight phosphate (18370) | 0.000 |
+| 1 tsp | 2.6 g | Spices, cinnamon, ground (02010) | 0.032 |
+| 1/4 tsp | 0.5 g | Spices, ginger, ground (02021) | 0.021 |
+| 1/8 tsp | 1 g | Salt, table (02047) | 0.000 |
+
+**Method**
+
+1. Heat the oven to 350 °F and line an 8-inch pan with parchment (no grease).
+2. Whisk the pumpkin, skim milk, egg whites, maple syrup, vanilla, baking powder, cinnamon, ginger and salt. Stir in the oats.
+3. Spread in the pan and bake 35–40 min, until set in the middle and 160 °F inside. Cut into 4.
+
+_Largest fat source: Cereals, oats, regular and quick, not fortified, dry (2.28 g per serving). Every listed gram is used and nothing else is added._
+
+## Potato & Pepper Egg-White Frittata (one whole egg) with Whole-Wheat Toast
+
+**Meal** · serves 4 (1/4 frittata + 1 slice toast with jam) · **2.79 g fat per serving** (limit 3 g) · 0.69 g sat fat · 49 mg cholesterol · 24 g protein · 324 kcal · 5.4 g fiber · 659 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 1 large egg ⚠️ | 50 g | Egg, whole, raw, fresh (01123) | 4.755 |
+| 12 large egg whites (or 1 2/3 cups carton whites) | 396 g | Egg, white, raw, fresh (01124) | 0.673 |
+| 3 medium red potatoes | 400 g | Potatoes, red, flesh and skin, raw (11355) | 0.560 |
+| 1 large red pepper | 150 g | Peppers, sweet, red, raw (11821) | 0.450 |
+| 1 medium onion | 110 g | Onions, raw (11282) | 0.110 |
+| 1/4 cup | 60 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.048 |
+| 1/2 cup shredded nonfat mozzarella ⚠️ | 56 g | Cheese, mozzarella, nonfat (42304) | 0.000 |
+| 1/2 tsp | 0.5 g | Spices, oregano, dried (02027) | 0.021 |
+| 1/3 tsp | 2 g | Salt, table (02047) | 0.000 |
+| pinch | 0.3 g | Spices, pepper, black (02030) | 0.010 |
+| 4 slices whole-wheat bread | 128 g | Bread, whole-wheat, commercially prepared (18075) | 4.480 |
+| 4 Tbsp jam | 80 g | Jams and preserves (19297) | 0.056 |
+
+**Method**
+
+1. Scrub the produce under running water with a clean brush. Dice the potatoes and simmer them in water for 8 min, until just tender. Drain.
+2. In a nonstick ovenproof skillet, soften the onion and red pepper in 3 Tbsp water (no oil), 5 min. Add the potatoes.
+3. Whisk the whole egg, egg whites, skim milk, oregano, salt and pepper. Pour over the vegetables, sprinkle with the mozzarella, and cook on low 5 min.
+4. Bake at 375 °F for 15–18 min, until fully set and 160 °F in the center. Cut into 4 and serve each piece with a slice of toast and 1 Tbsp jam.
+
+**Double-check:** whole egg: 372 mg cholesterol per 100 g (about 186 mg per large egg); cook to 160 °F; nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized.
+
+_Largest fat source: Egg, whole, raw, fresh (1.19 g per serving). Every listed gram is used and nothing else is added._
+
+## Cream of Wheat with Maple Peaches
+
+**Meal** · serves 1 (1 large bowl) · **0.92 g fat per serving** (limit 3 g) · 0.28 g sat fat · 6 mg cholesterol · 16 g protein · 346 kcal · 3.8 g fiber · 304 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 3 Tbsp + 1 tsp dry farina | 45 g | Cereals, farina, enriched, assorted brands including CREAM OF WHEAT, quick (1-3 minutes), dry (08104) | 0.634 |
+| 1 1/4 cups | 300 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.240 |
+| 1/2 cup canned in juice | 124 g | Peaches, canned, juice pack, solids and liquids (09238) | 0.037 |
+| 2 tsp | 10 g | Syrups, maple (19353) | 0.006 |
+| 1/4 tsp | 0.5 g | Spices, cinnamon, ground (02010) | 0.006 |
+| pinch | 0.3 g | Salt, table (02047) | 0.000 |
+
+**Method**
+
+1. Bring the skim milk and salt to a gentle simmer. Whisk in the farina and cook 2–3 min, stirring, until thick.
+2. Top with the canned peaches (and a spoonful of their juice), the maple syrup and the cinnamon.
+
+_Largest fat source: Cereals, farina, enriched, assorted brands including CREAM OF WHEAT, quick (1-3 minutes), dry (0.63 g per serving). Every listed gram is used and nothing else is added._
+
+## Egg-White, Potato & Black Bean Breakfast Tacos
+
+**Meal** · serves 1 (2 corn-tortilla tacos) · **2.18 g fat per serving** (limit 3 g) · 0.33 g sat fat · 4 mg cholesterol · 31 g protein · 374 kcal · 11.1 g fiber · 1171 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 2 corn tortillas (6-inch) | 52 g | Tortillas, ready-to-bake or -fry, corn (18363) | 1.482 |
+| 4 large egg whites | 132 g | Egg, white, raw, fresh (01124) | 0.224 |
+| 1 small potato | 100 g | Potatoes, russet, flesh and skin, raw (11353) | 0.080 |
+| 1/3 pepper | 40 g | Peppers, sweet, red, raw (11821) | 0.120 |
+| 1/4 cup canned, drained | 60 g | Beans, black turtle, mature seeds, canned (16018) | 0.174 |
+| 3 Tbsp shredded nonfat mozzarella ⚠️ | 20 g | Cheese, mozzarella, nonfat (42304) | 0.000 |
+| 1/4 cup jarred ⚠️ | 60 g | Sauce, salsa, ready-to-serve (06164) | 0.102 |
+| pinch | 0.3 g | Salt, table (02047) | 0.000 |
+
+**Method**
+
+1. Scrub the produce under running water with a clean brush. Dice the potato and red pepper. Cook them covered in a nonstick pan with 3 Tbsp water for 8–10 min, until the potato is tender.
+2. Add the drained beans, then pour in the egg whites and scramble until fully set (160 °F).
+3. Warm the tortillas in a dry pan. Fill with the eggs, mozzarella and salsa.
+
+**Double-check:** nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized; jarred salsa: shelf-stable only, not refrigerated fresh salsa.
+
+_Largest fat source: Tortillas, ready-to-bake or -fry, corn (1.48 g per serving). Every listed gram is used and nothing else is added._
+
+## Canadian Bacon & Egg-White English Muffin with an Orange
+
+**Meal** · serves 1 (1 sandwich + 1 orange) · **2.52 g fat per serving** (limit 3 g) · 0.50 g sat fat · 17 mg cholesterol · 31 g protein · 317 kcal · 8.5 g fiber · 772 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 1 whole-wheat English muffin | 66 g | English muffins, whole-wheat (18266) | 1.386 |
+| 1 slice (1 oz) ⚠️ | 28 g | Canadian bacon, unprepared (10130) | 0.734 |
+| 3 large egg whites | 99 g | Egg, white, raw, fresh (01124) | 0.168 |
+| 1 slice nonfat mozzarella ⚠️ | 21 g | Cheese, mozzarella, nonfat (42304) | 0.000 |
+| 1 slice | 30 g | Tomatoes, red, ripe, raw, year round average (11529) | 0.060 |
+| pinch | 0.1 g | Spices, pepper, black (02030) | 0.003 |
+| 1 medium orange | 140 g | Oranges, raw, all commercial varieties (09200) | 0.168 |
+
+**Method**
+
+1. Brown the Canadian bacon in a dry nonstick pan until hot (165 °F).
+2. Cook the egg whites as a flat round in the same pan until fully set (160 °F). Top with the mozzarella to melt.
+3. Scrub the produce under running water with a clean brush. Toast the muffin and build the sandwich with the bacon, egg and tomato slice. Peel the orange to serve alongside.
+
+**Double-check:** Canadian bacon: processed (cured) pork; high sodium; heat until steaming (165 °F); nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized.
+
+_Largest fat source: English muffins, whole-wheat (1.39 g per serving). Every listed gram is used and nothing else is added._
+
+## Shredded Wheat with Skim Milk & Banana
+
+**Meal** · serves 1 (1 bowl) · **1.64 g fat per serving** (limit 3 g) · 0.47 g sat fat · 5 mg cholesterol · 15 g protein · 365 kcal · 9.4 g fiber · 105 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 1 cup | 50 g | Cereals ready-to-eat, POST, Shredded Wheat, original spoon-size (08148) | 1.050 |
+| 1 cup | 245 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.196 |
+| 1 medium banana | 118 g | Bananas, raw (09040) | 0.389 |
+| pinch | 0.3 g | Spices, cinnamon, ground (02010) | 0.004 |
+
+**Method**
+
+1. Put the cereal in a bowl, slice the peeled banana over it, sprinkle with the cinnamon, and pour on the skim milk.
+
+_Largest fat source: Cereals ready-to-eat, POST, Shredded Wheat, original spoon-size (1.05 g per serving). Every listed gram is used and nothing else is added._
+
+## Savory Grits Bowl with Egg Whites, Tomato & Green Chiles
+
+**Meal** · serves 1 (1 bowl) · **1.41 g fat per serving** (limit 3 g) · 0.28 g sat fat · 6 mg cholesterol · 29 g protein · 351 kcal · 8.2 g fiber · 1151 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 1/4 cup dry grits | 40 g | Cereals, corn grits, white, regular and quick, enriched, dry (08090) | 0.700 |
+| 3/4 cup | 180 g | Beverages, water, tap, municipal (14429) | 0.000 |
+| 1/2 cup | 120 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.096 |
+| 3 large egg whites | 99 g | Egg, white, raw, fresh (01124) | 0.168 |
+| 1 medium, diced | 120 g | Tomatoes, red, ripe, raw, year round average (11529) | 0.240 |
+| 2 Tbsp canned chiles | 30 g | Peppers, hot chili, green, canned, pods, excluding seeds, solids and liquids (11329) | 0.030 |
+| 1/4 cup, drained | 60 g | Beans, black turtle, mature seeds, canned (16018) | 0.174 |
+| 3 Tbsp shredded nonfat mozzarella ⚠️ | 20 g | Cheese, mozzarella, nonfat (42304) | 0.000 |
+| pinch | 0.5 g | Salt, table (02047) | 0.000 |
+
+**Method**
+
+1. Bring the water, skim milk and salt to a boil. Whisk in the grits, cover and simmer on low 5–7 min (quick grits), stirring often.
+2. Meanwhile scramble the egg whites in a nonstick pan until fully set (160 °F). Warm the drained beans and chiles.
+3. Scrub the produce under running water with a clean brush. Spoon the grits into a bowl and top with the eggs, beans, chiles, diced tomato and mozzarella.
+
+**Double-check:** nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized.
+
+_Largest fat source: Cereals, corn grits, white, regular and quick, enriched, dry (0.70 g per serving). Every listed gram is used and nothing else is added._
+
+## Apple-Raisin Oat Porridge with Greek Yogurt
+
+**Meal** · serves 1 (1 bowl) · **2.51 g fat per serving** (limit 3 g) · 0.47 g sat fat · 4 mg cholesterol · 13 g protein · 247 kcal · 6.1 g fiber · 158 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 1/3 cup dry oats | 30 g | Cereals, oats, regular and quick, not fortified, dry (08120) | 1.956 |
+| 1 cup | 240 g | Beverages, water, tap, municipal (14429) | 0.000 |
+| 1/2 large apple | 100 g | Apples, raw, with skin (09003) | 0.170 |
+| 1 Tbsp ⚠️ | 10 g | Raisins, seedless (09298) | 0.046 |
+| 1/4 tsp | 0.5 g | Spices, cinnamon, ground (02010) | 0.006 |
+| pinch | 0.3 g | Salt, table (02047) | 0.000 |
+| 1/3 cup nonfat Greek yogurt ⚠️ | 85 g | Yogurt, Greek, plain, nonfat (01256) | 0.331 |
+
+**Method**
+
+1. Scrub the produce under running water with a clean brush. Dice the apple (skin on). Simmer it with the water, raisins, cinnamon and salt for 3 min.
+2. Stir in the oats and cook 5 min (old-fashioned) or 1–2 min (quick), stirring. Top with the Greek yogurt.
+
+**Double-check:** raisins (dried fruit); nonfat Greek yogurt: live cultures (same question).
+
+_Largest fat source: Cereals, oats, regular and quick, not fortified, dry (1.96 g per serving). Every listed gram is used and nothing else is added._
+
+## Whole-Wheat French Toast with Warm Peach Compote
+
+**Meal** · serves 1 (2 slices + compote) · **2.46 g fat per serving** (limit 3 g) · 0.50 g sat fat · 1 mg cholesterol · 18 g protein · 330 kcal · 5.7 g fiber · 434 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 2 slices whole-wheat bread | 64 g | Bread, whole-wheat, commercially prepared (18075) | 2.240 |
+| 2 large egg whites | 66 g | Egg, white, raw, fresh (01124) | 0.112 |
+| 1/4 cup | 60 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.048 |
+| 1/2 tsp | 2 g | Vanilla extract (02050) | 0.001 |
+| 1/4 tsp | 0.5 g | Spices, cinnamon, ground (02010) | 0.006 |
+| 1/2 cup canned in juice | 124 g | Peaches, canned, juice pack, solids and liquids (09238) | 0.037 |
+| 1 Tbsp | 20 g | Syrups, maple (19353) | 0.012 |
+
+**Method**
+
+1. Whisk the egg whites, skim milk, vanilla and cinnamon. Soak the bread 20 seconds per side.
+2. Cook in a nonstick pan over medium heat, 3–4 min per side, until golden and no liquid egg remains (160 °F).
+3. Warm the canned peaches with their juice and the maple syrup for 3 min and spoon over the toast.
+
+_Largest fat source: Bread, whole-wheat, commercially prepared (2.24 g per serving). Every listed gram is used and nothing else is added._
+
+## Whole-Wheat Egg-White Pancakes with Greek Yogurt & Pears
+
+**Meal** · serves 4 (3 pancakes + yogurt + pears) · **1.46 g fat per serving** (limit 3 g) · 0.31 g sat fat · 6 mg cholesterol · 20 g protein · 386 kcal · 5.8 g fiber · 461 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 1 cup whole-wheat flour | 120 g | Wheat flour, whole-grain (20080) | 3.000 |
+| 1/2 cup all-purpose flour | 60 g | Wheat flour, white, all-purpose, enriched, bleached (20081) | 0.588 |
+| 2 1/2 tsp | 10 g | Leavening agents, baking powder, double-acting, straight phosphate (18370) | 0.000 |
+| 1 Tbsp | 12 g | Sugars, granulated (19335) | 0.000 |
+| 1/4 tsp | 1.5 g | Salt, table (02047) | 0.000 |
+| 1 1/2 cups | 360 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.288 |
+| 3 large egg whites | 99 g | Egg, white, raw, fresh (01124) | 0.168 |
+| 1/4 cup | 60 g | Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity) (09019) | 0.060 |
+| 1 tsp | 4 g | Vanilla extract (02050) | 0.002 |
+| 1 1/3 cups nonfat Greek yogurt ⚠️ | 340 g | Yogurt, Greek, plain, nonfat (01256) | 1.326 |
+| 2 cups canned in juice | 496 g | Pears, canned, juice pack, solids and liquids (09254) | 0.347 |
+| 1/4 cup | 80 g | Syrups, maple (19353) | 0.048 |
+
+**Method**
+
+1. Whisk the flours, baking powder, sugar and salt. Separately whisk the skim milk, egg whites, applesauce and vanilla, then stir into the dry mix until just combined.
+2. Cook 1/4-cup pours on a hot nonstick griddle (no oil) for 2–3 min per side, until cooked through. Makes 12.
+3. Serve 3 pancakes with 1/3 cup Greek yogurt, 1/2 cup canned pears and 1 Tbsp maple syrup each.
+
+**Double-check:** nonfat Greek yogurt: live cultures (same question).
+
+_Largest fat source: Wheat flour, whole-grain (0.75 g per serving). Every listed gram is used and nothing else is added._
+
+## Cottage Cheese & Pineapple Whole-Wheat Toast with Skim Milk
+
+**Meal** · serves 1 (1 toast + 1 cup milk) · **1.74 g fat per serving** (limit 3 g) · 0.57 g sat fat · 13 mg cholesterol · 24 g protein · 318 kcal · 3.0 g fiber · 670 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 1 slice whole-wheat bread | 32 g | Bread, whole-wheat, commercially prepared (18075) | 1.120 |
+| 1/2 cup nonfat cottage cheese ⚠️ | 113 g | Cheese, cottage, nonfat, uncreamed, dry, large or small curd (01014) | 0.328 |
+| 1/2 cup canned in juice | 120 g | Pineapple, canned, juice pack, solids and liquids (09268) | 0.096 |
+| pinch | 0.2 g | Spices, cinnamon, ground (02010) | 0.002 |
+| 1 cup | 245 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.196 |
+
+**Method**
+
+1. Toast the bread. Top with the cottage cheese, the drained pineapple and a pinch of cinnamon. Serve with a glass of cold skim milk.
+
+**Double-check:** nonfat cottage cheese: soft cheese; must be pasteurized.
+
+_Largest fat source: Bread, whole-wheat, commercially prepared (1.12 g per serving). Every listed gram is used and nothing else is added._
+
+## Ginger Chicken Rice Congee
+
+**Meal** · serves 2 (about 2 cups) · **1.96 g fat per serving** (limit 3 g) · 0.44 g sat fat · 44 mg cholesterol · 22 g protein · 273 kcal · 1.0 g fiber · 1145 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 1/2 cup dry rice | 90 g | Rice, white, long-grain, regular, raw, enriched (20044) | 0.594 |
+| 3 cups reduced-sodium broth | 720 g | Soup, chicken broth, less/reduced sodium, ready to serve (06183) | 0.000 |
+| 2 cups | 480 g | Beverages, water, tap, municipal (14429) | 0.000 |
+| 1-inch piece, peeled and sliced | 12 g | Ginger root, raw (11216) | 0.090 |
+| 4 oz chicken breast ⚠️ | 120 g | Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (05062) | 3.144 |
+| 2 tsp | 10 g | Soy sauce made from soy and wheat (shoyu) (16123) | 0.057 |
+| pinch | 0.3 g | Spices, pepper, white (02032) | 0.006 |
+| 2 scallions ⚠️ | 20 g | Onions, spring or scallions (includes tops and bulb), raw (11291) | 0.038 |
+
+**Method**
+
+1. Rinse the rice. Simmer it with the broth, water and ginger, partly covered, for 45–60 min, stirring now and then, until creamy.
+2. Dice the chicken small and stir it in for the last 10 min, until it reaches 165 °F.
+3. Season with the soy sauce and white pepper and top with the thinly sliced scallions (simmer them 1 min if you prefer them cooked).
+
+**Double-check:** scallions: leafy tops are hard to scrub; poultry: cholesterol; cook to 165 °F.
+
+_Largest fat source: Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (1.57 g per serving). Every listed gram is used and nothing else is added._
+
+## Turkey & Red Potato Breakfast Hash with Egg Whites
+
+**Meal** · serves 1 (1 plate) · **2.67 g fat per serving** (limit 3 g) · 0.41 g sat fat · 45 mg cholesterol · 32 g protein · 311 kcal · 5.7 g fiber · 407 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 3 oz turkey breast ⚠️ | 85 g | Turkey, retail parts, breast, meat only, raw (05710) | 1.981 |
+| 2 small red potatoes | 200 g | Potatoes, red, flesh and skin, raw (11355) | 0.280 |
+| 1/2 pepper | 60 g | Peppers, sweet, red, raw (11821) | 0.180 |
+| 1/2 small onion | 50 g | Onions, raw (11282) | 0.050 |
+| 1/4 tsp | 0.5 g | Spices, paprika (02028) | 0.064 |
+| 2 large egg whites | 66 g | Egg, white, raw, fresh (01124) | 0.112 |
+| pinch | 0.5 g | Salt, table (02047) | 0.000 |
+| pinch | 0.1 g | Spices, pepper, black (02030) | 0.003 |
+
+**Method**
+
+1. Scrub the produce under running water with a clean brush. Dice the potato and simmer it 6 min. Drain.
+2. Brown the diced turkey in a dry nonstick pan with 2 Tbsp water until 165 °F. Add the potato, onion, red pepper and paprika and cook 6–8 min, adding a splash of water as needed.
+3. Push to one side, scramble the egg whites until fully set (160 °F), and fold together.
+
+**Double-check:** poultry: cholesterol; cook to 165 °F.
+
+_Largest fat source: Turkey, retail parts, breast, meat only, raw (1.98 g per serving). Every listed gram is used and nothing else is added._
+
+## Greek Yogurt Parfait with Mandarins & Grape-Nuts
+
+**Meal** · serves 1 (1 parfait) · **1.24 g fat per serving** (limit 3 g) · 0.30 g sat fat · 8 mg cholesterol · 21 g protein · 276 kcal · 4.8 g fiber · 207 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 6 oz nonfat Greek yogurt ⚠️ | 170 g | Yogurt, Greek, plain, nonfat (01256) | 0.663 |
+| 1/2 cup canned | 124 g | Tangerines, (mandarin oranges), canned, juice pack (09219) | 0.037 |
+| 1/4 cup | 30 g | Cereals ready-to-eat, POST, GRAPE-NUTS Cereal (08038) | 0.543 |
+| 1 tsp ⚠️ | 7 g | Honey (19296) | 0.000 |
+
+**Method**
+
+1. Layer the yogurt, drained mandarins and cereal in a glass and drizzle with the honey. Eat right away so the cereal stays crunchy.
+
+**Double-check:** nonfat Greek yogurt: live cultures (same question); honey: raw or unpasteurized honey is often restricted with low white-cell counts; buy commercial pasteurized.
+
+_Largest fat source: Yogurt, Greek, plain, nonfat (0.66 g per serving). Every listed gram is used and nothing else is added._
 
 ## Lemon-Dill Baked Cod with Roasted Potatoes & Green Beans
 
@@ -54,7 +398,7 @@ Chill leftovers within 2 h and follow the care team's time limit.
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
-| 6 oz cod fillet | 170 g | Fish, cod, Atlantic, raw (15015) | 1.139 |
+| 6 oz cod fillet ⚠️ | 170 g | Fish, cod, Atlantic, raw (15015) | 1.139 |
 | 1 large russet | 250 g | Potatoes, russet, flesh and skin, raw (11353) | 0.200 |
 | 3/4 cup canned, drained | 120 g | Beans, snap, green, canned, regular pack, drained solids (11056) | 0.492 |
 | 1 Tbsp bottled | 15 g | Lemon juice from concentrate, canned or bottled (09153) | 0.011 |
@@ -71,6 +415,8 @@ Chill leftovers within 2 h and follow the care team's time limit.
 2. For the last 15 min, put the cod on a parchment-lined pan. Pour on the lemon juice and sprinkle with the dill, pepper and the rest of the salt. Bake at 425 °F for 12–15 min, until it flakes and reaches 145 °F.
 3. Heat the drained green beans in a small pan with 2 Tbsp of the water, then plate everything together.
 
+**Double-check:** fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky.
+
 _Largest fat source: Fish, cod, Atlantic, raw (1.14 g per serving). Every listed gram is used and nothing else is added._
 
 ## Chicken Fajita Rice Bowl
@@ -79,7 +425,7 @@ _Largest fat source: Fish, cod, Atlantic, raw (1.14 g per serving). Every listed
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
-| 2.6 oz raw chicken breast | 75 g | Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (05062) | 1.965 |
+| 2.6 oz raw chicken breast ⚠️ | 75 g | Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (05062) | 1.965 |
 | 1/4 cup raw | 55 g | Rice, white, long-grain, regular, raw, enriched (20044) | 0.363 |
 | 1/2 large red pepper | 80 g | Peppers, sweet, red, raw (11821) | 0.240 |
 | 1/2 small onion | 60 g | Onions, raw (11282) | 0.060 |
@@ -97,7 +443,7 @@ _Largest fat source: Fish, cod, Atlantic, raw (1.14 g per serving). Every listed
 3. Cook the chicken in a hot nonstick skillet with 2 Tbsp of the water, turning, until it reaches 165 °F (6–8 min). Add the pepper, onion and the last 2 Tbsp of water and cook 4 min until tender-crisp.
 4. Spoon over the rice and top with the salsa and lime juice.
 
-**Double-check:** jarred salsa: shelf-stable only, not refrigerated fresh salsa.
+**Double-check:** poultry: cholesterol; cook to 165 °F; jarred salsa: shelf-stable only, not refrigerated fresh salsa.
 
 _Largest fat source: Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (1.97 g per serving). Every listed gram is used and nothing else is added._
 
@@ -107,7 +453,7 @@ _Largest fat source: Chicken, broiler or fryers, breast, skinless, boneless, mea
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
-| 3 oz raw turkey breast | 90 g | Turkey, retail parts, breast, meat only, raw (05710) | 2.097 |
+| 3 oz raw turkey breast ⚠️ | 90 g | Turkey, retail parts, breast, meat only, raw (05710) | 2.097 |
 | 1 medium-large | 250 g | Sweet potato, raw, unprepared (11507) | 0.125 |
 | 1 small zucchini | 120 g | Squash, summer, zucchini, includes skin, raw (11477) | 0.384 |
 | 1/8 tsp | 0.3 g | Spices, paprika (02028) | 0.039 |
@@ -120,6 +466,8 @@ _Largest fat source: Chicken, broiler or fryers, breast, skinless, boneless, mea
 
 1. Scrub the produce under running water with a clean brush. Cube the sweet potato and zucchini. Toss the sweet potato with half the paprika and salt and roast on parchment at 425 °F for 15 min.
 2. Rub the turkey with the thyme, garlic powder, pepper and the rest of the paprika and salt. Add it and the zucchini to the pan and roast 15–20 min more, until the turkey reaches 165 °F. Rest 3 min, then slice.
+
+**Double-check:** poultry: cholesterol; cook to 165 °F.
 
 _Largest fat source: Turkey, retail parts, breast, meat only, raw (2.10 g per serving). Every listed gram is used and nothing else is added._
 
@@ -156,7 +504,7 @@ _Largest fat source: Pasta, dry, enriched (1.06 g per serving). Every listed gra
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
-| 1 can (5 oz), drained | 120 g | Fish, tuna, light, canned in water, drained solids (15121) | 1.152 |
+| 1 can (5 oz), drained ⚠️ | 120 g | Fish, tuna, light, canned in water, drained solids (15121) | 1.152 |
 | 2/3 cup dry rotini | 55 g | Pasta, dry, enriched (20120) | 0.831 |
 | 1/4 cup nonfat Greek yogurt ⚠️ | 60 g | Yogurt, Greek, plain, nonfat (01256) | 0.234 |
 | 1/2 small | 60 g | Cucumber, with peel, raw (11205) | 0.066 |
@@ -174,7 +522,7 @@ _Largest fat source: Pasta, dry, enriched (1.06 g per serving). Every listed gra
 2. Scrub the produce under running water with a clean brush. Dice the cucumber, red pepper and onion.
 3. Stir the yogurt, lemon juice, mustard, dill, salt and pepper together. Fold in the pasta, drained tuna and vegetables. Keep cold and eat the same day.
 
-**Double-check:** nonfat Greek yogurt: live cultures (same question).
+**Double-check:** fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky; nonfat Greek yogurt: live cultures (same question).
 
 _Largest fat source: Fish, tuna, light, canned in water, drained solids (1.15 g per serving). Every listed gram is used and nothing else is added._
 
@@ -241,7 +589,7 @@ _Largest fat source: Tortillas, ready-to-bake or -fry, corn (1.48 g per serving)
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
-| 3.5 oz raw tenderloin | 100 g | Pork, fresh, loin, tenderloin, separable lean only, raw (10060) | 2.170 |
+| 3.5 oz raw tenderloin ⚠️ | 100 g | Pork, fresh, loin, tenderloin, separable lean only, raw (10060) | 2.170 |
 | 3 small red potatoes | 200 g | Potatoes, red, flesh and skin, raw (11355) | 0.280 |
 | 1 small apple | 150 g | Apples, raw, with skin (09003) | 0.255 |
 | 1 tsp | 5 g | Sugars, brown (19334) | 0.000 |
@@ -258,6 +606,8 @@ _Largest fat source: Tortillas, ready-to-bake or -fry, corn (1.48 g per serving)
 2. Rub the pork with the thyme, pepper and the rest of the salt. Roast it alongside for the last 18–22 min, until 145 °F, then rest 3 min.
 3. Meanwhile simmer the sliced apple with the brown sugar, cinnamon and water, covered, 8 min until soft. Spoon over the sliced pork.
 
+**Double-check:** pork: cholesterol; cook to 145 °F with a 3-minute rest (cured pork: heat to 165 °F).
+
 _Largest fat source: Pork, fresh, loin, tenderloin, separable lean only, raw (2.17 g per serving). Every listed gram is used and nothing else is added._
 
 ## Blackened Pollock with Rice & Sweet Corn
@@ -266,7 +616,7 @@ _Largest fat source: Pork, fresh, loin, tenderloin, separable lean only, raw (2.
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
-| 5 oz pollock fillet | 150 g | Fish, pollock, Alaska, raw (may have been previously frozen) (15066) | 0.615 |
+| 5 oz pollock fillet ⚠️ | 150 g | Fish, pollock, Alaska, raw (may have been previously frozen) (15066) | 0.615 |
 | 1/3 cup raw | 60 g | Rice, white, long-grain, regular, raw, enriched (20044) | 0.396 |
 | 1/2 cup canned, with liquid | 125 g | Corn, sweet, yellow, canned, no salt added, solids and liquids (11771) | 0.963 |
 | 1/3 tsp | 0.8 g | Spices, paprika (02028) | 0.103 |
@@ -283,6 +633,8 @@ _Largest fat source: Pork, fresh, loin, tenderloin, separable lean only, raw (2.
 1. Simmer the rice in 3/4 cup of the water, covered, 18 min.
 2. Mix the paprika, garlic powder, onion powder, thyme, cayenne and salt and press them onto the pollock. Sear in a very hot dry nonstick skillet, 3–4 min per side, until it flakes and reaches 145 °F. Sprinkle with the lemon juice.
 3. Heat the canned corn in its liquid and serve everything together.
+
+**Double-check:** fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky.
 
 _Largest fat source: Corn, sweet, yellow, canned, no salt added, solids and liquids (0.96 g per serving). Every listed gram is used and nothing else is added._
 
@@ -319,7 +671,7 @@ _Largest fat source: Bread, french or vienna (includes sourdough) (1.21 g per se
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
-| 10 oz raw chicken breast | 280 g | Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (05062) | 7.336 |
+| 10 oz raw chicken breast ⚠️ | 280 g | Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (05062) | 7.336 |
 | 1 can (15 oz), with liquid | 425 g | Beans, white, mature seeds, canned (16051) | 1.232 |
 | 1 medium | 150 g | Onions, raw (11282) | 0.150 |
 | 4 cloves | 12 g | Garlic, raw (11215) | 0.060 |
@@ -337,7 +689,7 @@ _Largest fat source: Bread, french or vienna (includes sourdough) (1.21 g per se
 2. Add the diced chicken, cumin and oregano and stir 2 min. Add the beans with their liquid, the green chiles, corn and the rest of the broth. Simmer, covered, 20 min, until the chicken reaches 165 °F.
 3. Stir in the lime juice. Top each bowl with 2 Tbsp of the sour cream.
 
-**Double-check:** fat-free sour cream: pasteurized cultured dairy.
+**Double-check:** poultry: cholesterol; cook to 165 °F; fat-free sour cream: pasteurized cultured dairy.
 
 _Largest fat source: Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (1.83 g per serving). Every listed gram is used and nothing else is added._
 
@@ -475,7 +827,7 @@ _Largest fat source: Corn, sweet, yellow, canned, no salt added, solids and liqu
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
-| 10 oz raw chicken breast | 280 g | Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (05062) | 7.336 |
+| 10 oz raw chicken breast ⚠️ | 280 g | Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (05062) | 7.336 |
 | 2 cups dry egg-free noodles or rotini | 160 g | Pasta, dry, enriched (20120) | 2.416 |
 | 2 medium | 150 g | Carrots, raw (11124) | 0.360 |
 | 2 stalks ⚠️ | 100 g | Celery, raw (11143) | 0.170 |
@@ -491,7 +843,7 @@ _Largest fat source: Corn, sweet, yellow, canned, no salt added, solids and liqu
 1. Scrub the produce under running water with a clean brush. Dice the carrots, celery and onion. Simmer them with the garlic, thyme and pepper in the broth, covered, 10 min.
 2. Add the diced chicken and simmer 10 min, until it reaches 165 °F. Add the dry pasta and simmer 8–10 min until tender. Stir in the parsley.
 
-**Double-check:** celery: grooved stalks are harder to scrub.
+**Double-check:** celery: grooved stalks are harder to scrub; poultry: cholesterol; cook to 165 °F.
 
 _Largest fat source: Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (1.83 g per serving). Every listed gram is used and nothing else is added._
 
@@ -501,7 +853,7 @@ _Largest fat source: Chicken, broiler or fryers, breast, skinless, boneless, mea
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
-| 6 oz haddock fillet | 170 g | Fish, haddock, raw (15033) | 0.765 |
+| 6 oz haddock fillet ⚠️ | 170 g | Fish, haddock, raw (15033) | 0.765 |
 | 1 large egg white | 33 g | Egg, white, raw, fresh (01124) | 0.056 |
 | 3/4 cup, crushed | 20 g | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (08020) | 0.080 |
 | 1 large russet | 300 g | Potatoes, russet, flesh and skin, raw (11353) | 0.240 |
@@ -518,7 +870,7 @@ _Largest fat source: Chicken, broiler or fryers, breast, skinless, boneless, mea
 2. Dip the haddock in the beaten egg white, then press on the crushed corn flakes. Bake on parchment for the last 12–15 min, until it flakes and reaches 145 °F.
 3. Stir the yogurt, relish and lemon juice together for the tartar sauce. Heat the drained peas with the rest of the salt.
 
-**Double-check:** nonfat Greek yogurt: live cultures (same question).
+**Double-check:** fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky; nonfat Greek yogurt: live cultures (same question).
 
 _Largest fat source: Fish, haddock, raw (0.77 g per serving). Every listed gram is used and nothing else is added._
 

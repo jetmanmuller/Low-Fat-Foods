@@ -27,14 +27,29 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from agent_b_recipe_fat_calc import load_nutrients, slug  # noqa: E402
-from agent_b_v2_recipes import V2  # noqa: E402
+from agent_b_v2_recipes import V2 as _V2  # noqa: E402
+from agent_b_v2_breakfasts import BREAKFASTS  # noqa: E402
 from agent_b_v2_rules import (BORDERLINE, DOUBLE_CHECK, MEAL_MAX_G, NOT, SCRUB, SNACK_MAX_G, SWAPS,  # noqa: E402
-                              produce_class)
+                              double_check_note, produce_class)
 
 REPO = Path(__file__).resolve().parent.parent
 RES = REPO / "research"
 KEYS = ("fat", "sat", "chol", "protein", "kcal", "fiber", "sodium")
 LIMIT = {"meal": MEAL_MAX_G, "snack": SNACK_MAX_G, "dessert": SNACK_MAX_G, "drink": SNACK_MAX_G}
+BREAKFAST_NAMES = ("Banana-Cinnamon Oatmeal", "Veggie Egg-White Omelet", "Egg-White & Tomato Breakfast Bagel")
+
+
+def _category(r):
+    if r.get("category"):
+        return r["category"]
+    if r["kind"] != "meal":
+        return {"snack": "snacks", "dessert": "desserts", "drink": "drinks"}[r["kind"]]
+    if r["name"].startswith(BREAKFAST_NAMES):
+        return "breakfast"
+    return "soups-and-stews" if any(w in r["name"] for w in ("Soup", "Chili")) else "mains"
+
+
+V2 = [dict(r, category=_category(r)) for r in BREAKFASTS + _V2]
 UPDATE = "#User UPDATE, issue #1, 2026-12-03T14:02:39Z"
 
 
@@ -55,7 +70,7 @@ def per_serving(ings, serves, by_desc, nut):
 def flags(ndbs):
     bad = [(n, NOT[n]) for n in ndbs if n in NOT]
     border = [(n, BORDERLINE[n]) for n in ndbs if n in BORDERLINE]
-    dc = [(n, DOUBLE_CHECK[n]) for n in ndbs if n in DOUBLE_CHECK]
+    dc = [(n, double_check_note(n)) for n in dict.fromkeys(ndbs) if n not in BORDERLINE and double_check_note(n)]
     return bad, border, dc
 
 
@@ -87,13 +102,13 @@ def render_recipes(recs) -> str:
          "Because the person has very high cholesterol, saturated fat and cholesterol are shown too, and lean, low-saturated-fat choices are favored.",
          "Safe internal temperatures (USDA FSIS): poultry 165 °F; fish and shellfish 145 °F; pork 145 °F plus a 3-minute rest; egg dishes 160 °F.",
          "Chill leftovers within 2 h and follow the care team's time limit.", "",
-         "| Type | Recipe | Serving | Fat g | Limit | Sat fat g | Chol mg | Protein g | kcal | Sodium mg | Notes |",
+         "| Category | Recipe | Serving | Fat g | Limit | Sat fat g | Chol mg | Protein g | kcal | Sodium mg | Notes |",
          "|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|"]
     body = []
     for r in recs:
         p = r["per"]
         note = "⚠️ double-check" if (r["border"] or r["dc"]) else ""
-        L.append(f"| {r['kind']} | [{r['name']}](#{slug(r['name'])}) | {r['serving']} | **{p['fat']:.2f}** | ≤ {r['limit']:.0f} | "
+        L.append(f"| {r['category']} | [{r['name']}](#{slug(r['name'])}) | {r['serving']} | **{p['fat']:.2f}** | ≤ {r['limit']:.0f} | "
                  f"{p['sat']:.2f} | {p['chol']:.0f} | {p['protein']:.0f} | {p['kcal']:.0f} | {p['sodium']:.0f} | {note} |")
         body += [f"## {r['name']}", "",
                  f"**{r['kind'].capitalize()}** · serves {r['serves']} ({r['serving']}) · **{p['fat']:.2f} g fat per serving** "
@@ -101,7 +116,7 @@ def render_recipes(recs) -> str:
                  f"{p['kcal']:.0f} kcal · {p['fiber']:.1f} g fiber · {p['sodium']:.0f} mg sodium", "",
                  "| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |", "|---|---:|---|---:|"]
         for n, d, g, h, f in r["rows"]:
-            mark = " ⚠️" if (n in BORDERLINE or n in DOUBLE_CHECK) else ""
+            mark = " ⚠️" if double_check_note(n) else ""
             body.append(f"| {h}{mark} | {g:g} g | {d} ({n}) | {f:.3f} |")
         body += ["", "**Method**", ""] + [f"{i}. {m}" for i, m in enumerate(r["method"], 1)] + [""]
         if r["border"] or r["dc"]:
@@ -261,6 +276,10 @@ def guide(by_desc, nut):
 
 
 # ----------------------------------------------------------------------------- old recipes
+RENAME = [("Crimini Mushroom", "Mushroom"), ("Crimini", "Mushroom"), ("Broccoli &", "Green Bean &"),
+          ("Strawberry", "Canned-Strawberry"), ("Spinach", "Canned-Spinach")]
+WITHDRAW = {"Smoky Crimini 'Jerky' Chips": "canned mushrooms are too soft and wet to bake into chips; B recommends withdrawing it"}
+
 def reclassify(by_desc, nut):
     old = json.loads((REPO / "research" / "data" / "agent-B-recipes.json").read_text())
     old = [r for r in old if not r["group"].startswith("v2")]
@@ -298,6 +317,34 @@ def reclassify(by_desc, nut):
         L.append(f"| {o['group']} | {o['name']} | {o['fat']:.3f} | {o['fat_after']:.3f} | {o['status']} | "
                  f"{'; '.join(o['swaps']) or '—'} | {', '.join(o['border'] + o['dc']) or '—'} |")
     (RES / "agent-B-v2-old-recipes-reclassified.md").write_text("\n".join(L) + "\n")
+    remap = []
+    for r, o in zip(old, out):
+        if o["status"] != "NEEDS SWAP":
+            continue
+        ings, swaps = [], []
+        for i in r["ingredients"]:
+            if i["ndb"] in SWAPS:
+                d2, fac, note = SWAPS[i["ndb"]]
+                g2 = round(i["grams"] * fac, 1)
+                swaps.append({"from_ndb": i["ndb"], "from": i["sr28_description"], "from_grams": i["grams"],
+                              "to_ndb": by_desc[d2], "to": d2, "to_grams": g2, "note": note})
+                ings.append({"ndb": by_desc[d2], "sr28_description": d2, "grams": g2,
+                             "household": f"{note} (replaces {i['household']} {NOT[i['ndb']]})"})
+            else:
+                ings.append({k: i[k] for k in ("ndb", "sr28_description", "grams", "household")})
+        name = r["name"]
+        for a_, b_ in RENAME:
+            name = name.replace(a_, b_)
+        method = [f"v2 produce swap: {'; '.join(NOT[x['from_ndb']] + ' → ' + x['note'] for x in swaps)}. "
+                  "Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, "
+                  "spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften."] + r["method"]
+        remap.append({"replaces": r["name"], "name": name, "group": r["group"], "course": "snack",
+                      "course_note": "≤ 1 g, so it passes as a meal or as a snack",
+                      "serves": r["serves"], "serving": r["serving"], "fat_g_per_serving_before": round(o["fat"], 3),
+                      "fat_g_per_serving_after": round(o["fat_after"], 3), "swaps": swaps,
+                      "double_check": o["border"] + o["dc"], "withdraw_recommended": WITHDRAW.get(r["name"]),
+                      "ingredients": ings, "method": method})
+    (REPO / "research" / "data" / "agent-B-v2-remap.json").write_text(json.dumps(remap, indent=1, ensure_ascii=False))
     worst = max(o["fat_after"] for o in out)
     if worst > SNACK_MAX_G:
         raise SystemExit(f"an old recipe exceeds 1 g after swaps: {worst}")
@@ -330,7 +377,7 @@ def main() -> None:
     by_desc, nut = load_nutrients()
     recs = recipes_v2(by_desc, nut)
     (RES / "agent-B-v2-meals-and-snacks.md").write_text(render_recipes(recs))
-    spec = [{"kind": r["kind"], "name": r["name"], "serves": r["serves"], "serving": r["serving"],
+    spec = [{"course": "meal" if r["kind"] == "meal" else "snack", "category": r["category"], "kind": r["kind"], "name": r["name"], "serves": r["serves"], "serving": r["serving"],
              "fat_g_per_serving": round(r["per"]["fat"], 3), "limit_g": r["limit"],
              "per_serving": {k: round(v, 2) for k, v in r["per"].items()},
              "double_check": [t for _n, t in r["border"] + r["dc"]],

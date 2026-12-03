@@ -19,6 +19,7 @@ How B applies this:
 - SWAPS gives allowed substitutes for the NOT items, with a gram factor, so older recipes can be
   adapted.
 """
+from __future__ import annotations
 
 MEAL_MAX_G = 3.00   # "at most 3 grams of fat per meal": inclusive
 SNACK_MAX_G = 1.00  # "1 gram per snack/dessert/etc.": inclusive
@@ -36,7 +37,6 @@ SCRUB = {
     "11482": "acorn squash", "11485": "butternut squash", "11493": "spaghetti squash", "11507": "sweet potato",
     "11508": "sweet potato (baked)", "11510": "sweet potato (boiled)", "11529": "tomato",
     "11527": "green tomato", "11603": "jicama (peeled)", "09266": "pineapple (rind cut off)",
-    "11278": "okra (fresh pods)",
 }
 
 BORDERLINE = {
@@ -55,15 +55,27 @@ BORDERLINE = {
     "09032": "dried apricots (dried fruit)",
     "09152": "fresh-squeezed lemon juice: from a scrubbed lemon, but not pasteurized",
     "09160": "fresh-squeezed lime juice: not pasteurized", "09206": "fresh-squeezed orange juice: not pasteurized",
+    # aligned with E's Standard v2 CHECK class (audit/data/user_rules_v2.csv @dcdf70b)
+    "11109": "cabbage: remove outer leaves and rinse; a tight head is hard to scrub",
+    "11112": "red cabbage: remove outer leaves and rinse",
+    "11116": "bok choy (pak-choi): leafy stalks with soil at the base",
+    "11291": "scallions: leafy tops are hard to scrub",
+    "11246": "leeks: soil between layers; split and rinse",
+    "11278": "okra: fuzzy skin; rinse and rub",
+    "09236": "fresh peaches: fuzzy skin; scrub or peel",
+    "09148": "kiwi: fuzzy skin; peel",
+    "09070": "cherries: small fruit; rinse well",
+    "09079": "dried cranberries: a commercially dried berry product",
 }
 
 NOT = {
-    "09316": "strawberries", "09050": "blueberries", "09302": "raspberries", "09181": "cantaloupe (netted rind)",
-    "11092": "frozen broccoli", "11090": "broccoli", "11135": "cauliflower", "11109": "cabbage",
-    "11112": "red cabbage", "11116": "pak-choi", "11457": "spinach (fresh)", "11246": "leeks",
-    "11266": "crimini mushrooms (fresh)", "11260": "white mushrooms (fresh)", "11291": "scallions",
+    "09316": "strawberries", "09318": "frozen strawberries", "09050": "blueberries", "09054": "frozen blueberries",
+    "09302": "raspberries", "09042": "blackberries", "09181": "cantaloupe (netted rind)",
+    "11092": "frozen broccoli", "11090": "broccoli", "11135": "cauliflower",
+    "11457": "spinach (fresh)", "11233": "kale", "11147": "Swiss chard", "11252": "iceberg lettuce",
+    "11266": "crimini mushrooms (fresh)", "11260": "white mushrooms (fresh)", "11043": "raw sprouts",
     "11156": "chives", "11165": "cilantro", "02044": "fresh basil", "02045": "fresh dill", "11297": "fresh parsley",
-    "02065": "fresh spearmint", "02049": "fresh thyme", "11043": "raw sprouts", "11252": "iceberg lettuce",
+    "02065": "fresh spearmint", "02049": "fresh thyme",
 }
 
 # NOT item -> (replacement SR28 description, gram factor, note)
@@ -75,14 +87,9 @@ SWAPS = {
     "02065": ("Spearmint, dried", 1 / 3, "dried mint, 1/3 the weight"),
     "02049": ("Spices, thyme, dried", 1 / 3, "dried thyme, 1/3 the weight"),
     "11156": ("Spices, onion powder", 1 / 4, "onion powder, 1/4 the weight"),
-    "11291": ("Onions, raw", 1.0, "finely chopped onion"),
-    "11246": ("Onions, raw", 1.0, "onion"),
     "11266": ("Mushrooms, canned, drained solids", 1.0, "canned mushrooms"),
     "11260": ("Mushrooms, canned, drained solids", 1.0, "canned mushrooms"),
     "11457": ("Spinach, canned, regular pack, drained solids", 0.5, "canned spinach, half the weight"),
-    "11109": ("Squash, summer, zucchini, includes skin, raw", 1.0, "zucchini"),
-    "11112": ("Beets, canned, drained solids", 1.0, "canned beets (for color)"),
-    "11116": ("Squash, summer, zucchini, includes skin, raw", 1.0, "zucchini"),
     "11092": ("Beans, snap, green, canned, regular pack, drained solids", 1.0, "canned green beans"),
     "11090": ("Beans, snap, green, canned, regular pack, drained solids", 1.0, "canned green beans"),
     "11135": ("Potatoes, white, flesh and skin, raw", 1.0, "potato"),
@@ -92,6 +99,11 @@ SWAPS = {
     "09181": ("Peaches, canned, juice pack, solids and liquids", 1.0, "canned peaches"),
     "11043": ("Bamboo shoots, canned, drained solids", 1.0, "canned bamboo shoots"),
     "11252": ("Cucumber, with peel, raw", 1.0, "cucumber"),
+    "09054": ("Blueberries, canned, light syrup, drained", 1.0, "canned blueberries"),
+    "09318": ("Strawberries, canned, heavy syrup pack, solids and liquids", 1.0, "canned strawberries"),
+    "09042": ("Raspberries, canned, red, heavy syrup pack, solids and liquids", 1.0, "canned raspberries"),
+    "11233": ("Spinach, canned, regular pack, drained solids", 0.5, "canned spinach, half the weight"),
+    "11147": ("Spinach, canned, regular pack, drained solids", 0.5, "canned spinach, half the weight"),
 }
 
 # Non-produce items that are allowed under "assume all other ingredients are OK", but that the user
@@ -111,6 +123,8 @@ DOUBLE_CHECK = {
     "01123": "whole egg: 372 mg cholesterol per 100 g (about 186 mg per large egg); cook to 160 °F",
     "06164": "jarred salsa: shelf-stable only, not refrigerated fresh salsa",
     "19867": "fat-free ice cream: must be a sealed commercial carton, not soft-serve",
+    "10130": "Canadian bacon: processed (cured) pork; high sodium; heat until steaming (165 °F)",
+    "01125": "egg yolk: about 4.5 g fat and 184 mg cholesterol per large yolk",
     "19165": "cocoa powder: 13.7 % fat, so it is portioned carefully; its fat is mostly stearic acid, but it counts in full",
 }
 
@@ -123,3 +137,24 @@ def produce_class(ndb: str) -> str:
     if ndb in NOT:
         return "NOT"
     return "OTHER"  # canned/bottled/pasteurized produce, juices, and non-produce: allowed
+
+
+# E's Standard v2 (V2-3) puts every meat, poultry and fish item on the double-check list automatically,
+# because of the cholesterol and the food-safety temperatures. NDB food-group prefixes:
+AUTO_CHECK_GROUPS = {
+    "05": "poultry: cholesterol; cook to 165 °F",
+    "07": "processed meat (deli or cured): sodium and processing; heat until steaming (165 °F)",
+    "10": "pork: cholesterol; cook to 145 °F with a 3-minute rest (cured pork: heat to 165 °F)",
+    "13": "beef: saturated fat and cholesterol; cook to 145 °F (ground beef 160 °F)",
+    "15": "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky",
+}
+
+
+def double_check_note(ndb: str) -> str | None:
+    if ndb in DOUBLE_CHECK:
+        return DOUBLE_CHECK[ndb]
+    if ndb in BORDERLINE:
+        return BORDERLINE[ndb]
+    if ndb[:2] in AUTO_CHECK_GROUPS:
+        return AUTO_CHECK_GROUPS[ndb[:2]]
+    return None

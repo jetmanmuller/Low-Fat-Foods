@@ -7,18 +7,29 @@ These are B's candidates. Every recipe that uses one still meets the fat limits.
 
 | Ingredient (NDB) | Why check | Used in |
 |---|---|---|
+| Canadian bacon (10130) | processed (cured) pork; high sodium; heat until steaming (165 °F) | Canadian Bacon & Egg-White English Muffin with an Orange |
 | celery (11143) | grooved stalks are harder to scrub | Chicken Noodle Soup |
 | cocoa powder (19165) | 13.7 % fat, so it is portioned carefully; its fat is mostly stearic acid, but it counts in full | Frozen Banana-Cocoa 'Nice Cream', Skim Hot Cocoa |
 | fat-free cream cheese (01186) | soft cheese; must be pasteurized | Egg-White & Tomato Breakfast Bagel with a Pear, Rice Cakes with Fat-Free Cream Cheese & Jam |
 | fat-free ice cream (19867) | must be a sealed commercial carton, not soft-serve | Fat-Free Banana Split, Warm Cinnamon Baked Pear with Fat-Free Ice Cream |
 | fat-free sour cream (01180) | pasteurized cultured dairy | Black Bean & Sweet Potato Corn-Tortilla Tacos, Chicken & White Bean Chili, Loaded Baked Potato Dinner |
-| honey (19296) | raw or unpasteurized honey is often restricted with low white-cell counts; buy commercial pasteurized | Pretzels with Honey-Mustard Yogurt Dip |
-| jarred salsa (06164) | shelf-stable only, not refrigerated fresh salsa | Chicken Fajita Rice Bowl, Black Bean & Sweet Potato Corn-Tortilla Tacos, Loaded Baked Potato Dinner, Baked Corn-Tortilla Chips with Salsa |
-| nonfat Greek yogurt (01256) | live cultures (same question) | Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing, Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce, Pretzels with Honey-Mustard Yogurt Dip, Apple Slices with Maple-Cinnamon Yogurt Dip, Angel Food Cake with Peaches & Vanilla Yogurt Cream, Peach-Banana Yogurt Smoothie |
-| nonfat cottage cheese (01014) | soft cheese; must be pasteurized | Mandarin Cottage-Cheese Cup |
-| nonfat mozzarella (42304) | a fresh, soft-style cheese; must be pasteurized | Veggie Egg-White Omelet with English Muffin, Jam & an Orange, Black Bean & Sweet Potato Corn-Tortilla Tacos, Lentil Bolognese Spaghetti, Loaded Baked Potato Dinner |
+| fish or shellfish (15015) | cholesterol; cook to 145 °F, opaque and flaky | Lemon-Dill Baked Cod with Roasted Potatoes & Green Beans |
+| fish or shellfish (15121) | cholesterol; cook to 145 °F, opaque and flaky | Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing |
+| fish or shellfish (15066) | cholesterol; cook to 145 °F, opaque and flaky | Blackened Pollock with Rice & Sweet Corn |
+| fish or shellfish (15033) | cholesterol; cook to 145 °F, opaque and flaky | Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce |
+| honey (19296) | raw or unpasteurized honey is often restricted with low white-cell counts; buy commercial pasteurized | Greek Yogurt Parfait with Mandarins & Grape-Nuts, Pretzels with Honey-Mustard Yogurt Dip |
+| jarred salsa (06164) | shelf-stable only, not refrigerated fresh salsa | Egg-White, Potato & Black Bean Breakfast Tacos, Chicken Fajita Rice Bowl, Black Bean & Sweet Potato Corn-Tortilla Tacos, Loaded Baked Potato Dinner, Baked Corn-Tortilla Chips with Salsa |
+| nonfat Greek yogurt (01256) | live cultures (same question) | Apple-Raisin Oat Porridge with Greek Yogurt, Whole-Wheat Egg-White Pancakes with Greek Yogurt & Pears, Greek Yogurt Parfait with Mandarins & Grape-Nuts, Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing, Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce, Pretzels with Honey-Mustard Yogurt Dip, Apple Slices with Maple-Cinnamon Yogurt Dip, Angel Food Cake with Peaches & Vanilla Yogurt Cream, Peach-Banana Yogurt Smoothie |
+| nonfat cottage cheese (01014) | soft cheese; must be pasteurized | Cottage Cheese & Pineapple Whole-Wheat Toast with Skim Milk, Mandarin Cottage-Cheese Cup |
+| nonfat mozzarella (42304) | a fresh, soft-style cheese; must be pasteurized | Potato & Pepper Egg-White Frittata (one whole egg) with Whole-Wheat Toast, Egg-White, Potato & Black Bean Breakfast Tacos, Canadian Bacon & Egg-White English Muffin with an Orange, Savory Grits Bowl with Egg Whites, Tomato & Green Chiles, Veggie Egg-White Omelet with English Muffin, Jam & an Orange, Black Bean & Sweet Potato Corn-Tortilla Tacos, Lentil Bolognese Spaghetti, Loaded Baked Potato Dinner |
+| pork (10060) | cholesterol; cook to 145 °F with a 3-minute rest (cured pork: heat to 165 °F) | Pork Tenderloin with Cinnamon Apples & Roasted Red Potatoes |
+| poultry (05062) | cholesterol; cook to 165 °F | Ginger Chicken Rice Congee, Chicken Fajita Rice Bowl, Chicken & White Bean Chili, Chicken Noodle Soup |
+| poultry (05710) | cholesterol; cook to 165 °F | Turkey & Red Potato Breakfast Hash with Egg Whites, Turkey Breast & Sweet Potato Sheet-Pan Supper |
+| raisins (dried fruit) (09298) | raisins (dried fruit) | Apple-Raisin Oat Porridge with Greek Yogurt |
+| scallions (11291) | leafy tops are hard to scrub | Ginger Chicken Rice Congee |
 | scallops (15172) | shellfish; cook until opaque (145 °F) | Ginger Scallop & Vegetable Rice (no oil) |
 | shrimp (15149) | about 126 mg cholesterol per 100 g raw (high for very high cholesterol); cook to 145 °F, opaque | Garlic Shrimp Marinara Spaghetti |
+| whole egg (01123) | 372 mg cholesterol per 100 g (about 186 mg per large egg); cook to 160 °F | Potato & Pepper Egg-White Frittata (one whole egg) with Whole-Wheat Toast |
 
 ## Borderline produce (allowed on our reading of 'easy to scrub clean')
 
@@ -41,6 +52,16 @@ These are B's candidates. Every recipe that uses one still meets the fat limits.
 | 09152 | fresh-squeezed lemon juice: from a scrubbed lemon, but not pasteurized |
 | 09160 | fresh-squeezed lime juice: not pasteurized |
 | 09206 | fresh-squeezed orange juice: not pasteurized |
+| 11109 | cabbage: remove outer leaves and rinse; a tight head is hard to scrub |
+| 11112 | red cabbage: remove outer leaves and rinse |
+| 11116 | bok choy (pak-choi): leafy stalks with soil at the base |
+| 11291 | scallions: leafy tops are hard to scrub |
+| 11246 | leeks: soil between layers; split and rinse |
+| 11278 | okra: fuzzy skin; rinse and rub |
+| 09236 | fresh peaches: fuzzy skin; scrub or peel |
+| 09148 | kiwi: fuzzy skin; peel |
+| 09070 | cherries: small fruit; rinse well |
+| 09079 | dried cranberries: a commercially dried berry product |
 
 ## Other allowed ingredients worth confirming
 
@@ -49,10 +70,10 @@ These are B's candidates. Every recipe that uses one still meets the fat limits.
 | 01118 | plain skim yogurt: live and active cultures; some care teams restrict them |
 | 15270 | shrimp: cholesterol (same note) |
 | 15136 | king crab: shellfish; buy cooked or cook to 145 °F |
-| 01123 | whole egg: 372 mg cholesterol per 100 g (about 186 mg per large egg); cook to 160 °F |
+| 01125 | egg yolk: about 4.5 g fat and 184 mg cholesterol per large yolk |
 
 ## Treated as NOT allowed (hard to scrub clean): tell us if any should be allowed
 
-blueberries, broccoli, cabbage, cantaloupe (netted rind), cauliflower, chives, cilantro, crimini mushrooms (fresh), fresh basil, fresh dill, fresh parsley, fresh spearmint, fresh thyme, frozen broccoli, iceberg lettuce, leeks, pak-choi, raspberries, raw sprouts, red cabbage, scallions, spinach (fresh), strawberries, white mushrooms (fresh).
+Swiss chard, blackberries, blueberries, broccoli, cantaloupe (netted rind), cauliflower, chives, cilantro, crimini mushrooms (fresh), fresh basil, fresh dill, fresh parsley, fresh spearmint, fresh thyme, frozen blueberries, frozen broccoli, frozen strawberries, iceberg lettuce, kale, raspberries, raw sprouts, spinach (fresh), strawberries, white mushrooms (fresh).
 
 Cabbage (with its outer leaves removed) and celery are the most common items people consider fine; say so and we will add them back.
