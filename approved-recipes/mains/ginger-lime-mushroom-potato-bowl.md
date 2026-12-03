@@ -1,6 +1,6 @@
 # Ginger-Lime Mushroom Potato Bowl
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dcdf70b`; further audit and corrections are pending, including food-state and serving-category issues. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a3929f9`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -33,7 +33,7 @@
 
 ## Method
 
-1. Weigh potato AFTER baking and all other vegetables RAW. Steam zucchini/carrot until thoroughly tender. Water-simmer mushrooms, ginger, measured bottled lime juice, cider vinegar and sugar (replacing honey) until cooked; combine with vegetables and the baked potato and heat the entire portion thoroughly. No uncooked sauce or finisher; apply clinical leftover rules if potato was previously cooked.
+1. Weigh potato AFTER baking and the canned mushrooms drained, and all other vegetables RAW. Steam zucchini/carrot until thoroughly tender. Water-simmer mushrooms, ginger, measured bottled lime juice, cider vinegar and sugar (replacing honey) until cooked; combine with vegetables and the baked potato and heat the entire portion thoroughly. No uncooked sauce or finisher; apply clinical leftover rules if potato was previously cooked.
 
 ## Auditor changes vs. the submitted version
 

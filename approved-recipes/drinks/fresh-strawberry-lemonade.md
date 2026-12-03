@@ -1,6 +1,6 @@
 # Cooked Strawberry Lemonade
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dcdf70b`; further audit and corrections are pending, including food-state and serving-category issues. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a3929f9`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -17,11 +17,11 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 152 g canned strawberries with their syrup (82%), 1/2 cup bottled lemon juice (commercially pasteurized (18%) |
+| **Biggest fat contributors** | 152 g canned strawberries (82%), 1/2 cup bottled lemon juice (commercially pasteurized (18%) |
 
 ## Ingredients
 
-- 152 g canned strawberries with their syrup
+- 152 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
 - 1/2 cup bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (120 g)
 - 1/3 cup sugars, granulated (67 g)
 - 4 cups water, tap (948 g)
@@ -36,7 +36,7 @@
 - Neutropenia: “1/2 cup lemon juice, raw (120 g)” → bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (USDA `09153`); fat recomputed.
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - Neutropenia: retitled from “Fresh Strawberry Lemonade”.
-- User rules v2: “1 cup strawberries, raw (152 g)” → “152 g canned strawberries with their syrup” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
+- User rules v2: “1 cup strawberries, raw (152 g)” → “152 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -52,7 +52,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 152 g canned strawberries with their syrup | 152.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.395 |
+| 152 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 152.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.395 |
 | 1/2 cup bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (120 g) | 120.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.084 |
 | 1/3 cup sugars, granulated (67 g) | 67.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 4 cups water, tap (948 g) | 948.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |

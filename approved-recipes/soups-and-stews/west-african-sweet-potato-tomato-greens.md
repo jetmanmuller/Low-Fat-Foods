@@ -1,6 +1,6 @@
 # Sweet Potato, Tomato & Greens Stew (West African-inspired, no peanuts)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dcdf70b`; further audit and corrections are pending, including food-state and serving-category issues. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a3929f9`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -31,7 +31,7 @@
 ## Method
 
 1. Put the 800 g water in a pot with: 400 g raw sweet potato, peeled and diced; 160 g no-salt-added canned tomatoes with juice; 80 g onion, chopped; 8 g fresh ginger, grated. Cover, bring to a boil and simmer 20–30 minutes until every vegetable is tender (no oil).
-2. Stir in 32 g canned canned spinach, drained (replaces canned spinach) and keep the soup at a steady simmer for 2 more minutes, so everything added is cooked (neutropenia rule: nothing raw is stirred in off the heat).
+2. Stir in 32 g canned spinach, drained (replaces fresh spinach) and keep the soup at a steady simmer for 2 more minutes, so everything added is cooked (neutropenia rule: nothing raw is stirred in off the heat).
 3. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid. These are small side portions, not a complete meal.
 
 ## Why it tastes good with so little fat

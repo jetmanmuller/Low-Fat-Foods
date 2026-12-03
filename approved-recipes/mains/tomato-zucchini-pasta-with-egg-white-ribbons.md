@@ -1,0 +1,79 @@
+# Tomato-Zucchini Pasta with Egg-White Ribbons
+
+> **Interim v2 snapshot:** Pinned to Agent E commit `a3929f9`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.814 g total fat** per serving (cooked/dry cross-check; as-listed basis 2.244 g) · saturated fat 0.37 g · cholesterol 0.0 mg
+
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
+
+> ⚠️ **Near the limit** (2.814 of 3 g). Measure portions and add nothing extra.
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
+| **Servings** | 1 — 1 portion (whole recipe) |
+| **One serving is** | 1/1 of the whole batch (≈ 655 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.19 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Proposed by** | Agent C (C23, v7), C7-M1 |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/73aab475-low-fat-foods/recipes/agent-C-v7-current-rules.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 70 g egg-free enriched pasta (47%), 180 g no-salt canned tomatoes (20%), 120 g whole zucchini (17%) |
+
+## Ingredients
+
+- 70 g egg-free enriched pasta, DRY
+- 180 g no-salt canned tomatoes, WITH juice
+- 120 g whole zucchini, RAW edible weight
+- 180 g pasteurized egg whites, BEFORE cooking
+- 4 g peeled garlic clove, RAW
+- 0.5 g packaged dried basil
+- 0.2 g ground black pepper
+- 100 g water retained in sauce
+
+## Method
+
+1. Wash the whole zucchini before cutting; peel and rinse garlic. Dice zucchini and mince garlic.
+2. Cook the entire 70 g DRY pasta in extra potable water per package directions; drain and discard that preparation water. No oil or spray.
+3. Simmer canned tomatoes INCLUDING their measured juice, zucchini, garlic, dried basil, pepper and the listed 100 g water until zucchini is tender, about 10–15 minutes.
+4. Pour in the measured whites in a thin stream, stirring; cook until the egg throughout the sauce reaches 160°F (71°C). Fold in ALL cooked pasta and heat through. Eat the entire recipe as one meal; no extra cheese, bread or dressing.
+
+## Label checks (when shopping)
+
+- **180 g no-salt canned tomatoes** — no-salt-added canned tomatoes, 0 g fat, no oil
+- **180 g pasteurized egg whites** — 100% egg whites — never whole eggs or yolk
+
+## Notes
+
+- Proposer's double-check notes: Packaged DRIED basil, parsley, dill, mint, thyme, rosemary, cumin, paprika, cinnamon, garlic/onion powders and black pepper · Pasteurized egg whites · Peeled onion, peeled garlic and scrubbed/peeled fresh ginger
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
+
+Handling:
+
+- **Egg whites:** use whites labelled pasteurized (carton or pasteurized shell eggs) and cook until firm and 160 °F (71 °C), checked with a food thermometer where the food is thick enough. No raw batter or meringue tasting.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 70 g egg-free enriched pasta, DRY | 70.0 | Pasta, dry, enriched (`20120`) | 1.51 | 1.057 |
+| 180 g no-salt canned tomatoes, WITH juice | 180.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.450 |
+| 120 g whole zucchini, RAW edible weight | 120.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.384 |
+| 180 g pasteurized egg whites, BEFORE cooking | 180.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.306 |
+| 4 g peeled garlic clove, RAW | 4.0 | Garlic, raw (`11215`) | 0.50 | 0.020 |
+| 0.5 g packaged dried basil | 0.5 | Spices, basil, dried (`02003`) | 4.07 | 0.020 |
+| 0.2 g ground black pepper | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
+| 100 g water retained in sauce | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **655** | | | **2.244** |
+| **Per serving (÷ 1)** | **≈ 655** | | | **2.244** |
+
+**Cooked/dry cross-check:** 2.814 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

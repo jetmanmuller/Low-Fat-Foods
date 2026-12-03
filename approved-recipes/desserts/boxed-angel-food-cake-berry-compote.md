@@ -1,6 +1,6 @@
 # Angel Food Cake (boxed mix) with Warm Berry Compote
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dcdf70b`; further audit and corrections are pending, including food-state and serving-category issues. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a3929f9`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -17,13 +17,13 @@
 | **Proposed by** | Agent B (B2) |
 | **Original source** | `research/agent-B-recipes-computed.md` (branch `arena/481f69e4-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 tube cake from an angel food cake mix made with water only (≈ 596 g baked) (57%), 332 g canned strawberries with their syrup (27%), 148 g canned blueberries with their syrup (16%) |
+| **Biggest fat contributors** | 1 tube cake from an angel food cake mix made with water only (≈ 596 g baked) (57%), 332 g canned strawberries (27%), 148 g canned blueberries (16%) |
 
 ## Ingredients
 
 - 1 tube cake from an angel food cake mix made with water only (≈ 596 g baked)
-- 332 g canned strawberries with their syrup
-- 148 g canned blueberries with their syrup
+- 332 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
+- 148 g canned blueberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
 - 2 Tbsp sugar
 - 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed)
 
@@ -41,8 +41,8 @@
 - Fat audit: no fat changes needed (passed as submitted). The later food-rule changes are listed below.
 - Neutropenia: “1 Tbsp lemon juice” → bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (USDA `09153`); fat recomputed.
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
-- User rules v2: “2 cups sliced strawberries” → “332 g canned strawberries with their syrup” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
-- User rules v2: “1 cup blueberries” → “148 g canned blueberries with their syrup” (USDA `09052`); fresh blueberries is not easy to scrub clean. Fat recomputed.
+- User rules v2: “2 cups sliced strawberries” → “332 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
+- User rules v2: “1 cup blueberries” → “148 g canned blueberries, weighed WITH their syrup (fruit and syrup are used together; not drained)” (USDA `09052`); fresh blueberries is not easy to scrub clean. Fat recomputed.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -58,8 +58,8 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 tube cake from an angel food cake mix made with water only (≈ 596 g baked) | 596.0 | Cake, angelfood, dry mix, prepared (`18088`) | 0.30 | 1.788 |
-| 332 g canned strawberries with their syrup | 332.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.863 |
-| 148 g canned blueberries with their syrup | 148.0 | Blueberries, canned, heavy syrup, solids and liquids (`09052`) | 0.33 | 0.488 |
+| 332 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 332.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.863 |
+| 148 g canned blueberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 148.0 | Blueberries, canned, heavy syrup, solids and liquids (`09052`) | 0.33 | 0.488 |
 | 2 Tbsp sugar | 25.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
 | **Whole batch** | **1116** | | | **3.150** |

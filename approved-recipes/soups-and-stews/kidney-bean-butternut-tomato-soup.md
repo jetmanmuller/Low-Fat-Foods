@@ -1,10 +1,10 @@
 # Kidney Bean, Butternut & Tomato Soup
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dcdf70b`; further audit and corrections are pending, including food-state and serving-category issues. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a3929f9`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.455 g total fat** per serving · saturated fat 0.08 g · cholesterol 0.0 mg
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.455 g total fat** per serving · saturated fat 0.08 g · cholesterol 0.0 mg
 
 **Food rules:** ✅ every ingredient is allowed under the user's rules.
 
@@ -12,10 +12,10 @@ Thick, orange, gently smoky.
 
 | | |
 |---|---|
-| **Category** | Soups & Stews — counts as a meal (limit ≤ 3 g) |
+| **Category** | Soups & Stews — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — 1 bowl (≈ 1½ cups) |
 | **One serving is** | 1/4 of the whole batch (≈ 405 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 2.55 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Fat budget left** | 0.55 g of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent A (A7) |
 | **Original source** | `research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
@@ -53,6 +53,10 @@ Paprika gives a smoky note (it is 13 g fat/100 g, so it is limited to ½ tsp).
 
 - Added salt, ⅛ tsp black pepper and 1 tbsp cider vinegar for flavor (+≈ 0.01 g fat per batch).
 
+## Notes
+
+- Agent A proposed this soup as a light bowl to pair with other food, not a complete meal (A57). Count its fat toward the plate's 3 g.
+
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
 ✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
@@ -80,6 +84,6 @@ Handling:
 | **Whole batch** | **1619** | | | **1.818** |
 | **Per serving (÷ 4)** | **≈ 405** | | | **0.455** |
 
-**Dry-basis cross-check:** 0.455 g per serving when each cooked legume, couscous, soba or rice noodle is counted at the higher of its cooked USDA value or its dry USDA value ÷ cooking yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). USDA's cooked and dry entries don't always agree, so a recipe must pass on both bases.
+**Cooked/dry cross-check:** 0.455 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

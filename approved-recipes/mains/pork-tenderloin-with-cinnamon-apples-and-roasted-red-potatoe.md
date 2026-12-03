@@ -1,0 +1,77 @@
+# Pork Tenderloin with Cinnamon Apples & Roasted Red Potatoes
+
+> **Interim v2 snapshot:** Pinned to Agent E commit `a3929f9`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.741 g total fat** per serving · saturated fat 0.82 g · cholesterol 65.0 mg
+
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+
+> ⚠️ **Near the limit** (2.741 of 3 g). Measure portions and add nothing extra.
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
+| **Servings** | 1 — whole plate |
+| **One serving is** | 1/1 of the whole batch (≈ 517 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.26 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Proposed by** | Agent B (B17, v2) |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 3.5 oz raw tenderloin pork (79%), 3 small red potatoes (200 g) (10%), 1 small apple (150 g) (9%) |
+
+## Ingredients
+
+- 3.5 oz raw tenderloin pork, fresh (100 g) 🟡
+- 3 small red potatoes (200 g)
+- 1 small apple (150 g)
+- 1 tsp sugars, brown (5 g)
+- 1/8 tsp cinnamon, ground (0.3 g)
+- 1/4 tsp thyme, dried (0.3 g)
+- scant 1/4 tsp garlic powder (0.5 g)
+- pinch pepper, black (0.2 g)
+- scant 1/4 tsp salt, table (1 g)
+- 1/4 cup water, tap (60 g)
+
+## Method
+
+1. Scrub the produce under running water with a clean brush. Halve the potatoes, toss with half the salt and the garlic powder, and roast on parchment at 425 °F for 30 min.
+2. Rub the pork with the thyme, pepper and the rest of the salt. Roast it alongside for the last 18–22 min, until 145 °F, then rest 3 min.
+3. Meanwhile simmer the sliced apple with the brown sugar, cinnamon and water, covered, 8 min until soft. Spoon over the sliced pork.
+
+## Notes
+
+- Proposer's double-check notes: pork: cholesterol; cook to 145 °F with a 3-minute rest (cured pork: heat to 165 °F)
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 3.5 oz raw tenderloin pork, fresh (100 g) — cholesterol: pork — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+
+Handling:
+
+- **Raw pork:** keep it cold and separate; cook to 145 °F (63 °C) and rest 3 minutes; wash hands and tools afterwards.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 3.5 oz raw tenderloin pork, fresh (100 g) | 100.0 | Pork, fresh, loin, tenderloin, separable lean only, raw (`10060`) | 2.17 | 2.170 |
+| 3 small red potatoes (200 g) | 200.0 | Potatoes, red, flesh and skin, raw (`11355`) | 0.14 | 0.280 |
+| 1 small apple (150 g) | 150.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.255 |
+| 1 tsp sugars, brown (5 g) | 5.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1/8 tsp cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| 1/4 tsp thyme, dried (0.3 g) | 0.3 | Spices, thyme, dried (`02042`) | 7.43 | 0.022 |
+| scant 1/4 tsp garlic powder (0.5 g) | 0.5 | Spices, garlic powder (`02020`) | 0.73 | 0.004 |
+| pinch pepper, black (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
+| scant 1/4 tsp salt, table (1 g) | 1.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 cup water, tap (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| **Whole batch** | **517** | | | **2.741** |
+| **Per serving (÷ 1)** | **≈ 517** | | | **2.741** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

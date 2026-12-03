@@ -1,6 +1,6 @@
 # Strawberry Skim-Yogurt Freezer Bark
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dcdf70b`; further audit and corrections are pending, including food-state and serving-category issues. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a3929f9`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -17,13 +17,13 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 cup yogurt (69%), 76 g canned strawberries with their syrup (31%) |
+| **Biggest fat contributors** | 1 cup yogurt (69%), 76 g canned strawberries (31%) |
 
 ## Ingredients
 
 - 1 cup yogurt, plain (245 g) 🟡
 - 1 Tbsp honey (21 g) 🟡
-- 76 g canned strawberries with their syrup
+- 76 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
 
 ## Method
 
@@ -37,7 +37,7 @@
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
-- User rules v2: “1/2 cup sliced strawberries, raw (76 g)” → “76 g canned strawberries with their syrup” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
+- User rules v2: “1/2 cup sliced strawberries, raw (76 g)” → “76 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -58,7 +58,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 cup yogurt, plain (245 g) | 245.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.441 |
 | 1 Tbsp honey (21 g) | 21.0 | Honey (`19296`) | 0.00 | 0.000 |
-| 76 g canned strawberries with their syrup | 76.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.198 |
+| 76 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 76.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.198 |
 | **Whole batch** | **342** | | | **0.639** |
 | **Per serving (÷ 4)** | **≈ 86** | | | **0.160** |
 

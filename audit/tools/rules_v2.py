@@ -106,17 +106,20 @@ GENERIC_SWAPS = {
                (r"\bCRIMINI\b", "canned mushroom")], [(r"\bCrimini\b", "Mushroom")], "fresh crimini mushrooms"),
     "11457": (_scaled("11461", 0.4, "canned spinach, drained (replaces fresh spinach)"),
               [(r"\b(?:baby |fresh )?spinach\b", "canned spinach")], [], "fresh spinach"),
-    "09316": (_same("09317", "canned strawberries with their syrup"),
+    "09316": (_same("09317", "canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)"),
               [(r"\bfresh strawberries\b", "canned strawberries"), (r"\bhulled,? (?:raw )?strawberries\b", "canned strawberries"),
                (r"\bwashed, hulled strawberries\b", "canned strawberries"), (r"\braw strawberries\b", "canned strawberries")], [], "fresh strawberries"),
-    "09318": (_same("09317", "canned strawberries with their syrup (drain and freeze them if the recipe needs frozen fruit)"),
+    "09318": (_same("09317", "canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) (replaces frozen strawberries)"),
               [(r"\bfrozen (?:unsweetened )?strawberries\b", "canned strawberries")], [], "frozen strawberries"),
-    "09050": (_same("09052", "canned blueberries with their syrup"), [(r"\b(?:fresh |raw )?blueberries\b", "canned blueberries")], [], "fresh blueberries"),
-    "09302": (_same("09304", "canned raspberries with their syrup"), [(r"\b(?:fresh |raw )?raspberries\b", "canned raspberries")], [], "fresh raspberries"),
+    "09050": (_same("09052", "canned blueberries, weighed WITH their syrup (fruit and syrup are used together; not drained)"), [(r"\b(?:fresh |raw )?blueberries\b", "canned blueberries")], [], "fresh blueberries"),
+    "09302": (_same("09304", "canned raspberries, weighed WITH their syrup (fruit and syrup are used together; not drained)"), [(r"\b(?:fresh |raw )?raspberries\b", "canned raspberries")], [], "fresh raspberries"),
     "09181": (_same("09176", "peeled ripe mango, cubed (replaces cantaloupe)"),
               [(r"\bcantaloupe\b", "mango"), (r"\bmelon\b", "mango")], [(r"\bCantaloupe\b", "Mango"), (r"\bMelon\b", "Mango")], "cantaloupe"),
     "11090": (_same("11477", "zucchini, diced (replaces broccoli)"),
               [(r"\bbroccoli florets\b", "diced zucchini"), (r"\bbroccoli\b", "zucchini")], [(r"\bBroccoli\b", "Zucchini")], "broccoli"),
+    "11092": (_same("11477", "zucchini, diced (replaces frozen broccoli)"),
+              [(r"\b(?:frozen )?(?:chopped )?broccoli florets\b", "diced zucchini"), (r"\b(?:frozen )?(?:chopped )?broccoli\b", "zucchini")],
+              [(r"\bBroccoli\b", "Zucchini")], "frozen broccoli"),
     "11135": (_same("11564", "turnip, peeled and cubed (replaces cauliflower)"),
               [(r"\bcauliflower florets\b", "turnip chunks"), (r"\bcauliflower\b", "turnip")], [(r"\bCauliflower\b", "Turnip")], "cauliflower"),
     "11252": (_same("11109", "green cabbage leaves (replaces lettuce)"),
@@ -126,7 +129,8 @@ GENERIC_SWAPS = {
 
 _HERB_NAME = {"02044": "basil", "02045": "dill", "02049": "thyme", "11297": "parsley", "11165": "cilantro", "11156": "chives"}
 _CLEANUP = [(r"\bdried dried\b", "dried"), (r"\bchopped dried\b", "dried"), (r"\bwashed,? (?:and )?canned\b", "canned"),
-            (r"\b(?<!dried )spearmint\b", "dried mint"), (r"\bdried mint \(dried mint\)", "dried mint (spearmint)")]
+            (r"\b(?<!dried )spearmint\b", "dried mint"), (r"\bdried mint \(dried mint\)", "dried mint (spearmint)"),
+            (r"\bcanned canned\b", "canned"), (r"\(replaces canned spinach\)", "(replaces fresh spinach)")]
 
 
 def _sub_all(pairs, s):

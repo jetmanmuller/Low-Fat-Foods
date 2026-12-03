@@ -193,3 +193,78 @@ ndb,usda_description,nfs_class,note
 09304,"Raspberries, canned, red, heavy syrup pack",SHELF,
 09525,"Cranberry sauce, whole, canned",SHELF,
 09079,"Cranberries, dried, sweetened",SHELF,
+01123,"Egg, whole, raw, fresh",COOK,whole egg: pasteurized eggs preferred; cook until yolk and white are firm / dish reaches 160 °F
+04053,"Oil, olive, salad or cooking",SHELF,
+05314,"Chicken breast, skinless, boneless, raw",COOK,raw poultry: separate board; cook to 165 °F
+08100,"Cereals, CREAM OF RICE, dry",COOK,
+08102,"Cereals, CREAM OF WHEAT, dry",COOK,
+08120,"Cereals, oats, dry",COOK,
+08172,"Cereals, farina, dry",COOK,
+08489,"Cereals, MALT-O-MEAL Maple & Brown Sugar, dry",COOK,
+09024,"Apricots, canned, juice pack",SHELF,
+09032,"Apricots, dried, sulfured",SHELF,dried fruit: sealed package; here it is cooked
+09072,"Cherries, sweet, canned, juice pack",SHELF,
+09291,"Plums, dried (prunes)",SHELF,dried fruit: sealed package; here it is cooked
+11028,"Bamboo shoots, canned",SHELF,
+11241,"Kohlrabi, raw",COOK,
+11280,"Okra, frozen",COOK,
+11430,"Radishes, oriental (daikon), raw",COOK,
+11435,"Rutabagas, raw",COOK,
+11439,"Sauerkraut, canned",SHELF,canned sauerkraut only (heat-processed); refrigerated raw/live sauerkraut is OUT
+11487,"Squash, butternut, frozen",COOK,
+11547,"Tomato puree, canned, no salt",SHELF,
+11603,"Jicama, raw",COOK,
+11729,"Beans, snap, green, canned, no salt, drained",SHELF,
+12063,"Nuts, almonds, dry roasted, no salt",SHELF-COND,"nuts: roasted, shelled, sealed package; baked or cooked into the dish"
+15015,"Fish, cod, Atlantic, raw",COOK,"raw fish: separate board; cook to 145 °F, flakes with a fork"
+15121,"Fish, tuna, light, canned in water",SHELF,intact can; heat through
+15261,"Fish, tilapia, raw",COOK,"raw fish: separate board; cook to 145 °F, flakes with a fork"
+16014,"Beans, black, raw (dry)",COOK,
+16049,"Beans, white, raw (dry)",COOK,
+16069,"Lentils, raw (dry)",COOK,
+16345,"Beans, pinto, canned, drained, rinsed",SHELF,
+16427,"Tofu, regular, calcium sulfate",COOK,"tofu: pasteurized, sealed; cook until steaming"
+18371,"Baking powder, low-sodium",SHELF,
+19165,"Cocoa, dry powder, unsweetened",SHELF,
+20044,"Rice, white, long-grain, raw",COOK,
+20050,"Rice, white, medium-grain, raw",COOK,
+20120,"Pasta, dry, enriched",COOK,
+01186,"Cheese, cream, fat free",SHELF,
+02031,"Spices, pepper, red or cayenne",COOK,dried spice
+04636,"Salad dressing, italian, fat-free",SHELF,shelf-stable bottled dressing; refrigerate after opening
+05062,"Chicken breast, skinless, boneless, raw",COOK,raw poultry: cook to 165 °F
+05710,"Turkey breast, meat only, raw",COOK,raw poultry: cook to 165 °F
+06183,"Soup, chicken broth, reduced sodium, ready to serve",SHELF,bring to a boil
+08038,"Cereals, GRAPE-NUTS",SHELF,
+08090,"Cereals, corn grits, dry",COOK,
+08104,"Cereals, farina / CREAM OF WHEAT quick, dry",COOK,
+08148,"Cereals, Shredded Wheat",SHELF,
+09219,"Tangerines (mandarin), canned, juice pack",SHELF,
+10060,"Pork tenderloin, lean, raw",COOK,raw pork: cook to 145 °F + 3 min rest
+10130,Canadian bacon,COOK,cured meat: heat until steaming (165 °F)
+11056,"Beans, snap, green, canned",SHELF,
+11311,"Peas, green, canned",SHELF,
+11329,"Peppers, hot chili, green, canned",SHELF,
+11771,"Corn, sweet, canned, no salt",SHELF,
+15033,"Fish, haddock, raw",COOK,raw fish: cook to 145 °F
+15066,"Fish, pollock, raw",COOK,raw fish: cook to 145 °F
+15149,"Shrimp, raw",COOK,"raw shellfish: cook until opaque, 145 °F"
+15172,"Scallop, raw",COOK,"raw shellfish: cook until opaque and firm, 145 °F"
+16018,"Beans, black turtle, canned",SHELF,
+16051,"Beans, white, canned",SHELF,
+16123,Soy sauce (shoyu),SHELF,
+18001,"Bagels, plain",SHELF,
+18029,"Bread, french or vienna",SHELF,
+18075,"Bread, whole-wheat",SHELF,
+18258,"English muffins, plain",SHELF,
+18266,"English muffins, whole-wheat",SHELF,
+18363,"Tortillas, corn",SHELF,
+18370,"Baking powder, double-acting",SHELF,
+19034,"Popcorn, air-popped",SHELF,
+19047,"Pretzels, hard",SHELF,
+19235,"Pudding, chocolate, fat free, ready-to-eat",SHELF,"sealed, refrigerated pudding cups"
+19297,Jams and preserves,SHELF,
+19345,"Chocolate syrup, lite",SHELF,
+19816,"Rice cakes, plain",SHELF,
+20080,"Wheat flour, whole-grain",COOK,
+42304,"Cheese, mozzarella, nonfat",SHELF,

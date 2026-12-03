@@ -1,0 +1,66 @@
+# Cottage Cheese & Pineapple Whole-Wheat Toast with Skim Milk
+
+> **Interim v2 snapshot:** Pinned to Agent E commit `a3929f9`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.742 g total fat** per serving · saturated fat 0.57 g · cholesterol 12.8 mg
+
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
+
+| | |
+|---|---|
+| **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
+| **Servings** | 1 — 1 toast + 1 cup milk |
+| **One serving is** | 1/1 of the whole batch (≈ 510 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 1.26 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Proposed by** | Agent B (B17, v2) |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 1 slice whole-wheat bread (32 g) (64%), 1/2 cup nonfat cottage cheese (113 g) (19%), 1 cup milk (11%) |
+
+## Ingredients
+
+- 1 slice whole-wheat bread (32 g)
+- 1/2 cup nonfat cottage cheese (113 g)
+- 1/2 cup canned in juice pineapple, canned (120 g)
+- pinch cinnamon, ground (0.2 g)
+- 1 cup milk, nonfat (245 g)
+
+## Method
+
+1. Toast the bread. Top with the cottage cheese, the drained pineapple and a pinch of cinnamon. Serve with a glass of cold skim milk.
+
+## Label checks (when shopping)
+
+- **1/2 cup nonfat cottage cheese (113 g)** — NONFAT (fat-free) cottage cheese, 0 g fat — 1% cottage cheese is about 1 g fat/100 g
+- **1/2 cup canned in juice pineapple** — pineapple packed in 100% juice, 0 g fat
+- **1 cup milk** — fat free / skim, 0 g total fat
+
+## Notes
+
+- Proposer's double-check notes: nonfat cottage cheese: soft cheese; must be pasteurized
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
+
+Handling:
+
+- **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 1 slice whole-wheat bread (32 g) | 32.0 | Bread, whole-wheat, commercially prepared (`18075`) | 3.50 | 1.120 |
+| 1/2 cup nonfat cottage cheese (113 g) | 113.0 | Cheese, cottage, nonfat, uncreamed, dry, large or small curd (`01014`) | 0.29 | 0.328 |
+| 1/2 cup canned in juice pineapple, canned (120 g) | 120.0 | Pineapple, canned, juice pack, solids and liquids (`09268`) | 0.08 | 0.096 |
+| pinch cinnamon, ground (0.2 g) | 0.2 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.002 |
+| 1 cup milk, nonfat (245 g) | 245.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.196 |
+| **Whole batch** | **510** | | | **1.742** |
+| **Per serving (÷ 1)** | **≈ 510** | | | **1.742** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

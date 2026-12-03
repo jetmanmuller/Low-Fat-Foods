@@ -1,6 +1,6 @@
 # Strawberry-Milk Pops
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dcdf70b`; further audit and corrections are pending, including food-state and serving-category issues. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a3929f9`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -17,12 +17,12 @@
 | **Proposed by** | Agent D (D16) |
 | **Original source** | Agent D, issue #1 comment D16 |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 120 g canned strawberries with their syrup (62%), 240 g (1 cup) fat-free milk (38%) |
+| **Biggest fat contributors** | 120 g canned strawberries (62%), 240 g (1 cup) fat-free milk (38%) |
 
 ## Ingredients
 
 - 240 g (1 cup) fat-free milk
-- 120 g canned strawberries with their syrup
+- 120 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
 - 20 g (1 Tbsp + 2 tsp) white sugar
 - 30 g (2 Tbsp) water for cooking the strawberries
 
@@ -41,7 +41,7 @@
 - Neutropenia: “20 g (1 Tbsp) honey” → “20 g (1 Tbsp + 2 tsp) white sugar” (USDA `19335`).
 - Neutropenia: added “30 g (2 Tbsp) water for cooking the strawberries” (USDA `14411`), used in the cooking step.
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
-- User rules v2: “120 g hulled raw strawberries” → “120 g canned strawberries with their syrup” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
+- User rules v2: “120 g hulled raw strawberries” → “120 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -58,7 +58,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 240 g (1 cup) fat-free milk | 240.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.192 |
-| 120 g canned strawberries with their syrup | 120.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.312 |
+| 120 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 120.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.312 |
 | 20 g (1 Tbsp + 2 tsp) white sugar | 20.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 30 g (2 Tbsp) water for cooking the strawberries | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **410** | | | **0.504** |

@@ -6,6 +6,8 @@
 >
 > **V2-1 Pass line.** Estimated fat per serving, counted at the higher of the cooked and dry bases (rule 11), must be **≤ 3.0 g for a meal** or **≤ 1.0 g for a snack, dessert, side, sauce, condiment, drink or side-portion soup**. A meal is a recipe in `breakfast`, `mains` or `soups-and-stews` that is served as a meal. "At most" means exactly 3.00 g or 1.00 g passes. A recipe can set `course="meal"` or `course="snack"` explicitly. Each page shows the fat budget left, and a whole plate (main + side + sauce) should stay within 3 g.
 >
+> **V2-1a Both bases, in both directions (C23).** A cooked legume or grain is also counted at its dry USDA value ÷ yield (rule 11). A **dry** input is now also counted at its cooked USDA value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). The higher number is the one that has to pass. Example: 75 g dry pasta is 1.13 g on the dry entry but 1.74 g on the cooked entry.
+>
 > **V2-2 Tiers.** 🟢 TRACE below 0.10 g · ✅ PASS within the limit · ⚠️ at 80 % of the limit or more.
 >
 > **V2-3 Ingredient-type bans are lifted** (rule 1 below is history). Oils, lean meat, poultry, fish, whole eggs, nuts, seeds, cheese, cocoa and avocado can be used within the gram limit. The person has ultra-high cholesterol, so every page shows saturated fat and cholesterol. Meat, fish, whole egg/yolk, butter, lard, cream, regular cheese, coconut and palm go on the double-check list automatically. Only the database-zero proxy rule remains: egg substitute and frozen whites are audited as fresh whites, 01124.

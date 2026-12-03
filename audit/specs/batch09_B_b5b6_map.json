@@ -1,0 +1,115 @@
+{
+ "Crimini Mushroom Gravy (fat-free, no broth)": {
+  "category": "sauces-and-condiments",
+  "slug": "mushroom-gravy-canned",
+  "title": "Mushroom Gravy (canned mushrooms, fat-free, no broth)"
+ },
+ "Caramelized-Onion Gravy (water-caramelized, no butter)": {
+  "category": "sauces-and-condiments",
+  "slug": "caramelized-onion-gravy"
+ },
+ "Smothered Baked Potato with Crimini Gravy": {
+  "category": "mains",
+  "slug": "smothered-baked-potato-mushroom-gravy",
+  "title": "Smothered Baked Potato with Mushroom Gravy"
+ },
+ "Broccoli & Skim 'Cheese-less' Sauce Baked Potato": {
+  "category": "mains",
+  "slug": "zucchini-skim-sauce-baked-potato",
+  "title": "Zucchini & Skim 'Cheese-less' Sauce Baked Potato"
+ },
+ "Salt & Vinegar Baked Potato Crisps (no oil)": {
+  "category": "snacks",
+  "slug": "salt-and-vinegar-baked-potato-crisps"
+ },
+ "Smoky Crimini 'Jerky' Chips": {
+  "skip": "needs fresh crimini slices (not easy to scrub clean, #User 2026-12-03); canned mushrooms do not crisp"
+ },
+ "Toasted Garlic-Onion Corn Flake Snack Mix": {
+  "category": "snacks",
+  "slug": "garlic-onion-corn-flake-snack-mix"
+ },
+ "Jicama Oven Fries": {
+  "category": "sides-and-salads",
+  "slug": "jicama-oven-fries"
+ },
+ "Hot & Sour Soup (no tofu, egg-white ribbons)": {
+  "category": "soups-and-stews",
+  "slug": "hot-and-sour-soup-egg-white-ribbons",
+  "title": "Hot & Sour Soup (egg-white ribbons)"
+ },
+ "Crimini Mushroom 'Risotto' (skim milk, no butter or cheese)": {
+  "category": "mains",
+  "slug": "mushroom-risotto-skim-milk",
+  "title": "Mushroom 'Risotto' (canned mushrooms, skim milk, no butter or cheese)"
+ },
+ "Southern Okra & Tomato Stew (no bacon)": {
+  "category": "soups-and-stews",
+  "slug": "southern-okra-tomato-stew"
+ },
+ "Braised Butternut Squash in Quick Tomato Sauce": {
+  "category": "sides-and-salads",
+  "slug": "braised-butternut-tomato-sauce"
+ },
+ "Rutabaga-Potato Mash": {
+  "category": "sides-and-salads",
+  "slug": "rutabaga-potato-mash"
+ },
+ "Sauerkraut, Apple & Potato Skillet": {
+  "category": "sides-and-salads",
+  "slug": "sauerkraut-apple-potato-skillet"
+ },
+ "Simmered Daikon with Ginger & Scallion (nimono-style)": {
+  "category": "sides-and-salads",
+  "slug": "simmered-daikon-ginger-scallion"
+ },
+ "Steamed Kohlrabi & Carrot Coins with Dill": {
+  "category": "sides-and-salads",
+  "slug": "steamed-kohlrabi-carrot-coins-dill"
+ },
+ "Cream of Rice with Stewed Prunes": {
+  "category": "breakfast",
+  "slug": "cream-of-rice-stewed-prunes"
+ },
+ "Maple-Brown-Sugar Hot Wheat Cereal with Warm Cinnamon Pears": {
+  "category": "breakfast",
+  "slug": "hot-wheat-cereal-cinnamon-pears"
+ },
+ "Pumpkin-Pie Farina": {
+  "category": "breakfast",
+  "slug": "pumpkin-pie-farina"
+ },
+ "Ginger-Scallion Congee (plain rice porridge)": {
+  "skip": "duplicate of savory-rice-congee-with-ginger-and-scallion (B, already published)"
+ },
+ "Maple-Cinnamon Baked Sweet Potato Breakfast Bowl": {
+  "skip": "duplicate of maple-cinnamon-breakfast-sweet-potato (B, already published)"
+ },
+ "Warm Skim-Milk Rice Pudding with Raisins": {
+  "skip": "duplicate of cinnamon-raisin skim-milk rice pudding (already published)"
+ },
+ "Warm Pineapple Tapioca": {
+  "category": "desserts",
+  "slug": "warm-pineapple-tapioca"
+ },
+ "Stewed Prune & Apricot Compote": {
+  "category": "desserts",
+  "slug": "stewed-prune-apricot-compote"
+ },
+ "Cranberry-Glazed Baked Pears": {
+  "category": "desserts",
+  "slug": "cranberry-glazed-baked-pears"
+ },
+ "Sweet Cherry Kissel (cornstarch fruit pudding)": {
+  "category": "desserts",
+  "slug": "sweet-cherry-kissel"
+ },
+ "Apricot-Yogurt Fool (cooked apricot, cold yogurt)": {
+  "category": "desserts",
+  "slug": "apricot-yogurt-fool"
+ },
+ "Cinnamon-Molasses Baked Apples": {
+  "category": "desserts",
+  "slug": "cinnamon-molasses-baked-apples"
+ }
+}

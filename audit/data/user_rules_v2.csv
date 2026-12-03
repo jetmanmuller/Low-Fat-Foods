@@ -43,3 +43,12 @@ ndb,description,rule,reason
 19296,"Honey",CHECK,other ingredient: raw/unpasteurized honey is a common neutropenia exclusion — buy pasteurized
 01118,"Yogurt, plain, skim milk",CHECK,other ingredient: live-culture yogurt is restricted by some neutropenia diets
 01314,"Yogurt, Greek, nonfat (Chobani)",CHECK,other ingredient: live-culture yogurt is restricted by some neutropenia diets
+11092,"Broccoli, frozen, chopped, unprepared",NO,florets cannot be scrubbed clean; frozen does not change that
+11280,"Okra, frozen, unprepared",CHECK,borderline produce: frozen okra was not scrubbed at home (fuzzy pods)
+09072,"Cherries, sweet, canned, juice pack",OK,canned fruit
+12063,"Nuts, almonds, dry roasted, without salt added",CHECK,other ingredient: some neutropenic diets restrict nuts — choose roasted shelled packaged nuts and bake them in
+16427,"Tofu, raw, regular, prepared with calcium sulfate",CHECK,other ingredient: some centers require pasteurized tofu and cooking it through
+15121,"Fish, tuna, light, canned in water",CHECK,other ingredient: fish adds cholesterol; canned light tuna — ask the care team about mercury and sodium
+01256,"Yogurt, Greek, plain, nonfat",CHECK,other ingredient: live-culture yogurt is restricted by some neutropenia diets
+10130,"Canadian bacon, unprepared",CHECK,other ingredient: cured meat (pork) — cholesterol and sodium; some neutropenic diets restrict deli/cured meats even when heated
+15149,"Crustaceans, shrimp, raw",CHECK,other ingredient: shrimp is high in dietary cholesterol (≈ 190 mg/100 g raw) even though it is low in fat

@@ -1,6 +1,6 @@
 # Banana-Strawberry 'Nice Cream'
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dcdf70b`; further audit and corrections are pending, including food-state and serving-category issues. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a3929f9`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -18,13 +18,13 @@ Soft-serve texture from frozen fruit alone — no cocoa, no whipped topping.
 | **Fat budget left** | 0.65 g of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent C (C2) (Recipe 8, plain alternative) — auditor-revised |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 medium bananas (75%), 75 g canned strawberries with their syrup (drain and freeze them if the recipe needs frozen fruit) (19%), 1/3 cup fat-free (skim) milk (6%) |
+| **Biggest fat contributors** | 2 medium bananas (75%), 75 g canned strawberries (19%), 1/3 cup fat-free (skim) milk (6%) |
 
 ## Ingredients
 
 - 2 medium bananas, sliced and frozen
 - 1/3 cup fat-free (skim) milk
-- 75 g canned strawberries with their syrup (drain and freeze them if the recipe needs frozen fruit)
+- 75 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) (replaces frozen strawberries)
 - 1/2 tsp vanilla extract
 
 ## Method
@@ -46,7 +46,7 @@ Frozen banana's pectin whips into a creamy texture; strawberries add tartness an
 - Cocoa powder (13.7 g fat/100 g) and 'fat-free' whipped topping (5 g fat/100 g; hydrogenated oils) removed — both hard-banned.
 - Yield drops from 5 to 3 half-cups without the whipped topping.
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
-- User rules v2: “1/2 cup frozen unsweetened strawberries” → “75 g canned strawberries with their syrup (drain and freeze them if the recipe needs frozen fruit)” (USDA `09317`); frozen strawberries is not easy to scrub clean. Fat recomputed.
+- User rules v2: “1/2 cup frozen unsweetened strawberries” → “75 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) (replaces frozen strawberries)” (USDA `09317`); frozen strawberries is not easy to scrub clean. Fat recomputed.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -64,7 +64,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 2 medium bananas, sliced and frozen | 236.0 | Bananas, raw (`09040`) | 0.33 | 0.779 |
 | 1/3 cup fat-free (skim) milk | 82.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.066 |
-| 75 g canned strawberries with their syrup (drain and freeze them if the recipe needs frozen fruit) | 75.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.195 |
+| 75 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) (replaces frozen strawberries) | 75.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.195 |
 | 1/2 tsp vanilla extract | 2.1 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | **Whole batch** | **395** | | | **1.041** |
 | **Per serving (÷ 3)** | **≈ 132** | | | **0.347** |

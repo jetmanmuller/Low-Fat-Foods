@@ -1,0 +1,70 @@
+# Black Bean Potato Tomato Chili with Rice
+
+> **Interim v2 snapshot:** Pinned to Agent E commit `a3929f9`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.126 g total fat** per serving (cooked/dry cross-check; as-listed basis 2.054 g) · saturated fat 0.46 g · cholesterol 0.0 mg
+
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
+
+| | |
+|---|---|
+| **Category** | Soups & Stews — counts as a meal (limit ≤ 3 g) |
+| **Servings** | 1 — entire recipe; no extras |
+| **One serving is** | 1/1 of the whole batch (≈ 810 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.87 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Proposed by** | Agent A (A51–A53, v2), black-bean-potato-tomato-chili-rice |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/68a9e45e-low-fat-foods/research/data/agent-a-v2-recipes.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 70 g dry black beans (48%), 200 g canned tomatoes in juice (24%), 40 g white long-grain rice (dry) (13%) |
+
+## Ingredients
+
+- 70 g dry black beans
+- 40 g white long-grain rice (dry)
+- 200 g canned tomatoes in juice, no salt added
+- 150 g potato with skin (raw weight)
+- 50 g onion, peeled
+- 0.5 g cumin seed
+- 300 g water
+
+## Method
+
+1. Soak and boil dry beans until tender; discard soaking and preparation water. Cook and drain rice separately. Simmer vegetables, tomatoes, cumin and 300 g water until tender; add all beans, heat through and serve over all rice.
+
+## Label checks (when shopping)
+
+- **200 g canned tomatoes in juice** — no-salt-added canned tomatoes, 0 g fat, no oil
+
+## Notes
+
+- Proposer's double-check notes: dry beans and fiber tolerance · onion · canned tomatoes acidity
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
+
+Handling:
+
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 70 g dry black beans | 70.0 | Beans, black, mature seeds, raw (`16014`) | 1.42 | 0.994 |
+| 40 g white long-grain rice (dry) | 40.0 | Rice, white, long-grain, regular, raw, enriched (`20044`) | 0.66 | 0.264 |
+| 200 g canned tomatoes in juice, no salt added | 200.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.500 |
+| 150 g potato with skin (raw weight) | 150.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.135 |
+| 50 g onion, peeled | 50.0 | Onions, raw (`11282`) | 0.10 | 0.050 |
+| 0.5 g cumin seed | 0.5 | Spices, cumin seed (`02014`) | 22.27 | 0.111 |
+| 300 g water | 300.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **810** | | | **2.054** |
+| **Per serving (÷ 1)** | **≈ 810** | | | **2.054** |
+
+**Cooked/dry cross-check:** 2.126 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

@@ -46,7 +46,8 @@ def soup_steps(ingredients, finisher):
 
 def soup(slug, title, ingredients, summary="", flavor="", origin="Agent A (A7)", servings=4,
          serving_desc="1 bowl (≈ 1½ cups)", category="soups-and-stews", steps=None, finisher=VINEGAR,
-         notes=None, changes=None):
+         notes=None, changes=None, course="snack"):
+    # A57: A's batch02 soups were proposed as light side servings, not complete meals -> 1 g limit.
     ings = list(ingredients) + [WATER(), SALT, PEPPER, finisher]
     return Recipe(
         slug=slug, title=title, category=category, servings=servings, serving_desc=serving_desc,
@@ -54,7 +55,9 @@ def soup(slug, title, ingredients, summary="", flavor="", origin="Agent A (A7)",
         steps=steps or soup_steps(ingredients, finisher), flavor=flavor,
         changes=changes or [f"Added salt, ⅛ tsp black pepper and {finisher.text.split(',')[0].lower()} for flavor "
                             f"(+≈ 0.01 g fat per batch)."],
-        notes=notes or [],
+        notes=(notes or []) + ["Agent A proposed this soup as a light bowl to pair with other food, not a complete "
+                               "meal (A57). Count its fat toward the plate's 3 g."],
+        course=course,
     )
 
 

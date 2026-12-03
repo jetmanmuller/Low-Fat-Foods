@@ -1,6 +1,6 @@
 # Skim Strawberry-Banana Smoothie
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dcdf70b`; further audit and corrections are pending, including food-state and serving-category issues. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a3929f9`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -17,12 +17,12 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 medium (50%), 76 g canned strawberries with their syrup (25%), 1 cup skim milk (245 g) (25%) |
+| **Biggest fat contributors** | 1 medium (50%), 76 g canned strawberries (25%), 1 cup skim milk (245 g) (25%) |
 
 ## Ingredients
 
 - 1 cup skim milk (245 g)
-- 76 g canned strawberries with their syrup
+- 76 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
 - 1 medium, frozen bananas, raw (118 g)
 - 1 tsp honey (7 g) 🟡
 
@@ -37,7 +37,7 @@
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
-- User rules v2: “1/2 cup strawberries, raw (76 g)” → “76 g canned strawberries with their syrup” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
+- User rules v2: “1/2 cup strawberries, raw (76 g)” → “76 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -57,7 +57,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 cup skim milk (245 g) | 245.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.196 |
-| 76 g canned strawberries with their syrup | 76.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.198 |
+| 76 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 76.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.198 |
 | 1 medium, frozen bananas, raw (118 g) | 118.0 | Bananas, raw (`09040`) | 0.33 | 0.389 |
 | 1 tsp honey (7 g) | 7.0 | Honey (`19296`) | 0.00 | 0.000 |
 | **Whole batch** | **446** | | | **0.783** |

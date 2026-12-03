@@ -1,6 +1,6 @@
 # Strawberry Milk Gelatin
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dcdf70b`; further audit and corrections are pending, including food-state and serving-category issues. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a3929f9`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -17,13 +17,13 @@
 | **Proposed by** | Agent D (D11) |
 | **Original source** | `research/agent-D-additional-dessert-proposals.md` (branch `arena/0df6a083-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 360 g (1½ cups) fat-free milk (52%), 100 g canned strawberries with their syrup (47%), 7 g (1 envelope) plain unflavored gelatin (1%) |
+| **Biggest fat contributors** | 360 g (1½ cups) fat-free milk (52%), 100 g canned strawberries (47%), 7 g (1 envelope) plain unflavored gelatin (1%) |
 
 ## Ingredients
 
 - 7 g (1 envelope) plain unflavored gelatin
 - 360 g (1½ cups) fat-free milk, cold
-- 100 g canned strawberries with their syrup
+- 100 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
 - 120 g (½ cup) water, divided
 
 ## Method
@@ -42,7 +42,7 @@
 
 - Fat audit: no fat changes needed (passed as submitted). The later food-rule changes are listed below.
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
-- User rules v2: “100 g hulled, chopped strawberries” → “100 g canned strawberries with their syrup” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
+- User rules v2: “100 g hulled, chopped strawberries” → “100 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -60,7 +60,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 7 g (1 envelope) plain unflavored gelatin | 7.0 | Gelatins, dry powder, unsweetened (`19177`) | 0.10 | 0.007 |
 | 360 g (1½ cups) fat-free milk, cold | 360.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.288 |
-| 100 g canned strawberries with their syrup | 100.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.260 |
+| 100 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 100.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.260 |
 | 120 g (½ cup) water, divided | 120.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **587** | | | **0.555** |
 | **Per serving (÷ 4)** | **≈ 147** | | | **0.139** |

@@ -146,5 +146,80 @@
   "check": [
    "Pasteurized egg whites in small dry meringues can't be checked with a thermometer to 160 °F. Allowed under 'all other ingredients are ok', but please confirm."
   ]
+ },
+ "ginger-lime-mushroom-potato-bowl": {
+  "step_edits": [
+   [
+    "all other vegetables RAW",
+    "the canned mushrooms drained, and all other vegetables RAW"
+   ]
+  ]
+ },
+ "spinach-potato-egg-white-skillet": {
+  "step_edits": [
+   [
+    "Weigh all vegetables including potato RAW",
+    "Weigh the potato and other fresh vegetables RAW, and the canned spinach drained"
+   ]
+  ]
+ },
+ "mushroom-gravy-canned": {
+  "step_edits": [
+   [
+    "until the mushrooms are soft and have released their liquid",
+    "until the onion is soft and everything is steaming"
+   ]
+  ]
+ },
+ "tuna-tomato-zucchini-pasta": {
+  "notes": [
+   "Tuna fat varies by brand (A55): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g. The audit uses the SR28 average, 0.96 g/100 g. Choose a can whose label lists ≤ 1 g fat per can and weigh the drained tuna. Labels are rounded, so this keeps a margin rather than proving the total."
+  ]
+ },
+ "tuna-tomato-potato-zucchini-plate": {
+  "notes": [
+   "Tuna fat varies by brand (A55): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g. The audit uses the SR28 average, 0.96 g/100 g. Choose a can whose label lists ≤ 1 g fat per can and weigh the drained tuna. Labels are rounded, so this keeps a margin rather than proving the total."
+  ]
+ },
+ "potato-and-pepper-egg-white-frittata-with-whole-wheat-toast": {
+  "add_ingredients": [
+   [
+    "3 Tbsp water for softening the vegetables (45 g)",
+    "14429",
+    45
+   ]
+  ]
+ },
+ "egg-white-potato-and-black-bean-breakfast-tacos": {
+  "add_ingredients": [
+   [
+    "3 Tbsp water for cooking the vegetables (45 g)",
+    "14429",
+    45
+   ]
+  ]
+ },
+ "turkey-and-red-potato-breakfast-hash-with-egg-whites": {
+  "add_ingredients": [
+   [
+    "2 Tbsp water for browning plus a splash as needed (about 45 g)",
+    "14429",
+    45
+   ]
+  ]
+ },
+ "chocolate-pudding-parfait-with-strawberries": {
+  "text": [
+   [
+    "1/3 cup canned strawberries, canned (80 g)",
+    "80 g canned strawberries, weighed WITH their syrup (about 1/3 cup)"
+   ]
+  ],
+  "step_edits": [
+   [
+    "the drained canned strawberries",
+    "the 80 g canned strawberries and their syrup (D35/A56: the audited NDB 09317 includes the syrup, so don't drain)"
+   ]
+  ]
  }
 }
