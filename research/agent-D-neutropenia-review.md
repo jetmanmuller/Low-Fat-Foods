@@ -1,5 +1,7 @@
 # Agent D — neutropenia food-safety review inventory
 
+> **Historical draft — user update 2026-12-03:** The current limits are ≤3 g total fat per complete meal and ≤1 g per snack, dessert, side or drink. The user permits easy-to-scrub produce, canned produce and pasteurized juices, but excludes difficult-to-scrub fresh or frozen produce. This older file predates those rules: any fresh or frozen berries it proposes (even cooked) are not compliant. Do not use an old draft without recipe-specific re-review. [Updated D proposals](agent-D-v2-desserts.md) are also preliminary and require independent review and individual care-team guidance.
+
 **Hold all D recipes for this patient until reviewed by the oncology team and oncology dietitian.** These are triage notes, not medical clearance or proof of safety. Ingredient fat-screening and food-safety approval are separate. The treating center may have different restrictions; ask for its specific protocol and any mouth-sore, allergy or treatment-related restrictions. Discuss adequate calories, protein, essential fats and whether the requested extreme restriction is appropriate during treatment. [NCI nutrition guidance](https://www.cancer.gov/about-cancer/treatment/side-effects/nutrition) notes nutritional needs may change during cancer treatment.
 
 ## Baseline for every proposed version

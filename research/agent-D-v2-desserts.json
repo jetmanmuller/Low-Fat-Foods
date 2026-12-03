@@ -1,0 +1,463 @@
+{
+  "status": "PROPOSAL - awaiting E audit and individual care-team advice",
+  "standard": "2026-12-03: snack or dessert <=1 g fat per complete serving",
+  "data_source": "USDA SR28, FOOD_DES and NUT_DATA nutrient 204 total fat, 606 saturated fat, 601 cholesterol; generic unrounded summation estimates, not product assays",
+  "recipes": [
+    {
+      "id": "D-v2-01",
+      "name": "Dark cocoa vanilla pudding",
+      "servings": 4,
+      "category": "snack",
+      "ingredients": [
+        {
+          "ndb": "01085",
+          "grams": 480,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "saturated_fat_g_per_100g": 0.056,
+          "cholesterol_mg_per_100g": 2.0
+        },
+        {
+          "ndb": "19165",
+          "grams": 8,
+          "description": "Cocoa, dry powder, unsweetened",
+          "fat_g_per_100g": 13.7,
+          "saturated_fat_g_per_100g": 8.07,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "20027",
+          "grams": 20,
+          "description": "Cornstarch",
+          "fat_g_per_100g": 0.05,
+          "saturated_fat_g_per_100g": 0.009,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "19335",
+          "grams": 25,
+          "description": "Sugars, granulated",
+          "fat_g_per_100g": 0.0,
+          "saturated_fat_g_per_100g": 0.0,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "02050",
+          "grams": 2,
+          "description": "Vanilla extract",
+          "fat_g_per_100g": 0.06,
+          "saturated_fat_g_per_100g": 0.01,
+          "cholesterol_mg_per_100g": 0.0
+        }
+      ],
+      "method": "Whisk cornstarch and cocoa into some cold milk. Add remaining milk and sugar. Heat while stirring, bring to a full boil for one minute; stir in vanilla. Divide equally, serve warm or chill promptly.",
+      "double_check": [
+        "Pasteurized skim milk; cocoa powder may vary in fat; use a matching product."
+      ],
+      "estimates_per_serving": {
+        "fat_g": 0.3728,
+        "saturated_fat_g": 0.2291,
+        "cholesterol_mg": 2.4
+      }
+    },
+    {
+      "id": "D-v2-02",
+      "name": "Apple, oat and almond crisp",
+      "servings": 4,
+      "category": "snack",
+      "ingredients": [
+        {
+          "ndb": "09003",
+          "grams": 400,
+          "description": "Apples, raw, with skin",
+          "fat_g_per_100g": 0.17,
+          "saturated_fat_g_per_100g": 0.028,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "08120",
+          "grams": 24,
+          "description": "Cereals, oats, regular and quick, not fortified, dry",
+          "fat_g_per_100g": 6.52,
+          "saturated_fat_g_per_100g": 1.11,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "12063",
+          "grams": 2,
+          "description": "Nuts, almonds, dry roasted, without salt added",
+          "fat_g_per_100g": 52.54,
+          "saturated_fat_g_per_100g": 4.092,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "02010",
+          "grams": 0.5,
+          "description": "Spices, cinnamon, ground",
+          "fat_g_per_100g": 1.24,
+          "saturated_fat_g_per_100g": 0.345,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "19335",
+          "grams": 10,
+          "description": "Sugars, granulated",
+          "fat_g_per_100g": 0.0,
+          "saturated_fat_g_per_100g": 0.0,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "14411",
+          "grams": 80,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "saturated_fat_g_per_100g": 0.0,
+          "cholesterol_mg_per_100g": 0.0
+        }
+      ],
+      "method": "Scrub whole unblemished apples under running water before coring and cutting. Combine apple, water, sugar and cinnamon in a covered baking dish; bake at 350\u00b0F until tender. Sprinkle the precisely weighed oats and finely chopped dry-roasted almonds evenly over the fruit; bake uncovered until cooked and lightly golden, about 10 minutes, checking often. Divide fruit and topping equally.",
+      "double_check": [
+        "Dry-roasted almonds and their safe storage/handling; nut allergy. Oats and nut products vary in fat; use matching products."
+      ],
+      "estimates_per_serving": {
+        "fat_g": 0.82545,
+        "saturated_fat_g": 0.11549125,
+        "cholesterol_mg": 0.0
+      }
+    },
+    {
+      "id": "D-v2-03",
+      "name": "Small vanilla celebration cake with one whole egg",
+      "servings": 8,
+      "category": "snack",
+      "ingredients": [
+        {
+          "ndb": "01123",
+          "grams": 50,
+          "description": "Egg, whole, raw, fresh",
+          "fat_g_per_100g": 9.51,
+          "saturated_fat_g_per_100g": 3.126,
+          "cholesterol_mg_per_100g": 372.0
+        },
+        {
+          "ndb": "20081",
+          "grams": 70,
+          "description": "Wheat flour, white, all-purpose, enriched, bleached",
+          "fat_g_per_100g": 0.98,
+          "saturated_fat_g_per_100g": 0.155,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "01085",
+          "grams": 120,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "saturated_fat_g_per_100g": 0.056,
+          "cholesterol_mg_per_100g": 2.0
+        },
+        {
+          "ndb": "19335",
+          "grams": 60,
+          "description": "Sugars, granulated",
+          "fat_g_per_100g": 0.0,
+          "saturated_fat_g_per_100g": 0.0,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "18371",
+          "grams": 3,
+          "description": "Leavening agents, baking powder, low-sodium",
+          "fat_g_per_100g": 0.4,
+          "saturated_fat_g_per_100g": 0.073,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "02050",
+          "grams": 3,
+          "description": "Vanilla extract",
+          "fat_g_per_100g": 0.06,
+          "saturated_fat_g_per_100g": 0.01,
+          "cholesterol_mg_per_100g": 0.0
+        }
+      ],
+      "method": "Use 50 g liquid whole egg excluding shell, preferably from a pasteurized product; whisk thoroughly with sugar, milk and vanilla. Fold in flour and low-sodium baking powder, transfer to a parchment-lined small baking dish. Bake at 350\u00b0F until the center reaches at least 160\u00b0F and a clean thermometer confirms it; cool, cut into eight equal pieces. Do not sample raw batter. This is an untested recipe; size and time vary.",
+      "double_check": [
+        "Whole egg/yolk contains cholesterol; ask whether its small allocated quantity fits the treatment plan. Pasteurized egg product and safe handling of egg and raw flour."
+      ],
+      "estimates_per_serving": {
+        "fat_g": 0.69385,
+        "saturated_fat_g": 0.21764875,
+        "cholesterol_mg": 23.55
+      }
+    },
+    {
+      "id": "D-v2-04",
+      "name": "Chocolate pumpkin yogurt swirl",
+      "servings": 4,
+      "category": "snack",
+      "ingredients": [
+        {
+          "ndb": "11424",
+          "grams": 200,
+          "description": "Pumpkin, canned, without salt",
+          "fat_g_per_100g": 0.28,
+          "saturated_fat_g_per_100g": 0.146,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "01118",
+          "grams": 240,
+          "description": "Yogurt, plain, skim milk, 13 grams protein per 8 ounce",
+          "fat_g_per_100g": 0.18,
+          "saturated_fat_g_per_100g": 0.116,
+          "cholesterol_mg_per_100g": 2.0
+        },
+        {
+          "ndb": "19165",
+          "grams": 8,
+          "description": "Cocoa, dry powder, unsweetened",
+          "fat_g_per_100g": 13.7,
+          "saturated_fat_g_per_100g": 8.07,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "19335",
+          "grams": 16,
+          "description": "Sugars, granulated",
+          "fat_g_per_100g": 0.0,
+          "saturated_fat_g_per_100g": 0.0,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "14411",
+          "grams": 40,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "saturated_fat_g_per_100g": 0.0,
+          "cholesterol_mg_per_100g": 0.0
+        }
+      ],
+      "method": "Whisk cocoa, sugar and measured water into canned plain pumpkin; heat to a simmer while stirring and simmer 2 minutes. Cool promptly in a shallow container under refrigeration; fold in commercial plain skim-milk yogurt made from pasteurized milk and divide equally. Do not add toppings.",
+      "double_check": [
+        "Live-culture yogurt, despite pasteurized milk: confirm with oncology team; use a refrigerated, intact labeled product."
+      ],
+      "estimates_per_serving": {
+        "fat_g": 0.522,
+        "saturated_fat_g": 0.304,
+        "cholesterol_mg": 1.2
+      }
+    },
+    {
+      "id": "D-v2-05",
+      "name": "Pineapple-oat crumble cups",
+      "servings": 4,
+      "category": "snack",
+      "ingredients": [
+        {
+          "ndb": "09268",
+          "grams": 320,
+          "description": "Pineapple, canned, juice pack, solids and liquids",
+          "fat_g_per_100g": 0.08,
+          "saturated_fat_g_per_100g": 0.006,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "08120",
+          "grams": 24,
+          "description": "Cereals, oats, regular and quick, not fortified, dry",
+          "fat_g_per_100g": 6.52,
+          "saturated_fat_g_per_100g": 1.11,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "02010",
+          "grams": 0.5,
+          "description": "Spices, cinnamon, ground",
+          "fat_g_per_100g": 1.24,
+          "saturated_fat_g_per_100g": 0.345,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "19335",
+          "grams": 8,
+          "description": "Sugars, granulated",
+          "fat_g_per_100g": 0.0,
+          "saturated_fat_g_per_100g": 0.0,
+          "cholesterol_mg_per_100g": 0.0
+        }
+      ],
+      "method": "Divide canned pineapple and its measured juice equally into an oven-safe dish; combine oats, cinnamon and sugar, scatter evenly, and bake at 350\u00b0F until bubbling and the oats are cooked and lightly browned. Divide fruit, liquid and topping equally among four cups.",
+      "double_check": [
+        "Verify canned pineapple is juice-packed, use fruit plus juice as weighed; check oats and safe storage."
+      ],
+      "estimates_per_serving": {
+        "fat_g": 0.45675,
+        "saturated_fat_g": 0.07183125,
+        "cholesterol_mg": 0.0
+      }
+    },
+    {
+      "id": "D-v2-06",
+      "name": "Chocolate banana baked custard",
+      "servings": 4,
+      "category": "snack",
+      "ingredients": [
+        {
+          "ndb": "01085",
+          "grams": 300,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "saturated_fat_g_per_100g": 0.056,
+          "cholesterol_mg_per_100g": 2.0
+        },
+        {
+          "ndb": "01124",
+          "grams": 160,
+          "description": "Egg, white, raw, fresh",
+          "fat_g_per_100g": 0.17,
+          "saturated_fat_g_per_100g": 0.0,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "09040",
+          "grams": 200,
+          "description": "Bananas, raw",
+          "fat_g_per_100g": 0.33,
+          "saturated_fat_g_per_100g": 0.112,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "19165",
+          "grams": 8,
+          "description": "Cocoa, dry powder, unsweetened",
+          "fat_g_per_100g": 13.7,
+          "saturated_fat_g_per_100g": 8.07,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "19335",
+          "grams": 20,
+          "description": "Sugars, granulated",
+          "fat_g_per_100g": 0.0,
+          "saturated_fat_g_per_100g": 0.0,
+          "cholesterol_mg_per_100g": 0.0
+        }
+      ],
+      "method": "Wash whole banana under running water before peeling; weigh peeled flesh and mash. Whisk pasteurized egg whites, milk, cocoa and sugar with banana; divide evenly into four oven-safe ramekins. Bake in a water bath at 325\u00b0F until each custard reaches 160\u00b0F throughout as measured with a food thermometer. Never taste uncooked mixture; serve promptly or chill promptly.",
+      "double_check": [
+        "Pasteurized egg whites and dairy; egg allergy. Check thermometer use for each portion."
+      ],
+      "estimates_per_serving": {
+        "fat_g": 0.567,
+        "saturated_fat_g": 0.2594,
+        "cholesterol_mg": 1.5
+      }
+    },
+    {
+      "id": "D-v2-07",
+      "name": "Warm almond-ginger pears",
+      "servings": 4,
+      "category": "snack",
+      "ingredients": [
+        {
+          "ndb": "09252",
+          "grams": 400,
+          "description": "Pears, raw",
+          "fat_g_per_100g": 0.14,
+          "saturated_fat_g_per_100g": 0.022,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "11216",
+          "grams": 4,
+          "description": "Ginger root, raw",
+          "fat_g_per_100g": 0.75,
+          "saturated_fat_g_per_100g": 0.203,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "12063",
+          "grams": 4,
+          "description": "Nuts, almonds, dry roasted, without salt added",
+          "fat_g_per_100g": 52.54,
+          "saturated_fat_g_per_100g": 4.092,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "19335",
+          "grams": 8,
+          "description": "Sugars, granulated",
+          "fat_g_per_100g": 0.0,
+          "saturated_fat_g_per_100g": 0.0,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "14411",
+          "grams": 150,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "saturated_fat_g_per_100g": 0.0,
+          "cholesterol_mg_per_100g": 0.0
+        }
+      ],
+      "method": "Scrub whole pears and ginger under running water; peel ginger, core and slice pears. Simmer pears, ginger, sugar and water until tender. Add finely chopped dry-roasted almonds and simmer for a few minutes; divide solids and liquid equally.",
+      "double_check": [
+        "Dry-roasted almonds and their safe storage/handling; nut allergy."
+      ],
+      "estimates_per_serving": {
+        "fat_g": 0.6729,
+        "saturated_fat_g": 0.06495,
+        "cholesterol_mg": 0.0
+      }
+    },
+    {
+      "id": "D-v2-08",
+      "name": "Single-serve cocoa vanilla milk",
+      "servings": 1,
+      "category": "snack",
+      "ingredients": [
+        {
+          "ndb": "01085",
+          "grams": 200,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "saturated_fat_g_per_100g": 0.056,
+          "cholesterol_mg_per_100g": 2.0
+        },
+        {
+          "ndb": "19165",
+          "grams": 3,
+          "description": "Cocoa, dry powder, unsweetened",
+          "fat_g_per_100g": 13.7,
+          "saturated_fat_g_per_100g": 8.07,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "19335",
+          "grams": 7,
+          "description": "Sugars, granulated",
+          "fat_g_per_100g": 0.0,
+          "saturated_fat_g_per_100g": 0.0,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "02050",
+          "grams": 1,
+          "description": "Vanilla extract",
+          "fat_g_per_100g": 0.06,
+          "saturated_fat_g_per_100g": 0.01,
+          "cholesterol_mg_per_100g": 0.0
+        }
+      ],
+      "method": "Whisk cocoa and sugar with a little of the measured milk to make a smooth paste; add remaining milk, heat thoroughly while stirring, then add vanilla. Serve the full measured mug.",
+      "double_check": [
+        "Pasteurized skim milk; cocoa powder may vary in fat; milk allergy."
+      ],
+      "estimates_per_serving": {
+        "fat_g": 0.5716,
+        "saturated_fat_g": 0.3542,
+        "cholesterol_mg": 4.0
+      }
+    }
+  ]
+}
