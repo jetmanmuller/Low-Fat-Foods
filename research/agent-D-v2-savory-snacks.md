@@ -16,9 +16,9 @@ Generic USDA SR28 nutrient 204 total fat, 606 saturated fat, 601 cholesterol, mi
 - 0.5 g Spices, paprika (SR28 02028, 12.89 g fat per 100 g)
 - 0.5 g Spices, garlic powder (SR28 02020, 0.73 g fat per 100 g)
 
-**Method:** Using an oil-free hot-air popper, prepare plain popcorn; weigh 15 g of the popped kernels, discarding hard unpopped kernels. While hot toss thoroughly with exactly the measured paprika and garlic powder; serve the entire portion without added oil or butter. If spices will not adhere, use a clean covered bowl and shake; do not add oil.
+**Method:** Using an oil-free hot-air popper, prepare plain popcorn; weigh 15 g of the popped kernels, discarding hard unpopped kernels. Toss with exactly the measured paprika and garlic powder, spread on parchment, and briefly bake at 300°F until heated, watching carefully to prevent burning. Serve the entire portion without added oil or butter. If spices will not adhere, use a clean covered bowl and shake; do not add oil.
 
-**Double-check:** Popcorn hulls can irritate mouths or be a choking concern; ask the care team, especially if swallowing difficulty or mouth sores. Choose plain oil-free kernels and check safe storage; spices can irritate sores.
+**Double-check:** Popcorn hulls can irritate mouths or be a choking concern; ask the care team, especially if swallowing difficulty or mouth sores. Choose plain oil-free kernels, ask about safe storage and dried spices; spices can irritate sores. Brief heating is not a validated decontamination process.
 
 ## D-v2-S2 — Warm paprika chickpea bites
 
