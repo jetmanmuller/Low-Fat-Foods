@@ -54,7 +54,7 @@ The [machine-readable specs](data/agent-a-v2-recipes.json) include every weight,
 | Egg-white potato tomato bowl | 0.590 | 0.066 | 0.0 |
 | Tuna tomato potato zucchini plate | 1.869 | 0.416 | 36.0 |
 | Tilapia sweet potato tomato bowl | 2.461 | 0.783 | 55.0 |
-| Tuna tomato zucchini pasta | 2.917 | 0.499 | 36.0 |
+| Tuna tomato zucchini pasta | 2.657 | 0.454 | 30.6 |
 | White bean cumin rice with tomato | 2.528 | 0.484 | 0.0 |
 | Chicken lentil tomato soup | 2.685 | 0.470 | 38.4 |
 | Tofu vegetable rice bowl | 2.813 | 0.466 | 0.0 |

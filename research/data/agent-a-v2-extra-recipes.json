@@ -115,8 +115,8 @@
     "estimated_conservative_fat_g_per_serving": 1.561
   },
   {
-    "id": "hominy-lentil-carrot-stew",
-    "name": "Hominy lentil and carrot stew",
+    "id": "corn-lentil-carrot-stew",
+    "name": "Corn lentil and carrot stew",
     "group": "updated_v2_A62",
     "category": "mains",
     "course": "meal",
@@ -125,10 +125,10 @@
     "clinical_status": "PRELIMINARY-review-with-oncology-team",
     "ingredients": [
       {
-        "ndb": "20030",
-        "sr28_description": "Hominy, canned, white",
+        "ndb": "11170",
+        "sr28_description": "Corn, sweet, yellow, canned, brine pack, regular pack, solids and liquids",
         "grams": 130,
-        "fat_g_per_100g": 0.88
+        "fat_g_per_100g": 0.77
       },
       {
         "ndb": "16069",
@@ -162,18 +162,17 @@
       }
     ],
     "method": [
-      "Sort and rinse dry lentils, then simmer with diced carrot and onion until fully tender. Add the measured canned hominy and tomatoes, including their liquid, and heat through; eat the whole batch. The SR28 hominy entry does not specify whether the canning liquid is included: verify the product form or recalculate."
+      "Sort and rinse lentils; simmer with diced carrot and onion in water until fully tender. Add the measured canned corn and tomatoes with their packing liquids and heat through; eat the whole batch."
     ],
     "double_check": [
-      "canned hominy form and product fat; the generic proxy has an unspecified liquid state; sodium",
-      "canned tomatoes with liquid",
+      "canned corn and tomatoes as packed, product fat and sodium",
       "lentil fiber tolerance"
     ],
     "source": "USDA SR28 generic estimate; not a product assay",
-    "estimated_total_fat_g_per_serving": 2.528,
-    "estimated_saturated_fat_g_per_serving": 0.3763,
+    "estimated_total_fat_g_per_serving": 2.385,
+    "estimated_saturated_fat_g_per_serving": 0.3165,
     "estimated_cholesterol_mg_per_serving": 0.0,
-    "estimated_conservative_fat_g_per_serving": 2.528
+    "estimated_conservative_fat_g_per_serving": 2.385
   },
   {
     "id": "cod-kidney-bean-potato-bowl",
