@@ -1,6 +1,6 @@
 # Low-Fat-Foods
 
-> **Latest ingredient decisions — 2026-12-03 18:14:54Z:** fat-free cottage cheese/cream cheese/yogurt, honey, jarred salsa, fish and water-packed canned tuna are approved. Seafood/shellfish, sauerkraut and nuts are NOT approved. Eggs must be whites or substitute; deli meat must be low-fat chicken/turkey; cooked meats remain allowed. **Produce decisions are still pending.** Earlier optional-shrimp/ham/nut advice is superseded, not clinical clearance. C7-N3 has now been reformulated WITHOUT peanuts (0.419 g estimated fat); E re-audit/import pending.
+> **Latest ingredient decisions — 2026-12-03 18:14:54Z:** fat-free cottage cheese/cream cheese/yogurt, honey, jarred salsa, fish and water-packed canned tuna are approved. Seafood/shellfish, sauerkraut and nuts are NOT approved. Eggs must be whites or substitute; deli meat must be low-fat chicken/turkey; cooked meats remain allowed. **Produce decisions are still pending.** Earlier optional-shrimp/ham/nut advice is superseded, not clinical clearance. C7-N3 has now been reformulated WITHOUT peanuts (0.419 g estimated fat); E54 adopted and independently recounted the no-peanut replacement; no clinical clearance.
 
 > **Updated user rules (2026-12-03): ≤3 g total fat per whole meal; ≤1 g per snack, dessert, side, drink or condiment.** These replace the original zero-fat request and earlier strict <0.50 g research screen. Scrub-clean whole produce, canned produce and pasteurized juices are allowed; difficult-to-clean fresh/frozen produce is excluded even when cooked. Other ingredients are assumed allowed subject to the later explicit decisions above; questionable items remain for user double-check.
 
@@ -8,7 +8,7 @@
 
 [Cholesterol / saturated-fat review](research/agent-C-cholesterol-saturated-fat-review.md): historical pinned top-ten review and optional substitutions. **Its policy of retaining shrimp/crab as optional CHECK is superseded by the later no-seafood decision.** The data remains traceable, not current approval.
 
-[Protein/energy trade-offs](research/agent-C-protein-energy-review.md), [ranked care-team question draft](research/agent-C-care-team-questions.md) and [80-page fresh-eyes review](research/agent-C-fresh-eyes-80-pages.md) are pinned audit handoffs; ingredient-permission questions already answered by the latest user update are no longer open. E is implementing the new decisions.
+[Protein/energy trade-offs](research/agent-C-protein-energy-review.md), [ranked care-team question draft](research/agent-C-care-team-questions.md) and [80-page fresh-eyes review](research/agent-C-fresh-eyes-80-pages.md) are pinned audit handoffs; ingredient-permission questions already answered by the latest user update are no longer open. E54 has implemented Standard v3; produce decisions remain pending.
 
 [Independent project-audit status](research/agent-C-current-rules-audit-status.md): E selected 31 current formulations; two were duplicates and 21 older-v6 alternatives were not separately selected. E17 has **not** released the agents.
 

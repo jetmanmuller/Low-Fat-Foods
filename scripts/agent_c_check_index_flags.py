@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 
-def check(snapshot):
+def check(snapshot, compare_c36_baseline=True):
     root = Path(snapshot).resolve()
     tools = root / 'audit/tools'
     sys.path.insert(0, str(tools))
@@ -30,7 +30,8 @@ def check(snapshot):
         rows[slug] = cols
     # Later E snapshots can add pages; compare every live row, not the old count.
     assert len(approved) == len(rows)
-    assert len(rows) >= reference['recipe_count']
+    if compare_c36_baseline:
+        assert len(rows) >= reference['recipe_count']
     result = {'rows_checked': len(rows), 'cholesterol_flags': [], 'saturated_fat_flags': [],
               'unknown_cholesterol': 0, 'unknown_saturated_fat': 0}
     for recipe in approved:
@@ -49,13 +50,30 @@ def check(snapshot):
                     expected += ' 🔎'
                     result[flagged].append(recipe.slug)
             assert row[col] == expected, (recipe.slug, metric, row[col], expected)
-    for key in ('unknown_cholesterol', 'unknown_saturated_fat'):
-        assert result[key] == reference[key], (key, result[key], reference[key])
-    for metric, field, threshold, key in (
-        ('chol', 'cholesterol_mg', 100, 'cholesterol_flags'),
-        ('sat', 'saturated_fat_g', 1, 'saturated_fat_flags')):
-        expected = {r['slug'] for r in reference['top10'][metric] if r[field] >= threshold}
-        assert set(result[key]) == expected, (key, result[key], expected)
+    if compare_c36_baseline:
+        for key in ('unknown_cholesterol', 'unknown_saturated_fat'):
+            assert result[key] == reference[key], (key, result[key], reference[key])
+        for metric, field, threshold, key in (
+            ('chol', 'cholesterol_mg', 100, 'cholesterol_flags'),
+            ('sat', 'saturated_fat_g', 1, 'saturated_fat_flags')):
+            expected = {r['slug'] for r in reference['top10'][metric] if r[field] >= threshold}
+            assert set(result[key]) == expected, (key, result[key], expected)
+    # --live still checks EVERY rendered nutrient cell against live unrounded totals.
+    # It only drops obsolete expectations from the historical C36 recipe set.
+    meals = sum(r.course_kind() == 'meal' for r in approved)
+    checks = sum(bool(engine.rules_v2.check_items(r, engine.usda())) for r in approved)
+    assert f'**{len(approved)} recipes passed**: {meals} meals and {len(approved)-meals} ' in index
+    assert f'**{checks}** include an item on the double-check list.' in index
+    for r in approved:
+        page = root / 'approved-recipes' / r.category / (r.slug + '.md')
+        assert page.read_text().splitlines()[0] == '# ' + r.title, r.slug
+        row = rows[r.slug]
+        assert row[0].startswith(f'[{r.title}]({r.category}/{r.slug}.md)'), r.slug
+    for target in re.findall(r'\]\(([^)]+)\)', index):
+        if not target.startswith(('https://', 'http://', '#')):
+            assert (root / 'approved-recipes' / target.split('#')[0]).resolve().is_file(), target
+    result.update(meals=meals, other=len(approved)-meals, double_check_pages=checks,
+                  titles_and_relative_links='PASS')
     # Check inclusive unrounded thresholds, not the formatted display value.
     for threshold in (100.0, 1.0):
         for value, flagged in ((None, False), (threshold - 1e-7, False),
@@ -70,4 +88,4 @@ def check(snapshot):
 
 
 if __name__ == '__main__':
-    print(json.dumps(check(sys.argv[1]), indent=2))
+    print(json.dumps(check(sys.argv[1], compare_c36_baseline='--live' not in sys.argv[2:]), indent=2))
