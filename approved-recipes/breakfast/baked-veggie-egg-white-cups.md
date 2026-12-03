@@ -2,16 +2,16 @@
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.196 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.196 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
 
 **Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
-| **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
+| **Category** | Breakfast — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 6 — 2 cups (1/6 of batch) |
 | **One serving is** | 1/6 of the whole batch (≈ 102 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 2.80 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Fat budget left** | 0.80 g of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
@@ -38,6 +38,7 @@
 
 ## Auditor changes vs. the submitted version
 
+- Auditor (A72): two small egg-white cups are counted as a side/snack (≤ 1 g), not a complete meal; add them to a meal and count both.
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - User rules v2: “1 cup chopped spinach, raw (30 g)” → “12 g canned spinach, drained (replaces fresh spinach)” (USDA `11461`); fresh spinach is not easy to scrub clean. Fat recomputed.
 

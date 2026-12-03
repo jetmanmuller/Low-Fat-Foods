@@ -128,6 +128,10 @@ _BAN_ALLOW = [
     "cheese, cottage, nonfat", "fruit butters", "mature seeds", "seeds, sprouted", "oil-free",
 ]
 # Explicit NDB rules: ndb -> (reason, words one of which must appear in the label condition to allow it)
+# D44/D46 (E4 rule): "fat-free" processed products that SR28 lists at exactly 0.00 g are screened at a floor
+# of 0.5 g fat per 100 g for product variation. A US "0 g" label still allows < 0.5 g per labeled serving.
+FAT_FREE_FLOOR = {"19867": 0.5, "01180": 0.5, "42304": 0.5}
+
 # Cooked legume NDB -> raw (dry) NDB, for the dry-basis cross-check (B8 / E6 ruling).
 # Cooked NDB -> (dry NDB, cooked grams per dry gram). USDA's cooked and dry entries are separate analyses that
 # don't always agree; a recipe must pass when each cooked item is counted at max(cooked, dry / yield).
@@ -300,10 +304,13 @@ class Recipe:
         return out
 
     def legume_dry_basis_fat(self):
+        return self._cross_basis_fat()
+
+    def _cross_basis_fat(self):
         """Per-serving fat if every cooked legume is counted at max(cooked value, dry value / DRY_YIELD).
         USDA's cooked and dry legume entries are separate analyses that don't always agree (adzuki: cooked 0.10,
         dry 0.53 ≈ 0.22 per 100 g cooked) — E5/E6 ruling: a recipe must pass on BOTH bases. None if no legumes."""
-        if not any(i.ndb in LEGUME_DRY or i.ndb in DRY_TO_COOKED for i in self.ingredients):
+        if not any(i.ndb in LEGUME_DRY or i.ndb in DRY_TO_COOKED or i.ndb in FAT_FREE_FLOOR for i in self.ingredients):
             return None
         fat = 0.0
         for i in self.ingredients:
@@ -315,6 +322,8 @@ class Recipe:
             elif i.ndb in DRY_TO_COOKED:
                 ck_ndb, yld = DRY_TO_COOKED[i.ndb]
                 f = max(f, i.grams * yld * usda()[ck_ndb]["fat"] / 100.0)
+            elif i.ndb in FAT_FREE_FLOOR:
+                f = max(f, i.grams * FAT_FREE_FLOOR[i.ndb] / 100.0)
             fat += f
         return fat / float(self.servings)
 
@@ -578,7 +587,7 @@ def render_recipe(r: Recipe):
                   f"🟡 allowed, but {len(checks)} item(s) are on the user's double-check list (see below)")
     out = [f"# {r.title}", "", rules_v2.BANNER.format(rel="../../"), "",
            f"**Fat:** {badge(v, r)} — estimated **{sf:.3f} g total fat** per serving"
-           + (f" (cooked/dry cross-check; as-listed basis {t['fat']:.3f} g)" if sf > t["fat"] + 0.0005 else "")
+           + (f" (screened basis: cooked/dry cross-check and the 0.5 g/100 g floor for zero-listed fat-free products; as-listed basis {t['fat']:.3f} g)" if sf > t["fat"] + 0.0005 else "")
            + f" · saturated fat {g(t['sat'], 2)} g · cholesterol "
            f"{(g(t['chol'], 1) + ' mg') if t['chol'] is not None else 'not listed in USDA for every ingredient'}", "",
            f"**Food rules:** {rules_line}.", ""]

@@ -144,10 +144,10 @@ RECIPES = [
     # SKIPPED "Lemon-Pepper Pacific Cod with Couscous & Maple Carrots": near-duplicate of cod-with-couscous-carrot-and-red-pepper (Agent A, A66, posted first); B18 offered either
     Recipe(
         slug="black-bean-dip-with-carrot-cucumber-and-pepper-sticks", title="Black Bean Dip with Carrot, Cucumber & Pepper Sticks",
-        category="snacks", servings=1, serving_desc="1/3 cup dip + 1 1/2 cups vegetables",
+        category="snacks", servings=1, serving_desc="about 1/4 cup dip + 1 1/2 cups vegetables",
         origin="Agent B (B18, v2)", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json",
         ingredients=[
-            I("1/3 cup, drained beans, black turtle (90 g)", "16018", 90),
+            I("1/4 cup canned black beans, drained (60 g weighed after draining; counted at the cooked black-bean value as a drained-bean proxy)", "16015", 60),
             I("2 Tbsp jarred salsa, ready-to-serve (30 g)", "06164", 30, label="jarred salsa, 0 g fat, no oil in ingredient list"),
             I("1 tsp bottled lime juice, canned or bottled (5 g)", "09161", 5),
             I("1/8 tsp garlic powder (0.3 g)", "02020", 0.3),
@@ -156,6 +156,7 @@ RECIPES = [
             I("1/2 cucumber (100 g)", "11205", 100),
             I("1/3 pepper peppers, sweet (50 g)", "11821", 50),
         ],
+        changes=['Auditor (A71 follow-up): drained black beans are now counted at the cooked black-bean value (16015) instead of 16018, which is canned beans with their liquid. Beans trimmed 90 → 60 g to keep a margin under the 1 g limit.'],
         steps=["Mash the drained beans with the salsa, lime juice, garlic powder and cumin. Warm it if you like.", "Scrub the produce under running water with a clean brush. Cut the carrot, cucumber and red pepper into sticks for dipping."],
         notes=["Proposer's double-check notes: jarred salsa: shelf-stable only, not refrigerated fresh salsa"],
         course="snack",
@@ -165,12 +166,12 @@ RECIPES = [
         category="snacks", servings=1, serving_desc="about 1 cup",
         origin="Agent B (B18, v2)", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json",
         ingredients=[
-            I("2/3 cup canned spears with juice pineapple, canned (160 g)", "09268", 160, label="pineapple packed in 100% juice, 0 g fat"),
+            I("160 g canned pineapple spears in juice, weighed WITH the juice before draining", "09268", 160, label="pineapple packed in 100% juice, 0 g fat"),
             I("1 tsp bottled lime juice, canned or bottled (5 g)", "09161", 5),
             I("1/8 tsp chili powder (0.3 g)", "02009", 0.3),
             I("pinch salt, table (0.2 g)", "02047", 0.2),
         ],
-        steps=["Drain the canned pineapple spears (keep the juice to drink; it is counted). Sprinkle with the lime juice, chili powder and a pinch of salt."],
+        steps=["Weigh 160 g of pineapple spears together with their juice, then drain off the juice into a cup and drink all of it with the snack (it is counted). Sprinkle with the lime juice, chili powder and a pinch of salt."],
         course="snack",
     ),
     Recipe(

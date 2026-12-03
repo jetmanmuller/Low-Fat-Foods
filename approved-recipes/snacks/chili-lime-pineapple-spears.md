@@ -15,22 +15,22 @@
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2/3 cup canned spears with juice pineapple (70%), 1/8 tsp chili powder (0.3 g) (23%), 1 tsp bottled lime juice (6%) |
+| **Biggest fat contributors** | 160 g canned pineapple spears in juice (70%), 1/8 tsp chili powder (0.3 g) (23%), 1 tsp bottled lime juice (6%) |
 
 ## Ingredients
 
-- 2/3 cup canned spears with juice pineapple, canned (160 g)
+- 160 g canned pineapple spears in juice, weighed WITH the juice before draining
 - 1 tsp bottled lime juice, canned or bottled (5 g)
 - 1/8 tsp chili powder (0.3 g)
 - pinch salt, table (0.2 g)
 
 ## Method
 
-1. Drain the canned pineapple spears (keep the juice to drink; it is counted). Sprinkle with the lime juice, chili powder and a pinch of salt.
+1. Weigh 160 g of pineapple spears together with their juice, then drain off the juice into a cup and drink all of it with the snack (it is counted). Sprinkle with the lime juice, chili powder and a pinch of salt.
 
 ## Label checks (when shopping)
 
-- **2/3 cup canned spears with juice pineapple** — pineapple packed in 100% juice, 0 g fat
+- **160 g canned pineapple spears in juice** — pineapple packed in 100% juice, 0 g fat
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -45,7 +45,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 2/3 cup canned spears with juice pineapple, canned (160 g) | 160.0 | Pineapple, canned, juice pack, solids and liquids (`09268`) | 0.08 | 0.128 |
+| 160 g canned pineapple spears in juice, weighed WITH the juice before draining | 160.0 | Pineapple, canned, juice pack, solids and liquids (`09268`) | 0.08 | 0.128 |
 | 1 tsp bottled lime juice, canned or bottled (5 g) | 5.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.012 |
 | 1/8 tsp chili powder (0.3 g) | 0.3 | Spices, chili powder (`02009`) | 14.28 | 0.043 |
 | pinch salt, table (0.2 g) | 0.2 | Salt, table (`02047`) | 0.00 | 0.000 |

@@ -43,7 +43,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.07 | 0.004 | Pears, canned, juice pack, solids and liquids | `09254` | 4 |
 | 0.07 | 0.010 | Jams and preserves | `19297` | 3 |
 | 0.08 | 0.056 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) | `01085` | 61 |
-| 0.08 | 0.006 | Pineapple, canned, juice pack, solids and liquids | `09268` | 9 |
+| 0.08 | 0.006 | Pineapple, canned, juice pack, solids and liquids | `09268` | 7 |
 | 0.08 | 0.026 | Potatoes, russet, flesh and skin, raw | `11353` | 12 |
 | 0.08 | 0.011 | Tomatoes, red, ripe, canned, with green chilies | `11537` | 4 |
 | 0.09 | 0.010 | Cereals, MALT-O-MEAL, original, plain, prepared with water, without salt | `08511` | 1 |
@@ -68,6 +68,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.10 | 0.011 | Soy sauce made from soy (tamari) | `16124` | 1 |
 | 0.10 | 0.070 | Gelatins, dry powder, unsweetened | `19177` | 2 |
 | 0.10 | 0.018 | Molasses | `19304` | 2 |
+| 0.11 | 0.008 | Pineapple, canned, juice pack, drained | `09354` | 2 |
 | 0.11 | 0.037 | Cucumber, with peel, raw | `11205` | 19 |
 | 0.12 | 0.015 | Oranges, raw, all commercial varieties | `09200` | 8 |
 | 0.12 | 0.014 | Orange juice, chilled, includes from concentrate | `09209` | 9 |
@@ -131,7 +132,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.29 | 0.169 | Cheese, cottage, nonfat, uncreamed, dry, large or small curd | `01014` | 3 |
 | 0.29 | 0.038 | Mushrooms, canned, drained solids | `11264` | 13 |
 | 0.29 | 0.019 | Tomato juice, canned, without salt added | `11886` | 1 |
-| 0.29 | 0.075 | Beans, black turtle, mature seeds, canned | `16018` | 5 |
+| 0.29 | 0.075 | Beans, black turtle, mature seeds, canned | `16018` | 2 |
 | 0.29 | 0.074 | Beans, white, mature seeds, canned | `16051` | 2 |
 | 0.30 | 0.039 | Lemon peel, raw | `09156` | 5 |
 | 0.30 | 0.040 | Leeks, (bulb and lower leaf-portion), raw | `11246` | 1 |
@@ -173,7 +174,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.50 | 0.081 | Spinach, canned, regular pack, drained solids | `11461` | 8 |
 | 0.50 | 0.072 | Beans, kidney, red, mature seeds, cooked, boiled, without salt | `16033` | 4 |
 | 0.51 | 0.017 | Apricots, dried, sulfured, uncooked | `09032` | 1 |
-| 0.54 | 0.139 | Beans, black, mature seeds, cooked, boiled, without salt | `16015` | 1 |
+| 0.54 | 0.139 | Beans, black, mature seeds, cooked, boiled, without salt | `16015` | 4 |
 | 0.56 | 0.153 | Rice noodles, dry | `20133` | 5 |
 | 0.57 | 0.073 | Soy sauce made from soy and wheat (shoyu) | `16123` | 2 |
 | 0.58 | 0.158 | Rice, white, medium-grain, raw, enriched | `20050` | 1 |
@@ -187,7 +188,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.75 | 0.203 | Ginger root, raw | `11216` | 37 |
 | 0.76 | 0.106 | Sauce, ready-to-serve, pepper, TABASCO | `06169` | 3 |
 | 0.77 | 0.077 | Corn, sweet, yellow, canned, brine pack, regular pack, solids and liquids | `11170` | 3 |
-| 0.77 | 0.077 | Corn, sweet, yellow, canned, no salt added, solids and liquids | `11771` | 4 |
+| 0.77 | 0.077 | Corn, sweet, yellow, canned, no salt added, solids and liquids | `11771` | 3 |
 | 0.85 | 0.219 | Beans, white, mature seeds, raw | `16049` | 2 |
 | 0.86 | 0.233 | Capers, canned | `02054` | 1 |
 | 0.87 | 0.295 | Salad dressing, italian dressing, fat-free | `04636` | 1 |
@@ -204,7 +205,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 1.05 | 0.150 | Semolina, enriched | `20066` | 1 |
 | 1.06 | 0.154 | Lentils, raw | `16069` | 6 |
 | 1.09 | 0.088 | Cranberries, dried, sweetened | `09079` | 2 |
-| 1.22 | 0.245 | Corn, sweet, yellow, canned, whole kernel, drained solids | `11172` | 1 |
+| 1.22 | 0.245 | Corn, sweet, yellow, canned, whole kernel, drained solids | `11172` | 2 |
 | 1.24 | 0.345 | Spices, cinnamon, ground | `02010` | 60 |
 | 1.32 | 0.360 | Bagels, plain, enriched, with calcium propionate (includes onion, poppy, sesame) | `18001` | 1 |
 | 1.40 | 0.226 | Crackers, matzo, plain | `18217` | 1 |
