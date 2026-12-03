@@ -32,7 +32,7 @@
 
 1. Cook the rice in 1/2 cup of the water, covered, 18 min (or use freshly cooked rice).
 2. Scrub the produce under running water with a clean brush. Cook the diced ham, carrot and onion in a nonstick pan with the remaining 2 Tbsp water, 4 min, until the ham is steaming (165 °F). Add the rice and the drained, rinsed peas.
-3. In a separate clean nonstick pan (no oil), scramble the egg whites until fully set and 160 °F on a thermometer, so raw white touches no other food (A106), then fold together with the soy sauce.
+3. In a separate clean nonstick pan (no oil), scramble the egg whites until fully set and 160 °F on a thermometer, so raw white touches no other food (A106). Fold the cooked whites into the rice with the soy sauce and heat until steaming (165 °F) (B31).
 
 ## Label checks (when shopping)
 
