@@ -1,0 +1,219 @@
+{
+  "status": "PROPOSAL: requires independent E audit and individualized oncology advice",
+  "standard": "2026-12-03: each complete snack \u22641 g total fat",
+  "data_source": "USDA SR28 NUT_DATA nutrients 204, 606, 601; generic estimates not product measurements",
+  "recipes": [
+    {
+      "id": "D-v2-S1",
+      "name": "Smoky paprika popcorn",
+      "servings": 1,
+      "category": "snack",
+      "course": "snack",
+      "method": "Using an oil-free hot-air popper, prepare plain popcorn; weigh 15 g of the popped kernels, discarding hard unpopped kernels. While hot toss thoroughly with exactly the measured paprika and garlic powder; serve the entire portion without added oil or butter. If spices will not adhere, use a clean covered bowl and shake; do not add oil.",
+      "double_check": [
+        "Popcorn hulls can irritate mouths or be a choking concern; ask the care team, especially if swallowing difficulty or mouth sores. Choose plain oil-free kernels and check safe storage; spices can irritate sores."
+      ],
+      "ingredients": [
+        {
+          "ndb": "19806",
+          "grams": 15,
+          "description": "Snacks, popcorn, air-popped (Unsalted)",
+          "fat_g_per_100g": 4.2,
+          "saturated_fat_g_per_100g": 0.57,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "02028",
+          "grams": 0.5,
+          "description": "Spices, paprika",
+          "fat_g_per_100g": 12.89,
+          "saturated_fat_g_per_100g": 2.14,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "02020",
+          "grams": 0.5,
+          "description": "Spices, garlic powder",
+          "fat_g_per_100g": 0.73,
+          "saturated_fat_g_per_100g": 0.249,
+          "cholesterol_mg_per_100g": 0.0
+        }
+      ],
+      "estimates_per_serving": {
+        "fat_g": 0.6981,
+        "saturated_fat_g": 0.097445,
+        "cholesterol_mg": 0.0
+      },
+      "screened_fat_per_serving_g": 0.6981
+    },
+    {
+      "id": "D-v2-S2",
+      "name": "Warm paprika chickpea bites",
+      "servings": 4,
+      "category": "snack",
+      "course": "snack",
+      "method": "Drain intact commercially canned chickpeas and weigh 100 g drained solids. Toss with measured water, paprika and garlic powder. Spread on parchment and bake at 400\u00b0F until heated throughout and the coating has dried, turning once; this is not a guarantee of a crunchy texture. Divide chickpeas and coating evenly into four small portions.",
+      "double_check": [
+        "Canned chickpeas and packaged spices: ask care team about safe handling; chickpeas may be hard to chew. Check product label for added oil and fat."
+      ],
+      "ingredients": [
+        {
+          "ndb": "16358",
+          "grams": 100,
+          "description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained solids",
+          "fat_g_per_100g": 2.77,
+          "saturated_fat_g_per_100g": 0.214,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "02028",
+          "grams": 0.5,
+          "description": "Spices, paprika",
+          "fat_g_per_100g": 12.89,
+          "saturated_fat_g_per_100g": 2.14,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "02020",
+          "grams": 0.5,
+          "description": "Spices, garlic powder",
+          "fat_g_per_100g": 0.73,
+          "saturated_fat_g_per_100g": 0.249,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "14411",
+          "grams": 30,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "saturated_fat_g_per_100g": 0.0,
+          "cholesterol_mg_per_100g": 0.0
+        }
+      ],
+      "estimates_per_serving": {
+        "fat_g": 0.709525,
+        "saturated_fat_g": 0.05648625,
+        "cholesterol_mg": 0.0
+      },
+      "screened_fat_per_serving_g": 0.709525
+    },
+    {
+      "id": "D-v2-S3",
+      "name": "Sweet pepper and warm corn cups",
+      "servings": 2,
+      "category": "snack",
+      "course": "snack",
+      "method": "Use intact canned corn, drain and weigh 100 g solids. Scrub whole bell pepper under running water, core and dice the weighed portion. Simmer corn, pepper, cumin and measured water until pepper is soft and everything is hot. Divide solids and liquid evenly into two cups.",
+      "double_check": [
+        "Choose intact canned corn without added fat; seasonings may aggravate mouth sores."
+      ],
+      "ingredients": [
+        {
+          "ndb": "11172",
+          "grams": 100,
+          "description": "Corn, sweet, yellow, canned, whole kernel, drained solids",
+          "fat_g_per_100g": 1.22,
+          "saturated_fat_g_per_100g": 0.245,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "11821",
+          "grams": 80,
+          "description": "Peppers, sweet, red, raw",
+          "fat_g_per_100g": 0.3,
+          "saturated_fat_g_per_100g": 0.027,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "02014",
+          "grams": 0.4,
+          "description": "Spices, cumin seed",
+          "fat_g_per_100g": 22.27,
+          "saturated_fat_g_per_100g": 1.535,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "14411",
+          "grams": 50,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "saturated_fat_g_per_100g": 0.0,
+          "cholesterol_mg_per_100g": 0.0
+        }
+      ],
+      "estimates_per_serving": {
+        "fat_g": 0.77454,
+        "saturated_fat_g": 0.13637,
+        "cholesterol_mg": 0.0
+      },
+      "screened_fat_per_serving_g": 0.77454
+    },
+    {
+      "id": "D-v2-S4",
+      "name": "Warm pumpkin couscous dessert cups",
+      "servings": 2,
+      "category": "snack",
+      "course": "snack",
+      "method": "Cook the entire weighed dry couscous in the measured water according to its package, using no oil; retain all cooking water. Separately heat canned plain pumpkin, pasteurized skim milk, sugar and cinnamon while stirring; fold the cooked couscous into the warm pumpkin mixture. Divide into two equal portions.",
+      "double_check": [
+        "Use intact canned plain pumpkin (not pie filling); verify milk is pasteurized; confirm wheat and milk allergies."
+      ],
+      "ingredients": [
+        {
+          "ndb": "20028",
+          "grams": 35,
+          "description": "Couscous, dry",
+          "fat_g_per_100g": 0.64,
+          "saturated_fat_g_per_100g": 0.117,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "11424",
+          "grams": 120,
+          "description": "Pumpkin, canned, without salt",
+          "fat_g_per_100g": 0.28,
+          "saturated_fat_g_per_100g": 0.146,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "01085",
+          "grams": 100,
+          "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+          "fat_g_per_100g": 0.08,
+          "saturated_fat_g_per_100g": 0.056,
+          "cholesterol_mg_per_100g": 2.0
+        },
+        {
+          "ndb": "02010",
+          "grams": 0.4,
+          "description": "Spices, cinnamon, ground",
+          "fat_g_per_100g": 1.24,
+          "saturated_fat_g_per_100g": 0.345,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "19335",
+          "grams": 10,
+          "description": "Sugars, granulated",
+          "fat_g_per_100g": 0.0,
+          "saturated_fat_g_per_100g": 0.0,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "14411",
+          "grams": 130,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "saturated_fat_g_per_100g": 0.0,
+          "cholesterol_mg_per_100g": 0.0
+        }
+      ],
+      "estimates_per_serving": {
+        "fat_g": 0.32248,
+        "saturated_fat_g": 0.136765,
+        "cholesterol_mg": 1.0
+      },
+      "screened_fat_per_serving_g": 0.32248
+    }
+  ]
+}

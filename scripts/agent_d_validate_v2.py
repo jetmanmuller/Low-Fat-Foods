@@ -7,8 +7,10 @@ import json
 from decimal import Decimal
 from pathlib import Path
 
-path = Path(__file__).resolve().parents[1] / 'research' / 'agent-D-v2-desserts.json'
-recipes = json.loads(path.read_text())['recipes']
+research = Path(__file__).resolve().parents[1] / 'research'
+recipes = []
+for name in ('agent-D-v2-desserts.json', 'agent-D-v2-savory-snacks.json'):
+    recipes.extend(json.loads((research / name).read_text())['recipes'])
 seen = set()
 for recipe in recipes:
     assert recipe['id'] not in seen
