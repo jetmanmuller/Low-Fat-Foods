@@ -35,9 +35,9 @@
 ## Method
 
 1. Heat the oven to 425 °F and line two small pans with parchment (no oil or spray). Cook the rice in the counted 150 g water (fresh, eat hot).
-2. Keep the raw meat cold and on its own board; wash hands, board, knife and the thermometer probe after touching it. Trim the pork of visible fat and silver skin, weigh 70 g, and rub it with the chili powder, cumin, oregano, garlic and salt.
-3. Roast the pork on one pan 14–18 min, until a thermometer in the center reads 145 °F; rest it 3 min, then slice.
-4. Scrub the produce under running water with a clean brush. Drain the pineapple (juice discarded, not counted) and slice the onion. Roast them on the second pan, apart from the raw pork, 12–15 min until browned at the edges.
+2. Scrub the produce under running water with a clean brush. Peel and slice the onion, and peel and grate the garlic. Drain the pineapple (juice discarded, not counted). Set the onion and pineapple on the second pan before touching the raw meat.
+3. Keep the raw meat cold and on its own board. Trim the pork of visible fat and silver skin, weigh 70 g as one piece, and rub it with the chili powder, cumin, oregano, garlic and salt. Lay it on the first pan, then wash hands, board, knife and the thermometer probe with hot soapy water.
+4. Roast both pans, keeping them apart: the pork 14–18 min, until a thermometer in the center reads 145 °F, and the pineapple and onion 12–15 min, until browned at the edges. Rest the pork 3 min, then slice it with a clean knife on a clean board.
 5. Fill the bowl with the rice, sliced pork, pineapple and onion, then add the jarred salsa and the lime juice.
 
 ## Label checks (when shopping)

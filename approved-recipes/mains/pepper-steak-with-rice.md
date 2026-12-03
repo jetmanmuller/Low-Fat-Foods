@@ -34,9 +34,9 @@
 ## Method
 
 1. Heat the oven to 400 °F and line a small pan with parchment (no oil or spray). Cook the rice in the counted 150 g water until tender and absorbed (fresh, eat hot).
-2. Scrub the produce under running water with a clean brush. Slice the green pepper and onion; grate the ginger and mince the garlic. Set them aside before touching the raw meat.
-3. Keep the raw meat cold and on its own board. Trim every bit of visible fat from the beef, weigh 55 g as one piece about 1 inch thick, and lay it on the lined pan. Wash hands, board, knife and the thermometer probe afterwards.
-4. Roast the beef about 12–18 min, until a thermometer in the thickest part reads 145 °F (A126). Let it rest 3 min, then slice it thinly across the grain with a clean knife on a clean board.
+2. Scrub the produce under running water with a clean brush. Peel and slice the onion, slice the green pepper, and peel and grate the ginger and garlic. Set them aside before touching the raw meat.
+3. Keep the raw meat cold and on its own board. Trim every bit of visible fat from the beef and weigh 55 g as one compact block about 1½ inches across (thick enough to probe; don't cut it into strips raw). Lay it on the lined pan, then wash hands, board, knife and the thermometer probe with hot soapy water.
+4. Roast the beef about 15–20 min, until a thermometer in the center of the block reads 145 °F (A126/D85). Let it rest 3 min, then slice it thinly with a clean knife on a clean board.
 5. Meanwhile simmer the pepper, onion, ginger and garlic in the broth in a nonstick pan, covered, 5 min.
 6. Stir the cornstarch into the counted 15 g cold water with the tamari and pepper, stir it into the vegetables, and bring back to a boil until glossy. Add the sliced cooked beef, toss to warm through, and serve over the rice.
 

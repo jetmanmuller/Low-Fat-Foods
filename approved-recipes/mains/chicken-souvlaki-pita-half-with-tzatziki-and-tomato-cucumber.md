@@ -36,9 +36,9 @@
 ## Method
 
 1. Heat the oven to 425 °F and line a pan with parchment (no oil or spray).
-2. Keep the raw meat cold and on its own board; wash hands, board, knife and the thermometer probe after touching it. Cut the chicken into 1-inch cubes, toss with half the lemon juice, the oregano, salt and pepper, and thread onto a skewer (or spread on the pan).
-3. Bake 12–15 min, turning once, until a thermometer in the thickest cube reads 165 °F.
-4. Scrub the produce under running water with a clean brush. For the tzatziki, weigh 30 g of the cucumber (peel on) before grating, squeeze it, and stir ALL of the squeezed pulp into the yogurt with the grated garlic and the rest of the lemon juice. Dice the remaining cucumber, the tomato and the onion for the salad.
+2. Scrub the produce under running water with a clean brush. Peel the garlic and onion. For the tzatziki, weigh 30 g of the cucumber (peel on), grate and squeeze it. Simmer the grated garlic with half the lemon juice for 1 min, let it cool, and stir it and ALL of the squeezed cucumber pulp into the yogurt (D85: the garlic is heated, not raw). Refrigerate it. Dice the remaining cucumber, the tomato and the onion for the salad, and refrigerate.
+3. Keep the raw meat cold and on its own board. Toss the chicken, as one piece at least 1 inch thick, with the rest of the lemon juice, the oregano, salt and pepper, and lay it on the pan. Then wash hands, board, knife and the thermometer probe with hot soapy water.
+4. Bake 18–22 min, until a thermometer in the thickest part reads 165 °F (D85: one thick piece can be probed; small cubes can't be). Slice it with a clean knife on a clean board.
 5. Warm the pita half, fill it with the chicken and tzatziki, and serve the salad alongside. Assemble just before eating.
 
 ## Label checks (when shopping)

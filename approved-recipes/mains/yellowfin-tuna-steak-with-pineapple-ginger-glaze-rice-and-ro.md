@@ -33,14 +33,18 @@
 ## Method
 
 1. Heat the oven to 425 °F and line two pans with parchment (no oil or spray). Cook the rice in the counted 165 g water (fresh, eat hot).
-2. Scrub the produce under running water with a clean brush. Cut the zucchini into half-moons and roast on one pan 15 min.
-3. Keep the raw fish cold and on its own board. Lay the tuna on the second pan and bake 10–14 min, until opaque all the way through and 145 °F in the center (cooked through, never rare or seared-pink).
-4. Meanwhile simmer the pineapple with its juice, the grated ginger, garlic and tamari 3 min. Stir the cornstarch into the counted 10 g cold water, stir it in, and boil until glossy.
-5. Spoon the glaze over the cooked tuna, add the lime juice, and serve with the rice and zucchini.
+2. Scrub the produce under running water with a clean brush. Cut the zucchini into half-moons, and peel and grate the ginger and garlic. Roast the zucchini on one pan 15 min.
+3. Keep the raw fish cold and on its own board. Lay the tuna on the second pan, then wash hands, board, knife and the thermometer probe with hot soapy water. Bake 10–14 min, until opaque all the way through and 145 °F in the center (cooked through, never rare or seared-pink).
+4. Meanwhile simmer the pineapple with its juice (all 60 g used), the ginger, garlic and tamari 3 min. Stir the cornstarch into the counted 10 g cold water, stir it in, and boil until glossy.
+5. Lift the tuna with a clean spatula, spoon the glaze over it, add the bottled lime juice, and serve with the rice and zucchini.
 
 ## Label checks (when shopping)
 
 - **60 g canned pineapple in juice (with juice)** — pineapple packed in 100% juice, 0 g fat
+
+## Notes
+
+- Yellowfin tuna is higher in mercury than cod, pollock or tilapia. Fish is user-approved (18:14Z); ask the care team how often to eat yellowfin (D85).
 
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 

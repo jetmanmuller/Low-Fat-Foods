@@ -260,4 +260,9 @@ def handling_lines(recipe):
     for test, line in HANDLING:
         if any(test(i.ndb, C.get(i.ndb, ("?", ""))[0]) for i in recipe.ingredients):
             out.append(line)
+    ns = {i.ndb for i in recipe.ingredients}
+    if "01124" in ns and any(n[:2] == "05" and C.get(n, ("?", ""))[0] == "COOK" for n in ns):
+        out.append("**Egg white and raw poultry together (D85):** if the egg white is mixed into the poultry (a meatloaf, "
+                   "patty or coating), the higher temperature applies: the whole mixture must reach **165 °F (74 °C)**, "
+                   "not 160 °F.")
     return out

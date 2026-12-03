@@ -35,9 +35,9 @@
 ## Method
 
 1. Heat the oven to 375 °F and line a pan with parchment (no oil or spray).
-2. Scrub the produce under running water with a clean brush. Finely chop the onion and grate the carrot, and set them aside. Cube the potatoes, skin on (weighed raw with skin, matching the USDA item), and keep them apart from the raw meat (A126: all produce is prepared before the raw turkey comes out).
-3. Keep the raw meat cold and on its own board, with its own bowl and tools. Mix the fat-free ground turkey with the egg white, crushed corn flakes, onion, carrot, garlic powder, pepper and half the salt. Shape into 4 equal mini loaves, brush the tops with the ketchup, and wash hands, bowl, board, tools and the thermometer probe.
-4. Bake 25–30 min, until a thermometer in the center of the thickest loaf reads 165 °F (ground poultry with egg white).
+2. Scrub the produce under running water with a clean brush. Peel and finely chop the onion, peel and grate the carrot, and set them aside. Cube the potatoes, skin on (weighed raw with skin, matching the USDA item), and keep them apart from the raw meat (A126: all produce is prepared before the raw turkey comes out).
+3. Keep the raw meat cold and on its own board, with its own bowl and tools. Mix the fat-free ground turkey with the egg white, crushed corn flakes, onion, carrot, garlic powder, pepper and half the salt. Weigh the mixture and shape it into 4 loaves of equal weight, then brush the tops with the ketchup. Then wash hands, board, knife and the thermometer probe with hot soapy water, and wash the bowl and tools too.
+4. Bake 25–30 min, until a thermometer in the center of the thickest loaf reads 165 °F. Turkey mixed with egg white follows the poultry temperature, 165 °F, not the egg 160 °F (D85). Lift the loaves with a clean spatula.
 5. Meanwhile boil the potatoes in a separate pot of plain water until tender. Drain (water discarded) and mash with the skim milk and the rest of the salt.
 6. Heat the drained canned green beans (canning liquid discarded) until steaming.
 7. Serve 2 loaves each, and divide the mash and the green beans into 2 equal portions by weight.
@@ -63,6 +63,7 @@ Handling:
 - **Raw poultry:** keep it cold and separate from other foods, on its own board; don't rinse it; cook to 165 °F (74 °C) checked with a food thermometer; wash hands, board and knife with hot soapy water afterwards.
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Egg white and raw poultry together (D85):** if the egg white is mixed into the poultry (a meatloaf, patty or coating), the higher temperature applies: the whole mixture must reach **165 °F (74 °C)**, not 160 °F.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 - **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
