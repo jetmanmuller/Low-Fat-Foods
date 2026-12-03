@@ -10,8 +10,8 @@ These are ranked by how many recipe pages use each item, **not by medical urgenc
 
 | # | Yes/no question | Pages |
 |---:|---|---:|
-| 1 | May commercially packaged dried herbs and spices be used, including those added after cooking? | 250 |
-| 2 | Is our local tap water acceptable for these recipes, including any use without a final boil? (Counts only recipes that list water as an ingredient; washing and discarded cooking water are not counted.) | 84 |
+| 1 | May commercially packaged dried herbs and spices be used, including those added after cooking? | 254 |
+| 2 | Is our local tap water acceptable for these recipes, including any use without a final boil? (Counts only recipes that list water as an ingredient; washing and discarded cooking water are not counted.) | 87 |
 | 3 | Do the listed borderline produce items, in the forms used, meet your 'easy to scrub' rule? (Please name any exceptions.) | 48 |
 | 4 | May sealed, pasteurized cultured fat-free sour cream be used? (You have approved fat-free yogurt.) | 12 |
 | 5 | May sealed nonfat mozzarella made with pasteurized milk be used? (You have approved fat-free cottage cheese and cream cheese.) | 11 |

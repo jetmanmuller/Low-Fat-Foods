@@ -14,7 +14,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 
 > **Planning for cholesterol (C39/C55):** under your 18:14Z decisions, shellfish is excluded and the former shrimp, crab and scallop dishes now use cod. Compare the **Chol.** and **Sat.** columns below, and ask the care team for individual portion and frequency advice.
 
-**389 recipes passed**: 138 meals and 251 snacks, desserts, sides, sauces and drinks. **92** include an item on the double-check list.
+**394 recipes passed**: 143 meals and 251 snacks, desserts, sides, sauces and drinks. **92** include an item on the double-check list.
 
 ## Breakfast
 
@@ -175,6 +175,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Ginger-Steamed Pollock with Rice Noodles & Carrot-Zucchini Ribbons](mains/ginger-steamed-pollock-with-rice-noodles-and-carrot-zucchini-ribbons.md) | meal (limit ≤ 3 g) | ✅ 1.617 g | 0.43 g | 74 mg | 1 bowl | Agent B (B27, v2) |
 | [Cod, Potatoes and Zucchini](mains/cod-potatoes-and-zucchini.md) | meal (limit ≤ 3 g) | ✅ 1.625 g | 0.37 g | 64 mg | entire recipe; no extras | Agent A (A51–A53, v2), cod-potato-zucchini |
 | [Cod, Sweet Corn and Tomato Rice](mains/cod-sweet-corn-and-tomato-rice.md) | meal (limit ≤ 3 g) | ✅ 1.742 g | 0.27 g | 42 mg | entire recipe, no extras | Agent A (A62/A68, v2), shrimp-corn-tomato-rice |
+| [Yellowfin Tuna Steak with Pineapple-Ginger Glaze, Rice & Roasted Zucchini](mains/yellowfin-tuna-steak-with-pineapple-ginger-glaze-rice-and-ro.md) | meal (limit ≤ 3 g) | ✅ 1.759 g | 0.49 g | 55 mg | 1 plate | Agent B (B35, v2) |
 | [Cod & Pea 'Fried' Rice (no oil)](mains/cod-and-pea-fried-rice.md) | meal (limit ≤ 3 g) | ✅ 1.841 g | 0.34 g | 47 mg | 1 large bowl | Agent B (B18, v2) |
 | [Tuna Tomato Potato Zucchini Plate](mains/tuna-tomato-potato-zucchini-plate.md) | meal (limit ≤ 3 g) | ✅ 1.869 g | 0.42 g | 36 mg | entire recipe; no extras | Agent A (A51–A53, v2), tuna-tomato-potato-zucchini |
 | [Cod Kidney-Bean and Potato Bowl](mains/cod-kidney-bean-and-potato-bowl.md) | meal (limit ≤ 3 g) | ✅ 1.923 g | 0.46 g | 60 mg | entire recipe, no extras | Agent A (A62/A68, v2), cod-kidney-bean-potato-bowl |
@@ -194,7 +195,10 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Loaded Baked Potato Dinner](mains/loaded-baked-potato-dinner.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.304 g | 0.45 g | 9 mg | 1 large potato + toppings + green beans | Agent B (B17, v2) |
 | [Black Bean & Egg-White Enchilada Bake](mains/black-bean-and-egg-white-enchilada-bake.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.314 g | 0.36 g | 4 mg | 1/4 of the dish | Agent B (B20, v2) |
 | [Sweet-Potato Pinto Rice Bowl](mains/sweet-potato-pinto-rice-bowl.md) | meal (limit ≤ 3 g) | ✅ 2.323 g | ? g | 0 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M6 |
+| [Pork Tenderloin 'Al Pastor' Rice Bowl with Roasted Pineapple & Salsa](mains/pork-tenderloin-al-pastor-rice-bowl-with-roasted-pineapple-a.md) | meal (limit ≤ 3 g) | ✅ 2.345 g | 0.64 g | 46 mg | 1 bowl | Agent B (B35, v2) |
+| [Mini Turkey Meatloaves with Ketchup Glaze, Mashed Potatoes & Green Beans](mains/mini-turkey-meatloaves-with-ketchup-glaze-mashed-potatoes-an.md) | meal (limit ≤ 3 g) | ✅ 2.374 g | 0.60 g | 48 mg | 2 mini meatloaves + half the mash + half the green beans (1/2 of the batch) | Agent B (B35, v2) |
 | [Corn Lentil and Carrot Stew](mains/corn-lentil-and-carrot-stew.md) | meal (limit ≤ 3 g) | ✅ 2.385 g | 0.32 g | 0 mg | entire recipe, no extras | Agent A (A62/A68, v2), corn-lentil-carrot-stew |
+| [Pepper Steak (lean eye of round) with Rice](mains/pepper-steak-with-rice.md) | meal (limit ≤ 3 g) | ✅ 2.388 g | 0.78 g | 33 mg | 1 plate | Agent B (B35, v2) |
 | [White Bean & Carrot Cassoulet-Style Bake (no sausage)](mains/white-bean-and-carrot-cassoulet-style-bake.md) | meal (limit ≤ 3 g) | ✅ 2.421 g ⚠️ | 0.56 g | 0 mg | 1/2 of the dish (about 1 1/2 cups) | Agent B (B27, v2) |
 | [Tilapia Sweet Potato Tomato Bowl](mains/tilapia-sweet-potato-tomato-bowl.md) | meal (limit ≤ 3 g) | ✅ 2.461 g ⚠️ | 0.78 g | 55 mg | entire recipe; no extras | Agent A (A51–A53, v2), tilapia-sweet-potato-tomato |
 | [Baked Cod Tacos with Cucumber-Tomato Salsa](mains/baked-cod-tacos-with-cucumber-tomato-salsa.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.496 g ⚠️ | 0.42 g | 68 mg | 2 tacos | Agent B (B18, v2) |
@@ -202,6 +206,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [White Bean Tomato-Zucchini Pasta](mains/white-bean-tomato-zucchini-pasta.md) | meal (limit ≤ 3 g) | ✅ 2.550 g ⚠️ | 0.43 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), white-bean-tomato-zucchini-pasta |
 | [Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing](mains/tuna-pasta-salad-with-lemon-dill-greek-yogurt-dressing.md) | meal (limit ≤ 3 g) | ✅ 2.553 g ⚠️ | 0.44 g | 35 mg | ~2 cups | Agent B (B17, v2) |
 | [Turkey & Rice Stuffed Green Peppers](mains/turkey-and-rice-stuffed-green-peppers.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.557 g ⚠️ | 0.62 g | 45 mg | 2 pepper halves | Agent B (B18, v2) |
+| [Chicken Souvlaki Pita Half with Tzatziki & Tomato-Cucumber Salad](mains/chicken-souvlaki-pita-half-with-tzatziki-and-tomato-cucumber.md) | meal (limit ≤ 3 g) | ✅ 2.570 g ⚠️ | 0.51 g | 46 mg | 1 filled pita half + salad | Agent B (B35, v2) |
 | [Tuna Tomato Zucchini Pasta](mains/tuna-tomato-zucchini-pasta.md) | meal (limit ≤ 3 g) | ✅ 2.657 g ⚠️ | 0.45 g | 31 mg | entire recipe; no extras | Agent A (A51–A53, v2), tuna-tomato-zucchini-pasta |
 | [Turkey Breast & Sweet Potato Sheet-Pan Supper](mains/turkey-breast-and-sweet-potato-sheet-pan-supper.md) | meal (limit ≤ 3 g) | ✅ 2.677 g ⚠️ | 0.47 g | 48 mg | whole plate | Agent B (B17, v2) |
 | [Pork Tenderloin with Cinnamon Apples & Roasted Red Potatoes](mains/pork-tenderloin-with-cinnamon-apples-and-roasted-red-potatoes.md) | meal (limit ≤ 3 g) | ✅ 2.741 g ⚠️ | 0.82 g | 65 mg | whole plate | Agent B (B17, v2) |
