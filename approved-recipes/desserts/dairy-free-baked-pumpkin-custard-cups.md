@@ -32,7 +32,7 @@
 ## Method
 
 1. Whisk the pumpkin, egg whites, maple syrup, pineapple juice, cornstarch, cinnamon, ginger, vanilla and salt until smooth.
-2. Divide among 4 ramekins, set them in a pan of hot water, and bake at 350 °F for 35–40 min, until set and 160 °F in the center. Serve warm or chilled.
+2. Divide among 4 ramekins, set them in a pan of hot water (preparation water only: not eaten, not counted), and bake at 350 °F for 35–40 min, until set. Check the center of each cup with a food thermometer: it must read 160 °F. Serve warm or chilled.
 
 ## Label checks (when shopping)
 

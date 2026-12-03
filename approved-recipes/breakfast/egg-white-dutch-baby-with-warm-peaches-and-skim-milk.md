@@ -31,7 +31,7 @@
 ## Method
 
 1. Heat the oven to 425 °F with a 6–8-inch ovenproof nonstick skillet inside for 10 min.
-2. Whisk the flour, egg whites, 1/2 cup of the skim milk, sugar, vanilla and salt until smooth. Pour into the hot pan (no butter or oil) and bake 15–18 min, until puffed, golden and set (160 °F).
+2. Whisk the flour, egg whites, 1/2 cup of the skim milk, sugar, vanilla and salt until smooth. Pour into the hot pan (no butter or oil) and bake 15–18 min, until puffed, golden and set. Check the thickest part with a food thermometer: it must read 160 °F (don't judge by color alone).
 3. Warm the peaches with their juice and spoon them into the center; dust with the powdered sugar. Drink the rest of the milk alongside.
 
 ## Label checks (when shopping)

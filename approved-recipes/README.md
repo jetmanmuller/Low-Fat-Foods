@@ -402,13 +402,13 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Chocolate Banana Baked Custard](desserts/chocolate-banana-baked-custard.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.567 g | 0.26 g | 2 mg | 1/4 of the recipe | Agent D (D33, v2), D-v2-06 |
 | [Warm Cinnamon Baked Pear with Fat-Free Ice Cream](desserts/warm-cinnamon-baked-pear-with-fat-free-ice-cream.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.574 g | 0.04 g | 0 mg | 1 pear + 1/2 cup ice cream | Agent B (B17, v2) |
 | [Pineapple-Oat Crumble Cups](desserts/pineapple-oat-crumble-cups.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.593 g | 0.07 g | 0 mg | 1/4 of the recipe | Agent D (D33, v2), D-v2-05 |
+| [Frozen Cocoa-Glazed Banana Coins](desserts/frozen-cocoa-glazed-banana-coins.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.604 g | 0.27 g | 0 mg | about 12 coins | Agent B (B20, v2) |
 | [Warm Cocoa-Orange Cup](desserts/warm-cocoa-orange-cup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.627 g | 0.27 g | 0 mg | 1 portion (whole recipe) | Agent D (D39/D40/D43/D49, v2), D-v2-S5 |
 | [Warm Almond-Ginger Pears](desserts/warm-almond-ginger-pears.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.673 g | 0.06 g | 0 mg | 1/4 of the recipe | Agent D (D33, v2), D-v2-07 |
 | [Small Vanilla Celebration Cake with One Whole Egg](desserts/small-vanilla-celebration-cake-with-one-whole-egg.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.694 g | 0.22 g | 24 mg | 1/8 of the recipe | Agent D (D33, v2), D-v2-03 |
 | [Apple, Oat and Almond Crisp](desserts/apple-oat-and-almond-crisp.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.764 g | 0.09 g | 0 mg | 1/4 of the recipe | Agent D (D33, v2; revised D37), D-v2-02 |
 | [Frozen Banana-Cocoa 'Nice Cream'](desserts/frozen-banana-cocoa-nice-cream.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.837 g ⚠️ | 0.39 g | 1 mg | ~3/4 cup | Agent B (B17, v2) |
 | [Banana Split with Fat-Free Ice Cream](desserts/fat-free-banana-split.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.871 g ⚠️ | 0.12 g | 0 mg | 1 banana split | Agent B (B17, v2) |
-| [Frozen Cocoa-Glazed Banana Coins](desserts/frozen-cocoa-glazed-banana-coins.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.878 g ⚠️ | 0.43 g | 0 mg | about 12 coins | Agent B (B20, v2) |
 
 ## Drinks
 

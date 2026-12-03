@@ -32,6 +32,7 @@
 ## Label checks (when shopping)
 
 - **240 g plain skim yogurt** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **8 g unsweetened cocoa powder** — regular unsweetened cocoa, label 0.5 g fat or less per 1 Tbsp (5 g). Not "high-fat" (22–24 %) cocoa. The audit uses USDA's 13.7 % average; a 0.5 g label allows up to about 15 %.
 
 ## Notes
 

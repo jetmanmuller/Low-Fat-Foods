@@ -53,7 +53,7 @@ RECIPES = [
             I("1/2 cup canned, with juice peaches, canned (124 g)", "09238", 124, label="peaches packed in 100% juice, 0 g fat"),
             I("2 tsp sugars, powdered (5 g)", "19336", 5),
         ],
-        steps=["Heat the oven to 425 °F with a 6–8-inch ovenproof nonstick skillet inside for 10 min.", "Whisk the flour, egg whites, 1/2 cup of the skim milk, sugar, vanilla and salt until smooth. Pour into the hot pan (no butter or oil) and bake 15–18 min, until puffed, golden and set (160 °F).", "Warm the peaches with their juice and spoon them into the center; dust with the powdered sugar. Drink the rest of the milk alongside."],
+        steps=["Heat the oven to 425 °F with a 6–8-inch ovenproof nonstick skillet inside for 10 min.", "Whisk the flour, egg whites, 1/2 cup of the skim milk, sugar, vanilla and salt until smooth. Pour into the hot pan (no butter or oil) and bake 15–18 min, until puffed, golden and set. Check the thickest part with a food thermometer: it must read 160 °F (don't judge by color alone).", "Warm the peaches with their juice and spoon them into the center; dust with the powdered sugar. Drink the rest of the milk alongside."],
         course="meal",
     ),
     Recipe(
@@ -232,11 +232,12 @@ RECIPES = [
         origin="Agent B (B20, v2)", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/9a3487b/research/data/agent-B-v2-recipes.json",
         ingredients=[
             I("1 small banana (100 g)", "09040", 100),
-            I("2 tsp cocoa, dry powder (4 g)", "19165", 4),
+            I("1 tsp unsweetened cocoa powder (2 g)", "19165", 2),
             I("2 tsp sugars, granulated (8 g)", "19335", 8),
-            I("1 Tbsp water, tap (15 g)", "14429", 15),
+            I("2 tsp water, tap (10 g)", "14429", 10),
         ],
-        steps=["Simmer the cocoa, sugar and water in a small pan for 1 min, stirring, to make a thick glaze.", "Dip the peeled banana coins in the warm glaze, set them on parchment, and freeze 1 h."],
+        changes=['Auditor (D50): cocoa 4 → 2 g and water 15 → 10 g. With 4 g, a high-fat (24 %) cocoa would push it to about 1.29 g; with 2 g it stays under 1 g even then (about 0.81 g).'],
+        steps=["Simmer the cocoa, sugar and water in a small pan for 1 min, stirring, to make a thick glaze (it is a thin coating with this little cocoa; that is expected).", "Dip the peeled banana coins in the warm glaze, set them on parchment, and freeze 1 h."],
         notes=["Proposer's double-check notes: cocoa powder: 13.7 % fat, so it is portioned carefully; its fat is mostly stearic acid, but it counts in full"],
         course="snack",
     ),
@@ -255,7 +256,7 @@ RECIPES = [
             I("1 tsp vanilla extract (4 g)", "02050", 4),
             I("1/8 tsp salt, table (1 g)", "02047", 1),
         ],
-        steps=["Whisk the pumpkin, egg whites, maple syrup, pineapple juice, cornstarch, cinnamon, ginger, vanilla and salt until smooth.", "Divide among 4 ramekins, set them in a pan of hot water, and bake at 350 °F for 35–40 min, until set and 160 °F in the center. Serve warm or chilled."],
+        steps=["Whisk the pumpkin, egg whites, maple syrup, pineapple juice, cornstarch, cinnamon, ginger, vanilla and salt until smooth.", "Divide among 4 ramekins, set them in a pan of hot water (preparation water only: not eaten, not counted), and bake at 350 °F for 35–40 min, until set. Check the center of each cup with a food thermometer: it must read 160 °F. Serve warm or chilled."],
         course="snack",
     ),
 ]

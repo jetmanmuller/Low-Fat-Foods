@@ -28,6 +28,10 @@
 
 1. Wash whole unblemished orange under running water before peeling. Weigh 180 g peeled orange flesh, removing any seeds. Whisk cocoa and sugar into the measured water and bring to a simmer; add the orange segments and gently heat through. Serve the whole measured portion warm.
 
+## Label checks (when shopping)
+
+- **3 g unsweetened cocoa powder** — regular unsweetened cocoa, label 0.5 g fat or less per 1 Tbsp (5 g). Not "high-fat" (22–24 %) cocoa. The audit uses USDA's 13.7 % average; a 0.5 g label allows up to about 15 %.
+
 ## Notes
 
 - Proposer's double-check notes: Citrus and cocoa can irritate mouth sores; ask the oncology team. Cocoa fat varies by brand. Ask about safe handling of whole oranges and commercially packaged cocoa.

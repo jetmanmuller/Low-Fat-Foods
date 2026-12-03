@@ -28,6 +28,10 @@
 
 1. Scrub whole unblemished pears under running water, then halve and core; weigh 300 g edible pear. Place pear halves cut-side down in a covered dish and bake at 350°F until tender. Separately simmer commercially packaged pitted dried prunes in the measured water until soft, then mash them; whisk in cocoa and bring the sauce to a simmer. Divide the pear and all sauce evenly into two portions; serve warm.
 
+## Label checks (when shopping)
+
+- **3 g unsweetened cocoa powder** — regular unsweetened cocoa, label 0.5 g fat or less per 1 Tbsp (5 g). Not "high-fat" (22–24 %) cocoa. The audit uses USDA's 13.7 % average; a 0.5 g label allows up to about 15 %.
+
 ## Notes
 
 - Proposer's double-check notes: Packaged dried prunes and cocoa: check with the care team for the person’s neutropenia policy and safe storage. Verify the cocoa product’s fat content; prune pits must be removed. Cocoa may irritate mouth sores.
