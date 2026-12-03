@@ -39,7 +39,7 @@
 ## Notes
 
 - Proposer's double-check notes: nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized
-- The other half of the muffin is not part of this snack. Keep it sealed for another day; eating it adds about 0.5 g fat (B32).
+- The other half of the muffin is NOT part of this snack (B32/D79). Keep it sealed for another day. At the generic estimate it adds about 0.513 g (28.5 g × 1.80 g/100 g), which would bring the snack to about 1.201 g, over the 1 g snack limit. Muffin brands vary, so check the label.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

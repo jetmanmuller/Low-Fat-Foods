@@ -625,6 +625,9 @@ DISCLAIMER = (
 
 
 PORTION_OVERRIDES = {
+    "ginger-pollock-fish-balls-with-tamari-lime-dip": (
+        "**How to portion (D78/D79):** this makes 2 servings. Divide the cooked fish balls into 2 equal shares by weight "
+        "(about 4 balls each) and the simmered dip into 2 equal shares by weight, keeping them separate. Eating both portions doubles the fat."),
     "smoky-split-pea-and-potato-soup-with-whole-wheat-pita": (
         "**How to portion (A82/A98/A99):** this makes 2 servings. Weigh the cooked soup alone and serve half of it; "
         "serve half of the pita (32 g) on the side, and don't weigh the pita in with the soup. Eating two portions doubles the fat."),

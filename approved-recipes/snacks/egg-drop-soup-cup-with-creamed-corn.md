@@ -32,9 +32,9 @@
 
 ## Method
 
-1. Bring the broth, the 120 g soup water, cream-style corn, grated ginger, onion powder and tamari to a boil in a small pan.
+1. Bring the broth, the 120 g soup water, cream-style corn, grated ginger, onion powder, black pepper and tamari to a boil in a small pan.
 2. Stir the cornstarch into the counted 15 g cold water and stir it into the boiling soup; simmer 1 min until lightly thickened.
-3. Beat the egg whites with a fork. With the soup at a steady boil, pour them in a thin stream while stirring slowly, then keep it boiling 1 min more, until the ribbons are fully set and the soup reads 160 °F or higher. Add the pepper and eat hot.
+3. Beat the egg whites with a fork. With the soup at a steady boil, pour them in a thin stream while stirring slowly, then keep it boiling 1 min more, until the ribbons are fully set and the soup reads 160 °F or higher. Eat hot. (The pepper went in at the start, so it is boiled too; D78.)
 
 ## Label checks (when shopping)
 

@@ -537,16 +537,49 @@
  "egg-drop-soup-cup-with-creamed-corn": {
   "notes": [
    "Sodium (B32): the proposer estimates about 855 mg per serving from generic USDA data, mostly from the broth and tamari. E does not audit sodium."
+  ],
+  "step_edits": [
+   [
+    "grated ginger, onion powder and tamari to a boil",
+    "grated ginger, onion powder, black pepper and tamari to a boil"
+   ],
+   [
+    "Add the pepper and eat hot.",
+    "Eat hot. (The pepper went in at the start, so it is boiled too; D78.)"
+   ]
   ]
  },
  "english-muffin-mini-pizza": {
   "notes": [
-   "The other half of the muffin is not part of this snack. Keep it sealed for another day; eating it adds about 0.5 g fat (B32)."
+   "The other half of the muffin is NOT part of this snack (B32/D79). Keep it sealed for another day. At the generic estimate it adds about 0.513 g (28.5 g × 1.80 g/100 g), which would bring the snack to about 1.201 g, over the 1 g snack limit. Muffin brands vary, so check the label."
   ]
  },
  "pozole-style-vegetable-soup": {
   "notes": [
-   "Hominy form (A112): USDA 20030 ('Hominy, canned, white') doesn't say whether it covers solids and liquid or drained hominy. This recipe weighs the hominy WITH its packing liquid. If 20030 is solids plus liquid, the count matches. If it is drained solids, 80 g with liquid contains fewer solids, and the packing liquid carries almost no fat, so the count is likely high, not low. It is still a generic stand-in, not a measured value; check the can's label."
+   "Hominy form (A112/A114/D79): USDA 20030 ('Hominy, canned, white') is a generic stand-in of unspecified form; it doesn't say whether it covers solids plus liquid or drained hominy. This recipe weighs the hominy with its packing liquid. Actual solids, liquid and fat vary by product, so no direction of error and no bound is established. Check the can's whole-product nutrition and recalculate."
+  ]
+ },
+ "ginger-pollock-fish-balls-with-tamari-lime-dip": {
+  "notes": [
+   "Proposer's double-check notes: fish: cholesterol. Temperature: because the fish is mixed with egg white, the center of each ball must reach **160 °F**, not the 145 °F used for plain fish (D78)."
+  ],
+  "step_edits": [
+   [
+    "With wet hands, roll it into 8 balls.",
+    "Weigh the paste and, with wet hands, roll it into 8 balls of equal weight (D79)."
+   ],
+   [
+    "the center reads 160 °F on a thermometer (fish plus egg white). Lift them out;",
+    "the center of the thickest ball reads 160 °F on a thermometer (fish plus egg white). Wash the probe between readings. Lift them out with a clean slotted spoon onto a clean plate;"
+   ],
+   [
+    "For the dip, simmer",
+    "For the dip, use clean tools that haven't touched the raw fish or egg, and simmer"
+   ],
+   [
+    "Divide the dip into 2 equal portions and serve with 4 balls each.",
+    "Divide the dip into 2 equal portions by weight. Divide the cooked balls into 2 equal portions by weight (about 4 balls each), separately from the dip."
+   ]
   ]
  }
 }

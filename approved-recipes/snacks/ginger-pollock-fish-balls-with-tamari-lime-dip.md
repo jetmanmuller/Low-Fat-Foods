@@ -10,7 +10,7 @@
 |---|---|
 | **Category** | Snacks — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 2 — 4 fish balls + 1 Tbsp dip (1/2 of the batch) |
-| **One serving is** | 1/2 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 4 fish balls + 1 Tbsp dip (1/2 of the batch); see **How to portion** under the method (the gram total in the audit table is raw/dry input weight, not a portion size) |
 | **Fat budget left** | 0.67 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B32, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/a2e828c/research/data/agent-B-v2-recipes.json |
@@ -34,11 +34,11 @@
 ## Method
 
 1. Keep the raw fish cold and separate; wash hands, board and tools after handling it.
-2. Finely chop the pollock, or pulse it in a food processor, with the egg white, cornstarch, half the ginger, the garlic, onion and salt to a sticky paste. With wet hands, roll it into 8 balls.
-3. Lower the balls into a pot of gently simmering plain water and poach 5–6 min, until they float, are firm and white all the way through, and the center reads 160 °F on a thermometer (fish plus egg white). Lift them out; the poaching water is discarded and not counted.
-4. For the dip, simmer the tamari, lime juice, sugar, the rest of the ginger and the counted 10 g water for 1 min. Divide the dip into 2 equal portions and serve with 4 balls each.
+2. Finely chop the pollock, or pulse it in a food processor, with the egg white, cornstarch, half the ginger, the garlic, onion and salt to a sticky paste. Weigh the paste and, with wet hands, roll it into 8 balls of equal weight (D79).
+3. Lower the balls into a pot of gently simmering plain water and poach 5–6 min, until they float, are firm and white all the way through, and the center of the thickest ball reads 160 °F on a thermometer (fish plus egg white). Wash the probe between readings. Lift them out with a clean slotted spoon onto a clean plate; the poaching water is discarded and not counted.
+4. For the dip, use clean tools that haven't touched the raw fish or egg, and simmer the tamari, lime juice, sugar, the rest of the ginger and the counted 10 g water for 1 min. Divide the dip into 2 equal portions by weight. Divide the cooked balls into 2 equal portions by weight (about 4 balls each), separately from the dip.
 
-**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 2 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (D78/D79):** this makes 2 servings. Divide the cooked fish balls into 2 equal shares by weight (about 4 balls each) and the simmered dip into 2 equal shares by weight, keeping them separate. Eating both portions doubles the fat.
 
 ## Label checks (when shopping)
 
@@ -47,6 +47,7 @@
 ## Notes
 
 - Proposer's double-check notes: fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky
+- Proposer's double-check notes: fish: cholesterol. Temperature: because the fish is mixed with egg white, the center of each ball must reach **160 °F**, not the 145 °F used for plain fish (D78).
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -57,7 +58,7 @@
 Handling:
 
 - **Egg whites:** use whites labelled pasteurized (carton or pasteurized shell eggs) and cook until firm and 160 °F (71 °C), checked with a food thermometer where the food is thick enough. No raw batter or meringue tasting.
-- **Raw fish or shellfish:** keep it cold and separate; cook to 145 °F (63 °C) — fish until opaque and it flakes with a fork, shrimp and scallops until opaque and firm; wash hands and tools afterwards.
+- **Raw fish or shellfish:** keep it cold and separate; cook to 145 °F (63 °C) — fish until opaque and it flakes with a fork, shrimp and scallops until opaque and firm. **If the fish is mixed with egg or egg white** (fish cakes, fish balls), cook the mixture to 160 °F (71 °C) in the center instead (D78). Wash hands, tools and the thermometer probe after raw contact.
 - **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
