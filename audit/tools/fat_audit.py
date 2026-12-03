@@ -848,7 +848,7 @@ def render_double_check(approved):
            "2. **Borderline produce:** cabbage, bok choy, celery, scallions, leeks, grapes, watermelon, honeydew, green beans, "
            "snap peas, asparagus and okra are uncertain cases, not known failures. E judged that each can be cleaned in the form "
            "the recipe uses (separated cabbage leaves, peeled outer layers, rinsed and rubbed pods, rinsed spears), so under your "
-           "rule \u201cassume it is allowed… but include it in a list\u201d they are **assumed allowed and listed** (see the table). "
+           "rule \u201cassume it is allowed… but include it in a list\u201d they are **assumed allowed, pending your confirmation** (see the table; A has argued for treating them as pending, and the two readings differ only in wording: every such page is kept and marked 🟡). "
            "Anything you consider **not easy to scrub** is not allowed under your rule. Tell E which ones, and E will swap them for "
            "canned or other scrubbable produce and recount the fat (A102). Washing reduces but does not sterilize produce.",
            "3. **Packaged dried herbs and spices** (cinnamon, cumin, paprika, dried basil, oregano, dill, mint and others) are used "
