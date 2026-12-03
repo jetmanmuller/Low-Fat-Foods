@@ -1,0 +1,2559 @@
+[
+ {
+  "kind": "meal",
+  "name": "Lemon-Dill Baked Cod with Roasted Potatoes & Green Beans",
+  "serves": 1,
+  "serving": "whole plate",
+  "fat_g_per_serving": 1.912,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 1.91,
+   "sat": 0.41,
+   "chol": 73.1,
+   "protein": 37.2,
+   "kcal": 368.92,
+   "fiber": 5.9,
+   "sodium": 819.56
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "15015",
+    "sr28_description": "Fish, cod, Atlantic, raw",
+    "grams": 170,
+    "household": "6 oz cod fillet",
+    "fat_g": 1.139
+   },
+   {
+    "ndb": "11353",
+    "sr28_description": "Potatoes, russet, flesh and skin, raw",
+    "grams": 250,
+    "household": "1 large russet",
+    "fat_g": 0.2
+   },
+   {
+    "ndb": "11056",
+    "sr28_description": "Beans, snap, green, canned, regular pack, drained solids",
+    "grams": 120,
+    "household": "3/4 cup canned, drained",
+    "fat_g": 0.492
+   },
+   {
+    "ndb": "09153",
+    "sr28_description": "Lemon juice from concentrate, canned or bottled",
+    "grams": 15,
+    "household": "1 Tbsp bottled",
+    "fat_g": 0.011
+   },
+   {
+    "ndb": "02017",
+    "sr28_description": "Spices, dill weed, dried",
+    "grams": 0.5,
+    "household": "1/2 tsp",
+    "fat_g": 0.022
+   },
+   {
+    "ndb": "02028",
+    "sr28_description": "Spices, paprika",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g": 0.039
+   },
+   {
+    "ndb": "02020",
+    "sr28_description": "Spices, garlic powder",
+    "grams": 0.5,
+    "household": "scant 1/4 tsp",
+    "fat_g": 0.004
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.2,
+    "household": "pinch",
+    "fat_g": 0.007
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1,
+    "household": "scant 1/4 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 30,
+    "household": "2 Tbsp",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Scrub the produce under running water with a clean brush. Cut the potato into 1-inch cubes, toss with the paprika, garlic powder and half the salt, and roast on parchment at 425 °F for 30–35 min, turning once.",
+   "For the last 15 min, put the cod on a parchment-lined pan. Pour on the lemon juice and sprinkle with the dill, pepper and the rest of the salt. Bake at 425 °F for 12–15 min, until it flakes and reaches 145 °F.",
+   "Heat the drained green beans in a small pan with 2 Tbsp of the water, then plate everything together."
+  ]
+ },
+ {
+  "kind": "meal",
+  "name": "Chicken Fajita Rice Bowl",
+  "serves": 1,
+  "serving": "1 large bowl",
+  "fat_g_per_serving": 2.814,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.81,
+   "sat": 0.59,
+   "chol": 54.75,
+   "protein": 23.32,
+   "kcal": 361.83,
+   "fiber": 4.78,
+   "sodium": 798.73
+  },
+  "double_check": [
+   "jarred salsa: shelf-stable only, not refrigerated fresh salsa"
+  ],
+  "ingredients": [
+   {
+    "ndb": "05062",
+    "sr28_description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+    "grams": 75,
+    "household": "2.6 oz raw chicken breast",
+    "fat_g": 1.965
+   },
+   {
+    "ndb": "20044",
+    "sr28_description": "Rice, white, long-grain, regular, raw, enriched",
+    "grams": 55,
+    "household": "1/4 cup raw",
+    "fat_g": 0.363
+   },
+   {
+    "ndb": "11821",
+    "sr28_description": "Peppers, sweet, red, raw",
+    "grams": 80,
+    "household": "1/2 large red pepper",
+    "fat_g": 0.24
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 60,
+    "household": "1/2 small onion",
+    "fat_g": 0.06
+   },
+   {
+    "ndb": "06164",
+    "sr28_description": "Sauce, salsa, ready-to-serve",
+    "grams": 60,
+    "household": "1/4 cup jarred salsa",
+    "fat_g": 0.102
+   },
+   {
+    "ndb": "09161",
+    "sr28_description": "Lime juice, canned or bottled, unsweetened",
+    "grams": 10,
+    "household": "2 tsp bottled",
+    "fat_g": 0.023
+   },
+   {
+    "ndb": "02009",
+    "sr28_description": "Spices, chili powder",
+    "grams": 0.4,
+    "household": "scant 1/4 tsp",
+    "fat_g": 0.057
+   },
+   {
+    "ndb": "02020",
+    "sr28_description": "Spices, garlic powder",
+    "grams": 0.5,
+    "household": "scant 1/4 tsp",
+    "fat_g": 0.004
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.8,
+    "household": "pinch",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 220,
+    "household": "2/3 cup + 4 Tbsp",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Simmer the rice in 2/3 cup of the water, covered, 18 min.",
+   "Scrub the produce under running water with a clean brush. Slice the chicken, pepper and onion into strips. Toss the chicken with the chili powder, garlic powder and salt.",
+   "Cook the chicken in a hot nonstick skillet with 2 Tbsp of the water, turning, until it reaches 165 °F (6–8 min). Add the pepper, onion and the last 2 Tbsp of water and cook 4 min until tender-crisp.",
+   "Spoon over the rice and top with the salsa and lime juice."
+  ]
+ },
+ {
+  "kind": "meal",
+  "name": "Turkey Breast & Sweet Potato Sheet-Pan Supper",
+  "serves": 1,
+  "serving": "whole plate",
+  "fat_g_per_serving": 2.677,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.68,
+   "sat": 0.47,
+   "chol": 47.7,
+   "protein": 26.56,
+   "kcal": 341.83,
+   "fiber": 9.01,
+   "sodium": 601.99
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "05710",
+    "sr28_description": "Turkey, retail parts, breast, meat only, raw",
+    "grams": 90,
+    "household": "3 oz raw turkey breast",
+    "fat_g": 2.097
+   },
+   {
+    "ndb": "11507",
+    "sr28_description": "Sweet potato, raw, unprepared",
+    "grams": 250,
+    "household": "1 medium-large",
+    "fat_g": 0.125
+   },
+   {
+    "ndb": "11477",
+    "sr28_description": "Squash, summer, zucchini, includes skin, raw",
+    "grams": 120,
+    "household": "1 small zucchini",
+    "fat_g": 0.384
+   },
+   {
+    "ndb": "02028",
+    "sr28_description": "Spices, paprika",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g": 0.039
+   },
+   {
+    "ndb": "02042",
+    "sr28_description": "Spices, thyme, dried",
+    "grams": 0.3,
+    "household": "1/4 tsp",
+    "fat_g": 0.022
+   },
+   {
+    "ndb": "02020",
+    "sr28_description": "Spices, garlic powder",
+    "grams": 0.5,
+    "household": "scant 1/4 tsp",
+    "fat_g": 0.004
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.2,
+    "household": "pinch",
+    "fat_g": 0.007
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1,
+    "household": "scant 1/4 tsp",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Scrub the produce under running water with a clean brush. Cube the sweet potato and zucchini. Toss the sweet potato with half the paprika and salt and roast on parchment at 425 °F for 15 min.",
+   "Rub the turkey with the thyme, garlic powder, pepper and the rest of the paprika and salt. Add it and the zucchini to the pan and roast 15–20 min more, until the turkey reaches 165 °F. Rest 3 min, then slice."
+  ]
+ },
+ {
+  "kind": "meal",
+  "name": "Garlic Shrimp Marinara Spaghetti",
+  "serves": 1,
+  "serving": "1 large plate",
+  "fat_g_per_serving": 2.757,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.76,
+   "sat": 0.58,
+   "chol": 126.0,
+   "protein": 27.1,
+   "kcal": 425.92,
+   "fiber": 7.36,
+   "sodium": 1140.4
+  },
+  "double_check": [
+   "shrimp: about 126 mg cholesterol per 100 g raw (high for very high cholesterol); cook to 145 °F, opaque"
+  ],
+  "ingredients": [
+   {
+    "ndb": "15149",
+    "sr28_description": "Crustaceans, shrimp, mixed species, raw (may have been previously frozen)",
+    "grams": 100,
+    "household": "3.5 oz peeled raw shrimp",
+    "fat_g": 1.01
+   },
+   {
+    "ndb": "20120",
+    "sr28_description": "Pasta, dry, enriched",
+    "grams": 70,
+    "household": "2.5 oz dry spaghetti",
+    "fat_g": 1.057
+   },
+   {
+    "ndb": "11693",
+    "sr28_description": "Tomatoes, crushed, canned",
+    "grams": 200,
+    "household": "3/4 cup",
+    "fat_g": 0.56
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 50,
+    "household": "1/3 cup chopped",
+    "fat_g": 0.05
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 6,
+    "household": "2 cloves",
+    "fat_g": 0.03
+   },
+   {
+    "ndb": "02003",
+    "sr28_description": "Spices, basil, dried",
+    "grams": 0.5,
+    "household": "1/2 tsp",
+    "fat_g": 0.02
+   },
+   {
+    "ndb": "02027",
+    "sr28_description": "Spices, oregano, dried",
+    "grams": 0.3,
+    "household": "1/4 tsp",
+    "fat_g": 0.013
+   },
+   {
+    "ndb": "02031",
+    "sr28_description": "Spices, pepper, red or cayenne",
+    "grams": 0.1,
+    "household": "pinch",
+    "fat_g": 0.017
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.5,
+    "household": "pinch",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 30,
+    "household": "2 Tbsp",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Boil the spaghetti in plenty of salted water per the package; drain (the cooking water is poured off and not counted).",
+   "Water-sauté the onion and garlic in 2 Tbsp of the water 3 min. Add the crushed tomatoes, basil, oregano and cayenne and simmer 10 min.",
+   "Add the peeled shrimp and simmer 3–4 min, until pink, opaque and 145 °F. Toss with the spaghetti."
+  ]
+ },
+ {
+  "kind": "meal",
+  "name": "Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing",
+  "serves": 1,
+  "serving": "~2 cups",
+  "fat_g_per_serving": 2.625,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.62,
+   "sat": 0.53,
+   "chol": 46.2,
+   "protein": 37.97,
+   "kcal": 378.52,
+   "fiber": 3.63,
+   "sodium": 577.37
+  },
+  "double_check": [
+   "nonfat Greek yogurt: live cultures (same question)"
+  ],
+  "ingredients": [
+   {
+    "ndb": "15121",
+    "sr28_description": "Fish, tuna, light, canned in water, drained solids",
+    "grams": 120,
+    "household": "1 can (5 oz), drained",
+    "fat_g": 1.152
+   },
+   {
+    "ndb": "20120",
+    "sr28_description": "Pasta, dry, enriched",
+    "grams": 55,
+    "household": "2/3 cup dry rotini",
+    "fat_g": 0.831
+   },
+   {
+    "ndb": "01256",
+    "sr28_description": "Yogurt, Greek, plain, nonfat",
+    "grams": 60,
+    "household": "1/4 cup nonfat Greek yogurt",
+    "fat_g": 0.234
+   },
+   {
+    "ndb": "11205",
+    "sr28_description": "Cucumber, with peel, raw",
+    "grams": 60,
+    "household": "1/2 small",
+    "fat_g": 0.066
+   },
+   {
+    "ndb": "11821",
+    "sr28_description": "Peppers, sweet, red, raw",
+    "grams": 40,
+    "household": "1/4 pepper",
+    "fat_g": 0.12
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 20,
+    "household": "2 Tbsp",
+    "fat_g": 0.02
+   },
+   {
+    "ndb": "09153",
+    "sr28_description": "Lemon juice from concentrate, canned or bottled",
+    "grams": 10,
+    "household": "2 tsp bottled",
+    "fat_g": 0.007
+   },
+   {
+    "ndb": "02046",
+    "sr28_description": "Mustard, prepared, yellow",
+    "grams": 5,
+    "household": "1 tsp",
+    "fat_g": 0.167
+   },
+   {
+    "ndb": "02017",
+    "sr28_description": "Spices, dill weed, dried",
+    "grams": 0.5,
+    "household": "1/2 tsp",
+    "fat_g": 0.022
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.5,
+    "household": "pinch",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.2,
+    "household": "pinch",
+    "fat_g": 0.007
+   }
+  ],
+  "method": [
+   "Boil the pasta per the package, drain (the cooking water is not counted), and rinse cold.",
+   "Scrub the produce under running water with a clean brush. Dice the cucumber, red pepper and onion.",
+   "Stir the yogurt, lemon juice, mustard, dill, salt and pepper together. Fold in the pasta, drained tuna and vegetables. Keep cold and eat the same day."
+  ]
+ },
+ {
+  "kind": "meal",
+  "name": "Veggie Egg-White Omelet with English Muffin, Jam & an Orange",
+  "serves": 1,
+  "serving": "whole plate",
+  "fat_g_per_serving": 1.912,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 1.91,
+   "sat": 0.51,
+   "chol": 5.04,
+   "protein": 39.37,
+   "kcal": 429.02,
+   "fiber": 9.43,
+   "sodium": 1200.33
+  },
+  "double_check": [
+   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
+  ],
+  "ingredients": [
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 200,
+    "household": "6 large egg whites",
+    "fat_g": 0.34
+   },
+   {
+    "ndb": "11529",
+    "sr28_description": "Tomatoes, red, ripe, raw, year round average",
+    "grams": 60,
+    "household": "1/2 tomato",
+    "fat_g": 0.12
+   },
+   {
+    "ndb": "11821",
+    "sr28_description": "Peppers, sweet, red, raw",
+    "grams": 40,
+    "household": "1/4 pepper",
+    "fat_g": 0.12
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 30,
+    "household": "3 Tbsp",
+    "fat_g": 0.03
+   },
+   {
+    "ndb": "11264",
+    "sr28_description": "Mushrooms, canned, drained solids",
+    "grams": 50,
+    "household": "1/3 cup canned",
+    "fat_g": 0.145
+   },
+   {
+    "ndb": "42304",
+    "sr28_description": "Cheese, mozzarella, nonfat",
+    "grams": 28,
+    "household": "1 oz nonfat mozzarella",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02003",
+    "sr28_description": "Spices, basil, dried",
+    "grams": 0.3,
+    "household": "1/4 tsp",
+    "fat_g": 0.012
+   },
+   {
+    "ndb": "18258",
+    "sr28_description": "English muffins, plain, enriched, with ca prop (includes sourdough)",
+    "grams": 57,
+    "household": "1 muffin",
+    "fat_g": 0.963
+   },
+   {
+    "ndb": "19297",
+    "sr28_description": "Jams and preserves",
+    "grams": 15,
+    "household": "1 Tbsp",
+    "fat_g": 0.011
+   },
+   {
+    "ndb": "09200",
+    "sr28_description": "Oranges, raw, all commercial varieties",
+    "grams": 140,
+    "household": "1 medium",
+    "fat_g": 0.168
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.5,
+    "household": "pinch",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.1,
+    "household": "pinch",
+    "fat_g": 0.003
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 30,
+    "household": "2 Tbsp",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Scrub the produce under running water with a clean brush. Dice the tomato, red pepper and onion. Cook them with the drained canned mushrooms in a nonstick pan with 2 Tbsp of the water, 4 min.",
+   "Pour in the egg whites with the basil, salt and pepper. Cook gently, lifting the edges, until set with no liquid left (160 °F). Add the mozzarella and fold.",
+   "Toast the English muffin and spread it with the jam. Peel the orange."
+  ]
+ },
+ {
+  "kind": "meal",
+  "name": "Black Bean & Sweet Potato Corn-Tortilla Tacos",
+  "serves": 1,
+  "serving": "2 tacos",
+  "fat_g_per_serving": 2.27,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.27,
+   "sat": 0.41,
+   "chol": 6.3,
+   "protein": 22.18,
+   "kcal": 450.77,
+   "fiber": 19.52,
+   "sodium": 1245.93
+  },
+  "double_check": [
+   "jarred salsa: shelf-stable only, not refrigerated fresh salsa",
+   "fat-free sour cream: pasteurized cultured dairy",
+   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
+  ],
+  "ingredients": [
+   {
+    "ndb": "18363",
+    "sr28_description": "Tortillas, ready-to-bake or -fry, corn",
+    "grams": 52,
+    "household": "2 corn tortillas (6-inch)",
+    "fat_g": 1.482
+   },
+   {
+    "ndb": "16018",
+    "sr28_description": "Beans, black turtle, mature seeds, canned",
+    "grams": 130,
+    "household": "1/2 cup canned, with liquid",
+    "fat_g": 0.377
+   },
+   {
+    "ndb": "11507",
+    "sr28_description": "Sweet potato, raw, unprepared",
+    "grams": 150,
+    "household": "1 small",
+    "fat_g": 0.075
+   },
+   {
+    "ndb": "11529",
+    "sr28_description": "Tomatoes, red, ripe, raw, year round average",
+    "grams": 60,
+    "household": "1/2 tomato",
+    "fat_g": 0.12
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 20,
+    "household": "2 Tbsp",
+    "fat_g": 0.02
+   },
+   {
+    "ndb": "06164",
+    "sr28_description": "Sauce, salsa, ready-to-serve",
+    "grams": 60,
+    "household": "1/4 cup jarred",
+    "fat_g": 0.102
+   },
+   {
+    "ndb": "01180",
+    "sr28_description": "Sour cream, fat free",
+    "grams": 30,
+    "household": "2 Tbsp fat-free sour cream",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "42304",
+    "sr28_description": "Cheese, mozzarella, nonfat",
+    "grams": 20,
+    "household": "2 Tbsp shredded nonfat mozzarella",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02009",
+    "sr28_description": "Spices, chili powder",
+    "grams": 0.5,
+    "household": "1/4 tsp",
+    "fat_g": 0.071
+   },
+   {
+    "ndb": "09161",
+    "sr28_description": "Lime juice, canned or bottled, unsweetened",
+    "grams": 10,
+    "household": "2 tsp bottled",
+    "fat_g": 0.023
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 120,
+    "household": "1/2 cup",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Scrub the produce under running water with a clean brush. Dice the sweet potato and simmer it in the water, covered, 10 min until tender. Add the black beans with their liquid and the chili powder and simmer 3 min, mashing lightly.",
+   "Warm the tortillas in a dry skillet. Fill with the bean mix, diced tomato and onion, mozzarella, salsa and sour cream, then squeeze on the lime."
+  ]
+ },
+ {
+  "kind": "meal",
+  "name": "Pork Tenderloin with Cinnamon Apples & Roasted Red Potatoes",
+  "serves": 1,
+  "serving": "whole plate",
+  "fat_g_per_serving": 2.741,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.74,
+   "sat": 0.82,
+   "chol": 65.0,
+   "protein": 25.27,
+   "kcal": 349.73,
+   "fiber": 7.37,
+   "sodium": 481.81
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "10060",
+    "sr28_description": "Pork, fresh, loin, tenderloin, separable lean only, raw",
+    "grams": 100,
+    "household": "3.5 oz raw tenderloin",
+    "fat_g": 2.17
+   },
+   {
+    "ndb": "11355",
+    "sr28_description": "Potatoes, red, flesh and skin, raw",
+    "grams": 200,
+    "household": "3 small red potatoes",
+    "fat_g": 0.28
+   },
+   {
+    "ndb": "09003",
+    "sr28_description": "Apples, raw, with skin",
+    "grams": 150,
+    "household": "1 small apple",
+    "fat_g": 0.255
+   },
+   {
+    "ndb": "19334",
+    "sr28_description": "Sugars, brown",
+    "grams": 5,
+    "household": "1 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g": 0.004
+   },
+   {
+    "ndb": "02042",
+    "sr28_description": "Spices, thyme, dried",
+    "grams": 0.3,
+    "household": "1/4 tsp",
+    "fat_g": 0.022
+   },
+   {
+    "ndb": "02020",
+    "sr28_description": "Spices, garlic powder",
+    "grams": 0.5,
+    "household": "scant 1/4 tsp",
+    "fat_g": 0.004
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.2,
+    "household": "pinch",
+    "fat_g": 0.007
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1,
+    "household": "scant 1/4 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 60,
+    "household": "1/4 cup",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Scrub the produce under running water with a clean brush. Halve the potatoes, toss with half the salt and the garlic powder, and roast on parchment at 425 °F for 30 min.",
+   "Rub the pork with the thyme, pepper and the rest of the salt. Roast it alongside for the last 18–22 min, until 145 °F, then rest 3 min.",
+   "Meanwhile simmer the sliced apple with the brown sugar, cinnamon and water, covered, 8 min until soft. Spoon over the sliced pork."
+  ]
+ },
+ {
+  "kind": "meal",
+  "name": "Blackened Pollock with Rice & Sweet Corn",
+  "serves": 1,
+  "serving": "whole plate",
+  "fat_g_per_serving": 2.125,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.12,
+   "sat": 0.42,
+   "chol": 69.0,
+   "protein": 25.32,
+   "kcal": 387.44,
+   "fiber": 3.48,
+   "sodium": 836.71
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "15066",
+    "sr28_description": "Fish, pollock, Alaska, raw (may have been previously frozen)",
+    "grams": 150,
+    "household": "5 oz pollock fillet",
+    "fat_g": 0.615
+   },
+   {
+    "ndb": "20044",
+    "sr28_description": "Rice, white, long-grain, regular, raw, enriched",
+    "grams": 60,
+    "household": "1/3 cup raw",
+    "fat_g": 0.396
+   },
+   {
+    "ndb": "11771",
+    "sr28_description": "Corn, sweet, yellow, canned, no salt added, solids and liquids",
+    "grams": 125,
+    "household": "1/2 cup canned, with liquid",
+    "fat_g": 0.963
+   },
+   {
+    "ndb": "02028",
+    "sr28_description": "Spices, paprika",
+    "grams": 0.8,
+    "household": "1/3 tsp",
+    "fat_g": 0.103
+   },
+   {
+    "ndb": "02020",
+    "sr28_description": "Spices, garlic powder",
+    "grams": 0.5,
+    "household": "scant 1/4 tsp",
+    "fat_g": 0.004
+   },
+   {
+    "ndb": "02026",
+    "sr28_description": "Spices, onion powder",
+    "grams": 0.5,
+    "household": "scant 1/4 tsp",
+    "fat_g": 0.005
+   },
+   {
+    "ndb": "02042",
+    "sr28_description": "Spices, thyme, dried",
+    "grams": 0.2,
+    "household": "pinch",
+    "fat_g": 0.015
+   },
+   {
+    "ndb": "02031",
+    "sr28_description": "Spices, pepper, red or cayenne",
+    "grams": 0.1,
+    "household": "pinch",
+    "fat_g": 0.017
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.8,
+    "household": "pinch",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "09153",
+    "sr28_description": "Lemon juice from concentrate, canned or bottled",
+    "grams": 10,
+    "household": "2 tsp bottled",
+    "fat_g": 0.007
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 180,
+    "household": "3/4 cup",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Simmer the rice in 3/4 cup of the water, covered, 18 min.",
+   "Mix the paprika, garlic powder, onion powder, thyme, cayenne and salt and press them onto the pollock. Sear in a very hot dry nonstick skillet, 3–4 min per side, until it flakes and reaches 145 °F. Sprinkle with the lemon juice.",
+   "Heat the canned corn in its liquid and serve everything together."
+  ]
+ },
+ {
+  "kind": "meal",
+  "name": "Hearty Lentil-Vegetable Soup with French Bread",
+  "serves": 4,
+  "serving": "~2 cups soup + 1 slice bread (1/4 of batch)",
+  "fat_g_per_serving": 2.452,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.45,
+   "sat": 0.47,
+   "chol": 0.0,
+   "protein": 25.57,
+   "kcal": 449.94,
+   "fiber": 12.1,
+   "sodium": 1238.44
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "16069",
+    "sr28_description": "Lentils, raw",
+    "grams": 200,
+    "household": "1 cup dry",
+    "fat_g": 2.12
+   },
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 150,
+    "household": "2 medium",
+    "fat_g": 0.36
+   },
+   {
+    "ndb": "11353",
+    "sr28_description": "Potatoes, russet, flesh and skin, raw",
+    "grams": 300,
+    "household": "2 small",
+    "fat_g": 0.24
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 150,
+    "household": "1 medium",
+    "fat_g": 0.15
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 12,
+    "household": "4 cloves",
+    "fat_g": 0.06
+   },
+   {
+    "ndb": "11885",
+    "sr28_description": "Tomatoes, red, ripe, canned, packed in tomato juice, no salt added",
+    "grams": 411,
+    "household": "1 can (14.5 oz)",
+    "fat_g": 1.028
+   },
+   {
+    "ndb": "11461",
+    "sr28_description": "Spinach, canned, regular pack, drained solids",
+    "grams": 150,
+    "household": "1 can (13.5 oz), drained",
+    "fat_g": 0.75
+   },
+   {
+    "ndb": "02014",
+    "sr28_description": "Spices, cumin seed",
+    "grams": 1,
+    "household": "1/2 tsp ground cumin",
+    "fat_g": 0.223
+   },
+   {
+    "ndb": "02042",
+    "sr28_description": "Spices, thyme, dried",
+    "grams": 0.5,
+    "household": "1/2 tsp",
+    "fat_g": 0.037
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 2,
+    "household": "1/3 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "06183",
+    "sr28_description": "Soup, chicken broth, less/reduced sodium, ready to serve",
+    "grams": 1000,
+    "household": "4 cups reduced-sodium chicken broth",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "18029",
+    "sr28_description": "Bread, french or vienna (includes sourdough)",
+    "grams": 200,
+    "household": "4 slices (50 g each)",
+    "fat_g": 4.84
+   }
+  ],
+  "method": [
+   "Scrub the produce under running water with a clean brush. Dice the carrots, potatoes and onion. Water-sauté the onion and garlic in 1/4 cup of the broth for 4 min.",
+   "Add the rinsed dry lentils, carrots, potatoes, canned tomatoes with juice, cumin, thyme, salt and the rest of the broth. Simmer, covered, 30–35 min until the lentils are soft.",
+   "Stir in the drained canned spinach and heat 3 min. Serve each bowl with one 50 g slice of the bread."
+  ]
+ },
+ {
+  "kind": "meal",
+  "name": "Chicken & White Bean Chili",
+  "serves": 4,
+  "serving": "~1 3/4 cups (1/4 of pot)",
+  "fat_g_per_serving": 2.734,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.73,
+   "sat": 0.54,
+   "chol": 53.8,
+   "protein": 28.79,
+   "kcal": 298.93,
+   "fiber": 7.14,
+   "sodium": 1197.57
+  },
+  "double_check": [
+   "fat-free sour cream: pasteurized cultured dairy"
+  ],
+  "ingredients": [
+   {
+    "ndb": "05062",
+    "sr28_description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+    "grams": 280,
+    "household": "10 oz raw chicken breast",
+    "fat_g": 7.336
+   },
+   {
+    "ndb": "16051",
+    "sr28_description": "Beans, white, mature seeds, canned",
+    "grams": 425,
+    "household": "1 can (15 oz), with liquid",
+    "fat_g": 1.232
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 150,
+    "household": "1 medium",
+    "fat_g": 0.15
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 12,
+    "household": "4 cloves",
+    "fat_g": 0.06
+   },
+   {
+    "ndb": "11329",
+    "sr28_description": "Peppers, hot chili, green, canned, pods, excluding seeds, solids and liquids",
+    "grams": 115,
+    "household": "1 can (4 oz) green chiles",
+    "fat_g": 0.115
+   },
+   {
+    "ndb": "11771",
+    "sr28_description": "Corn, sweet, yellow, canned, no salt added, solids and liquids",
+    "grams": 200,
+    "household": "1 cup canned, with liquid",
+    "fat_g": 1.54
+   },
+   {
+    "ndb": "02014",
+    "sr28_description": "Spices, cumin seed",
+    "grams": 2,
+    "household": "1 tsp ground cumin",
+    "fat_g": 0.445
+   },
+   {
+    "ndb": "02027",
+    "sr28_description": "Spices, oregano, dried",
+    "grams": 0.5,
+    "household": "1/2 tsp",
+    "fat_g": 0.021
+   },
+   {
+    "ndb": "06183",
+    "sr28_description": "Soup, chicken broth, less/reduced sodium, ready to serve",
+    "grams": 720,
+    "household": "3 cups reduced-sodium chicken broth",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "09161",
+    "sr28_description": "Lime juice, canned or bottled, unsweetened",
+    "grams": 15,
+    "household": "1 Tbsp bottled",
+    "fat_g": 0.035
+   },
+   {
+    "ndb": "01180",
+    "sr28_description": "Sour cream, fat free",
+    "grams": 120,
+    "household": "1/2 cup fat-free sour cream",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Water-sauté the onion and garlic in 1/4 cup of the broth for 4 min.",
+   "Add the diced chicken, cumin and oregano and stir 2 min. Add the beans with their liquid, the green chiles, corn and the rest of the broth. Simmer, covered, 20 min, until the chicken reaches 165 °F.",
+   "Stir in the lime juice. Top each bowl with 2 Tbsp of the sour cream."
+  ]
+ },
+ {
+  "kind": "meal",
+  "name": "Lentil Bolognese Spaghetti",
+  "serves": 4,
+  "serving": "~2 cups (1/4 of batch)",
+  "fat_g_per_serving": 2.223,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.22,
+   "sat": 0.38,
+   "chol": 3.6,
+   "protein": 29.55,
+   "kcal": 537.29,
+   "fiber": 12.17,
+   "sodium": 744.26
+  },
+  "double_check": [
+   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
+  ],
+  "ingredients": [
+   {
+    "ndb": "16069",
+    "sr28_description": "Lentils, raw",
+    "grams": 150,
+    "household": "3/4 cup dry",
+    "fat_g": 1.59
+   },
+   {
+    "ndb": "20120",
+    "sr28_description": "Pasta, dry, enriched",
+    "grams": 300,
+    "household": "10.5 oz dry spaghetti",
+    "fat_g": 4.53
+   },
+   {
+    "ndb": "11693",
+    "sr28_description": "Tomatoes, crushed, canned",
+    "grams": 800,
+    "household": "1 can (28 oz)",
+    "fat_g": 2.24
+   },
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 100,
+    "household": "1 large",
+    "fat_g": 0.24
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 150,
+    "household": "1 medium",
+    "fat_g": 0.15
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 12,
+    "household": "4 cloves",
+    "fat_g": 0.06
+   },
+   {
+    "ndb": "02027",
+    "sr28_description": "Spices, oregano, dried",
+    "grams": 1,
+    "household": "1 tsp",
+    "fat_g": 0.043
+   },
+   {
+    "ndb": "02003",
+    "sr28_description": "Spices, basil, dried",
+    "grams": 1,
+    "household": "1 tsp",
+    "fat_g": 0.041
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 4,
+    "household": "1 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 2,
+    "household": "1/3 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 480,
+    "household": "2 cups",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "42304",
+    "sr28_description": "Cheese, mozzarella, nonfat",
+    "grams": 80,
+    "household": "3/4 cup shredded nonfat mozzarella",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Scrub the produce under running water with a clean brush. Finely dice the carrot and onion and water-sauté them with the garlic in 1/4 cup of the water for 5 min.",
+   "Add the dry lentils, crushed tomatoes, oregano, basil, sugar, salt and the rest of the water. Simmer, partly covered, 30 min, stirring, until the lentils are tender and the sauce is thick.",
+   "Boil the spaghetti per the package and drain (that water is not counted). Divide it into 4, top with the sauce and 20 g mozzarella each."
+  ]
+ },
+ {
+  "kind": "meal",
+  "name": "Ginger Scallop & Vegetable Rice (no oil)",
+  "serves": 1,
+  "serving": "1 large bowl",
+  "fat_g_per_serving": 2.203,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.2,
+   "sat": 0.51,
+   "chol": 36.0,
+   "protein": 28.39,
+   "kcal": 494.6,
+   "fiber": 6.32,
+   "sodium": 1231.96
+  },
+  "double_check": [
+   "scallops: shellfish; cook until opaque (145 °F)"
+  ],
+  "ingredients": [
+   {
+    "ndb": "15172",
+    "sr28_description": "Mollusks, scallop, mixed species, raw",
+    "grams": 150,
+    "household": "5 oz sea scallops",
+    "fat_g": 0.735
+   },
+   {
+    "ndb": "20044",
+    "sr28_description": "Rice, white, long-grain, regular, raw, enriched",
+    "grams": 70,
+    "household": "1/3 cup + 1 Tbsp raw",
+    "fat_g": 0.462
+   },
+   {
+    "ndb": "11821",
+    "sr28_description": "Peppers, sweet, red, raw",
+    "grams": 80,
+    "household": "1/2 pepper",
+    "fat_g": 0.24
+   },
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 60,
+    "household": "1 small",
+    "fat_g": 0.144
+   },
+   {
+    "ndb": "11477",
+    "sr28_description": "Squash, summer, zucchini, includes skin, raw",
+    "grams": 80,
+    "household": "1/2 small",
+    "fat_g": 0.256
+   },
+   {
+    "ndb": "11028",
+    "sr28_description": "Bamboo shoots, canned, drained solids",
+    "grams": 60,
+    "household": "1/3 cup canned",
+    "fat_g": 0.24
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 6,
+    "household": "1 Tbsp grated",
+    "fat_g": 0.045
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 6,
+    "household": "2 cloves",
+    "fat_g": 0.03
+   },
+   {
+    "ndb": "16424",
+    "sr28_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "grams": 16,
+    "household": "1 Tbsp low-sodium",
+    "fat_g": 0.048
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 4,
+    "household": "1 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "20027",
+    "sr28_description": "Cornstarch",
+    "grams": 6,
+    "household": "2 tsp",
+    "fat_g": 0.003
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 240,
+    "household": "3/4 cup + 4 Tbsp",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Simmer the rice in 3/4 cup of the water, covered, 18 min.",
+   "Scrub the produce under running water with a clean brush. Slice the red pepper, carrot and zucchini. Water-sauté them with the ginger and garlic and the drained bamboo shoots in 2 Tbsp of the water, 4 min.",
+   "Add the scallops and cook 2 min per side, until opaque and 145 °F. Stir the shoyu, sugar, cornstarch and the last 2 Tbsp of water together, pour it in, and boil 1 min until glossy. Serve over the rice."
+  ]
+ },
+ {
+  "kind": "meal",
+  "name": "Banana-Cinnamon Oatmeal with Skim Milk (breakfast)",
+  "serves": 1,
+  "serving": "1 bowl",
+  "fat_g_per_serving": 2.81,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.81,
+   "sat": 0.64,
+   "chol": 4.8,
+   "protein": 13.81,
+   "kcal": 327.29,
+   "fiber": 6.4,
+   "sodium": 223.7
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "08120",
+    "sr28_description": "Cereals, oats, regular and quick, not fortified, dry",
+    "grams": 35,
+    "household": "scant 1/2 cup dry oats",
+    "fat_g": 2.282
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 240,
+    "household": "1 cup",
+    "fat_g": 0.192
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 60,
+    "household": "1/4 cup",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "09040",
+    "sr28_description": "Bananas, raw",
+    "grams": 100,
+    "household": "1 small banana",
+    "fat_g": 0.33
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.5,
+    "household": "1/4 tsp",
+    "fat_g": 0.006
+   },
+   {
+    "ndb": "19334",
+    "sr28_description": "Sugars, brown",
+    "grams": 6,
+    "household": "1 1/2 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.3,
+    "household": "pinch",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Bring the skim milk, water and salt to a simmer. Stir in the oats and cook 5 min (old-fashioned) or 1–2 min (quick), stirring.",
+   "Stir in the cinnamon and brown sugar and top with the sliced banana."
+  ]
+ },
+ {
+  "kind": "meal",
+  "name": "Egg-White & Tomato Breakfast Bagel with a Pear",
+  "serves": 1,
+  "serving": "1 bagel + 1 pear",
+  "fat_g_per_serving": 2.08,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.08,
+   "sat": 0.59,
+   "chol": 3.6,
+   "protein": 26.87,
+   "kcal": 446.45,
+   "fiber": 7.67,
+   "sodium": 898.59
+  },
+  "double_check": [
+   "fat-free cream cheese: soft cheese; must be pasteurized"
+  ],
+  "ingredients": [
+   {
+    "ndb": "18001",
+    "sr28_description": "Bagels, plain, enriched, with calcium propionate (includes onion, poppy, sesame)",
+    "grams": 95,
+    "household": "1 medium plain bagel",
+    "fat_g": 1.254
+   },
+   {
+    "ndb": "01186",
+    "sr28_description": "Cheese, cream, fat free",
+    "grams": 30,
+    "household": "2 Tbsp fat-free cream cheese",
+    "fat_g": 0.3
+   },
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 100,
+    "household": "3 large egg whites",
+    "fat_g": 0.17
+   },
+   {
+    "ndb": "11529",
+    "sr28_description": "Tomatoes, red, ripe, raw, year round average",
+    "grams": 50,
+    "household": "2 slices",
+    "fat_g": 0.1
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 15,
+    "household": "1 Tbsp",
+    "fat_g": 0.015
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.3,
+    "household": "pinch",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.1,
+    "household": "pinch",
+    "fat_g": 0.003
+   },
+   {
+    "ndb": "09252",
+    "sr28_description": "Pears, raw",
+    "grams": 170,
+    "household": "1 medium pear",
+    "fat_g": 0.238
+   }
+  ],
+  "method": [
+   "Scramble the egg whites with the diced onion, salt and pepper in a nonstick pan until fully set (160 °F).",
+   "Scrub the produce under running water with a clean brush. Toast the bagel, spread it with the cream cheese, and fill with the eggs and sliced tomato. Serve with the whole pear."
+  ]
+ },
+ {
+  "kind": "meal",
+  "name": "Loaded Baked Potato Dinner",
+  "serves": 1,
+  "serving": "1 large potato + toppings + green beans",
+  "fat_g_per_serving": 1.634,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 1.63,
+   "sat": 0.33,
+   "chol": 9.0,
+   "protein": 28.18,
+   "kcal": 503.05,
+   "fiber": 17.57,
+   "sodium": 1503.9
+  },
+  "double_check": [
+   "jarred salsa: shelf-stable only, not refrigerated fresh salsa",
+   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized",
+   "fat-free sour cream: pasteurized cultured dairy"
+  ],
+  "ingredients": [
+   {
+    "ndb": "11353",
+    "sr28_description": "Potatoes, russet, flesh and skin, raw",
+    "grams": 300,
+    "household": "1 large russet",
+    "fat_g": 0.24
+   },
+   {
+    "ndb": "16018",
+    "sr28_description": "Beans, black turtle, mature seeds, canned",
+    "grams": 130,
+    "household": "1/2 cup canned, with liquid",
+    "fat_g": 0.377
+   },
+   {
+    "ndb": "11771",
+    "sr28_description": "Corn, sweet, yellow, canned, no salt added, solids and liquids",
+    "grams": 60,
+    "household": "1/4 cup canned",
+    "fat_g": 0.462
+   },
+   {
+    "ndb": "06164",
+    "sr28_description": "Sauce, salsa, ready-to-serve",
+    "grams": 60,
+    "household": "1/4 cup jarred",
+    "fat_g": 0.102
+   },
+   {
+    "ndb": "42304",
+    "sr28_description": "Cheese, mozzarella, nonfat",
+    "grams": 30,
+    "household": "1/4 cup shredded nonfat mozzarella",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "01180",
+    "sr28_description": "Sour cream, fat free",
+    "grams": 40,
+    "household": "2 1/2 Tbsp fat-free sour cream",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02009",
+    "sr28_description": "Spices, chili powder",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g": 0.043
+   },
+   {
+    "ndb": "11056",
+    "sr28_description": "Beans, snap, green, canned, regular pack, drained solids",
+    "grams": 100,
+    "household": "2/3 cup canned, drained",
+    "fat_g": 0.41
+   }
+  ],
+  "method": [
+   "Scrub the produce under running water with a clean brush. Pierce the potato and bake at 425 °F for 50–60 min until soft.",
+   "Heat the black beans with their liquid, the drained corn and the chili powder for 4 min. Heat the green beans separately.",
+   "Split the potato and top it with the beans, salsa, mozzarella and sour cream. Serve the green beans on the side."
+  ]
+ },
+ {
+  "kind": "meal",
+  "name": "Chicken Noodle Soup",
+  "serves": 4,
+  "serving": "~2 cups (1/4 of pot)",
+  "fat_g_per_serving": 2.643,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.64,
+   "sat": 0.55,
+   "chol": 51.1,
+   "protein": 27.01,
+   "kcal": 296.22,
+   "fiber": 3.54,
+   "sodium": 914.43
+  },
+  "double_check": [
+   "celery: grooved stalks are harder to scrub"
+  ],
+  "ingredients": [
+   {
+    "ndb": "05062",
+    "sr28_description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+    "grams": 280,
+    "household": "10 oz raw chicken breast",
+    "fat_g": 7.336
+   },
+   {
+    "ndb": "20120",
+    "sr28_description": "Pasta, dry, enriched",
+    "grams": 160,
+    "household": "2 cups dry egg-free noodles or rotini",
+    "fat_g": 2.416
+   },
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 150,
+    "household": "2 medium",
+    "fat_g": 0.36
+   },
+   {
+    "ndb": "11143",
+    "sr28_description": "Celery, raw",
+    "grams": 100,
+    "household": "2 stalks",
+    "fat_g": 0.17
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 150,
+    "household": "1 medium",
+    "fat_g": 0.15
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 8,
+    "household": "3 cloves",
+    "fat_g": 0.04
+   },
+   {
+    "ndb": "02042",
+    "sr28_description": "Spices, thyme, dried",
+    "grams": 0.5,
+    "household": "1/2 tsp",
+    "fat_g": 0.037
+   },
+   {
+    "ndb": "02029",
+    "sr28_description": "Spices, parsley, dried",
+    "grams": 1,
+    "household": "1 Tbsp",
+    "fat_g": 0.055
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g": 0.01
+   },
+   {
+    "ndb": "06183",
+    "sr28_description": "Soup, chicken broth, less/reduced sodium, ready to serve",
+    "grams": 1440,
+    "household": "6 cups reduced-sodium chicken broth",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Scrub the produce under running water with a clean brush. Dice the carrots, celery and onion. Simmer them with the garlic, thyme and pepper in the broth, covered, 10 min.",
+   "Add the diced chicken and simmer 10 min, until it reaches 165 °F. Add the dry pasta and simmer 8–10 min until tender. Stir in the parsley."
+  ]
+ },
+ {
+  "kind": "meal",
+  "name": "Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce",
+  "serves": 1,
+  "serving": "whole plate",
+  "fat_g_per_serving": 2.17,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.17,
+   "sat": 0.45,
+   "chol": 93.8,
+   "protein": 46.92,
+   "kcal": 552.96,
+   "fiber": 4.86,
+   "sodium": 1287.51
+  },
+  "double_check": [
+   "nonfat Greek yogurt: live cultures (same question)"
+  ],
+  "ingredients": [
+   {
+    "ndb": "15033",
+    "sr28_description": "Fish, haddock, raw",
+    "grams": 170,
+    "household": "6 oz haddock fillet",
+    "fat_g": 0.765
+   },
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 33,
+    "household": "1 large egg white",
+    "fat_g": 0.056
+   },
+   {
+    "ndb": "08020",
+    "sr28_description": "Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes",
+    "grams": 20,
+    "household": "3/4 cup, crushed",
+    "fat_g": 0.08
+   },
+   {
+    "ndb": "11353",
+    "sr28_description": "Potatoes, russet, flesh and skin, raw",
+    "grams": 300,
+    "household": "1 large russet",
+    "fat_g": 0.24
+   },
+   {
+    "ndb": "02028",
+    "sr28_description": "Spices, paprika",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g": 0.039
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1,
+    "household": "scant 1/4 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "01256",
+    "sr28_description": "Yogurt, Greek, plain, nonfat",
+    "grams": 40,
+    "household": "2 1/2 Tbsp nonfat Greek yogurt",
+    "fat_g": 0.156
+   },
+   {
+    "ndb": "11945",
+    "sr28_description": "Pickle relish, sweet",
+    "grams": 15,
+    "household": "1 Tbsp",
+    "fat_g": 0.07
+   },
+   {
+    "ndb": "09153",
+    "sr28_description": "Lemon juice from concentrate, canned or bottled",
+    "grams": 5,
+    "household": "1 tsp bottled",
+    "fat_g": 0.004
+   },
+   {
+    "ndb": "11311",
+    "sr28_description": "Peas, green, canned, drained solids, rinsed in tap water",
+    "grams": 80,
+    "household": "1/2 cup canned, drained",
+    "fat_g": 0.76
+   }
+  ],
+  "method": [
+   "Scrub the produce under running water with a clean brush. Cut the potato into wedges, toss with the paprika and half the salt, and bake on parchment at 425 °F for 30–35 min, turning once.",
+   "Dip the haddock in the beaten egg white, then press on the crushed corn flakes. Bake on parchment for the last 12–15 min, until it flakes and reaches 145 °F.",
+   "Stir the yogurt, relish and lemon juice together for the tartar sauce. Heat the drained peas with the rest of the salt."
+  ]
+ },
+ {
+  "kind": "snack",
+  "name": "Cinnamon-Sugar Air-Popped Popcorn",
+  "serves": 1,
+  "serving": "~2 1/2 cups popped",
+  "fat_g_per_serving": 0.821,
+  "limit_g": 1.0,
+  "per_serving": {
+   "fat": 0.82,
+   "sat": 0.12,
+   "chol": 0.0,
+   "protein": 2.34,
+   "kcal": 85.88,
+   "fiber": 2.77,
+   "sodium": 117.93
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "19034",
+    "sr28_description": "Snacks, popcorn, air-popped",
+    "grams": 18,
+    "household": "~2 1/2 cups popped",
+    "fat_g": 0.817
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 4,
+    "household": "1 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g": 0.004
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.3,
+    "household": "pinch",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 5,
+    "household": "1 tsp, misted",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Air-pop the kernels (no oil). Mist with the water from a clean spray bottle while tossing, then toss with the sugar, cinnamon and salt."
+  ]
+ },
+ {
+  "kind": "snack",
+  "name": "Pretzels with Honey-Mustard Yogurt Dip",
+  "serves": 1,
+  "serving": "~3/4 oz pretzels + 3 Tbsp dip",
+  "fat_g_per_serving": 0.901,
+  "limit_g": 1.0,
+  "per_serving": {
+   "fat": 0.9,
+   "sat": 0.14,
+   "chol": 2.0,
+   "protein": 6.42,
+   "kcal": 131.16,
+   "fiber": 0.88,
+   "sodium": 320.6
+  },
+  "double_check": [
+   "nonfat Greek yogurt: live cultures (same question)",
+   "honey: raw or unpasteurized honey is often restricted with low white-cell counts; buy commercial pasteurized"
+  ],
+  "ingredients": [
+   {
+    "ndb": "19047",
+    "sr28_description": "Snacks, pretzels, hard, plain, salted",
+    "grams": 22,
+    "household": "~3/4 oz (about 10 small twists)",
+    "fat_g": 0.645
+   },
+   {
+    "ndb": "01256",
+    "sr28_description": "Yogurt, Greek, plain, nonfat",
+    "grams": 40,
+    "household": "2 1/2 Tbsp nonfat Greek yogurt",
+    "fat_g": 0.156
+   },
+   {
+    "ndb": "02046",
+    "sr28_description": "Mustard, prepared, yellow",
+    "grams": 3,
+    "household": "1/2 tsp",
+    "fat_g": 0.1
+   },
+   {
+    "ndb": "19296",
+    "sr28_description": "Honey",
+    "grams": 7,
+    "household": "1 tsp pasteurized honey",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Stir the yogurt, mustard and honey together. Serve with the pretzels."
+  ]
+ },
+ {
+  "kind": "snack",
+  "name": "Apple Slices with Maple-Cinnamon Yogurt Dip",
+  "serves": 1,
+  "serving": "1 apple + 1/3 cup dip",
+  "fat_g_per_serving": 0.647,
+  "limit_g": 1.0,
+  "per_serving": {
+   "fat": 0.65,
+   "sat": 0.15,
+   "chol": 4.25,
+   "protein": 9.15,
+   "kcal": 170.49,
+   "fiber": 4.48,
+   "sodium": 33.63
+  },
+  "double_check": [
+   "nonfat Greek yogurt: live cultures (same question)"
+  ],
+  "ingredients": [
+   {
+    "ndb": "09003",
+    "sr28_description": "Apples, raw, with skin",
+    "grams": 180,
+    "household": "1 medium apple",
+    "fat_g": 0.306
+   },
+   {
+    "ndb": "01256",
+    "sr28_description": "Yogurt, Greek, plain, nonfat",
+    "grams": 85,
+    "household": "1/3 cup nonfat Greek yogurt",
+    "fat_g": 0.331
+   },
+   {
+    "ndb": "19353",
+    "sr28_description": "Syrups, maple",
+    "grams": 10,
+    "household": "2 tsp",
+    "fat_g": 0.006
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g": 0.004
+   }
+  ],
+  "method": [
+   "Scrub the produce under running water with a clean brush. Slice the apple. Stir the yogurt, maple syrup and cinnamon together for dipping."
+  ]
+ },
+ {
+  "kind": "snack",
+  "name": "Rice Cakes with Fat-Free Cream Cheese & Jam",
+  "serves": 1,
+  "serving": "2 rice cakes",
+  "fat_g_per_serving": 0.714,
+  "limit_g": 1.0,
+  "per_serving": {
+   "fat": 0.71,
+   "sat": 0.23,
+   "chol": 2.4,
+   "protein": 4.67,
+   "kcal": 132.36,
+   "fiber": 0.92,
+   "sodium": 149.88
+  },
+  "double_check": [
+   "fat-free cream cheese: soft cheese; must be pasteurized"
+  ],
+  "ingredients": [
+   {
+    "ndb": "19816",
+    "sr28_description": "Snacks, rice cakes, brown rice, plain, unsalted",
+    "grams": 18,
+    "household": "2 plain rice cakes",
+    "fat_g": 0.504
+   },
+   {
+    "ndb": "01186",
+    "sr28_description": "Cheese, cream, fat free",
+    "grams": 20,
+    "household": "4 tsp fat-free cream cheese",
+    "fat_g": 0.2
+   },
+   {
+    "ndb": "19297",
+    "sr28_description": "Jams and preserves",
+    "grams": 15,
+    "household": "1 Tbsp",
+    "fat_g": 0.011
+   }
+  ],
+  "method": [
+   "Spread the rice cakes with the cream cheese, then the jam."
+  ]
+ },
+ {
+  "kind": "snack",
+  "name": "Tomato & Dried-Basil Bruschetta",
+  "serves": 1,
+  "serving": "2 small toasts",
+  "fat_g_per_serving": 0.904,
+  "limit_g": 1.0,
+  "per_serving": {
+   "fat": 0.9,
+   "sat": 0.19,
+   "chol": 0.0,
+   "protein": 4.13,
+   "kcal": 103.85,
+   "fiber": 1.74,
+   "sodium": 263.76
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "18029",
+    "sr28_description": "Bread, french or vienna (includes sourdough)",
+    "grams": 30,
+    "household": "2 thin baguette slices",
+    "fat_g": 0.726
+   },
+   {
+    "ndb": "11529",
+    "sr28_description": "Tomatoes, red, ripe, raw, year round average",
+    "grams": 80,
+    "household": "1 small tomato",
+    "fat_g": 0.16
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 2,
+    "household": "1/2 clove",
+    "fat_g": 0.01
+   },
+   {
+    "ndb": "02003",
+    "sr28_description": "Spices, basil, dried",
+    "grams": 0.2,
+    "household": "pinch",
+    "fat_g": 0.008
+   },
+   {
+    "ndb": "02069",
+    "sr28_description": "Vinegar, balsamic",
+    "grams": 5,
+    "household": "1 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.2,
+    "household": "pinch",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Scrub the produce under running water with a clean brush. Dice the tomato and mix it with the minced garlic, basil, balsamic and salt. Toast the bread slices and spoon the tomato on top."
+  ]
+ },
+ {
+  "kind": "snack",
+  "name": "Baked Corn-Tortilla Chips with Salsa",
+  "serves": 1,
+  "serving": "8 chips + 1/4 cup salsa",
+  "fat_g_per_serving": 0.85,
+  "limit_g": 1.0,
+  "per_serving": {
+   "fat": 0.85,
+   "sat": 0.13,
+   "chol": 0.0,
+   "protein": 2.4,
+   "kcal": 74.71,
+   "fiber": 2.79,
+   "sodium": 516.3
+  },
+  "double_check": [
+   "jarred salsa: shelf-stable only, not refrigerated fresh salsa"
+  ],
+  "ingredients": [
+   {
+    "ndb": "18363",
+    "sr28_description": "Tortillas, ready-to-bake or -fry, corn",
+    "grams": 26,
+    "household": "1 corn tortilla (6-inch)",
+    "fat_g": 0.741
+   },
+   {
+    "ndb": "06164",
+    "sr28_description": "Sauce, salsa, ready-to-serve",
+    "grams": 60,
+    "household": "1/4 cup jarred",
+    "fat_g": 0.102
+   },
+   {
+    "ndb": "09161",
+    "sr28_description": "Lime juice, canned or bottled, unsweetened",
+    "grams": 3,
+    "household": "1/2 tsp bottled",
+    "fat_g": 0.007
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.2,
+    "household": "pinch",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Cut the tortilla into 8 wedges, mist with the lime juice, sprinkle with the salt, and bake on parchment at 375 °F for 8–10 min until crisp. Serve with the salsa."
+  ]
+ },
+ {
+  "kind": "snack",
+  "name": "Mandarin Cottage-Cheese Cup",
+  "serves": 1,
+  "serving": "1 cup",
+  "fat_g_per_serving": 0.355,
+  "limit_g": 1.0,
+  "per_serving": {
+   "fat": 0.35,
+   "sat": 0.19,
+   "chol": 7.91,
+   "protein": 12.24,
+   "kcal": 114.66,
+   "fiber": 0.63,
+   "sodium": 424.86
+  },
+  "double_check": [
+   "nonfat cottage cheese: soft cheese; must be pasteurized"
+  ],
+  "ingredients": [
+   {
+    "ndb": "01014",
+    "sr28_description": "Cheese, cottage, nonfat, uncreamed, dry, large or small curd",
+    "grams": 113,
+    "household": "1/2 cup nonfat cottage cheese",
+    "fat_g": 0.328
+   },
+   {
+    "ndb": "09219",
+    "sr28_description": "Tangerines, (mandarin oranges), canned, juice pack",
+    "grams": 90,
+    "household": "1/2 cup canned, with juice",
+    "fat_g": 0.027
+   }
+  ],
+  "method": [
+   "Spoon the cottage cheese into a bowl and top with the mandarins and a little of their juice."
+  ]
+ },
+ {
+  "kind": "snack",
+  "name": "Cucumber-Tomato Salad with Fat-Free Italian",
+  "serves": 1,
+  "serving": "~1 1/2 cups",
+  "fat_g_per_serving": 0.695,
+  "limit_g": 1.0,
+  "per_serving": {
+   "fat": 0.69,
+   "sat": 0.19,
+   "chol": 0.6,
+   "protein": 2.56,
+   "kcal": 66.73,
+   "fiber": 2.79,
+   "sodium": 348.55
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "11205",
+    "sr28_description": "Cucumber, with peel, raw",
+    "grams": 150,
+    "household": "1 small cucumber",
+    "fat_g": 0.165
+   },
+   {
+    "ndb": "11529",
+    "sr28_description": "Tomatoes, red, ripe, raw, year round average",
+    "grams": 120,
+    "household": "1 medium tomato",
+    "fat_g": 0.24
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 20,
+    "household": "2 Tbsp",
+    "fat_g": 0.02
+   },
+   {
+    "ndb": "04636",
+    "sr28_description": "Salad dressing, italian dressing, fat-free",
+    "grams": 30,
+    "household": "2 Tbsp fat-free Italian",
+    "fat_g": 0.261
+   },
+   {
+    "ndb": "02027",
+    "sr28_description": "Spices, oregano, dried",
+    "grams": 0.2,
+    "household": "pinch",
+    "fat_g": 0.009
+   }
+  ],
+  "method": [
+   "Scrub the produce under running water with a clean brush. Slice the cucumber, tomato and onion and toss with the dressing and oregano."
+  ]
+ },
+ {
+  "kind": "dessert",
+  "name": "Chocolate Pudding Parfait with Strawberries",
+  "serves": 1,
+  "serving": "1 parfait",
+  "fat_g_per_serving": 0.547,
+  "limit_g": 1.0,
+  "per_serving": {
+   "fat": 0.55,
+   "sat": 0.01,
+   "chol": 1.13,
+   "protein": 2.63,
+   "kcal": 178.69,
+   "fiber": 1.7,
+   "sodium": 177.22
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "19235",
+    "sr28_description": "Puddings, chocolate, ready-to-eat, fat free",
+    "grams": 113,
+    "household": "1 fat-free chocolate pudding cup (4 oz)",
+    "fat_g": 0.339
+   },
+   {
+    "ndb": "09317",
+    "sr28_description": "Strawberries, canned, heavy syrup pack, solids and liquids",
+    "grams": 80,
+    "household": "1/3 cup canned",
+    "fat_g": 0.208
+   }
+  ],
+  "method": [
+   "Layer the pudding cup with the drained canned strawberries."
+  ]
+ },
+ {
+  "kind": "dessert",
+  "name": "Fat-Free Banana Split",
+  "serves": 1,
+  "serving": "1 banana split",
+  "fat_g_per_serving": 0.523,
+  "limit_g": 1.0,
+  "per_serving": {
+   "fat": 0.52,
+   "sat": 0.12,
+   "chol": 0.0,
+   "protein": 4.51,
+   "kcal": 239.03,
+   "fiber": 3.74,
+   "sodium": 80.62
+  },
+  "double_check": [
+   "fat-free ice cream: must be a sealed commercial carton, not soft-serve"
+  ],
+  "ingredients": [
+   {
+    "ndb": "19867",
+    "sr28_description": "Ice creams, vanilla, fat free",
+    "grams": 66,
+    "household": "1/2 cup fat-free vanilla",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "09040",
+    "sr28_description": "Bananas, raw",
+    "grams": 100,
+    "household": "1 small banana",
+    "fat_g": 0.33
+   },
+   {
+    "ndb": "09268",
+    "sr28_description": "Pineapple, canned, juice pack, solids and liquids",
+    "grams": 60,
+    "household": "1/4 cup crushed",
+    "fat_g": 0.048
+   },
+   {
+    "ndb": "19345",
+    "sr28_description": "Syrups, chocolate, HERSHEY'S Genuine Chocolate Flavored Lite Syrup",
+    "grams": 15,
+    "household": "1 Tbsp lite chocolate syrup",
+    "fat_g": 0.145
+   }
+  ],
+  "method": [
+   "Split the peeled banana lengthwise. Top with the ice cream and drained pineapple, and drizzle with the syrup."
+  ]
+ },
+ {
+  "kind": "dessert",
+  "name": "Angel Food Cake with Peaches & Vanilla Yogurt Cream",
+  "serves": 1,
+  "serving": "1 slice + topping",
+  "fat_g_per_serving": 0.343,
+  "limit_g": 1.0,
+  "per_serving": {
+   "fat": 0.34,
+   "sat": 0.07,
+   "chol": 2.0,
+   "protein": 7.88,
+   "kcal": 223.26,
+   "fiber": 1.66,
+   "sodium": 274.83
+  },
+  "double_check": [
+   "nonfat Greek yogurt: live cultures (same question)"
+  ],
+  "ingredients": [
+   {
+    "ndb": "18088",
+    "sr28_description": "Cake, angelfood, dry mix, prepared",
+    "grams": 50,
+    "household": "1/12 of a cake",
+    "fat_g": 0.15
+   },
+   {
+    "ndb": "09238",
+    "sr28_description": "Peaches, canned, juice pack, solids and liquids",
+    "grams": 120,
+    "household": "1/2 cup canned",
+    "fat_g": 0.036
+   },
+   {
+    "ndb": "01256",
+    "sr28_description": "Yogurt, Greek, plain, nonfat",
+    "grams": 40,
+    "household": "2 1/2 Tbsp nonfat Greek yogurt",
+    "fat_g": 0.156
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 4,
+    "household": "1 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02050",
+    "sr28_description": "Vanilla extract",
+    "grams": 1,
+    "household": "1/4 tsp",
+    "fat_g": 0.001
+   }
+  ],
+  "method": [
+   "Stir the yogurt, sugar and vanilla together. Top the cake slice with the peaches and the yogurt cream."
+  ]
+ },
+ {
+  "kind": "dessert",
+  "name": "Frozen Banana-Cocoa 'Nice Cream'",
+  "serves": 1,
+  "serving": "~3/4 cup",
+  "fat_g_per_serving": 0.837,
+  "limit_g": 1.0,
+  "per_serving": {
+   "fat": 0.84,
+   "sat": 0.39,
+   "chol": 0.6,
+   "protein": 2.91,
+   "kcal": 149.84,
+   "fiber": 4.23,
+   "sodium": 15.63
+  },
+  "double_check": [
+   "cocoa powder: 13.7 % fat, so it is portioned carefully; its fat is mostly stearic acid, but it counts in full"
+  ],
+  "ingredients": [
+   {
+    "ndb": "09040",
+    "sr28_description": "Bananas, raw",
+    "grams": 120,
+    "household": "1 medium banana",
+    "fat_g": 0.396
+   },
+   {
+    "ndb": "19165",
+    "sr28_description": "Cocoa, dry powder, unsweetened",
+    "grams": 3,
+    "household": "1 1/2 tsp",
+    "fat_g": 0.411
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 30,
+    "household": "2 Tbsp",
+    "fat_g": 0.024
+   },
+   {
+    "ndb": "19353",
+    "sr28_description": "Syrups, maple",
+    "grams": 10,
+    "household": "2 tsp",
+    "fat_g": 0.006
+   }
+  ],
+  "method": [
+   "Peel and slice the banana and freeze it 3 h. Blend with the cocoa, skim milk and maple syrup until creamy."
+  ]
+ },
+ {
+  "kind": "dessert",
+  "name": "Warm Cinnamon Baked Pear with Fat-Free Ice Cream",
+  "serves": 1,
+  "serving": "1 pear + 1/2 cup ice cream",
+  "fat_g_per_serving": 0.244,
+  "limit_g": 1.0,
+  "per_serving": {
+   "fat": 0.24,
+   "sat": 0.04,
+   "chol": 0.0,
+   "protein": 3.59,
+   "kcal": 208.22,
+   "fiber": 6.2,
+   "sodium": 67.17
+  },
+  "double_check": [
+   "fat-free ice cream: must be a sealed commercial carton, not soft-serve"
+  ],
+  "ingredients": [
+   {
+    "ndb": "09252",
+    "sr28_description": "Pears, raw",
+    "grams": 170,
+    "household": "1 medium pear",
+    "fat_g": 0.238
+   },
+   {
+    "ndb": "19334",
+    "sr28_description": "Sugars, brown",
+    "grams": 5,
+    "household": "1 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02010",
+    "sr28_description": "Spices, cinnamon, ground",
+    "grams": 0.5,
+    "household": "1/4 tsp",
+    "fat_g": 0.006
+   },
+   {
+    "ndb": "19867",
+    "sr28_description": "Ice creams, vanilla, fat free",
+    "grams": 66,
+    "household": "1/2 cup fat-free vanilla",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Scrub the produce under running water with a clean brush. Halve and core the pear, sprinkle it with the brown sugar and cinnamon, and bake covered at 375 °F for 25–30 min. Serve warm with the ice cream."
+  ]
+ },
+ {
+  "kind": "drink",
+  "name": "Skim Hot Cocoa",
+  "serves": 1,
+  "serving": "1 mug (1 cup)",
+  "fat_g_per_serving": 0.878,
+  "limit_g": 1.0,
+  "per_serving": {
+   "fat": 0.88,
+   "sat": 0.54,
+   "chol": 4.8,
+   "protein": 9.07,
+   "kcal": 142.32,
+   "fiber": 1.85,
+   "sodium": 102.06
+  },
+  "double_check": [
+   "cocoa powder: 13.7 % fat, so it is portioned carefully; its fat is mostly stearic acid, but it counts in full"
+  ],
+  "ingredients": [
+   {
+    "ndb": "19165",
+    "sr28_description": "Cocoa, dry powder, unsweetened",
+    "grams": 5,
+    "household": "1 Tbsp (level)",
+    "fat_g": 0.685
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 240,
+    "household": "1 cup",
+    "fat_g": 0.192
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 12,
+    "household": "1 Tbsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02050",
+    "sr28_description": "Vanilla extract",
+    "grams": 1,
+    "household": "1/4 tsp",
+    "fat_g": 0.001
+   }
+  ],
+  "method": [
+   "Whisk the cocoa and sugar with 2 Tbsp of the milk to a paste, add the rest of the milk and heat until steaming. Stir in the vanilla."
+  ]
+ },
+ {
+  "kind": "drink",
+  "name": "Peach-Banana Yogurt Smoothie",
+  "serves": 1,
+  "serving": "~1 1/2 cups",
+  "fat_g_per_serving": 0.564,
+  "limit_g": 1.0,
+  "per_serving": {
+   "fat": 0.56,
+   "sat": 0.21,
+   "chol": 5.4,
+   "protein": 11.57,
+   "kcal": 182.4,
+   "fiber": 3.12,
+   "sodium": 79.2
+  },
+  "double_check": [
+   "nonfat Greek yogurt: live cultures (same question)"
+  ],
+  "ingredients": [
+   {
+    "ndb": "09238",
+    "sr28_description": "Peaches, canned, juice pack, solids and liquids",
+    "grams": 120,
+    "household": "1/2 cup canned, with juice",
+    "fat_g": 0.036
+   },
+   {
+    "ndb": "09040",
+    "sr28_description": "Bananas, raw",
+    "grams": 60,
+    "household": "1/2 banana",
+    "fat_g": 0.198
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 120,
+    "household": "1/2 cup",
+    "fat_g": 0.096
+   },
+   {
+    "ndb": "01256",
+    "sr28_description": "Yogurt, Greek, plain, nonfat",
+    "grams": 60,
+    "household": "1/4 cup nonfat Greek yogurt",
+    "fat_g": 0.234
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 60,
+    "household": "1/2 cup ice",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Blend the peaches with their juice, the peeled banana, skim milk, yogurt and ice until smooth."
+  ]
+ }
+]
