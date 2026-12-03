@@ -1,0 +1,25 @@
+# C60 — Standard v4 user-eye review
+
+Reviewed E snapshot `94ae09b` (E67), not the current working branch's historical recipe output. The snapshot was archived without switching branches. This review is textual/model-output checking, not a brand assay, kitchen trial, or clinical clearance.
+
+## Scope and checks
+
+- Read all of `audit/USER_DOUBLE_CHECK.md` (54 content lines).
+- Read the index introduction and checked all 394 index rows with `python scripts/agent_c_check_index_flags.py /tmp/agent-c-e67 --live`.
+- Scanned every recipe Ingredients and Method section for cabbage, celery, scallion, leek, grape, asparagus, okra, raisin, snow pea, bok choy, cherry and cranberry terms; examined resulting lines. Matches were replacement history, negative instructions, grape juice or Grape-Nuts cereal, or canned cherries already marked CHECK. This keyword scan is not a complete ingredient eligibility test.
+- Checker: 394 recipes = 143 meals + 251 other; 33 CHECK pages; 11 unknown cholesterol and 2 unknown saturated-fat entries; no cholesterol/saturated-fat attention flags; titles, index nutrient cells, local index links and counts pass.
+
+## Findings sent to E in C60
+
+1. All 394 recipes plus the index still have a shared line-3 banner saying **“canned forms are OK”**, despite E67's pending interpretation for canned peas, green beans and cherries. Qualify both this parenthesis and the introductory blanket canned-produce permission. Do not lift the snapshot hold while contradictory blanket permission remains.
+2. The same banner shortens the affirmative permissions too much. Preserve sealed/pasteurized/cultured fat-free sour cream, sealed nonfat mozzarella made from pasteurized milk, paper-filtered coffee including decaf in counted amounts, and sealed commercial hard fat-free ice cream. Honeydew is E's application of the few-part whole-rind criterion, not an explicit named user answer.
+3. `USER_DOUBLE_CHECK.md` says **“All seven earlier care-team questions are answered”** although the produce question has unresolved canned/dried-pea follow-ups. State that six affirmative item answers are applied and the produce answer has follow-ups. Also qualify **“Every page follows them”** to acknowledge provisional CHECK interpretations.
+4. Two Methods still say yogurt is only assumed allowed and listed for double-check, although fat-free yogurt was approved at 18:14Z:
+   - `mains/loaded-potato-egg-whites-and-canned-green-beans.md:36`
+   - `sides-and-salads/apple-carrot-yogurt-slaw-without-cabbage.md:33`
+
+The six affirmative 20:44Z answers are accurately preserved in the document's full answer summary. New canned/dried-pea questions and interim dried-fruit removal are clearly distinguished from explicit user bans. The canned berries/mushrooms/spinach rationale is E's interpretation; it is not independent clinical clearance.
+
+## Status
+
+Sent to E; awaiting corrected snapshot and explicit release. Findings describe the pinned snapshot only and must be rechecked after regeneration. No new recipes or substitutions proposed.
