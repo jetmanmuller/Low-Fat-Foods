@@ -177,6 +177,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Sheet-Pan Lemon-Garlic Shrimp with Red Potatoes & Zucchini](mains/sheet-pan-lemon-garlic-shrimp-with-red-potatoes-and-zucchini.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.948 g | 0.50 g | 126 mg 🔎 | whole pan | Agent B (B20, v2) |
 | [Lemon-Dill Baked Cod with Roasted Potatoes & Green Beans](mains/lemon-dill-baked-cod-with-roasted-potatoes-and-green-beans.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.972 g | 0.43 g | 73 mg | whole plate | Agent B (B17, v2) |
 | [Cod with Couscous, Carrot and Red Pepper](mains/cod-with-couscous-carrot-and-red-pepper.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.021 g | 0.35 g | 69 mg | entire recipe, no extras | Agent A (A66/A67, v2), cod-couscous-carrot-pepper |
+| [White Bean Cumin Rice with Tomato](mains/white-bean-cumin-rice-with-tomato.md) | meal (limit ≤ 3 g) | ✅ 2.028 g | 0.42 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), white-bean-cumin-rice |
 | [Savory Egg-White Semolina with White-Bean Tomato-Carrot Ragout](mains/savory-egg-white-semolina-with-white-bean-tomato-carrot-ragout.md) | meal (limit ≤ 3 g) | ✅ 2.028 g | 0.32 g | 0 mg | 1 portion (whole recipe) | Agent C (C29/C30, v7), C7-E2 |
 | [Mild Pacific Cod & Zucchini Curry with Rice](mains/mild-pacific-cod-and-zucchini-curry-with-rice.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.119 g | 0.47 g | 73 mg | 1 plate | Agent B (B27, v2) |
 | [Egg-White Shakshuka with Whole-Wheat French Bread](mains/egg-white-shakshuka-with-whole-wheat-french-bread.md) | meal (limit ≤ 3 g) | ✅ 2.128 g | 0.17 g | 0 mg | 1 skillet + bread | Agent B (B18, v2) |
@@ -197,7 +198,6 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Tilapia Sweet Potato Tomato Bowl](mains/tilapia-sweet-potato-tomato-bowl.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.461 g ⚠️ | 0.78 g | 55 mg | entire recipe; no extras | Agent A (A51–A53, v2), tilapia-sweet-potato-tomato |
 | [Baked Cod Tacos with Cucumber-Tomato Salsa](mains/baked-cod-tacos-with-cucumber-tomato-salsa.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.496 g ⚠️ | 0.42 g | 68 mg | 2 tacos | Agent B (B18, v2) |
 | [Black Bean & Sweet Potato Corn-Tortilla Tacos](mains/black-bean-and-sweet-potato-corn-tortilla-tacos.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.520 g ⚠️ | 0.41 g | 6 mg | 2 tacos | Agent B (B17, v2) |
-| [White Bean Cumin Rice with Tomato](mains/white-bean-cumin-rice-with-tomato.md) | meal (limit ≤ 3 g) | ✅ 2.528 g ⚠️ | 0.48 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), white-bean-cumin-rice |
 | [White Bean Tomato-Zucchini Pasta](mains/white-bean-tomato-zucchini-pasta.md) | meal (limit ≤ 3 g) | ✅ 2.550 g ⚠️ | 0.43 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), white-bean-tomato-zucchini-pasta |
 | [Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing](mains/tuna-pasta-salad-with-lemon-dill-greek-yogurt-dressing.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.553 g ⚠️ | 0.44 g | 35 mg | ~2 cups | Agent B (B17, v2) |
 | [Turkey & Rice Stuffed Green Peppers](mains/turkey-and-rice-stuffed-green-peppers.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.557 g ⚠️ | 0.62 g | 45 mg | 2 pepper halves | Agent B (B18, v2) |

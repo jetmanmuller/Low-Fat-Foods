@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 cup plain skim yogurt (pasteurized) (227 g) (71%), 1 can (15 oz) with juice apricots (28%), 1 Tbsp cornstarch (8 g) (1%) |
+| **Biggest fat contributors** | 1 cup plain skim yogurt (pasteurized) (227 g) (71%), 1 can (15 oz) canned apricots with juice (400 g) (28%), 1 Tbsp cornstarch (8 g) (1%) |
 
 ## Ingredients
 
-- 1 can (15 oz) with juice apricots, canned (400 g)
-- 2 Tbsp sugars, granulated (25 g)
+- 1 can (15 oz) canned apricots with juice (400 g)
+- 2 Tbsp granulated sugar (25 g)
 - 1 Tbsp cornstarch (8 g)
-- 2 Tbsp water, tap (30 g)
+- 2 Tbsp tap water (30 g)
 - 1 cup plain skim yogurt (pasteurized) (227 g) 🟡
 
 ## Method
@@ -52,10 +52,10 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 can (15 oz) with juice apricots, canned (400 g) | 400.0 | Apricots, canned, juice pack, with skin, solids and liquids (`09024`) | 0.04 | 0.160 |
-| 2 Tbsp sugars, granulated (25 g) | 25.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 can (15 oz) canned apricots with juice (400 g) | 400.0 | Apricots, canned, juice pack, with skin, solids and liquids (`09024`) | 0.04 | 0.160 |
+| 2 Tbsp granulated sugar (25 g) | 25.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 1 Tbsp cornstarch (8 g) | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
-| 2 Tbsp water, tap (30 g) | 30.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 2 Tbsp tap water (30 g) | 30.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 1 cup plain skim yogurt (pasteurized) (227 g) | 227.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.409 |
 | **Whole batch** | **690** | | | **0.573** |
 | **Per serving (÷ 4)** | **≈ 172** raw input | | | **0.143** |

@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 cups cooked rice (79%), 2 Tbsp julienned ginger root (10%), 1 Tbsp low-sodium soy sauce (16 g) (5%) |
+| **Biggest fat contributors** | 2 cups cooked white rice (372 g) (79%), 2 Tbsp julienned fresh ginger (12 g) (10%), 1 Tbsp low-sodium soy sauce (16 g) (5%) |
 
 ## Ingredients
 
-- 2 cups cooked rice, white (372 g)
-- 4 cups water, tap (950 g)
-- 2 Tbsp julienned ginger root, raw (12 g)
+- 2 cups cooked white rice (372 g)
+- 4 cups tap water (950 g)
+- 2 Tbsp julienned fresh ginger (12 g)
 - 1 Tbsp low-sodium soy sauce (16 g)
-- 1/4 tsp salt, table (1.5 g)
-- 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) 🟡
+- 1/4 tsp table salt (1.5 g)
+- 1/4 cup scallions (includes tops and bulb) (25 g) 🟡
 
 ## Method
 
@@ -45,7 +45,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
+- 1/4 cup scallions (includes tops and bulb) (25 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
 
 Handling:
 
@@ -60,12 +60,12 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 2 cups cooked rice, white (372 g) | 372.0 | Rice, white, short-grain, enriched, cooked (`20053`) | 0.19 | 0.707 |
-| 4 cups water, tap (950 g) | 950.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 2 Tbsp julienned ginger root, raw (12 g) | 12.0 | Ginger root, raw (`11216`) | 0.75 | 0.090 |
+| 2 cups cooked white rice (372 g) | 372.0 | Rice, white, short-grain, enriched, cooked (`20053`) | 0.19 | 0.707 |
+| 4 cups tap water (950 g) | 950.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 2 Tbsp julienned fresh ginger (12 g) | 12.0 | Ginger root, raw (`11216`) | 0.75 | 0.090 |
 | 1 Tbsp low-sodium soy sauce (16 g) | 16.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.048 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 cup scallions (includes tops and bulb) (25 g) | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
 | **Whole batch** | **1376** | | | **0.892** |
 | **Per serving (÷ 3)** | **≈ 459** raw input | | | **0.297** |
 

@@ -15,15 +15,15 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 small (58%), 2 small potatoes (29%), 1/2 cup milk (12%) |
+| **Biggest fat contributors** | 1 small (58%), 2 small russet potatoes (300 g) (29%), 1/2 cup nonfat (skim) milk (120 g) (12%) |
 
 ## Ingredients
 
-- 1 small, peeled rutabagas, raw (300 g)
-- 2 small potatoes, russet (300 g)
-- 1/2 cup milk, nonfat (120 g)
-- 1/8 tsp pepper, black (0.3 g)
-- 1/4 tsp salt, table (1.5 g)
+- 1 small, peeled rutabagas (300 g)
+- 2 small russet potatoes (300 g)
+- 1/2 cup nonfat (skim) milk (120 g)
+- 1/8 tsp black pepper (0.3 g)
+- 1/4 tsp table salt (1.5 g)
 
 ## Method
 
@@ -34,7 +34,7 @@
 
 ## Label checks (when shopping)
 
-- **1/2 cup milk** — fat free / skim, 0 g total fat
+- **1/2 cup nonfat (skim) milk (120 g)** — fat free / skim, 0 g total fat
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -50,11 +50,11 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 small, peeled rutabagas, raw (300 g) | 300.0 | Rutabagas, raw (`11435`) | 0.16 | 0.480 |
-| 2 small potatoes, russet (300 g) | 300.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.240 |
-| 1/2 cup milk, nonfat (120 g) | 120.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.096 |
-| 1/8 tsp pepper, black (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 small, peeled rutabagas (300 g) | 300.0 | Rutabagas, raw (`11435`) | 0.16 | 0.480 |
+| 2 small russet potatoes (300 g) | 300.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.240 |
+| 1/2 cup nonfat (skim) milk (120 g) | 120.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.096 |
+| 1/8 tsp black pepper (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **722** | | | **0.826** |
 | **Per serving (÷ 4)** | **≈ 180** raw input | | | **0.206** |
 

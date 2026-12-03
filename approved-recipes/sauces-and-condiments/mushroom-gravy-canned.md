@@ -15,18 +15,18 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 227 g canned sliced mushrooms (76%), 1/2 cup chopped onions (9%), 1 Tbsp low-sodium soy sauce (16 g) (6%) |
+| **Biggest fat contributors** | 227 g canned sliced mushrooms (76%), 1/2 cup chopped onions (80 g) (9%), 1 Tbsp low-sodium soy sauce (16 g) (6%) |
 
 ## Ingredients
 
 - 227 g canned sliced mushrooms, drained (weighed after draining)
-- 1/2 cup chopped onions, raw (80 g)
-- 2 cloves garlic, raw (6 g)
+- 1/2 cup chopped onions (80 g)
+- 2 cloves garlic (6 g)
 - 1 Tbsp low-sodium soy sauce (16 g)
 - 2 Tbsp cornstarch (16 g)
-- 1/2 tsp thyme, dried (0.5 g)
-- 1/8 tsp pepper, black (0.3 g)
-- 2 cups, divided water, tap (480 g)
+- 1/2 tsp dried thyme (0.5 g)
+- 1/8 tsp black pepper (0.3 g)
+- 2 cups, divided tap water (480 g)
 
 ## Method
 
@@ -61,13 +61,13 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 227 g canned sliced mushrooms, drained (weighed after draining) | 227.0 | Mushrooms, canned, drained solids (`11264`) | 0.29 | 0.658 |
-| 1/2 cup chopped onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1/2 cup chopped onions (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
+| 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1 Tbsp low-sodium soy sauce (16 g) | 16.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.048 |
 | 2 Tbsp cornstarch (16 g) | 16.0 | Cornstarch (`20027`) | 0.05 | 0.008 |
-| 1/2 tsp thyme, dried (0.5 g) | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |
-| 1/8 tsp pepper, black (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
-| 2 cups, divided water, tap (480 g) | 480.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1/2 tsp dried thyme (0.5 g) | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |
+| 1/8 tsp black pepper (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
+| 2 cups, divided tap water (480 g) | 480.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **826** | | | **0.871** |
 | **Per serving (÷ 8)** | **≈ 103** raw input | | | **0.109** |
 

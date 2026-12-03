@@ -15,13 +15,13 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 squash (edible portion) (800 g) (95%), 2 Tbsp syrups (3%), 1/2 tsp cinnamon (2%) |
+| **Biggest fat contributors** | 2 squash (edible portion) (800 g) (95%), 2 Tbsp maple syrup (40 g) (3%), 1/2 tsp ground cinnamon (1.3 g) (2%) |
 
 ## Ingredients
 
 - 2 squash (edible portion) (800 g)
-- 2 Tbsp syrups, maple (40 g)
-- 1/2 tsp cinnamon, ground (1.3 g)
+- 2 Tbsp maple syrup (40 g)
+- 1/2 tsp ground cinnamon (1.3 g)
 
 ## Method
 
@@ -44,8 +44,8 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 2 squash (edible portion) (800 g) | 800.0 | Squash, winter, acorn, raw (`11482`) | 0.10 | 0.800 |
-| 2 Tbsp syrups, maple (40 g) | 40.0 | Syrups, maple (`19353`) | 0.06 | 0.024 |
-| 1/2 tsp cinnamon, ground (1.3 g) | 1.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.016 |
+| 2 Tbsp maple syrup (40 g) | 40.0 | Syrups, maple (`19353`) | 0.06 | 0.024 |
+| 1/2 tsp ground cinnamon (1.3 g) | 1.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.016 |
 | **Whole batch** | **841** | | | **0.840** |
 | **Per serving (÷ 4)** | **≈ 210** raw input | | | **0.210** |
 

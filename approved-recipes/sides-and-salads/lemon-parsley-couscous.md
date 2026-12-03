@@ -20,11 +20,11 @@
 ## Ingredients
 
 - 40 g couscous, dry
-- 50 g tomatoes, red
+- 50 g tomatoes
 - 0.6 g (about 1.25 tsp) dried parsley
 - 10 g bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed)
-- 2 g garlic, raw
-- 100 g water, tap
+- 2 g garlic
+- 100 g tap water
 
 ## Method
 
@@ -56,11 +56,11 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 40 g couscous, dry | 40.0 | Couscous, dry (`20028`) | 0.64 | 0.256 |
-| 50 g tomatoes, red | 50.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.100 |
+| 50 g tomatoes | 50.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.100 |
 | 0.6 g (about 1.25 tsp) dried parsley | 0.6 | Spices, parsley, dried (`02029`) | 5.48 | 0.033 |
 | 10 g bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
-| 2 g garlic, raw | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
-| 100 g water, tap | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 2 g garlic | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
+| 100 g tap water | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **203** | | | **0.406** |
 | **Per serving (÷ 1)** | **≈ 203** raw input | | | **0.406** |
 

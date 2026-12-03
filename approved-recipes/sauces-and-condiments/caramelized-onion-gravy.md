@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 medium (86%), 1 Tbsp low-sodium soy sauce (16 g) (10%), 1/8 tsp pepper (2%) |
+| **Biggest fat contributors** | 3 medium (86%), 1 Tbsp low-sodium soy sauce (16 g) (10%), 1/8 tsp black pepper (0.3 g) (2%) |
 
 ## Ingredients
 
-- 3 medium, thinly sliced onions, raw (400 g)
-- 1 Tbsp vinegar, balsamic (16 g)
+- 3 medium, thinly sliced onions (400 g)
+- 1 Tbsp balsamic vinegar (16 g)
 - 1 Tbsp low-sodium soy sauce (16 g)
 - 2 Tbsp cornstarch (16 g)
-- 1/8 tsp pepper, black (0.3 g)
-- 2 cups, divided water, tap (480 g)
+- 1/8 tsp black pepper (0.3 g)
+- 2 cups, divided tap water (480 g)
 
 ## Method
 
@@ -54,12 +54,12 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 3 medium, thinly sliced onions, raw (400 g) | 400.0 | Onions, raw (`11282`) | 0.10 | 0.400 |
-| 1 Tbsp vinegar, balsamic (16 g) | 16.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
+| 3 medium, thinly sliced onions (400 g) | 400.0 | Onions, raw (`11282`) | 0.10 | 0.400 |
+| 1 Tbsp balsamic vinegar (16 g) | 16.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
 | 1 Tbsp low-sodium soy sauce (16 g) | 16.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.048 |
 | 2 Tbsp cornstarch (16 g) | 16.0 | Cornstarch (`20027`) | 0.05 | 0.008 |
-| 1/8 tsp pepper, black (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
-| 2 cups, divided water, tap (480 g) | 480.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1/8 tsp black pepper (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
+| 2 cups, divided tap water (480 g) | 480.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **928** | | | **0.466** |
 | **Per serving (÷ 8)** | **≈ 116** raw input | | | **0.058** |
 

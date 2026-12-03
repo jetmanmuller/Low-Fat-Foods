@@ -15,19 +15,19 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 1/2 lb potatoes (57%), 1 cup diced celery (14%), 1 tsp mustard (14%) |
+| **Biggest fat contributors** | 1 1/2 lb white potatoes (680 g) (57%), 1 cup diced celery (101 g) (14%), 1 tsp prepared mustard (5 g) (14%) |
 
 ## Ingredients
 
-- 1 1/2 lb potatoes, white (680 g)
-- 1 cup diced celery, raw (101 g) 🟡
-- 1/4 cup minced onions, raw (40 g)
-- 1/2 cup sour cream, fat free (115 g) 🟡
-- 1/4 cup yogurt, plain (61 g) 🟡
-- 1 tsp mustard, prepared (5 g)
-- 1 Tbsp vinegar, cider (15 g)
+- 1 1/2 lb white potatoes (680 g)
+- 1 cup diced celery (101 g) 🟡
+- 1/4 cup minced onions (40 g)
+- 1/2 cup fat-free sour cream (115 g) 🟡
+- 1/4 cup plain yogurt (61 g) 🟡
+- 1 tsp prepared mustard (5 g)
+- 1 Tbsp cider vinegar (15 g)
 - 0.4 g (about 0.5 tsp) dried dill
-- 1/2 tsp salt, table (3 g)
+- 1/2 tsp table salt (3 g)
 
 ## Method
 
@@ -38,9 +38,9 @@
 
 ## Label checks (when shopping)
 
-- **1/2 cup sour cream** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)
-- **1/4 cup yogurt** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
-- **1 tsp mustard** — prepared yellow mustard (mustard seed is fatty — measure it)
+- **1/2 cup fat-free sour cream (115 g)** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)
+- **1/4 cup plain yogurt (61 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **1 tsp prepared mustard (5 g)** — prepared yellow mustard (mustard seed is fatty — measure it)
 
 ## Auditor changes vs. the submitted version
 
@@ -51,9 +51,9 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1 cup diced celery, raw (101 g) — borderline produce: grooved stalks — scrub with a brush
-- 1/2 cup sour cream, fat free (115 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
-- 1/4 cup yogurt, plain (61 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+- 1 cup diced celery (101 g) — borderline produce: grooved stalks — scrub with a brush
+- 1/2 cup fat-free sour cream (115 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
+- 1/4 cup plain yogurt (61 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
 
 Handling:
 
@@ -65,15 +65,15 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 1/2 lb potatoes, white (680 g) | 680.0 | Potatoes, white, flesh and skin, raw (`11354`) | 0.10 | 0.680 |
-| 1 cup diced celery, raw (101 g) | 101.0 | Celery, raw (`11143`) | 0.17 | 0.172 |
-| 1/4 cup minced onions, raw (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
-| 1/2 cup sour cream, fat free (115 g) | 115.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
-| 1/4 cup yogurt, plain (61 g) | 61.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.110 |
-| 1 tsp mustard, prepared (5 g) | 5 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.167 |
-| 1 Tbsp vinegar, cider (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 1 1/2 lb white potatoes (680 g) | 680.0 | Potatoes, white, flesh and skin, raw (`11354`) | 0.10 | 0.680 |
+| 1 cup diced celery (101 g) | 101.0 | Celery, raw (`11143`) | 0.17 | 0.172 |
+| 1/4 cup minced onions (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
+| 1/2 cup fat-free sour cream (115 g) | 115.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
+| 1/4 cup plain yogurt (61 g) | 61.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.110 |
+| 1 tsp prepared mustard (5 g) | 5 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.167 |
+| 1 Tbsp cider vinegar (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 0.4 g (about 0.5 tsp) dried dill | 0.4 | Spices, dill weed, dried (`02017`) | 4.36 | 0.017 |
-| 1/2 tsp salt, table (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 tsp table salt (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **1020** | | | **1.186** |
 | **Per serving (÷ 6)** | **≈ 170** raw input | | | **0.198** |
 

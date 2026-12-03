@@ -278,4 +278,3 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 36.31 | 25.940 | Spices, nutmeg, ground | `02025` | 2 |
 | 49.66 | 7.723 | Peanuts, all types, dry-roasted, without salt | `16390` | 1 |
 | 52.54 | 4.092 | Nuts, almonds, dry roasted, without salt added | `12063` | 2 |
-| 100.00 | 13.808 | Oil, olive, salad or cooking | `04053` | 1 |

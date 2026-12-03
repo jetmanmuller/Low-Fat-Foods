@@ -15,19 +15,19 @@
 | **Proposed by** | Agent B (B20, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/9a3487b/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/4 cup whole-wheat flour (30 g) (58%), 1/2 large banana (70 g) (18%), 1 cup + 2 Tbsp milk (17%) |
+| **Biggest fat contributors** | 1/4 cup whole-wheat flour (30 g) (58%), 1/2 large banana (70 g) (18%), 1 cup + 2 Tbsp nonfat (skim) milk (270 g) (17%) |
 
 ## Ingredients
 
 - 1/2 large banana (70 g)
 - 1 large egg white (33 g)
 - 1/4 cup whole-wheat flour (30 g)
-- 1/2 tsp leavening agents, baking powder (2 g)
-- 2 tsp syrups, maple (10 g)
+- 1/2 tsp baking powder (2 g)
+- 2 tsp maple syrup (10 g)
 - 1/4 tsp vanilla extract (1 g)
-- pinch cinnamon, ground (0.3 g)
-- pinch salt, table (0.2 g)
-- 1 cup + 2 Tbsp milk, nonfat (270 g)
+- pinch ground cinnamon (0.3 g)
+- pinch table salt (0.2 g)
+- 1 cup + 2 Tbsp nonfat (skim) milk (270 g)
 - 1/2 cup brewed coffee (120 g) 🟡
 
 ## Method
@@ -39,7 +39,7 @@
 ## Label checks (when shopping)
 
 - **1 large egg white (33 g)** — 100% egg whites — never whole eggs or yolk
-- **1 cup + 2 Tbsp milk** — fat free / skim, 0 g total fat
+- **1 cup + 2 Tbsp nonfat (skim) milk (270 g)** — fat free / skim, 0 g total fat
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -62,12 +62,12 @@ Handling:
 | 1/2 large banana (70 g) | 70.0 | Bananas, raw (`09040`) | 0.33 | 0.231 |
 | 1 large egg white (33 g) | 33.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.056 |
 | 1/4 cup whole-wheat flour (30 g) | 30.0 | Wheat flour, whole-grain (`20080`) | 2.50 | 0.750 |
-| 1/2 tsp leavening agents, baking powder (2 g) | 2 | Leavening agents, baking powder, double-acting, straight phosphate (`18370`) | 0.00 | 0.000 |
-| 2 tsp syrups, maple (10 g) | 10.0 | Syrups, maple (`19353`) | 0.06 | 0.006 |
+| 1/2 tsp baking powder (2 g) | 2 | Leavening agents, baking powder, double-acting, straight phosphate (`18370`) | 0.00 | 0.000 |
+| 2 tsp maple syrup (10 g) | 10.0 | Syrups, maple (`19353`) | 0.06 | 0.006 |
 | 1/4 tsp vanilla extract (1 g) | 1 | Vanilla extract (`02050`) | 0.06 | 0.001 |
-| pinch cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
-| pinch salt, table (0.2 g) | 0.2 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1 cup + 2 Tbsp milk, nonfat (270 g) | 270.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.216 |
+| pinch ground cinnamon (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| pinch table salt (0.2 g) | 0.2 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 cup + 2 Tbsp nonfat (skim) milk (270 g) | 270.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.216 |
 | 1/2 cup brewed coffee (120 g) | 120.0 | Beverages, coffee, brewed, prepared with tap water (`14209`) | 0.02 | 0.024 |
 | **Whole batch** | **536** | | | **1.287** |
 | **Per serving (÷ 1)** | **≈ 536** raw input | | | **1.287** |

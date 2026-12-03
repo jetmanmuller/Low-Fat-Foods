@@ -15,17 +15,17 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 can (6 oz) canned (96%), pinch allspice (2%), 1/2 tsp onion powder (1.2 g) (1%) |
+| **Biggest fat contributors** | 1 can (6 oz) canned tomato paste (170 g) (96%), pinch ground allspice (0.2 g) (2%), 1/2 tsp onion powder (1.2 g) (1%) |
 
 ## Ingredients
 
-- 1 can (6 oz) canned, paste (170 g)
-- 3 Tbsp vinegar, cider (45 g)
-- 4 tsp sugars, brown (18 g)
+- 1 can (6 oz) canned tomato paste (170 g)
+- 3 Tbsp cider vinegar (45 g)
+- 4 tsp brown sugar (18 g)
 - 1/2 tsp onion powder (1.2 g)
 - 1/4 tsp garlic powder (0.8 g)
-- pinch allspice, ground (0.2 g)
-- 1/4 tsp salt, table (1.5 g)
+- pinch ground allspice (0.2 g)
+- 1/4 tsp table salt (1.5 g)
 - 1/3 cup water (80 g)
 
 ## Method
@@ -39,7 +39,7 @@
 
 ## Label checks (when shopping)
 
-- **1 can (6 oz) canned** — no-salt-added tomato paste, 0 g fat, no oil
+- **1 can (6 oz) canned tomato paste (170 g)** — no-salt-added tomato paste, 0 g fat, no oil
 
 ## Auditor changes vs. the submitted version
 
@@ -58,13 +58,13 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 can (6 oz) canned, paste (170 g) | 170.0 | Tomato products, canned, paste, without salt added (`11546`) | 0.47 | 0.799 |
-| 3 Tbsp vinegar, cider (45 g) | 45.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 4 tsp sugars, brown (18 g) | 18.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1 can (6 oz) canned tomato paste (170 g) | 170.0 | Tomato products, canned, paste, without salt added (`11546`) | 0.47 | 0.799 |
+| 3 Tbsp cider vinegar (45 g) | 45.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 4 tsp brown sugar (18 g) | 18.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | 1/2 tsp onion powder (1.2 g) | 1.2 | Spices, onion powder (`02026`) | 1.04 | 0.012 |
 | 1/4 tsp garlic powder (0.8 g) | 0.8 | Spices, garlic powder (`02020`) | 0.73 | 0.006 |
-| pinch allspice, ground (0.2 g) | 0.2 | Spices, allspice, ground (`02001`) | 8.69 | 0.017 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| pinch ground allspice (0.2 g) | 0.2 | Spices, allspice, ground (`02001`) | 8.69 | 0.017 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/3 cup water (80 g) | 80.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **317** | | | **0.835** |
 | **Per serving (÷ 16)** | **≈ 20** raw input | | | **0.052** |

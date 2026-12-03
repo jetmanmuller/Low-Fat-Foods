@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 medium cucumber (200 g) (66%), 8 radishes (100 g) (30%), 1/4 tsp dill weed (4%) |
+| **Biggest fat contributors** | 1 medium cucumber (200 g) (66%), 8 radishes (100 g) (30%), 1/4 tsp dried dill (0.3 g) (4%) |
 
 ## Ingredients
 
 - 1 medium cucumber (200 g)
 - 8 radishes (100 g)
-- 2 Tbsp vinegar, cider (30 g)
-- 1 tsp sugars, granulated (4 g)
-- pinch salt, table (0.5 g)
-- 1/4 tsp dill weed, dried (0.3 g)
+- 2 Tbsp cider vinegar (30 g)
+- 1 tsp granulated sugar (4 g)
+- pinch table salt (0.5 g)
+- 1/4 tsp dried dill (0.3 g)
 
 ## Method
 
@@ -47,10 +47,10 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 medium cucumber (200 g) | 200.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.220 |
 | 8 radishes (100 g) | 100.0 | Radishes, raw (`11429`) | 0.10 | 0.100 |
-| 2 Tbsp vinegar, cider (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 1 tsp sugars, granulated (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/4 tsp dill weed, dried (0.3 g) | 0.3 | Spices, dill weed, dried (`02017`) | 4.36 | 0.013 |
+| 2 Tbsp cider vinegar (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 1 tsp granulated sugar (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| pinch table salt (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 tsp dried dill (0.3 g) | 0.3 | Spices, dill weed, dried (`02017`) | 4.36 | 0.013 |
 | **Whole batch** | **335** | | | **0.333** |
 | **Per serving (÷ 2)** | **≈ 167** raw input | | | **0.167** |
 

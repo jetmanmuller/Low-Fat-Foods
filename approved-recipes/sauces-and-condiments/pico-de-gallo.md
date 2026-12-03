@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 cups diced tomatoes (75%), 1/2 cup diced (white or red) onions (8%), 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) (7%) |
+| **Biggest fat contributors** | 2 cups diced tomatoes (360 g) (75%), 1/2 cup diced (white or red) onions (80 g) (8%), 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) (7%) |
 
 ## Ingredients
 
-- 2 cups diced tomatoes, red (360 g)
-- 1/2 cup diced (white or red) onions, raw (80 g)
-- 1 pepper, minced peppers, jalapeno (14 g)
+- 2 cups diced tomatoes (360 g)
+- 1/2 cup diced (white or red) onions (80 g)
+- 1 pepper, minced jalapeño (14 g)
 - 0.8 g (about 1.25 tsp) dried cilantro (coriander leaf)
 - 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g)
-- 1/4 tsp salt, table (1.5 g)
+- 1/4 tsp table salt (1.5 g)
 
 ## Method
 
@@ -55,12 +55,12 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 2 cups diced tomatoes, red (360 g) | 360.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.720 |
-| 1/2 cup diced (white or red) onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 1 pepper, minced peppers, jalapeno (14 g) | 14.0 | Peppers, jalapeno, raw (`11979`) | 0.37 | 0.052 |
+| 2 cups diced tomatoes (360 g) | 360.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.720 |
+| 1/2 cup diced (white or red) onions (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
+| 1 pepper, minced jalapeño (14 g) | 14.0 | Peppers, jalapeno, raw (`11979`) | 0.37 | 0.052 |
 | 0.8 g (about 1.25 tsp) dried cilantro (coriander leaf) | 0.8 | Spices, coriander leaf, dried (`02012`) | 4.78 | 0.038 |
 | 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) | 30.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.069 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **486** | | | **0.959** |
 | **Per serving (÷ 8)** | **≈ 61** raw input | | | **0.120** |
 

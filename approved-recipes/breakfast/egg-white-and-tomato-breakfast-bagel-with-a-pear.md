@@ -15,18 +15,18 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 medium plain bagel (95 g) (60%), 2 Tbsp fat-free cream cheese (30 g) (14%), 1 medium pear pears (11%) |
+| **Biggest fat contributors** | 1 medium plain bagel (95 g) (60%), 2 Tbsp fat-free cream cheese (30 g) (14%), 1 medium pear (170 g) (11%) |
 
 ## Ingredients
 
 - 1 medium plain bagel (95 g)
 - 2 Tbsp fat-free cream cheese (30 g) 🟡
 - 3 large egg whites (100 g)
-- 2 slices tomatoes, red (50 g)
-- 1 Tbsp onions, raw (15 g)
-- pinch salt, table (0.3 g)
-- pinch pepper, black (0.1 g)
-- 1 medium pear pears, raw (170 g)
+- 2 slices tomatoes (50 g)
+- 1 Tbsp onions (15 g)
+- pinch table salt (0.3 g)
+- pinch black pepper (0.1 g)
+- 1 medium pear (170 g)
 
 ## Method
 
@@ -62,11 +62,11 @@ Handling:
 | 1 medium plain bagel (95 g) | 95.0 | Bagels, plain, enriched, with calcium propionate (includes onion, poppy, sesame) (`18001`) | 1.32 | 1.254 |
 | 2 Tbsp fat-free cream cheese (30 g) | 30.0 | Cheese, cream, fat free (`01186`) | 1.00 | 0.300 |
 | 3 large egg whites (100 g) | 100.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.170 |
-| 2 slices tomatoes, red (50 g) | 50.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.100 |
-| 1 Tbsp onions, raw (15 g) | 15.0 | Onions, raw (`11282`) | 0.10 | 0.015 |
-| pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
-| pinch pepper, black (0.1 g) | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
-| 1 medium pear pears, raw (170 g) | 170.0 | Pears, raw (`09252`) | 0.14 | 0.238 |
+| 2 slices tomatoes (50 g) | 50.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.100 |
+| 1 Tbsp onions (15 g) | 15.0 | Onions, raw (`11282`) | 0.10 | 0.015 |
+| pinch table salt (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| pinch black pepper (0.1 g) | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
+| 1 medium pear (170 g) | 170.0 | Pears, raw (`09252`) | 0.14 | 0.238 |
 | **Whole batch** | **460** | | | **2.080** |
 | **Per serving (÷ 1)** | **≈ 460** raw input | | | **2.080** |
 

@@ -15,18 +15,18 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/4 cup canned whole-kernel corn (37%), 2/3 cup canned (24%), 1/2 cup canned (19%) |
+| **Biggest fat contributors** | 1/4 cup canned whole-kernel corn (37%), 2/3 cup canned (24%), 1/2 cup canned black turtle beans with their liquid (130 g) (19%) |
 
 ## Ingredients
 
-- 1 large russet potatoes, russet (300 g)
-- 1/2 cup canned, with liquid beans, black turtle (130 g)
+- 1 large russet potatoes (300 g)
+- 1/2 cup canned black turtle beans with their liquid (130 g)
 - 1/4 cup canned whole-kernel corn, drained (60 g weighed after draining)
-- 1/4 cup jarred salsa, ready-to-serve (60 g) 🟡
-- 1/4 cup shredded nonfat mozzarella cheese, mozzarella (30 g) 🟡
+- 1/4 cup jarred salsa (60 g) 🟡
+- 1/4 cup shredded nonfat mozzarella cheese (30 g) 🟡
 - 2 1/2 Tbsp fat-free sour cream (40 g) 🟡
 - 1/8 tsp chili powder (0.3 g)
-- 2/3 cup canned, drained beans, snap (100 g)
+- 2/3 cup canned, drained green beans (100 g)
 
 ## Method
 
@@ -36,7 +36,7 @@
 
 ## Label checks (when shopping)
 
-- **1/4 cup jarred salsa** — jarred salsa, 0 g fat, no oil in ingredient list
+- **1/4 cup jarred salsa (60 g)** — jarred salsa, 0 g fat, no oil in ingredient list
 - **2 1/2 Tbsp fat-free sour cream (40 g)** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)
 
 ## Auditor changes vs. the submitted version
@@ -51,8 +51,8 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/4 cup jarred salsa, ready-to-serve (60 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
-- 1/4 cup shredded nonfat mozzarella cheese, mozzarella (30 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
+- 1/4 cup jarred salsa (60 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
+- 1/4 cup shredded nonfat mozzarella cheese (30 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 - 2 1/2 Tbsp fat-free sour cream (40 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
@@ -65,14 +65,14 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 large russet potatoes, russet (300 g) | 300.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.240 |
-| 1/2 cup canned, with liquid beans, black turtle (130 g) | 130.0 | Beans, black turtle, mature seeds, canned (`16018`) | 0.29 | 0.377 |
+| 1 large russet potatoes (300 g) | 300.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.240 |
+| 1/2 cup canned black turtle beans with their liquid (130 g) | 130.0 | Beans, black turtle, mature seeds, canned (`16018`) | 0.29 | 0.377 |
 | 1/4 cup canned whole-kernel corn, drained (60 g weighed after draining) | 60.0 | Corn, sweet, yellow, canned, whole kernel, drained solids (`11172`) | 1.22 | 0.732 |
-| 1/4 cup jarred salsa, ready-to-serve (60 g) | 60.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.102 |
-| 1/4 cup shredded nonfat mozzarella cheese, mozzarella (30 g) | 30.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
+| 1/4 cup jarred salsa (60 g) | 60.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.102 |
+| 1/4 cup shredded nonfat mozzarella cheese (30 g) | 30.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
 | 2 1/2 Tbsp fat-free sour cream (40 g) | 40.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
 | 1/8 tsp chili powder (0.3 g) | 0.3 | Spices, chili powder (`02009`) | 14.28 | 0.043 |
-| 2/3 cup canned, drained beans, snap (100 g) | 100.0 | Beans, snap, green, canned, regular pack, drained solids (`11056`) | 0.46 | 0.460 |
+| 2/3 cup canned, drained green beans (100 g) | 100.0 | Beans, snap, green, canned, regular pack, drained solids (`11056`) | 0.46 | 0.460 |
 | **Whole batch** | **720** | | | **1.954** |
 | **Per serving (÷ 1)** | **≈ 720** raw input | | | **1.954** |
 

@@ -23,13 +23,13 @@
 - 1/4 cup fat-free sour cream (60 g) 🟡
 - 2 Tbsp skim milk (30 g)
 - 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g)
-- 1 tsp vinegar, distilled (5 g)
+- 1 tsp distilled white vinegar (5 g)
 - 1/2 tsp garlic powder (1.6 g)
 - 1 tsp onion powder (2.4 g)
 - 0.4 g (about 2 Tbsp) freeze-dried chives
 - 0.4 g (about 0.5 tsp) dried dill
 - 0.8 g (about 1.5 tsp) dried parsley
-- 1/4 tsp salt, table (1.5 g)
+- 1/4 tsp table salt (1.5 g)
 - 2 Tbsp (30 g) water
 
 ## Method
@@ -81,13 +81,13 @@ Handling:
 | 1/4 cup fat-free sour cream (60 g) | 60.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
 | 2 Tbsp skim milk (30 g) | 30.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.024 |
 | 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
-| 1 tsp vinegar, distilled (5 g) | 5 | Vinegar, distilled (`02053`) | 0.00 | 0.000 |
+| 1 tsp distilled white vinegar (5 g) | 5 | Vinegar, distilled (`02053`) | 0.00 | 0.000 |
 | 1/2 tsp garlic powder (1.6 g) | 1.6 | Spices, garlic powder (`02020`) | 0.73 | 0.012 |
 | 1 tsp onion powder (2.4 g) | 2.4 | Spices, onion powder (`02026`) | 1.04 | 0.025 |
 | 0.4 g (about 2 Tbsp) freeze-dried chives | 0.4 | Chives, freeze-dried (`11615`) | 3.50 | 0.014 |
 | 0.4 g (about 0.5 tsp) dried dill | 0.4 | Spices, dill weed, dried (`02017`) | 4.36 | 0.017 |
 | 0.8 g (about 1.5 tsp) dried parsley | 0.8 | Spices, parsley, dried (`02029`) | 5.48 | 0.044 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 2 Tbsp (30 g) water | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **317** | | | **0.452** |
 | **Per serving (÷ 10)** | **≈ 32** raw input | | | **0.045** |

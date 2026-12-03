@@ -15,13 +15,13 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 small russets potatoes (100%) |
+| **Biggest fat contributors** | 2 small russet potatoes (300 g) (100%) |
 
 ## Ingredients
 
-- 2 small russets potatoes, russet (300 g)
-- 2 Tbsp vinegar, distilled (30 g)
-- 1/4 tsp salt, table (1.5 g)
+- 2 small russet potatoes (300 g)
+- 2 Tbsp distilled white vinegar (30 g)
+- 1/4 tsp table salt (1.5 g)
 
 ## Method
 
@@ -43,9 +43,9 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 2 small russets potatoes, russet (300 g) | 300.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.240 |
-| 2 Tbsp vinegar, distilled (30 g) | 30.0 | Vinegar, distilled (`02053`) | 0.00 | 0.000 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 2 small russet potatoes (300 g) | 300.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.240 |
+| 2 Tbsp distilled white vinegar (30 g) | 30.0 | Vinegar, distilled (`02053`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **332** | | | **0.240** |
 | **Per serving (÷ 3)** | **≈ 110** raw input | | | **0.080** |
 

@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 cups cooked rice (90%), 1.6 g (about 2.75 tsp) dried cilantro (coriander leaf) (5%), 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) (5%) |
+| **Biggest fat contributors** | 3 cups cooked white rice (474 g) (90%), 1.6 g (about 2.75 tsp) dried cilantro (coriander leaf) (5%), 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) (5%) |
 
 ## Ingredients
 
-- 3 cups cooked rice, white (474 g)
+- 3 cups cooked white rice (474 g)
 - 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g)
 - 1.6 g (about 2.75 tsp) dried cilantro (coriander leaf)
-- 1/4 tsp salt, table (1.5 g)
+- 1/4 tsp table salt (1.5 g)
 - 2 Tbsp (30 g) water
 
 ## Method
@@ -54,10 +54,10 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 3 cups cooked rice, white (474 g) | 474.0 | Rice, white, long-grain, regular, enriched, cooked (`20045`) | 0.28 | 1.327 |
+| 3 cups cooked white rice (474 g) | 474.0 | Rice, white, long-grain, regular, enriched, cooked (`20045`) | 0.28 | 1.327 |
 | 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) | 30.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.069 |
 | 1.6 g (about 2.75 tsp) dried cilantro (coriander leaf) | 1.6 | Spices, coriander leaf, dried (`02012`) | 4.78 | 0.076 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 2 Tbsp (30 g) water | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **537** | | | **1.473** |
 | **Per serving (÷ 6)** | **≈ 90** raw input | | | **0.245** |

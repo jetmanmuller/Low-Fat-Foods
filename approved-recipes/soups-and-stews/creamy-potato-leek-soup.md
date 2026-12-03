@@ -15,17 +15,17 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 4 medium (42%), 2 leeks (37%), 1 cup milk (14%) |
+| **Biggest fat contributors** | 4 medium (42%), 2 leeks (37%), 1 cup nonfat (skim) milk (245 g) (14%) |
 
 ## Ingredients
 
-- 4 medium, peeled & cubed potatoes, white (600 g)
+- 4 medium, peeled & cubed white potatoes (600 g)
 - 2 leeks, white & light green, sliced (178 g) 🟡
-- 1/2 cup onions, raw (80 g)
+- 1/2 cup onions (80 g)
 - 3 cups water (710 g)
-- 1 cup milk, nonfat (245 g)
-- 1/2 tsp salt, table (3 g)
-- 1/4 tsp pepper, white (0.5 g)
+- 1 cup nonfat (skim) milk (245 g)
+- 1/2 tsp table salt (3 g)
+- 1/4 tsp white pepper (0.5 g)
 - 0.4 g (about 2 Tbsp) freeze-dried chives
 
 ## Method
@@ -38,7 +38,7 @@
 
 ## Label checks (when shopping)
 
-- **1 cup milk** — fat free / skim, 0 g total fat
+- **1 cup nonfat (skim) milk (245 g)** — fat free / skim, 0 g total fat
 
 ## Auditor changes vs. the submitted version
 
@@ -62,13 +62,13 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 4 medium, peeled & cubed potatoes, white (600 g) | 600.0 | Potatoes, white, flesh and skin, raw (`11354`) | 0.10 | 0.600 |
+| 4 medium, peeled & cubed white potatoes (600 g) | 600.0 | Potatoes, white, flesh and skin, raw (`11354`) | 0.10 | 0.600 |
 | 2 leeks, white & light green, sliced (178 g) | 178.0 | Leeks, (bulb and lower leaf-portion), raw (`11246`) | 0.30 | 0.534 |
-| 1/2 cup onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
+| 1/2 cup onions (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
 | 3 cups water (710 g) | 710.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1 cup milk, nonfat (245 g) | 245.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.196 |
-| 1/2 tsp salt, table (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/4 tsp pepper, white (0.5 g) | 0.5 | Spices, pepper, white (`02032`) | 2.12 | 0.011 |
+| 1 cup nonfat (skim) milk (245 g) | 245.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.196 |
+| 1/2 tsp table salt (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 tsp white pepper (0.5 g) | 0.5 | Spices, pepper, white (`02032`) | 2.12 | 0.011 |
 | 0.4 g (about 2 Tbsp) freeze-dried chives | 0.4 | Chives, freeze-dried (`11615`) | 3.50 | 0.014 |
 | **Whole batch** | **1817** | | | **1.435** |
 | **Per serving (÷ 5)** | **≈ 363** raw input | | | **0.287** |

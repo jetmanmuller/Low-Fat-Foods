@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 5 small twists snacks (69%), 1 1/2 Tbsp raisins (16%), 2/3 cup cereals ready-to-eat (14%) |
+| **Biggest fat contributors** | 5 small twists snacks (69%), 1 1/2 Tbsp seedless raisins (15 g) (16%), 2/3 cup plain corn flakes (15 g) (14%) |
 
 ## Ingredients
 
-- 2/3 cup cereals ready-to-eat, kellogg (15 g)
+- 2/3 cup plain corn flakes (15 g)
 - 5 small twists snacks, pretzels (10 g) 🟡
-- 1 1/2 Tbsp raisins, seedless (15 g) 🟡
-- pinch cinnamon, ground (0.3 g)
+- 1 1/2 Tbsp seedless raisins (15 g) 🟡
+- pinch ground cinnamon (0.3 g)
 
 ## Method
 
@@ -30,7 +30,7 @@
 
 ## Label checks (when shopping)
 
-- **2/3 cup cereals ready-to-eat** — plain corn flakes (not frosted/with nuts)
+- **2/3 cup plain corn flakes (15 g)** — plain corn flakes (not frosted/with nuts)
 
 ## Notes
 
@@ -41,7 +41,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 5 small twists snacks, pretzels (10 g) — other ingredient: hard pretzels — crunchy and salty; may be hard to eat with mouth sores or swallowing problems (D55, like popcorn)
-- 1 1/2 Tbsp raisins, seedless (15 g) — other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
+- 1 1/2 Tbsp seedless raisins (15 g) — other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
 
 Handling:
 
@@ -52,10 +52,10 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 2/3 cup cereals ready-to-eat, kellogg (15 g) | 15.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.060 |
+| 2/3 cup plain corn flakes (15 g) | 15.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.060 |
 | 5 small twists snacks, pretzels (10 g) | 10.0 | Snacks, pretzels, hard, plain, salted (`19047`) | 2.93 | 0.293 |
-| 1 1/2 Tbsp raisins, seedless (15 g) | 15.0 | Raisins, seedless (`09298`) | 0.46 | 0.069 |
-| pinch cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| 1 1/2 Tbsp seedless raisins (15 g) | 15.0 | Raisins, seedless (`09298`) | 0.46 | 0.069 |
+| pinch ground cinnamon (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | **Whole batch** | **40** | | | **0.426** |
 | **Per serving (÷ 1)** | **≈ 40** raw input | | | **0.426** |
 

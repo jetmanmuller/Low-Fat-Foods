@@ -15,15 +15,15 @@
 | **Proposed by** | Agent C (C16, v6 cooked), C-M4-N |
 | **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 300 g potatoes (58%), 100 g egg (37%), 20 g onions (4%) |
+| **Biggest fat contributors** | 300 g potatoes (58%), 100 g egg white (37%), 20 g onions (4%) |
 
 ## Ingredients
 
-- 300 g potatoes, flesh and skin
-- 100 g egg, white
-- 20 g onions, raw
-- 0.1 g pepper, black
-- 100 g water, tap
+- 300 g potatoes, with skin
+- 100 g egg white
+- 20 g onions
+- 0.1 g black pepper
+- 100 g tap water
 
 ## Method
 
@@ -31,7 +31,7 @@
 
 ## Label checks (when shopping)
 
-- **100 g egg** — 100% egg whites — never whole eggs or yolk
+- **100 g egg white** — 100% egg whites — never whole eggs or yolk
 
 ## Notes
 
@@ -53,11 +53,11 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 300 g potatoes, flesh and skin | 300.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.270 |
-| 100 g egg, white | 100.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.170 |
-| 20 g onions, raw | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
-| 0.1 g pepper, black | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
-| 100 g water, tap | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 300 g potatoes, with skin | 300.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.270 |
+| 100 g egg white | 100.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.170 |
+| 20 g onions | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 0.1 g black pepper | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
+| 100 g tap water | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **520** | | | **0.463** |
 | **Per serving (÷ 1)** | **≈ 520** raw input | | | **0.463** |
 

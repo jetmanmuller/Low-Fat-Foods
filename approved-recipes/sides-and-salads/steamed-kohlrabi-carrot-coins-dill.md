@@ -15,15 +15,15 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 medium carrots (51%), 2 medium bulbs (43%), 1 tsp dill weed (5%) |
+| **Biggest fat contributors** | 3 medium carrots (200 g) (51%), 2 medium bulbs (43%), 1 tsp dried dill (1 g) (5%) |
 
 ## Ingredients
 
-- 2 medium bulbs, peeled kohlrabi, raw (400 g)
-- 3 medium carrots, raw (200 g)
-- 1 Tbsp bottled pasteurized lemon juice from concentrate, canned or bottled (15 g)
-- 1 tsp dill weed, dried (1 g)
-- 1/4 tsp salt, table (1.5 g)
+- 2 medium bulbs, peeled kohlrabi (400 g)
+- 3 medium carrots (200 g)
+- 1 Tbsp bottled pasteurized lemon juice from concentrate (15 g)
+- 1 tsp dried dill (1 g)
+- 1/4 tsp table salt (1.5 g)
 
 ## Method
 
@@ -46,11 +46,11 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 2 medium bulbs, peeled kohlrabi, raw (400 g) | 400.0 | Kohlrabi, raw (`11241`) | 0.10 | 0.400 |
-| 3 medium carrots, raw (200 g) | 200.0 | Carrots, raw (`11124`) | 0.24 | 0.480 |
-| 1 Tbsp bottled pasteurized lemon juice from concentrate, canned or bottled (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
-| 1 tsp dill weed, dried (1 g) | 1 | Spices, dill weed, dried (`02017`) | 4.36 | 0.044 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 2 medium bulbs, peeled kohlrabi (400 g) | 400.0 | Kohlrabi, raw (`11241`) | 0.10 | 0.400 |
+| 3 medium carrots (200 g) | 200.0 | Carrots, raw (`11124`) | 0.24 | 0.480 |
+| 1 Tbsp bottled pasteurized lemon juice from concentrate (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
+| 1 tsp dried dill (1 g) | 1 | Spices, dill weed, dried (`02017`) | 4.36 | 0.044 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **618** | | | **0.934** |
 | **Per serving (÷ 4)** | **≈ 154** raw input | | | **0.234** |
 

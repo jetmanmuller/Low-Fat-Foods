@@ -17,21 +17,21 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 4 slices (50 g each) bread (49%), 1 cup dry lentils (22%), 1 can (14.5 oz) tomatoes (10%) |
+| **Biggest fat contributors** | 4 slices (50 g each) bread (49%), 1 cup dry lentils (22%), 1 can (14.5 oz) tomatoes (411 g) (10%) |
 
 ## Ingredients
 
 - 1 cup dry lentils, raw (200 g)
-- 2 medium carrots, raw (150 g)
-- 2 small potatoes, russet (300 g)
-- 1 medium onions, raw (150 g)
-- 4 cloves garlic, raw (12 g)
-- 1 can (14.5 oz) tomatoes, red (411 g)
+- 2 medium carrots (150 g)
+- 2 small russet potatoes (300 g)
+- 1 medium onions (150 g)
+- 4 cloves garlic (12 g)
+- 1 can (14.5 oz) tomatoes (411 g)
 - 1 can (13.5 oz), drained spinach, canned (150 g)
 - 1/2 tsp ground cumin (1 g)
-- 1/2 tsp thyme, dried (0.5 g)
-- 1/3 tsp salt, table (2 g)
-- 4 cups reduced-sodium chicken broth soup, chicken broth (1000 g)
+- 1/2 tsp dried thyme (0.5 g)
+- 1/3 tsp table salt (2 g)
+- 4 cups reduced-sodium chicken broth (1000 g)
 - 4 slices (50 g each) bread, french or vienna (includes sourdough) (200 g)
 
 ## Method
@@ -44,7 +44,7 @@
 
 ## Label checks (when shopping)
 
-- **1 can (14.5 oz) tomatoes** — no-salt-added canned tomatoes, 0 g fat, no oil
+- **1 can (14.5 oz) tomatoes (411 g)** — no-salt-added canned tomatoes, 0 g fat, no oil
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -60,16 +60,16 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 cup dry lentils, raw (200 g) | 200.0 | Lentils, raw (`16069`) | 1.06 | 2.120 |
-| 2 medium carrots, raw (150 g) | 150.0 | Carrots, raw (`11124`) | 0.24 | 0.360 |
-| 2 small potatoes, russet (300 g) | 300.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.240 |
-| 1 medium onions, raw (150 g) | 150.0 | Onions, raw (`11282`) | 0.10 | 0.150 |
-| 4 cloves garlic, raw (12 g) | 12.0 | Garlic, raw (`11215`) | 0.50 | 0.060 |
-| 1 can (14.5 oz) tomatoes, red (411 g) | 411.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 1.028 |
+| 2 medium carrots (150 g) | 150.0 | Carrots, raw (`11124`) | 0.24 | 0.360 |
+| 2 small russet potatoes (300 g) | 300.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.240 |
+| 1 medium onions (150 g) | 150.0 | Onions, raw (`11282`) | 0.10 | 0.150 |
+| 4 cloves garlic (12 g) | 12.0 | Garlic, raw (`11215`) | 0.50 | 0.060 |
+| 1 can (14.5 oz) tomatoes (411 g) | 411.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 1.028 |
 | 1 can (13.5 oz), drained spinach, canned (150 g) | 150.0 | Spinach, canned, regular pack, drained solids (`11461`) | 0.50 | 0.750 |
 | 1/2 tsp ground cumin (1 g) | 1 | Spices, cumin seed (`02014`) | 22.27 | 0.223 |
-| 1/2 tsp thyme, dried (0.5 g) | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |
-| 1/3 tsp salt, table (2 g) | 2 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 4 cups reduced-sodium chicken broth soup, chicken broth (1000 g) | 1000.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
+| 1/2 tsp dried thyme (0.5 g) | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |
+| 1/3 tsp table salt (2 g) | 2 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 4 cups reduced-sodium chicken broth (1000 g) | 1000.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
 | 4 slices (50 g each) bread, french or vienna (includes sourdough) (200 g) | 200.0 | Bread, french or vienna (includes sourdough) (`18029`) | 2.42 | 4.840 |
 | **Whole batch** | **2576** | | | **9.807** |
 | **Per serving (÷ 4)** | **≈ 644** raw input | | | **2.452** |

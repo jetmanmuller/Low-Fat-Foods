@@ -15,18 +15,18 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 Tbsp dry farina (50%), 2 1/2 Tbsp pumpkin (32%), 1/4 cup milk (14%) |
+| **Biggest fat contributors** | 3 Tbsp dry farina (unenriched) (35 g) (50%), 2 1/2 Tbsp canned pumpkin (40 g) (32%), 1/4 cup nonfat (skim) milk (60 g) (14%) |
 
 ## Ingredients
 
-- 3 Tbsp dry farina, unenriched (35 g)
-- 2 1/2 Tbsp pumpkin, canned (40 g)
-- 2 tsp packed sugars, brown (8 g)
-- 1/8 tsp cinnamon, ground (0.3 g)
-- pinch ginger, ground (0.2 g)
-- pinch salt, table (0.3 g)
-- 1/2 cup water, tap (120 g)
-- 1/4 cup milk, nonfat (60 g)
+- 3 Tbsp dry farina (unenriched) (35 g)
+- 2 1/2 Tbsp canned pumpkin (40 g)
+- 2 tsp packed brown sugar (8 g)
+- 1/8 tsp ground cinnamon (0.3 g)
+- pinch ground ginger (0.2 g)
+- pinch table salt (0.3 g)
+- 1/2 cup tap water (120 g)
+- 1/4 cup nonfat (skim) milk (60 g)
 
 ## Method
 
@@ -35,7 +35,7 @@
 
 ## Label checks (when shopping)
 
-- **1/4 cup milk** — fat free / skim, 0 g total fat
+- **1/4 cup nonfat (skim) milk (60 g)** — fat free / skim, 0 g total fat
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -52,14 +52,14 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 3 Tbsp dry farina, unenriched (35 g) | 35.0 | Cereals, farina, unenriched, dry (`08172`) | 0.50 | 0.175 |
-| 2 1/2 Tbsp pumpkin, canned (40 g) | 40.0 | Pumpkin, canned, without salt (`11424`) | 0.28 | 0.112 |
-| 2 tsp packed sugars, brown (8 g) | 8 | Sugars, brown (`19334`) | 0.00 | 0.000 |
-| 1/8 tsp cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
-| pinch ginger, ground (0.2 g) | 0.2 | Spices, ginger, ground (`02021`) | 4.24 | 0.008 |
-| pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/2 cup water, tap (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1/4 cup milk, nonfat (60 g) | 60.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.048 |
+| 3 Tbsp dry farina (unenriched) (35 g) | 35.0 | Cereals, farina, unenriched, dry (`08172`) | 0.50 | 0.175 |
+| 2 1/2 Tbsp canned pumpkin (40 g) | 40.0 | Pumpkin, canned, without salt (`11424`) | 0.28 | 0.112 |
+| 2 tsp packed brown sugar (8 g) | 8 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1/8 tsp ground cinnamon (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| pinch ground ginger (0.2 g) | 0.2 | Spices, ginger, ground (`02021`) | 4.24 | 0.008 |
+| pinch table salt (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 cup tap water (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1/4 cup nonfat (skim) milk (60 g) | 60.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.048 |
 | **Whole batch** | **264** | | | **0.347** |
 | **Per serving (÷ 1)** | **≈ 264** raw input | | | **0.347** |
 

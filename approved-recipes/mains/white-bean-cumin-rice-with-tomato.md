@@ -2,22 +2,20 @@
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.528 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 2.420 g) · saturated fat 0.48 g · cholesterol 0.0 mg
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.028 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 1.920 g) · saturated fat 0.42 g · cholesterol 0.0 mg
 
 **Food rules:** ✅ every ingredient is allowed under the user's rules.
-
-> ⚠️ **Near the limit** (2.528 of 3 g). Measure portions and add nothing extra.
 
 | | |
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 1 — entire recipe; no extras |
 | **One serving is** | the whole recipe: eat all of it; anything added (a side, sauce or topping) counts toward the limit (D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size) |
-| **Fat budget left** | 0.47 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Fat budget left** | 0.97 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent A (A51–A53, v2), white-bean-cumin-rice |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/68a9e45e-low-fat-foods/research/data/agent-a-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 100 g dry white beans (35%), 0.5 g olive oil (21%), 60 g white long-grain rice (dry) (16%) |
+| **Biggest fat contributors** | 100 g dry white beans (44%), 60 g white long-grain rice (dry) (21%), 150 g tomato (16%) |
 
 ## Ingredients
 
@@ -26,16 +24,19 @@
 - 100 g carrot
 - 150 g tomato
 - 0.6 g cumin seed
-- 0.5 g olive oil, weighed
 - 200 g water
 
 ## Method
 
-1. Soak beans; discard soak water, boil in fresh water until tender. Cook rice separately and drain; simmer chopped carrot, tomato and cumin in 200 g water until tender. Add all cooked beans, rice and exactly 0.5 g weighed olive oil; heat and serve all.
+1. Soak beans; discard soak water, boil in fresh water until tender. Cook rice separately and drain; simmer chopped carrot, tomato and cumin in 200 g water until tender. Add all cooked beans, rice ; heat and serve all. No oil: E removed the 0.5 g of olive oil, because it can't be measured accurately at home (about 1/9 tsp) and it was a pure added fat.
+
+## Auditor changes vs. the submitted version
+
+- User rules v2: removed 0.5 g olive oil, weighed.
 
 ## Notes
 
-- Proposer's double-check notes: dry beans and fiber tolerance · precise oil measurement
+- Proposer's double-check notes: dry beans and fiber tolerance. (The oil-measurement note no longer applies: the oil was removed.)
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -57,13 +58,12 @@ Handling:
 | 100 g carrot | 100.0 | Carrots, raw (`11124`) | 0.24 | 0.240 |
 | 150 g tomato | 150.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.300 |
 | 0.6 g cumin seed | 0.6 | Spices, cumin seed (`02014`) | 22.27 | 0.134 |
-| 0.5 g olive oil, weighed | 0.5 | Oil, olive, salad or cooking (`04053`) | 100.00 | 0.500 |
 | 200 g water | 200.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| **Whole batch** | **611** | | | **2.420** |
-| **Per serving (÷ 1)** | **≈ 611** raw input | | | **2.420** |
+| **Whole batch** | **611** | | | **1.920** |
+| **Per serving (÷ 1)** | **≈ 611** raw input | | | **1.920** |
 
 *Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
-**Cooked/dry cross-check:** 2.528 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
+**Cooked/dry cross-check:** 2.028 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

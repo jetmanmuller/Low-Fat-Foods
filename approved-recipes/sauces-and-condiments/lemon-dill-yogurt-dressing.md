@@ -15,12 +15,12 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 cup plain skim yogurt (227 g) (82%), 0.8 g (about 0.75 tsp) dried dill (7%), 2 Tbsp milk (5%) |
+| **Biggest fat contributors** | 1 cup plain skim yogurt (227 g) (82%), 0.8 g (about 0.75 tsp) dried dill (7%), 2 Tbsp nonfat (skim) milk (30 g) (5%) |
 
 ## Ingredients
 
 - 1 cup plain skim yogurt (227 g) 🟡
-- 2 Tbsp milk, nonfat (30 g)
+- 2 Tbsp nonfat (skim) milk (30 g)
 - 2 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (30 g)
 - 1/2 tsp garlic powder (1.6 g)
 - 0.8 g (about 0.75 tsp) dried dill
@@ -37,7 +37,7 @@
 ## Label checks (when shopping)
 
 - **1 cup plain skim yogurt (227 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
-- **2 Tbsp milk** — fat free / skim, 0 g total fat
+- **2 Tbsp nonfat (skim) milk (30 g)** — fat free / skim, 0 g total fat
 
 ## Auditor changes vs. the submitted version
 
@@ -64,7 +64,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 cup plain skim yogurt (227 g) | 227.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.409 |
-| 2 Tbsp milk, nonfat (30 g) | 30.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.024 |
+| 2 Tbsp nonfat (skim) milk (30 g) | 30.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.024 |
 | 2 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (30 g) | 30.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.021 |
 | 1/2 tsp garlic powder (1.6 g) | 1.6 | Spices, garlic powder (`02020`) | 0.73 | 0.012 |
 | 0.8 g (about 0.75 tsp) dried dill | 0.8 | Spices, dill weed, dried (`02017`) | 4.36 | 0.035 |

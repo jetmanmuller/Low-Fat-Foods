@@ -15,18 +15,18 @@
 | **Proposed by** | Agent C (C16, v6 cooked), C-D4r-N |
 | **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 80 g egg (36%), 50 g tomatoes (27%), 12 g canned spinach (16%) |
+| **Biggest fat contributors** | 80 g egg white (36%), 50 g tomatoes (27%), 12 g canned spinach (16%) |
 
 ## Ingredients
 
-- 80 g egg, white
+- 80 g egg white
 - 12 g canned spinach, drained (replaces fresh spinach)
-- 50 g tomatoes, red
-- 60 g potatoes, flesh and skin
-- 10 g onions, raw
+- 50 g tomatoes
+- 60 g potatoes, with skin
+- 10 g onions
 - 5 g bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed)
-- 0.3 g pepper, black
-- 40 g water, tap
+- 0.3 g black pepper
+- 40 g tap water
 
 ## Method
 
@@ -34,7 +34,7 @@
 
 ## Label checks (when shopping)
 
-- **80 g egg** — 100% egg whites — never whole eggs or yolk
+- **80 g egg white** — 100% egg whites — never whole eggs or yolk
 
 ## Auditor changes vs. the submitted version
 
@@ -62,14 +62,14 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 80 g egg, white | 80.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.136 |
+| 80 g egg white | 80.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.136 |
 | 12 g canned spinach, drained (replaces fresh spinach) | 12.0 | Spinach, canned, regular pack, drained solids (`11461`) | 0.50 | 0.060 |
-| 50 g tomatoes, red | 50.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.100 |
-| 60 g potatoes, flesh and skin | 60.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.054 |
-| 10 g onions, raw | 10.0 | Onions, raw (`11282`) | 0.10 | 0.010 |
+| 50 g tomatoes | 50.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.100 |
+| 60 g potatoes, with skin | 60.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.054 |
+| 10 g onions | 10.0 | Onions, raw (`11282`) | 0.10 | 0.010 |
 | 5 g bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
-| 0.3 g pepper, black | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
-| 40 g water, tap | 40.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 0.3 g black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
+| 40 g tap water | 40.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **257** | | | **0.373** |
 | **Per serving (÷ 1)** | **≈ 257** raw input | | | **0.373** |
 

@@ -15,15 +15,15 @@
 | **Proposed by** | Agent C (C16, v6 cooked), C-G1-N |
 | **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 40 g couscous (53%), 100 g pears (29%), 100 g milk (17%) |
+| **Biggest fat contributors** | 40 g couscous (53%), 100 g pears (29%), 100 g nonfat (skim) milk (17%) |
 
 ## Ingredients
 
 - 40 g couscous, dry
-- 100 g pears, raw
-- 100 g milk, nonfat
-- 0.3 g cinnamon, ground
-- 100 g water, tap
+- 100 g pears
+- 100 g nonfat (skim) milk
+- 0.3 g ground cinnamon
+- 100 g tap water
 
 ## Method
 
@@ -31,7 +31,7 @@
 
 ## Label checks (when shopping)
 
-- **100 g milk** — fat free / skim, 0 g total fat
+- **100 g nonfat (skim) milk** — fat free / skim, 0 g total fat
 
 ## Notes
 
@@ -54,10 +54,10 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 40 g couscous, dry | 40.0 | Couscous, dry (`20028`) | 0.64 | 0.256 |
-| 100 g pears, raw | 100.0 | Pears, raw (`09252`) | 0.14 | 0.140 |
-| 100 g milk, nonfat | 100.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.080 |
-| 0.3 g cinnamon, ground | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
-| 100 g water, tap | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 100 g pears | 100.0 | Pears, raw (`09252`) | 0.14 | 0.140 |
+| 100 g nonfat (skim) milk | 100.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.080 |
+| 0.3 g ground cinnamon | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| 100 g tap water | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **340** | | | **0.480** |
 | **Per serving (÷ 1)** | **≈ 340** raw input | | | **0.480** |
 

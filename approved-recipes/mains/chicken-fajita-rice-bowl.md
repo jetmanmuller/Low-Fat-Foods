@@ -17,20 +17,20 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2.6 oz raw chicken breast (75 g) (70%), 1/4 cup raw rice (13%), 1/2 large red pepper (80 g) (9%) |
+| **Biggest fat contributors** | 2.6 oz raw chicken breast (75 g) (70%), 1/4 cup raw white rice (55 g) (13%), 1/2 large red pepper (80 g) (9%) |
 
 ## Ingredients
 
 - 2.6 oz raw chicken breast (75 g) 🟡
-- 1/4 cup raw rice, white (55 g)
+- 1/4 cup raw white rice (55 g)
 - 1/2 large red pepper (80 g)
 - 1/2 small onion (60 g)
 - 1/4 cup jarred salsa (60 g) 🟡
-- 2 tsp bottled lime juice, canned or bottled (10 g)
+- 2 tsp bottled lime juice (10 g)
 - scant 1/4 tsp chili powder (0.4 g)
 - scant 1/4 tsp garlic powder (0.5 g)
-- pinch salt, table (0.8 g)
-- 2/3 cup + 4 Tbsp water, tap (220 g)
+- pinch table salt (0.8 g)
+- 2/3 cup + 4 Tbsp tap water (220 g)
 
 ## Method
 
@@ -68,15 +68,15 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 2.6 oz raw chicken breast (75 g) | 75.0 | Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (`05062`) | 2.62 | 1.965 |
-| 1/4 cup raw rice, white (55 g) | 55.0 | Rice, white, long-grain, regular, raw, enriched (`20044`) | 0.66 | 0.363 |
+| 1/4 cup raw white rice (55 g) | 55.0 | Rice, white, long-grain, regular, raw, enriched (`20044`) | 0.66 | 0.363 |
 | 1/2 large red pepper (80 g) | 80.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.240 |
 | 1/2 small onion (60 g) | 60.0 | Onions, raw (`11282`) | 0.10 | 0.060 |
 | 1/4 cup jarred salsa (60 g) | 60.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.102 |
-| 2 tsp bottled lime juice, canned or bottled (10 g) | 10.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.023 |
+| 2 tsp bottled lime juice (10 g) | 10.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.023 |
 | scant 1/4 tsp chili powder (0.4 g) | 0.4 | Spices, chili powder (`02009`) | 14.28 | 0.057 |
 | scant 1/4 tsp garlic powder (0.5 g) | 0.5 | Spices, garlic powder (`02020`) | 0.73 | 0.004 |
-| pinch salt, table (0.8 g) | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 2/3 cup + 4 Tbsp water, tap (220 g) | 220.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| pinch table salt (0.8 g) | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 2/3 cup + 4 Tbsp tap water (220 g) | 220.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **562** | | | **2.814** |
 | **Per serving (÷ 1)** | **≈ 562** raw input | | | **2.814** |
 

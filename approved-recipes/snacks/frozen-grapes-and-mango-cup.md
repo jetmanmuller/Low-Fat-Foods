@@ -15,12 +15,12 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 80 g peeled ripe mango (53%), ~2/3 cup grapes (92 g) (26%), 1/2 cup cubes melons (21%) |
+| **Biggest fat contributors** | 80 g peeled ripe mango (53%), ~2/3 cup grapes (92 g) (26%), 1/2 cup honeydew cubes (85 g) (21%) |
 
 ## Ingredients
 
 - ~2/3 cup grapes (92 g) 🟡
-- 1/2 cup cubes melons, honeydew (85 g) 🟡
+- 1/2 cup honeydew cubes (85 g) 🟡
 - 80 g peeled ripe mango, cubed (replaces cantaloupe)
 
 ## Method
@@ -37,7 +37,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - ~2/3 cup grapes (92 g) — borderline produce: smooth skins but small clustered fruit — rinse well
-- 1/2 cup cubes melons, honeydew (85 g) — borderline produce: smooth rind — scrub before cutting
+- 1/2 cup honeydew cubes (85 g) — borderline produce: smooth rind — scrub before cutting
 
 Handling:
 
@@ -49,7 +49,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | ~2/3 cup grapes (92 g) | 92.0 | Grapes, red or green (European type, such as Thompson seedless), raw (`09132`) | 0.16 | 0.147 |
-| 1/2 cup cubes melons, honeydew (85 g) | 85.0 | Melons, honeydew, raw (`09184`) | 0.14 | 0.119 |
+| 1/2 cup honeydew cubes (85 g) | 85.0 | Melons, honeydew, raw (`09184`) | 0.14 | 0.119 |
 | 80 g peeled ripe mango, cubed (replaces cantaloupe) | 80.0 | Mangos, raw (`09176`) | 0.38 | 0.304 |
 | **Whole batch** | **257** | | | **0.570** |
 | **Per serving (÷ 1)** | **≈ 257** raw input | | | **0.570** |

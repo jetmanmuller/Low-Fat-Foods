@@ -15,28 +15,28 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 large egg whites (99 g) (46%), 1/4 cup chopped tomatoes (24%), 12 g canned spinach (16%) |
+| **Biggest fat contributors** | 3 large egg whites (99 g) (46%), 1/4 cup chopped tomatoes (45 g) (24%), 12 g canned spinach (16%) |
 
 ## Ingredients
 
 - 3 large egg whites (99 g)
 - 12 g canned spinach, drained (replaces fresh spinach)
-- 2 Tbsp chopped onions, raw (20 g)
-- 1/4 cup chopped tomatoes, red (45 g)
-- 1 Tbsp salsa, ready-to-serve (18 g) 🟡
+- 2 Tbsp chopped onions (20 g)
+- 1/4 cup chopped tomatoes (45 g)
+- 1 Tbsp salsa (18 g) 🟡
 - 2 Tbsp water for the pan (30 g)
 
 ## Method
 
 1. Heat a nonstick skillet over medium heat with 2 Tbsp water (no oil, no spray).
-2. Soften onion 2 min; add the tomato and canned spinach and cook until the canned spinach wilts and the tomato is hot through.
+2. Soften onion 2 min; add the tomato and canned spinach and heat until the drained canned spinach and the tomato are hot through (C48).
 3. Pour in the egg whites and stir gently until firm (160 °F). Top with the salsa (jarred, shelf-stable salsa only, not refrigerated fresh salsa).
 4. Calculated with fresh shell-egg whites (0.17 g/100 g), the conservative value. It does not rely on the 0.00 g frozen-pasteurized entry, so the recipe passes on that generic USDA proxy. Individual carton or frozen brands vary, so check the label and ingredient list (per C10/A19).
 
 ## Label checks (when shopping)
 
 - **3 large egg whites (99 g)** — 100% egg whites — never whole eggs or yolk
-- **1 Tbsp salsa** — jarred salsa, 0 g fat, no oil in ingredient list
+- **1 Tbsp salsa (18 g)** — jarred salsa, 0 g fat, no oil in ingredient list
 
 ## Auditor changes vs. the submitted version
 
@@ -47,7 +47,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1 Tbsp salsa, ready-to-serve (18 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
+- 1 Tbsp salsa (18 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
 
 Handling:
 
@@ -62,9 +62,9 @@ Handling:
 |---|---:|---|---:|---:|
 | 3 large egg whites (99 g) | 99.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.168 |
 | 12 g canned spinach, drained (replaces fresh spinach) | 12.0 | Spinach, canned, regular pack, drained solids (`11461`) | 0.50 | 0.060 |
-| 2 Tbsp chopped onions, raw (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
-| 1/4 cup chopped tomatoes, red (45 g) | 45.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.090 |
-| 1 Tbsp salsa, ready-to-serve (18 g) | 18.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.031 |
+| 2 Tbsp chopped onions (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 1/4 cup chopped tomatoes (45 g) | 45.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.090 |
+| 1 Tbsp salsa (18 g) | 18.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.031 |
 | 2 Tbsp water for the pan (30 g) | 30.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **224** | | | **0.369** |
 | **Per serving (÷ 1)** | **≈ 224** raw input | | | **0.369** |

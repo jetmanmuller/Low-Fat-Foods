@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 4 medium red potatoes (400 g) (87%), 3 cloves garlic (8%), 1 tsp parsley (4%) |
+| **Biggest fat contributors** | 4 medium red potatoes (400 g) (87%), 3 cloves garlic (10 g) (8%), 1 tsp dried parsley (0.5 g) (4%) |
 
 ## Ingredients
 
 - 4 medium red potatoes (400 g)
-- 3 cloves garlic, raw (10 g)
-- 1/2 cup reduced-sodium broth soup, chicken broth (120 g)
-- 1 tsp parsley, dried (0.5 g)
-- pinch pepper, black (0.1 g)
-- pinch salt, table (0.5 g)
+- 3 cloves garlic (10 g)
+- 1/2 cup reduced-sodium chicken broth (120 g)
+- 1 tsp dried parsley (0.5 g)
+- pinch black pepper (0.1 g)
+- pinch table salt (0.5 g)
 
 ## Method
 
@@ -47,11 +47,11 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 4 medium red potatoes (400 g) | 400.0 | Potatoes, red, flesh and skin, raw (`11355`) | 0.14 | 0.560 |
-| 3 cloves garlic, raw (10 g) | 10.0 | Garlic, raw (`11215`) | 0.50 | 0.050 |
-| 1/2 cup reduced-sodium broth soup, chicken broth (120 g) | 120.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
-| 1 tsp parsley, dried (0.5 g) | 0.5 | Spices, parsley, dried (`02029`) | 5.48 | 0.027 |
-| pinch pepper, black (0.1 g) | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
-| pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 3 cloves garlic (10 g) | 10.0 | Garlic, raw (`11215`) | 0.50 | 0.050 |
+| 1/2 cup reduced-sodium chicken broth (120 g) | 120.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
+| 1 tsp dried parsley (0.5 g) | 0.5 | Spices, parsley, dried (`02029`) | 5.48 | 0.027 |
+| pinch black pepper (0.1 g) | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
+| pinch table salt (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **531** | | | **0.641** |
 | **Per serving (÷ 2)** | **≈ 266** raw input | | | **0.320** |
 

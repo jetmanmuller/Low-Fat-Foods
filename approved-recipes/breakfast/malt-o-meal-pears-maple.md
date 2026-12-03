@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 cup cooked malt-o-meal (69%), 1/2 cup diced with juice pears (28%), 1/2 Tbsp syrups (2%) |
+| **Biggest fat contributors** | 1 cup cooked Malt-O-Meal (original) (240 g) (69%), 1/2 cup diced canned pears with juice (124 g) (28%), 1/2 Tbsp maple syrup (10 g) (2%) |
 
 ## Ingredients
 
-- 1 cup cooked malt-o-meal, original (240 g)
-- 1/2 cup diced with juice pears, canned (124 g)
-- 1/2 Tbsp syrups, maple (10 g)
-- 1/8 tsp cinnamon, ground (0.3 g)
+- 1 cup cooked Malt-O-Meal (original) (240 g)
+- 1/2 cup diced canned pears with juice (124 g)
+- 1/2 Tbsp maple syrup (10 g)
+- 1/8 tsp ground cinnamon (0.3 g)
 
 ## Method
 
@@ -31,8 +31,8 @@
 
 ## Label checks (when shopping)
 
-- **1 cup cooked malt-o-meal** — original plain Malt-O-Meal, 0 g fat
-- **1/2 cup diced with juice pears** — pears packed in 100% juice, 0 g fat
+- **1 cup cooked Malt-O-Meal (original) (240 g)** — original plain Malt-O-Meal, 0 g fat
+- **1/2 cup diced canned pears with juice (124 g)** — pears packed in 100% juice, 0 g fat
 
 ## Auditor changes vs. the submitted version
 
@@ -51,10 +51,10 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 cup cooked malt-o-meal, original (240 g) | 240.0 | Cereals, MALT-O-MEAL, original, plain, prepared with water, without salt (`08511`) | 0.09 | 0.216 |
-| 1/2 cup diced with juice pears, canned (124 g) | 124.0 | Pears, canned, juice pack, solids and liquids (`09254`) | 0.07 | 0.087 |
-| 1/2 Tbsp syrups, maple (10 g) | 10.0 | Syrups, maple (`19353`) | 0.06 | 0.006 |
-| 1/8 tsp cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| 1 cup cooked Malt-O-Meal (original) (240 g) | 240.0 | Cereals, MALT-O-MEAL, original, plain, prepared with water, without salt (`08511`) | 0.09 | 0.216 |
+| 1/2 cup diced canned pears with juice (124 g) | 124.0 | Pears, canned, juice pack, solids and liquids (`09254`) | 0.07 | 0.087 |
+| 1/2 Tbsp maple syrup (10 g) | 10.0 | Syrups, maple (`19353`) | 0.06 | 0.006 |
+| 1/8 tsp ground cinnamon (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | **Whole batch** | **374** | | | **0.313** |
 | **Per serving (÷ 1)** | **≈ 374** raw input | | | **0.313** |
 

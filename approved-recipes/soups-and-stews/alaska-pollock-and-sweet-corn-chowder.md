@@ -15,21 +15,21 @@
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 cup canned with liquid corn (43%), 10.5 oz pollock fillets fish (28%), 2 cups milk (9%) |
+| **Biggest fat contributors** | 1 cup canned with liquid sweet corn (250 g) (43%), 10.5 oz pollock fillets fish (28%), 2 cups nonfat (skim) milk (480 g) (9%) |
 
 ## Ingredients
 
 - 10.5 oz pollock fillets fish, pollock (300 g) 🟡
-- 2 medium russets potatoes, russet (400 g)
-- 2 cups milk, nonfat (480 g)
-- 1 cup canned with liquid corn, sweet (250 g)
+- 2 medium russet potatoes (400 g)
+- 2 cups nonfat (skim) milk (480 g)
+- 1 cup canned with liquid sweet corn (250 g)
 - 1 small onion (100 g)
 - 2 small carrots (120 g)
-- 2 Tbsp wheat flour, white (16 g)
-- 2 cups reduced-sodium broth soup, chicken broth (480 g)
-- 1/2 tsp thyme, dried (0.6 g)
-- 1/8 tsp salt, table (1 g)
-- pinch pepper, black (0.2 g)
+- 2 Tbsp white wheat flour (16 g)
+- 2 cups reduced-sodium chicken broth (480 g)
+- 1/2 tsp dried thyme (0.6 g)
+- 1/8 tsp table salt (1 g)
+- pinch black pepper (0.2 g)
 
 ## Method
 
@@ -41,7 +41,7 @@
 
 ## Label checks (when shopping)
 
-- **2 cups milk** — fat free / skim, 0 g total fat
+- **2 cups nonfat (skim) milk (480 g)** — fat free / skim, 0 g total fat
 
 ## Notes
 
@@ -65,16 +65,16 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 10.5 oz pollock fillets fish, pollock (300 g) | 300.0 | Fish, pollock, Alaska, raw (may have been previously frozen) (`15066`) | 0.41 | 1.230 |
-| 2 medium russets potatoes, russet (400 g) | 400.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.320 |
-| 2 cups milk, nonfat (480 g) | 480.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.384 |
-| 1 cup canned with liquid corn, sweet (250 g) | 250.0 | Corn, sweet, yellow, canned, no salt added, solids and liquids (`11771`) | 0.77 | 1.925 |
+| 2 medium russet potatoes (400 g) | 400.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.320 |
+| 2 cups nonfat (skim) milk (480 g) | 480.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.384 |
+| 1 cup canned with liquid sweet corn (250 g) | 250.0 | Corn, sweet, yellow, canned, no salt added, solids and liquids (`11771`) | 0.77 | 1.925 |
 | 1 small onion (100 g) | 100.0 | Onions, raw (`11282`) | 0.10 | 0.100 |
 | 2 small carrots (120 g) | 120.0 | Carrots, raw (`11124`) | 0.24 | 0.288 |
-| 2 Tbsp wheat flour, white (16 g) | 16.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.157 |
-| 2 cups reduced-sodium broth soup, chicken broth (480 g) | 480.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
-| 1/2 tsp thyme, dried (0.6 g) | 0.6 | Spices, thyme, dried (`02042`) | 7.43 | 0.045 |
-| 1/8 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
-| pinch pepper, black (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
+| 2 Tbsp white wheat flour (16 g) | 16.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.157 |
+| 2 cups reduced-sodium chicken broth (480 g) | 480.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
+| 1/2 tsp dried thyme (0.6 g) | 0.6 | Spices, thyme, dried (`02042`) | 7.43 | 0.045 |
+| 1/8 tsp table salt (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
+| pinch black pepper (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
 | **Whole batch** | **2148** | | | **4.455** |
 | **Per serving (÷ 2)** | **≈ 1074** raw input | | | **2.227** |
 

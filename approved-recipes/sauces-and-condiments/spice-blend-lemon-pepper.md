@@ -15,12 +15,12 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 tsp pepper (65%), 1 tsp garlic powder (3.1 g) (20%), 6 g fresh lemon zest from a scrubbed lemon (weighed BEFORE drying; use all of it) (16%) |
+| **Biggest fat contributors** | 1 tsp black pepper (2.3 g) (65%), 1 tsp garlic powder (3.1 g) (20%), 6 g fresh lemon zest from a scrubbed lemon (weighed BEFORE drying; use all of it) (16%) |
 
 ## Ingredients
 
 - 6 g fresh lemon zest from a scrubbed lemon (weighed BEFORE drying; use all of it)
-- 1 tsp pepper, black (2.3 g)
+- 1 tsp black pepper (2.3 g)
 - 1 tsp garlic powder (3.1 g)
 
 ## Method
@@ -52,7 +52,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 6 g fresh lemon zest from a scrubbed lemon (weighed BEFORE drying; use all of it) | 6 | Lemon peel, raw (`09156`) | 0.30 | 0.018 |
-| 1 tsp pepper, black (2.3 g) | 2.3 | Spices, pepper, black (`02030`) | 3.26 | 0.075 |
+| 1 tsp black pepper (2.3 g) | 2.3 | Spices, pepper, black (`02030`) | 3.26 | 0.075 |
 | 1 tsp garlic powder (3.1 g) | 3.1 | Spices, garlic powder (`02020`) | 0.73 | 0.023 |
 | **Whole batch** | **11** | | | **0.116** |
 | **Per serving (÷ 6)** | **≈ 2** raw input | | | **0.019** |

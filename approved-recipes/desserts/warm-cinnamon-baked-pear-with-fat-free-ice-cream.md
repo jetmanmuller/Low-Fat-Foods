@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 medium pear pears (97%), 1/4 tsp cinnamon (3%) |
+| **Biggest fat contributors** | 1 medium pear (170 g) (97%), 1/4 tsp ground cinnamon (0.5 g) (3%) |
 
 ## Ingredients
 
-- 1 medium pear pears, raw (170 g)
-- 1 tsp sugars, brown (5 g)
-- 1/4 tsp cinnamon, ground (0.5 g)
-- 1/2 cup fat-free vanilla ice creams, vanilla (66 g) 🟡
+- 1 medium pear (170 g)
+- 1 tsp brown sugar (5 g)
+- 1/4 tsp ground cinnamon (0.5 g)
+- 1/2 cup fat-free vanilla ice cream (66 g) 🟡
 
 ## Method
 
@@ -30,7 +30,7 @@
 
 ## Label checks (when shopping)
 
-- **1/2 cup fat-free vanilla ice creams** — fat-free vanilla ice cream: label 0 g fat; ingredients start with skim/nonfat milk; no cream, oil or mono- and diglycerides
+- **1/2 cup fat-free vanilla ice cream (66 g)** — fat-free vanilla ice cream: label 0 g fat; ingredients start with skim/nonfat milk; no cream, oil or mono- and diglycerides
 
 ## Notes
 
@@ -40,7 +40,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/2 cup fat-free vanilla ice creams, vanilla (66 g) — other ingredient: fat-free ice cream — sealed, commercially packaged hard ice cream only (never soft-serve); fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption, not a guaranteed maximum; real products vary)
+- 1/2 cup fat-free vanilla ice cream (66 g) — other ingredient: fat-free ice cream — sealed, commercially packaged hard ice cream only (never soft-serve); fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption, not a guaranteed maximum; real products vary)
 
 Handling:
 
@@ -52,10 +52,10 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 medium pear pears, raw (170 g) | 170.0 | Pears, raw (`09252`) | 0.14 | 0.238 |
-| 1 tsp sugars, brown (5 g) | 5 | Sugars, brown (`19334`) | 0.00 | 0.000 |
-| 1/4 tsp cinnamon, ground (0.5 g) | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
-| 1/2 cup fat-free vanilla ice creams, vanilla (66 g) | 66.0 | Ice creams, vanilla, fat free (`19867`) | 0.00 | 0.000 |
+| 1 medium pear (170 g) | 170.0 | Pears, raw (`09252`) | 0.14 | 0.238 |
+| 1 tsp brown sugar (5 g) | 5 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1/4 tsp ground cinnamon (0.5 g) | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
+| 1/2 cup fat-free vanilla ice cream (66 g) | 66.0 | Ice creams, vanilla, fat free (`19867`) | 0.00 | 0.000 |
 | **Whole batch** | **242** | | | **0.244** |
 | **Per serving (÷ 1)** | **≈ 242** raw input | | | **0.244** |
 

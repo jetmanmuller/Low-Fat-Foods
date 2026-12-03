@@ -15,20 +15,20 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 can (14.5 oz) (32%), 2 cups cooked (14%), 1 cup chopped peppers (14%) |
+| **Biggest fat contributors** | 1 can (14.5 oz) (32%), 2 cups cooked (14%), 1 cup chopped bell peppers (149 g) (14%) |
 
 ## Ingredients
 
 - 2 cups cooked, drained adzuki beans (460 g)
-- 1 can (14.5 oz), no salt added tomatoes, red (411 g)
+- 1 can (14.5 oz), no salt added tomatoes (411 g)
 - 1 can (10 oz) tomatoes & green chilies (283 g)
-- 1 cup chopped onions, raw (160 g)
-- 1 cup chopped peppers, sweet (149 g)
-- 1 cup chopped squash, summer (124 g)
-- 1 pepper peppers, jalapeno (14 g)
-- 3 cloves garlic, raw (9 g)
+- 1 cup chopped onions (160 g)
+- 1 cup chopped bell peppers (149 g)
+- 1 cup chopped summer squash (124 g)
+- 1 jalapeño pepper (14 g)
+- 3 cloves garlic (9 g)
 - 1 tsp chili powder (2.7 g)
-- 1 tsp oregano, dried (1 g)
+- 1 tsp dried oregano (1 g)
 - 1 1/2 cups water (355 g)
 
 ## Method
@@ -62,15 +62,15 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 2 cups cooked, drained adzuki beans (460 g) | 460.0 | Beans, adzuki, mature seeds, cooked, boiled, without salt (`16002`) | 0.10 | 0.460 |
-| 1 can (14.5 oz), no salt added tomatoes, red (411 g) | 411.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 1.028 |
+| 1 can (14.5 oz), no salt added tomatoes (411 g) | 411.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 1.028 |
 | 1 can (10 oz) tomatoes & green chilies (283 g) | 283.0 | Tomatoes, red, ripe, canned, with green chilies (`11537`) | 0.08 | 0.226 |
-| 1 cup chopped onions, raw (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
-| 1 cup chopped peppers, sweet (149 g) | 149.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.447 |
-| 1 cup chopped squash, summer (124 g) | 124.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.397 |
-| 1 pepper peppers, jalapeno (14 g) | 14.0 | Peppers, jalapeno, raw (`11979`) | 0.37 | 0.052 |
-| 3 cloves garlic, raw (9 g) | 9 | Garlic, raw (`11215`) | 0.50 | 0.045 |
+| 1 cup chopped onions (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
+| 1 cup chopped bell peppers (149 g) | 149.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.447 |
+| 1 cup chopped summer squash (124 g) | 124.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.397 |
+| 1 jalapeño pepper (14 g) | 14.0 | Peppers, jalapeno, raw (`11979`) | 0.37 | 0.052 |
+| 3 cloves garlic (9 g) | 9 | Garlic, raw (`11215`) | 0.50 | 0.045 |
 | 1 tsp chili powder (2.7 g) | 2.7 | Spices, chili powder (`02009`) | 14.28 | 0.386 |
-| 1 tsp oregano, dried (1 g) | 1 | Spices, oregano, dried (`02027`) | 4.28 | 0.043 |
+| 1 tsp dried oregano (1 g) | 1 | Spices, oregano, dried (`02027`) | 4.28 | 0.043 |
 | 1 1/2 cups water (355 g) | 355.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **1969** | | | **3.243** |
 | **Per serving (÷ 8)** | **≈ 246** raw input | | | **0.405** |

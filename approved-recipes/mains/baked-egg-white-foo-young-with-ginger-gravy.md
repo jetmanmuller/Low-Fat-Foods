@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 8 large egg whites (264 g) (68%), 1 cup shredded cabbage (13%), 1 Tbsp low-sodium soy sauce (16 g) (7%) |
+| **Biggest fat contributors** | 8 large egg whites (264 g) (68%), 1 cup shredded cabbage (89 g) (13%), 1 Tbsp low-sodium soy sauce (16 g) (7%) |
 
 ## Ingredients
 
 - 8 large egg whites (264 g)
-- 1 cup shredded cabbage, raw (89 g) 🟡
-- 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) 🟡
-- 1/2 cup water, tap (120 g)
+- 1 cup shredded cabbage (89 g) 🟡
+- 1/4 cup scallions (includes tops and bulb) (25 g) 🟡
+- 1/2 cup tap water (120 g)
 - 1 Tbsp low-sodium soy sauce (16 g)
-- 1 tsp grated ginger root, raw (3 g)
+- 1 tsp grated fresh ginger (3 g)
 - 1 Tbsp cornstarch (8 g)
 
 ## Method
@@ -48,8 +48,8 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1 cup shredded cabbage, raw (89 g) — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
-- 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
+- 1 cup shredded cabbage (89 g) — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
+- 1/4 cup scallions (includes tops and bulb) (25 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
 
 Handling:
 
@@ -65,11 +65,11 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 8 large egg whites (264 g) | 264.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.449 |
-| 1 cup shredded cabbage, raw (89 g) | 89.0 | Cabbage, raw (`11109`) | 0.10 | 0.089 |
-| 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
-| 1/2 cup water, tap (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1 cup shredded cabbage (89 g) | 89.0 | Cabbage, raw (`11109`) | 0.10 | 0.089 |
+| 1/4 cup scallions (includes tops and bulb) (25 g) | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
+| 1/2 cup tap water (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 1 Tbsp low-sodium soy sauce (16 g) | 16.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.048 |
-| 1 tsp grated ginger root, raw (3 g) | 3 | Ginger root, raw (`11216`) | 0.75 | 0.022 |
+| 1 tsp grated fresh ginger (3 g) | 3 | Ginger root, raw (`11216`) | 0.75 | 0.022 |
 | 1 Tbsp cornstarch (8 g) | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
 | **Whole batch** | **525** | | | **0.660** |
 | **Per serving (÷ 3)** | **≈ 175** raw input | | | **0.220** |

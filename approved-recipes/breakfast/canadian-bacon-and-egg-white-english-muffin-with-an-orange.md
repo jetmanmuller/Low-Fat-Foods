@@ -17,16 +17,16 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 whole-wheat English muffin (66 g) (55%), 1 slice (1 oz) canadian bacon (29%), 3 large egg whites (99 g) (7%) |
+| **Biggest fat contributors** | 1 whole-wheat English muffin (66 g) (55%), 1 slice (1 oz) Canadian bacon (28 g) (29%), 3 large egg whites (99 g) (7%) |
 
 ## Ingredients
 
 - 1 whole-wheat English muffin (66 g)
-- 1 slice (1 oz) canadian bacon, unprepared (28 g) 🟡
+- 1 slice (1 oz) Canadian bacon (28 g) 🟡
 - 3 large egg whites (99 g)
-- 1 slice nonfat mozzarella cheese, mozzarella (21 g) 🟡
-- 1 slice tomatoes, red (30 g)
-- pinch pepper, black (0.1 g)
+- 1 slice nonfat mozzarella cheese (21 g) 🟡
+- 1 slice tomatoes (30 g)
+- pinch black pepper (0.1 g)
 - 1 medium orange (140 g)
 
 ## Method
@@ -47,8 +47,8 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1 slice (1 oz) canadian bacon, unprepared (28 g) — other ingredient: cured meat (pork) — cholesterol and sodium; some neutropenic diets restrict deli/cured meats even when heated
-- 1 slice nonfat mozzarella cheese, mozzarella (21 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
+- 1 slice (1 oz) Canadian bacon (28 g) — other ingredient: cured meat (pork) — cholesterol and sodium; some neutropenic diets restrict deli/cured meats even when heated
+- 1 slice nonfat mozzarella cheese (21 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 
@@ -63,11 +63,11 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 whole-wheat English muffin (66 g) | 66.0 | English muffins, whole-wheat (`18266`) | 2.10 | 1.386 |
-| 1 slice (1 oz) canadian bacon, unprepared (28 g) | 28.0 | Canadian bacon, unprepared (`10130`) | 2.62 | 0.734 |
+| 1 slice (1 oz) Canadian bacon (28 g) | 28.0 | Canadian bacon, unprepared (`10130`) | 2.62 | 0.734 |
 | 3 large egg whites (99 g) | 99.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.168 |
-| 1 slice nonfat mozzarella cheese, mozzarella (21 g) | 21.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
-| 1 slice tomatoes, red (30 g) | 30.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.060 |
-| pinch pepper, black (0.1 g) | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
+| 1 slice nonfat mozzarella cheese (21 g) | 21.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
+| 1 slice tomatoes (30 g) | 30.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.060 |
+| pinch black pepper (0.1 g) | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
 | 1 medium orange (140 g) | 140.0 | Oranges, raw, all commercial varieties (`09200`) | 0.12 | 0.168 |
 | **Whole batch** | **384** | | | **2.519** |
 | **Per serving (÷ 1)** | **≈ 384** raw input | | | **2.519** |

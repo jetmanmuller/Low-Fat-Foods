@@ -15,13 +15,13 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 medium potatoes (87%), 1/4 cup grated onions (11%), 1/4 tsp garlic powder (0.8 g) (2%) |
+| **Biggest fat contributors** | 2 medium russet potatoes (400 g) (87%), 1/4 cup grated onions (40 g) (11%), 1/4 tsp garlic powder (0.8 g) (2%) |
 
 ## Ingredients
 
-- 2 medium potatoes, russet (400 g)
-- 1/4 cup grated onions, raw (40 g)
-- 1/4 tsp salt, table (1.5 g)
+- 2 medium russet potatoes (400 g)
+- 1/4 cup grated onions (40 g)
+- 1/4 tsp table salt (1.5 g)
 - 1/4 tsp garlic powder (0.8 g)
 
 ## Method
@@ -48,9 +48,9 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 2 medium potatoes, russet (400 g) | 400.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.320 |
-| 1/4 cup grated onions, raw (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 2 medium russet potatoes (400 g) | 400.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.320 |
+| 1/4 cup grated onions (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/4 tsp garlic powder (0.8 g) | 0.8 | Spices, garlic powder (`02020`) | 0.73 | 0.006 |
 | **Whole batch** | **442** | | | **0.366** |
 | **Per serving (÷ 2)** | **≈ 221** raw input | | | **0.183** |

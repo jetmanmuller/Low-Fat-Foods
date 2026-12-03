@@ -24,11 +24,11 @@
 - 2 corn tortillas (6-inch) (52 g)
 - 4 large egg whites (132 g)
 - 1 small potato (100 g)
-- 1/3 pepper peppers, sweet (40 g)
+- 1/3 bell pepper (40 g)
 - 1/4 cup canned black beans, drained (60 g weighed after draining; counted at the cooked black-bean value as a drained-bean proxy)
-- 3 Tbsp shredded nonfat mozzarella cheese, mozzarella (20 g) 🟡
-- 1/4 cup jarred salsa, ready-to-serve (60 g) 🟡
-- pinch salt, table (0.3 g)
+- 3 Tbsp shredded nonfat mozzarella cheese (20 g) 🟡
+- 1/4 cup jarred salsa (60 g) 🟡
+- pinch table salt (0.3 g)
 - 3 Tbsp water for cooking the vegetables (45 g)
 
 ## Method
@@ -40,7 +40,7 @@
 ## Label checks (when shopping)
 
 - **4 large egg whites (132 g)** — 100% egg whites — never whole eggs or yolk
-- **1/4 cup jarred salsa** — jarred salsa, 0 g fat, no oil in ingredient list
+- **1/4 cup jarred salsa (60 g)** — jarred salsa, 0 g fat, no oil in ingredient list
 
 ## Auditor changes vs. the submitted version
 
@@ -55,8 +55,8 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 3 Tbsp shredded nonfat mozzarella cheese, mozzarella (20 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
-- 1/4 cup jarred salsa, ready-to-serve (60 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
+- 3 Tbsp shredded nonfat mozzarella cheese (20 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
+- 1/4 cup jarred salsa (60 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
 
 Handling:
 
@@ -74,11 +74,11 @@ Handling:
 | 2 corn tortillas (6-inch) (52 g) | 52.0 | Tortillas, ready-to-bake or -fry, corn (`18363`) | 2.85 | 1.482 |
 | 4 large egg whites (132 g) | 132.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.224 |
 | 1 small potato (100 g) | 100.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.080 |
-| 1/3 pepper peppers, sweet (40 g) | 40.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.120 |
+| 1/3 bell pepper (40 g) | 40.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.120 |
 | 1/4 cup canned black beans, drained (60 g weighed after draining; counted at the cooked black-bean value as a drained-bean proxy) | 60.0 | Beans, black, mature seeds, cooked, boiled, without salt (`16015`) | 0.54 | 0.324 |
-| 3 Tbsp shredded nonfat mozzarella cheese, mozzarella (20 g) | 20.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
-| 1/4 cup jarred salsa, ready-to-serve (60 g) | 60.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.102 |
-| pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 3 Tbsp shredded nonfat mozzarella cheese (20 g) | 20.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
+| 1/4 cup jarred salsa (60 g) | 60.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.102 |
+| pinch table salt (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 3 Tbsp water for cooking the vegetables (45 g) | 45.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **509** | | | **2.332** |
 | **Per serving (÷ 1)** | **≈ 509** raw input | | | **2.332** |

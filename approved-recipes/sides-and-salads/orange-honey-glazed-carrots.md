@@ -19,10 +19,10 @@
 
 ## Ingredients
 
-- 1 lb, sliced carrots, raw (454 g)
+- 1 lb, sliced carrots (454 g)
 - 1/2 cup pasteurized carton orange juice (not fresh-squeezed) (124 g)
 - 1 Tbsp honey (21 g) 🟡
-- 1/4 tsp salt, table (1.5 g)
+- 1/4 tsp table salt (1.5 g)
 - 0.8 g (about 1.5 tsp) dried parsley
 
 ## Method
@@ -55,10 +55,10 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 lb, sliced carrots, raw (454 g) | 454.0 | Carrots, raw (`11124`) | 0.24 | 1.090 |
+| 1 lb, sliced carrots (454 g) | 454.0 | Carrots, raw (`11124`) | 0.24 | 1.090 |
 | 1/2 cup pasteurized carton orange juice (not fresh-squeezed) (124 g) | 124.0 | Orange juice, chilled, includes from concentrate (`09209`) | 0.12 | 0.149 |
 | 1 Tbsp honey (21 g) | 21.0 | Honey (`19296`) | 0.00 | 0.000 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 0.8 g (about 1.5 tsp) dried parsley | 0.8 | Spices, parsley, dried (`02029`) | 5.48 | 0.044 |
 | **Whole batch** | **601** | | | **1.282** |
 | **Per serving (÷ 6)** | **≈ 100** raw input | | | **0.214** |

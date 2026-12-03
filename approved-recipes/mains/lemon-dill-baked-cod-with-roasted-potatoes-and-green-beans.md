@@ -15,20 +15,20 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 6 oz cod fillet fish (58%), 3/4 cup canned (28%), 1 large russet potatoes (10%) |
+| **Biggest fat contributors** | 6 oz cod fillet (170 g) (58%), 3/4 cup canned (28%), 1 large russet potatoes (250 g) (10%) |
 
 ## Ingredients
 
-- 6 oz cod fillet fish, cod (170 g) 🟡
-- 1 large russet potatoes, russet (250 g)
-- 3/4 cup canned, drained beans, snap (120 g)
-- 1 Tbsp bottled lemon juice from concentrate, canned or bottled (15 g)
-- 1/2 tsp dill weed, dried (0.5 g)
+- 6 oz cod fillet (170 g) 🟡
+- 1 large russet potatoes (250 g)
+- 3/4 cup canned, drained green beans (120 g)
+- 1 Tbsp bottled lemon juice from concentrate (15 g)
+- 1/2 tsp dried dill (0.5 g)
 - 1/8 tsp paprika (0.3 g)
 - scant 1/4 tsp garlic powder (0.5 g)
-- pinch pepper, black (0.2 g)
-- scant 1/4 tsp salt, table (1 g)
-- 2 Tbsp water, tap (30 g)
+- pinch black pepper (0.2 g)
+- scant 1/4 tsp table salt (1 g)
+- 2 Tbsp tap water (30 g)
 
 ## Method
 
@@ -44,7 +44,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 6 oz cod fillet fish, cod (170 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+- 6 oz cod fillet (170 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
 
 Handling:
 
@@ -58,16 +58,16 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 6 oz cod fillet fish, cod (170 g) | 170.0 | Fish, cod, Atlantic, raw (`15015`) | 0.67 | 1.139 |
-| 1 large russet potatoes, russet (250 g) | 250.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.200 |
-| 3/4 cup canned, drained beans, snap (120 g) | 120.0 | Beans, snap, green, canned, regular pack, drained solids (`11056`) | 0.46 | 0.552 |
-| 1 Tbsp bottled lemon juice from concentrate, canned or bottled (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
-| 1/2 tsp dill weed, dried (0.5 g) | 0.5 | Spices, dill weed, dried (`02017`) | 4.36 | 0.022 |
+| 6 oz cod fillet (170 g) | 170.0 | Fish, cod, Atlantic, raw (`15015`) | 0.67 | 1.139 |
+| 1 large russet potatoes (250 g) | 250.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.200 |
+| 3/4 cup canned, drained green beans (120 g) | 120.0 | Beans, snap, green, canned, regular pack, drained solids (`11056`) | 0.46 | 0.552 |
+| 1 Tbsp bottled lemon juice from concentrate (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
+| 1/2 tsp dried dill (0.5 g) | 0.5 | Spices, dill weed, dried (`02017`) | 4.36 | 0.022 |
 | 1/8 tsp paprika (0.3 g) | 0.3 | Spices, paprika (`02028`) | 12.89 | 0.039 |
 | scant 1/4 tsp garlic powder (0.5 g) | 0.5 | Spices, garlic powder (`02020`) | 0.73 | 0.004 |
-| pinch pepper, black (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
-| scant 1/4 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 2 Tbsp water, tap (30 g) | 30.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| pinch black pepper (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
+| scant 1/4 tsp table salt (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 2 Tbsp tap water (30 g) | 30.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **588** | | | **1.972** |
 | **Per serving (÷ 1)** | **≈ 588** raw input | | | **1.972** |
 

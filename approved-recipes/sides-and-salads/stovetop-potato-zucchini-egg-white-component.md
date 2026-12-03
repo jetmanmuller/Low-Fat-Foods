@@ -19,11 +19,11 @@
 
 ## Ingredients
 
-- 250 g potatoes, flesh and skin, raw; weighed RAW after washing/trimming
+- 250 g potatoes, with skin, raw; weighed RAW after washing/trimming
 - 100 g verified pasteurized egg whites, weighed BEFORE cooking
 - 30 g whole zucchini WITH skin, RAW; replaces cabbage
-- 20 g onions, raw; peeled/rinsed, RAW edible input
-- 0.1 g spices, pepper, black; packaged DRIED seasoning
+- 20 g onions; peeled/rinsed, RAW edible input
+- 0.1 g spices, black pepper; packaged DRIED seasoning
 - 100 g potable water retained in dish; see starch preparation water note
 
 ## Method
@@ -56,11 +56,11 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 250 g potatoes, flesh and skin, raw; weighed RAW after washing/trimming | 250.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.225 |
+| 250 g potatoes, with skin, raw; weighed RAW after washing/trimming | 250.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.225 |
 | 100 g verified pasteurized egg whites, weighed BEFORE cooking | 100.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.170 |
 | 30 g whole zucchini WITH skin, RAW; replaces cabbage | 30.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.096 |
-| 20 g onions, raw; peeled/rinsed, RAW edible input | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
-| 0.1 g spices, pepper, black; packaged DRIED seasoning | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
+| 20 g onions; peeled/rinsed, RAW edible input | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 0.1 g spices, black pepper; packaged DRIED seasoning | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
 | 100 g potable water retained in dish; see starch preparation water note | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **500** | | | **0.514** |
 | **Per serving (÷ 1)** | **≈ 500** raw input | | | **0.514** |

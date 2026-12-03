@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 lb asparagus (97%), 1 Tbsp bottled lemon juice (commercially pasteurized (2%), 1 tsp zest lemon peel (1%) |
+| **Biggest fat contributors** | 1 lb asparagus (454 g) (97%), 1 Tbsp bottled lemon juice (commercially pasteurized (2%), 1 tsp lemon zest (2 g) (1%) |
 
 ## Ingredients
 
-- 1 lb asparagus, raw (454 g) 🟡
+- 1 lb asparagus (454 g) 🟡
 - 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g)
-- 1 tsp zest lemon peel, raw (2 g)
-- 1/8 tsp salt, table (0.75 g)
+- 1 tsp lemon zest (2 g)
+- 1/8 tsp table salt (0.75 g)
 
 ## Method
 
@@ -39,7 +39,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1 lb asparagus, raw (454 g) — borderline produce (uncertain, A102): the stalks scrub easily but the scaly tips are harder to clean; rinse well; confirm
+- 1 lb asparagus (454 g) — borderline produce (uncertain, A102): the stalks scrub easily but the scaly tips are harder to clean; rinse well; confirm
 
 Handling:
 
@@ -53,10 +53,10 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 lb asparagus, raw (454 g) | 454.0 | Asparagus, raw (`11011`) | 0.12 | 0.545 |
+| 1 lb asparagus (454 g) | 454.0 | Asparagus, raw (`11011`) | 0.12 | 0.545 |
 | 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
-| 1 tsp zest lemon peel, raw (2 g) | 2 | Lemon peel, raw (`09156`) | 0.30 | 0.006 |
-| 1/8 tsp salt, table (0.75 g) | 0.75 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 tsp lemon zest (2 g) | 2 | Lemon peel, raw (`09156`) | 0.30 | 0.006 |
+| 1/8 tsp table salt (0.75 g) | 0.75 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **472** | | | **0.561** |
 | **Per serving (÷ 4)** | **≈ 118** raw input | | | **0.140** |
 

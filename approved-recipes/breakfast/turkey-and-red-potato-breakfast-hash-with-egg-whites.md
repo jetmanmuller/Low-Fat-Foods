@@ -17,18 +17,18 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 oz turkey breast (85 g) (74%), 2 small red potatoes (200 g) (10%), 1/2 pepper peppers (7%) |
+| **Biggest fat contributors** | 3 oz turkey breast (85 g) (74%), 2 small red potatoes (200 g) (10%), 1/2 bell pepper (60 g) (7%) |
 
 ## Ingredients
 
 - 3 oz turkey breast (85 g) 🟡
 - 2 small red potatoes (200 g)
-- 1/2 pepper peppers, sweet (60 g)
+- 1/2 bell pepper (60 g)
 - 1/2 small onion (50 g)
 - 1/4 tsp paprika (0.5 g)
 - 2 large egg whites (66 g)
-- pinch salt, table (0.5 g)
-- pinch pepper, black (0.1 g)
+- pinch table salt (0.5 g)
+- pinch black pepper (0.1 g)
 - 2 Tbsp water for browning plus a splash as needed (about 45 g)
 
 ## Method
@@ -69,12 +69,12 @@ Handling:
 |---|---:|---|---:|---:|
 | 3 oz turkey breast (85 g) | 85.0 | Turkey, retail parts, breast, meat only, raw (`05710`) | 2.33 | 1.981 |
 | 2 small red potatoes (200 g) | 200.0 | Potatoes, red, flesh and skin, raw (`11355`) | 0.14 | 0.280 |
-| 1/2 pepper peppers, sweet (60 g) | 60.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.180 |
+| 1/2 bell pepper (60 g) | 60.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.180 |
 | 1/2 small onion (50 g) | 50.0 | Onions, raw (`11282`) | 0.10 | 0.050 |
 | 1/4 tsp paprika (0.5 g) | 0.5 | Spices, paprika (`02028`) | 12.89 | 0.064 |
 | 2 large egg whites (66 g) | 66.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.112 |
-| pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| pinch pepper, black (0.1 g) | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
+| pinch table salt (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| pinch black pepper (0.1 g) | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
 | 2 Tbsp water for browning plus a splash as needed (about 45 g) | 45.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **507** | | | **2.670** |
 | **Per serving (÷ 1)** | **≈ 507** raw input | | | **2.670** |

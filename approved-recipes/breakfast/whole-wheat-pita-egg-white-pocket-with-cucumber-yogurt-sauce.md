@@ -15,20 +15,20 @@
 | **Proposed by** | Agent B (B20, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/9a3487b/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 large whole-wheat pita (6.5-inch) bread (58%), 4 large egg whites (132 g) (12%), 1 medium orange (140 g) (9%) |
+| **Biggest fat contributors** | 1 large whole-wheat pita (6.5-inch) pita bread (64 g) (58%), 4 large egg whites (132 g) (12%), 1 medium orange (140 g) (9%) |
 
 ## Ingredients
 
-- 1 large whole-wheat pita (6.5-inch) bread, pita (64 g)
+- 1 large whole-wheat pita (6.5-inch) pita bread (64 g)
 - 4 large egg whites (132 g)
-- 2 Tbsp onions, raw (20 g)
-- 1/4 tsp oregano, dried (0.3 g)
+- 2 Tbsp onions (20 g)
+- 1/4 tsp dried oregano (0.3 g)
 - 1/2 tomato (60 g)
 - 1/3 cucumber (60 g)
 - 2 1/2 Tbsp nonfat Greek yogurt (40 g) 🟡
-- 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g)
-- pinch dill weed, dried (0.2 g)
-- pinch salt, table (0.3 g)
+- 1 tsp bottled lemon juice from concentrate (5 g)
+- pinch dried dill (0.2 g)
+- pinch table salt (0.3 g)
 - 1 medium orange (140 g)
 
 ## Method
@@ -63,16 +63,16 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 large whole-wheat pita (6.5-inch) bread, pita (64 g) | 64.0 | Bread, pita, whole-wheat (`18042`) | 1.71 | 1.094 |
+| 1 large whole-wheat pita (6.5-inch) pita bread (64 g) | 64.0 | Bread, pita, whole-wheat (`18042`) | 1.71 | 1.094 |
 | 4 large egg whites (132 g) | 132.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.224 |
-| 2 Tbsp onions, raw (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
-| 1/4 tsp oregano, dried (0.3 g) | 0.3 | Spices, oregano, dried (`02027`) | 4.28 | 0.013 |
+| 2 Tbsp onions (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 1/4 tsp dried oregano (0.3 g) | 0.3 | Spices, oregano, dried (`02027`) | 4.28 | 0.013 |
 | 1/2 tomato (60 g) | 60.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.120 |
 | 1/3 cucumber (60 g) | 60.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.066 |
 | 2 1/2 Tbsp nonfat Greek yogurt (40 g) | 40.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.156 |
-| 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
-| pinch dill weed, dried (0.2 g) | 0.2 | Spices, dill weed, dried (`02017`) | 4.36 | 0.009 |
-| pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 tsp bottled lemon juice from concentrate (5 g) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
+| pinch dried dill (0.2 g) | 0.2 | Spices, dill weed, dried (`02017`) | 4.36 | 0.009 |
+| pinch table salt (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1 medium orange (140 g) | 140.0 | Oranges, raw, all commercial varieties (`09200`) | 0.12 | 0.168 |
 | **Whole batch** | **522** | | | **1.874** |
 | **Per serving (÷ 1)** | **≈ 522** raw input | | | **1.874** |

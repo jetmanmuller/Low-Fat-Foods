@@ -15,15 +15,15 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 cups milk (76%), 2 large egg whites (66 g) (22%), 1/4 cup small pearl tapioca (40 g) (2%) |
+| **Biggest fat contributors** | 2 cups nonfat (skim) milk (488 g) (76%), 2 large egg whites (66 g) (22%), 1/4 cup small pearl tapioca (40 g) (2%) |
 
 ## Ingredients
 
 - 1/4 cup small pearl tapioca (40 g)
-- 2 cups milk, nonfat (488 g)
-- 1/4 cup sugars, granulated (50 g)
+- 2 cups nonfat (skim) milk (488 g)
+- 1/4 cup granulated sugar (50 g)
 - 2 large egg whites (66 g)
-- pinch salt, table (0.4 g)
+- pinch table salt (0.4 g)
 - 1 tsp vanilla extract (4.2 g)
 
 ## Method
@@ -37,7 +37,7 @@
 
 ## Label checks (when shopping)
 
-- **2 cups milk** — fat free / skim, 0 g total fat
+- **2 cups nonfat (skim) milk (488 g)** — fat free / skim, 0 g total fat
 - **2 large egg whites (66 g)** — 100% egg whites — never whole eggs or yolk
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
@@ -55,10 +55,10 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1/4 cup small pearl tapioca (40 g) | 40.0 | Tapioca, pearl, dry (`20068`) | 0.02 | 0.008 |
-| 2 cups milk, nonfat (488 g) | 488.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.390 |
-| 1/4 cup sugars, granulated (50 g) | 50.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 2 cups nonfat (skim) milk (488 g) | 488.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.390 |
+| 1/4 cup granulated sugar (50 g) | 50.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 2 large egg whites (66 g) | 66.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.112 |
-| pinch salt, table (0.4 g) | 0.4 | Salt, table (`02047`) | 0.00 | 0.000 |
+| pinch table salt (0.4 g) | 0.4 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1 tsp vanilla extract (4.2 g) | 4.2 | Vanilla extract (`02050`) | 0.06 | 0.003 |
 | **Whole batch** | **649** | | | **0.513** |
 | **Per serving (÷ 4)** | **≈ 162** raw input | | | **0.128** |

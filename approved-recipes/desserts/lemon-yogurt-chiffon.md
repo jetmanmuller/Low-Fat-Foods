@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 cup plain skim yogurt (245 g) (96%), 1 Tbsp bottled lemon juice (commercially pasteurized (2%), 1 tsp zest lemon peel (1%) |
+| **Biggest fat contributors** | 1 cup plain skim yogurt (245 g) (96%), 1 Tbsp bottled lemon juice (commercially pasteurized (2%), 1 tsp lemon zest (2 g) (1%) |
 
 ## Ingredients
 
-- 1 small box lemon (0.3 oz) gelatin desserts, dry mix (10 g)
+- 1 small box lemon (0.3 oz) gelatin dessert dry mix (10 g)
 - 1 cup boiling water (237 g)
 - 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g)
-- 1 tsp zest lemon peel, raw (2 g)
+- 1 tsp lemon zest (2 g)
 - 1 cup plain skim yogurt (245 g) 🟡
 
 ## Method
@@ -34,7 +34,7 @@
 
 ## Label checks (when shopping)
 
-- **1 small box lemon (0.3 oz) gelatin desserts** — sugar-free gelatin mix, 0 g fat
+- **1 small box lemon (0.3 oz) gelatin dessert dry mix (10 g)** — sugar-free gelatin mix, 0 g fat
 - **1 cup plain skim yogurt (245 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
 
 ## Auditor changes vs. the submitted version
@@ -61,10 +61,10 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 small box lemon (0.3 oz) gelatin desserts, dry mix (10 g) | 10.0 | Gelatin desserts, dry mix, reduced calorie, with aspartame (`19175`) | 0.00 | 0.000 |
+| 1 small box lemon (0.3 oz) gelatin dessert dry mix (10 g) | 10.0 | Gelatin desserts, dry mix, reduced calorie, with aspartame (`19175`) | 0.00 | 0.000 |
 | 1 cup boiling water (237 g) | 237.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
-| 1 tsp zest lemon peel, raw (2 g) | 2 | Lemon peel, raw (`09156`) | 0.30 | 0.006 |
+| 1 tsp lemon zest (2 g) | 2 | Lemon peel, raw (`09156`) | 0.30 | 0.006 |
 | 1 cup plain skim yogurt (245 g) | 245.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.441 |
 | **Whole batch** | **509** | | | **0.458** |
 | **Per serving (÷ 4)** | **≈ 127** raw input | | | **0.114** |

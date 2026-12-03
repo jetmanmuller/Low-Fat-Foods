@@ -94,7 +94,13 @@
   "new_slug": "turnip-potato-soup"
  },
  "sweet-potato-cauliflower-soup": {
-  "new_slug": "sweet-potato-turnip-soup"
+  "new_slug": "sweet-potato-turnip-soup",
+  "step_edits": [
+   [
+    "200 g turnip, peeled and cubed (replaces turnip);",
+    "200 g turnip, peeled and cubed;"
+   ]
+  ]
  },
  "garlic-potato-cauliflower-mash": {
   "new_slug": "garlic-potato-turnip-mash"
@@ -103,27 +109,16 @@
   "new_slug": "single-serve-potato-turnip-soup"
  },
  "cantaloupe-lime-sorbet": {
-  "new_slug": "mango-lime-sorbet"
+  "new_slug": "mango-lime-sorbet",
+  "step_edits": [
+   [
+    "Blend the frozen mango,",
+    "Wash the whole mangoes under running water, peel them, cut the flesh into cubes and weigh 480 g. Spread the cubes on a tray and freeze until solid (about 4 hours; C48). Then blend the frozen mango,"
+   ]
+  ]
  },
  "frozen-grapes-and-melon-cup": {
   "new_slug": "frozen-grapes-and-mango-cup"
- },
- "cooked-lettuce-glass-noodle-parcels": {
-  "new_slug": "cooked-cabbage-glass-noodle-parcels",
-  "step_edits": [
-   [
-    "This replaces raw cabbage cups. ",
-    ""
-   ],
-   [
-    "Cook noodles per package; steam the measured cabbage leaves until tender and pliable.",
-    "Cook the noodles per package in extra water and drain it away; steam the measured cabbage leaves over more water until tender and pliable, then discard the steaming water (neither water is counted). The listed 250 g water is for simmering the filling."
-   ],
-   [
-    "with cooking water until all are thoroughly cooked",
-    "in the listed 250 g water until all are thoroughly cooked"
-   ]
-  ]
  },
  "warm-cucumber-dill-skim-rice-noodles": {
   "step_edits": [
@@ -253,6 +248,16 @@
  "garlic-shrimp-marinara-spaghetti": {
   "notes": [
    "**Lower-cholesterol option (C36, E-verified):** use 100 g raw Pacific cod (USDA 15019) in place of the shrimp, same weight, cooked to 145 °F. Per serving it then comes to **2.263 g fat, 0.349 g saturated fat and 47 mg cholesterol**, still within the limit. Cod has less cholesterol than shrimp or crab; whether to use it is your call or your care team's. Cook the cod by thermometer, not by the timing written for the original protein: cod pieces may need longer, so check that the thickest piece reaches 145 °F. Fish allergy and the raw-fish handling rules (cold, separate board, wash hands and tools) apply. (A92)"
+  ],
+  "step_edits": [
+   [
+    "Boil the spaghetti in plenty of salted water per the package;",
+    "Boil the spaghetti in plenty of unsalted water per the package;"
+   ],
+   [
+    "Add the crushed tomatoes, basil, oregano and cayenne and simmer 10 min.",
+    "Add the crushed tomatoes, basil, oregano, cayenne and the 0.5 g salt and simmer 10 min (C48)."
+   ]
   ]
  },
  "sheet-pan-lemon-garlic-shrimp-with-red-potatoes-and-zucchini": {
@@ -345,6 +350,18 @@
  "meatless-borscht": {
   "notes": [
    "Vinegar (D55): use ordinary shelf-stable commercial vinegar. Raw or unpasteurized vinegar 'with the mother' is a different product; ask the care team before using it."
+  ],
+  "text": [
+   [
+    "2 Tbsp per bowl sour cream, fat free (180 g)",
+    "180 g fat-free sour cream (30 g, about 2 Tbsp, per bowl)"
+   ]
+  ],
+  "step_edits": [
+   [
+    "Top with the fat-free sour cream.",
+    "Divide the soup into 6 equal bowls by weight, and top each with 30 g (1/6 of the 180 g) fat-free sour cream (C48)."
+   ]
   ]
  },
  "lemon-zest-steamed-asparagus": {
@@ -649,6 +666,39 @@
    [
     "spoon ½ cup salsa over it.",
     "spoon 1/4 of all the cooked salsa over it (divide the salsa by weight; C47)."
+   ]
+  ]
+ },
+ "white-bean-cumin-rice-with-tomato": {
+  "remove": [
+   "04053"
+  ],
+  "step_edits": [
+   [
+    "and exactly 0.5 g weighed olive oil; heat and serve all.",
+    "; heat and serve all. No oil: E removed the 0.5 g of olive oil, because it can't be measured accurately at home (about 1/9 tsp) and it was a pure added fat."
+   ]
+  ]
+ },
+ "butternut-squash-apple-soup": {
+  "text": [
+   [
+    "1 Tbsp per bowl sour cream, fat free (72 g)",
+    "72 g fat-free sour cream (12 g, about 1 Tbsp, per bowl)"
+   ]
+  ],
+  "step_edits": [
+   [
+    "Top each bowl with 1 Tbsp fat-free sour cream (included in the count).",
+    "Divide the soup into 6 equal bowls by weight, and top each with 12 g (1/6 of the 72 g) fat-free sour cream, which is included in the count (C48)."
+   ]
+  ]
+ },
+ "egg-white-garden-scramble": {
+  "step_edits": [
+   [
+    "cook until the canned spinach wilts and the tomato is hot through",
+    "heat until the drained canned spinach and the tomato are hot through (C48)"
    ]
   ]
  }

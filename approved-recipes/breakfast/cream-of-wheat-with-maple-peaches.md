@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 Tbsp + 1 tsp dry farina (45 g) (69%), 1 1/4 cups milk (26%), 1/2 cup canned in juice peaches (4%) |
+| **Biggest fat contributors** | 3 Tbsp + 1 tsp dry farina (45 g) (69%), 1 1/4 cups nonfat (skim) milk (300 g) (26%), 1/2 cup canned peaches in juice (124 g) (4%) |
 
 ## Ingredients
 
 - 3 Tbsp + 1 tsp dry farina (45 g)
-- 1 1/4 cups milk, nonfat (300 g)
-- 1/2 cup canned in juice peaches, canned (124 g)
-- 2 tsp syrups, maple (10 g)
-- 1/4 tsp cinnamon, ground (0.5 g)
-- pinch salt, table (0.3 g)
+- 1 1/4 cups nonfat (skim) milk (300 g)
+- 1/2 cup canned peaches in juice (124 g)
+- 2 tsp maple syrup (10 g)
+- 1/4 tsp ground cinnamon (0.5 g)
+- pinch table salt (0.3 g)
 
 ## Method
 
@@ -33,8 +33,8 @@
 
 ## Label checks (when shopping)
 
-- **1 1/4 cups milk** — fat free / skim, 0 g total fat
-- **1/2 cup canned in juice peaches** — peaches packed in 100% juice, 0 g fat
+- **1 1/4 cups nonfat (skim) milk (300 g)** — fat free / skim, 0 g total fat
+- **1/2 cup canned peaches in juice (124 g)** — peaches packed in 100% juice, 0 g fat
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -50,11 +50,11 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 3 Tbsp + 1 tsp dry farina (45 g) | 45.0 | Cereals, farina, enriched, assorted brands including CREAM OF WHEAT, quick (1-3 minutes), dry (`08104`) | 1.41 | 0.634 |
-| 1 1/4 cups milk, nonfat (300 g) | 300.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.240 |
-| 1/2 cup canned in juice peaches, canned (124 g) | 124.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.037 |
-| 2 tsp syrups, maple (10 g) | 10.0 | Syrups, maple (`19353`) | 0.06 | 0.006 |
-| 1/4 tsp cinnamon, ground (0.5 g) | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
-| pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 1/4 cups nonfat (skim) milk (300 g) | 300.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.240 |
+| 1/2 cup canned peaches in juice (124 g) | 124.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.037 |
+| 2 tsp maple syrup (10 g) | 10.0 | Syrups, maple (`19353`) | 0.06 | 0.006 |
+| 1/4 tsp ground cinnamon (0.5 g) | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
+| pinch table salt (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **480** | | | **0.924** |
 | **Per serving (÷ 1)** | **≈ 480** raw input | | | **0.924** |
 

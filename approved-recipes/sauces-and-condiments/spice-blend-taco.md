@@ -22,10 +22,10 @@
 - 2 tsp garlic powder (6.2 g)
 - 2 tsp onion powder (4.8 g)
 - 1 tsp chili powder (2.7 g)
-- 1 tsp oregano, dried (1 g)
+- 1 tsp dried oregano (1 g)
 - 1 tsp paprika (2.3 g)
-- 1/2 tsp salt, table (3 g)
-- 1/4 tsp sugars, brown (1 g)
+- 1/2 tsp table salt (3 g)
+- 1/4 tsp brown sugar (1 g)
 
 ## Method
 
@@ -56,10 +56,10 @@ Handling:
 | 2 tsp garlic powder (6.2 g) | 6.2 | Spices, garlic powder (`02020`) | 0.73 | 0.045 |
 | 2 tsp onion powder (4.8 g) | 4.8 | Spices, onion powder (`02026`) | 1.04 | 0.050 |
 | 1 tsp chili powder (2.7 g) | 2.7 | Spices, chili powder (`02009`) | 14.28 | 0.386 |
-| 1 tsp oregano, dried (1 g) | 1 | Spices, oregano, dried (`02027`) | 4.28 | 0.043 |
+| 1 tsp dried oregano (1 g) | 1 | Spices, oregano, dried (`02027`) | 4.28 | 0.043 |
 | 1 tsp paprika (2.3 g) | 2.3 | Spices, paprika (`02028`) | 12.89 | 0.296 |
-| 1/2 tsp salt, table (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/4 tsp sugars, brown (1 g) | 1 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1/2 tsp table salt (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 tsp brown sugar (1 g) | 1 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | **Whole batch** | **21** | | | **0.820** |
 | **Per serving (÷ 9)** | **≈ 2** raw input | | | **0.091** |
 

@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 cups cooked rice (49%), 1 1/2 cups chopped tomatoes (30%), 1/2 cup cooked (6%) |
+| **Biggest fat contributors** | 2 cups cooked white rice (316 g) (49%), 1 1/2 cups chopped tomatoes (270 g) (30%), 1/2 cup cooked (6%) |
 
 ## Ingredients
 
 - 1/2 cup cooked, drained adzuki beans (115 g)
-- 2 cups cooked rice, white (316 g)
-- 1 1/2 cups chopped tomatoes, red (270 g)
-- 1/2 cup chopped onions, raw (80 g)
+- 2 cups cooked white rice (316 g)
+- 1 1/2 cups chopped tomatoes (270 g)
+- 1/2 cup chopped onions (80 g)
 - 0.8 g (about 1.25 tsp) dried cilantro (coriander leaf)
-- 1 pepper peppers, jalapeno (14 g)
+- 1 jalapeño pepper (14 g)
 - 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g)
 - 1/2 tsp garlic powder (1.6 g)
 - 1/2 tsp onion powder (1.2 g)
@@ -62,11 +62,11 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1/2 cup cooked, drained adzuki beans (115 g) | 115.0 | Beans, adzuki, mature seeds, cooked, boiled, without salt (`16002`) | 0.10 | 0.115 |
-| 2 cups cooked rice, white (316 g) | 316.0 | Rice, white, long-grain, regular, unenriched, cooked without salt (`20445`) | 0.28 | 0.885 |
-| 1 1/2 cups chopped tomatoes, red (270 g) | 270.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.540 |
-| 1/2 cup chopped onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
+| 2 cups cooked white rice (316 g) | 316.0 | Rice, white, long-grain, regular, unenriched, cooked without salt (`20445`) | 0.28 | 0.885 |
+| 1 1/2 cups chopped tomatoes (270 g) | 270.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.540 |
+| 1/2 cup chopped onions (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
 | 0.8 g (about 1.25 tsp) dried cilantro (coriander leaf) | 0.8 | Spices, coriander leaf, dried (`02012`) | 4.78 | 0.038 |
-| 1 pepper peppers, jalapeno (14 g) | 14.0 | Peppers, jalapeno, raw (`11979`) | 0.37 | 0.052 |
+| 1 jalapeño pepper (14 g) | 14.0 | Peppers, jalapeno, raw (`11979`) | 0.37 | 0.052 |
 | 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) | 30.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.069 |
 | 1/2 tsp garlic powder (1.6 g) | 1.6 | Spices, garlic powder (`02020`) | 0.73 | 0.012 |
 | 1/2 tsp onion powder (1.2 g) | 1.2 | Spices, onion powder (`02026`) | 1.04 | 0.012 |

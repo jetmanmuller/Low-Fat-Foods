@@ -15,13 +15,13 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 Tbsp cinnamon (50%), 2 tsp ginger (39%), 1/4 tsp allspice (11%) |
+| **Biggest fat contributors** | 2 Tbsp ground cinnamon (15.6 g) (50%), 2 tsp ground ginger (3.6 g) (39%), 1/4 tsp ground allspice (0.5 g) (11%) |
 
 ## Ingredients
 
-- 2 Tbsp cinnamon, ground (15.6 g)
-- 2 tsp ginger, ground (3.6 g)
-- 1/4 tsp allspice, ground (0.5 g)
+- 2 Tbsp ground cinnamon (15.6 g)
+- 2 tsp ground ginger (3.6 g)
+- 1/4 tsp ground allspice (0.5 g)
 
 ## Method
 
@@ -48,9 +48,9 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 2 Tbsp cinnamon, ground (15.6 g) | 15.6 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.193 |
-| 2 tsp ginger, ground (3.6 g) | 3.6 | Spices, ginger, ground (`02021`) | 4.24 | 0.153 |
-| 1/4 tsp allspice, ground (0.5 g) | 0.5 | Spices, allspice, ground (`02001`) | 8.69 | 0.043 |
+| 2 Tbsp ground cinnamon (15.6 g) | 15.6 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.193 |
+| 2 tsp ground ginger (3.6 g) | 3.6 | Spices, ginger, ground (`02021`) | 4.24 | 0.153 |
+| 1/4 tsp ground allspice (0.5 g) | 0.5 | Spices, allspice, ground (`02001`) | 8.69 | 0.043 |
 | **Whole batch** | **20** | | | **0.390** |
 | **Per serving (÷ 8)** | **≈ 2** raw input | | | **0.049** |
 

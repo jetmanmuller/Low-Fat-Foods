@@ -79,6 +79,9 @@ def rule(ndb):
     return ("OK", "")
 
 
+USED = set()   # overlay keys looked up by apply(); fat_audit fails on unused keys (E52)
+
+
 def overlay():
     global _OVERLAY
     if _OVERLAY is None:
@@ -176,6 +179,7 @@ def _sub_all(pairs, s):
 def apply(r, I):
     """Apply generic NO-item swaps and the per-recipe v2 overlay. Returns a withdraw reason, or None."""
     o = overlay().get(r.slug, {})
+    USED.add(r.slug)
     r.v2_checks = list(o.get("check", []))
     if o.get("withdraw"):
         return o["withdraw"]

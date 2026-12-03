@@ -15,17 +15,17 @@
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 medium cucumber (200 g) (52%), 1 large carrot (80 g) (45%), 1/4 tsp dill weed (3%) |
+| **Biggest fat contributors** | 1 medium cucumber (200 g) (52%), 1 large carrot (80 g) (45%), 1/4 tsp dried dill (0.3 g) (3%) |
 
 ## Ingredients
 
 - 1 medium cucumber (200 g)
 - 1 large carrot (80 g)
-- 1/4 cup vinegar, cider (60 g)
-- 1/4 cup water, tap (60 g)
-- 2 tsp sugars, granulated (8 g)
-- 1/8 tsp salt, table (1 g)
-- 1/4 tsp dill weed, dried (0.3 g)
+- 1/4 cup cider vinegar (60 g)
+- 1/4 cup tap water (60 g)
+- 2 tsp granulated sugar (8 g)
+- 1/8 tsp table salt (1 g)
+- 1/4 tsp dried dill (0.3 g)
 
 ## Method
 
@@ -50,11 +50,11 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 medium cucumber (200 g) | 200.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.220 |
 | 1 large carrot (80 g) | 80.0 | Carrots, raw (`11124`) | 0.24 | 0.192 |
-| 1/4 cup vinegar, cider (60 g) | 60.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 1/4 cup water, tap (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 2 tsp sugars, granulated (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1/8 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/4 tsp dill weed, dried (0.3 g) | 0.3 | Spices, dill weed, dried (`02017`) | 4.36 | 0.013 |
+| 1/4 cup cider vinegar (60 g) | 60.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 1/4 cup tap water (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 2 tsp granulated sugar (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/8 tsp table salt (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 tsp dried dill (0.3 g) | 0.3 | Spices, dill weed, dried (`02017`) | 4.36 | 0.013 |
 | **Whole batch** | **409** | | | **0.425** |
 | **Per serving (÷ 2)** | **≈ 205** raw input | | | **0.213** |
 

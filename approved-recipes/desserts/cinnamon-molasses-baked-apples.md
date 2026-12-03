@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 4 medium apples (96%), 1 Tbsp molasses (20 g) (2%), 1/8 tsp ginger (1%) |
+| **Biggest fat contributors** | 4 medium apples (720 g) (96%), 1 Tbsp molasses (20 g) (2%), 1/8 tsp ground ginger (0.3 g) (1%) |
 
 ## Ingredients
 
-- 4 medium apples, raw (720 g)
+- 4 medium apples (720 g)
 - 1 Tbsp molasses (20 g)
-- 1 1/2 Tbsp packed sugars, brown (18 g)
-- 1/2 tsp cinnamon, ground (1 g)
-- 1/8 tsp ginger, ground (0.3 g)
-- 1/2 cup water, tap (120 g)
+- 1 1/2 Tbsp packed brown sugar (18 g)
+- 1/2 tsp ground cinnamon (1 g)
+- 1/8 tsp ground ginger (0.3 g)
+- 1/2 cup tap water (120 g)
 
 ## Method
 
@@ -48,12 +48,12 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 4 medium apples, raw (720 g) | 720.0 | Apples, raw, with skin (`09003`) | 0.17 | 1.224 |
+| 4 medium apples (720 g) | 720.0 | Apples, raw, with skin (`09003`) | 0.17 | 1.224 |
 | 1 Tbsp molasses (20 g) | 20.0 | Molasses (`19304`) | 0.10 | 0.020 |
-| 1 1/2 Tbsp packed sugars, brown (18 g) | 18.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
-| 1/2 tsp cinnamon, ground (1 g) | 1 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.012 |
-| 1/8 tsp ginger, ground (0.3 g) | 0.3 | Spices, ginger, ground (`02021`) | 4.24 | 0.013 |
-| 1/2 cup water, tap (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1 1/2 Tbsp packed brown sugar (18 g) | 18.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1/2 tsp ground cinnamon (1 g) | 1 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.012 |
+| 1/8 tsp ground ginger (0.3 g) | 0.3 | Spices, ginger, ground (`02021`) | 4.24 | 0.013 |
+| 1/2 cup tap water (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **879** | | | **1.269** |
 | **Per serving (÷ 4)** | **≈ 220** raw input | | | **0.317** |
 

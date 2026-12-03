@@ -15,20 +15,20 @@
 | **Proposed by** | Agent B (B20, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/9a3487b/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 6 oz pollock fillet fish (45%), 2/3 cup canned (30%), 1 large russet potatoes (13%) |
+| **Biggest fat contributors** | 6 oz pollock fillet (170 g) (45%), 2/3 cup canned (30%), 1 large russet potatoes (250 g) (13%) |
 
 ## Ingredients
 
-- 6 oz pollock fillet fish, pollock (170 g) 🟡
-- 2 tsp wheat flour, white (6 g)
-- 1/3 cup reduced-sodium broth soup, chicken broth (80 g)
-- 1 Tbsp bottled lemon juice from concentrate, canned or bottled (15 g)
-- 1 Tbsp, drained capers, canned (9 g) 🟡
-- 1 large russet potatoes, russet (250 g)
-- 1/4 cup milk, nonfat (60 g)
-- 2/3 cup canned, drained beans, snap (100 g)
-- pinch salt, table (0.5 g)
-- pinch pepper, black (0.1 g)
+- 6 oz pollock fillet (170 g) 🟡
+- 2 tsp white wheat flour (6 g)
+- 1/3 cup reduced-sodium chicken broth (80 g)
+- 1 Tbsp bottled lemon juice from concentrate (15 g)
+- 1 Tbsp, drained canned capers (9 g) 🟡
+- 1 large russet potatoes (250 g)
+- 1/4 cup nonfat (skim) milk (60 g)
+- 2/3 cup canned, drained green beans (100 g)
+- pinch table salt (0.5 g)
+- pinch black pepper (0.1 g)
 
 ## Method
 
@@ -38,7 +38,7 @@
 
 ## Label checks (when shopping)
 
-- **1/4 cup milk** — fat free / skim, 0 g total fat
+- **1/4 cup nonfat (skim) milk (60 g)** — fat free / skim, 0 g total fat
 
 ## Auditor changes vs. the submitted version
 
@@ -52,8 +52,8 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 6 oz pollock fillet fish, pollock (170 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
-- 1 Tbsp, drained capers, canned (9 g) — other ingredient: capers in brine are high in sodium; use an intact commercial jar and refrigerate after opening as the label directs; a sodium question for the care team (D55)
+- 6 oz pollock fillet (170 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+- 1 Tbsp, drained canned capers (9 g) — other ingredient: capers in brine are high in sodium; use an intact commercial jar and refrigerate after opening as the label directs; a sodium question for the care team (D55)
 
 Handling:
 
@@ -67,16 +67,16 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 6 oz pollock fillet fish, pollock (170 g) | 170.0 | Fish, pollock, Alaska, raw (may have been previously frozen) (`15066`) | 0.41 | 0.697 |
-| 2 tsp wheat flour, white (6 g) | 6 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.059 |
-| 1/3 cup reduced-sodium broth soup, chicken broth (80 g) | 80.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
-| 1 Tbsp bottled lemon juice from concentrate, canned or bottled (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
-| 1 Tbsp, drained capers, canned (9 g) | 9 | Capers, canned (`02054`) | 0.86 | 0.077 |
-| 1 large russet potatoes, russet (250 g) | 250.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.200 |
-| 1/4 cup milk, nonfat (60 g) | 60.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.048 |
-| 2/3 cup canned, drained beans, snap (100 g) | 100.0 | Beans, snap, green, canned, regular pack, drained solids (`11056`) | 0.46 | 0.460 |
-| pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| pinch pepper, black (0.1 g) | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
+| 6 oz pollock fillet (170 g) | 170.0 | Fish, pollock, Alaska, raw (may have been previously frozen) (`15066`) | 0.41 | 0.697 |
+| 2 tsp white wheat flour (6 g) | 6 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.059 |
+| 1/3 cup reduced-sodium chicken broth (80 g) | 80.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
+| 1 Tbsp bottled lemon juice from concentrate (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
+| 1 Tbsp, drained canned capers (9 g) | 9 | Capers, canned (`02054`) | 0.86 | 0.077 |
+| 1 large russet potatoes (250 g) | 250.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.200 |
+| 1/4 cup nonfat (skim) milk (60 g) | 60.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.048 |
+| 2/3 cup canned, drained green beans (100 g) | 100.0 | Beans, snap, green, canned, regular pack, drained solids (`11056`) | 0.46 | 0.460 |
+| pinch table salt (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| pinch black pepper (0.1 g) | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
 | **Whole batch** | **691** | | | **1.555** |
 | **Per serving (÷ 1)** | **≈ 691** raw input | | | **1.555** |
 

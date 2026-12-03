@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 8 halves apricots (57%), 6 prunes plums (42%), 1/8 tsp cinnamon (1%) |
+| **Biggest fat contributors** | 8 dried apricot halves (60 g) (57%), 6 prunes (prunes) (60 g) (42%), 1/8 tsp ground cinnamon (0.3 g) (1%) |
 
 ## Ingredients
 
-- 6 prunes plums, dried (prunes) (60 g) 🟡
-- 8 halves apricots, dried (60 g) 🟡
-- 1 cup water, tap (240 g)
-- 1 Tbsp sugars, granulated (12 g)
-- 1/8 tsp cinnamon, ground (0.3 g)
-- 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g)
+- 6 prunes (prunes) (60 g) 🟡
+- 8 dried apricot halves (60 g) 🟡
+- 1 cup tap water (240 g)
+- 1 Tbsp granulated sugar (12 g)
+- 1/8 tsp ground cinnamon (0.3 g)
+- 1 tsp bottled lemon juice from concentrate (5 g)
 
 ## Method
 
@@ -37,8 +37,8 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 6 prunes plums, dried (prunes) (60 g) — other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
-- 8 halves apricots, dried (60 g) — other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
+- 6 prunes (prunes) (60 g) — other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
+- 8 dried apricot halves (60 g) — other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
 
 Handling:
 
@@ -50,12 +50,12 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 6 prunes plums, dried (prunes) (60 g) | 60.0 | Plums, dried (prunes), uncooked (`09291`) | 0.38 | 0.228 |
-| 8 halves apricots, dried (60 g) | 60.0 | Apricots, dried, sulfured, uncooked (`09032`) | 0.51 | 0.306 |
-| 1 cup water, tap (240 g) | 240.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1 Tbsp sugars, granulated (12 g) | 12.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1/8 tsp cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
-| 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
+| 6 prunes (prunes) (60 g) | 60.0 | Plums, dried (prunes), uncooked (`09291`) | 0.38 | 0.228 |
+| 8 dried apricot halves (60 g) | 60.0 | Apricots, dried, sulfured, uncooked (`09032`) | 0.51 | 0.306 |
+| 1 cup tap water (240 g) | 240.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1 Tbsp granulated sugar (12 g) | 12.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/8 tsp ground cinnamon (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| 1 tsp bottled lemon juice from concentrate (5 g) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
 | **Whole batch** | **377** | | | **0.541** |
 | **Per serving (÷ 4)** | **≈ 94** raw input | | | **0.135** |
 

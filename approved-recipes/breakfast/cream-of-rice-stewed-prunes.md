@@ -15,15 +15,15 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/4 cup dry cream of rice (62%), 2 prunes (23%), 1/4 cup milk (15%) |
+| **Biggest fat contributors** | 1/4 cup dry cream of rice (40 g) (62%), 2 chopped prunes (prunes) (20 g) (23%), 1/4 cup nonfat (skim) milk (60 g) (15%) |
 
 ## Ingredients
 
-- 1/4 cup dry cream of rice, dry (40 g)
-- 2 prunes, chopped plums, dried (prunes) (20 g) 🟡
-- 3/4 cup, divided water, tap (180 g)
-- 1/4 cup milk, nonfat (60 g)
-- pinch salt, table (0.3 g)
+- 1/4 cup dry cream of rice (40 g)
+- 2 chopped prunes (prunes) (20 g) 🟡
+- 3/4 cup, divided tap water (180 g)
+- 1/4 cup nonfat (skim) milk (60 g)
+- pinch table salt (0.3 g)
 
 ## Method
 
@@ -33,13 +33,13 @@
 
 ## Label checks (when shopping)
 
-- **1/4 cup milk** — fat free / skim, 0 g total fat
+- **1/4 cup nonfat (skim) milk (60 g)** — fat free / skim, 0 g total fat
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 2 prunes, chopped plums, dried (prunes) (20 g) — other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
+- 2 chopped prunes (prunes) (20 g) — other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
 
 Handling:
 
@@ -51,11 +51,11 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1/4 cup dry cream of rice, dry (40 g) | 40.0 | Cereals, CREAM OF RICE, dry (`08100`) | 0.50 | 0.200 |
-| 2 prunes, chopped plums, dried (prunes) (20 g) | 20.0 | Plums, dried (prunes), uncooked (`09291`) | 0.38 | 0.076 |
-| 3/4 cup, divided water, tap (180 g) | 180.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1/4 cup milk, nonfat (60 g) | 60.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.048 |
-| pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 cup dry cream of rice (40 g) | 40.0 | Cereals, CREAM OF RICE, dry (`08100`) | 0.50 | 0.200 |
+| 2 chopped prunes (prunes) (20 g) | 20.0 | Plums, dried (prunes), uncooked (`09291`) | 0.38 | 0.076 |
+| 3/4 cup, divided tap water (180 g) | 180.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1/4 cup nonfat (skim) milk (60 g) | 60.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.048 |
+| pinch table salt (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **300** | | | **0.324** |
 | **Per serving (÷ 1)** | **≈ 300** raw input | | | **0.324** |
 

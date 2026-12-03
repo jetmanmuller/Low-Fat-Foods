@@ -15,15 +15,15 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 Tbsp dry malt-o-meal (55%), 1/2 cup (28%), 1/4 cup milk (16%) |
+| **Biggest fat contributors** | 3 Tbsp dry malt-o-meal (55%), 1/2 cup (28%), 1/4 cup nonfat (skim) milk (60 g) (16%) |
 
 ## Ingredients
 
 - 3 Tbsp dry malt-o-meal, maple & brown sugar hot wheat cereal (35 g)
-- 1/2 cup, diced, with juice pears, canned (120 g)
-- 1/8 tsp cinnamon, ground (0.3 g)
-- 3/4 cup water, tap (180 g)
-- 1/4 cup milk, nonfat (60 g)
+- 1/2 cup, diced, canned pears with juice (120 g)
+- 1/8 tsp ground cinnamon (0.3 g)
+- 3/4 cup tap water (180 g)
+- 1/4 cup nonfat (skim) milk (60 g)
 
 ## Method
 
@@ -34,7 +34,7 @@
 ## Label checks (when shopping)
 
 - **1/2 cup** — pears packed in 100% juice, 0 g fat
-- **1/4 cup milk** — fat free / skim, 0 g total fat
+- **1/4 cup nonfat (skim) milk (60 g)** — fat free / skim, 0 g total fat
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -51,10 +51,10 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 3 Tbsp dry malt-o-meal, maple & brown sugar hot wheat cereal (35 g) | 35.0 | Cereals, MALT-O-MEAL, Maple & Brown Sugar Hot Wheat Cereal, dry (`08489`) | 0.47 | 0.164 |
-| 1/2 cup, diced, with juice pears, canned (120 g) | 120.0 | Pears, canned, juice pack, solids and liquids (`09254`) | 0.07 | 0.084 |
-| 1/8 tsp cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
-| 3/4 cup water, tap (180 g) | 180.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1/4 cup milk, nonfat (60 g) | 60.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.048 |
+| 1/2 cup, diced, canned pears with juice (120 g) | 120.0 | Pears, canned, juice pack, solids and liquids (`09254`) | 0.07 | 0.084 |
+| 1/8 tsp ground cinnamon (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| 3/4 cup tap water (180 g) | 180.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1/4 cup nonfat (skim) milk (60 g) | 60.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.048 |
 | **Whole batch** | **395** | | | **0.300** |
 | **Per serving (÷ 1)** | **≈ 395** raw input | | | **0.300** |
 

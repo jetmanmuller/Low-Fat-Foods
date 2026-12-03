@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 12 large egg whites (396 g) (57%), 1/2 cup diced peppers (19%), 1/2 cup diced tomatoes (15%) |
+| **Biggest fat contributors** | 12 large egg whites (396 g) (57%), 1/2 cup diced bell peppers (74 g) (19%), 1/2 cup diced tomatoes (90 g) (15%) |
 
 ## Ingredients
 
 - 12 large egg whites (396 g)
 - 12 g canned spinach, drained (replaces fresh spinach)
-- 1/2 cup diced peppers, sweet (74 g)
-- 1/4 cup onions, raw (40 g)
-- 1/2 cup diced tomatoes, red (90 g)
-- 1/4 tsp salt, table (1.5 g)
+- 1/2 cup diced bell peppers (74 g)
+- 1/4 cup onions (40 g)
+- 1/2 cup diced tomatoes (90 g)
+- 1/4 tsp table salt (1.5 g)
 
 ## Method
 
@@ -60,10 +60,10 @@ Handling:
 |---|---:|---|---:|---:|
 | 12 large egg whites (396 g) | 396.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.673 |
 | 12 g canned spinach, drained (replaces fresh spinach) | 12.0 | Spinach, canned, regular pack, drained solids (`11461`) | 0.50 | 0.060 |
-| 1/2 cup diced peppers, sweet (74 g) | 74.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.222 |
-| 1/4 cup onions, raw (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
-| 1/2 cup diced tomatoes, red (90 g) | 90.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.180 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 cup diced bell peppers (74 g) | 74.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.222 |
+| 1/4 cup onions (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
+| 1/2 cup diced tomatoes (90 g) | 90.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.180 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **614** | | | **1.175** |
 | **Per serving (÷ 6)** | **≈ 102** raw input | | | **0.196** |
 

@@ -17,20 +17,20 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 1/3 cups dry oats (110 g) (86%), 1 cup canned pumpkin (240 g) (8%), 1 1/2 cups milk (3%) |
+| **Biggest fat contributors** | 1 1/3 cups dry oats (110 g) (86%), 1 cup canned pumpkin (240 g) (8%), 1 1/2 cups nonfat (skim) milk (360 g) (3%) |
 
 ## Ingredients
 
 - 1 1/3 cups dry oats (110 g)
 - 1 cup canned pumpkin (240 g)
-- 1 1/2 cups milk, nonfat (360 g)
+- 1 1/2 cups nonfat (skim) milk (360 g)
 - 3 large egg whites (99 g)
-- 2 Tbsp + 2 tsp syrups, maple (40 g)
+- 2 Tbsp + 2 tsp maple syrup (40 g)
 - 1 tsp vanilla extract (4 g)
-- 1 tsp leavening agents, baking powder (4 g)
-- 1 tsp cinnamon, ground (2.6 g)
-- 1/4 tsp ginger, ground (0.5 g)
-- 1/8 tsp salt, table (1 g)
+- 1 tsp baking powder (4 g)
+- 1 tsp ground cinnamon (2.6 g)
+- 1/4 tsp ground ginger (0.5 g)
+- 1/8 tsp table salt (1 g)
 
 ## Method
 
@@ -42,7 +42,7 @@
 
 ## Label checks (when shopping)
 
-- **1 1/2 cups milk** — fat free / skim, 0 g total fat
+- **1 1/2 cups nonfat (skim) milk (360 g)** — fat free / skim, 0 g total fat
 - **3 large egg whites (99 g)** — 100% egg whites — never whole eggs or yolk
 
 ## Auditor changes vs. the submitted version
@@ -66,14 +66,14 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 1/3 cups dry oats (110 g) | 110.0 | Cereals, oats, regular and quick, not fortified, dry (`08120`) | 6.52 | 7.172 |
 | 1 cup canned pumpkin (240 g) | 240.0 | Pumpkin, canned, without salt (`11424`) | 0.28 | 0.672 |
-| 1 1/2 cups milk, nonfat (360 g) | 360.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.288 |
+| 1 1/2 cups nonfat (skim) milk (360 g) | 360.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.288 |
 | 3 large egg whites (99 g) | 99.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.168 |
-| 2 Tbsp + 2 tsp syrups, maple (40 g) | 40.0 | Syrups, maple (`19353`) | 0.06 | 0.024 |
+| 2 Tbsp + 2 tsp maple syrup (40 g) | 40.0 | Syrups, maple (`19353`) | 0.06 | 0.024 |
 | 1 tsp vanilla extract (4 g) | 4 | Vanilla extract (`02050`) | 0.06 | 0.002 |
-| 1 tsp leavening agents, baking powder (4 g) | 4 | Leavening agents, baking powder, double-acting, straight phosphate (`18370`) | 0.00 | 0.000 |
-| 1 tsp cinnamon, ground (2.6 g) | 2.6 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.032 |
-| 1/4 tsp ginger, ground (0.5 g) | 0.5 | Spices, ginger, ground (`02021`) | 4.24 | 0.021 |
-| 1/8 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 tsp baking powder (4 g) | 4 | Leavening agents, baking powder, double-acting, straight phosphate (`18370`) | 0.00 | 0.000 |
+| 1 tsp ground cinnamon (2.6 g) | 2.6 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.032 |
+| 1/4 tsp ground ginger (0.5 g) | 0.5 | Spices, ginger, ground (`02021`) | 4.24 | 0.021 |
+| 1/8 tsp table salt (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **861** | | | **8.380** |
 | **Per serving (÷ 4)** | **≈ 215** raw input | | | **2.095** |
 

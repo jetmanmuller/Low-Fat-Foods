@@ -23,7 +23,7 @@
 - 100 g whole orange, peeled, RAW edible segments; remove seeds
 - 30 g whole cucumber WITH peel, RAW; replaces celery
 - 0.1 g packaged DRIED spearmint; no fresh mint
-- 10 g vinegar, cider
+- 10 g cider vinegar
 - 50 g potable water retained in dish; see starch preparation water note
 
 ## Method
@@ -57,7 +57,7 @@ Handling:
 | 100 g whole orange, peeled, RAW edible segments; remove seeds | 100.0 | Oranges, raw, all commercial varieties (`09200`) | 0.12 | 0.120 |
 | 30 g whole cucumber WITH peel, RAW; replaces celery | 30.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.033 |
 | 0.1 g packaged DRIED spearmint; no fresh mint | 0.1 | Spearmint, dried (`02066`) | 6.03 | 0.006 |
-| 10 g vinegar, cider | 10.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 10 g cider vinegar | 10.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 50 g potable water retained in dish; see starch preparation water note | 50.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **220** | | | **0.357** |
 | **Per serving (÷ 1)** | **≈ 220** raw input | | | **0.357** |

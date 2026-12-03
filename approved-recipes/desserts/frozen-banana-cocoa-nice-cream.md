@@ -17,14 +17,14 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 1/2 tsp cocoa (49%), 1 medium banana (120 g) (47%), 2 Tbsp milk (3%) |
+| **Biggest fat contributors** | 1 1/2 tsp unsweetened cocoa powder (3 g) (49%), 1 medium banana (120 g) (47%), 2 Tbsp nonfat (skim) milk (30 g) (3%) |
 
 ## Ingredients
 
 - 1 medium banana (120 g)
-- 1 1/2 tsp cocoa, dry powder (3 g)
-- 2 Tbsp milk, nonfat (30 g)
-- 2 tsp syrups, maple (10 g)
+- 1 1/2 tsp unsweetened cocoa powder (3 g)
+- 2 Tbsp nonfat (skim) milk (30 g)
+- 2 tsp maple syrup (10 g)
 
 ## Method
 
@@ -32,8 +32,8 @@
 
 ## Label checks (when shopping)
 
-- **1 1/2 tsp cocoa** — regular unsweetened cocoa, label 0.5 g fat or less per 1 Tbsp (5 g). Not "high-fat" (22–24 %) cocoa. The audit uses USDA's 13.7 % average; a 0.5 g label allows up to about 15 %.
-- **2 Tbsp milk** — fat free / skim, 0 g total fat
+- **1 1/2 tsp unsweetened cocoa powder (3 g)** — regular unsweetened cocoa, label 0.5 g fat or less per 1 Tbsp (5 g). Not "high-fat" (22–24 %) cocoa. The audit uses USDA's 13.7 % average; a 0.5 g label allows up to about 15 %.
+- **2 Tbsp nonfat (skim) milk (30 g)** — fat free / skim, 0 g total fat
 
 ## Notes
 
@@ -54,9 +54,9 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 medium banana (120 g) | 120.0 | Bananas, raw (`09040`) | 0.33 | 0.396 |
-| 1 1/2 tsp cocoa, dry powder (3 g) | 3 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 0.411 |
-| 2 Tbsp milk, nonfat (30 g) | 30.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.024 |
-| 2 tsp syrups, maple (10 g) | 10.0 | Syrups, maple (`19353`) | 0.06 | 0.006 |
+| 1 1/2 tsp unsweetened cocoa powder (3 g) | 3 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 0.411 |
+| 2 Tbsp nonfat (skim) milk (30 g) | 30.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.024 |
+| 2 tsp maple syrup (10 g) | 10.0 | Syrups, maple (`19353`) | 0.06 | 0.006 |
 | **Whole batch** | **163** | | | **0.837** |
 | **Per serving (÷ 1)** | **≈ 163** raw input | | | **0.837** |
 

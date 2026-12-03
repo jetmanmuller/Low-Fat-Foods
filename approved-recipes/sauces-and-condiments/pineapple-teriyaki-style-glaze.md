@@ -15,18 +15,18 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3/4 cup pineapple juice (74%), 1 Tbsp grated ginger root (15%), 2 cloves garlic (10%) |
+| **Biggest fat contributors** | 3/4 cup pinebottled apple juice (186 g) (74%), 1 Tbsp grated fresh ginger (6 g) (15%), 2 cloves garlic (6 g) (10%) |
 
 ## Ingredients
 
-- 3/4 cup pineapple juice, canned or bottled (186 g)
-- 2 Tbsp packed sugars, brown (27 g)
-- 2 Tbsp vinegar, cider (30 g)
-- 1 Tbsp vinegar, balsamic (16 g)
-- 1 Tbsp grated ginger root, raw (6 g)
-- 2 cloves garlic, raw (6 g)
+- 3/4 cup pinebottled apple juice (186 g)
+- 2 Tbsp packed brown sugar (27 g)
+- 2 Tbsp cider vinegar (30 g)
+- 1 Tbsp balsamic vinegar (16 g)
+- 1 Tbsp grated fresh ginger (6 g)
+- 2 cloves garlic (6 g)
 - 1 Tbsp cornstarch (8 g)
-- 1/4 tsp salt, table (1.5 g)
+- 1/4 tsp table salt (1.5 g)
 
 ## Method
 
@@ -53,14 +53,14 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 3/4 cup pineapple juice, canned or bottled (186 g) | 186.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.223 |
-| 2 Tbsp packed sugars, brown (27 g) | 27.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
-| 2 Tbsp vinegar, cider (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 1 Tbsp vinegar, balsamic (16 g) | 16.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
-| 1 Tbsp grated ginger root, raw (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
-| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 3/4 cup pinebottled apple juice (186 g) | 186.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.223 |
+| 2 Tbsp packed brown sugar (27 g) | 27.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 2 Tbsp cider vinegar (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 1 Tbsp balsamic vinegar (16 g) | 16.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
+| 1 Tbsp grated fresh ginger (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1 Tbsp cornstarch (8 g) | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **280** | | | **0.302** |
 | **Per serving (÷ 8)** | **≈ 35** raw input | | | **0.038** |
 

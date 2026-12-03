@@ -15,15 +15,15 @@
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 medium parsnips (200 g) (53%), 3 medium carrots (200 g) (43%), 1/2 tsp thyme (3%) |
+| **Biggest fat contributors** | 2 medium parsnips (200 g) (53%), 3 medium carrots (200 g) (43%), 1/2 tsp dried thyme (0.5 g) (3%) |
 
 ## Ingredients
 
 - 3 medium carrots (200 g)
 - 2 medium parsnips (200 g)
-- 1 Tbsp syrups, maple (15 g)
-- 1/2 tsp thyme, dried (0.5 g)
-- pinch salt, table (0.6 g)
+- 1 Tbsp maple syrup (15 g)
+- 1/2 tsp dried thyme (0.5 g)
+- pinch table salt (0.6 g)
 
 ## Method
 
@@ -47,9 +47,9 @@ Handling:
 |---|---:|---|---:|---:|
 | 3 medium carrots (200 g) | 200.0 | Carrots, raw (`11124`) | 0.24 | 0.480 |
 | 2 medium parsnips (200 g) | 200.0 | Parsnips, raw (`11298`) | 0.30 | 0.600 |
-| 1 Tbsp syrups, maple (15 g) | 15.0 | Syrups, maple (`19353`) | 0.06 | 0.009 |
-| 1/2 tsp thyme, dried (0.5 g) | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |
-| pinch salt, table (0.6 g) | 0.6 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 Tbsp maple syrup (15 g) | 15.0 | Syrups, maple (`19353`) | 0.06 | 0.009 |
+| 1/2 tsp dried thyme (0.5 g) | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |
+| pinch table salt (0.6 g) | 0.6 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **416** | | | **1.126** |
 | **Per serving (÷ 2)** | **≈ 208** raw input | | | **0.563** |
 

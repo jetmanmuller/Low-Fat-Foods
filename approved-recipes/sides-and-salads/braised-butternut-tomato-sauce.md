@@ -15,19 +15,19 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 1/4 cups no-salt tomato puree canned (53%), 14 oz frozen cubes squash (34%), 1/2 cup chopped onions (7%) |
+| **Biggest fat contributors** | 1 1/4 cups no-salt-added canned tomato puree (300 g) (53%), 14 oz frozen winter squash cubes (400 g) (34%), 1/2 cup chopped onions (80 g) (7%) |
 
 ## Ingredients
 
-- 14 oz frozen cubes squash, winter (400 g)
-- 1 1/4 cups no-salt tomato puree canned, puree (300 g)
-- 1/2 cup chopped onions, raw (80 g)
-- 2 cloves garlic, raw (6 g)
-- 1/2 tsp oregano, dried (0.5 g)
-- 1/2 tsp basil, dried (0.5 g)
-- 1 tsp sugars, granulated (4 g)
-- 1/4 tsp salt, table (1.5 g)
-- 1/2 cup, divided water, tap (120 g)
+- 14 oz frozen winter squash cubes (400 g)
+- 1 1/4 cups no-salt-added canned tomato puree (300 g)
+- 1/2 cup chopped onions (80 g)
+- 2 cloves garlic (6 g)
+- 1/2 tsp dried oregano (0.5 g)
+- 1/2 tsp dried basil (0.5 g)
+- 1 tsp granulated sugar (4 g)
+- 1/4 tsp table salt (1.5 g)
+- 1/2 cup, divided tap water (120 g)
 
 ## Method
 
@@ -50,15 +50,15 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 14 oz frozen cubes squash, winter (400 g) | 400.0 | Squash, winter, butternut, frozen, unprepared (`11487`) | 0.10 | 0.400 |
-| 1 1/4 cups no-salt tomato puree canned, puree (300 g) | 300.0 | Tomato products, canned, puree, without salt added (`11547`) | 0.21 | 0.630 |
-| 1/2 cup chopped onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
-| 1/2 tsp oregano, dried (0.5 g) | 0.5 | Spices, oregano, dried (`02027`) | 4.28 | 0.021 |
-| 1/2 tsp basil, dried (0.5 g) | 0.5 | Spices, basil, dried (`02003`) | 4.07 | 0.020 |
-| 1 tsp sugars, granulated (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/2 cup, divided water, tap (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 14 oz frozen winter squash cubes (400 g) | 400.0 | Squash, winter, butternut, frozen, unprepared (`11487`) | 0.10 | 0.400 |
+| 1 1/4 cups no-salt-added canned tomato puree (300 g) | 300.0 | Tomato products, canned, puree, without salt added (`11547`) | 0.21 | 0.630 |
+| 1/2 cup chopped onions (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
+| 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1/2 tsp dried oregano (0.5 g) | 0.5 | Spices, oregano, dried (`02027`) | 4.28 | 0.021 |
+| 1/2 tsp dried basil (0.5 g) | 0.5 | Spices, basil, dried (`02003`) | 4.07 | 0.020 |
+| 1 tsp granulated sugar (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 cup, divided tap water (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **912** | | | **1.182** |
 | **Per serving (÷ 4)** | **≈ 228** raw input | | | **0.295** |
 

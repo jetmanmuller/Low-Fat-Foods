@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 6 large egg whites (198 g) (37%), 2 medium (33%), 1/2 cup chopped peppers (14%) |
+| **Biggest fat contributors** | 6 large egg whites (198 g) (37%), 2 medium (33%), 1/2 cup chopped bell peppers (75 g) (14%) |
 
 ## Ingredients
 
 - 2 medium, diced potatoes, boiled (300 g)
-- 1/2 cup chopped onions, raw (80 g)
-- 1/2 cup chopped peppers, sweet (75 g)
+- 1/2 cup chopped onions (80 g)
+- 1/2 cup chopped bell peppers (75 g)
 - 6 large egg whites (198 g)
 - scant 1/4 tsp smoked paprika (0.5 g)
-- 1/4 tsp salt, table (1.5 g)
+- 1/4 tsp table salt (1.5 g)
 - 3 Tbsp water for the pan (45 g)
 
 ## Method
@@ -59,11 +59,11 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 2 medium, diced potatoes, boiled (300 g) | 300.0 | Potatoes, boiled, cooked in skin, flesh, without salt (`11365`) | 0.10 | 0.300 |
-| 1/2 cup chopped onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 1/2 cup chopped peppers, sweet (75 g) | 75.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.128 |
+| 1/2 cup chopped onions (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
+| 1/2 cup chopped bell peppers (75 g) | 75.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.128 |
 | 6 large egg whites (198 g) | 198.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.337 |
 | scant 1/4 tsp smoked paprika (0.5 g) | 0.5 | Spices, paprika (`02028`) | 12.89 | 0.064 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 3 Tbsp water for the pan (45 g) | 45.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **700** | | | **0.909** |
 | **Per serving (÷ 2)** | **≈ 350** raw input | | | **0.454** |

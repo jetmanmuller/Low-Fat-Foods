@@ -15,15 +15,15 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | scant 1 cup dry couscous (≈3 cups cooked) (154 g) (70%), ~3/4 cup peas (26%), 0.8 g (about 1.5 tsp) dried mint (spearmint) (3%) |
+| **Biggest fat contributors** | scant 1 cup dry couscous (≈3 cups cooked) (154 g) (70%), ~3/4 cup green peas (134 g) (26%), 0.8 g (about 1.5 tsp) dried mint (spearmint) (3%) |
 
 ## Ingredients
 
 - scant 1 cup dry couscous (≈3 cups cooked) (154 g)
-- ~3/4 cup peas, green (134 g)
+- ~3/4 cup green peas (134 g)
 - 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g)
 - 0.8 g (about 1.5 tsp) dried mint (spearmint)
-- 1/4 tsp salt, table (1.5 g)
+- 1/4 tsp table salt (1.5 g)
 - 296 g (1¼ cups) boiling water for the couscous (absorbed)
 - 2 Tbsp (30 g) water for the mint
 
@@ -58,10 +58,10 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | scant 1 cup dry couscous (≈3 cups cooked) (154 g) | 154.0 | Couscous, dry (`20028`) | 0.64 | 0.986 |
-| ~3/4 cup peas, green (134 g) | 134.0 | Peas, green, frozen, cooked, boiled, drained, without salt (`11313`) | 0.27 | 0.362 |
+| ~3/4 cup green peas (134 g) | 134.0 | Peas, green, frozen, cooked, boiled, drained, without salt (`11313`) | 0.27 | 0.362 |
 | 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
 | 0.8 g (about 1.5 tsp) dried mint (spearmint) | 0.8 | Spearmint, dried (`02066`) | 6.03 | 0.048 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 296 g (1¼ cups) boiling water for the couscous (absorbed) | 296.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | 2 Tbsp (30 g) water for the mint | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **631** | | | **1.406** |

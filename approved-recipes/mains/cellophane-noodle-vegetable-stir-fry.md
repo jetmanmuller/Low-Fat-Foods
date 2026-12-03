@@ -15,23 +15,23 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 cup strips carrots (21%), 2 cups shredded bok choy cabbage (20%), 1 cup sliced peppers (20%) |
+| **Biggest fat contributors** | 1 cup strips carrots (122 g) (21%), 2 cups shredded bok choy (pak-choi) (140 g) (20%), 1 cup sliced bell peppers (92 g) (20%) |
 
 ## Ingredients
 
 - 4 oz dry noodles (112 g)
-- 2 cups shredded bok choy cabbage, chinese (pak-choi) (140 g) 🟡
+- 2 cups shredded bok choy (pak-choi) (140 g) 🟡
 - 1 cup snow peas (63 g) 🟡
-- 1 cup sliced peppers, sweet (92 g)
-- 1 cup strips carrots, raw (122 g)
-- 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) 🟡
-- 2 cloves garlic, raw (6 g)
-- 1 Tbsp grated ginger root, raw (6 g)
-- 1/2 cup pineapple juice, canned or bottled (125 g)
-- 2 Tbsp vinegar, cider (30 g)
-- 2 tsp sugars, brown (9 g)
+- 1 cup sliced bell peppers (92 g)
+- 1 cup strips carrots (122 g)
+- 1/2 cup scallions (includes tops and bulb) (50 g) 🟡
+- 2 cloves garlic (6 g)
+- 1 Tbsp grated fresh ginger (6 g)
+- 1/2 cup pinebottled apple juice (125 g)
+- 2 Tbsp cider vinegar (30 g)
+- 2 tsp brown sugar (9 g)
 - 1 Tbsp cornstarch (8 g)
-- 1/4 tsp salt, table (1.5 g)
+- 1/4 tsp table salt (1.5 g)
 - 1/2 cup water (sauce + pan) (120 g)
 
 ## Method
@@ -55,9 +55,9 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 2 cups shredded bok choy cabbage, chinese (pak-choi) (140 g) — borderline produce: leafy stalks with soil at the base
+- 2 cups shredded bok choy (pak-choi) (140 g) — borderline produce: leafy stalks with soil at the base
 - 1 cup snow peas (63 g) — borderline produce: rinse and rub each pod
-- 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
+- 1/2 cup scallions (includes tops and bulb) (50 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
 
 Handling:
 
@@ -72,18 +72,18 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 4 oz dry noodles (112 g) | 112.0 | Noodles, chinese, cellophane or long rice (mung beans), dehydrated (`16082`) | 0.06 | 0.067 |
-| 2 cups shredded bok choy cabbage, chinese (pak-choi) (140 g) | 140.0 | Cabbage, chinese (pak-choi), raw (`11116`) | 0.20 | 0.280 |
+| 2 cups shredded bok choy (pak-choi) (140 g) | 140.0 | Cabbage, chinese (pak-choi), raw (`11116`) | 0.20 | 0.280 |
 | 1 cup snow peas (63 g) | 63.0 | Peas, edible-podded, raw (`11300`) | 0.20 | 0.126 |
-| 1 cup sliced peppers, sweet (92 g) | 92.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.276 |
-| 1 cup strips carrots, raw (122 g) | 122.0 | Carrots, raw (`11124`) | 0.24 | 0.293 |
-| 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) | 50.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.095 |
-| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
-| 1 Tbsp grated ginger root, raw (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
-| 1/2 cup pineapple juice, canned or bottled (125 g) | 125.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.150 |
-| 2 Tbsp vinegar, cider (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 2 tsp sugars, brown (9 g) | 9 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1 cup sliced bell peppers (92 g) | 92.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.276 |
+| 1 cup strips carrots (122 g) | 122.0 | Carrots, raw (`11124`) | 0.24 | 0.293 |
+| 1/2 cup scallions (includes tops and bulb) (50 g) | 50.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.095 |
+| 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1 Tbsp grated fresh ginger (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 1/2 cup pinebottled apple juice (125 g) | 125.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.150 |
+| 2 Tbsp cider vinegar (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 2 tsp brown sugar (9 g) | 9 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | 1 Tbsp cornstarch (8 g) | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/2 cup water (sauce + pan) (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **884** | | | **1.366** |
 | **Per serving (÷ 4)** | **≈ 221** raw input | | | **0.341** |

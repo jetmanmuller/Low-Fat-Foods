@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 medium pears (87%), 1/2 cup whole-berry sauce cranberry sauce (12%), 1/4 tsp cinnamon (1%) |
+| **Biggest fat contributors** | 2 medium pears (360 g) (87%), 1/2 cup whole-berry cranberry sauce (140 g) (12%), 1/4 tsp ground cinnamon (0.5 g) (1%) |
 
 ## Ingredients
 
-- 2 medium pears, raw (360 g)
-- 1/2 cup whole-berry sauce cranberry sauce, whole (140 g)
-- 1/4 tsp cinnamon, ground (0.5 g)
-- 2 Tbsp water, tap (30 g)
+- 2 medium pears (360 g)
+- 1/2 cup whole-berry cranberry sauce (140 g)
+- 1/4 tsp ground cinnamon (0.5 g)
+- 2 Tbsp tap water (30 g)
 
 ## Method
 
@@ -46,10 +46,10 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 2 medium pears, raw (360 g) | 360.0 | Pears, raw (`09252`) | 0.14 | 0.504 |
-| 1/2 cup whole-berry sauce cranberry sauce, whole (140 g) | 140.0 | Cranberry sauce, whole, canned, OCEAN SPRAY (`09525`) | 0.05 | 0.070 |
-| 1/4 tsp cinnamon, ground (0.5 g) | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
-| 2 Tbsp water, tap (30 g) | 30.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 2 medium pears (360 g) | 360.0 | Pears, raw (`09252`) | 0.14 | 0.504 |
+| 1/2 cup whole-berry cranberry sauce (140 g) | 140.0 | Cranberry sauce, whole, canned, OCEAN SPRAY (`09525`) | 0.05 | 0.070 |
+| 1/4 tsp ground cinnamon (0.5 g) | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
+| 2 Tbsp tap water (30 g) | 30.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **530** | | | **0.580** |
 | **Per serving (÷ 4)** | **≈ 133** raw input | | | **0.145** |
 

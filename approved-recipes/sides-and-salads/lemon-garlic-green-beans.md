@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 lb beans (95%), 2 cloves garlic (3%), 2 Tbsp bottled lemon juice (commercially pasteurized (2%) |
+| **Biggest fat contributors** | 1 lb green beans (450 g) (95%), 2 cloves garlic (6 g) (3%), 2 Tbsp bottled lemon juice (commercially pasteurized (2%) |
 
 ## Ingredients
 
-- 1 lb beans, snap (450 g) 🟡
-- 2 cloves garlic, raw (6 g)
+- 1 lb green beans (450 g) 🟡
+- 2 cloves garlic (6 g)
 - 2 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (30 g)
-- 1 tsp zest lemon peel, raw (2 g)
-- 1/4 tsp salt, table (1.5 g)
-- 2 Tbsp water, tap (30 g)
+- 1 tsp lemon zest (2 g)
+- 1/4 tsp table salt (1.5 g)
+- 2 Tbsp tap water (30 g)
 
 ## Method
 
@@ -42,7 +42,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1 lb beans, snap (450 g) — borderline produce: rinse and rub each pod
+- 1 lb green beans (450 g) — borderline produce: rinse and rub each pod
 
 Handling:
 
@@ -56,12 +56,12 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 lb beans, snap (450 g) | 450.0 | Beans, snap, green, raw (`11052`) | 0.22 | 0.990 |
-| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1 lb green beans (450 g) | 450.0 | Beans, snap, green, raw (`11052`) | 0.22 | 0.990 |
+| 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 2 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (30 g) | 30.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.021 |
-| 1 tsp zest lemon peel, raw (2 g) | 2 | Lemon peel, raw (`09156`) | 0.30 | 0.006 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 2 Tbsp water, tap (30 g) | 30.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1 tsp lemon zest (2 g) | 2 | Lemon peel, raw (`09156`) | 0.30 | 0.006 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 2 Tbsp tap water (30 g) | 30.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **520** | | | **1.047** |
 | **Per serving (÷ 6)** | **≈ 87** raw input | | | **0.174** |
 

@@ -17,16 +17,16 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 thin baguette slices bread (80%), 1 small tomato (80 g) (18%), 1/2 clove garlic (1%) |
+| **Biggest fat contributors** | 2 thin baguette slices bread (80%), 1 small tomato (80 g) (18%), 1/2 clove garlic (2 g) (1%) |
 
 ## Ingredients
 
 - 2 thin baguette slices bread, french or vienna (includes sourdough) (30 g)
 - 1 small tomato (80 g)
-- 1/2 clove garlic, raw (2 g)
-- pinch basil, dried (0.2 g)
-- 1 tsp vinegar, balsamic (5 g)
-- pinch salt, table (0.2 g)
+- 1/2 clove garlic (2 g)
+- pinch dried basil (0.2 g)
+- 1 tsp balsamic vinegar (5 g)
+- pinch table salt (0.2 g)
 
 ## Method
 
@@ -47,10 +47,10 @@ Handling:
 |---|---:|---|---:|---:|
 | 2 thin baguette slices bread, french or vienna (includes sourdough) (30 g) | 30.0 | Bread, french or vienna (includes sourdough) (`18029`) | 2.42 | 0.726 |
 | 1 small tomato (80 g) | 80.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.160 |
-| 1/2 clove garlic, raw (2 g) | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
-| pinch basil, dried (0.2 g) | 0.2 | Spices, basil, dried (`02003`) | 4.07 | 0.008 |
-| 1 tsp vinegar, balsamic (5 g) | 5 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
-| pinch salt, table (0.2 g) | 0.2 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 clove garlic (2 g) | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
+| pinch dried basil (0.2 g) | 0.2 | Spices, basil, dried (`02003`) | 4.07 | 0.008 |
+| 1 tsp balsamic vinegar (5 g) | 5 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
+| pinch table salt (0.2 g) | 0.2 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **117** | | | **0.904** |
 | **Per serving (÷ 1)** | **≈ 117** raw input | | | **0.904** |
 

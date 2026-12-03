@@ -17,13 +17,13 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | ~3/4 oz (about 10 small twists) snacks (72%), 2 1/2 Tbsp nonfat Greek yogurt (40 g) (17%), 1/2 tsp mustard (11%) |
+| **Biggest fat contributors** | ~3/4 oz (about 10 small twists) snacks (72%), 2 1/2 Tbsp nonfat Greek yogurt (40 g) (17%), 1/2 tsp prepared mustard (3 g) (11%) |
 
 ## Ingredients
 
 - ~3/4 oz (about 10 small twists) snacks, pretzels (22 g) 🟡
 - 2 1/2 Tbsp nonfat Greek yogurt (40 g) 🟡
-- 1/2 tsp mustard, prepared (3 g)
+- 1/2 tsp prepared mustard (3 g)
 - 1 tsp pasteurized honey (7 g) 🟡
 
 ## Method
@@ -32,7 +32,7 @@
 
 ## Label checks (when shopping)
 
-- **1/2 tsp mustard** — prepared yellow mustard (mustard seed is fatty — measure it)
+- **1/2 tsp prepared mustard (3 g)** — prepared yellow mustard (mustard seed is fatty — measure it)
 
 ## Notes
 
@@ -58,7 +58,7 @@ Handling:
 |---|---:|---|---:|---:|
 | ~3/4 oz (about 10 small twists) snacks, pretzels (22 g) | 22.0 | Snacks, pretzels, hard, plain, salted (`19047`) | 2.93 | 0.645 |
 | 2 1/2 Tbsp nonfat Greek yogurt (40 g) | 40.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.156 |
-| 1/2 tsp mustard, prepared (3 g) | 3 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.100 |
+| 1/2 tsp prepared mustard (3 g) | 3 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.100 |
 | 1 tsp pasteurized honey (7 g) | 7 | Honey (`19296`) | 0.00 | 0.000 |
 | **Whole batch** | **72** | | | **0.901** |
 | **Per serving (÷ 1)** | **≈ 72** raw input | | | **0.901** |

@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 small butternut squash (96%), 1/2 tsp cinnamon (2%), 1 Tbsp + 1 tsp syrups (2%) |
+| **Biggest fat contributors** | 1 small butternut squash (96%), 1/2 tsp ground cinnamon (1 g) (2%), 1 Tbsp + 1 tsp maple syrup (20 g) (2%) |
 
 ## Ingredients
 
 - 1 small butternut squash, peeled (600 g)
-- 1 Tbsp + 1 tsp syrups, maple (20 g)
-- 1/2 tsp cinnamon, ground (1 g)
-- pinch salt, table (0.8 g)
+- 1 Tbsp + 1 tsp maple syrup (20 g)
+- 1/2 tsp ground cinnamon (1 g)
+- pinch table salt (0.8 g)
 
 ## Method
 
@@ -45,9 +45,9 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 small butternut squash, peeled (600 g) | 600.0 | Squash, winter, butternut, raw (`11485`) | 0.10 | 0.600 |
-| 1 Tbsp + 1 tsp syrups, maple (20 g) | 20.0 | Syrups, maple (`19353`) | 0.06 | 0.012 |
-| 1/2 tsp cinnamon, ground (1 g) | 1 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.012 |
-| pinch salt, table (0.8 g) | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 Tbsp + 1 tsp maple syrup (20 g) | 20.0 | Syrups, maple (`19353`) | 0.06 | 0.012 |
+| 1/2 tsp ground cinnamon (1 g) | 1 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.012 |
+| pinch table salt (0.8 g) | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **622** | | | **0.624** |
 | **Per serving (÷ 4)** | **≈ 155** raw input | | | **0.156** |
 

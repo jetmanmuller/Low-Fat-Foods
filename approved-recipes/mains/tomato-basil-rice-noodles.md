@@ -20,10 +20,10 @@
 ## Ingredients
 
 - 100 g rice noodles, cooked
-- 80 g tomatoes, red
+- 80 g tomatoes
 - 0.6 g (about 0.75 tsp) dried basil
-- 2 g garlic, raw
-- 30 g water, tap
+- 2 g garlic
+- 30 g tap water
 
 ## Method
 
@@ -54,10 +54,10 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 100 g rice noodles, cooked | 100.0 | Rice noodles, cooked (`20134`) | 0.20 | 0.200 |
-| 80 g tomatoes, red | 80.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.160 |
+| 80 g tomatoes | 80.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.160 |
 | 0.6 g (about 0.75 tsp) dried basil | 0.6 | Spices, basil, dried (`02003`) | 4.07 | 0.024 |
-| 2 g garlic, raw | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
-| 30 g water, tap | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 2 g garlic | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
+| 30 g tap water | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **213** | | | **0.394** |
 | **Per serving (÷ 1)** | **≈ 213** raw input | | | **0.394** |
 

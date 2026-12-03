@@ -21,8 +21,8 @@
 
 - 1 small banana (100 g)
 - 1 tsp unsweetened cocoa powder (2 g)
-- 2 tsp sugars, granulated (8 g)
-- 2 tsp water, tap (10 g)
+- 2 tsp granulated sugar (8 g)
+- 2 tsp tap water (10 g)
 
 ## Method
 
@@ -57,8 +57,8 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 small banana (100 g) | 100.0 | Bananas, raw (`09040`) | 0.33 | 0.330 |
 | 1 tsp unsweetened cocoa powder (2 g) | 2 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 0.274 |
-| 2 tsp sugars, granulated (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 2 tsp water, tap (10 g) | 10.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 2 tsp granulated sugar (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 2 tsp tap water (10 g) | 10.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **120** | | | **0.604** |
 | **Per serving (÷ 1)** | **≈ 120** raw input | | | **0.604** |
 

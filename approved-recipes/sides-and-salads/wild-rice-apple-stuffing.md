@@ -15,18 +15,18 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 cups cooked wild rice (69%), 1 cup diced apples (9%), 1 cup diced celery (7%) |
+| **Biggest fat contributors** | 3 cups cooked wild rice (492 g) (69%), 1 cup diced apples (125 g) (9%), 1 cup diced celery (101 g) (7%) |
 
 ## Ingredients
 
-- 3 cups cooked wild rice, cooked (492 g)
-- 1 cup diced celery, raw (101 g) 🟡
-- 1 cup diced onions, raw (160 g)
-- 1 cup diced apples, raw (125 g)
+- 3 cups cooked wild rice (492 g)
+- 1 cup diced celery (101 g) 🟡
+- 1 cup diced onions (160 g)
+- 1 cup diced apples (125 g)
 - 1 tsp poultry seasoning (1.5 g)
 - 1.6 g (about 1 Tbsp) dried parsley
-- 1/2 tsp salt, table (3 g)
-- 1/2 cup water, tap (120 g)
+- 1/2 tsp table salt (3 g)
+- 1/2 cup tap water (120 g)
 
 ## Method
 
@@ -45,7 +45,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1 cup diced celery, raw (101 g) — borderline produce: grooved stalks — scrub with a brush
+- 1 cup diced celery (101 g) — borderline produce: grooved stalks — scrub with a brush
 
 Handling:
 
@@ -58,14 +58,14 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 3 cups cooked wild rice, cooked (492 g) | 492.0 | Wild rice, cooked (`20089`) | 0.34 | 1.673 |
-| 1 cup diced celery, raw (101 g) | 101.0 | Celery, raw (`11143`) | 0.17 | 0.172 |
-| 1 cup diced onions, raw (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
-| 1 cup diced apples, raw (125 g) | 125.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.212 |
+| 3 cups cooked wild rice (492 g) | 492.0 | Wild rice, cooked (`20089`) | 0.34 | 1.673 |
+| 1 cup diced celery (101 g) | 101.0 | Celery, raw (`11143`) | 0.17 | 0.172 |
+| 1 cup diced onions (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
+| 1 cup diced apples (125 g) | 125.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.212 |
 | 1 tsp poultry seasoning (1.5 g) | 1.5 | Spices, poultry seasoning (`02034`) | 7.53 | 0.113 |
 | 1.6 g (about 1 Tbsp) dried parsley | 1.6 | Spices, parsley, dried (`02029`) | 5.48 | 0.088 |
-| 1/2 tsp salt, table (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/2 cup water, tap (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1/2 tsp table salt (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 cup tap water (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **1004** | | | **2.418** |
 | **Per serving (÷ 8)** | **≈ 126** raw input | | | **0.302** |
 

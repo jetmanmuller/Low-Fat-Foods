@@ -15,22 +15,22 @@
 | **Proposed by** | Agent B (B20, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/9a3487b/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 10 oz Pacific cod fish (42%), 1/2 cup nonfat Greek yogurt (120 g) (17%), 1 1/2 cups canned (12%) |
+| **Biggest fat contributors** | 10 oz Pacific cod (280 g) (42%), 1/2 cup nonfat Greek yogurt (120 g) (17%), 1 1/2 cups drained canned beets (240 g) (12%) |
 
 ## Ingredients
 
-- 10 oz Pacific cod fish, cod (280 g) 🟡
-- 2 small russets potatoes, russet (300 g)
+- 10 oz Pacific cod (280 g) 🟡
+- 2 small russet potatoes (300 g)
 - 2 large egg whites (66 g)
-- 1 1/4 cups (crushed) cereals ready-to-eat, kellogg (30 g)
-- 1/4 cup, minced onions, raw (40 g)
-- 2 tsp bottled lemon juice from concentrate, canned or bottled (10 g)
-- 1 tsp parsley, dried (0.5 g)
+- 1 1/4 cups (crushed) plain corn flakes (30 g)
+- 1/4 cup, minced onions (40 g)
+- 2 tsp bottled lemon juice from concentrate (10 g)
+- 1 tsp dried parsley (0.5 g)
 - 1/4 tsp paprika (0.5 g)
-- 1/8 tsp salt, table (1 g)
+- 1/8 tsp table salt (1 g)
 - 1/2 cup nonfat Greek yogurt (120 g) 🟡
-- 2 Tbsp sweet relish pickle relish, sweet (30 g)
-- 1 1/2 cups canned, drained beets, canned (240 g)
+- 2 Tbsp sweet pickle relish (30 g)
+- 1 1/2 cups drained canned beets (240 g)
 
 ## Method
 
@@ -44,8 +44,8 @@
 ## Label checks (when shopping)
 
 - **2 large egg whites (66 g)** — 100% egg whites — never whole eggs or yolk
-- **1 1/4 cups (crushed) cereals ready-to-eat** — plain corn flakes (not frosted/with nuts)
-- **2 Tbsp sweet relish pickle relish** — sweet pickle relish, 0 g fat, no oil
+- **1 1/4 cups (crushed) plain corn flakes (30 g)** — plain corn flakes (not frosted/with nuts)
+- **2 Tbsp sweet pickle relish (30 g)** — sweet pickle relish, 0 g fat, no oil
 
 ## Auditor changes vs. the submitted version
 
@@ -59,7 +59,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 10 oz Pacific cod fish, cod (280 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+- 10 oz Pacific cod (280 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
 - 1/2 cup nonfat Greek yogurt (120 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
 
 Handling:
@@ -75,18 +75,18 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 10 oz Pacific cod fish, cod (280 g) | 280.0 | Fish, cod, Pacific, raw (may have been previously frozen) (`15019`) | 0.41 | 1.148 |
-| 2 small russets potatoes, russet (300 g) | 300.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.240 |
+| 10 oz Pacific cod (280 g) | 280.0 | Fish, cod, Pacific, raw (may have been previously frozen) (`15019`) | 0.41 | 1.148 |
+| 2 small russet potatoes (300 g) | 300.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.240 |
 | 2 large egg whites (66 g) | 66.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.112 |
-| 1 1/4 cups (crushed) cereals ready-to-eat, kellogg (30 g) | 30.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.120 |
-| 1/4 cup, minced onions, raw (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
-| 2 tsp bottled lemon juice from concentrate, canned or bottled (10 g) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
-| 1 tsp parsley, dried (0.5 g) | 0.5 | Spices, parsley, dried (`02029`) | 5.48 | 0.027 |
+| 1 1/4 cups (crushed) plain corn flakes (30 g) | 30.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.120 |
+| 1/4 cup, minced onions (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
+| 2 tsp bottled lemon juice from concentrate (10 g) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
+| 1 tsp dried parsley (0.5 g) | 0.5 | Spices, parsley, dried (`02029`) | 5.48 | 0.027 |
 | 1/4 tsp paprika (0.5 g) | 0.5 | Spices, paprika (`02028`) | 12.89 | 0.064 |
-| 1/8 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp table salt (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/2 cup nonfat Greek yogurt (120 g) | 120.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.468 |
-| 2 Tbsp sweet relish pickle relish, sweet (30 g) | 30.0 | Pickle relish, sweet (`11945`) | 0.47 | 0.141 |
-| 1 1/2 cups canned, drained beets, canned (240 g) | 240.0 | Beets, canned, drained solids (`11084`) | 0.14 | 0.336 |
+| 2 Tbsp sweet pickle relish (30 g) | 30.0 | Pickle relish, sweet (`11945`) | 0.47 | 0.141 |
+| 1 1/2 cups drained canned beets (240 g) | 240.0 | Beets, canned, drained solids (`11084`) | 0.14 | 0.336 |
 | **Whole batch** | **1118** | | | **2.704** |
 | **Per serving (÷ 2)** | **≈ 559** raw input | | | **1.352** |
 

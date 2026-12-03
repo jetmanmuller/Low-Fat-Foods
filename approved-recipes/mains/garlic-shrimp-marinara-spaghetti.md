@@ -17,25 +17,25 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3.5 oz peeled raw shrimp crustaceans (41%), 1.75 oz dry spaghetti (50 g) (31%), 3/4 cup tomatoes (23%) |
+| **Biggest fat contributors** | 3.5 oz peeled raw shrimp (100 g) (41%), 1.75 oz dry spaghetti (50 g) (31%), 3/4 cup tomatoes (23%) |
 
 ## Ingredients
 
-- 3.5 oz peeled raw shrimp crustaceans, shrimp (100 g) 🟡
+- 3.5 oz peeled raw shrimp (100 g) 🟡
 - 1.75 oz dry spaghetti (50 g)
 - 3/4 cup tomatoes, crushed (200 g)
-- 1/3 cup chopped onions, raw (50 g)
-- 2 cloves garlic, raw (6 g)
-- 1/2 tsp basil, dried (0.5 g)
-- 1/4 tsp oregano, dried (0.3 g)
-- pinch pepper, red or cayenne (0.1 g)
-- pinch salt, table (0.5 g)
-- 2 Tbsp water, tap (30 g)
+- 1/3 cup chopped onions (50 g)
+- 2 cloves garlic (6 g)
+- 1/2 tsp dried basil (0.5 g)
+- 1/4 tsp dried oregano (0.3 g)
+- pinch cayenne pepper (0.1 g)
+- pinch table salt (0.5 g)
+- 2 Tbsp tap water (30 g)
 
 ## Method
 
-1. Boil the spaghetti in plenty of salted water per the package; drain (the cooking water is poured off and not counted).
-2. Water-sauté the onion and garlic in 2 Tbsp of the water 3 min. Add the crushed tomatoes, basil, oregano and cayenne and simmer 10 min.
+1. Boil the spaghetti in plenty of unsalted water per the package; drain (the cooking water is poured off and not counted).
+2. Water-sauté the onion and garlic in 2 Tbsp of the water 3 min. Add the crushed tomatoes, basil, oregano, cayenne and the 0.5 g salt and simmer 10 min (C48).
 3. Add the peeled shrimp and simmer 3–4 min, until pink, opaque and 145 °F. Toss with the spaghetti.
 
 ## Label checks (when shopping)
@@ -55,7 +55,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 3.5 oz peeled raw shrimp crustaceans, shrimp (100 g) — other ingredient: shrimp is high in dietary cholesterol (≈ 190 mg/100 g raw) even though it is low in fat
+- 3.5 oz peeled raw shrimp (100 g) — other ingredient: shrimp is high in dietary cholesterol (≈ 190 mg/100 g raw) even though it is low in fat
 
 Handling:
 
@@ -68,16 +68,16 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 3.5 oz peeled raw shrimp crustaceans, shrimp (100 g) | 100.0 | Crustaceans, shrimp, mixed species, raw (may have been previously frozen) (`15149`) | 1.01 | 1.010 |
+| 3.5 oz peeled raw shrimp (100 g) | 100.0 | Crustaceans, shrimp, mixed species, raw (may have been previously frozen) (`15149`) | 1.01 | 1.010 |
 | 1.75 oz dry spaghetti (50 g) | 50.0 | Pasta, dry, enriched (`20120`) | 1.51 | 0.755 |
 | 3/4 cup tomatoes, crushed (200 g) | 200.0 | Tomatoes, crushed, canned (`11693`) | 0.28 | 0.560 |
-| 1/3 cup chopped onions, raw (50 g) | 50.0 | Onions, raw (`11282`) | 0.10 | 0.050 |
-| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
-| 1/2 tsp basil, dried (0.5 g) | 0.5 | Spices, basil, dried (`02003`) | 4.07 | 0.020 |
-| 1/4 tsp oregano, dried (0.3 g) | 0.3 | Spices, oregano, dried (`02027`) | 4.28 | 0.013 |
-| pinch pepper, red or cayenne (0.1 g) | 0.1 | Spices, pepper, red or cayenne (`02031`) | 17.27 | 0.017 |
-| pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 2 Tbsp water, tap (30 g) | 30.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1/3 cup chopped onions (50 g) | 50.0 | Onions, raw (`11282`) | 0.10 | 0.050 |
+| 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1/2 tsp dried basil (0.5 g) | 0.5 | Spices, basil, dried (`02003`) | 4.07 | 0.020 |
+| 1/4 tsp dried oregano (0.3 g) | 0.3 | Spices, oregano, dried (`02027`) | 4.28 | 0.013 |
+| pinch cayenne pepper (0.1 g) | 0.1 | Spices, pepper, red or cayenne (`02031`) | 17.27 | 0.017 |
+| pinch table salt (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 2 Tbsp tap water (30 g) | 30.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **437** | | | **2.455** |
 | **Per serving (÷ 1)** | **≈ 437** raw input | | | **2.455** |
 

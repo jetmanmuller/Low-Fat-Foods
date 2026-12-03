@@ -15,17 +15,17 @@
 | **Proposed by** | Agent C (C16, v6 cooked), C-D1r-N |
 | **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 80 g tomatoes (43%), 70 g rice (42%), 40 g milk (7%) |
+| **Biggest fat contributors** | 80 g tomatoes (43%), 70 g white rice (42%), 40 g nonfat (skim) milk (7%) |
 
 ## Ingredients
 
-- 70 g rice, white
-- 80 g tomatoes, red
-- 40 g milk, nonfat
+- 70 g white rice
+- 80 g tomatoes
+- 40 g nonfat (skim) milk
 - 0.6 g (about 0.75 tsp) dried basil
 - 0.5 g garlic powder
-- 0.2 g pepper, black
-- 50 g water, tap
+- 0.2 g black pepper
+- 50 g tap water
 
 ## Method
 
@@ -34,7 +34,7 @@
 ## Label checks (when shopping)
 
 - **80 g tomatoes** — no-salt-added canned tomatoes, 0 g fat, no oil
-- **40 g milk** — fat free / skim, 0 g total fat
+- **40 g nonfat (skim) milk** — fat free / skim, 0 g total fat
 
 ## Auditor changes vs. the submitted version
 
@@ -61,13 +61,13 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 70 g rice, white | 70.0 | Rice, white, long-grain, regular, unenriched, cooked without salt (`20445`) | 0.28 | 0.196 |
-| 80 g tomatoes, red | 80.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.200 |
-| 40 g milk, nonfat | 40.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.032 |
+| 70 g white rice | 70.0 | Rice, white, long-grain, regular, unenriched, cooked without salt (`20445`) | 0.28 | 0.196 |
+| 80 g tomatoes | 80.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.200 |
+| 40 g nonfat (skim) milk | 40.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.032 |
 | 0.6 g (about 0.75 tsp) dried basil | 0.6 | Spices, basil, dried (`02003`) | 4.07 | 0.024 |
 | 0.5 g garlic powder | 0.5 | Spices, garlic powder (`02020`) | 0.73 | 0.004 |
-| 0.2 g pepper, black | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
-| 50 g water, tap | 50.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 0.2 g black pepper | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
+| 50 g tap water | 50.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **241** | | | **0.463** |
 | **Per serving (÷ 1)** | **≈ 241** raw input | | | **0.463** |
 

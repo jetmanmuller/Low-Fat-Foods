@@ -15,18 +15,18 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 60 g zucchini (43%), 1 small-medium russet (31%), 1/2 cup milk (22%) |
+| **Biggest fat contributors** | 60 g zucchini (43%), 1 small-medium russet (31%), 1/2 cup nonfat (skim) milk (122 g) (22%) |
 
 ## Ingredients
 
-- 1 small-medium russet, ~6 oz raw potatoes, russet (170 g)
+- 1 small-medium russet, ~6 oz raw russet potatoes (170 g)
 - 60 g zucchini, diced (replaces frozen broccoli)
-- 1/2 cup milk, nonfat (122 g)
+- 1/2 cup nonfat (skim) milk (122 g)
 - 1 Tbsp cornstarch (8 g)
 - scant 1/4 tsp garlic powder (0.5 g)
 - scant 1/4 tsp onion powder (0.5 g)
-- pinch (color) turmeric, ground (0.2 g)
-- pinch salt, table (0.4 g)
+- pinch (color) ground turmeric (0.2 g)
+- pinch table salt (0.4 g)
 
 ## Method
 
@@ -37,7 +37,7 @@
 
 ## Label checks (when shopping)
 
-- **1/2 cup milk** — fat free / skim, 0 g total fat
+- **1/2 cup nonfat (skim) milk (122 g)** — fat free / skim, 0 g total fat
 
 ## Auditor changes vs. the submitted version
 
@@ -57,14 +57,14 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 small-medium russet, ~6 oz raw potatoes, russet (170 g) | 170.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.136 |
+| 1 small-medium russet, ~6 oz raw russet potatoes (170 g) | 170.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.136 |
 | 60 g zucchini, diced (replaces frozen broccoli) | 60.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.192 |
-| 1/2 cup milk, nonfat (122 g) | 122.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.098 |
+| 1/2 cup nonfat (skim) milk (122 g) | 122.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.098 |
 | 1 Tbsp cornstarch (8 g) | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
 | scant 1/4 tsp garlic powder (0.5 g) | 0.5 | Spices, garlic powder (`02020`) | 0.73 | 0.004 |
 | scant 1/4 tsp onion powder (0.5 g) | 0.5 | Spices, onion powder (`02026`) | 1.04 | 0.005 |
-| pinch (color) turmeric, ground (0.2 g) | 0.2 | Spices, turmeric, ground (`02043`) | 3.25 | 0.007 |
-| pinch salt, table (0.4 g) | 0.4 | Salt, table (`02047`) | 0.00 | 0.000 |
+| pinch (color) ground turmeric (0.2 g) | 0.2 | Spices, turmeric, ground (`02043`) | 3.25 | 0.007 |
+| pinch table salt (0.4 g) | 0.4 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **362** | | | **0.445** |
 | **Per serving (÷ 1)** | **≈ 362** raw input | | | **0.445** |
 

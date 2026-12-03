@@ -15,16 +15,16 @@
 | **Proposed by** | Agent C (C27, v7 replacement of v6), C7-V6-M2 |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/73aab475-low-fat-foods/recipes/agent-C-v7-current-rules.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 100 g whole zucchini WITH skin (46%), 50 g carrots (17%), 60 g verified pasteurized egg whites (15%) |
+| **Biggest fat contributors** | 100 g whole zucchini WITH skin (46%), 50 g carrots; weighed RAW after washing/trimming (17%), 60 g verified pasteurized egg whites (15%) |
 
 ## Ingredients
 
 - 70 g plain mung-bean glass noodles, DRY dehydrated input
 - 100 g whole zucchini WITH skin, RAW; replaces cabbage
-- 50 g carrots, raw; weighed RAW after washing/trimming
-- 30 g onions, raw; peeled/rinsed, RAW edible input
-- 5 g ginger root, raw; peeled/rinsed, RAW edible input
-- 3 g garlic, raw; peeled/rinsed, RAW edible input
+- 50 g carrots; weighed RAW after washing/trimming
+- 30 g onions; peeled/rinsed, RAW edible input
+- 5 g fresh ginger; peeled/rinsed, RAW edible input
+- 3 g garlic; peeled/rinsed, RAW edible input
 - 10 g commercially PASTEURIZED bottled lime juice
 - 60 g verified pasteurized egg whites, weighed BEFORE cooking
 - 400 g potable water retained in dish; see starch preparation water note
@@ -65,10 +65,10 @@ Handling:
 |---|---:|---|---:|---:|
 | 70 g plain mung-bean glass noodles, DRY dehydrated input | 70.0 | Noodles, chinese, cellophane or long rice (mung beans), dehydrated (`16082`) | 0.06 | 0.042 |
 | 100 g whole zucchini WITH skin, RAW; replaces cabbage | 100.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.320 |
-| 50 g carrots, raw; weighed RAW after washing/trimming | 50.0 | Carrots, raw (`11124`) | 0.24 | 0.120 |
-| 30 g onions, raw; peeled/rinsed, RAW edible input | 30.0 | Onions, raw (`11282`) | 0.10 | 0.030 |
-| 5 g ginger root, raw; peeled/rinsed, RAW edible input | 5 | Ginger root, raw (`11216`) | 0.75 | 0.037 |
-| 3 g garlic, raw; peeled/rinsed, RAW edible input | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
+| 50 g carrots; weighed RAW after washing/trimming | 50.0 | Carrots, raw (`11124`) | 0.24 | 0.120 |
+| 30 g onions; peeled/rinsed, RAW edible input | 30.0 | Onions, raw (`11282`) | 0.10 | 0.030 |
+| 5 g fresh ginger; peeled/rinsed, RAW edible input | 5 | Ginger root, raw (`11216`) | 0.75 | 0.037 |
+| 3 g garlic; peeled/rinsed, RAW edible input | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
 | 10 g commercially PASTEURIZED bottled lime juice | 10.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.023 |
 | 60 g verified pasteurized egg whites, weighed BEFORE cooking | 60.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.102 |
 | 400 g potable water retained in dish; see starch preparation water note | 400.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |

@@ -15,15 +15,15 @@
 | **Proposed by** | Agent C (C16, v6 cooked), C-G2-N |
 | **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 30 g semolina (65%), 50 g apples (18%), 100 g milk (17%) |
+| **Biggest fat contributors** | 30 g semolina (65%), 50 g apples (18%), 100 g nonfat (skim) milk (17%) |
 
 ## Ingredients
 
 - 30 g semolina, enriched
-- 100 g milk, nonfat
-- 50 g apples, raw
-- 0.2 g cinnamon, ground
-- 150 g water, tap
+- 100 g nonfat (skim) milk
+- 50 g apples
+- 0.2 g ground cinnamon
+- 150 g tap water
 
 ## Method
 
@@ -32,7 +32,7 @@
 ## Label checks (when shopping)
 
 - **30 g semolina** — plain enriched (refined) semolina; weigh DRY
-- **100 g milk** — fat free / skim, 0 g total fat
+- **100 g nonfat (skim) milk** — fat free / skim, 0 g total fat
 
 ## Notes
 
@@ -55,10 +55,10 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 30 g semolina, enriched | 30.0 | Semolina, enriched (`20066`) | 1.05 | 0.315 |
-| 100 g milk, nonfat | 100.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.080 |
-| 50 g apples, raw | 50.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.085 |
-| 0.2 g cinnamon, ground | 0.2 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.002 |
-| 150 g water, tap | 150.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 100 g nonfat (skim) milk | 100.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.080 |
+| 50 g apples | 50.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.085 |
+| 0.2 g ground cinnamon | 0.2 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.002 |
+| 150 g tap water | 150.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **330** | | | **0.482** |
 | **Per serving (÷ 1)** | **≈ 330** raw input | | | **0.482** |
 

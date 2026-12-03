@@ -15,22 +15,22 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 cup whole-wheat flour (120 g) (51%), 1 1/3 cups nonfat Greek yogurt (340 g) (23%), 1/2 cup all-purpose flour wheat flour (10%) |
+| **Biggest fat contributors** | 1 cup whole-wheat flour (120 g) (51%), 1 1/3 cups nonfat Greek yogurt (340 g) (23%), 1/2 cup all-purpose flour (60 g) (10%) |
 
 ## Ingredients
 
 - 1 cup whole-wheat flour (120 g)
-- 1/2 cup all-purpose flour wheat flour, white (60 g)
-- 2 1/2 tsp leavening agents, baking powder (10 g)
-- 1 Tbsp sugars, granulated (12 g)
-- 1/4 tsp salt, table (1.5 g)
-- 1 1/2 cups milk, nonfat (360 g)
+- 1/2 cup all-purpose flour (60 g)
+- 2 1/2 tsp baking powder (10 g)
+- 1 Tbsp granulated sugar (12 g)
+- 1/4 tsp table salt (1.5 g)
+- 1 1/2 cups nonfat (skim) milk (360 g)
 - 3 large egg whites (99 g)
-- 1/4 cup applesauce, canned (60 g)
+- 1/4 cup canned applesauce (60 g)
 - 1 tsp vanilla extract (4 g)
 - 1 1/3 cups nonfat Greek yogurt (340 g) 🟡
-- 2 cups canned in juice pears, canned (496 g)
-- 1/4 cup syrups, maple (80 g)
+- 2 cups canned pears in juice (496 g)
+- 1/4 cup maple syrup (80 g)
 
 ## Method
 
@@ -42,9 +42,9 @@
 
 ## Label checks (when shopping)
 
-- **1 1/2 cups milk** — fat free / skim, 0 g total fat
+- **1 1/2 cups nonfat (skim) milk (360 g)** — fat free / skim, 0 g total fat
 - **3 large egg whites (99 g)** — 100% egg whites — never whole eggs or yolk
-- **2 cups canned in juice pears** — pears packed in 100% juice, 0 g fat
+- **2 cups canned pears in juice (496 g)** — pears packed in 100% juice, 0 g fat
 
 ## Notes
 
@@ -67,17 +67,17 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 cup whole-wheat flour (120 g) | 120.0 | Wheat flour, whole-grain (`20080`) | 2.50 | 3.000 |
-| 1/2 cup all-purpose flour wheat flour, white (60 g) | 60.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.588 |
-| 2 1/2 tsp leavening agents, baking powder (10 g) | 10.0 | Leavening agents, baking powder, double-acting, straight phosphate (`18370`) | 0.00 | 0.000 |
-| 1 Tbsp sugars, granulated (12 g) | 12.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1 1/2 cups milk, nonfat (360 g) | 360.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.288 |
+| 1/2 cup all-purpose flour (60 g) | 60.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.588 |
+| 2 1/2 tsp baking powder (10 g) | 10.0 | Leavening agents, baking powder, double-acting, straight phosphate (`18370`) | 0.00 | 0.000 |
+| 1 Tbsp granulated sugar (12 g) | 12.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 1/2 cups nonfat (skim) milk (360 g) | 360.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.288 |
 | 3 large egg whites (99 g) | 99.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.168 |
-| 1/4 cup applesauce, canned (60 g) | 60.0 | Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity) (`09019`) | 0.10 | 0.060 |
+| 1/4 cup canned applesauce (60 g) | 60.0 | Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity) (`09019`) | 0.10 | 0.060 |
 | 1 tsp vanilla extract (4 g) | 4 | Vanilla extract (`02050`) | 0.06 | 0.002 |
 | 1 1/3 cups nonfat Greek yogurt (340 g) | 340.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 1.326 |
-| 2 cups canned in juice pears, canned (496 g) | 496.0 | Pears, canned, juice pack, solids and liquids (`09254`) | 0.07 | 0.347 |
-| 1/4 cup syrups, maple (80 g) | 80.0 | Syrups, maple (`19353`) | 0.06 | 0.048 |
+| 2 cups canned pears in juice (496 g) | 496.0 | Pears, canned, juice pack, solids and liquids (`09254`) | 0.07 | 0.347 |
+| 1/4 cup maple syrup (80 g) | 80.0 | Syrups, maple (`19353`) | 0.06 | 0.048 |
 | **Whole batch** | **1642** | | | **5.828** |
 | **Per serving (÷ 4)** | **≈ 411** raw input | | | **1.457** |
 

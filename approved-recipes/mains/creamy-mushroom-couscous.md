@@ -15,18 +15,18 @@
 | **Proposed by** | Agent C (C16, v6 cooked), C-Q3-N |
 | **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 40 g couscous (49%), 40 g canned sliced mushrooms (22%), 100 g milk (15%) |
+| **Biggest fat contributors** | 40 g couscous (49%), 40 g canned sliced mushrooms (22%), 100 g nonfat (skim) milk (15%) |
 
 ## Ingredients
 
 - 40 g couscous, dry
 - 40 g canned sliced mushrooms, drained (weighed after draining)
-- 3 g garlic, raw
+- 3 g garlic
 - 0.4 g (about 0.75 tsp) dried parsley
-- 30 g onions, raw
-- 100 g milk, nonfat
-- 0.1 g pepper, black
-- 70 g water, tap
+- 30 g onions
+- 100 g nonfat (skim) milk
+- 0.1 g black pepper
+- 70 g tap water
 
 ## Method
 
@@ -34,7 +34,7 @@
 
 ## Label checks (when shopping)
 
-- **100 g milk** — fat free / skim, 0 g total fat
+- **100 g nonfat (skim) milk** — fat free / skim, 0 g total fat
 
 ## Auditor changes vs. the submitted version
 
@@ -64,12 +64,12 @@ Handling:
 |---|---:|---|---:|---:|
 | 40 g couscous, dry | 40.0 | Couscous, dry (`20028`) | 0.64 | 0.256 |
 | 40 g canned sliced mushrooms, drained (weighed after draining) | 40.0 | Mushrooms, canned, drained solids (`11264`) | 0.29 | 0.116 |
-| 3 g garlic, raw | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
+| 3 g garlic | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
 | 0.4 g (about 0.75 tsp) dried parsley | 0.4 | Spices, parsley, dried (`02029`) | 5.48 | 0.022 |
-| 30 g onions, raw | 30.0 | Onions, raw (`11282`) | 0.10 | 0.030 |
-| 100 g milk, nonfat | 100.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.080 |
-| 0.1 g pepper, black | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
-| 70 g water, tap | 70.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 30 g onions | 30.0 | Onions, raw (`11282`) | 0.10 | 0.030 |
+| 100 g nonfat (skim) milk | 100.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.080 |
+| 0.1 g black pepper | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
+| 70 g tap water | 70.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **284** | | | **0.522** |
 | **Per serving (÷ 1)** | **≈ 284** raw input | | | **0.522** |
 

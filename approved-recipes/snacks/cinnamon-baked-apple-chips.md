@@ -15,12 +15,12 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 medium apples (364 g) (97%), 1/2 tsp cinnamon (3%) |
+| **Biggest fat contributors** | 2 medium apples (364 g) (97%), 1/2 tsp ground cinnamon (1.3 g) (3%) |
 
 ## Ingredients
 
 - 2 medium apples (364 g)
-- 1/2 tsp cinnamon, ground (1.3 g)
+- 1/2 tsp ground cinnamon (1.3 g)
 
 ## Method
 
@@ -43,7 +43,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 2 medium apples (364 g) | 364.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.619 |
-| 1/2 tsp cinnamon, ground (1.3 g) | 1.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.016 |
+| 1/2 tsp ground cinnamon (1.3 g) | 1.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.016 |
 | **Whole batch** | **365** | | | **0.635** |
 | **Per serving (÷ 2)** | **≈ 183** raw input | | | **0.317** |
 

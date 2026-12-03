@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 160 g canned pineapple spears in juice (70%), 1/8 tsp chili powder (0.3 g) (23%), 1 tsp bottled lime juice (6%) |
+| **Biggest fat contributors** | 160 g canned pineapple spears in juice (70%), 1/8 tsp chili powder (0.3 g) (23%), 1 tsp bottled lime juice (5 g) (6%) |
 
 ## Ingredients
 
 - 160 g canned pineapple spears in juice, weighed WITH the juice before draining
-- 1 tsp bottled lime juice, canned or bottled (5 g)
+- 1 tsp bottled lime juice (5 g)
 - 1/8 tsp chili powder (0.3 g)
-- pinch salt, table (0.2 g)
+- pinch table salt (0.2 g)
 
 ## Method
 
@@ -46,9 +46,9 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 160 g canned pineapple spears in juice, weighed WITH the juice before draining | 160.0 | Pineapple, canned, juice pack, solids and liquids (`09268`) | 0.08 | 0.128 |
-| 1 tsp bottled lime juice, canned or bottled (5 g) | 5 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.012 |
+| 1 tsp bottled lime juice (5 g) | 5 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.012 |
 | 1/8 tsp chili powder (0.3 g) | 0.3 | Spices, chili powder (`02009`) | 14.28 | 0.043 |
-| pinch salt, table (0.2 g) | 0.2 | Salt, table (`02047`) | 0.00 | 0.000 |
+| pinch table salt (0.2 g) | 0.2 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **166** | | | **0.182** |
 | **Per serving (÷ 1)** | **≈ 166** raw input | | | **0.182** |
 

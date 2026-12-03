@@ -17,21 +17,21 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 corn tortillas (6-inch) (52 g) (65%), 1/2 cup canned (17%), 1/2 tomato (60 g) (5%) |
+| **Biggest fat contributors** | 2 corn tortillas (6-inch) (52 g) (65%), 1/2 cup canned black turtle beans with their liquid (130 g) (17%), 1/2 tomato (60 g) (5%) |
 
 ## Ingredients
 
 - 2 corn tortillas (6-inch) (52 g)
-- 1/2 cup canned, with liquid beans, black turtle (130 g)
-- 1 small sweet potato, raw (150 g)
+- 1/2 cup canned black turtle beans with their liquid (130 g)
+- 1 small sweet potato (150 g)
 - 1/2 tomato (60 g)
-- 2 Tbsp onions, raw (20 g)
-- 1/4 cup jarred salsa, ready-to-serve (60 g) 🟡
+- 2 Tbsp onions (20 g)
+- 1/4 cup jarred salsa (60 g) 🟡
 - 2 Tbsp fat-free sour cream (30 g) 🟡
-- 2 Tbsp shredded nonfat mozzarella cheese, mozzarella (20 g) 🟡
+- 2 Tbsp shredded nonfat mozzarella cheese (20 g) 🟡
 - 1/4 tsp chili powder (0.5 g)
-- 2 tsp bottled lime juice, canned or bottled (10 g)
-- 1/2 cup water, tap (120 g)
+- 2 tsp bottled lime juice (10 g)
+- 1/2 cup tap water (120 g)
 
 ## Method
 
@@ -40,7 +40,7 @@
 
 ## Label checks (when shopping)
 
-- **1/4 cup jarred salsa** — jarred salsa, 0 g fat, no oil in ingredient list
+- **1/4 cup jarred salsa (60 g)** — jarred salsa, 0 g fat, no oil in ingredient list
 - **2 Tbsp fat-free sour cream (30 g)** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)
 
 ## Notes
@@ -51,9 +51,9 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/4 cup jarred salsa, ready-to-serve (60 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
+- 1/4 cup jarred salsa (60 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
 - 2 Tbsp fat-free sour cream (30 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
-- 2 Tbsp shredded nonfat mozzarella cheese, mozzarella (20 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
+- 2 Tbsp shredded nonfat mozzarella cheese (20 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 
@@ -68,16 +68,16 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 2 corn tortillas (6-inch) (52 g) | 52.0 | Tortillas, ready-to-bake or -fry, corn (`18363`) | 2.85 | 1.482 |
-| 1/2 cup canned, with liquid beans, black turtle (130 g) | 130.0 | Beans, black turtle, mature seeds, canned (`16018`) | 0.29 | 0.377 |
-| 1 small sweet potato, raw (150 g) | 150.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.075 |
+| 1/2 cup canned black turtle beans with their liquid (130 g) | 130.0 | Beans, black turtle, mature seeds, canned (`16018`) | 0.29 | 0.377 |
+| 1 small sweet potato (150 g) | 150.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.075 |
 | 1/2 tomato (60 g) | 60.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.120 |
-| 2 Tbsp onions, raw (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
-| 1/4 cup jarred salsa, ready-to-serve (60 g) | 60.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.102 |
+| 2 Tbsp onions (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 1/4 cup jarred salsa (60 g) | 60.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.102 |
 | 2 Tbsp fat-free sour cream (30 g) | 30.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
-| 2 Tbsp shredded nonfat mozzarella cheese, mozzarella (20 g) | 20.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
+| 2 Tbsp shredded nonfat mozzarella cheese (20 g) | 20.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
 | 1/4 tsp chili powder (0.5 g) | 0.5 | Spices, chili powder (`02009`) | 14.28 | 0.071 |
-| 2 tsp bottled lime juice, canned or bottled (10 g) | 10.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.023 |
-| 1/2 cup water, tap (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 2 tsp bottled lime juice (10 g) | 10.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.023 |
+| 1/2 cup tap water (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **652** | | | **2.270** |
 | **Per serving (÷ 1)** | **≈ 652** raw input | | | **2.270** |
 

@@ -21,8 +21,8 @@
 
 - 3 medium beets (300 g)
 - 1 small red onion (100 g)
-- 2 Tbsp vinegar, balsamic (30 g)
-- pinch salt, table (0.5 g)
+- 2 Tbsp balsamic vinegar (30 g)
+- pinch table salt (0.5 g)
 
 ## Method
 
@@ -46,8 +46,8 @@ Handling:
 |---|---:|---|---:|---:|
 | 3 medium beets (300 g) | 300.0 | Beets, raw (`11080`) | 0.17 | 0.510 |
 | 1 small red onion (100 g) | 100.0 | Onions, raw (`11282`) | 0.10 | 0.100 |
-| 2 Tbsp vinegar, balsamic (30 g) | 30.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
-| pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 2 Tbsp balsamic vinegar (30 g) | 30.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
+| pinch table salt (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **430** | | | **0.610** |
 | **Per serving (÷ 2)** | **≈ 215** raw input | | | **0.305** |
 

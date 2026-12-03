@@ -21,10 +21,10 @@
 
 - 1 medium-large sweet potato (200 g)
 - 1/3 cup nonfat cottage cheese (85 g) 🟡
-- 1 tsp syrups, maple (5 g)
-- pinch cinnamon, ground (0.3 g)
+- 1 tsp maple syrup (5 g)
+- pinch ground cinnamon (0.3 g)
 - 3 large egg whites (99 g)
-- 2 Tbsp jarred salsa, ready-to-serve (30 g) 🟡
+- 2 Tbsp jarred salsa (30 g) 🟡
 
 ## Method
 
@@ -36,7 +36,7 @@
 
 - **1/3 cup nonfat cottage cheese (85 g)** — NONFAT (fat-free) cottage cheese, 0 g fat — 1% cottage cheese is about 1 g fat/100 g
 - **3 large egg whites (99 g)** — 100% egg whites — never whole eggs or yolk
-- **2 Tbsp jarred salsa** — jarred salsa, 0 g fat, no oil in ingredient list
+- **2 Tbsp jarred salsa (30 g)** — jarred salsa, 0 g fat, no oil in ingredient list
 
 ## Notes
 
@@ -47,7 +47,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 1/3 cup nonfat cottage cheese (85 g) — other ingredient: nonfat cottage cheese — a soft cheese; pasteurized, sealed, refrigerated tubs only (some neutropenic diets limit soft cheeses)
-- 2 Tbsp jarred salsa, ready-to-serve (30 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
+- 2 Tbsp jarred salsa (30 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
 
 Handling:
 
@@ -62,10 +62,10 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 medium-large sweet potato (200 g) | 200.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.100 |
 | 1/3 cup nonfat cottage cheese (85 g) | 85.0 | Cheese, cottage, nonfat, uncreamed, dry, large or small curd (`01014`) | 0.29 | 0.246 |
-| 1 tsp syrups, maple (5 g) | 5 | Syrups, maple (`19353`) | 0.06 | 0.003 |
-| pinch cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| 1 tsp maple syrup (5 g) | 5 | Syrups, maple (`19353`) | 0.06 | 0.003 |
+| pinch ground cinnamon (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | 3 large egg whites (99 g) | 99.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.168 |
-| 2 Tbsp jarred salsa, ready-to-serve (30 g) | 30.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.051 |
+| 2 Tbsp jarred salsa (30 g) | 30.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.051 |
 | **Whole batch** | **419** | | | **0.573** |
 | **Per serving (÷ 1)** | **≈ 419** raw input | | | **0.573** |
 

@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 1/2 Tbsp nonfat Greek yogurt (40 g) (46%), 1/12 of a cake (50 g) (44%), 1/2 cup canned peaches (11%) |
+| **Biggest fat contributors** | 2 1/2 Tbsp nonfat Greek yogurt (40 g) (46%), 1/12 of a cake (50 g) (44%), 1/2 cup canned peaches (120 g) (11%) |
 
 ## Ingredients
 
 - 1/12 of a cake (50 g)
-- 1/2 cup canned peaches, canned (120 g)
+- 1/2 cup canned peaches (120 g)
 - 2 1/2 Tbsp nonfat Greek yogurt (40 g) 🟡
-- 1 tsp sugars, granulated (4 g)
+- 1 tsp granulated sugar (4 g)
 - 1/4 tsp vanilla extract (1 g)
 
 ## Method
@@ -32,7 +32,7 @@
 ## Label checks (when shopping)
 
 - **1/12 of a cake (50 g)** — angel food mix whose ingredient list has no oil/shortening
-- **1/2 cup canned peaches** — peaches packed in 100% juice, 0 g fat
+- **1/2 cup canned peaches (120 g)** — peaches packed in 100% juice, 0 g fat
 
 ## Notes
 
@@ -54,9 +54,9 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1/12 of a cake (50 g) | 50.0 | Cake, angelfood, dry mix, prepared (`18088`) | 0.30 | 0.150 |
-| 1/2 cup canned peaches, canned (120 g) | 120.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.036 |
+| 1/2 cup canned peaches (120 g) | 120.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.036 |
 | 2 1/2 Tbsp nonfat Greek yogurt (40 g) | 40.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.156 |
-| 1 tsp sugars, granulated (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 tsp granulated sugar (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 1/4 tsp vanilla extract (1 g) | 1 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | **Whole batch** | **215** | | | **0.343** |
 | **Per serving (÷ 1)** | **≈ 215** raw input | | | **0.343** |

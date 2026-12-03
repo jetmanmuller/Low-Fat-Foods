@@ -19,10 +19,10 @@
 
 ## Ingredients
 
-- 200 g sweet potato, raw
+- 200 g sweet potato
 - 0.3 g rosemary, dried
 - 0.2 g paprika
-- 30 g water, tap
+- 30 g tap water
 
 ## Method
 
@@ -47,10 +47,10 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 200 g sweet potato, raw | 200.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.100 |
+| 200 g sweet potato | 200.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.100 |
 | 0.3 g rosemary, dried | 0.3 | Spices, rosemary, dried (`02036`) | 15.22 | 0.046 |
 | 0.2 g paprika | 0.2 | Spices, paprika (`02028`) | 12.89 | 0.026 |
-| 30 g water, tap | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 30 g tap water | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **230** | | | **0.171** |
 | **Per serving (÷ 1)** | **≈ 230** raw input | | | **0.171** |
 

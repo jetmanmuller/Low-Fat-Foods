@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 4 cups apple juice (95%), 4 thin slices ginger root (3%), 1/4 tsp cinnamon (1%) |
+| **Biggest fat contributors** | 4 cups bottled apple juice (948 g) (95%), 4 thin slices fresh ginger (6 g) (3%), 1/4 tsp ground cinnamon (0.65 g) (1%) |
 
 ## Ingredients
 
-- 4 cups apple juice, canned or bottled (948 g)
-- 1/4 tsp cinnamon, ground (0.65 g)
-- 4 thin slices ginger root, raw (6 g)
-- 2 strips zest orange peel, raw (4 g)
+- 4 cups bottled apple juice (948 g)
+- 1/4 tsp ground cinnamon (0.65 g)
+- 4 thin slices fresh ginger (6 g)
+- 2 strips orange zest (4 g)
 
 ## Method
 
@@ -32,7 +32,7 @@
 
 ## Label checks (when shopping)
 
-- **4 cups apple juice** — 100% apple juice, 0 g fat
+- **4 cups bottled apple juice (948 g)** — 100% apple juice, 0 g fat
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -49,10 +49,10 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 4 cups apple juice, canned or bottled (948 g) | 948.0 | Apple juice, canned or bottled, unsweetened, without added ascorbic acid (`09016`) | 0.13 | 1.232 |
-| 1/4 tsp cinnamon, ground (0.65 g) | 0.65 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
-| 4 thin slices ginger root, raw (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
-| 2 strips zest orange peel, raw (4 g) | 4 | Orange peel, raw (`09216`) | 0.20 | 0.008 |
+| 4 cups bottled apple juice (948 g) | 948.0 | Apple juice, canned or bottled, unsweetened, without added ascorbic acid (`09016`) | 0.13 | 1.232 |
+| 1/4 tsp ground cinnamon (0.65 g) | 0.65 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
+| 4 thin slices fresh ginger (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 2 strips orange zest (4 g) | 4 | Orange peel, raw (`09216`) | 0.20 | 0.008 |
 | **Whole batch** | **959** | | | **1.293** |
 | **Per serving (÷ 6)** | **≈ 160** raw input | | | **0.216** |
 

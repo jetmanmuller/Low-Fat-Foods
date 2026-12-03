@@ -15,15 +15,15 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 cup diced mangos (55%), 1 cup diced pineapple (17%), 1/4 cup diced peppers (10%) |
+| **Biggest fat contributors** | 1 cup diced mangos (165 g) (55%), 1 cup diced pineapple (165 g) (17%), 1/4 cup diced bell peppers (37 g) (10%) |
 
 ## Ingredients
 
-- 1 cup diced mangos, raw (165 g)
-- 1 cup diced pineapple, raw (165 g)
+- 1 cup diced mangos (165 g)
+- 1 cup diced pineapple (165 g)
 - 1/4 cup red onion (40 g)
-- 1/4 cup diced peppers, sweet (37 g)
-- 1 pepper peppers, jalapeno (14 g)
+- 1/4 cup diced bell peppers (37 g)
+- 1 jalapeño pepper (14 g)
 - 0.8 g (about 1.25 tsp) dried cilantro (coriander leaf)
 - 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g)
 
@@ -56,11 +56,11 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 cup diced mangos, raw (165 g) | 165.0 | Mangos, raw (`09176`) | 0.38 | 0.627 |
-| 1 cup diced pineapple, raw (165 g) | 165.0 | Pineapple, raw, all varieties (`09266`) | 0.12 | 0.198 |
+| 1 cup diced mangos (165 g) | 165.0 | Mangos, raw (`09176`) | 0.38 | 0.627 |
+| 1 cup diced pineapple (165 g) | 165.0 | Pineapple, raw, all varieties (`09266`) | 0.12 | 0.198 |
 | 1/4 cup red onion (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
-| 1/4 cup diced peppers, sweet (37 g) | 37.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.111 |
-| 1 pepper peppers, jalapeno (14 g) | 14.0 | Peppers, jalapeno, raw (`11979`) | 0.37 | 0.052 |
+| 1/4 cup diced bell peppers (37 g) | 37.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.111 |
+| 1 jalapeño pepper (14 g) | 14.0 | Peppers, jalapeno, raw (`11979`) | 0.37 | 0.052 |
 | 0.8 g (about 1.25 tsp) dried cilantro (coriander leaf) | 0.8 | Spices, coriander leaf, dried (`02012`) | 4.78 | 0.038 |
 | 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) | 30.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.069 |
 | **Whole batch** | **452** | | | **1.135** |

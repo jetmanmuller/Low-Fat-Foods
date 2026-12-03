@@ -15,11 +15,11 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 cup yogurt (69%), 76 g canned strawberries (31%) |
+| **Biggest fat contributors** | 1 cup plain yogurt (245 g) (69%), 76 g canned strawberries (31%) |
 
 ## Ingredients
 
-- 1 cup yogurt, plain (245 g) 🟡
+- 1 cup plain yogurt (245 g) 🟡
 - 1 Tbsp honey (21 g) 🟡
 - 76 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
 
@@ -32,7 +32,7 @@
 
 ## Label checks (when shopping)
 
-- **1 cup yogurt** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **1 cup plain yogurt (245 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
 
 ## Auditor changes vs. the submitted version
 
@@ -43,7 +43,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1 cup yogurt, plain (245 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+- 1 cup plain yogurt (245 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
 - 1 Tbsp honey (21 g) — other ingredient: raw/unpasteurized honey is a common neutropenia exclusion — buy pasteurized
 
 Handling:
@@ -56,7 +56,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 cup yogurt, plain (245 g) | 245.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.441 |
+| 1 cup plain yogurt (245 g) | 245.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.441 |
 | 1 Tbsp honey (21 g) | 21.0 | Honey (`19296`) | 0.00 | 0.000 |
 | 76 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 76.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.198 |
 | **Whole batch** | **342** | | | **0.639** |

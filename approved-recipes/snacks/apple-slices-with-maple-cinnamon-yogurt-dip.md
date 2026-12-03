@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/3 cup nonfat Greek yogurt (85 g) (51%), 1 medium apple (180 g) (47%), 2 tsp syrups (1%) |
+| **Biggest fat contributors** | 1/3 cup nonfat Greek yogurt (85 g) (51%), 1 medium apple (180 g) (47%), 2 tsp maple syrup (10 g) (1%) |
 
 ## Ingredients
 
 - 1 medium apple (180 g)
 - 1/3 cup nonfat Greek yogurt (85 g) 🟡
-- 2 tsp syrups, maple (10 g)
-- 1/8 tsp cinnamon, ground (0.3 g)
+- 2 tsp maple syrup (10 g)
+- 1/8 tsp ground cinnamon (0.3 g)
 
 ## Method
 
@@ -50,8 +50,8 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 medium apple (180 g) | 180.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.306 |
 | 1/3 cup nonfat Greek yogurt (85 g) | 85.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.331 |
-| 2 tsp syrups, maple (10 g) | 10.0 | Syrups, maple (`19353`) | 0.06 | 0.006 |
-| 1/8 tsp cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| 2 tsp maple syrup (10 g) | 10.0 | Syrups, maple (`19353`) | 0.06 | 0.006 |
+| 1/8 tsp ground cinnamon (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | **Whole batch** | **275** | | | **0.647** |
 | **Per serving (÷ 1)** | **≈ 275** raw input | | | **0.647** |
 

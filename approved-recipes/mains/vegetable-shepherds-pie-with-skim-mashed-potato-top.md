@@ -15,20 +15,20 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | ~5 medium (33%), 2 cups diced carrots (26%), ~3/4 cup peas (15%) |
+| **Biggest fat contributors** | ~5 medium (33%), 2 cups diced carrots (256 g) (26%), ~3/4 cup green peas (134 g) (15%) |
 
 ## Ingredients
 
-- 2 cups diced carrots, raw (256 g)
-- ~3/4 cup peas, green (134 g)
-- 1 cup onions, raw (160 g)
-- 1 cup celery, raw (101 g) 🟡
-- 2 Tbsp canned, paste (33 g)
-- 1/2 tsp thyme, dried (0.5 g)
-- 3/4 cup water, tap (180 g)
-- ~5 medium, peeled potatoes, white (800 g)
-- 1/2 cup milk, nonfat (122 g)
-- 1/2 tsp salt, table (3 g)
+- 2 cups diced carrots (256 g)
+- ~3/4 cup green peas (134 g)
+- 1 cup onions (160 g)
+- 1 cup celery (101 g) 🟡
+- 2 Tbsp canned tomato paste (33 g)
+- 1/2 tsp dried thyme (0.5 g)
+- 3/4 cup tap water (180 g)
+- ~5 medium, peeled white potatoes (800 g)
+- 1/2 cup nonfat (skim) milk (122 g)
+- 1/2 tsp table salt (3 g)
 
 ## Method
 
@@ -40,14 +40,14 @@
 
 ## Label checks (when shopping)
 
-- **2 Tbsp canned** — no-salt-added tomato paste, 0 g fat, no oil
-- **1/2 cup milk** — fat free / skim, 0 g total fat
+- **2 Tbsp canned tomato paste (33 g)** — no-salt-added tomato paste, 0 g fat, no oil
+- **1/2 cup nonfat (skim) milk (122 g)** — fat free / skim, 0 g total fat
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1 cup celery, raw (101 g) — borderline produce: grooved stalks — scrub with a brush
+- 1 cup celery (101 g) — borderline produce: grooved stalks — scrub with a brush
 
 Handling:
 
@@ -61,16 +61,16 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 2 cups diced carrots, raw (256 g) | 256.0 | Carrots, raw (`11124`) | 0.24 | 0.614 |
-| ~3/4 cup peas, green (134 g) | 134.0 | Peas, green, frozen, cooked, boiled, drained, without salt (`11313`) | 0.27 | 0.362 |
-| 1 cup onions, raw (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
-| 1 cup celery, raw (101 g) | 101.0 | Celery, raw (`11143`) | 0.17 | 0.172 |
-| 2 Tbsp canned, paste (33 g) | 33.0 | Tomato products, canned, paste, without salt added (`11546`) | 0.47 | 0.155 |
-| 1/2 tsp thyme, dried (0.5 g) | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |
-| 3/4 cup water, tap (180 g) | 180.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| ~5 medium, peeled potatoes, white (800 g) | 800.0 | Potatoes, white, flesh and skin, raw (`11354`) | 0.10 | 0.800 |
-| 1/2 cup milk, nonfat (122 g) | 122.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.098 |
-| 1/2 tsp salt, table (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 2 cups diced carrots (256 g) | 256.0 | Carrots, raw (`11124`) | 0.24 | 0.614 |
+| ~3/4 cup green peas (134 g) | 134.0 | Peas, green, frozen, cooked, boiled, drained, without salt (`11313`) | 0.27 | 0.362 |
+| 1 cup onions (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
+| 1 cup celery (101 g) | 101.0 | Celery, raw (`11143`) | 0.17 | 0.172 |
+| 2 Tbsp canned tomato paste (33 g) | 33.0 | Tomato products, canned, paste, without salt added (`11546`) | 0.47 | 0.155 |
+| 1/2 tsp dried thyme (0.5 g) | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |
+| 3/4 cup tap water (180 g) | 180.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| ~5 medium, peeled white potatoes (800 g) | 800.0 | Potatoes, white, flesh and skin, raw (`11354`) | 0.10 | 0.800 |
+| 1/2 cup nonfat (skim) milk (122 g) | 122.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.098 |
+| 1/2 tsp table salt (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **1790** | | | **2.398** |
 | **Per serving (÷ 6)** | **≈ 298** raw input | | | **0.400** |
 

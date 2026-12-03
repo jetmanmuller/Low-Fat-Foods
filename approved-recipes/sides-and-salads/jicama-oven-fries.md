@@ -19,10 +19,10 @@
 
 ## Ingredients
 
-- 1 medium jicama, peeled yambean (jicama), raw (500 g)
+- 1 medium jicama, peeled (jicama), raw (500 g)
 - 1/2 tsp garlic powder (1.6 g)
 - scant 1/4 tsp chili powder (0.5 g)
-- 1/4 tsp salt, table (1.5 g)
+- 1/4 tsp table salt (1.5 g)
 
 ## Method
 
@@ -44,10 +44,10 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 medium jicama, peeled yambean (jicama), raw (500 g) | 500.0 | Yambean (jicama), raw (`11603`) | 0.09 | 0.450 |
+| 1 medium jicama, peeled (jicama), raw (500 g) | 500.0 | Yambean (jicama), raw (`11603`) | 0.09 | 0.450 |
 | 1/2 tsp garlic powder (1.6 g) | 1.6 | Spices, garlic powder (`02020`) | 0.73 | 0.012 |
 | scant 1/4 tsp chili powder (0.5 g) | 0.5 | Spices, chili powder (`02009`) | 14.28 | 0.071 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **504** | | | **0.533** |
 | **Per serving (÷ 4)** | **≈ 126** raw input | | | **0.133** |
 

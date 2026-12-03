@@ -15,20 +15,20 @@
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 6 oz haddock fillet fish (34%), 3/4 cup canned tomatoes in juice (200 g) (22%), 1 small zucchini squash (21%) |
+| **Biggest fat contributors** | 6 oz haddock fillet (170 g) (34%), 3/4 cup canned tomatoes in juice (200 g) (22%), 1 small zucchini (150 g) (21%) |
 
 ## Ingredients
 
-- 6 oz haddock fillet fish, haddock (170 g) 🟡
+- 6 oz haddock fillet (170 g) 🟡
 - 2 medium red potatoes (250 g)
 - 3/4 cup canned tomatoes in juice (200 g)
-- 1 Tbsp, drained capers, canned (9 g) 🟡
-- 2 cloves garlic, raw (6 g)
-- 1/2 tsp oregano, dried (0.5 g)
-- 1 small zucchini squash, summer (150 g)
-- 2 tsp bottled lemon juice from concentrate, canned or bottled (10 g)
-- pinch salt, table (0.5 g)
-- pinch pepper, black (0.1 g)
+- 1 Tbsp, drained canned capers (9 g) 🟡
+- 2 cloves garlic (6 g)
+- 1/2 tsp dried oregano (0.5 g)
+- 1 small zucchini (150 g)
+- 2 tsp bottled lemon juice from concentrate (10 g)
+- pinch table salt (0.5 g)
+- pinch black pepper (0.1 g)
 
 ## Method
 
@@ -44,8 +44,8 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 6 oz haddock fillet fish, haddock (170 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
-- 1 Tbsp, drained capers, canned (9 g) — other ingredient: capers in brine are high in sodium; use an intact commercial jar and refrigerate after opening as the label directs; a sodium question for the care team (D55)
+- 6 oz haddock fillet (170 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+- 1 Tbsp, drained canned capers (9 g) — other ingredient: capers in brine are high in sodium; use an intact commercial jar and refrigerate after opening as the label directs; a sodium question for the care team (D55)
 
 Handling:
 
@@ -58,16 +58,16 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 6 oz haddock fillet fish, haddock (170 g) | 170.0 | Fish, haddock, raw (`15033`) | 0.45 | 0.765 |
+| 6 oz haddock fillet (170 g) | 170.0 | Fish, haddock, raw (`15033`) | 0.45 | 0.765 |
 | 2 medium red potatoes (250 g) | 250.0 | Potatoes, red, flesh and skin, raw (`11355`) | 0.14 | 0.350 |
 | 3/4 cup canned tomatoes in juice (200 g) | 200.0 | Tomatoes, red, ripe, canned, packed in tomato juice (`11531`) | 0.25 | 0.500 |
-| 1 Tbsp, drained capers, canned (9 g) | 9 | Capers, canned (`02054`) | 0.86 | 0.077 |
-| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
-| 1/2 tsp oregano, dried (0.5 g) | 0.5 | Spices, oregano, dried (`02027`) | 4.28 | 0.021 |
-| 1 small zucchini squash, summer (150 g) | 150.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.480 |
-| 2 tsp bottled lemon juice from concentrate, canned or bottled (10 g) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
-| pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| pinch pepper, black (0.1 g) | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
+| 1 Tbsp, drained canned capers (9 g) | 9 | Capers, canned (`02054`) | 0.86 | 0.077 |
+| 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1/2 tsp dried oregano (0.5 g) | 0.5 | Spices, oregano, dried (`02027`) | 4.28 | 0.021 |
+| 1 small zucchini (150 g) | 150.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.480 |
+| 2 tsp bottled lemon juice from concentrate (10 g) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
+| pinch table salt (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| pinch black pepper (0.1 g) | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
 | **Whole batch** | **796** | | | **2.234** |
 | **Per serving (÷ 1)** | **≈ 796** raw input | | | **2.234** |
 

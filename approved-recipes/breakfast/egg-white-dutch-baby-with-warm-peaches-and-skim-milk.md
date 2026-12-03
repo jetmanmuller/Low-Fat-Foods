@@ -15,18 +15,18 @@
 | **Proposed by** | Agent B (B20, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/9a3487b/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/4 cup flour wheat flour (37%), 1 1/2 cups (1/2 cup in the batter (37%), 3 large egg whites (99 g) (21%) |
+| **Biggest fat contributors** | 1/4 cup flour (30 g) (37%), 1 1/2 cups (1/2 cup in the batter (37%), 3 large egg whites (99 g) (21%) |
 
 ## Ingredients
 
-- 1/4 cup flour wheat flour, white (30 g)
+- 1/4 cup flour (30 g)
 - 3 large egg whites (99 g)
-- 1 1/2 cups (1/2 cup in the batter, 1 cup to drink) milk, nonfat (365 g)
-- 1 tsp sugars, granulated (4 g)
+- 1 1/2 cups (1/2 cup in the batter, 1 cup to drink) nonfat (skim) milk (365 g)
+- 1 tsp granulated sugar (4 g)
 - 1/2 tsp vanilla extract (2 g)
-- pinch salt, table (0.3 g)
-- 1/2 cup canned, with juice peaches, canned (124 g)
-- 2 tsp sugars, powdered (5 g)
+- pinch table salt (0.3 g)
+- 1/2 cup canned peaches with juice (124 g)
+- 2 tsp powdered sugar (5 g)
 
 ## Method
 
@@ -38,7 +38,7 @@
 
 - **3 large egg whites (99 g)** — 100% egg whites — never whole eggs or yolk
 - **1 1/2 cups (1/2 cup in the batter** — fat free / skim, 0 g total fat
-- **1/2 cup canned** — peaches packed in 100% juice, 0 g fat
+- **1/2 cup canned peaches with juice (124 g)** — peaches packed in 100% juice, 0 g fat
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -54,14 +54,14 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1/4 cup flour wheat flour, white (30 g) | 30.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.294 |
+| 1/4 cup flour (30 g) | 30.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.294 |
 | 3 large egg whites (99 g) | 99.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.168 |
-| 1 1/2 cups (1/2 cup in the batter, 1 cup to drink) milk, nonfat (365 g) | 365.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.292 |
-| 1 tsp sugars, granulated (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 1/2 cups (1/2 cup in the batter, 1 cup to drink) nonfat (skim) milk (365 g) | 365.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.292 |
+| 1 tsp granulated sugar (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 1/2 tsp vanilla extract (2 g) | 2 | Vanilla extract (`02050`) | 0.06 | 0.001 |
-| pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/2 cup canned, with juice peaches, canned (124 g) | 124.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.037 |
-| 2 tsp sugars, powdered (5 g) | 5 | Sugars, powdered (`19336`) | 0.00 | 0.000 |
+| pinch table salt (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 cup canned peaches with juice (124 g) | 124.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.037 |
+| 2 tsp powdered sugar (5 g) | 5 | Sugars, powdered (`19336`) | 0.00 | 0.000 |
 | **Whole batch** | **629** | | | **0.793** |
 | **Per serving (÷ 1)** | **≈ 629** raw input | | | **0.793** |
 

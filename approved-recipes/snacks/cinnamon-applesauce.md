@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 6 medium apples (98%), 1/2 tsp cinnamon (2%), 1 Tbsp bottled lemon juice (commercially pasteurized (1%) |
+| **Biggest fat contributors** | 6 medium apples (98%), 1/2 tsp ground cinnamon (1.3 g) (2%), 1 Tbsp bottled lemon juice (commercially pasteurized (1%) |
 
 ## Ingredients
 
 - 6 medium apples, peeled (800 g)
 - 1/2 cup water (120 g)
 - 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g)
-- 1/2 tsp cinnamon, ground (1.3 g)
+- 1/2 tsp ground cinnamon (1.3 g)
 
 ## Method
 
@@ -54,7 +54,7 @@ Handling:
 | 6 medium apples, peeled (800 g) | 800.0 | Apples, raw, without skin (`09004`) | 0.13 | 1.040 |
 | 1/2 cup water (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
-| 1/2 tsp cinnamon, ground (1.3 g) | 1.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.016 |
+| 1/2 tsp ground cinnamon (1.3 g) | 1.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.016 |
 | **Whole batch** | **936** | | | **1.067** |
 | **Per serving (÷ 6)** | **≈ 156** raw input | | | **0.178** |
 

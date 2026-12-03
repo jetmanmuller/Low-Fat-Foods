@@ -22,11 +22,11 @@
 ## Ingredients
 
 - scant 1/3 cup dry oats (25 g)
-- 1 cup water, tap (240 g)
+- 1 cup tap water (240 g)
 - 1/2 large apple (100 g)
-- 1 Tbsp raisins, seedless (10 g) 🟡
-- 1/4 tsp cinnamon, ground (0.5 g)
-- pinch salt, table (0.3 g)
+- 1 Tbsp seedless raisins (10 g) 🟡
+- 1/4 tsp ground cinnamon (0.5 g)
+- pinch table salt (0.3 g)
 - 1/3 cup nonfat Greek yogurt (85 g) 🟡
 
 ## Method
@@ -46,7 +46,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1 Tbsp raisins, seedless (10 g) — other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
+- 1 Tbsp seedless raisins (10 g) — other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
 - 1/3 cup nonfat Greek yogurt (85 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
 
 Handling:
@@ -61,11 +61,11 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | scant 1/3 cup dry oats (25 g) | 25.0 | Cereals, oats, regular and quick, not fortified, dry (`08120`) | 6.52 | 1.630 |
-| 1 cup water, tap (240 g) | 240.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1 cup tap water (240 g) | 240.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 1/2 large apple (100 g) | 100.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.170 |
-| 1 Tbsp raisins, seedless (10 g) | 10.0 | Raisins, seedless (`09298`) | 0.46 | 0.046 |
-| 1/4 tsp cinnamon, ground (0.5 g) | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
-| pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 Tbsp seedless raisins (10 g) | 10.0 | Raisins, seedless (`09298`) | 0.46 | 0.046 |
+| 1/4 tsp ground cinnamon (0.5 g) | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
+| pinch table salt (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/3 cup nonfat Greek yogurt (85 g) | 85.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.331 |
 | **Whole batch** | **461** | | | **2.184** |
 | **Per serving (÷ 1)** | **≈ 461** raw input | | | **2.184** |

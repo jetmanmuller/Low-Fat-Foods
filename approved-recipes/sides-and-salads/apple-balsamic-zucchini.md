@@ -15,15 +15,15 @@
 | **Proposed by** | Agent C (C27, v7 replacement of v6), C7-V6-G4 |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/73aab475-low-fat-foods/recipes/agent-C-v7-current-rules.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 150 g whole zucchini WITH skin (77%), 70 g apples (19%), 20 g onions (3%) |
+| **Biggest fat contributors** | 150 g whole zucchini WITH skin (77%), 70 g apples (19%), 20 g onions; peeled/rinsed (3%) |
 
 ## Ingredients
 
 - 150 g whole zucchini WITH skin, RAW; replaces red cabbage
-- 70 g apples, raw, with skin; weighed RAW after washing/trimming
-- 20 g onions, raw; peeled/rinsed, RAW edible input
-- 10 g vinegar, balsamic
-- 0.2 g spices, cinnamon, ground; packaged DRIED seasoning
+- 70 g apples, with skin; weighed RAW after washing/trimming
+- 20 g onions; peeled/rinsed, RAW edible input
+- 10 g balsamic vinegar
+- 0.2 g spices, ground cinnamon; packaged DRIED seasoning
 - 60 g potable water retained in dish; see starch preparation water note
 
 ## Method
@@ -51,10 +51,10 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 150 g whole zucchini WITH skin, RAW; replaces red cabbage | 150.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.480 |
-| 70 g apples, raw, with skin; weighed RAW after washing/trimming | 70.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.119 |
-| 20 g onions, raw; peeled/rinsed, RAW edible input | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
-| 10 g vinegar, balsamic | 10.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
-| 0.2 g spices, cinnamon, ground; packaged DRIED seasoning | 0.2 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.002 |
+| 70 g apples, with skin; weighed RAW after washing/trimming | 70.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.119 |
+| 20 g onions; peeled/rinsed, RAW edible input | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 10 g balsamic vinegar | 10.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
+| 0.2 g spices, ground cinnamon; packaged DRIED seasoning | 0.2 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.002 |
 | 60 g potable water retained in dish; see starch preparation water note | 60.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **310** | | | **0.621** |
 | **Per serving (÷ 1)** | **≈ 310** raw input | | | **0.621** |

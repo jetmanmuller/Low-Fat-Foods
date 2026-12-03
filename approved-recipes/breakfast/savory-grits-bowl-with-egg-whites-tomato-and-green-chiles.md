@@ -15,19 +15,19 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/4 cup dry grits corn grits (45%), 1/4 cup canned black beans (21%), 1 medium (15%) |
+| **Biggest fat contributors** | 1/4 cup dry white corn grits (40 g) (45%), 1/4 cup canned black beans (21%), 1 medium (15%) |
 
 ## Ingredients
 
-- 1/4 cup dry grits corn grits, white (40 g)
-- 3/4 cup water, tap (180 g)
-- 1/2 cup milk, nonfat (120 g)
+- 1/4 cup dry white corn grits (40 g)
+- 3/4 cup tap water (180 g)
+- 1/2 cup nonfat (skim) milk (120 g)
 - 3 large egg whites (99 g)
-- 1 medium, diced tomatoes, red (120 g)
+- 1 medium, diced tomatoes (120 g)
 - 2 Tbsp canned diced green chiles WITH their liquid (30 g)
 - 1/4 cup canned black beans, drained (60 g weighed after draining; counted at the cooked black-bean value as a drained-bean proxy)
-- 3 Tbsp shredded nonfat mozzarella cheese, mozzarella (20 g) 🟡
-- pinch salt, table (0.5 g)
+- 3 Tbsp shredded nonfat mozzarella cheese (20 g) 🟡
+- pinch table salt (0.5 g)
 
 ## Method
 
@@ -37,7 +37,7 @@
 
 ## Label checks (when shopping)
 
-- **1/2 cup milk** — fat free / skim, 0 g total fat
+- **1/2 cup nonfat (skim) milk (120 g)** — fat free / skim, 0 g total fat
 - **3 large egg whites (99 g)** — 100% egg whites — never whole eggs or yolk
 
 ## Auditor changes vs. the submitted version
@@ -52,7 +52,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 3 Tbsp shredded nonfat mozzarella cheese, mozzarella (20 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
+- 3 Tbsp shredded nonfat mozzarella cheese (20 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 
@@ -67,15 +67,15 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1/4 cup dry grits corn grits, white (40 g) | 40.0 | Cereals, corn grits, white, regular and quick, enriched, dry (`08090`) | 1.75 | 0.700 |
-| 3/4 cup water, tap (180 g) | 180.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1/2 cup milk, nonfat (120 g) | 120.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.096 |
+| 1/4 cup dry white corn grits (40 g) | 40.0 | Cereals, corn grits, white, regular and quick, enriched, dry (`08090`) | 1.75 | 0.700 |
+| 3/4 cup tap water (180 g) | 180.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1/2 cup nonfat (skim) milk (120 g) | 120.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.096 |
 | 3 large egg whites (99 g) | 99.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.168 |
-| 1 medium, diced tomatoes, red (120 g) | 120.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.240 |
+| 1 medium, diced tomatoes (120 g) | 120.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.240 |
 | 2 Tbsp canned diced green chiles WITH their liquid (30 g) | 30.0 | Peppers, hot chili, green, canned, pods, excluding seeds, solids and liquids (`11329`) | 0.10 | 0.030 |
 | 1/4 cup canned black beans, drained (60 g weighed after draining; counted at the cooked black-bean value as a drained-bean proxy) | 60.0 | Beans, black, mature seeds, cooked, boiled, without salt (`16015`) | 0.54 | 0.324 |
-| 3 Tbsp shredded nonfat mozzarella cheese, mozzarella (20 g) | 20.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
-| pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 3 Tbsp shredded nonfat mozzarella cheese (20 g) | 20.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
+| pinch table salt (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **670** | | | **1.558** |
 | **Per serving (÷ 1)** | **≈ 670** raw input | | | **1.558** |
 

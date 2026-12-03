@@ -15,12 +15,12 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 medium russets potatoes (54%), 2 Tbsp + 2 tsp no-salt-added tomato paste (42 g) (33%), scant 1/4 tsp paprika (0.5 g) (11%) |
+| **Biggest fat contributors** | 2 medium russet potatoes (400 g) (54%), 2 Tbsp + 2 tsp no-salt-added tomato paste (42 g) (33%), scant 1/4 tsp paprika (0.5 g) (11%) |
 
 ## Ingredients
 
-- 2 medium russets potatoes, russet (400 g)
-- 1/4 tsp salt, table (1.5 g)
+- 2 medium russet potatoes (400 g)
+- 1/4 tsp table salt (1.5 g)
 - 1/2 tsp garlic powder (1.6 g)
 - scant 1/4 tsp paprika (0.5 g)
 - 2 Tbsp + 2 tsp no-salt-added tomato paste (42 g)
@@ -60,8 +60,8 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 2 medium russets potatoes, russet (400 g) | 400.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.320 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 2 medium russet potatoes (400 g) | 400.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.320 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/2 tsp garlic powder (1.6 g) | 1.6 | Spices, garlic powder (`02020`) | 0.73 | 0.012 |
 | scant 1/4 tsp paprika (0.5 g) | 0.5 | Spices, paprika (`02028`) | 12.89 | 0.064 |
 | 2 Tbsp + 2 tsp no-salt-added tomato paste (42 g) | 42.0 | Tomato products, canned, paste, without salt added (`11546`) | 0.47 | 0.197 |

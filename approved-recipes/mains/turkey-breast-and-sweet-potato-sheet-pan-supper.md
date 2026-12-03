@@ -17,18 +17,18 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 oz raw turkey breast (90 g) (78%), 1 small zucchini squash (14%), 1 medium-large sweet potato (5%) |
+| **Biggest fat contributors** | 3 oz raw turkey breast (90 g) (78%), 1 small zucchini (120 g) (14%), 1 medium-large sweet potato (250 g) (5%) |
 
 ## Ingredients
 
 - 3 oz raw turkey breast (90 g) 🟡
-- 1 medium-large sweet potato, raw (250 g)
-- 1 small zucchini squash, summer (120 g)
+- 1 medium-large sweet potato (250 g)
+- 1 small zucchini (120 g)
 - 1/8 tsp paprika (0.3 g)
-- 1/4 tsp thyme, dried (0.3 g)
+- 1/4 tsp dried thyme (0.3 g)
 - scant 1/4 tsp garlic powder (0.5 g)
-- pinch pepper, black (0.2 g)
-- scant 1/4 tsp salt, table (1 g)
+- pinch black pepper (0.2 g)
+- scant 1/4 tsp table salt (1 g)
 
 ## Method
 
@@ -56,13 +56,13 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 3 oz raw turkey breast (90 g) | 90.0 | Turkey, retail parts, breast, meat only, raw (`05710`) | 2.33 | 2.097 |
-| 1 medium-large sweet potato, raw (250 g) | 250.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.125 |
-| 1 small zucchini squash, summer (120 g) | 120.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.384 |
+| 1 medium-large sweet potato (250 g) | 250.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.125 |
+| 1 small zucchini (120 g) | 120.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.384 |
 | 1/8 tsp paprika (0.3 g) | 0.3 | Spices, paprika (`02028`) | 12.89 | 0.039 |
-| 1/4 tsp thyme, dried (0.3 g) | 0.3 | Spices, thyme, dried (`02042`) | 7.43 | 0.022 |
+| 1/4 tsp dried thyme (0.3 g) | 0.3 | Spices, thyme, dried (`02042`) | 7.43 | 0.022 |
 | scant 1/4 tsp garlic powder (0.5 g) | 0.5 | Spices, garlic powder (`02020`) | 0.73 | 0.004 |
-| pinch pepper, black (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
-| scant 1/4 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
+| pinch black pepper (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
+| scant 1/4 tsp table salt (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **462** | | | **2.677** |
 | **Per serving (÷ 1)** | **≈ 462** raw input | | | **2.677** |
 

@@ -15,13 +15,13 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 4 cups cubed watermelon (93%), 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) (7%) |
+| **Biggest fat contributors** | 4 cups cubed watermelon (600 g) (93%), 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) (7%) |
 
 ## Ingredients
 
-- 4 cups cubed watermelon, raw (600 g) 🟡
+- 4 cups cubed watermelon (600 g) 🟡
 - 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g)
-- 2 Tbsp sugars, granulated (25 g)
+- 2 Tbsp granulated sugar (25 g)
 
 ## Method
 
@@ -38,7 +38,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 4 cups cubed watermelon, raw (600 g) — borderline produce: smooth rind — scrub before cutting
+- 4 cups cubed watermelon (600 g) — borderline produce: smooth rind — scrub before cutting
 
 Handling:
 
@@ -50,9 +50,9 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 4 cups cubed watermelon, raw (600 g) | 600.0 | Watermelon, raw (`09326`) | 0.15 | 0.900 |
+| 4 cups cubed watermelon (600 g) | 600.0 | Watermelon, raw (`09326`) | 0.15 | 0.900 |
 | 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) | 30.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.069 |
-| 2 Tbsp sugars, granulated (25 g) | 25.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 2 Tbsp granulated sugar (25 g) | 25.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | **Whole batch** | **655** | | | **0.969** |
 | **Per serving (÷ 6)** | **≈ 109** raw input | | | **0.162** |
 

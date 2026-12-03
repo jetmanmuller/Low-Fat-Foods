@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 medium (48%), 1 cup sauerkraut (26%), 1 small (16%) |
+| **Biggest fat contributors** | 3 medium (48%), 1 cup canned sauerkraut (240 g) (26%), 1 small (16%) |
 
 ## Ingredients
 
-- 3 medium, diced potatoes, red (450 g)
-- 1 cup sauerkraut, canned (240 g) 🟡
-- 1 small, sliced onions, raw (120 g)
-- 1 small, diced apples, raw (120 g)
-- 1/8 tsp pepper, black (0.3 g)
-- 1/2 cup, divided water, tap (120 g)
+- 3 medium, diced red potatoes (450 g)
+- 1 cup canned sauerkraut (240 g) 🟡
+- 1 small, sliced onions (120 g)
+- 1 small, diced apples (120 g)
+- 1/8 tsp black pepper (0.3 g)
+- 1/2 cup, divided tap water (120 g)
 
 ## Method
 
@@ -37,7 +37,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1 cup sauerkraut, canned (240 g) — other ingredient: canned (heat-processed) sauerkraut only; refrigerated live-culture sauerkraut is a different product; high in sodium (D55)
+- 1 cup canned sauerkraut (240 g) — other ingredient: canned (heat-processed) sauerkraut only; refrigerated live-culture sauerkraut is a different product; high in sodium (D55)
 
 Handling:
 
@@ -50,12 +50,12 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 3 medium, diced potatoes, red (450 g) | 450.0 | Potatoes, red, flesh and skin, raw (`11355`) | 0.14 | 0.630 |
-| 1 cup sauerkraut, canned (240 g) | 240.0 | Sauerkraut, canned, solids and liquids (`11439`) | 0.14 | 0.336 |
-| 1 small, sliced onions, raw (120 g) | 120.0 | Onions, raw (`11282`) | 0.10 | 0.120 |
-| 1 small, diced apples, raw (120 g) | 120.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.204 |
-| 1/8 tsp pepper, black (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
-| 1/2 cup, divided water, tap (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 3 medium, diced red potatoes (450 g) | 450.0 | Potatoes, red, flesh and skin, raw (`11355`) | 0.14 | 0.630 |
+| 1 cup canned sauerkraut (240 g) | 240.0 | Sauerkraut, canned, solids and liquids (`11439`) | 0.14 | 0.336 |
+| 1 small, sliced onions (120 g) | 120.0 | Onions, raw (`11282`) | 0.10 | 0.120 |
+| 1 small, diced apples (120 g) | 120.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.204 |
+| 1/8 tsp black pepper (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
+| 1/2 cup, divided tap water (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **1050** | | | **1.300** |
 | **Per serving (÷ 4)** | **≈ 263** raw input | | | **0.325** |
 

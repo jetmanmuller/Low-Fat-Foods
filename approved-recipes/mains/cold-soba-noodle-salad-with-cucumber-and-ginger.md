@@ -15,18 +15,18 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 6 oz dry soba noodles (69%), 1 cup julienned cucumber (12%), 1/2 cup julienned carrots (9%) |
+| **Biggest fat contributors** | 6 oz dry Japanese soba noodles (170 g) (69%), 1 cup julienned cucumber (12%), 1/2 cup julienned carrots (64 g) (9%) |
 
 ## Ingredients
 
-- 6 oz dry soba noodles, japanese (170 g)
+- 6 oz dry Japanese soba noodles (170 g)
 - 1 cup julienned cucumber, washed and peeled (133 g)
-- 1/2 cup julienned carrots, raw (64 g)
-- 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) 🟡
+- 1/2 cup julienned carrots (64 g)
+- 1/4 cup scallions (includes tops and bulb) (25 g) 🟡
 - 2 Tbsp low-sodium soy sauce (32 g)
-- 2 Tbsp vinegar, cider (30 g)
-- 2 tsp sugars, granulated (8 g)
-- 1 Tbsp grated ginger root, raw (6 g)
+- 2 Tbsp cider vinegar (30 g)
+- 2 tsp granulated sugar (8 g)
+- 1 Tbsp grated fresh ginger (6 g)
 
 ## Method
 
@@ -49,7 +49,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
+- 1/4 cup scallions (includes tops and bulb) (25 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
 
 Handling:
 
@@ -61,14 +61,14 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 6 oz dry soba noodles, japanese (170 g) | 170.0 | Noodles, japanese, soba, dry (`20114`) | 0.71 | 1.207 |
+| 6 oz dry Japanese soba noodles (170 g) | 170.0 | Noodles, japanese, soba, dry (`20114`) | 0.71 | 1.207 |
 | 1 cup julienned cucumber, washed and peeled (133 g) | 133.0 | Cucumber, peeled, raw (`11206`) | 0.16 | 0.213 |
-| 1/2 cup julienned carrots, raw (64 g) | 64.0 | Carrots, raw (`11124`) | 0.24 | 0.154 |
-| 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
+| 1/2 cup julienned carrots (64 g) | 64.0 | Carrots, raw (`11124`) | 0.24 | 0.154 |
+| 1/4 cup scallions (includes tops and bulb) (25 g) | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
 | 2 Tbsp low-sodium soy sauce (32 g) | 32.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.096 |
-| 2 Tbsp vinegar, cider (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 2 tsp sugars, granulated (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1 Tbsp grated ginger root, raw (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 2 Tbsp cider vinegar (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 2 tsp granulated sugar (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 Tbsp grated fresh ginger (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
 | **Whole batch** | **468** | | | **1.762** |
 | **Per serving (÷ 4)** | **≈ 117** raw input | | | **0.440** |
 

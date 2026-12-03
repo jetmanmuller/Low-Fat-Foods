@@ -15,19 +15,19 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3/4 cup raw (weighed DRY) rice (49%), 227 g canned sliced mushrooms (37%), 1/2 cup milk (5%) |
+| **Biggest fat contributors** | 3/4 cup raw (weighed DRY) white rice (150 g) (49%), 227 g canned sliced mushrooms (37%), 1/2 cup nonfat (skim) milk (122 g) (5%) |
 
 ## Ingredients
 
-- 3/4 cup raw (weighed DRY) rice, white (150 g)
+- 3/4 cup raw (weighed DRY) white rice (150 g)
 - 227 g canned sliced mushrooms, drained (weighed after draining)
-- 1/2 cup chopped onions, raw (80 g)
-- 2 cloves garlic, raw (6 g)
-- 1/2 tsp thyme, dried (0.5 g)
-- 1/2 cup milk, nonfat (122 g)
-- 1/8 tsp pepper, black (0.3 g)
-- 1/4 tsp salt, table (1.5 g)
-- 3 cups, hot, divided water, tap (720 g)
+- 1/2 cup chopped onions (80 g)
+- 2 cloves garlic (6 g)
+- 1/2 tsp dried thyme (0.5 g)
+- 1/2 cup nonfat (skim) milk (122 g)
+- 1/8 tsp black pepper (0.3 g)
+- 1/4 tsp table salt (1.5 g)
+- 3 cups, hot, divided tap water (720 g)
 
 ## Method
 
@@ -39,7 +39,7 @@
 
 ## Label checks (when shopping)
 
-- **1/2 cup milk** — fat free / skim, 0 g total fat
+- **1/2 cup nonfat (skim) milk (122 g)** — fat free / skim, 0 g total fat
 
 ## Auditor changes vs. the submitted version
 
@@ -61,15 +61,15 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 3/4 cup raw (weighed DRY) rice, white (150 g) | 150.0 | Rice, white, medium-grain, raw, enriched (`20050`) | 0.58 | 0.870 |
+| 3/4 cup raw (weighed DRY) white rice (150 g) | 150.0 | Rice, white, medium-grain, raw, enriched (`20050`) | 0.58 | 0.870 |
 | 227 g canned sliced mushrooms, drained (weighed after draining) | 227.0 | Mushrooms, canned, drained solids (`11264`) | 0.29 | 0.658 |
-| 1/2 cup chopped onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
-| 1/2 tsp thyme, dried (0.5 g) | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |
-| 1/2 cup milk, nonfat (122 g) | 122.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.098 |
-| 1/8 tsp pepper, black (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 3 cups, hot, divided water, tap (720 g) | 720.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1/2 cup chopped onions (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
+| 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1/2 tsp dried thyme (0.5 g) | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |
+| 1/2 cup nonfat (skim) milk (122 g) | 122.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.098 |
+| 1/8 tsp black pepper (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 3 cups, hot, divided tap water (720 g) | 720.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **1307** | | | **1.783** |
 | **Per serving (÷ 4)** | **≈ 327** raw input | | | **0.446** |
 

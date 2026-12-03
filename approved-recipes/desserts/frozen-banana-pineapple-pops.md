@@ -15,13 +15,13 @@
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 medium bananas (236 g) (70%), 1 cup canned in juice pineapple (17%), 1/2 cup pineapple juice (13%) |
+| **Biggest fat contributors** | 2 medium bananas (236 g) (70%), 1 cup canned pineapple in juice (240 g) (17%), 1/2 cup pinebottled apple juice (120 g) (13%) |
 
 ## Ingredients
 
 - 2 medium bananas (236 g)
-- 1 cup canned in juice pineapple, canned (240 g)
-- 1/2 cup pineapple juice, canned or bottled (120 g)
+- 1 cup canned pineapple in juice (240 g)
+- 1/2 cup pinebottled apple juice (120 g)
 
 ## Method
 
@@ -31,7 +31,7 @@
 
 ## Label checks (when shopping)
 
-- **1 cup canned in juice pineapple** — pineapple packed in 100% juice, 0 g fat
+- **1 cup canned pineapple in juice (240 g)** — pineapple packed in 100% juice, 0 g fat
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -48,8 +48,8 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 2 medium bananas (236 g) | 236.0 | Bananas, raw (`09040`) | 0.33 | 0.779 |
-| 1 cup canned in juice pineapple, canned (240 g) | 240.0 | Pineapple, canned, juice pack, solids and liquids (`09268`) | 0.08 | 0.192 |
-| 1/2 cup pineapple juice, canned or bottled (120 g) | 120.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.144 |
+| 1 cup canned pineapple in juice (240 g) | 240.0 | Pineapple, canned, juice pack, solids and liquids (`09268`) | 0.08 | 0.192 |
+| 1/2 cup pinebottled apple juice (120 g) | 120.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.144 |
 | **Whole batch** | **596** | | | **1.115** |
 | **Per serving (÷ 4)** | **≈ 149** raw input | | | **0.279** |
 

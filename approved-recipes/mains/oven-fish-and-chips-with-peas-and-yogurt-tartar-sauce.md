@@ -15,20 +15,20 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 6 oz haddock fillet fish (35%), 1/2 cup canned (35%), 1 large russet potatoes (11%) |
+| **Biggest fat contributors** | 6 oz haddock fillet (170 g) (35%), 1/2 cup canned (35%), 1 large russet potatoes (300 g) (11%) |
 
 ## Ingredients
 
-- 6 oz haddock fillet fish, haddock (170 g) 🟡
+- 6 oz haddock fillet (170 g) 🟡
 - 1 large egg white (33 g)
-- 3/4 cup, crushed cereals ready-to-eat, kellogg (20 g)
-- 1 large russet potatoes, russet (300 g)
+- 3/4 cup, crushed plain corn flakes (20 g)
+- 1 large russet potatoes (300 g)
 - 1/8 tsp paprika (0.3 g)
-- scant 1/4 tsp salt, table (1 g)
+- scant 1/4 tsp table salt (1 g)
 - 2 1/2 Tbsp nonfat Greek yogurt (40 g) 🟡
-- 1 Tbsp pickle relish, sweet (15 g)
-- 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g)
-- 1/2 cup canned, drained peas, green (80 g)
+- 1 Tbsp sweet pickle relish (15 g)
+- 1 tsp bottled lemon juice from concentrate (5 g)
+- 1/2 cup canned, drained green peas (80 g)
 
 ## Method
 
@@ -40,7 +40,7 @@
 
 - **1 large egg white (33 g)** — 100% egg whites — never whole eggs or yolk
 - **3/4 cup** — plain corn flakes (not frosted/with nuts)
-- **1 Tbsp pickle relish** — sweet pickle relish, 0 g fat, no oil
+- **1 Tbsp sweet pickle relish (15 g)** — sweet pickle relish, 0 g fat, no oil
 
 ## Notes
 
@@ -50,7 +50,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 6 oz haddock fillet fish, haddock (170 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+- 6 oz haddock fillet (170 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
 - 2 1/2 Tbsp nonfat Greek yogurt (40 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
 - (recipe) — The thin egg-white coating on the fish can't be probed to 160 °F with a thermometer (D56/B23). 'Dry and crisp, no wet egg white' is only a cooking cue. The fish itself is checked to 145 °F. Allowed under 'all other ingredients are ok', but please confirm.
 
@@ -67,16 +67,16 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 6 oz haddock fillet fish, haddock (170 g) | 170.0 | Fish, haddock, raw (`15033`) | 0.45 | 0.765 |
+| 6 oz haddock fillet (170 g) | 170.0 | Fish, haddock, raw (`15033`) | 0.45 | 0.765 |
 | 1 large egg white (33 g) | 33.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.056 |
-| 3/4 cup, crushed cereals ready-to-eat, kellogg (20 g) | 20.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.080 |
-| 1 large russet potatoes, russet (300 g) | 300.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.240 |
+| 3/4 cup, crushed plain corn flakes (20 g) | 20.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.080 |
+| 1 large russet potatoes (300 g) | 300.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.240 |
 | 1/8 tsp paprika (0.3 g) | 0.3 | Spices, paprika (`02028`) | 12.89 | 0.039 |
-| scant 1/4 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
+| scant 1/4 tsp table salt (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 2 1/2 Tbsp nonfat Greek yogurt (40 g) | 40.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.156 |
-| 1 Tbsp pickle relish, sweet (15 g) | 15.0 | Pickle relish, sweet (`11945`) | 0.47 | 0.070 |
-| 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
-| 1/2 cup canned, drained peas, green (80 g) | 80.0 | Peas, green, canned, drained solids, rinsed in tap water (`11311`) | 0.95 | 0.760 |
+| 1 Tbsp sweet pickle relish (15 g) | 15.0 | Pickle relish, sweet (`11945`) | 0.47 | 0.070 |
+| 1 tsp bottled lemon juice from concentrate (5 g) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
+| 1/2 cup canned, drained green peas (80 g) | 80.0 | Peas, green, canned, drained solids, rinsed in tap water (`11311`) | 0.95 | 0.760 |
 | **Whole batch** | **664** | | | **2.170** |
 | **Per serving (÷ 1)** | **≈ 664** raw input | | | **2.170** |
 

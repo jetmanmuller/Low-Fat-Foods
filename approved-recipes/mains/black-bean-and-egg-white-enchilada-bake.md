@@ -15,19 +15,19 @@
 | **Proposed by** | Agent B (B20, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/9a3487b/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 7 corn tortillas (6-inch) (59%), 1 1/2 cups (canned (16%), 1 can (15 oz) tomato sauce canned (15%) |
+| **Biggest fat contributors** | 7 corn tortillas (6-inch) (59%), 1 1/2 cups (canned (16%), 1 can (15 oz) canned tomato sauce (425 g) (15%) |
 
 ## Ingredients
 
 - 7 corn tortillas (6-inch), torn to fit (182 g)
-- 1 1/2 cups (canned, drained and rinsed) beans, black (260 g)
+- 1 1/2 cups (canned, drained and rinsed) black beans (260 g)
 - 8 large egg whites (264 g)
-- 1 can (15 oz) tomato sauce canned, sauce (425 g)
-- 1 can (4 oz), with liquid peppers, hot chili (113 g)
+- 1 can (15 oz) canned tomato sauce (425 g)
+- 1 can (4 oz), with liquid hot chili peppers (113 g)
 - 1 tsp chili powder (2 g)
 - 1/2 tsp garlic powder (1 g)
-- 1/4 cup water, tap (60 g)
-- 3/4 cup shredded nonfat mozzarella cheese, mozzarella (80 g) 🟡
+- 1/4 cup tap water (60 g)
+- 3/4 cup shredded nonfat mozzarella cheese (80 g) 🟡
 
 ## Method
 
@@ -41,7 +41,7 @@
 ## Label checks (when shopping)
 
 - **8 large egg whites (264 g)** — 100% egg whites — never whole eggs or yolk
-- **1 can (15 oz) tomato sauce canned** — canned tomato sauce, 0 g fat, no oil
+- **1 can (15 oz) canned tomato sauce (425 g)** — canned tomato sauce, 0 g fat, no oil
 
 ## Notes
 
@@ -51,7 +51,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 3/4 cup shredded nonfat mozzarella cheese, mozzarella (80 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
+- 3/4 cup shredded nonfat mozzarella cheese (80 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 
@@ -66,14 +66,14 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 7 corn tortillas (6-inch), torn to fit (182 g) | 182.0 | Tortillas, ready-to-bake or -fry, corn (`18363`) | 2.85 | 5.187 |
-| 1 1/2 cups (canned, drained and rinsed) beans, black (260 g) | 260.0 | Beans, black, mature seeds, cooked, boiled, without salt (`16015`) | 0.54 | 1.404 |
+| 1 1/2 cups (canned, drained and rinsed) black beans (260 g) | 260.0 | Beans, black, mature seeds, cooked, boiled, without salt (`16015`) | 0.54 | 1.404 |
 | 8 large egg whites (264 g) | 264.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.449 |
-| 1 can (15 oz) tomato sauce canned, sauce (425 g) | 425.0 | Tomato products, canned, sauce (`11549`) | 0.30 | 1.275 |
-| 1 can (4 oz), with liquid peppers, hot chili (113 g) | 113.0 | Peppers, hot chili, green, canned, pods, excluding seeds, solids and liquids (`11329`) | 0.10 | 0.113 |
+| 1 can (15 oz) canned tomato sauce (425 g) | 425.0 | Tomato products, canned, sauce (`11549`) | 0.30 | 1.275 |
+| 1 can (4 oz), with liquid hot chili peppers (113 g) | 113.0 | Peppers, hot chili, green, canned, pods, excluding seeds, solids and liquids (`11329`) | 0.10 | 0.113 |
 | 1 tsp chili powder (2 g) | 2 | Spices, chili powder (`02009`) | 14.28 | 0.286 |
 | 1/2 tsp garlic powder (1 g) | 1 | Spices, garlic powder (`02020`) | 0.73 | 0.007 |
-| 1/4 cup water, tap (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 3/4 cup shredded nonfat mozzarella cheese, mozzarella (80 g) | 80.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
+| 1/4 cup tap water (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 3/4 cup shredded nonfat mozzarella cheese (80 g) | 80.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
 | **Whole batch** | **1387** | | | **8.721** |
 | **Per serving (÷ 4)** | **≈ 347** raw input | | | **2.180** |
 

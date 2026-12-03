@@ -17,22 +17,22 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 10.5 oz dry spaghetti pasta (51%), 1 can (28 oz) tomatoes (25%), 3/4 cup dry lentils (18%) |
+| **Biggest fat contributors** | 10.5 oz dry spaghetti (300 g) (51%), 1 can (28 oz) tomatoes (25%), 3/4 cup dry lentils (18%) |
 
 ## Ingredients
 
 - 3/4 cup dry lentils, raw (150 g)
-- 10.5 oz dry spaghetti pasta, dry (300 g)
+- 10.5 oz dry spaghetti (300 g)
 - 1 can (28 oz) tomatoes, crushed (800 g)
-- 1 large carrots, raw (100 g)
-- 1 medium onions, raw (150 g)
-- 4 cloves garlic, raw (12 g)
-- 1 tsp oregano, dried (1 g)
-- 1 tsp basil, dried (1 g)
-- 1 tsp sugars, granulated (4 g)
-- 1/3 tsp salt, table (2 g)
-- 2 cups water, tap (480 g)
-- 3/4 cup shredded nonfat mozzarella cheese, mozzarella (80 g) 🟡
+- 1 large carrots (100 g)
+- 1 medium onions (150 g)
+- 4 cloves garlic (12 g)
+- 1 tsp dried oregano (1 g)
+- 1 tsp dried basil (1 g)
+- 1 tsp granulated sugar (4 g)
+- 1/3 tsp table salt (2 g)
+- 2 cups tap water (480 g)
+- 3/4 cup shredded nonfat mozzarella cheese (80 g) 🟡
 
 ## Method
 
@@ -54,7 +54,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 3/4 cup shredded nonfat mozzarella cheese, mozzarella (80 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
+- 3/4 cup shredded nonfat mozzarella cheese (80 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 
@@ -68,17 +68,17 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 3/4 cup dry lentils, raw (150 g) | 150.0 | Lentils, raw (`16069`) | 1.06 | 1.590 |
-| 10.5 oz dry spaghetti pasta, dry (300 g) | 300.0 | Pasta, dry, enriched (`20120`) | 1.51 | 4.530 |
+| 10.5 oz dry spaghetti (300 g) | 300.0 | Pasta, dry, enriched (`20120`) | 1.51 | 4.530 |
 | 1 can (28 oz) tomatoes, crushed (800 g) | 800.0 | Tomatoes, crushed, canned (`11693`) | 0.28 | 2.240 |
-| 1 large carrots, raw (100 g) | 100.0 | Carrots, raw (`11124`) | 0.24 | 0.240 |
-| 1 medium onions, raw (150 g) | 150.0 | Onions, raw (`11282`) | 0.10 | 0.150 |
-| 4 cloves garlic, raw (12 g) | 12.0 | Garlic, raw (`11215`) | 0.50 | 0.060 |
-| 1 tsp oregano, dried (1 g) | 1 | Spices, oregano, dried (`02027`) | 4.28 | 0.043 |
-| 1 tsp basil, dried (1 g) | 1 | Spices, basil, dried (`02003`) | 4.07 | 0.041 |
-| 1 tsp sugars, granulated (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1/3 tsp salt, table (2 g) | 2 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 2 cups water, tap (480 g) | 480.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 3/4 cup shredded nonfat mozzarella cheese, mozzarella (80 g) | 80.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
+| 1 large carrots (100 g) | 100.0 | Carrots, raw (`11124`) | 0.24 | 0.240 |
+| 1 medium onions (150 g) | 150.0 | Onions, raw (`11282`) | 0.10 | 0.150 |
+| 4 cloves garlic (12 g) | 12.0 | Garlic, raw (`11215`) | 0.50 | 0.060 |
+| 1 tsp dried oregano (1 g) | 1 | Spices, oregano, dried (`02027`) | 4.28 | 0.043 |
+| 1 tsp dried basil (1 g) | 1 | Spices, basil, dried (`02003`) | 4.07 | 0.041 |
+| 1 tsp granulated sugar (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/3 tsp table salt (2 g) | 2 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 2 cups tap water (480 g) | 480.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 3/4 cup shredded nonfat mozzarella cheese (80 g) | 80.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
 | **Whole batch** | **2080** | | | **8.893** |
 | **Per serving (÷ 4)** | **≈ 520** raw input | | | **2.223** |
 

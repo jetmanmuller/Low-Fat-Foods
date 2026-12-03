@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 cup cereals ready-to-eat (64%), 1 medium banana (118 g) (24%), 1 cup milk (12%) |
+| **Biggest fat contributors** | 1 cup plain spoon-size shredded wheat (50 g) (64%), 1 medium banana (118 g) (24%), 1 cup nonfat (skim) milk (245 g) (12%) |
 
 ## Ingredients
 
-- 1 cup cereals ready-to-eat, post (50 g)
-- 1 cup milk, nonfat (245 g)
+- 1 cup plain spoon-size shredded wheat (50 g)
+- 1 cup nonfat (skim) milk (245 g)
 - 1 medium banana (118 g)
-- pinch cinnamon, ground (0.3 g)
+- pinch ground cinnamon (0.3 g)
 
 ## Method
 
@@ -30,7 +30,7 @@
 
 ## Label checks (when shopping)
 
-- **1 cup milk** — fat free / skim, 0 g total fat
+- **1 cup nonfat (skim) milk (245 g)** — fat free / skim, 0 g total fat
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -46,10 +46,10 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 cup cereals ready-to-eat, post (50 g) | 50.0 | Cereals ready-to-eat, POST, Shredded Wheat, original spoon-size (`08148`) | 2.10 | 1.050 |
-| 1 cup milk, nonfat (245 g) | 245.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.196 |
+| 1 cup plain spoon-size shredded wheat (50 g) | 50.0 | Cereals ready-to-eat, POST, Shredded Wheat, original spoon-size (`08148`) | 2.10 | 1.050 |
+| 1 cup nonfat (skim) milk (245 g) | 245.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.196 |
 | 1 medium banana (118 g) | 118.0 | Bananas, raw (`09040`) | 0.33 | 0.389 |
-| pinch cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| pinch ground cinnamon (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | **Whole batch** | **413** | | | **1.639** |
 | **Per serving (÷ 1)** | **≈ 413** raw input | | | **1.639** |
 

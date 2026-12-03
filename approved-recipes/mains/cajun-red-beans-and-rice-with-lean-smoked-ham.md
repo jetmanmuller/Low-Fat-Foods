@@ -15,21 +15,21 @@
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1.4 oz extra-lean ham (40 g) (48%), 1/2 cup with liquid beans (21%), 1/4 cup dry rice (45 g) (13%) |
+| **Biggest fat contributors** | 1.4 oz extra-lean ham (40 g) (48%), 1/2 cup with liquid kidney beans (130 g) (21%), 1/4 cup dry rice (45 g) (13%) |
 
 ## Ingredients
 
-- 1/2 cup with liquid beans, kidney (130 g)
+- 1/2 cup with liquid kidney beans (130 g)
 - 1/4 cup dry rice (45 g)
 - 1/2 cup + 2 Tbsp water (140 g: 110 g for the rice, 30 g for the sauté)
 - 1.4 oz extra-lean ham (40 g) 🟡
-- 1/2 pepper peppers, sweet (60 g)
-- 1/3 cup onions, raw (50 g)
-- 1 clove garlic, raw (3 g)
-- 1/4 cup tomatoes, red (60 g)
+- 1/2 bell pepper (60 g)
+- 1/3 cup onions (50 g)
+- 1 clove garlic (3 g)
+- 1/4 cup tomatoes (60 g)
 - 1/8 tsp paprika (0.3 g)
-- pinch pepper, red or cayenne (0.1 g)
-- pinch thyme, dried (0.2 g)
+- pinch cayenne pepper (0.1 g)
+- pinch dried thyme (0.2 g)
 
 ## Method
 
@@ -60,17 +60,17 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1/2 cup with liquid beans, kidney (130 g) | 130.0 | Beans, kidney, red, mature seeds, canned, solids and liquids (`16034`) | 0.36 | 0.468 |
+| 1/2 cup with liquid kidney beans (130 g) | 130.0 | Beans, kidney, red, mature seeds, canned, solids and liquids (`16034`) | 0.36 | 0.468 |
 | 1/4 cup dry rice (45 g) | 45.0 | Rice, white, long-grain, regular, raw, enriched (`20044`) | 0.66 | 0.297 |
 | 1/2 cup + 2 Tbsp water (140 g: 110 g for the rice, 30 g for the sauté) | 140.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 1.4 oz extra-lean ham (40 g) | 40.0 | Ham, smoked, extra lean, low sodium (`07977`) | 2.71 | 1.084 |
-| 1/2 pepper peppers, sweet (60 g) | 60.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.102 |
-| 1/3 cup onions, raw (50 g) | 50.0 | Onions, raw (`11282`) | 0.10 | 0.050 |
-| 1 clove garlic, raw (3 g) | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
-| 1/4 cup tomatoes, red (60 g) | 60.0 | Tomatoes, red, ripe, canned, packed in tomato juice (`11531`) | 0.25 | 0.150 |
+| 1/2 bell pepper (60 g) | 60.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.102 |
+| 1/3 cup onions (50 g) | 50.0 | Onions, raw (`11282`) | 0.10 | 0.050 |
+| 1 clove garlic (3 g) | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
+| 1/4 cup tomatoes (60 g) | 60.0 | Tomatoes, red, ripe, canned, packed in tomato juice (`11531`) | 0.25 | 0.150 |
 | 1/8 tsp paprika (0.3 g) | 0.3 | Spices, paprika (`02028`) | 12.89 | 0.039 |
-| pinch pepper, red or cayenne (0.1 g) | 0.1 | Spices, pepper, red or cayenne (`02031`) | 17.27 | 0.017 |
-| pinch thyme, dried (0.2 g) | 0.2 | Spices, thyme, dried (`02042`) | 7.43 | 0.015 |
+| pinch cayenne pepper (0.1 g) | 0.1 | Spices, pepper, red or cayenne (`02031`) | 17.27 | 0.017 |
+| pinch dried thyme (0.2 g) | 0.2 | Spices, thyme, dried (`02042`) | 7.43 | 0.015 |
 | **Whole batch** | **529** | | | **2.237** |
 | **Per serving (÷ 1)** | **≈ 529** raw input | | | **2.237** |
 

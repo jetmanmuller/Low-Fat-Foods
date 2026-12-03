@@ -17,20 +17,20 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3.5 oz raw tenderloin pork (79%), 3 small red potatoes (200 g) (10%), 1 small apple (150 g) (9%) |
+| **Biggest fat contributors** | 3.5 oz raw pork tenderloin (100 g) (79%), 3 small red potatoes (200 g) (10%), 1 small apple (150 g) (9%) |
 
 ## Ingredients
 
-- 3.5 oz raw tenderloin pork, fresh (100 g) 🟡
+- 3.5 oz raw pork tenderloin (100 g) 🟡
 - 3 small red potatoes (200 g)
 - 1 small apple (150 g)
-- 1 tsp sugars, brown (5 g)
-- 1/8 tsp cinnamon, ground (0.3 g)
-- 1/4 tsp thyme, dried (0.3 g)
+- 1 tsp brown sugar (5 g)
+- 1/8 tsp ground cinnamon (0.3 g)
+- 1/4 tsp dried thyme (0.3 g)
 - scant 1/4 tsp garlic powder (0.5 g)
-- pinch pepper, black (0.2 g)
-- scant 1/4 tsp salt, table (1 g)
-- 1/4 cup water, tap (60 g)
+- pinch black pepper (0.2 g)
+- scant 1/4 tsp table salt (1 g)
+- 1/4 cup tap water (60 g)
 
 ## Method
 
@@ -47,7 +47,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 3.5 oz raw tenderloin pork, fresh (100 g) — cholesterol: pork — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+- 3.5 oz raw pork tenderloin (100 g) — cholesterol: pork — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
 
 Handling:
 
@@ -60,16 +60,16 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 3.5 oz raw tenderloin pork, fresh (100 g) | 100.0 | Pork, fresh, loin, tenderloin, separable lean only, raw (`10060`) | 2.17 | 2.170 |
+| 3.5 oz raw pork tenderloin (100 g) | 100.0 | Pork, fresh, loin, tenderloin, separable lean only, raw (`10060`) | 2.17 | 2.170 |
 | 3 small red potatoes (200 g) | 200.0 | Potatoes, red, flesh and skin, raw (`11355`) | 0.14 | 0.280 |
 | 1 small apple (150 g) | 150.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.255 |
-| 1 tsp sugars, brown (5 g) | 5 | Sugars, brown (`19334`) | 0.00 | 0.000 |
-| 1/8 tsp cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
-| 1/4 tsp thyme, dried (0.3 g) | 0.3 | Spices, thyme, dried (`02042`) | 7.43 | 0.022 |
+| 1 tsp brown sugar (5 g) | 5 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1/8 tsp ground cinnamon (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| 1/4 tsp dried thyme (0.3 g) | 0.3 | Spices, thyme, dried (`02042`) | 7.43 | 0.022 |
 | scant 1/4 tsp garlic powder (0.5 g) | 0.5 | Spices, garlic powder (`02020`) | 0.73 | 0.004 |
-| pinch pepper, black (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
-| scant 1/4 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/4 cup water, tap (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| pinch black pepper (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
+| scant 1/4 tsp table salt (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 cup tap water (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **517** | | | **2.741** |
 | **Per serving (÷ 1)** | **≈ 517** raw input | | | **2.741** |
 

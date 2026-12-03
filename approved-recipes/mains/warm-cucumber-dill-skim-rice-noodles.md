@@ -15,16 +15,16 @@
 | **Proposed by** | Agent C (C16, v6 cooked), C-P3-N |
 | **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 40 g rice noodles (58%), 80 g cucumber (23%), 70 g milk (15%) |
+| **Biggest fat contributors** | 40 g rice noodles (58%), 80 g cucumber (23%), 70 g nonfat (skim) milk (15%) |
 
 ## Ingredients
 
 - 40 g rice noodles, dry
-- 70 g milk, nonfat
+- 70 g nonfat (skim) milk
 - 80 g cucumber, with peel
 - 0.2 g (about 0.25 tsp) dried dill
 - 10 g bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed)
-- 250 g water, tap
+- 250 g tap water
 
 ## Method
 
@@ -32,7 +32,7 @@
 
 ## Label checks (when shopping)
 
-- **70 g milk** — fat free / skim, 0 g total fat
+- **70 g nonfat (skim) milk** — fat free / skim, 0 g total fat
 
 ## Auditor changes vs. the submitted version
 
@@ -61,11 +61,11 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 40 g rice noodles, dry | 40.0 | Rice noodles, dry (`20133`) | 0.56 | 0.224 |
-| 70 g milk, nonfat | 70.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.056 |
+| 70 g nonfat (skim) milk | 70.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.056 |
 | 80 g cucumber, with peel | 80.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.088 |
 | 0.2 g (about 0.25 tsp) dried dill | 0.2 | Spices, dill weed, dried (`02017`) | 4.36 | 0.009 |
 | 10 g bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
-| 250 g water, tap | 250.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 250 g tap water | 250.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **450** | | | **0.384** |
 | **Per serving (÷ 1)** | **≈ 450** raw input | | | **0.384** |
 

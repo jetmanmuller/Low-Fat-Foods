@@ -15,15 +15,15 @@
 | **Proposed by** | Agent C (C27, v7 replacement of v6), C7-V6-M5 |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/73aab475-low-fat-foods/recipes/agent-C-v7-current-rules.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 100 g whole zucchini WITH skin (44%), 55 g plain egg-free rice noodles (43%), 20 g carrots (7%) |
+| **Biggest fat contributors** | 100 g whole zucchini WITH skin (44%), 55 g plain egg-free rice noodles (43%), 20 g carrots; weighed RAW after washing/trimming (7%) |
 
 ## Ingredients
 
 - 55 g plain egg-free rice noodles, DRY
 - 100 g whole zucchini WITH skin, RAW; replaces cabbage
-- 20 g carrots, raw; weighed RAW after washing/trimming
-- 2 g ginger root, raw; peeled/rinsed, RAW edible input
-- 2 g garlic, raw; peeled/rinsed, RAW edible input
+- 20 g carrots; weighed RAW after washing/trimming
+- 2 g fresh ginger; peeled/rinsed, RAW edible input
+- 2 g garlic; peeled/rinsed, RAW edible input
 - 10 g commercially PASTEURIZED bottled lime juice
 - 50 g potable water retained in dish; see starch preparation water note
 
@@ -56,9 +56,9 @@ Handling:
 |---|---:|---|---:|---:|
 | 55 g plain egg-free rice noodles, DRY | 55.0 | Rice noodles, dry (`20133`) | 0.56 | 0.308 |
 | 100 g whole zucchini WITH skin, RAW; replaces cabbage | 100.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.320 |
-| 20 g carrots, raw; weighed RAW after washing/trimming | 20.0 | Carrots, raw (`11124`) | 0.24 | 0.048 |
-| 2 g ginger root, raw; peeled/rinsed, RAW edible input | 2 | Ginger root, raw (`11216`) | 0.75 | 0.015 |
-| 2 g garlic, raw; peeled/rinsed, RAW edible input | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
+| 20 g carrots; weighed RAW after washing/trimming | 20.0 | Carrots, raw (`11124`) | 0.24 | 0.048 |
+| 2 g fresh ginger; peeled/rinsed, RAW edible input | 2 | Ginger root, raw (`11216`) | 0.75 | 0.015 |
+| 2 g garlic; peeled/rinsed, RAW edible input | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
 | 10 g commercially PASTEURIZED bottled lime juice | 10.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.023 |
 | 50 g potable water retained in dish; see starch preparation water note | 50.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **239** | | | **0.724** |

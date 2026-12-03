@@ -20,7 +20,7 @@
 ## Ingredients
 
 - 2 cups strong coffee (474 g) 🟡
-- 1/4 cup sugars, granulated (50 g)
+- 1/4 cup granulated sugar (50 g)
 
 ## Method
 
@@ -44,7 +44,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 2 cups strong coffee (474 g) | 474.0 | Beverages, coffee, brewed, prepared with tap water (`14209`) | 0.02 | 0.095 |
-| 1/4 cup sugars, granulated (50 g) | 50.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/4 cup granulated sugar (50 g) | 50.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | **Whole batch** | **524** | | | **0.095** |
 | **Per serving (÷ 4)** | **≈ 131** raw input | | | **0.024** |
 

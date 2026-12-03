@@ -15,16 +15,16 @@
 | **Proposed by** | Agent C (C16, v6 cooked), C-M1-N |
 | **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 120 g egg (45%), 300 g sweet potato (33%), 30 g tomatoes (13%) |
+| **Biggest fat contributors** | 120 g egg white (45%), 300 g sweet potato (33%), 30 g tomatoes (13%) |
 
 ## Ingredients
 
-- 300 g sweet potato, raw
-- 120 g egg, white
-- 40 g onions, raw
-- 30 g tomatoes, red
-- 0.1 g pepper, black
-- 80 g water, tap
+- 300 g sweet potato
+- 120 g egg white
+- 40 g onions
+- 30 g tomatoes
+- 0.1 g black pepper
+- 80 g tap water
 
 ## Method
 
@@ -32,7 +32,7 @@
 
 ## Label checks (when shopping)
 
-- **120 g egg** — 100% egg whites — never whole eggs or yolk
+- **120 g egg white** — 100% egg whites — never whole eggs or yolk
 
 ## Notes
 
@@ -54,12 +54,12 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 300 g sweet potato, raw | 300.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.150 |
-| 120 g egg, white | 120.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.204 |
-| 40 g onions, raw | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
-| 30 g tomatoes, red | 30.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.060 |
-| 0.1 g pepper, black | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
-| 80 g water, tap | 80.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 300 g sweet potato | 300.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.150 |
+| 120 g egg white | 120.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.204 |
+| 40 g onions | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
+| 30 g tomatoes | 30.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.060 |
+| 0.1 g black pepper | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
+| 80 g tap water | 80.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **570** | | | **0.457** |
 | **Per serving (÷ 1)** | **≈ 570** raw input | | | **0.457** |
 

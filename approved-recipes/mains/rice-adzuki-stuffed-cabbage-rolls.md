@@ -15,21 +15,21 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 cups cooked rice (40%), 1 cup canned (33%), 12 large leaves cabbage (11%) |
+| **Biggest fat contributors** | 2 cups cooked white rice (316 g) (40%), 1 cup canned tomato sauce (245 g) (33%), 12 large leaves cabbage (240 g) (11%) |
 
 ## Ingredients
 
-- 12 large leaves cabbage, raw (240 g) 🟡
-- 2 cups cooked rice, white (316 g)
-- 1/2 cup cooked beans, adzuki (115 g)
-- 1/2 cup minced onions, raw (80 g)
-- 2 cloves garlic, raw (6 g)
+- 12 large leaves cabbage (240 g) 🟡
+- 2 cups cooked white rice (316 g)
+- 1/2 cup cooked adzuki beans (115 g)
+- 1/2 cup minced onions (80 g)
+- 2 cloves garlic (6 g)
 - 1/2 tsp paprika (1.15 g)
-- 1/4 tsp salt, table (1.5 g)
-- 1 cup canned, sauce (245 g)
-- 1/2 cup water, tap (120 g)
-- 1 Tbsp vinegar, cider (15 g)
-- 2 tsp sugars, brown (9 g)
+- 1/4 tsp table salt (1.5 g)
+- 1 cup canned tomato sauce (245 g)
+- 1/2 cup tap water (120 g)
+- 1 Tbsp cider vinegar (15 g)
+- 2 tsp brown sugar (9 g)
 
 ## Method
 
@@ -41,7 +41,7 @@
 
 ## Label checks (when shopping)
 
-- **1 cup canned** — canned tomato sauce, 0 g fat, no oil
+- **1 cup canned tomato sauce (245 g)** — canned tomato sauce, 0 g fat, no oil
 
 ## Auditor changes vs. the submitted version
 
@@ -51,7 +51,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 12 large leaves cabbage, raw (240 g) — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
+- 12 large leaves cabbage (240 g) — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
 
 Handling:
 
@@ -66,17 +66,17 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 12 large leaves cabbage, raw (240 g) | 240.0 | Cabbage, raw (`11109`) | 0.10 | 0.240 |
-| 2 cups cooked rice, white (316 g) | 316.0 | Rice, white, long-grain, regular, enriched, cooked (`20045`) | 0.28 | 0.885 |
-| 1/2 cup cooked beans, adzuki (115 g) | 115.0 | Beans, adzuki, mature seeds, cooked, boiled, without salt (`16002`) | 0.10 | 0.115 |
-| 1/2 cup minced onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 12 large leaves cabbage (240 g) | 240.0 | Cabbage, raw (`11109`) | 0.10 | 0.240 |
+| 2 cups cooked white rice (316 g) | 316.0 | Rice, white, long-grain, regular, enriched, cooked (`20045`) | 0.28 | 0.885 |
+| 1/2 cup cooked adzuki beans (115 g) | 115.0 | Beans, adzuki, mature seeds, cooked, boiled, without salt (`16002`) | 0.10 | 0.115 |
+| 1/2 cup minced onions (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
+| 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1/2 tsp paprika (1.15 g) | 1.15 | Spices, paprika (`02028`) | 12.89 | 0.148 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1 cup canned, sauce (245 g) | 245.0 | Tomato products, canned, sauce (`11549`) | 0.30 | 0.735 |
-| 1/2 cup water, tap (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1 Tbsp vinegar, cider (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 2 tsp sugars, brown (9 g) | 9 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 cup canned tomato sauce (245 g) | 245.0 | Tomato products, canned, sauce (`11549`) | 0.30 | 0.735 |
+| 1/2 cup tap water (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1 Tbsp cider vinegar (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 2 tsp brown sugar (9 g) | 9 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | **Whole batch** | **1149** | | | **2.233** |
 | **Per serving (÷ 6)** | **≈ 191** raw input | | | **0.372** |
 

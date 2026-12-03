@@ -15,18 +15,18 @@
 | **Proposed by** | Agent B (B20, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/9a3487b/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3.5 oz peeled raw shrimp crustaceans (52%), 1 small zucchini squash (25%), 2 medium red potatoes (250 g) (18%) |
+| **Biggest fat contributors** | 3.5 oz peeled raw shrimp (100 g) (52%), 1 small zucchini (150 g) (25%), 2 medium red potatoes (250 g) (18%) |
 
 ## Ingredients
 
-- 3.5 oz peeled raw shrimp crustaceans, shrimp (100 g) 🟡
+- 3.5 oz peeled raw shrimp (100 g) 🟡
 - 2 medium red potatoes (250 g)
-- 1 small zucchini squash, summer (150 g)
-- 2 cloves, minced garlic, raw (6 g)
-- 1 Tbsp bottled lemon juice from concentrate, canned or bottled (15 g)
+- 1 small zucchini (150 g)
+- 2 cloves, minced garlic (6 g)
+- 1 Tbsp bottled lemon juice from concentrate (15 g)
 - 1/4 tsp paprika (0.5 g)
-- pinch salt, table (0.6 g)
-- pinch pepper, black (0.1 g)
+- pinch table salt (0.6 g)
+- pinch black pepper (0.1 g)
 
 ## Method
 
@@ -43,7 +43,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 3.5 oz peeled raw shrimp crustaceans, shrimp (100 g) — other ingredient: shrimp is high in dietary cholesterol (≈ 190 mg/100 g raw) even though it is low in fat
+- 3.5 oz peeled raw shrimp (100 g) — other ingredient: shrimp is high in dietary cholesterol (≈ 190 mg/100 g raw) even though it is low in fat
 
 Handling:
 
@@ -56,14 +56,14 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 3.5 oz peeled raw shrimp crustaceans, shrimp (100 g) | 100.0 | Crustaceans, shrimp, mixed species, raw (may have been previously frozen) (`15149`) | 1.01 | 1.010 |
+| 3.5 oz peeled raw shrimp (100 g) | 100.0 | Crustaceans, shrimp, mixed species, raw (may have been previously frozen) (`15149`) | 1.01 | 1.010 |
 | 2 medium red potatoes (250 g) | 250.0 | Potatoes, red, flesh and skin, raw (`11355`) | 0.14 | 0.350 |
-| 1 small zucchini squash, summer (150 g) | 150.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.480 |
-| 2 cloves, minced garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
-| 1 Tbsp bottled lemon juice from concentrate, canned or bottled (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
+| 1 small zucchini (150 g) | 150.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.480 |
+| 2 cloves, minced garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1 Tbsp bottled lemon juice from concentrate (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
 | 1/4 tsp paprika (0.5 g) | 0.5 | Spices, paprika (`02028`) | 12.89 | 0.064 |
-| pinch salt, table (0.6 g) | 0.6 | Salt, table (`02047`) | 0.00 | 0.000 |
-| pinch pepper, black (0.1 g) | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
+| pinch table salt (0.6 g) | 0.6 | Salt, table (`02047`) | 0.00 | 0.000 |
+| pinch black pepper (0.1 g) | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
 | **Whole batch** | **522** | | | **1.948** |
 | **Per serving (÷ 1)** | **≈ 522** raw input | | | **1.948** |
 

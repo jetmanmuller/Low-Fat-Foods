@@ -21,10 +21,10 @@
 
 - 2 large cucumber, washed and peeled (600 g)
 - 1/2 sweet onion (80 g)
-- 1/4 cup vinegar, cider (60 g)
-- 1 Tbsp sugars, granulated (12 g)
+- 1/4 cup cider vinegar (60 g)
+- 1 Tbsp granulated sugar (12 g)
 - 0.8 g (about 0.75 tsp) dried dill
-- 1/4 tsp salt, table (1.5 g)
+- 1/4 tsp table salt (1.5 g)
 
 ## Method
 
@@ -53,10 +53,10 @@ Handling:
 |---|---:|---|---:|---:|
 | 2 large cucumber, washed and peeled (600 g) | 600.0 | Cucumber, peeled, raw (`11206`) | 0.16 | 0.960 |
 | 1/2 sweet onion (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 1/4 cup vinegar, cider (60 g) | 60.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 1 Tbsp sugars, granulated (12 g) | 12.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/4 cup cider vinegar (60 g) | 60.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 1 Tbsp granulated sugar (12 g) | 12.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 0.8 g (about 0.75 tsp) dried dill | 0.8 | Spices, dill weed, dried (`02017`) | 4.36 | 0.035 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **754** | | | **1.075** |
 | **Per serving (÷ 6)** | **≈ 126** raw input | | | **0.179** |
 

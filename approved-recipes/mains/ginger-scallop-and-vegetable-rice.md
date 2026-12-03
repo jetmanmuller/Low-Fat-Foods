@@ -15,22 +15,22 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 5 oz sea scallops mollusks (33%), 1/3 cup + 1 Tbsp raw rice (21%), 1/2 small squash (12%) |
+| **Biggest fat contributors** | 5 oz sea scallops (150 g) (33%), 1/3 cup + 1 Tbsp raw white rice (70 g) (21%), 1/2 small summer squash (80 g) (12%) |
 
 ## Ingredients
 
-- 5 oz sea scallops mollusks, scallop (150 g) 🟡
-- 1/3 cup + 1 Tbsp raw rice, white (70 g)
-- 1/2 pepper peppers, sweet (80 g)
-- 1 small carrots, raw (60 g)
-- 1/2 small squash, summer (80 g)
-- 1/3 cup canned bamboo shoots, canned (60 g)
-- 1 Tbsp grated ginger root, raw (6 g)
-- 2 cloves garlic, raw (6 g)
+- 5 oz sea scallops (150 g) 🟡
+- 1/3 cup + 1 Tbsp raw white rice (70 g)
+- 1/2 bell pepper (80 g)
+- 1 small carrots (60 g)
+- 1/2 small summer squash (80 g)
+- 1/3 cup canned bamboo shoots (60 g)
+- 1 Tbsp grated fresh ginger (6 g)
+- 2 cloves garlic (6 g)
 - 1 Tbsp low-sodium soy sauce made from soy and wheat (shoyu), low sodium (16 g)
-- 1 tsp sugars, granulated (4 g)
+- 1 tsp granulated sugar (4 g)
 - 2 tsp cornstarch (6 g)
-- 3/4 cup + 4 Tbsp water, tap (240 g)
+- 3/4 cup + 4 Tbsp tap water (240 g)
 
 ## Method
 
@@ -50,7 +50,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 5 oz sea scallops mollusks, scallop (150 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+- 5 oz sea scallops (150 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
 
 Handling:
 
@@ -64,18 +64,18 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 5 oz sea scallops mollusks, scallop (150 g) | 150.0 | Mollusks, scallop, mixed species, raw (`15172`) | 0.49 | 0.735 |
-| 1/3 cup + 1 Tbsp raw rice, white (70 g) | 70.0 | Rice, white, long-grain, regular, raw, enriched (`20044`) | 0.66 | 0.462 |
-| 1/2 pepper peppers, sweet (80 g) | 80.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.240 |
-| 1 small carrots, raw (60 g) | 60.0 | Carrots, raw (`11124`) | 0.24 | 0.144 |
-| 1/2 small squash, summer (80 g) | 80.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.256 |
-| 1/3 cup canned bamboo shoots, canned (60 g) | 60.0 | Bamboo shoots, canned, drained solids (`11028`) | 0.40 | 0.240 |
-| 1 Tbsp grated ginger root, raw (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
-| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 5 oz sea scallops (150 g) | 150.0 | Mollusks, scallop, mixed species, raw (`15172`) | 0.49 | 0.735 |
+| 1/3 cup + 1 Tbsp raw white rice (70 g) | 70.0 | Rice, white, long-grain, regular, raw, enriched (`20044`) | 0.66 | 0.462 |
+| 1/2 bell pepper (80 g) | 80.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.240 |
+| 1 small carrots (60 g) | 60.0 | Carrots, raw (`11124`) | 0.24 | 0.144 |
+| 1/2 small summer squash (80 g) | 80.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.256 |
+| 1/3 cup canned bamboo shoots (60 g) | 60.0 | Bamboo shoots, canned, drained solids (`11028`) | 0.40 | 0.240 |
+| 1 Tbsp grated fresh ginger (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1 Tbsp low-sodium soy sauce made from soy and wheat (shoyu), low sodium (16 g) | 16.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.048 |
-| 1 tsp sugars, granulated (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 tsp granulated sugar (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 2 tsp cornstarch (6 g) | 6 | Cornstarch (`20027`) | 0.05 | 0.003 |
-| 3/4 cup + 4 Tbsp water, tap (240 g) | 240.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 3/4 cup + 4 Tbsp tap water (240 g) | 240.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **778** | | | **2.203** |
 | **Per serving (÷ 1)** | **≈ 778** raw input | | | **2.203** |
 

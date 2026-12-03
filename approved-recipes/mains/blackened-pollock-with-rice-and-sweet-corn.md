@@ -15,21 +15,21 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/2 cup canned (45%), 5 oz pollock fillet fish (29%), 1/3 cup raw rice (19%) |
+| **Biggest fat contributors** | 1/2 cup canned sweet corn with its liquid (125 g) (45%), 5 oz pollock fillet (150 g) (29%), 1/3 cup raw white rice (60 g) (19%) |
 
 ## Ingredients
 
-- 5 oz pollock fillet fish, pollock (150 g) 🟡
-- 1/3 cup raw rice, white (60 g)
-- 1/2 cup canned, with liquid corn, sweet (125 g)
+- 5 oz pollock fillet (150 g) 🟡
+- 1/3 cup raw white rice (60 g)
+- 1/2 cup canned sweet corn with its liquid (125 g)
 - 1/3 tsp paprika (0.8 g)
 - scant 1/4 tsp garlic powder (0.5 g)
 - scant 1/4 tsp onion powder (0.5 g)
-- pinch thyme, dried (0.2 g)
-- pinch pepper, red or cayenne (0.1 g)
-- pinch salt, table (0.8 g)
-- 2 tsp bottled lemon juice from concentrate, canned or bottled (10 g)
-- 3/4 cup water, tap (180 g)
+- pinch dried thyme (0.2 g)
+- pinch cayenne pepper (0.1 g)
+- pinch table salt (0.8 g)
+- 2 tsp bottled lemon juice from concentrate (10 g)
+- 3/4 cup tap water (180 g)
 
 ## Method
 
@@ -45,7 +45,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 5 oz pollock fillet fish, pollock (150 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+- 5 oz pollock fillet (150 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
 
 Handling:
 
@@ -59,17 +59,17 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 5 oz pollock fillet fish, pollock (150 g) | 150.0 | Fish, pollock, Alaska, raw (may have been previously frozen) (`15066`) | 0.41 | 0.615 |
-| 1/3 cup raw rice, white (60 g) | 60.0 | Rice, white, long-grain, regular, raw, enriched (`20044`) | 0.66 | 0.396 |
-| 1/2 cup canned, with liquid corn, sweet (125 g) | 125.0 | Corn, sweet, yellow, canned, no salt added, solids and liquids (`11771`) | 0.77 | 0.963 |
+| 5 oz pollock fillet (150 g) | 150.0 | Fish, pollock, Alaska, raw (may have been previously frozen) (`15066`) | 0.41 | 0.615 |
+| 1/3 cup raw white rice (60 g) | 60.0 | Rice, white, long-grain, regular, raw, enriched (`20044`) | 0.66 | 0.396 |
+| 1/2 cup canned sweet corn with its liquid (125 g) | 125.0 | Corn, sweet, yellow, canned, no salt added, solids and liquids (`11771`) | 0.77 | 0.963 |
 | 1/3 tsp paprika (0.8 g) | 0.8 | Spices, paprika (`02028`) | 12.89 | 0.103 |
 | scant 1/4 tsp garlic powder (0.5 g) | 0.5 | Spices, garlic powder (`02020`) | 0.73 | 0.004 |
 | scant 1/4 tsp onion powder (0.5 g) | 0.5 | Spices, onion powder (`02026`) | 1.04 | 0.005 |
-| pinch thyme, dried (0.2 g) | 0.2 | Spices, thyme, dried (`02042`) | 7.43 | 0.015 |
-| pinch pepper, red or cayenne (0.1 g) | 0.1 | Spices, pepper, red or cayenne (`02031`) | 17.27 | 0.017 |
-| pinch salt, table (0.8 g) | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 2 tsp bottled lemon juice from concentrate, canned or bottled (10 g) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
-| 3/4 cup water, tap (180 g) | 180.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| pinch dried thyme (0.2 g) | 0.2 | Spices, thyme, dried (`02042`) | 7.43 | 0.015 |
+| pinch cayenne pepper (0.1 g) | 0.1 | Spices, pepper, red or cayenne (`02031`) | 17.27 | 0.017 |
+| pinch table salt (0.8 g) | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 2 tsp bottled lemon juice from concentrate (10 g) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
+| 3/4 cup tap water (180 g) | 180.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **528** | | | **2.125** |
 | **Per serving (÷ 1)** | **≈ 528** raw input | | | **2.125** |
 

@@ -19,9 +19,9 @@
 
 ## Ingredients
 
-- 1 small box (0.3 oz) gelatin desserts, dry mix (10 g)
+- 1 small box (0.3 oz) gelatin dessert dry mix (10 g)
 - 2 cups water (474 g)
-- 1/2 cup diced, drained peaches, canned (124 g)
+- 1/2 cup diced, drained canned peaches (124 g)
 
 ## Method
 
@@ -32,7 +32,7 @@
 
 ## Label checks (when shopping)
 
-- **1 small box (0.3 oz) gelatin desserts** — sugar-free gelatin mix, 0 g fat
+- **1 small box (0.3 oz) gelatin dessert dry mix (10 g)** — sugar-free gelatin mix, 0 g fat
 - **1/2 cup diced** — peaches packed in 100% juice, 0 g fat
 
 ## Auditor changes vs. the submitted version
@@ -53,9 +53,9 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 small box (0.3 oz) gelatin desserts, dry mix (10 g) | 10.0 | Gelatin desserts, dry mix, reduced calorie, with aspartame (`19175`) | 0.00 | 0.000 |
+| 1 small box (0.3 oz) gelatin dessert dry mix (10 g) | 10.0 | Gelatin desserts, dry mix, reduced calorie, with aspartame (`19175`) | 0.00 | 0.000 |
 | 2 cups water (474 g) | 474.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1/2 cup diced, drained peaches, canned (124 g) | 124.0 | Peaches, canned, heavy syrup, drained (`09370`) | 0.18 | 0.223 |
+| 1/2 cup diced, drained canned peaches (124 g) | 124.0 | Peaches, canned, heavy syrup, drained (`09370`) | 0.18 | 0.223 |
 | **Whole batch** | **608** | | | **0.223** |
 | **Per serving (÷ 4)** | **≈ 152** raw input | | | **0.056** |
 

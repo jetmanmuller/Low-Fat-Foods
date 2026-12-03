@@ -15,15 +15,15 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 cups cooked rice (80%), 1 can (10 oz) tomatoes (14%), 1/2 cup onions (5%) |
+| **Biggest fat contributors** | 3 cups cooked white rice (474 g) (80%), 1 can (10 oz) tomatoes (283 g) (14%), 1/2 cup onions (80 g) (5%) |
 
 ## Ingredients
 
-- 3 cups cooked rice, white (474 g)
-- 1 can (10 oz) tomatoes, red (283 g)
-- 1/2 cup onions, raw (80 g)
-- 2 cloves garlic, raw (6 g)
-- 1/4 cup water, tap (60 g)
+- 3 cups cooked white rice (474 g)
+- 1 can (10 oz) tomatoes (283 g)
+- 1/2 cup onions (80 g)
+- 2 cloves garlic (6 g)
+- 1/4 cup tap water (60 g)
 
 ## Method
 
@@ -34,7 +34,7 @@
 
 ## Label checks (when shopping)
 
-- **1 can (10 oz) tomatoes** — canned tomatoes with green chilies, 0 g fat, no oil
+- **1 can (10 oz) tomatoes (283 g)** — canned tomatoes with green chilies, 0 g fat, no oil
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -52,11 +52,11 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 3 cups cooked rice, white (474 g) | 474.0 | Rice, white, long-grain, regular, enriched, cooked (`20045`) | 0.28 | 1.327 |
-| 1 can (10 oz) tomatoes, red (283 g) | 283.0 | Tomatoes, red, ripe, canned, with green chilies (`11537`) | 0.08 | 0.226 |
-| 1/2 cup onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
-| 1/4 cup water, tap (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 3 cups cooked white rice (474 g) | 474.0 | Rice, white, long-grain, regular, enriched, cooked (`20045`) | 0.28 | 1.327 |
+| 1 can (10 oz) tomatoes (283 g) | 283.0 | Tomatoes, red, ripe, canned, with green chilies (`11537`) | 0.08 | 0.226 |
+| 1/2 cup onions (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
+| 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1/4 cup tap water (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **903** | | | **1.664** |
 | **Per serving (÷ 6)** | **≈ 150** raw input | | | **0.277** |
 

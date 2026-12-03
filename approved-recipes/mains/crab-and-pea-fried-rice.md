@@ -15,18 +15,18 @@
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 can (about 3.5 oz) (36%), scant 1/2 cup peas (28%), 1/3 cup dry rice (60 g) (19%) |
+| **Biggest fat contributors** | 1 can (about 3.5 oz) (36%), scant 1/2 cup green peas (60 g) (28%), 1/3 cup dry rice (60 g) (19%) |
 
 ## Ingredients
 
-- 1 can (about 3.5 oz), drained crustaceans, crab (100 g) 🟡
+- 1 can (about 3.5 oz), drained canned crab (100 g) 🟡
 - 1/3 cup dry rice (60 g)
 - 2/3 cup + 2 Tbsp water (180 g: 150 g for the rice, 30 g for the vegetables)
 - 2 large egg whites (66 g)
-- scant 1/2 cup peas, green (60 g)
+- scant 1/2 cup green peas (60 g)
 - 1 small carrot (50 g)
-- 3 Tbsp onions, raw (30 g)
-- 1 tsp grated ginger root, raw (5 g)
+- 3 Tbsp onions (30 g)
+- 1 tsp grated fresh ginger (5 g)
 - 2 tsp soy sauce made from soy and wheat (shoyu) (10 g)
 
 ## Method
@@ -48,7 +48,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1 can (about 3.5 oz), drained crustaceans, crab (100 g) — other ingredient: canned crab — cholesterol (about 90 mg per 100 g) and high sodium
+- 1 can (about 3.5 oz), drained canned crab (100 g) — other ingredient: canned crab — cholesterol (about 90 mg per 100 g) and high sodium
 
 Handling:
 
@@ -62,14 +62,14 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 can (about 3.5 oz), drained crustaceans, crab (100 g) | 100.0 | Crustaceans, crab, blue, canned (`15141`) | 0.74 | 0.740 |
+| 1 can (about 3.5 oz), drained canned crab (100 g) | 100.0 | Crustaceans, crab, blue, canned (`15141`) | 0.74 | 0.740 |
 | 1/3 cup dry rice (60 g) | 60.0 | Rice, white, long-grain, regular, raw, enriched (`20044`) | 0.66 | 0.396 |
 | 2/3 cup + 2 Tbsp water (180 g: 150 g for the rice, 30 g for the vegetables) | 180.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 2 large egg whites (66 g) | 66.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.112 |
-| scant 1/2 cup peas, green (60 g) | 60.0 | Peas, green, canned, drained solids, rinsed in tap water (`11311`) | 0.95 | 0.570 |
+| scant 1/2 cup green peas (60 g) | 60.0 | Peas, green, canned, drained solids, rinsed in tap water (`11311`) | 0.95 | 0.570 |
 | 1 small carrot (50 g) | 50.0 | Carrots, raw (`11124`) | 0.24 | 0.120 |
-| 3 Tbsp onions, raw (30 g) | 30.0 | Onions, raw (`11282`) | 0.10 | 0.030 |
-| 1 tsp grated ginger root, raw (5 g) | 5 | Ginger root, raw (`11216`) | 0.75 | 0.037 |
+| 3 Tbsp onions (30 g) | 30.0 | Onions, raw (`11282`) | 0.10 | 0.030 |
+| 1 tsp grated fresh ginger (5 g) | 5 | Ginger root, raw (`11216`) | 0.75 | 0.037 |
 | 2 tsp soy sauce made from soy and wheat (shoyu) (10 g) | 10.0 | Soy sauce made from soy and wheat (shoyu) (`16123`) | 0.57 | 0.057 |
 | **Whole batch** | **561** | | | **2.063** |
 | **Per serving (÷ 1)** | **≈ 561** raw input | | | **2.063** |

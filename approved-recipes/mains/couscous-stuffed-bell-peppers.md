@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2/3 cup dry couscous (≈2 cups cooked) (103 g) (40%), 2 large peppers (34%), 1/2 cup diced squash (12%) |
+| **Biggest fat contributors** | 2/3 cup dry couscous (≈2 cups cooked) (103 g) (40%), 2 large bell peppers (330 g) (34%), 1/2 cup diced summer squash (62 g) (12%) |
 
 ## Ingredients
 
-- 2 large peppers, sweet (330 g)
+- 2 large bell peppers (330 g)
 - 2/3 cup dry couscous (≈2 cups cooked) (103 g)
-- 1/2 can tomatoes, red (141 g)
-- 1/2 cup onions, raw (80 g)
-- 1/2 cup diced squash, summer (62 g)
-- 1/2 tsp oregano, dried (0.5 g)
+- 1/2 can tomatoes (141 g)
+- 1/2 cup onions (80 g)
+- 1/2 cup diced summer squash (62 g)
+- 1/2 tsp dried oregano (0.5 g)
 - 237 g (1 cup) water for the couscous (absorbed)
 
 ## Method
@@ -36,7 +36,7 @@
 
 ## Label checks (when shopping)
 
-- **1/2 can tomatoes** — canned tomatoes with green chilies, 0 g fat, no oil
+- **1/2 can tomatoes (141 g)** — canned tomatoes with green chilies, 0 g fat, no oil
 
 ## Auditor changes vs. the submitted version
 
@@ -57,12 +57,12 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 2 large peppers, sweet (330 g) | 330.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.561 |
+| 2 large bell peppers (330 g) | 330.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.561 |
 | 2/3 cup dry couscous (≈2 cups cooked) (103 g) | 103.0 | Couscous, dry (`20028`) | 0.64 | 0.659 |
-| 1/2 can tomatoes, red (141 g) | 141.0 | Tomatoes, red, ripe, canned, with green chilies (`11537`) | 0.08 | 0.113 |
-| 1/2 cup onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 1/2 cup diced squash, summer (62 g) | 62.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.198 |
-| 1/2 tsp oregano, dried (0.5 g) | 0.5 | Spices, oregano, dried (`02027`) | 4.28 | 0.021 |
+| 1/2 can tomatoes (141 g) | 141.0 | Tomatoes, red, ripe, canned, with green chilies (`11537`) | 0.08 | 0.113 |
+| 1/2 cup onions (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
+| 1/2 cup diced summer squash (62 g) | 62.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.198 |
+| 1/2 tsp dried oregano (0.5 g) | 0.5 | Spices, oregano, dried (`02027`) | 4.28 | 0.021 |
 | 237 g (1 cup) water for the couscous (absorbed) | 237.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **954** | | | **1.633** |
 | **Per serving (÷ 4)** | **≈ 238** raw input | | | **0.408** |

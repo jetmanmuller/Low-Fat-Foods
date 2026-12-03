@@ -17,14 +17,14 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 corn tortilla (6-inch) (26 g) (87%), 1/4 cup jarred salsa (12%), 1/2 tsp bottled lime juice (1%) |
+| **Biggest fat contributors** | 1 corn tortilla (6-inch) (26 g) (87%), 1/4 cup jarred salsa (60 g) (12%), 1/2 tsp bottled lime juice (3 g) (1%) |
 
 ## Ingredients
 
 - 1 corn tortilla (6-inch) (26 g)
-- 1/4 cup jarred salsa, ready-to-serve (60 g) 🟡
-- 1/2 tsp bottled lime juice, canned or bottled (3 g)
-- pinch salt, table (0.2 g)
+- 1/4 cup jarred salsa (60 g) 🟡
+- 1/2 tsp bottled lime juice (3 g)
+- pinch table salt (0.2 g)
 
 ## Method
 
@@ -32,7 +32,7 @@
 
 ## Label checks (when shopping)
 
-- **1/4 cup jarred salsa** — jarred salsa, 0 g fat, no oil in ingredient list
+- **1/4 cup jarred salsa (60 g)** — jarred salsa, 0 g fat, no oil in ingredient list
 
 ## Notes
 
@@ -42,7 +42,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/4 cup jarred salsa, ready-to-serve (60 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
+- 1/4 cup jarred salsa (60 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
 
 Handling:
 
@@ -54,9 +54,9 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 corn tortilla (6-inch) (26 g) | 26.0 | Tortillas, ready-to-bake or -fry, corn (`18363`) | 2.85 | 0.741 |
-| 1/4 cup jarred salsa, ready-to-serve (60 g) | 60.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.102 |
-| 1/2 tsp bottled lime juice, canned or bottled (3 g) | 3 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.007 |
-| pinch salt, table (0.2 g) | 0.2 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 cup jarred salsa (60 g) | 60.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.102 |
+| 1/2 tsp bottled lime juice (3 g) | 3 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.007 |
+| pinch table salt (0.2 g) | 0.2 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **89** | | | **0.850** |
 | **Per serving (÷ 1)** | **≈ 89** raw input | | | **0.850** |
 

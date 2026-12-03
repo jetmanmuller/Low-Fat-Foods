@@ -15,18 +15,18 @@
 | **Proposed by** | Agent C (C16, v6 cooked), C-D2r-N |
 | **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 100 g potatoes (29%), 100 g milk (26%), 70 g turnip (22%) |
+| **Biggest fat contributors** | 100 g potatoes (29%), 100 g nonfat (skim) milk (26%), 70 g turnip (22%) |
 
 ## Ingredients
 
-- 100 g potatoes, flesh and skin
+- 100 g potatoes, with skin
 - 70 g turnip, peeled and cubed (replaces cauliflower)
-- 100 g milk, nonfat
-- 20 g onions, raw
-- 2 g garlic, raw
+- 100 g nonfat (skim) milk
+- 20 g onions
+- 2 g garlic
 - 0.6 g (about 1.25 tsp) dried parsley
-- 0.3 g pepper, black
-- 100 g water, tap
+- 0.3 g black pepper
+- 100 g tap water
 
 ## Method
 
@@ -34,7 +34,7 @@
 
 ## Label checks (when shopping)
 
-- **100 g milk** — fat free / skim, 0 g total fat
+- **100 g nonfat (skim) milk** — fat free / skim, 0 g total fat
 
 ## Auditor changes vs. the submitted version
 
@@ -62,14 +62,14 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 100 g potatoes, flesh and skin | 100.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.090 |
+| 100 g potatoes, with skin | 100.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.090 |
 | 70 g turnip, peeled and cubed (replaces cauliflower) | 70.0 | Turnips, raw (`11564`) | 0.10 | 0.070 |
-| 100 g milk, nonfat | 100.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.080 |
-| 20 g onions, raw | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
-| 2 g garlic, raw | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
+| 100 g nonfat (skim) milk | 100.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.080 |
+| 20 g onions | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 2 g garlic | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
 | 0.6 g (about 1.25 tsp) dried parsley | 0.6 | Spices, parsley, dried (`02029`) | 5.48 | 0.033 |
-| 0.3 g pepper, black | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
-| 100 g water, tap | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 0.3 g black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
+| 100 g tap water | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **393** | | | **0.313** |
 | **Per serving (÷ 1)** | **≈ 393** raw input | | | **0.313** |
 

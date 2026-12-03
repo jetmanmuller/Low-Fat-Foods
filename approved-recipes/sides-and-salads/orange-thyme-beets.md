@@ -15,15 +15,15 @@
 | **Proposed by** | Agent C (C16, v6 cooked), C-G5-N |
 | **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 150 g beets (74%), 70 g oranges (24%), 0.1 g thyme (2%) |
+| **Biggest fat contributors** | 150 g beets (74%), 70 g oranges (24%), 0.1 g dried thyme (2%) |
 
 ## Ingredients
 
-- 150 g beets, raw
-- 70 g oranges, raw
-- 0.1 g thyme, dried
-- 10 g vinegar, cider
-- 100 g water, tap
+- 150 g beets
+- 70 g oranges
+- 0.1 g dried thyme
+- 10 g cider vinegar
+- 100 g tap water
 
 ## Method
 
@@ -48,11 +48,11 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 150 g beets, raw | 150.0 | Beets, raw (`11080`) | 0.17 | 0.255 |
-| 70 g oranges, raw | 70.0 | Oranges, raw, all commercial varieties (`09200`) | 0.12 | 0.084 |
-| 0.1 g thyme, dried | 0.1 | Spices, thyme, dried (`02042`) | 7.43 | 0.007 |
-| 10 g vinegar, cider | 10.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 100 g water, tap | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 150 g beets | 150.0 | Beets, raw (`11080`) | 0.17 | 0.255 |
+| 70 g oranges | 70.0 | Oranges, raw, all commercial varieties (`09200`) | 0.12 | 0.084 |
+| 0.1 g dried thyme | 0.1 | Spices, thyme, dried (`02042`) | 7.43 | 0.007 |
+| 10 g cider vinegar | 10.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 100 g tap water | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **330** | | | **0.346** |
 | **Per serving (÷ 1)** | **≈ 330** raw input | | | **0.346** |
 

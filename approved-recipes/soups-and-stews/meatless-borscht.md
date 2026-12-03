@@ -15,34 +15,34 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 medium (37%), 1 cup grated carrots (17%), 4 cups shredded cabbage (15%) |
+| **Biggest fat contributors** | 3 medium (37%), 1 cup grated carrots (128 g) (17%), 4 cups shredded cabbage (280 g) (15%) |
 
 ## Ingredients
 
-- 3 medium, grated beets, raw (400 g)
-- 4 cups shredded cabbage, raw (280 g) 🟡
-- 1 cup grated carrots, raw (128 g)
-- 1 large, cubed potatoes, white (200 g)
-- 1 cup onions, raw (160 g)
-- 2 Tbsp canned, paste (33 g)
-- 2 Tbsp vinegar, cider (30 g)
-- 2 tsp sugars, granulated (8 g)
-- 3/4 tsp salt, table (4.5 g)
+- 3 medium, grated beets (400 g)
+- 4 cups shredded cabbage (280 g) 🟡
+- 1 cup grated carrots (128 g)
+- 1 large, cubed white potatoes (200 g)
+- 1 cup onions (160 g)
+- 2 Tbsp canned tomato paste (33 g)
+- 2 Tbsp cider vinegar (30 g)
+- 2 tsp granulated sugar (8 g)
+- 3/4 tsp table salt (4.5 g)
 - 6 cups water (1420 g)
-- 2 Tbsp per bowl sour cream, fat free (180 g) 🟡
+- 180 g fat-free sour cream (30 g, about 2 Tbsp, per bowl) 🟡
 - 0.8 g (about 0.75 tsp) dried dill
 
 ## Method
 
 1. Simmer the beets, carrots, potato and onion in the water 20 min. Add the cabbage, tomato paste, sugar, vinegar, salt and dill and simmer 15 min more.
-2. Top with the fat-free sour cream.
+2. Divide the soup into 6 equal bowls by weight, and top each with 30 g (1/6 of the 180 g) fat-free sour cream (C48).
 
 **How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 6 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 
-- **2 Tbsp canned** — no-salt-added tomato paste, 0 g fat, no oil
-- **2 Tbsp per bowl sour cream** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)
+- **2 Tbsp canned tomato paste (33 g)** — no-salt-added tomato paste, 0 g fat, no oil
+- **180 g fat-free sour cream (30 g** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)
 
 ## Auditor changes vs. the submitted version
 
@@ -57,8 +57,8 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 4 cups shredded cabbage, raw (280 g) — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
-- 2 Tbsp per bowl sour cream, fat free (180 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
+- 4 cups shredded cabbage (280 g) — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
+- 180 g fat-free sour cream (30 g, about 2 Tbsp, per bowl) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 
@@ -72,17 +72,17 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 3 medium, grated beets, raw (400 g) | 400.0 | Beets, raw (`11080`) | 0.17 | 0.680 |
-| 4 cups shredded cabbage, raw (280 g) | 280.0 | Cabbage, raw (`11109`) | 0.10 | 0.280 |
-| 1 cup grated carrots, raw (128 g) | 128.0 | Carrots, raw (`11124`) | 0.24 | 0.307 |
-| 1 large, cubed potatoes, white (200 g) | 200.0 | Potatoes, white, flesh and skin, raw (`11354`) | 0.10 | 0.200 |
-| 1 cup onions, raw (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
-| 2 Tbsp canned, paste (33 g) | 33.0 | Tomato products, canned, paste, without salt added (`11546`) | 0.47 | 0.155 |
-| 2 Tbsp vinegar, cider (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 2 tsp sugars, granulated (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 3/4 tsp salt, table (4.5 g) | 4.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 3 medium, grated beets (400 g) | 400.0 | Beets, raw (`11080`) | 0.17 | 0.680 |
+| 4 cups shredded cabbage (280 g) | 280.0 | Cabbage, raw (`11109`) | 0.10 | 0.280 |
+| 1 cup grated carrots (128 g) | 128.0 | Carrots, raw (`11124`) | 0.24 | 0.307 |
+| 1 large, cubed white potatoes (200 g) | 200.0 | Potatoes, white, flesh and skin, raw (`11354`) | 0.10 | 0.200 |
+| 1 cup onions (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
+| 2 Tbsp canned tomato paste (33 g) | 33.0 | Tomato products, canned, paste, without salt added (`11546`) | 0.47 | 0.155 |
+| 2 Tbsp cider vinegar (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 2 tsp granulated sugar (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 3/4 tsp table salt (4.5 g) | 4.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 6 cups water (1420 g) | 1420.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 2 Tbsp per bowl sour cream, fat free (180 g) | 180.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
+| 180 g fat-free sour cream (30 g, about 2 Tbsp, per bowl) | 180.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
 | 0.8 g (about 0.75 tsp) dried dill | 0.8 | Spices, dill weed, dried (`02017`) | 4.36 | 0.035 |
 | **Whole batch** | **2844** | | | **1.817** |
 | **Per serving (÷ 6)** | **≈ 474** raw input | | | **0.303** |

@@ -15,15 +15,15 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 cups milk (44%), ~1 3/4 cups cooked rice (43%), 1/4 cup raisins (12%) |
+| **Biggest fat contributors** | 3 cups nonfat (skim) milk (732 g) (44%), ~1 3/4 cups cooked white rice (300 g) (43%), 1/4 cup seedless raisins (36 g) (12%) |
 
 ## Ingredients
 
-- ~1 3/4 cups cooked rice, white (300 g)
-- 3 cups milk, nonfat (732 g)
-- 1/4 cup sugars, granulated (50 g)
-- 1/4 cup raisins, seedless (36 g) 🟡
-- 1/2 tsp cinnamon, ground (1.3 g)
+- ~1 3/4 cups cooked white rice (300 g)
+- 3 cups nonfat (skim) milk (732 g)
+- 1/4 cup granulated sugar (50 g)
+- 1/4 cup seedless raisins (36 g) 🟡
+- 1/2 tsp ground cinnamon (1.3 g)
 - 1 tsp vanilla extract (4.2 g)
 
 ## Method
@@ -35,7 +35,7 @@
 
 ## Label checks (when shopping)
 
-- **3 cups milk** — fat free / skim, 0 g total fat
+- **3 cups nonfat (skim) milk (732 g)** — fat free / skim, 0 g total fat
 
 ## Auditor changes vs. the submitted version
 
@@ -45,7 +45,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/4 cup raisins, seedless (36 g) — other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
+- 1/4 cup seedless raisins (36 g) — other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
 
 Handling:
 
@@ -59,11 +59,11 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| ~1 3/4 cups cooked rice, white (300 g) | 300.0 | Rice, white, short-grain, enriched, cooked (`20053`) | 0.19 | 0.570 |
-| 3 cups milk, nonfat (732 g) | 732.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.586 |
-| 1/4 cup sugars, granulated (50 g) | 50.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1/4 cup raisins, seedless (36 g) | 36.0 | Raisins, seedless (`09298`) | 0.46 | 0.166 |
-| 1/2 tsp cinnamon, ground (1.3 g) | 1.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.016 |
+| ~1 3/4 cups cooked white rice (300 g) | 300.0 | Rice, white, short-grain, enriched, cooked (`20053`) | 0.19 | 0.570 |
+| 3 cups nonfat (skim) milk (732 g) | 732.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.586 |
+| 1/4 cup granulated sugar (50 g) | 50.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/4 cup seedless raisins (36 g) | 36.0 | Raisins, seedless (`09298`) | 0.46 | 0.166 |
+| 1/2 tsp ground cinnamon (1.3 g) | 1.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.016 |
 | 1 tsp vanilla extract (4.2 g) | 4.2 | Vanilla extract (`02050`) | 0.06 | 0.003 |
 | **Whole batch** | **1124** | | | **1.340** |
 | **Per serving (÷ 6)** | **≈ 187** raw input | | | **0.223** |

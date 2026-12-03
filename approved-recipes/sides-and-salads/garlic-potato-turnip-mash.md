@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 4 medium (57%), 300 g turnip (28%), 1/2 cup milk (9%) |
+| **Biggest fat contributors** | 4 medium (57%), 300 g turnip (28%), 1/2 cup nonfat (skim) milk (122 g) (9%) |
 
 ## Ingredients
 
-- 4 medium, peeled potatoes, white (600 g)
+- 4 medium, peeled white potatoes (600 g)
 - 300 g turnip, peeled and cubed (replaces cauliflower)
-- 3 cloves garlic, raw (9 g)
-- 1/2 cup milk, nonfat (122 g)
-- 1/4 cup sour cream, fat free (60 g) 🟡
-- 1/2 tsp salt, table (3 g)
+- 3 cloves garlic (9 g)
+- 1/2 cup nonfat (skim) milk (122 g)
+- 1/4 cup fat-free sour cream (60 g) 🟡
+- 1/2 tsp table salt (3 g)
 - 0.4 g (about 2 Tbsp) freeze-dried chives
 
 ## Method
@@ -36,8 +36,8 @@
 
 ## Label checks (when shopping)
 
-- **1/2 cup milk** — fat free / skim, 0 g total fat
-- **1/4 cup sour cream** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)
+- **1/2 cup nonfat (skim) milk (122 g)** — fat free / skim, 0 g total fat
+- **1/4 cup fat-free sour cream (60 g)** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)
 
 ## Auditor changes vs. the submitted version
 
@@ -50,7 +50,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/4 cup sour cream, fat free (60 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
+- 1/4 cup fat-free sour cream (60 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 
@@ -62,12 +62,12 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 4 medium, peeled potatoes, white (600 g) | 600.0 | Potatoes, white, flesh and skin, raw (`11354`) | 0.10 | 0.600 |
+| 4 medium, peeled white potatoes (600 g) | 600.0 | Potatoes, white, flesh and skin, raw (`11354`) | 0.10 | 0.600 |
 | 300 g turnip, peeled and cubed (replaces cauliflower) | 300.0 | Turnips, raw (`11564`) | 0.10 | 0.300 |
-| 3 cloves garlic, raw (9 g) | 9 | Garlic, raw (`11215`) | 0.50 | 0.045 |
-| 1/2 cup milk, nonfat (122 g) | 122.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.098 |
-| 1/4 cup sour cream, fat free (60 g) | 60.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
-| 1/2 tsp salt, table (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 3 cloves garlic (9 g) | 9 | Garlic, raw (`11215`) | 0.50 | 0.045 |
+| 1/2 cup nonfat (skim) milk (122 g) | 122.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.098 |
+| 1/4 cup fat-free sour cream (60 g) | 60.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
+| 1/2 tsp table salt (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 0.4 g (about 2 Tbsp) freeze-dried chives | 0.4 | Chives, freeze-dried (`11615`) | 3.50 | 0.014 |
 | **Whole batch** | **1094** | | | **1.057** |
 | **Per serving (÷ 6)** | **≈ 182** raw input | | | **0.176** |

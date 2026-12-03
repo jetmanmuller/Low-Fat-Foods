@@ -15,17 +15,17 @@
 | **Proposed by** | Agent C (C16, v6 cooked), C-B1r-N |
 | **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 120 g potatoes (35%), 80 g egg (30%), 60 g tomatoes (27%) |
+| **Biggest fat contributors** | 120 g potatoes (35%), 80 g egg white (30%), 60 g tomatoes (27%) |
 
 ## Ingredients
 
 - 120 g potatoes, baked
-- 80 g egg, white
-- 60 g tomatoes, red
-- 20 g onions, raw
-- 2 g garlic, raw
-- 0.3 g pepper, black
-- 20 g water, tap
+- 80 g egg white
+- 60 g tomatoes
+- 20 g onions
+- 2 g garlic
+- 0.3 g black pepper
+- 20 g tap water
 
 ## Method
 
@@ -33,7 +33,7 @@
 
 ## Label checks (when shopping)
 
-- **80 g egg** — 100% egg whites — never whole eggs or yolk
+- **80 g egg white** — 100% egg whites — never whole eggs or yolk
 
 ## Notes
 
@@ -57,12 +57,12 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 120 g potatoes, baked | 120.0 | Potatoes, baked, flesh and skin, without salt (`11674`) | 0.13 | 0.156 |
-| 80 g egg, white | 80.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.136 |
-| 60 g tomatoes, red | 60.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.120 |
-| 20 g onions, raw | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
-| 2 g garlic, raw | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
-| 0.3 g pepper, black | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
-| 20 g water, tap | 20.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 80 g egg white | 80.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.136 |
+| 60 g tomatoes | 60.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.120 |
+| 20 g onions | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 2 g garlic | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
+| 0.3 g black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
+| 20 g tap water | 20.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **302** | | | **0.452** |
 | **Per serving (÷ 1)** | **≈ 302** raw input | | | **0.452** |
 

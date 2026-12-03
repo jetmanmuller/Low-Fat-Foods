@@ -15,13 +15,13 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/3 cup nonfat cottage cheese (75 g) (84%), 1/2 cup peaches (14%), 1/8 tsp cinnamon (1%) |
+| **Biggest fat contributors** | 1/3 cup nonfat cottage cheese (75 g) (84%), 1/2 cup canned peaches (124 g) (14%), 1/8 tsp ground cinnamon (0.3 g) (1%) |
 
 ## Ingredients
 
 - 1/3 cup nonfat cottage cheese (75 g) 🟡
-- 1/2 cup peaches, canned (124 g)
-- 1/8 tsp cinnamon, ground (0.3 g)
+- 1/2 cup canned peaches (124 g)
+- 1/8 tsp ground cinnamon (0.3 g)
 
 ## Method
 
@@ -31,7 +31,7 @@
 ## Label checks (when shopping)
 
 - **1/3 cup nonfat cottage cheese (75 g)** — NONFAT (fat-free) cottage cheese, 0 g fat — 1% cottage cheese is about 1 g fat/100 g
-- **1/2 cup peaches** — peaches packed in 100% juice, 0 g fat
+- **1/2 cup canned peaches (124 g)** — peaches packed in 100% juice, 0 g fat
 
 ## Auditor changes vs. the submitted version
 
@@ -53,8 +53,8 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1/3 cup nonfat cottage cheese (75 g) | 75.0 | Cheese, cottage, nonfat, uncreamed, dry, large or small curd (`01014`) | 0.29 | 0.217 |
-| 1/2 cup peaches, canned (124 g) | 124.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.037 |
-| 1/8 tsp cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| 1/2 cup canned peaches (124 g) | 124.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.037 |
+| 1/8 tsp ground cinnamon (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | **Whole batch** | **199** | | | **0.258** |
 | **Per serving (÷ 1)** | **≈ 199** raw input | | | **0.258** |
 

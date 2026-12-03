@@ -15,17 +15,17 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 57 g canned sliced mushrooms (45%), 1 medium russet (44%), 2 Tbsp chopped onions (5%) |
+| **Biggest fat contributors** | 57 g canned sliced mushrooms (45%), 1 medium russet (44%), 2 Tbsp chopped onions (20 g) (5%) |
 
 ## Ingredients
 
-- 1 medium russet, ~7 oz raw potatoes, russet (200 g)
+- 1 medium russet, ~7 oz raw russet potatoes (200 g)
 - 57 g canned sliced mushrooms, drained (weighed after draining)
-- 2 Tbsp chopped onions, raw (20 g)
+- 2 Tbsp chopped onions (20 g)
 - 1 tsp low-sodium soy sauce (4 g)
 - 1/2 Tbsp cornstarch (4 g)
-- pinch thyme, dried (0.1 g)
-- 1/2 cup, divided water, tap (120 g)
+- pinch dried thyme (0.1 g)
+- 1/2 cup, divided tap water (120 g)
 
 ## Method
 
@@ -55,13 +55,13 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 medium russet, ~7 oz raw potatoes, russet (200 g) | 200.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.160 |
+| 1 medium russet, ~7 oz raw russet potatoes (200 g) | 200.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.160 |
 | 57 g canned sliced mushrooms, drained (weighed after draining) | 57.0 | Mushrooms, canned, drained solids (`11264`) | 0.29 | 0.165 |
-| 2 Tbsp chopped onions, raw (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 2 Tbsp chopped onions (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
 | 1 tsp low-sodium soy sauce (4 g) | 4 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.012 |
 | 1/2 Tbsp cornstarch (4 g) | 4 | Cornstarch (`20027`) | 0.05 | 0.002 |
-| pinch thyme, dried (0.1 g) | 0.1 | Spices, thyme, dried (`02042`) | 7.43 | 0.007 |
-| 1/2 cup, divided water, tap (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| pinch dried thyme (0.1 g) | 0.1 | Spices, thyme, dried (`02042`) | 7.43 | 0.007 |
+| 1/2 cup, divided tap water (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **405** | | | **0.367** |
 | **Per serving (÷ 1)** | **≈ 405** raw input | | | **0.367** |
 

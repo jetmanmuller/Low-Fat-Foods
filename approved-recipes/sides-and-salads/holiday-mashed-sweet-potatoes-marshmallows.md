@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | ~3 1/2 cups mashed (4 medium) sweet potato (85%), 1 cup mini marshmallows candies (8%), 1/4 cup pasteurized carton orange juice (not fresh-squeezed) (62 g) (6%) |
+| **Biggest fat contributors** | ~3 1/2 cups mashed (4 medium) sweet potato (85%), 1 cup mini marshmallows (50 g) (8%), 1/4 cup pasteurized carton orange juice (not fresh-squeezed) (62 g) (6%) |
 
 ## Ingredients
 
 - ~3 1/2 cups mashed (4 medium) sweet potato, cooked (800 g)
 - 1/4 cup pasteurized carton orange juice (not fresh-squeezed) (62 g)
-- 2 Tbsp sugars, brown (27 g)
-- 1/2 tsp cinnamon, ground (1.3 g)
-- 1/4 tsp salt, table (1.5 g)
-- 1 cup mini marshmallows candies, marshmallows (50 g)
+- 2 Tbsp brown sugar (27 g)
+- 1/2 tsp ground cinnamon (1.3 g)
+- 1/4 tsp table salt (1.5 g)
+- 1 cup mini marshmallows (50 g)
 
 ## Method
 
@@ -35,7 +35,7 @@
 
 ## Label checks (when shopping)
 
-- **1 cup mini marshmallows candies** — plain marshmallows, 0 g fat
+- **1 cup mini marshmallows (50 g)** — plain marshmallows, 0 g fat
 
 ## Auditor changes vs. the submitted version
 
@@ -57,10 +57,10 @@ Handling:
 |---|---:|---|---:|---:|
 | ~3 1/2 cups mashed (4 medium) sweet potato, cooked (800 g) | 800.0 | Sweet potato, cooked, boiled, without skin (`11510`) | 0.14 | 1.120 |
 | 1/4 cup pasteurized carton orange juice (not fresh-squeezed) (62 g) | 62.0 | Orange juice, chilled, includes from concentrate (`09209`) | 0.12 | 0.074 |
-| 2 Tbsp sugars, brown (27 g) | 27.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
-| 1/2 tsp cinnamon, ground (1.3 g) | 1.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.016 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1 cup mini marshmallows candies, marshmallows (50 g) | 50.0 | Candies, marshmallows (`19116`) | 0.20 | 0.100 |
+| 2 Tbsp brown sugar (27 g) | 27.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1/2 tsp ground cinnamon (1.3 g) | 1.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.016 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 cup mini marshmallows (50 g) | 50.0 | Candies, marshmallows (`19116`) | 0.20 | 0.100 |
 | **Whole batch** | **942** | | | **1.311** |
 | **Per serving (÷ 8)** | **≈ 118** raw input | | | **0.164** |
 

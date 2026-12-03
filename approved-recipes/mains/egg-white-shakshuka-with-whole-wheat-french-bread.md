@@ -23,10 +23,10 @@
 - 1 1/4 cups canned tomatoes in juice (300 g)
 - 1 small red pepper (100 g)
 - 1/2 small onion (60 g)
-- 2 cloves garlic, raw (6 g)
+- 2 cloves garlic (6 g)
 - 1/4 tsp paprika (0.5 g)
 - 1/8 tsp ground cumin seed (0.3 g)
-- pinch salt, table (0.5 g)
+- pinch table salt (0.5 g)
 - 2-inch piece whole-wheat baguette bread, french or vienna (50 g)
 - 3 Tbsp water for the sauté (45 g)
 
@@ -59,10 +59,10 @@ Handling:
 | 1 1/4 cups canned tomatoes in juice (300 g) | 300.0 | Tomatoes, red, ripe, canned, packed in tomato juice (`11531`) | 0.25 | 0.750 |
 | 1 small red pepper (100 g) | 100.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.300 |
 | 1/2 small onion (60 g) | 60.0 | Onions, raw (`11282`) | 0.10 | 0.060 |
-| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1/4 tsp paprika (0.5 g) | 0.5 | Spices, paprika (`02028`) | 12.89 | 0.064 |
 | 1/8 tsp ground cumin seed (0.3 g) | 0.3 | Spices, cumin seed (`02014`) | 22.27 | 0.067 |
-| pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| pinch table salt (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 2-inch piece whole-wheat baguette bread, french or vienna (50 g) | 50.0 | Bread, french or vienna, whole wheat (`28318`) | 1.04 | 0.520 |
 | 3 Tbsp water for the sauté (45 g) | 45.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **760** | | | **2.128** |

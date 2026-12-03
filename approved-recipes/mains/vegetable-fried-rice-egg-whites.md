@@ -15,17 +15,17 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 cups cooked rice (44%), ~3/4 cup peas (18%), 1 cup diced carrots (15%) |
+| **Biggest fat contributors** | 3 cups cooked white rice (474 g) (44%), ~3/4 cup green peas (134 g) (18%), 1 cup diced carrots (128 g) (15%) |
 
 ## Ingredients
 
-- 3 cups cooked rice, white (474 g)
+- 3 cups cooked white rice (474 g)
 - 4 large egg whites (132 g)
-- ~3/4 cup peas, green (134 g)
-- 1 cup diced carrots, raw (128 g)
-- 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) 🟡
-- 2 cloves garlic, raw (6 g)
-- 1 Tbsp grated ginger root, raw (6 g)
+- ~3/4 cup green peas (134 g)
+- 1 cup diced carrots (128 g)
+- 1/2 cup scallions (includes tops and bulb) (50 g) 🟡
+- 2 cloves garlic (6 g)
+- 1 Tbsp grated fresh ginger (6 g)
 - 2 Tbsp low-sodium soy sauce (32 g)
 - 3 Tbsp water for the wok (45 g)
 
@@ -51,7 +51,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
+- 1/2 cup scallions (includes tops and bulb) (50 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
 
 Handling:
 
@@ -67,13 +67,13 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 3 cups cooked rice, white (474 g) | 474.0 | Rice, white, short-grain, enriched, cooked (`20053`) | 0.19 | 0.901 |
+| 3 cups cooked white rice (474 g) | 474.0 | Rice, white, short-grain, enriched, cooked (`20053`) | 0.19 | 0.901 |
 | 4 large egg whites (132 g) | 132.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.224 |
-| ~3/4 cup peas, green (134 g) | 134.0 | Peas, green, frozen, cooked, boiled, drained, without salt (`11313`) | 0.27 | 0.362 |
-| 1 cup diced carrots, raw (128 g) | 128.0 | Carrots, raw (`11124`) | 0.24 | 0.307 |
-| 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) | 50.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.095 |
-| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
-| 1 Tbsp grated ginger root, raw (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| ~3/4 cup green peas (134 g) | 134.0 | Peas, green, frozen, cooked, boiled, drained, without salt (`11313`) | 0.27 | 0.362 |
+| 1 cup diced carrots (128 g) | 128.0 | Carrots, raw (`11124`) | 0.24 | 0.307 |
+| 1/2 cup scallions (includes tops and bulb) (50 g) | 50.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.095 |
+| 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1 Tbsp grated fresh ginger (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
 | 2 Tbsp low-sodium soy sauce (32 g) | 32.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.096 |
 | 3 Tbsp water for the wok (45 g) | 45.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **1007** | | | **2.060** |

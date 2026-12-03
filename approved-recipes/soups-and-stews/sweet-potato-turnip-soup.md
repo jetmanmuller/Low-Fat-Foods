@@ -32,7 +32,7 @@ Blend smooth for a golden, naturally sweet purée.
 
 ## Method
 
-1. Put these in a pot with the measured water (no oil): 400 g (3 cups) peeled, cubed sweet potato; 200 g turnip, peeled and cubed (replaces turnip); 120 g (≈ ¾ cup) chopped onion; 8 g (≈ 3 cloves) garlic. Cover, bring to a boil and simmer 20–30 minutes until tender.
+1. Put these in a pot with the measured water (no oil): 400 g (3 cups) peeled, cubed sweet potato; 200 g turnip, peeled and cubed; 120 g (≈ ¾ cup) chopped onion; 8 g (≈ 3 cloves) garlic. Cover, bring to a boil and simmer 20–30 minutes until tender.
 2. Stir in 1/2 tsp (3 g) salt; 1/8 tsp ground black pepper; 1 Tbsp lime juice, simmered in for the last 2 minutes and keep the soup at a steady simmer for 2 more minutes so everything added is cooked (neutropenia rule: no raw herbs, juice or spices added after the heat is off). Nothing else is added. Leave chunky, or blend part or all of it for a creamier soup (vent the blender lid).
 3. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid (A24). Cup volumes are approximate; the gram weights are what was audited.
 

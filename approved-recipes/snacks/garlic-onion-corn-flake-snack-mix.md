@@ -15,13 +15,13 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 cups cereals ready-to-eat (82%), 1 Tbsp low-sodium soy sauce (16 g) (12%), 1/2 tsp onion powder (1.2 g) (3%) |
+| **Biggest fat contributors** | 3 cups plain corn flakes (84 g) (82%), 1 Tbsp low-sodium soy sauce (16 g) (12%), 1/2 tsp onion powder (1.2 g) (3%) |
 
 ## Ingredients
 
-- 3 cups cereals ready-to-eat, kellogg (84 g)
+- 3 cups plain corn flakes (84 g)
 - 1 Tbsp low-sodium soy sauce (16 g)
-- 2 Tbsp water, tap (30 g)
+- 2 Tbsp tap water (30 g)
 - 1/2 tsp garlic powder (1.6 g)
 - 1/2 tsp onion powder (1.2 g)
 
@@ -34,7 +34,7 @@
 
 ## Label checks (when shopping)
 
-- **3 cups cereals ready-to-eat** — plain corn flakes (not frosted/with nuts)
+- **3 cups plain corn flakes (84 g)** — plain corn flakes (not frosted/with nuts)
 - **1 Tbsp low-sodium soy sauce (16 g)** — low-sodium soy sauce, 0 g fat, no sesame oil
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
@@ -50,9 +50,9 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 3 cups cereals ready-to-eat, kellogg (84 g) | 84.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.336 |
+| 3 cups plain corn flakes (84 g) | 84.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.336 |
 | 1 Tbsp low-sodium soy sauce (16 g) | 16.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.048 |
-| 2 Tbsp water, tap (30 g) | 30.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 2 Tbsp tap water (30 g) | 30.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 1/2 tsp garlic powder (1.6 g) | 1.6 | Spices, garlic powder (`02020`) | 0.73 | 0.012 |
 | 1/2 tsp onion powder (1.2 g) | 1.2 | Spices, onion powder (`02026`) | 1.04 | 0.012 |
 | **Whole batch** | **133** | | | **0.408** |

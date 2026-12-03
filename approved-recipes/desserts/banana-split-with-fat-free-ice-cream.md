@@ -21,7 +21,7 @@
 
 ## Ingredients
 
-- 1/2 cup fat-free vanilla ice creams, vanilla (66 g) 🟡
+- 1/2 cup fat-free vanilla ice cream (66 g) 🟡
 - 1 small banana (100 g)
 - 1/4 cup crushed pineapple canned in juice, drained (60 g weighed after draining)
 - 1 Tbsp lite chocolate syrup (15 g)
@@ -32,7 +32,7 @@
 
 ## Label checks (when shopping)
 
-- **1/2 cup fat-free vanilla ice creams** — fat-free vanilla ice cream: label 0 g fat; ingredients start with skim/nonfat milk; no cream, oil or mono- and diglycerides
+- **1/2 cup fat-free vanilla ice cream (66 g)** — fat-free vanilla ice cream: label 0 g fat; ingredients start with skim/nonfat milk; no cream, oil or mono- and diglycerides
 - **1/4 cup crushed pineapple canned in juice** — pineapple packed in 100% juice, 0 g fat
 
 ## Auditor changes vs. the submitted version
@@ -47,7 +47,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/2 cup fat-free vanilla ice creams, vanilla (66 g) — other ingredient: fat-free ice cream — sealed, commercially packaged hard ice cream only (never soft-serve); fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption, not a guaranteed maximum; real products vary)
+- 1/2 cup fat-free vanilla ice cream (66 g) — other ingredient: fat-free ice cream — sealed, commercially packaged hard ice cream only (never soft-serve); fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption, not a guaranteed maximum; real products vary)
 
 Handling:
 
@@ -59,7 +59,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1/2 cup fat-free vanilla ice creams, vanilla (66 g) | 66.0 | Ice creams, vanilla, fat free (`19867`) | 0.00 | 0.000 |
+| 1/2 cup fat-free vanilla ice cream (66 g) | 66.0 | Ice creams, vanilla, fat free (`19867`) | 0.00 | 0.000 |
 | 1 small banana (100 g) | 100.0 | Bananas, raw (`09040`) | 0.33 | 0.330 |
 | 1/4 cup crushed pineapple canned in juice, drained (60 g weighed after draining) | 60.0 | Pineapple, canned, juice pack, drained (`09354`) | 0.11 | 0.066 |
 | 1 Tbsp lite chocolate syrup (15 g) | 15.0 | Syrups, chocolate, HERSHEY'S Genuine Chocolate Flavored Lite Syrup (`19345`) | 0.97 | 0.145 |

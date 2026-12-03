@@ -15,20 +15,20 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 can (6 oz) canned (69%), 1/2 tsp smoked paprika (1.15 g) (13%), 1/2 cup applesauce (11%) |
+| **Biggest fat contributors** | 1 can (6 oz) canned tomato paste (170 g) (69%), 1/2 tsp smoked paprika (1.15 g) (13%), 1/2 cup canned applesauce (122 g) (11%) |
 
 ## Ingredients
 
-- 1 can (6 oz) canned, paste (170 g)
-- 1/2 cup applesauce, canned (122 g)
-- 1/4 cup vinegar, cider (60 g)
+- 1 can (6 oz) canned tomato paste (170 g)
+- 1/2 cup canned applesauce (122 g)
+- 1/4 cup cider vinegar (60 g)
 - 2 Tbsp molasses (40 g)
-- 2 Tbsp packed sugars, brown (27 g)
-- 1 Tbsp balsamic (replaces Worcestershire, which contains anchovy) vinegar, balsamic (16 g)
+- 2 Tbsp packed brown sugar (27 g)
+- 1 Tbsp balsamic (replaces Worcestershire, which contains anchovy) balsamic vinegar (16 g)
 - 1 tsp garlic powder (3.1 g)
 - 1 tsp onion powder (2.4 g)
 - 1/2 tsp smoked paprika (1.15 g)
-- 1/4 tsp salt, table (1.5 g)
+- 1/4 tsp table salt (1.5 g)
 - 1/2 cup water (120 g)
 
 ## Method
@@ -42,7 +42,7 @@
 
 ## Label checks (when shopping)
 
-- **1 can (6 oz) canned** — no-salt-added tomato paste, 0 g fat, no oil
+- **1 can (6 oz) canned tomato paste (170 g)** — no-salt-added tomato paste, 0 g fat, no oil
 
 ## Auditor changes vs. the submitted version
 
@@ -61,16 +61,16 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 can (6 oz) canned, paste (170 g) | 170.0 | Tomato products, canned, paste, without salt added (`11546`) | 0.47 | 0.799 |
-| 1/2 cup applesauce, canned (122 g) | 122.0 | Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity) (`09019`) | 0.10 | 0.122 |
-| 1/4 cup vinegar, cider (60 g) | 60.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 1 can (6 oz) canned tomato paste (170 g) | 170.0 | Tomato products, canned, paste, without salt added (`11546`) | 0.47 | 0.799 |
+| 1/2 cup canned applesauce (122 g) | 122.0 | Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity) (`09019`) | 0.10 | 0.122 |
+| 1/4 cup cider vinegar (60 g) | 60.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 2 Tbsp molasses (40 g) | 40.0 | Molasses (`19304`) | 0.10 | 0.040 |
-| 2 Tbsp packed sugars, brown (27 g) | 27.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
-| 1 Tbsp balsamic (replaces Worcestershire, which contains anchovy) vinegar, balsamic (16 g) | 16.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
+| 2 Tbsp packed brown sugar (27 g) | 27.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1 Tbsp balsamic (replaces Worcestershire, which contains anchovy) balsamic vinegar (16 g) | 16.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
 | 1 tsp garlic powder (3.1 g) | 3.1 | Spices, garlic powder (`02020`) | 0.73 | 0.023 |
 | 1 tsp onion powder (2.4 g) | 2.4 | Spices, onion powder (`02026`) | 1.04 | 0.025 |
 | 1/2 tsp smoked paprika (1.15 g) | 1.15 | Spices, paprika (`02028`) | 12.89 | 0.148 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/2 cup water (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **563** | | | **1.157** |
 | **Per serving (÷ 16)** | **≈ 35** raw input | | | **0.072** |

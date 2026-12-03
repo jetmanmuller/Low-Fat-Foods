@@ -15,14 +15,14 @@
 | **Proposed by** | Agent C (C16, v6 cooked), C-M3-N |
 | **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 400 g sweet potato (61%), 150 g milk (37%), 0.5 g cinnamon (2%) |
+| **Biggest fat contributors** | 400 g sweet potato (61%), 150 g nonfat (skim) milk (37%), 0.5 g ground cinnamon (2%) |
 
 ## Ingredients
 
-- 400 g sweet potato, raw
-- 150 g milk, nonfat
-- 0.5 g cinnamon, ground
-- 100 g water, tap
+- 400 g sweet potato
+- 150 g nonfat (skim) milk
+- 0.5 g ground cinnamon
+- 100 g tap water
 
 ## Method
 
@@ -30,7 +30,7 @@
 
 ## Label checks (when shopping)
 
-- **150 g milk** — fat free / skim, 0 g total fat
+- **150 g nonfat (skim) milk** — fat free / skim, 0 g total fat
 
 ## Notes
 
@@ -52,10 +52,10 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 400 g sweet potato, raw | 400.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.200 |
-| 150 g milk, nonfat | 150.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.120 |
-| 0.5 g cinnamon, ground | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
-| 100 g water, tap | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 400 g sweet potato | 400.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.200 |
+| 150 g nonfat (skim) milk | 150.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.120 |
+| 0.5 g ground cinnamon | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
+| 100 g tap water | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **650** | | | **0.326** |
 | **Per serving (÷ 1)** | **≈ 650** raw input | | | **0.326** |
 

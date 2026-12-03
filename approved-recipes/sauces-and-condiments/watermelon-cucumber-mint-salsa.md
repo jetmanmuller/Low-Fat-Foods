@@ -15,11 +15,11 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 cups diced watermelon (68%), 1 cup diced cucumber (17%), 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) (7%) |
+| **Biggest fat contributors** | 3 cups diced watermelon (450 g) (68%), 1 cup diced cucumber (17%), 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) (7%) |
 
 ## Ingredients
 
-- 3 cups diced watermelon, raw (450 g) 🟡
+- 3 cups diced watermelon (450 g) 🟡
 - 1 cup diced cucumber, washed and peeled (104 g)
 - 1/4 cup red onion (40 g)
 - 0.8 g (about 1.5 tsp) dried mint (spearmint)
@@ -43,7 +43,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 3 cups diced watermelon, raw (450 g) — borderline produce: smooth rind — scrub before cutting
+- 3 cups diced watermelon (450 g) — borderline produce: smooth rind — scrub before cutting
 
 Handling:
 
@@ -55,7 +55,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 3 cups diced watermelon, raw (450 g) | 450.0 | Watermelon, raw (`09326`) | 0.15 | 0.675 |
+| 3 cups diced watermelon (450 g) | 450.0 | Watermelon, raw (`09326`) | 0.15 | 0.675 |
 | 1 cup diced cucumber, washed and peeled (104 g) | 104.0 | Cucumber, peeled, raw (`11206`) | 0.16 | 0.166 |
 | 1/4 cup red onion (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
 | 0.8 g (about 1.5 tsp) dried mint (spearmint) | 0.8 | Spearmint, dried (`02066`) | 6.03 | 0.048 |

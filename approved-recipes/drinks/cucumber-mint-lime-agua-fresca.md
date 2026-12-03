@@ -22,8 +22,8 @@
 - 2 medium, peeled cucumber, peeled (300 g)
 - 0.8 g (about 1.5 tsp) dried mint (spearmint)
 - 3 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (45 g)
-- 2 Tbsp sugars, granulated (25 g)
-- 3 cups water, tap (710 g)
+- 2 Tbsp granulated sugar (25 g)
+- 3 cups tap water (710 g)
 
 ## Method
 
@@ -55,8 +55,8 @@ Handling:
 | 2 medium, peeled cucumber, peeled (300 g) | 300.0 | Cucumber, peeled, raw (`11206`) | 0.16 | 0.480 |
 | 0.8 g (about 1.5 tsp) dried mint (spearmint) | 0.8 | Spearmint, dried (`02066`) | 6.03 | 0.048 |
 | 3 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (45 g) | 45.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.103 |
-| 2 Tbsp sugars, granulated (25 g) | 25.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 3 cups water, tap (710 g) | 710.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 2 Tbsp granulated sugar (25 g) | 25.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 3 cups tap water (710 g) | 710.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **1081** | | | **0.632** |
 | **Per serving (÷ 5)** | **≈ 216** raw input | | | **0.126** |
 

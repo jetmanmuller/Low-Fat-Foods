@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 4 cups shredded cabbage (49%), 1/2 cup yogurt (30%), 1/2 cup shredded carrots (21%) |
+| **Biggest fat contributors** | 4 cups shredded cabbage (356 g) (49%), 1/2 cup plain yogurt (122 g) (30%), 1/2 cup shredded carrots (64 g) (21%) |
 
 ## Ingredients
 
-- 4 cups shredded cabbage, raw (356 g) 🟡
-- 1/2 cup shredded carrots, raw (64 g)
-- 1/2 cup yogurt, plain (122 g) 🟡
-- 1 Tbsp vinegar, cider (15 g)
-- 2 tsp sugars, granulated (8 g)
-- 1/4 tsp salt, table (1.5 g)
+- 4 cups shredded cabbage (356 g) 🟡
+- 1/2 cup shredded carrots (64 g)
+- 1/2 cup plain yogurt (122 g) 🟡
+- 1 Tbsp cider vinegar (15 g)
+- 2 tsp granulated sugar (8 g)
+- 1/4 tsp table salt (1.5 g)
 
 ## Method
 
@@ -35,7 +35,7 @@
 
 ## Label checks (when shopping)
 
-- **1/2 cup yogurt** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **1/2 cup plain yogurt (122 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
 
 ## Auditor changes vs. the submitted version
 
@@ -46,8 +46,8 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 4 cups shredded cabbage, raw (356 g) — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
-- 1/2 cup yogurt, plain (122 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+- 4 cups shredded cabbage (356 g) — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
+- 1/2 cup plain yogurt (122 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
 
 Handling:
 
@@ -60,12 +60,12 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 4 cups shredded cabbage, raw (356 g) | 356.0 | Cabbage, raw (`11109`) | 0.10 | 0.356 |
-| 1/2 cup shredded carrots, raw (64 g) | 64.0 | Carrots, raw (`11124`) | 0.24 | 0.154 |
-| 1/2 cup yogurt, plain (122 g) | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
-| 1 Tbsp vinegar, cider (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 2 tsp sugars, granulated (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 4 cups shredded cabbage (356 g) | 356.0 | Cabbage, raw (`11109`) | 0.10 | 0.356 |
+| 1/2 cup shredded carrots (64 g) | 64.0 | Carrots, raw (`11124`) | 0.24 | 0.154 |
+| 1/2 cup plain yogurt (122 g) | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
+| 1 Tbsp cider vinegar (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 2 tsp granulated sugar (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **566** | | | **0.729** |
 | **Per serving (÷ 6)** | **≈ 94** raw input | | | **0.122** |
 

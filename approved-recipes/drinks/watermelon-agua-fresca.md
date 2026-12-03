@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 4 cups cubed watermelon (93%), 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) (7%) |
+| **Biggest fat contributors** | 4 cups cubed watermelon (600 g) (93%), 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) (7%) |
 
 ## Ingredients
 
-- 4 cups cubed watermelon, raw (600 g) 🟡
-- 2 cups water, tap (474 g)
+- 4 cups cubed watermelon (600 g) 🟡
+- 2 cups tap water (474 g)
 - 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g)
-- 1 Tbsp sugars, granulated (12 g)
+- 1 Tbsp granulated sugar (12 g)
 
 ## Method
 
@@ -38,7 +38,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 4 cups cubed watermelon, raw (600 g) — borderline produce: smooth rind — scrub before cutting
+- 4 cups cubed watermelon (600 g) — borderline produce: smooth rind — scrub before cutting
 
 Handling:
 
@@ -51,10 +51,10 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 4 cups cubed watermelon, raw (600 g) | 600.0 | Watermelon, raw (`09326`) | 0.15 | 0.900 |
-| 2 cups water, tap (474 g) | 474.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 4 cups cubed watermelon (600 g) | 600.0 | Watermelon, raw (`09326`) | 0.15 | 0.900 |
+| 2 cups tap water (474 g) | 474.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) | 30.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.069 |
-| 1 Tbsp sugars, granulated (12 g) | 12.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 Tbsp granulated sugar (12 g) | 12.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | **Whole batch** | **1116** | | | **0.969** |
 | **Per serving (÷ 6)** | **≈ 186** raw input | | | **0.162** |
 

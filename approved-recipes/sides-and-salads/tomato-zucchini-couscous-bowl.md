@@ -23,10 +23,10 @@
 
 - 25 g couscous, DRY input
 - 150 g whole zucchini WITH skin, RAW; replaces cabbage
-- 60 g tomatoes, red, ripe, raw, year round average; weighed RAW after washing/trimming
-- 20 g onions, raw; peeled/rinsed, RAW edible input
+- 60 g tomatoes, ripe, raw, year round average; weighed RAW after washing/trimming
+- 20 g onions; peeled/rinsed, RAW edible input
 - 0.3 g packaged DRIED basil; no fresh basil
-- 2 g garlic, raw; peeled/rinsed, RAW edible input
+- 2 g garlic; peeled/rinsed, RAW edible input
 - 100 g potable water retained in dish; see starch preparation water note
 
 ## Method
@@ -57,10 +57,10 @@ Handling:
 |---|---:|---|---:|---:|
 | 25 g couscous, DRY input | 25.0 | Couscous, dry (`20028`) | 0.64 | 0.160 |
 | 150 g whole zucchini WITH skin, RAW; replaces cabbage | 150.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.480 |
-| 60 g tomatoes, red, ripe, raw, year round average; weighed RAW after washing/trimming | 60.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.120 |
-| 20 g onions, raw; peeled/rinsed, RAW edible input | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 60 g tomatoes, ripe, raw, year round average; weighed RAW after washing/trimming | 60.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.120 |
+| 20 g onions; peeled/rinsed, RAW edible input | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
 | 0.3 g packaged DRIED basil; no fresh basil | 0.3 | Spices, basil, dried (`02003`) | 4.07 | 0.012 |
-| 2 g garlic, raw; peeled/rinsed, RAW edible input | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
+| 2 g garlic; peeled/rinsed, RAW edible input | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
 | 100 g potable water retained in dish; see starch preparation water note | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **357** | | | **0.802** |
 | **Per serving (÷ 1)** | **≈ 357** raw input | | | **0.802** |

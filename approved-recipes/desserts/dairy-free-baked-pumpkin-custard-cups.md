@@ -15,19 +15,19 @@
 | **Proposed by** | Agent B (B20, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/9a3487b/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 can (15 oz) pumpkin (425 g) (72%), 4 large egg whites (132 g) (14%), 1/2 cup pineapple juice (9%) |
+| **Biggest fat contributors** | 1 can (15 oz) pumpkin (425 g) (72%), 4 large egg whites (132 g) (14%), 1/2 cup pinebottled apple juice (120 g) (9%) |
 
 ## Ingredients
 
 - 1 can (15 oz) pumpkin (425 g)
 - 4 large egg whites (132 g)
-- 1/4 cup syrups, maple (80 g)
-- 1/2 cup pineapple juice, canned or bottled (120 g)
+- 1/4 cup maple syrup (80 g)
+- 1/2 cup pinebottled apple juice (120 g)
 - 1 Tbsp cornstarch (8 g)
-- 3/4 tsp cinnamon, ground (2 g)
-- 1/4 tsp ginger, ground (0.5 g)
+- 3/4 tsp ground cinnamon (2 g)
+- 1/4 tsp ground ginger (0.5 g)
 - 1 tsp vanilla extract (4 g)
-- 1/8 tsp salt, table (1 g)
+- 1/8 tsp table salt (1 g)
 
 ## Method
 
@@ -57,13 +57,13 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 can (15 oz) pumpkin (425 g) | 425.0 | Pumpkin, canned, without salt (`11424`) | 0.28 | 1.190 |
 | 4 large egg whites (132 g) | 132.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.224 |
-| 1/4 cup syrups, maple (80 g) | 80.0 | Syrups, maple (`19353`) | 0.06 | 0.048 |
-| 1/2 cup pineapple juice, canned or bottled (120 g) | 120.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.144 |
+| 1/4 cup maple syrup (80 g) | 80.0 | Syrups, maple (`19353`) | 0.06 | 0.048 |
+| 1/2 cup pinebottled apple juice (120 g) | 120.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.144 |
 | 1 Tbsp cornstarch (8 g) | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
-| 3/4 tsp cinnamon, ground (2 g) | 2 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.025 |
-| 1/4 tsp ginger, ground (0.5 g) | 0.5 | Spices, ginger, ground (`02021`) | 4.24 | 0.021 |
+| 3/4 tsp ground cinnamon (2 g) | 2 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.025 |
+| 1/4 tsp ground ginger (0.5 g) | 0.5 | Spices, ginger, ground (`02021`) | 4.24 | 0.021 |
 | 1 tsp vanilla extract (4 g) | 4 | Vanilla extract (`02050`) | 0.06 | 0.002 |
-| 1/8 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp table salt (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **772** | | | **1.659** |
 | **Per serving (÷ 4)** | **≈ 193** raw input | | | **0.415** |
 

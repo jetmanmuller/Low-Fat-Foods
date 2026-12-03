@@ -15,18 +15,18 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 cups chunks parsnips (45%), 2 cups chunks carrots (35%), 1 red onion (160 g) (9%) |
+| **Biggest fat contributors** | 2 cups chunks parsnips (266 g) (45%), 2 cups chunks carrots (256 g) (35%), 1 red onion (160 g) (9%) |
 
 ## Ingredients
 
-- 2 cups chunks carrots, raw (256 g)
-- 2 cups chunks parsnips, raw (266 g)
-- 2 cups chunks sweet potato, raw (266 g)
+- 2 cups chunks carrots (256 g)
+- 2 cups chunks parsnips (266 g)
+- 2 cups chunks sweet potato (266 g)
 - 1 red onion (160 g)
-- 2 Tbsp syrups, maple (40 g)
-- 1 Tbsp vinegar, cider (15 g)
+- 2 Tbsp maple syrup (40 g)
+- 1 Tbsp cider vinegar (15 g)
 - 0.4 g (about 0.5 tsp) dried thyme
-- 1/4 tsp salt, table (1.5 g)
+- 1/4 tsp table salt (1.5 g)
 - up to 1 Tbsp (15 g) water, if needed
 
 ## Method
@@ -56,14 +56,14 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 2 cups chunks carrots, raw (256 g) | 256.0 | Carrots, raw (`11124`) | 0.24 | 0.614 |
-| 2 cups chunks parsnips, raw (266 g) | 266.0 | Parsnips, raw (`11298`) | 0.30 | 0.798 |
-| 2 cups chunks sweet potato, raw (266 g) | 266.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.133 |
+| 2 cups chunks carrots (256 g) | 256.0 | Carrots, raw (`11124`) | 0.24 | 0.614 |
+| 2 cups chunks parsnips (266 g) | 266.0 | Parsnips, raw (`11298`) | 0.30 | 0.798 |
+| 2 cups chunks sweet potato (266 g) | 266.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.133 |
 | 1 red onion (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
-| 2 Tbsp syrups, maple (40 g) | 40.0 | Syrups, maple (`19353`) | 0.06 | 0.024 |
-| 1 Tbsp vinegar, cider (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 2 Tbsp maple syrup (40 g) | 40.0 | Syrups, maple (`19353`) | 0.06 | 0.024 |
+| 1 Tbsp cider vinegar (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 0.4 g (about 0.5 tsp) dried thyme | 0.4 | Spices, thyme, dried (`02042`) | 7.43 | 0.030 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | up to 1 Tbsp (15 g) water, if needed | 15.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **1020** | | | **1.759** |
 | **Per serving (÷ 6)** | **≈ 170** raw input | | | **0.293** |

@@ -23,14 +23,14 @@
 
 - 2.6 oz 99%-fat-free ground turkey (75 g) 🟡
 - 2 Tbsp dry rice (25 g)
-- 1/3 cup water, tap (75 g)
+- 1/3 cup tap water (75 g)
 - 2 medium green peppers (240 g)
 - 1/2 cup canned tomatoes (120 g)
-- 1/4 cup onions, raw (40 g)
-- 1 clove garlic, raw (3 g)
-- 1/2 tsp oregano, dried (0.5 g)
-- 3 Tbsp nonfat mozzarella cheese, mozzarella (20 g) 🟡
-- pinch salt, table (0.5 g)
+- 1/4 cup onions (40 g)
+- 1 clove garlic (3 g)
+- 1/2 tsp dried oregano (0.5 g)
+- 3 Tbsp nonfat mozzarella cheese (20 g) 🟡
+- pinch table salt (0.5 g)
 
 ## Method
 
@@ -48,7 +48,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 2.6 oz 99%-fat-free ground turkey (75 g) — cholesterol: poultry — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
-- 3 Tbsp nonfat mozzarella cheese, mozzarella (20 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
+- 3 Tbsp nonfat mozzarella cheese (20 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 
@@ -65,14 +65,14 @@ Handling:
 |---|---:|---|---:|---:|
 | 2.6 oz 99%-fat-free ground turkey (75 g) | 75.0 | Ground turkey, fat free, raw (`05662`) | 1.95 | 1.462 |
 | 2 Tbsp dry rice (25 g) | 25.0 | Rice, white, long-grain, regular, raw, enriched (`20044`) | 0.66 | 0.165 |
-| 1/3 cup water, tap (75 g) | 75.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1/3 cup tap water (75 g) | 75.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 2 medium green peppers (240 g) | 240.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.408 |
 | 1/2 cup canned tomatoes (120 g) | 120.0 | Tomatoes, red, ripe, canned, packed in tomato juice (`11531`) | 0.25 | 0.300 |
-| 1/4 cup onions, raw (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
-| 1 clove garlic, raw (3 g) | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
-| 1/2 tsp oregano, dried (0.5 g) | 0.5 | Spices, oregano, dried (`02027`) | 4.28 | 0.021 |
-| 3 Tbsp nonfat mozzarella cheese, mozzarella (20 g) | 20.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
-| pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 cup onions (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
+| 1 clove garlic (3 g) | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
+| 1/2 tsp dried oregano (0.5 g) | 0.5 | Spices, oregano, dried (`02027`) | 4.28 | 0.021 |
+| 3 Tbsp nonfat mozzarella cheese (20 g) | 20.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
+| pinch table salt (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **599** | | | **2.412** |
 | **Per serving (÷ 1)** | **≈ 599** raw input | | | **2.412** |
 

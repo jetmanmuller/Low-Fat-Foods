@@ -15,13 +15,13 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3/4 cup skim milk (183 g) (81%), 1/2 cup brewed coffee (120 g) (13%), 1/2 Tbsp syrups (3%) |
+| **Biggest fat contributors** | 3/4 cup skim milk (183 g) (81%), 1/2 cup brewed coffee (120 g) (13%), 1/2 Tbsp maple syrup (10 g) (3%) |
 
 ## Ingredients
 
 - 3/4 cup skim milk (183 g)
 - 1/2 cup brewed coffee (120 g) 🟡
-- 1/2 Tbsp syrups, maple (10 g)
+- 1/2 Tbsp maple syrup (10 g)
 - 1/4 tsp ground cinnamon (0.4 g)
 
 ## Method
@@ -59,7 +59,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 3/4 cup skim milk (183 g) | 183.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.146 |
 | 1/2 cup brewed coffee (120 g) | 120.0 | Beverages, coffee, brewed, prepared with tap water (`14209`) | 0.02 | 0.024 |
-| 1/2 Tbsp syrups, maple (10 g) | 10.0 | Syrups, maple (`19353`) | 0.06 | 0.006 |
+| 1/2 Tbsp maple syrup (10 g) | 10.0 | Syrups, maple (`19353`) | 0.06 | 0.006 |
 | 1/4 tsp ground cinnamon (0.4 g) | 0.4 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.005 |
 | **Whole batch** | **313** | | | **0.181** |
 | **Per serving (÷ 1)** | **≈ 313** raw input | | | **0.181** |

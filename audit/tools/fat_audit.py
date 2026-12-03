@@ -373,7 +373,8 @@ JUICE_SWAP = {
 }
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import nfs  # noqa: E402
-import rules_v2  # noqa: E402
+import rules_v2
+import labels  # noqa: E402
 
 
 def neutro_overlay():
@@ -499,6 +500,8 @@ def load_specs():
             r._batch = name
             apply_neutropenic_overlay(r)
             why = rules_v2.apply(r, I)
+            for _ing in r.ingredients:
+                _ing.text = labels.tidy(_ing.text, _ing.ndb)
             if any(c.startswith(("Neutropenia", "User rules")) for c in r.changes):
                 r.changes = [_re.sub(r"^None — passed as (\w+)", r"Fat audit: no fat changes needed (passed as \1). "
                                      r"The later food-rule changes are listed below", c) for c in r.changes]
@@ -1043,6 +1046,9 @@ def main(argv):
         lookup(argv[2])
         return 0
     approved, rejected = load_specs()
+    unused = sorted(set(rules_v2.overlay()) - rules_v2.USED)
+    if unused:
+        raise SystemExit(f"user_rules_v2 overlay keys match no recipe (use the ORIGINAL spec slug): {unused}")
     # Sanity: every approved spec must actually pass.
     bad = [r for r in approved if r.verdict() in ("REJECT", "NO-DATA")]
     slugs = [r.slug for r in approved]

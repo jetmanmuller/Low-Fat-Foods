@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 Tbsp pickle relish (69%), 3 Tbsp catsup (51 g) (25%), 1/2 tsp onion powder (1.2 g) (6%) |
+| **Biggest fat contributors** | 2 Tbsp sweet pickle relish (30 g) (69%), 3 Tbsp catsup (51 g) (25%), 1/2 tsp onion powder (1.2 g) (6%) |
 
 ## Ingredients
 
 - 1/2 cup fat-free sour cream (115 g) 🟡
 - 3 Tbsp catsup (51 g)
-- 2 Tbsp pickle relish, sweet (30 g)
-- 1 Tbsp vinegar, cider (15 g)
+- 2 Tbsp sweet pickle relish (30 g)
+- 1 Tbsp cider vinegar (15 g)
 - 1/2 tsp onion powder (1.2 g)
 
 ## Method
@@ -37,7 +37,7 @@
 
 - **1/2 cup fat-free sour cream (115 g)** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)
 - **3 Tbsp catsup (51 g)** — ketchup, 0 g fat
-- **2 Tbsp pickle relish** — sweet pickle relish, 0 g fat, no oil
+- **2 Tbsp sweet pickle relish (30 g)** — sweet pickle relish, 0 g fat, no oil
 
 ## Auditor changes vs. the submitted version
 
@@ -60,8 +60,8 @@ Handling:
 |---|---:|---|---:|---:|
 | 1/2 cup fat-free sour cream (115 g) | 115.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
 | 3 Tbsp catsup (51 g) | 51.0 | Catsup (`11935`) | 0.10 | 0.051 |
-| 2 Tbsp pickle relish, sweet (30 g) | 30.0 | Pickle relish, sweet (`11945`) | 0.47 | 0.141 |
-| 1 Tbsp vinegar, cider (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 2 Tbsp sweet pickle relish (30 g) | 30.0 | Pickle relish, sweet (`11945`) | 0.47 | 0.141 |
+| 1 Tbsp cider vinegar (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 1/2 tsp onion powder (1.2 g) | 1.2 | Spices, onion powder (`02026`) | 1.04 | 0.012 |
 | **Whole batch** | **212** | | | **0.204** |
 | **Per serving (÷ 8)** | **≈ 27** raw input | | | **0.026** |

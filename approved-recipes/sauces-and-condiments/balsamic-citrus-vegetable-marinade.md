@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 cloves garlic (43%), 2 Tbsp bottled lemon juice (commercially pasteurized (30%), 1 Tbsp pasteurized carton orange juice (not fresh-squeezed) (15 g) (26%) |
+| **Biggest fat contributors** | 2 cloves garlic (6 g) (43%), 2 Tbsp bottled lemon juice (commercially pasteurized (30%), 1 Tbsp pasteurized carton orange juice (not fresh-squeezed) (15 g) (26%) |
 
 ## Ingredients
 
-- 2 Tbsp vinegar, balsamic (32 g)
+- 2 Tbsp balsamic vinegar (32 g)
 - 2 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (30 g)
 - 1 Tbsp pasteurized carton orange juice (not fresh-squeezed) (15 g)
 - 1 tsp honey (7 g) 🟡
-- 2 cloves garlic, raw (6 g)
-- 1/8 tsp salt, table (0.75 g)
+- 2 cloves garlic (6 g)
+- 1/8 tsp table salt (0.75 g)
 
 ## Method
 
@@ -59,12 +59,12 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 2 Tbsp vinegar, balsamic (32 g) | 32.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
+| 2 Tbsp balsamic vinegar (32 g) | 32.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
 | 2 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (30 g) | 30.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.021 |
 | 1 Tbsp pasteurized carton orange juice (not fresh-squeezed) (15 g) | 15.0 | Orange juice, chilled, includes from concentrate (`09209`) | 0.12 | 0.018 |
 | 1 tsp honey (7 g) | 7 | Honey (`19296`) | 0.00 | 0.000 |
-| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
-| 1/8 tsp salt, table (0.75 g) | 0.75 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1/8 tsp table salt (0.75 g) | 0.75 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **91** | | | **0.069** |
 | **Per serving (÷ 6)** | **≈ 15** raw input | | | **0.012** |
 

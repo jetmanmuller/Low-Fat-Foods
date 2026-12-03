@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 150 g baked sweet potato flesh (65%), 1/4 cup yogurt (32%), 1/2 Tbsp syrups (2%) |
+| **Biggest fat contributors** | 150 g baked sweet potato flesh (65%), 1/4 cup plain yogurt (61 g) (32%), 1/2 Tbsp maple syrup (10 g) (2%) |
 
 ## Ingredients
 
 - 150 g baked sweet potato flesh, weighed after baking (from 1 medium sweet potato)
-- 1/4 cup yogurt, plain (61 g) 🟡
-- 1/2 Tbsp syrups, maple (10 g)
-- 1/8 tsp cinnamon, ground (0.3 g)
+- 1/4 cup plain yogurt (61 g) 🟡
+- 1/2 Tbsp maple syrup (10 g)
+- 1/8 tsp ground cinnamon (0.3 g)
 
 ## Method
 
@@ -30,7 +30,7 @@
 
 ## Label checks (when shopping)
 
-- **1/4 cup yogurt** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **1/4 cup plain yogurt (61 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
 
 ## Auditor changes vs. the submitted version
 
@@ -40,7 +40,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/4 cup yogurt, plain (61 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+- 1/4 cup plain yogurt (61 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
 
 Handling:
 
@@ -53,9 +53,9 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 150 g baked sweet potato flesh, weighed after baking (from 1 medium sweet potato) | 150.0 | Sweet potato, cooked, baked in skin, flesh, without salt (`11508`) | 0.15 | 0.225 |
-| 1/4 cup yogurt, plain (61 g) | 61.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.110 |
-| 1/2 Tbsp syrups, maple (10 g) | 10.0 | Syrups, maple (`19353`) | 0.06 | 0.006 |
-| 1/8 tsp cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| 1/4 cup plain yogurt (61 g) | 61.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.110 |
+| 1/2 Tbsp maple syrup (10 g) | 10.0 | Syrups, maple (`19353`) | 0.06 | 0.006 |
+| 1/8 tsp ground cinnamon (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | **Whole batch** | **221** | | | **0.345** |
 | **Per serving (÷ 1)** | **≈ 221** raw input | | | **0.345** |
 

@@ -15,18 +15,18 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/2 cup pasteurized carton orange juice (not fresh-squeezed) (124 g) (53%), 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) (25%), 1 Tbsp grated ginger root (16%) |
+| **Biggest fat contributors** | 1/2 cup pasteurized carton orange juice (not fresh-squeezed) (124 g) (53%), 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) (25%), 1 Tbsp grated fresh ginger (6 g) (16%) |
 
 ## Ingredients
 
 - 1/2 cup pasteurized carton orange juice (not fresh-squeezed) (124 g)
 - 1/2 Tbsp cornstarch (4 g)
-- 3 Tbsp vinegar, cider (45 g)
+- 3 Tbsp cider vinegar (45 g)
 - 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g)
 - 1 Tbsp honey (21 g) 🟡
-- 1 Tbsp grated ginger root, raw (6 g)
-- 1 clove garlic, raw (3 g)
-- 1/8 tsp salt, table (0.75 g)
+- 1 Tbsp grated fresh ginger (6 g)
+- 1 clove garlic (3 g)
+- 1/8 tsp table salt (0.75 g)
 
 ## Method
 
@@ -63,12 +63,12 @@ Handling:
 |---|---:|---|---:|---:|
 | 1/2 cup pasteurized carton orange juice (not fresh-squeezed) (124 g) | 124.0 | Orange juice, chilled, includes from concentrate (`09209`) | 0.12 | 0.149 |
 | 1/2 Tbsp cornstarch (4 g) | 4 | Cornstarch (`20027`) | 0.05 | 0.002 |
-| 3 Tbsp vinegar, cider (45 g) | 45.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 3 Tbsp cider vinegar (45 g) | 45.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) | 30.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.069 |
 | 1 Tbsp honey (21 g) | 21.0 | Honey (`19296`) | 0.00 | 0.000 |
-| 1 Tbsp grated ginger root, raw (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
-| 1 clove garlic, raw (3 g) | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
-| 1/8 tsp salt, table (0.75 g) | 0.75 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 Tbsp grated fresh ginger (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 1 clove garlic (3 g) | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
+| 1/8 tsp table salt (0.75 g) | 0.75 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **234** | | | **0.280** |
 | **Per serving (÷ 8)** | **≈ 29** raw input | | | **0.035** |
 

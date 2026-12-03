@@ -20,16 +20,16 @@
 ## Ingredients
 
 - about 3 oz raw chicken breast (80 g) 🟡
-- 3 cups reduced-sodium broth soup, chicken broth (720 g)
+- 3 cups reduced-sodium chicken broth (720 g)
 - 1 1/4 cups canned tomatoes in juice (300 g)
-- 1/4 cup canned, with liquid peppers, hot chili (60 g)
-- 1/4 cup, with liquid corn, sweet (60 g)
+- 1/4 cup canned hot chili peppers with their liquid (60 g)
+- 1/4 cup, with liquid sweet corn (60 g)
 - 1/2 onion (80 g)
-- 2/3 pepper peppers, sweet (80 g)
-- 2 cloves garlic, raw (6 g)
+- 2/3 bell pepper (80 g)
+- 2 cloves garlic (6 g)
 - 1/4 tsp ground cumin seed (0.5 g)
 - 1/4 tsp chili powder (0.5 g)
-- 1 Tbsp bottled lime juice, canned or bottled (15 g)
+- 1 Tbsp bottled lime juice (15 g)
 - 1 corn tortilla (6-inch) (26 g)
 
 ## Method
@@ -62,16 +62,16 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | about 3 oz raw chicken breast (80 g) | 80.0 | Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (`05062`) | 2.62 | 2.096 |
-| 3 cups reduced-sodium broth soup, chicken broth (720 g) | 720.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
+| 3 cups reduced-sodium chicken broth (720 g) | 720.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
 | 1 1/4 cups canned tomatoes in juice (300 g) | 300.0 | Tomatoes, red, ripe, canned, packed in tomato juice (`11531`) | 0.25 | 0.750 |
-| 1/4 cup canned, with liquid peppers, hot chili (60 g) | 60.0 | Peppers, hot chili, green, canned, pods, excluding seeds, solids and liquids (`11329`) | 0.10 | 0.060 |
-| 1/4 cup, with liquid corn, sweet (60 g) | 60.0 | Corn, sweet, yellow, canned, no salt added, solids and liquids (`11771`) | 0.77 | 0.462 |
+| 1/4 cup canned hot chili peppers with their liquid (60 g) | 60.0 | Peppers, hot chili, green, canned, pods, excluding seeds, solids and liquids (`11329`) | 0.10 | 0.060 |
+| 1/4 cup, with liquid sweet corn (60 g) | 60.0 | Corn, sweet, yellow, canned, no salt added, solids and liquids (`11771`) | 0.77 | 0.462 |
 | 1/2 onion (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 2/3 pepper peppers, sweet (80 g) | 80.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.240 |
-| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2/3 bell pepper (80 g) | 80.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.240 |
+| 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1/4 tsp ground cumin seed (0.5 g) | 0.5 | Spices, cumin seed (`02014`) | 22.27 | 0.111 |
 | 1/4 tsp chili powder (0.5 g) | 0.5 | Spices, chili powder (`02009`) | 14.28 | 0.071 |
-| 1 Tbsp bottled lime juice, canned or bottled (15 g) | 15.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.035 |
+| 1 Tbsp bottled lime juice (15 g) | 15.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.035 |
 | 1 corn tortilla (6-inch) (26 g) | 26.0 | Tortillas, ready-to-bake or -fry, corn (`18363`) | 2.85 | 0.741 |
 | **Whole batch** | **1428** | | | **4.676** |
 | **Per serving (÷ 2)** | **≈ 714** raw input | | | **2.338** |

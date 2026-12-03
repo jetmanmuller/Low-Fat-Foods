@@ -15,15 +15,15 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 1/2 lb baby reds potatoes (89%), 1.6 g (about 1 Tbsp) dried parsley (8%), 0.4 g (about 2 Tbsp) freeze-dried chives (1%) |
+| **Biggest fat contributors** | 1 1/2 lb baby red potatoes (680 g) (89%), 1.6 g (about 1 Tbsp) dried parsley (8%), 0.4 g (about 2 Tbsp) freeze-dried chives (1%) |
 
 ## Ingredients
 
-- 1 1/2 lb baby reds potatoes, red (680 g)
+- 1 1/2 lb baby red potatoes (680 g)
 - 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g)
 - 1.6 g (about 1 Tbsp) dried parsley
 - 0.4 g (about 2 Tbsp) freeze-dried chives
-- 1/2 tsp salt, table (3 g)
+- 1/2 tsp table salt (3 g)
 
 ## Method
 
@@ -53,11 +53,11 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 1/2 lb baby reds potatoes, red (680 g) | 680.0 | Potatoes, red, flesh and skin, raw (`11355`) | 0.14 | 0.952 |
+| 1 1/2 lb baby red potatoes (680 g) | 680.0 | Potatoes, red, flesh and skin, raw (`11355`) | 0.14 | 0.952 |
 | 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
 | 1.6 g (about 1 Tbsp) dried parsley | 1.6 | Spices, parsley, dried (`02029`) | 5.48 | 0.088 |
 | 0.4 g (about 2 Tbsp) freeze-dried chives | 0.4 | Chives, freeze-dried (`11615`) | 3.50 | 0.014 |
-| 1/2 tsp salt, table (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 tsp table salt (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **700** | | | **1.064** |
 | **Per serving (÷ 6)** | **≈ 117** raw input | | | **0.177** |
 

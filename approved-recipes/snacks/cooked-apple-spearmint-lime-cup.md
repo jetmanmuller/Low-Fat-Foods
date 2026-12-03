@@ -19,10 +19,10 @@
 
 ## Ingredients
 
-- 100 g apples, raw
+- 100 g apples
 - 0.2 g (about 0.5 tsp) dried mint (spearmint)
 - 10 g bottled lime juice (commercially pasteurized — not fresh-squeezed)
-- 150 g water, tap
+- 150 g tap water
 
 ## Method
 
@@ -53,10 +53,10 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 100 g apples, raw | 100.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.170 |
+| 100 g apples | 100.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.170 |
 | 0.2 g (about 0.5 tsp) dried mint (spearmint) | 0.2 | Spearmint, dried (`02066`) | 6.03 | 0.012 |
 | 10 g bottled lime juice (commercially pasteurized — not fresh-squeezed) | 10.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.023 |
-| 150 g water, tap | 150.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 150 g tap water | 150.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **260** | | | **0.205** |
 | **Per serving (÷ 1)** | **≈ 260** raw input | | | **0.205** |
 

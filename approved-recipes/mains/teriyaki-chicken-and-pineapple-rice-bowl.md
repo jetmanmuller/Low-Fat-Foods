@@ -15,18 +15,18 @@
 | **Proposed by** | Agent B (B20, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/9a3487b/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 oz raw chicken breast (60 g) (71%), 1/4 cup dry rice (45 g) (13%), 1/2 pepper peppers (8%) |
+| **Biggest fat contributors** | 2 oz raw chicken breast (60 g) (71%), 1/4 cup dry rice (45 g) (13%), 1/2 bell pepper (60 g) (8%) |
 
 ## Ingredients
 
 - 2 oz raw chicken breast (60 g) 🟡
 - 1/4 cup dry rice (45 g)
-- 1/2 cup + 2 Tbsp water, tap (140 g)
-- 1/2 pepper peppers, sweet (60 g)
+- 1/2 cup + 2 Tbsp tap water (140 g)
+- 1/2 bell pepper (60 g)
 - 1/4 onion (40 g)
-- 1 tsp grated ginger root, raw (4 g)
-- 1/2 cup chunks, drained pineapple, canned (80 g)
-- 1 Tbsp teriyaki, ready-to-serve (18 g)
+- 1 tsp grated fresh ginger (4 g)
+- 1/2 cup chunks, drained canned pineapple (80 g)
+- 1 Tbsp bottled teriyaki sauce (18 g)
 
 ## Method
 
@@ -58,12 +58,12 @@ Handling:
 |---|---:|---|---:|---:|
 | 2 oz raw chicken breast (60 g) | 60.0 | Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (`05062`) | 2.62 | 1.572 |
 | 1/4 cup dry rice (45 g) | 45.0 | Rice, white, long-grain, regular, raw, enriched (`20044`) | 0.66 | 0.297 |
-| 1/2 cup + 2 Tbsp water, tap (140 g) | 140.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1/2 pepper peppers, sweet (60 g) | 60.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.180 |
+| 1/2 cup + 2 Tbsp tap water (140 g) | 140.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1/2 bell pepper (60 g) | 60.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.180 |
 | 1/4 onion (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
-| 1 tsp grated ginger root, raw (4 g) | 4 | Ginger root, raw (`11216`) | 0.75 | 0.030 |
-| 1/2 cup chunks, drained pineapple, canned (80 g) | 80.0 | Pineapple, canned, juice pack, drained (`09354`) | 0.11 | 0.088 |
-| 1 Tbsp teriyaki, ready-to-serve (18 g) | 18.0 | Sauce, teriyaki, ready-to-serve (`06112`) | 0.02 | 0.004 |
+| 1 tsp grated fresh ginger (4 g) | 4 | Ginger root, raw (`11216`) | 0.75 | 0.030 |
+| 1/2 cup chunks, drained canned pineapple (80 g) | 80.0 | Pineapple, canned, juice pack, drained (`09354`) | 0.11 | 0.088 |
+| 1 Tbsp bottled teriyaki sauce (18 g) | 18.0 | Sauce, teriyaki, ready-to-serve (`06112`) | 0.02 | 0.004 |
 | **Whole batch** | **447** | | | **2.211** |
 | **Per serving (÷ 1)** | **≈ 447** raw input | | | **2.211** |
 

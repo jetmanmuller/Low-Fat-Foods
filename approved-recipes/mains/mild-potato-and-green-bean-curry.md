@@ -15,20 +15,20 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 4 medium (30%), 2 cups cut beans (22%), 1 tsp curry powder (2 g) (14%) |
+| **Biggest fat contributors** | 4 medium (30%), 2 cups cut green beans (200 g) (22%), 1 tsp curry powder (2 g) (14%) |
 
 ## Ingredients
 
-- 4 medium, cubed potatoes, white (600 g)
-- 2 cups cut beans, snap (200 g) 🟡
-- 1 cup onions, raw (160 g)
-- 1 can (10 oz) tomatoes, red (283 g)
-- 2 cloves garlic, raw (6 g)
-- 1 Tbsp ginger root, raw (6 g)
+- 4 medium, cubed white potatoes (600 g)
+- 2 cups cut green beans (200 g) 🟡
+- 1 cup onions (160 g)
+- 1 can (10 oz) tomatoes (283 g)
+- 2 cloves garlic (6 g)
+- 1 Tbsp fresh ginger (6 g)
 - 1 tsp curry powder (2 g)
-- 1 cup water, tap (240 g)
-- 1/2 cup yogurt, plain (122 g) 🟡
-- 1/2 tsp salt, table (3 g)
+- 1 cup tap water (240 g)
+- 1/2 cup plain yogurt (122 g) 🟡
+- 1/2 tsp table salt (3 g)
 
 ## Method
 
@@ -40,15 +40,15 @@
 
 ## Label checks (when shopping)
 
-- **1 can (10 oz) tomatoes** — canned tomatoes with green chilies, 0 g fat, no oil
-- **1/2 cup yogurt** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **1 can (10 oz) tomatoes (283 g)** — canned tomatoes with green chilies, 0 g fat, no oil
+- **1/2 cup plain yogurt (122 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 2 cups cut beans, snap (200 g) — borderline produce: rinse and rub each pod
-- 1/2 cup yogurt, plain (122 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+- 2 cups cut green beans (200 g) — borderline produce: rinse and rub each pod
+- 1/2 cup plain yogurt (122 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
 
 Handling:
 
@@ -61,16 +61,16 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 4 medium, cubed potatoes, white (600 g) | 600.0 | Potatoes, white, flesh and skin, raw (`11354`) | 0.10 | 0.600 |
-| 2 cups cut beans, snap (200 g) | 200.0 | Beans, snap, green, raw (`11052`) | 0.22 | 0.440 |
-| 1 cup onions, raw (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
-| 1 can (10 oz) tomatoes, red (283 g) | 283.0 | Tomatoes, red, ripe, canned, with green chilies (`11537`) | 0.08 | 0.226 |
-| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
-| 1 Tbsp ginger root, raw (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 4 medium, cubed white potatoes (600 g) | 600.0 | Potatoes, white, flesh and skin, raw (`11354`) | 0.10 | 0.600 |
+| 2 cups cut green beans (200 g) | 200.0 | Beans, snap, green, raw (`11052`) | 0.22 | 0.440 |
+| 1 cup onions (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
+| 1 can (10 oz) tomatoes (283 g) | 283.0 | Tomatoes, red, ripe, canned, with green chilies (`11537`) | 0.08 | 0.226 |
+| 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1 Tbsp fresh ginger (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
 | 1 tsp curry powder (2 g) | 2 | Spices, curry powder (`02015`) | 14.01 | 0.280 |
-| 1 cup water, tap (240 g) | 240.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1/2 cup yogurt, plain (122 g) | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
-| 1/2 tsp salt, table (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 cup tap water (240 g) | 240.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1/2 cup plain yogurt (122 g) | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
+| 1/2 tsp table salt (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **1622** | | | **2.001** |
 | **Per serving (÷ 6)** | **≈ 270** raw input | | | **0.334** |
 

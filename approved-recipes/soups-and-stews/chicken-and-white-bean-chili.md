@@ -17,20 +17,20 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 10 oz raw chicken breast (280 g) (67%), 1 cup canned (14%), 1 can (15 oz) (11%) |
+| **Biggest fat contributors** | 10 oz raw chicken breast (280 g) (67%), 1 cup canned sweet corn with its liquid (200 g) (14%), 1 can (15 oz) (11%) |
 
 ## Ingredients
 
 - 10 oz raw chicken breast (280 g) 🟡
 - 1 can (15 oz), with liquid beans, white (425 g)
-- 1 medium onions, raw (150 g)
-- 4 cloves garlic, raw (12 g)
-- 1 can (4 oz) green chiles peppers, hot chili (115 g)
-- 1 cup canned, with liquid corn, sweet (200 g)
+- 1 medium onions (150 g)
+- 4 cloves garlic (12 g)
+- 1 can (4 oz) green chiles hot chili peppers (115 g)
+- 1 cup canned sweet corn with its liquid (200 g)
 - 1 tsp ground cumin (2 g)
-- 1/2 tsp oregano, dried (0.5 g)
-- 3 cups reduced-sodium chicken broth soup, chicken broth (720 g)
-- 1 Tbsp bottled lime juice, canned or bottled (15 g)
+- 1/2 tsp dried oregano (0.5 g)
+- 3 cups reduced-sodium chicken broth (720 g)
+- 1 Tbsp bottled lime juice (15 g)
 - 1/2 cup fat-free sour cream (120 g) 🟡
 
 ## Method
@@ -70,14 +70,14 @@ Handling:
 |---|---:|---|---:|---:|
 | 10 oz raw chicken breast (280 g) | 280.0 | Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (`05062`) | 2.62 | 7.336 |
 | 1 can (15 oz), with liquid beans, white (425 g) | 425.0 | Beans, white, mature seeds, canned (`16051`) | 0.29 | 1.232 |
-| 1 medium onions, raw (150 g) | 150.0 | Onions, raw (`11282`) | 0.10 | 0.150 |
-| 4 cloves garlic, raw (12 g) | 12.0 | Garlic, raw (`11215`) | 0.50 | 0.060 |
-| 1 can (4 oz) green chiles peppers, hot chili (115 g) | 115.0 | Peppers, hot chili, green, canned, pods, excluding seeds, solids and liquids (`11329`) | 0.10 | 0.115 |
-| 1 cup canned, with liquid corn, sweet (200 g) | 200.0 | Corn, sweet, yellow, canned, no salt added, solids and liquids (`11771`) | 0.77 | 1.540 |
+| 1 medium onions (150 g) | 150.0 | Onions, raw (`11282`) | 0.10 | 0.150 |
+| 4 cloves garlic (12 g) | 12.0 | Garlic, raw (`11215`) | 0.50 | 0.060 |
+| 1 can (4 oz) green chiles hot chili peppers (115 g) | 115.0 | Peppers, hot chili, green, canned, pods, excluding seeds, solids and liquids (`11329`) | 0.10 | 0.115 |
+| 1 cup canned sweet corn with its liquid (200 g) | 200.0 | Corn, sweet, yellow, canned, no salt added, solids and liquids (`11771`) | 0.77 | 1.540 |
 | 1 tsp ground cumin (2 g) | 2 | Spices, cumin seed (`02014`) | 22.27 | 0.445 |
-| 1/2 tsp oregano, dried (0.5 g) | 0.5 | Spices, oregano, dried (`02027`) | 4.28 | 0.021 |
-| 3 cups reduced-sodium chicken broth soup, chicken broth (720 g) | 720.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
-| 1 Tbsp bottled lime juice, canned or bottled (15 g) | 15.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.035 |
+| 1/2 tsp dried oregano (0.5 g) | 0.5 | Spices, oregano, dried (`02027`) | 4.28 | 0.021 |
+| 3 cups reduced-sodium chicken broth (720 g) | 720.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
+| 1 Tbsp bottled lime juice (15 g) | 15.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.035 |
 | 1/2 cup fat-free sour cream (120 g) | 120.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
 | **Whole batch** | **2040** | | | **10.935** |
 | **Per serving (÷ 4)** | **≈ 510** raw input | | | **2.734** |

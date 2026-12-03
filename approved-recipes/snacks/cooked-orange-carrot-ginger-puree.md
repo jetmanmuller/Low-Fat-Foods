@@ -15,14 +15,14 @@
 | **Proposed by** | Agent C (C16, v6 cooked), C-S4-N |
 | **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 150 g oranges (62%), 40 g carrots (33%), 2 g ginger root (5%) |
+| **Biggest fat contributors** | 150 g oranges (62%), 40 g carrots (33%), 2 g fresh ginger (5%) |
 
 ## Ingredients
 
-- 150 g oranges, raw
-- 40 g carrots, raw
-- 2 g ginger root, raw
-- 150 g water, tap
+- 150 g oranges
+- 40 g carrots
+- 2 g fresh ginger
+- 150 g tap water
 
 ## Method
 
@@ -47,10 +47,10 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 150 g oranges, raw | 150.0 | Oranges, raw, all commercial varieties (`09200`) | 0.12 | 0.180 |
-| 40 g carrots, raw | 40.0 | Carrots, raw (`11124`) | 0.24 | 0.096 |
-| 2 g ginger root, raw | 2 | Ginger root, raw (`11216`) | 0.75 | 0.015 |
-| 150 g water, tap | 150.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 150 g oranges | 150.0 | Oranges, raw, all commercial varieties (`09200`) | 0.12 | 0.180 |
+| 40 g carrots | 40.0 | Carrots, raw (`11124`) | 0.24 | 0.096 |
+| 2 g fresh ginger | 2 | Ginger root, raw (`11216`) | 0.75 | 0.015 |
+| 150 g tap water | 150.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **342** | | | **0.291** |
 | **Per serving (÷ 1)** | **≈ 342** raw input | | | **0.291** |
 

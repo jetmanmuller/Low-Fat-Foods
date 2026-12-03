@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 cups frozen chunks pineapple (83%), 1/4 cup milk (10%), 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (15 g) (7%) |
+| **Biggest fat contributors** | 2 cups frozen pineapple chunks (330 g) (83%), 1/4 cup nonfat (skim) milk (61 g) (10%), 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (15 g) (7%) |
 
 ## Ingredients
 
-- 2 cups frozen chunks pineapple, raw (330 g)
-- 1/4 cup milk, nonfat (61 g)
+- 2 cups frozen pineapple chunks (330 g)
+- 1/4 cup nonfat (skim) milk (61 g)
 - 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (15 g)
-- 2 tsp sugars, granulated (8 g)
+- 2 tsp granulated sugar (8 g)
 
 ## Method
 
@@ -32,7 +32,7 @@
 
 ## Label checks (when shopping)
 
-- **1/4 cup milk** — fat free / skim, 0 g total fat
+- **1/4 cup nonfat (skim) milk (61 g)** — fat free / skim, 0 g total fat
 
 ## Auditor changes vs. the submitted version
 
@@ -54,10 +54,10 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 2 cups frozen chunks pineapple, raw (330 g) | 330.0 | Pineapple, raw, all varieties (`09266`) | 0.12 | 0.396 |
-| 1/4 cup milk, nonfat (61 g) | 61.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.049 |
+| 2 cups frozen pineapple chunks (330 g) | 330.0 | Pineapple, raw, all varieties (`09266`) | 0.12 | 0.396 |
+| 1/4 cup nonfat (skim) milk (61 g) | 61.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.049 |
 | 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (15 g) | 15.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.035 |
-| 2 tsp sugars, granulated (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 2 tsp granulated sugar (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | **Whole batch** | **414** | | | **0.479** |
 | **Per serving (÷ 3)** | **≈ 138** raw input | | | **0.160** |
 

@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 can (8 oz) crushed (96%), 1/4 cup small pearl tapioca (4%) |
+| **Biggest fat contributors** | 1 can (8 oz) crushed (96%), 1/4 cup small pearl tapioca (40 g) (4%) |
 
 ## Ingredients
 
-- 1/4 cup small pearl tapioca, pearl (40 g)
-- 1 1/2 cups water, tap (360 g)
-- 1 can (8 oz) crushed, with juice pineapple, canned (225 g)
-- 2 1/2 Tbsp sugars, granulated (30 g)
+- 1/4 cup small pearl tapioca (40 g)
+- 1 1/2 cups tap water (360 g)
+- 1 can (8 oz) crushed, canned pineapple with juice (225 g)
+- 2 1/2 Tbsp granulated sugar (30 g)
 
 ## Method
 
@@ -49,10 +49,10 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1/4 cup small pearl tapioca, pearl (40 g) | 40.0 | Tapioca, pearl, dry (`20068`) | 0.02 | 0.008 |
-| 1 1/2 cups water, tap (360 g) | 360.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1 can (8 oz) crushed, with juice pineapple, canned (225 g) | 225.0 | Pineapple, canned, juice pack, solids and liquids (`09268`) | 0.08 | 0.180 |
-| 2 1/2 Tbsp sugars, granulated (30 g) | 30.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/4 cup small pearl tapioca (40 g) | 40.0 | Tapioca, pearl, dry (`20068`) | 0.02 | 0.008 |
+| 1 1/2 cups tap water (360 g) | 360.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1 can (8 oz) crushed, canned pineapple with juice (225 g) | 225.0 | Pineapple, canned, juice pack, solids and liquids (`09268`) | 0.08 | 0.180 |
+| 2 1/2 Tbsp granulated sugar (30 g) | 30.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | **Whole batch** | **655** | | | **0.188** |
 | **Per serving (÷ 4)** | **≈ 164** raw input | | | **0.047** |
 

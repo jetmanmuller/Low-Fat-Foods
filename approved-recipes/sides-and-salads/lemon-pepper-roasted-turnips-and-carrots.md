@@ -15,15 +15,15 @@
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 medium carrots (150 g) (53%), 2 medium turnips (300 g) (44%), 1 Tbsp bottled lemon juice from concentrate (2%) |
+| **Biggest fat contributors** | 2 medium carrots (150 g) (53%), 2 medium turnips (300 g) (44%), 1 Tbsp bottled lemon juice from concentrate (15 g) (2%) |
 
 ## Ingredients
 
 - 2 medium turnips (300 g)
 - 2 medium carrots (150 g)
-- 1 Tbsp bottled lemon juice from concentrate, canned or bottled (15 g)
-- 1/8 tsp pepper, black (0.3 g)
-- pinch salt, table (0.6 g)
+- 1 Tbsp bottled lemon juice from concentrate (15 g)
+- 1/8 tsp black pepper (0.3 g)
+- pinch table salt (0.6 g)
 
 ## Method
 
@@ -48,9 +48,9 @@ Handling:
 |---|---:|---|---:|---:|
 | 2 medium turnips (300 g) | 300.0 | Turnips, raw (`11564`) | 0.10 | 0.300 |
 | 2 medium carrots (150 g) | 150.0 | Carrots, raw (`11124`) | 0.24 | 0.360 |
-| 1 Tbsp bottled lemon juice from concentrate, canned or bottled (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
-| 1/8 tsp pepper, black (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
-| pinch salt, table (0.6 g) | 0.6 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 Tbsp bottled lemon juice from concentrate (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
+| 1/8 tsp black pepper (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
+| pinch table salt (0.6 g) | 0.6 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **466** | | | **0.680** |
 | **Per serving (÷ 2)** | **≈ 233** raw input | | | **0.340** |
 

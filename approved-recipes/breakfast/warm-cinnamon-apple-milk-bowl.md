@@ -15,15 +15,15 @@
 | **Proposed by** | Agent C (C16, v6 cooked), C-B2r-N |
 | **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 100 g apples (56%), 150 g milk (40%), 1 g cinnamon (4%) |
+| **Biggest fat contributors** | 100 g apples (56%), 150 g nonfat (skim) milk (40%), 1 g ground cinnamon (4%) |
 
 ## Ingredients
 
-- 100 g apples, raw
-- 150 g milk, nonfat
-- 10 g sugars, granulated
-- 1 g cinnamon, ground
-- 50 g water, tap
+- 100 g apples
+- 150 g nonfat (skim) milk
+- 10 g granulated sugar
+- 1 g ground cinnamon
+- 50 g tap water
 
 ## Method
 
@@ -31,7 +31,7 @@
 
 ## Label checks (when shopping)
 
-- **150 g milk** — fat free / skim, 0 g total fat
+- **150 g nonfat (skim) milk** — fat free / skim, 0 g total fat
 
 ## Notes
 
@@ -53,11 +53,11 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 100 g apples, raw | 100.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.170 |
-| 150 g milk, nonfat | 150.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.120 |
-| 10 g sugars, granulated | 10.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1 g cinnamon, ground | 1 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.012 |
-| 50 g water, tap | 50.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 100 g apples | 100.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.170 |
+| 150 g nonfat (skim) milk | 150.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.120 |
+| 10 g granulated sugar | 10.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 g ground cinnamon | 1 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.012 |
+| 50 g tap water | 50.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **311** | | | **0.302** |
 | **Per serving (÷ 1)** | **≈ 311** raw input | | | **0.302** |
 

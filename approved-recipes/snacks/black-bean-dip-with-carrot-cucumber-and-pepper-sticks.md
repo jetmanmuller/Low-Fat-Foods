@@ -17,18 +17,18 @@
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/4 cup canned black beans (39%), 1/3 pepper peppers (18%), 1 medium carrot (60 g) (17%) |
+| **Biggest fat contributors** | 1/4 cup canned black beans (39%), 1/3 bell pepper (50 g) (18%), 1 medium carrot (60 g) (17%) |
 
 ## Ingredients
 
 - 1/4 cup canned black beans, drained (60 g weighed after draining; counted at the cooked black-bean value as a drained-bean proxy)
-- 2 Tbsp jarred salsa, ready-to-serve (30 g) 🟡
-- 1 tsp bottled lime juice, canned or bottled (5 g)
+- 2 Tbsp jarred salsa (30 g) 🟡
+- 1 tsp bottled lime juice (5 g)
 - 1/8 tsp garlic powder (0.3 g)
 - pinch ground cumin seed (0.2 g)
 - 1 medium carrot (60 g)
 - 1/2 cucumber (100 g)
-- 1/3 pepper peppers, sweet (50 g)
+- 1/3 bell pepper (50 g)
 
 ## Method
 
@@ -37,7 +37,7 @@
 
 ## Label checks (when shopping)
 
-- **2 Tbsp jarred salsa** — jarred salsa, 0 g fat, no oil in ingredient list
+- **2 Tbsp jarred salsa (30 g)** — jarred salsa, 0 g fat, no oil in ingredient list
 
 ## Auditor changes vs. the submitted version
 
@@ -51,7 +51,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 2 Tbsp jarred salsa, ready-to-serve (30 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
+- 2 Tbsp jarred salsa (30 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
 
 Handling:
 
@@ -65,13 +65,13 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1/4 cup canned black beans, drained (60 g weighed after draining; counted at the cooked black-bean value as a drained-bean proxy) | 60.0 | Beans, black, mature seeds, cooked, boiled, without salt (`16015`) | 0.54 | 0.324 |
-| 2 Tbsp jarred salsa, ready-to-serve (30 g) | 30.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.051 |
-| 1 tsp bottled lime juice, canned or bottled (5 g) | 5 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.012 |
+| 2 Tbsp jarred salsa (30 g) | 30.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.051 |
+| 1 tsp bottled lime juice (5 g) | 5 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.012 |
 | 1/8 tsp garlic powder (0.3 g) | 0.3 | Spices, garlic powder (`02020`) | 0.73 | 0.002 |
 | pinch ground cumin seed (0.2 g) | 0.2 | Spices, cumin seed (`02014`) | 22.27 | 0.045 |
 | 1 medium carrot (60 g) | 60.0 | Carrots, raw (`11124`) | 0.24 | 0.144 |
 | 1/2 cucumber (100 g) | 100.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.110 |
-| 1/3 pepper peppers, sweet (50 g) | 50.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.150 |
+| 1/3 bell pepper (50 g) | 50.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.150 |
 | **Whole batch** | **306** | | | **0.837** |
 | **Per serving (÷ 1)** | **≈ 306** raw input | | | **0.837** |
 

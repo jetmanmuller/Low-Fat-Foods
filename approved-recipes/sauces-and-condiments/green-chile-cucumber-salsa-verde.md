@@ -15,16 +15,16 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 cup chopped cucumber (37%), 3 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (45 g) (18%), 1/2 cup onions (16%) |
+| **Biggest fat contributors** | 1 cup chopped cucumber (37%), 3 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (45 g) (18%), 1/2 cup scallions (includes tops and bulb) (50 g) (16%) |
 
 ## Ingredients
 
-- 1 cup chopped mild green chiles (Anaheim) peppers, hot chili (45 g)
+- 1 cup chopped mild green chiles (Anaheim) hot chili peppers (45 g)
 - 1 cup chopped cucumber, peeled (133 g)
-- 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) 🟡
+- 1/2 cup scallions (includes tops and bulb) (50 g) 🟡
 - 1.6 g (about 2.75 tsp) dried cilantro (coriander leaf)
 - 3 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (45 g)
-- 1/4 tsp salt, table (1.5 g)
+- 1/4 tsp table salt (1.5 g)
 
 ## Method
 
@@ -44,7 +44,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
+- 1/2 cup scallions (includes tops and bulb) (50 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
 
 Handling:
 
@@ -57,12 +57,12 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 cup chopped mild green chiles (Anaheim) peppers, hot chili (45 g) | 45.0 | Peppers, hot chili, green, raw (`11670`) | 0.20 | 0.090 |
+| 1 cup chopped mild green chiles (Anaheim) hot chili peppers (45 g) | 45.0 | Peppers, hot chili, green, raw (`11670`) | 0.20 | 0.090 |
 | 1 cup chopped cucumber, peeled (133 g) | 133.0 | Cucumber, peeled, raw (`11206`) | 0.16 | 0.213 |
-| 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) | 50.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.095 |
+| 1/2 cup scallions (includes tops and bulb) (50 g) | 50.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.095 |
 | 1.6 g (about 2.75 tsp) dried cilantro (coriander leaf) | 1.6 | Spices, coriander leaf, dried (`02012`) | 4.78 | 0.076 |
 | 3 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (45 g) | 45.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.103 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **276** | | | **0.578** |
 | **Per serving (÷ 6)** | **≈ 46** raw input | | | **0.096** |
 

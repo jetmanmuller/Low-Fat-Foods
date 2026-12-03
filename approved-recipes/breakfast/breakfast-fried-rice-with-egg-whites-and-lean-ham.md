@@ -20,12 +20,12 @@
 ## Ingredients
 
 - 1/4 cup dry rice (45 g)
-- 1/2 cup + 2 Tbsp water, tap (150 g)
+- 1/2 cup + 2 Tbsp tap water (150 g)
 - 1 oz extra-lean ham (30 g) 🟡
 - 4 large egg whites (132 g)
 - 1/4 cup canned green peas, drained and rinsed (40 g weighed after rinsing)
 - 1/2 carrot (40 g)
-- 3 Tbsp onions, raw (30 g)
+- 3 Tbsp onions (30 g)
 - 1 tsp soy sauce made from soy and wheat (shoyu) (5 g)
 
 ## Method
@@ -63,12 +63,12 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1/4 cup dry rice (45 g) | 45.0 | Rice, white, long-grain, regular, raw, enriched (`20044`) | 0.66 | 0.297 |
-| 1/2 cup + 2 Tbsp water, tap (150 g) | 150.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1/2 cup + 2 Tbsp tap water (150 g) | 150.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 1 oz extra-lean ham (30 g) | 30.0 | Ham, smoked, extra lean, low sodium (`07977`) | 2.71 | 0.813 |
 | 4 large egg whites (132 g) | 132.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.224 |
 | 1/4 cup canned green peas, drained and rinsed (40 g weighed after rinsing) | 40.0 | Peas, green, canned, drained solids, rinsed in tap water (`11311`) | 0.95 | 0.380 |
 | 1/2 carrot (40 g) | 40.0 | Carrots, raw (`11124`) | 0.24 | 0.096 |
-| 3 Tbsp onions, raw (30 g) | 30.0 | Onions, raw (`11282`) | 0.10 | 0.030 |
+| 3 Tbsp onions (30 g) | 30.0 | Onions, raw (`11282`) | 0.10 | 0.030 |
 | 1 tsp soy sauce made from soy and wheat (shoyu) (5 g) | 5 | Soy sauce made from soy and wheat (shoyu) (`16123`) | 0.57 | 0.028 |
 | **Whole batch** | **472** | | | **1.869** |
 | **Per serving (÷ 1)** | **≈ 472** raw input | | | **1.869** |

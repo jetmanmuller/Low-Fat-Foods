@@ -15,15 +15,15 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 Tbsp grated ginger root (67%), 2 Tbsp syrups (18%), 2 Tbsp bottled lemon juice (commercially pasteurized (16%) |
+| **Biggest fat contributors** | 2 Tbsp grated fresh ginger (12 g) (67%), 2 Tbsp maple syrup (40 g) (18%), 2 Tbsp bottled lemon juice (commercially pasteurized (16%) |
 
 ## Ingredients
 
-- 4 cups water, tap (948 g)
-- 2 Tbsp vinegar, cider (30 g)
-- 2 Tbsp syrups, maple (40 g)
+- 4 cups tap water (948 g)
+- 2 Tbsp cider vinegar (30 g)
+- 2 Tbsp maple syrup (40 g)
 - 2 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (30 g)
-- 2 Tbsp grated ginger root, raw (12 g)
+- 2 Tbsp grated fresh ginger (12 g)
 
 ## Method
 
@@ -51,11 +51,11 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 4 cups water, tap (948 g) | 948.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 2 Tbsp vinegar, cider (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 2 Tbsp syrups, maple (40 g) | 40.0 | Syrups, maple (`19353`) | 0.06 | 0.024 |
+| 4 cups tap water (948 g) | 948.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 2 Tbsp cider vinegar (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 2 Tbsp maple syrup (40 g) | 40.0 | Syrups, maple (`19353`) | 0.06 | 0.024 |
 | 2 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (30 g) | 30.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.021 |
-| 2 Tbsp grated ginger root, raw (12 g) | 12.0 | Ginger root, raw (`11216`) | 0.75 | 0.090 |
+| 2 Tbsp grated fresh ginger (12 g) | 12.0 | Ginger root, raw (`11216`) | 0.75 | 0.090 |
 | **Whole batch** | **1060** | | | **0.135** |
 | **Per serving (÷ 4)** | **≈ 265** raw input | | | **0.034** |
 

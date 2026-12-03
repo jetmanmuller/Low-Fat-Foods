@@ -15,19 +15,19 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 4 oz dry rice sticks (113 g) (43%), 2 cups bok choy cabbage (19%), 1 cup sliced onions (11%) |
+| **Biggest fat contributors** | 4 oz dry rice sticks (113 g) (43%), 2 cups bok choy (pak-choi) (140 g) (19%), 1 cup sliced onions (160 g) (11%) |
 
 ## Ingredients
 
 - 4 oz dry rice sticks (113 g)
-- 6 cups water, tap (1420 g)
-- 1 cup sliced onions, raw (160 g)
-- 2 Tbsp sliced ginger root, raw (12 g)
-- 1/4 tsp cinnamon, ground (0.65 g)
+- 6 cups tap water (1420 g)
+- 1 cup sliced onions (160 g)
+- 2 Tbsp sliced fresh ginger (12 g)
+- 1/4 tsp ground cinnamon (0.65 g)
 - 2 Tbsp low-sodium soy sauce (32 g)
-- 1/4 tsp salt, table (1.5 g)
-- 2 cups bok choy cabbage, chinese (pak-choi) (140 g) 🟡
-- 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) 🟡
+- 1/4 tsp table salt (1.5 g)
+- 2 cups bok choy (pak-choi) (140 g) 🟡
+- 1/4 cup scallions (includes tops and bulb) (25 g) 🟡
 - 1.6 g (about 2.75 tsp) dried cilantro (coriander leaf)
 - 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g)
 
@@ -54,8 +54,8 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 2 cups bok choy cabbage, chinese (pak-choi) (140 g) — borderline produce: leafy stalks with soil at the base
-- 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
+- 2 cups bok choy (pak-choi) (140 g) — borderline produce: leafy stalks with soil at the base
+- 1/4 cup scallions (includes tops and bulb) (25 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
 
 Handling:
 
@@ -70,14 +70,14 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 4 oz dry rice sticks (113 g) | 113.0 | Rice noodles, dry (`20133`) | 0.56 | 0.633 |
-| 6 cups water, tap (1420 g) | 1420.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1 cup sliced onions, raw (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
-| 2 Tbsp sliced ginger root, raw (12 g) | 12.0 | Ginger root, raw (`11216`) | 0.75 | 0.090 |
-| 1/4 tsp cinnamon, ground (0.65 g) | 0.65 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
+| 6 cups tap water (1420 g) | 1420.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1 cup sliced onions (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
+| 2 Tbsp sliced fresh ginger (12 g) | 12.0 | Ginger root, raw (`11216`) | 0.75 | 0.090 |
+| 1/4 tsp ground cinnamon (0.65 g) | 0.65 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
 | 2 Tbsp low-sodium soy sauce (32 g) | 32.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.096 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 2 cups bok choy cabbage, chinese (pak-choi) (140 g) | 140.0 | Cabbage, chinese (pak-choi), raw (`11116`) | 0.20 | 0.280 |
-| 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 2 cups bok choy (pak-choi) (140 g) | 140.0 | Cabbage, chinese (pak-choi), raw (`11116`) | 0.20 | 0.280 |
+| 1/4 cup scallions (includes tops and bulb) (25 g) | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
 | 1.6 g (about 2.75 tsp) dried cilantro (coriander leaf) | 1.6 | Spices, coriander leaf, dried (`02012`) | 4.78 | 0.076 |
 | 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) | 30.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.069 |
 | **Whole batch** | **1936** | | | **1.460** |

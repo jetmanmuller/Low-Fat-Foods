@@ -15,13 +15,13 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/2 cup pineapple juice (80%), 2 Tbsp catsup (34 g) (18%), 1 Tbsp cornstarch (8 g) (2%) |
+| **Biggest fat contributors** | 1/2 cup pinebottled apple juice (125 g) (80%), 2 Tbsp catsup (34 g) (18%), 1 Tbsp cornstarch (8 g) (2%) |
 
 ## Ingredients
 
-- 1/2 cup pineapple juice, canned or bottled (125 g)
-- 1/4 cup vinegar, cider (60 g)
-- 3 Tbsp packed sugars, brown (37 g)
+- 1/2 cup pinebottled apple juice (125 g)
+- 1/4 cup cider vinegar (60 g)
+- 3 Tbsp packed brown sugar (37 g)
 - 2 Tbsp catsup (34 g)
 - 1 Tbsp cornstarch (8 g)
 - 2 Tbsp water (30 g)
@@ -52,9 +52,9 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1/2 cup pineapple juice, canned or bottled (125 g) | 125.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.150 |
-| 1/4 cup vinegar, cider (60 g) | 60.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 3 Tbsp packed sugars, brown (37 g) | 37.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1/2 cup pinebottled apple juice (125 g) | 125.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.150 |
+| 1/4 cup cider vinegar (60 g) | 60.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 3 Tbsp packed brown sugar (37 g) | 37.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | 2 Tbsp catsup (34 g) | 34.0 | Catsup (`11935`) | 0.10 | 0.034 |
 | 1 Tbsp cornstarch (8 g) | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
 | 2 Tbsp water (30 g) | 30.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |

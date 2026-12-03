@@ -21,8 +21,8 @@
 
 - 152 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
 - 1/2 cup bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (120 g)
-- 1/3 cup sugars, granulated (67 g)
-- 4 cups water, tap (948 g)
+- 1/3 cup granulated sugar (67 g)
+- 4 cups tap water (948 g)
 
 ## Method
 
@@ -55,8 +55,8 @@ Handling:
 |---|---:|---|---:|---:|
 | 152 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 152.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.395 |
 | 1/2 cup bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (120 g) | 120.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.084 |
-| 1/3 cup sugars, granulated (67 g) | 67.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 4 cups water, tap (948 g) | 948.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1/3 cup granulated sugar (67 g) | 67.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 4 cups tap water (948 g) | 948.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **1287** | | | **0.479** |
 | **Per serving (÷ 6)** | **≈ 214** raw input | | | **0.080** |
 

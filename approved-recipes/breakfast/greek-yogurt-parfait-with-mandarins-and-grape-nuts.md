@@ -15,13 +15,13 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 6 oz nonfat Greek yogurt (170 g) (53%), 1/4 cup cereals ready-to-eat (44%), 1/2 cup canned mandarin oranges in juice (3%) |
+| **Biggest fat contributors** | 6 oz nonfat Greek yogurt (170 g) (53%), 1/4 cup Grape-Nuts cereal (30 g) (44%), 1/2 cup canned mandarin oranges in juice (3%) |
 
 ## Ingredients
 
 - 6 oz nonfat Greek yogurt (170 g) 🟡
 - 1/2 cup canned mandarin oranges in juice, WITH their juice (124 g)
-- 1/4 cup cereals ready-to-eat, post (30 g)
+- 1/4 cup Grape-Nuts cereal (30 g)
 - 1 tsp honey (7 g) 🟡
 
 ## Method
@@ -51,7 +51,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 6 oz nonfat Greek yogurt (170 g) | 170.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.663 |
 | 1/2 cup canned mandarin oranges in juice, WITH their juice (124 g) | 124.0 | Tangerines, (mandarin oranges), canned, juice pack (`09219`) | 0.03 | 0.037 |
-| 1/4 cup cereals ready-to-eat, post (30 g) | 30.0 | Cereals ready-to-eat, POST, GRAPE-NUTS Cereal (`08038`) | 1.81 | 0.543 |
+| 1/4 cup Grape-Nuts cereal (30 g) | 30.0 | Cereals ready-to-eat, POST, GRAPE-NUTS Cereal (`08038`) | 1.81 | 0.543 |
 | 1 tsp honey (7 g) | 7 | Honey (`19296`) | 0.00 | 0.000 |
 | **Whole batch** | **331** | | | **1.243** |
 | **Per serving (÷ 1)** | **≈ 331** raw input | | | **1.243** |

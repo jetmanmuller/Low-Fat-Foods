@@ -15,18 +15,18 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 can (15 oz) pumpkin (54%), 1 can (12 oz) evaporated skim milk (32%), 1/2 cup fat-free egg substitute (audited as fresh egg white 01124 (9%) |
+| **Biggest fat contributors** | 1 can (15 oz) canned pumpkin (425 g) (54%), 1 can (12 oz) canned evaporated skim milk (354 g) (32%), 1/2 cup fat-free egg substitute (audited as fresh egg white 01124 (9%) |
 
 ## Ingredients
 
-- 1 can (15 oz) pumpkin, canned (425 g)
+- 1 can (15 oz) canned pumpkin (425 g)
 - 1/2 cup fat-free egg substitute (audited as fresh egg white 01124, per E4) (122 g)
-- 1 can (12 oz) evaporated skim milk, canned (354 g)
-- 1/2 cup sugars, granulated (100 g)
-- 1 tsp cinnamon, ground (2.6 g)
-- 1/2 tsp ginger, ground (0.9 g)
-- pinch cloves, ground (0.3 g)
-- 1/4 tsp salt, table (1.5 g)
+- 1 can (12 oz) canned evaporated skim milk (354 g)
+- 1/2 cup granulated sugar (100 g)
+- 1 tsp ground cinnamon (2.6 g)
+- 1/2 tsp ground ginger (0.9 g)
+- pinch ground cloves (0.3 g)
+- 1/4 tsp table salt (1.5 g)
 
 ## Method
 
@@ -39,7 +39,7 @@
 ## Label checks (when shopping)
 
 - **1/2 cup fat-free egg substitute (audited as fresh egg white 01124** — 100% egg whites — never whole eggs or yolk
-- **1 can (12 oz) evaporated skim milk** — evaporated FAT-FREE (skim) milk, 0 g fat
+- **1 can (12 oz) canned evaporated skim milk (354 g)** — evaporated FAT-FREE (skim) milk, 0 g fat
 
 ## Auditor changes vs. the submitted version
 
@@ -61,14 +61,14 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 can (15 oz) pumpkin, canned (425 g) | 425.0 | Pumpkin, canned, without salt (`11424`) | 0.28 | 1.190 |
+| 1 can (15 oz) canned pumpkin (425 g) | 425.0 | Pumpkin, canned, without salt (`11424`) | 0.28 | 1.190 |
 | 1/2 cup fat-free egg substitute (audited as fresh egg white 01124, per E4) (122 g) | 122.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.207 |
-| 1 can (12 oz) evaporated skim milk, canned (354 g) | 354.0 | Milk, canned, evaporated, nonfat, with added vitamin A and vitamin D (`01097`) | 0.20 | 0.708 |
-| 1/2 cup sugars, granulated (100 g) | 100.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1 tsp cinnamon, ground (2.6 g) | 2.6 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.032 |
-| 1/2 tsp ginger, ground (0.9 g) | 0.9 | Spices, ginger, ground (`02021`) | 4.24 | 0.038 |
-| pinch cloves, ground (0.3 g) | 0.3 | Spices, cloves, ground (`02011`) | 13.00 | 0.039 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 can (12 oz) canned evaporated skim milk (354 g) | 354.0 | Milk, canned, evaporated, nonfat, with added vitamin A and vitamin D (`01097`) | 0.20 | 0.708 |
+| 1/2 cup granulated sugar (100 g) | 100.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 tsp ground cinnamon (2.6 g) | 2.6 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.032 |
+| 1/2 tsp ground ginger (0.9 g) | 0.9 | Spices, ginger, ground (`02021`) | 4.24 | 0.038 |
+| pinch ground cloves (0.3 g) | 0.3 | Spices, cloves, ground (`02011`) | 13.00 | 0.039 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **1006** | | | **2.215** |
 | **Per serving (÷ 8)** | **≈ 126** raw input | | | **0.277** |
 

@@ -25,13 +25,13 @@
 - 1/2 cup dry rotini pasta (45 g)
 - 1/4 cup nonfat Greek yogurt (60 g) 🟡
 - 1/2 small cucumber, with peel (60 g)
-- 1/4 pepper peppers, sweet (40 g)
-- 2 Tbsp onions, raw (20 g)
-- 2 tsp bottled lemon juice from concentrate, canned or bottled (10 g)
-- 1 tsp mustard, prepared (5 g)
-- 1/2 tsp dill weed, dried (0.5 g)
-- pinch salt, table (0.5 g)
-- pinch pepper, black (0.2 g)
+- 1/4 bell pepper (40 g)
+- 2 Tbsp onions (20 g)
+- 2 tsp bottled lemon juice from concentrate (10 g)
+- 1 tsp prepared mustard (5 g)
+- 1/2 tsp dried dill (0.5 g)
+- pinch table salt (0.5 g)
+- pinch black pepper (0.2 g)
 
 ## Method
 
@@ -41,7 +41,7 @@
 
 ## Label checks (when shopping)
 
-- **1 tsp mustard** — prepared yellow mustard (mustard seed is fatty — measure it)
+- **1 tsp prepared mustard (5 g)** — prepared yellow mustard (mustard seed is fatty — measure it)
 
 ## Auditor changes vs. the submitted version
 
@@ -76,13 +76,13 @@ Handling:
 | 1/2 cup dry rotini pasta (45 g) | 45.0 | Pasta, dry, enriched (`20120`) | 1.51 | 0.679 |
 | 1/4 cup nonfat Greek yogurt (60 g) | 60.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.234 |
 | 1/2 small cucumber, with peel (60 g) | 60.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.066 |
-| 1/4 pepper peppers, sweet (40 g) | 40.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.120 |
-| 2 Tbsp onions, raw (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
-| 2 tsp bottled lemon juice from concentrate, canned or bottled (10 g) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
-| 1 tsp mustard, prepared (5 g) | 5 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.167 |
-| 1/2 tsp dill weed, dried (0.5 g) | 0.5 | Spices, dill weed, dried (`02017`) | 4.36 | 0.022 |
-| pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| pinch pepper, black (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
+| 1/4 bell pepper (40 g) | 40.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.120 |
+| 2 Tbsp onions (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 2 tsp bottled lemon juice from concentrate (10 g) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
+| 1 tsp prepared mustard (5 g) | 5 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.167 |
+| 1/2 tsp dried dill (0.5 g) | 0.5 | Spices, dill weed, dried (`02017`) | 4.36 | 0.022 |
+| pinch table salt (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| pinch black pepper (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
 | **Whole batch** | **331** | | | **2.186** |
 | **Per serving (÷ 1)** | **≈ 331** raw input | | | **2.186** |
 

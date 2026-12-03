@@ -15,15 +15,15 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 can (15 oz) (85%), 3 Tbsp cornstarch (24 g) (12%), 1 tsp bottled lemon juice from concentrate (3%) |
+| **Biggest fat contributors** | 1 can (15 oz) (85%), 3 Tbsp cornstarch (24 g) (12%), 1 tsp bottled lemon juice from concentrate (5 g) (3%) |
 
 ## Ingredients
 
-- 1 can (15 oz), pitted, with juice cherries, sweet (425 g)
-- 2 Tbsp sugars, granulated (25 g)
+- 1 can (15 oz), pitted, canned sweet cherries with juice (425 g)
+- 2 Tbsp granulated sugar (25 g)
 - 3 Tbsp cornstarch (24 g)
-- 3/4 cup, divided water, tap (180 g)
-- 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g)
+- 3/4 cup, divided tap water (180 g)
+- 1 tsp bottled lemon juice from concentrate (5 g)
 
 ## Method
 
@@ -47,11 +47,11 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 can (15 oz), pitted, with juice cherries, sweet (425 g) | 425.0 | Cherries, sweet, canned, juice pack, solids and liquids (`09072`) | 0.02 | 0.085 |
-| 2 Tbsp sugars, granulated (25 g) | 25.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 can (15 oz), pitted, canned sweet cherries with juice (425 g) | 425.0 | Cherries, sweet, canned, juice pack, solids and liquids (`09072`) | 0.02 | 0.085 |
+| 2 Tbsp granulated sugar (25 g) | 25.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 3 Tbsp cornstarch (24 g) | 24.0 | Cornstarch (`20027`) | 0.05 | 0.012 |
-| 3/4 cup, divided water, tap (180 g) | 180.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
+| 3/4 cup, divided tap water (180 g) | 180.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1 tsp bottled lemon juice from concentrate (5 g) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
 | **Whole batch** | **659** | | | **0.101** |
 | **Per serving (÷ 4)** | **≈ 165** raw input | | | **0.025** |
 

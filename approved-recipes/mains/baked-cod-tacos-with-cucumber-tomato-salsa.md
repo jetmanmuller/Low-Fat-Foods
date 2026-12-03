@@ -17,20 +17,20 @@
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 corn tortillas (6-inch) (52 g) (62%), 5 oz Pacific cod fish (24%), 1 small tomato (80 g) (7%) |
+| **Biggest fat contributors** | 2 corn tortillas (6-inch) (52 g) (62%), 5 oz Pacific cod (140 g) (24%), 1 small tomato (80 g) (7%) |
 
 ## Ingredients
 
-- 5 oz Pacific cod fish, cod (140 g) 🟡
+- 5 oz Pacific cod (140 g) 🟡
 - 2 corn tortillas (6-inch) (52 g)
 - 1 small tomato (80 g)
 - 1/3 cup diced cucumber, with peel (50 g)
-- 2 Tbsp onions, raw (20 g)
-- 2 tsp bottled lime juice, canned or bottled (10 g)
+- 2 Tbsp onions (20 g)
+- 2 tsp bottled lime juice (10 g)
 - 1/8 tsp chili powder (0.3 g)
 - 1/8 tsp paprika (0.3 g)
 - 4 tsp fat-free sour cream (20 g) 🟡
-- pinch salt, table (0.4 g)
+- pinch table salt (0.4 g)
 
 ## Method
 
@@ -50,7 +50,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 5 oz Pacific cod fish, cod (140 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+- 5 oz Pacific cod (140 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
 - 4 tsp fat-free sour cream (20 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
@@ -65,16 +65,16 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 5 oz Pacific cod fish, cod (140 g) | 140.0 | Fish, cod, Pacific, raw (may have been previously frozen) (`15019`) | 0.41 | 0.574 |
+| 5 oz Pacific cod (140 g) | 140.0 | Fish, cod, Pacific, raw (may have been previously frozen) (`15019`) | 0.41 | 0.574 |
 | 2 corn tortillas (6-inch) (52 g) | 52.0 | Tortillas, ready-to-bake or -fry, corn (`18363`) | 2.85 | 1.482 |
 | 1 small tomato (80 g) | 80.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.160 |
 | 1/3 cup diced cucumber, with peel (50 g) | 50.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.055 |
-| 2 Tbsp onions, raw (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
-| 2 tsp bottled lime juice, canned or bottled (10 g) | 10.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.023 |
+| 2 Tbsp onions (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 2 tsp bottled lime juice (10 g) | 10.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.023 |
 | 1/8 tsp chili powder (0.3 g) | 0.3 | Spices, chili powder (`02009`) | 14.28 | 0.043 |
 | 1/8 tsp paprika (0.3 g) | 0.3 | Spices, paprika (`02028`) | 12.89 | 0.039 |
 | 4 tsp fat-free sour cream (20 g) | 20.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
-| pinch salt, table (0.4 g) | 0.4 | Salt, table (`02047`) | 0.00 | 0.000 |
+| pinch table salt (0.4 g) | 0.4 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **373** | | | **2.396** |
 | **Per serving (÷ 1)** | **≈ 373** raw input | | | **2.396** |
 

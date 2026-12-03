@@ -15,18 +15,18 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 can (28 oz) tomatoes (86%), 2 Tbsp canned (6%), 1/2 cup chopped onions (3%) |
+| **Biggest fat contributors** | 1 can (28 oz) tomatoes (86%), 2 Tbsp canned tomato paste (33 g) (6%), 1/2 cup chopped onions (80 g) (3%) |
 
 ## Ingredients
 
 - 1 can (28 oz) tomatoes, crushed (794 g)
-- 2 Tbsp canned, paste (33 g)
-- 1/2 cup chopped onions, raw (80 g)
-- 3 cloves garlic, raw (9 g)
-- 1 tsp oregano, dried (1 g)
+- 2 Tbsp canned tomato paste (33 g)
+- 1/2 cup chopped onions (80 g)
+- 3 cloves garlic (9 g)
+- 1 tsp dried oregano (1 g)
 - 1 g (about 1.5 tsp) dried basil
-- 1 tsp sugars, granulated (4 g)
-- 1/4 tsp salt, table (1.5 g)
+- 1 tsp granulated sugar (4 g)
+- 1/4 tsp table salt (1.5 g)
 - 1/4 cup water (60 g)
 
 ## Method
@@ -42,7 +42,7 @@
 ## Label checks (when shopping)
 
 - **1 can (28 oz) tomatoes** — canned crushed tomatoes, 0 g fat, no oil
-- **2 Tbsp canned** — no-salt-added tomato paste, 0 g fat, no oil
+- **2 Tbsp canned tomato paste (33 g)** — no-salt-added tomato paste, 0 g fat, no oil
 
 ## Auditor changes vs. the submitted version
 
@@ -64,13 +64,13 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 can (28 oz) tomatoes, crushed (794 g) | 794.0 | Tomatoes, crushed, canned (`11693`) | 0.28 | 2.223 |
-| 2 Tbsp canned, paste (33 g) | 33.0 | Tomato products, canned, paste, without salt added (`11546`) | 0.47 | 0.155 |
-| 1/2 cup chopped onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 3 cloves garlic, raw (9 g) | 9 | Garlic, raw (`11215`) | 0.50 | 0.045 |
-| 1 tsp oregano, dried (1 g) | 1 | Spices, oregano, dried (`02027`) | 4.28 | 0.043 |
+| 2 Tbsp canned tomato paste (33 g) | 33.0 | Tomato products, canned, paste, without salt added (`11546`) | 0.47 | 0.155 |
+| 1/2 cup chopped onions (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
+| 3 cloves garlic (9 g) | 9 | Garlic, raw (`11215`) | 0.50 | 0.045 |
+| 1 tsp dried oregano (1 g) | 1 | Spices, oregano, dried (`02027`) | 4.28 | 0.043 |
 | 1 g (about 1.5 tsp) dried basil | 1 | Spices, basil, dried (`02003`) | 4.07 | 0.041 |
-| 1 tsp sugars, granulated (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 tsp granulated sugar (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/4 cup water (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **984** | | | **2.587** |
 | **Per serving (÷ 8)** | **≈ 123** raw input | | | **0.323** |

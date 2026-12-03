@@ -15,15 +15,15 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 slice whole-wheat bread (32 g) (63%), 1/2 cup nonfat cottage cheese (113 g) (18%), 1 cup milk (11%) |
+| **Biggest fat contributors** | 1 slice whole-wheat bread (32 g) (63%), 1/2 cup nonfat cottage cheese (113 g) (18%), 1 cup nonfat (skim) milk (245 g) (11%) |
 
 ## Ingredients
 
 - 1 slice whole-wheat bread (32 g)
 - 1/2 cup nonfat cottage cheese (113 g) 🟡
 - 1/2 cup canned pineapple in juice, drained (120 g weighed after draining)
-- pinch cinnamon, ground (0.2 g)
-- 1 cup milk, nonfat (245 g)
+- pinch ground cinnamon (0.2 g)
+- 1 cup nonfat (skim) milk (245 g)
 
 ## Method
 
@@ -33,7 +33,7 @@
 
 - **1/2 cup nonfat cottage cheese (113 g)** — NONFAT (fat-free) cottage cheese, 0 g fat — 1% cottage cheese is about 1 g fat/100 g
 - **1/2 cup canned pineapple in juice** — pineapple packed in 100% juice, 0 g fat
-- **1 cup milk** — fat free / skim, 0 g total fat
+- **1 cup nonfat (skim) milk (245 g)** — fat free / skim, 0 g total fat
 
 ## Auditor changes vs. the submitted version
 
@@ -61,8 +61,8 @@ Handling:
 | 1 slice whole-wheat bread (32 g) | 32.0 | Bread, whole-wheat, commercially prepared (`18075`) | 3.50 | 1.120 |
 | 1/2 cup nonfat cottage cheese (113 g) | 113.0 | Cheese, cottage, nonfat, uncreamed, dry, large or small curd (`01014`) | 0.29 | 0.328 |
 | 1/2 cup canned pineapple in juice, drained (120 g weighed after draining) | 120.0 | Pineapple, canned, juice pack, drained (`09354`) | 0.11 | 0.132 |
-| pinch cinnamon, ground (0.2 g) | 0.2 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.002 |
-| 1 cup milk, nonfat (245 g) | 245.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.196 |
+| pinch ground cinnamon (0.2 g) | 0.2 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.002 |
+| 1 cup nonfat (skim) milk (245 g) | 245.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.196 |
 | **Whole batch** | **510** | | | **1.778** |
 | **Per serving (÷ 1)** | **≈ 510** raw input | | | **1.778** |
 

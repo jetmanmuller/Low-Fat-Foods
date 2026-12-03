@@ -20,10 +20,10 @@
 ## Ingredients
 
 - 100 g cucumber, with peel
-- 75 g radishes, raw
+- 75 g radishes
 - 0.2 g (about 0.5 tsp) dried mint (spearmint)
 - 10 g bottled lime juice (commercially pasteurized — not fresh-squeezed)
-- 100 g water, tap
+- 100 g tap water
 
 ## Method
 
@@ -55,10 +55,10 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 100 g cucumber, with peel | 100.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.110 |
-| 75 g radishes, raw | 75.0 | Radishes, raw (`11429`) | 0.10 | 0.075 |
+| 75 g radishes | 75.0 | Radishes, raw (`11429`) | 0.10 | 0.075 |
 | 0.2 g (about 0.5 tsp) dried mint (spearmint) | 0.2 | Spearmint, dried (`02066`) | 6.03 | 0.012 |
 | 10 g bottled lime juice (commercially pasteurized — not fresh-squeezed) | 10.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.023 |
-| 100 g water, tap | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 100 g tap water | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **285** | | | **0.220** |
 | **Per serving (÷ 1)** | **≈ 285** raw input | | | **0.220** |
 

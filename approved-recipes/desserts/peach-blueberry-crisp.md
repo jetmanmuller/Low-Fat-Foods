@@ -19,13 +19,13 @@
 
 ## Ingredients
 
-- 2 cups, drained (keep 1/4 cup juice) peaches, canned (500 g)
+- 2 cups, drained (keep 1/4 cup juice) canned peaches (500 g)
 - 148 g canned blueberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
 - 1 Tbsp cornstarch (8 g)
-- 2 Tbsp sugars, granulated (25 g)
-- 1 cup flakes, crushed cereals ready-to-eat, kellogg (28 g)
-- 2 Tbsp sugars, brown (27 g)
-- 1/2 tsp cinnamon, ground (1.3 g)
+- 2 Tbsp granulated sugar (25 g)
+- 1 cup flakes, crushed plain corn flakes (28 g)
+- 2 Tbsp brown sugar (27 g)
+- 1/2 tsp ground cinnamon (1.3 g)
 - 1 large egg white (33 g)
 
 ## Method
@@ -62,13 +62,13 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 2 cups, drained (keep 1/4 cup juice) peaches, canned (500 g) | 500.0 | Peaches, canned, heavy syrup, drained (`09370`) | 0.18 | 0.900 |
+| 2 cups, drained (keep 1/4 cup juice) canned peaches (500 g) | 500.0 | Peaches, canned, heavy syrup, drained (`09370`) | 0.18 | 0.900 |
 | 148 g canned blueberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 148.0 | Blueberries, canned, heavy syrup, solids and liquids (`09052`) | 0.33 | 0.488 |
 | 1 Tbsp cornstarch (8 g) | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
-| 2 Tbsp sugars, granulated (25 g) | 25.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1 cup flakes, crushed cereals ready-to-eat, kellogg (28 g) | 28.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.112 |
-| 2 Tbsp sugars, brown (27 g) | 27.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
-| 1/2 tsp cinnamon, ground (1.3 g) | 1.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.016 |
+| 2 Tbsp granulated sugar (25 g) | 25.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 cup flakes, crushed plain corn flakes (28 g) | 28.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.112 |
+| 2 Tbsp brown sugar (27 g) | 27.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1/2 tsp ground cinnamon (1.3 g) | 1.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.016 |
 | 1 large egg white (33 g) | 33.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.056 |
 | **Whole batch** | **770** | | | **1.577** |
 | **Per serving (÷ 6)** | **≈ 128** raw input | | | **0.263** |

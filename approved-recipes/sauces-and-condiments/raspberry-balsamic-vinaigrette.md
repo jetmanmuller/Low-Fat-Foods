@@ -15,7 +15,7 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/2 tsp mustard (36%), 62 g canned raspberries (32%), 1/4 cup pasteurized carton orange juice (not fresh-squeezed) (62 g) (32%) |
+| **Biggest fat contributors** | 1/2 tsp prepared mustard (2.5 g) (36%), 62 g canned raspberries (32%), 1/4 cup pasteurized carton orange juice (not fresh-squeezed) (62 g) (32%) |
 
 ## Ingredients
 
@@ -24,9 +24,9 @@
 - 1 Tbsp honey (21 g) 🟡
 - 1/2 Tbsp cornstarch (4 g)
 - 1/4 cup water (60 g)
-- 2 Tbsp vinegar, balsamic (32 g)
-- 1/2 tsp mustard, prepared (2.5 g)
-- 1/8 tsp salt, table (0.75 g)
+- 2 Tbsp balsamic vinegar (32 g)
+- 1/2 tsp prepared mustard (2.5 g)
+- 1/8 tsp table salt (0.75 g)
 
 ## Method
 
@@ -41,7 +41,7 @@
 
 ## Label checks (when shopping)
 
-- **1/2 tsp mustard** — prepared yellow mustard (mustard seed is fatty — measure it)
+- **1/2 tsp prepared mustard (2.5 g)** — prepared yellow mustard (mustard seed is fatty — measure it)
 
 ## Auditor changes vs. the submitted version
 
@@ -71,9 +71,9 @@ Handling:
 | 1 Tbsp honey (21 g) | 21.0 | Honey (`19296`) | 0.00 | 0.000 |
 | 1/2 Tbsp cornstarch (4 g) | 4 | Cornstarch (`20027`) | 0.05 | 0.002 |
 | 1/4 cup water (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 2 Tbsp vinegar, balsamic (32 g) | 32.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
-| 1/2 tsp mustard, prepared (2.5 g) | 2.5 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.083 |
-| 1/8 tsp salt, table (0.75 g) | 0.75 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 2 Tbsp balsamic vinegar (32 g) | 32.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
+| 1/2 tsp prepared mustard (2.5 g) | 2.5 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.083 |
+| 1/8 tsp table salt (0.75 g) | 0.75 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **244** | | | **0.234** |
 | **Per serving (÷ 8)** | **≈ 31** raw input | | | **0.029** |
 

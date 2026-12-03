@@ -15,29 +15,29 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 medium squash (66%), 1 medium apples (20%), 1 cup onions (11%) |
+| **Biggest fat contributors** | 1 medium squash (66%), 1 medium apples (182 g) (20%), 1 cup onions (160 g) (11%) |
 
 ## Ingredients
 
 - 1 medium squash, peeled & cubed (~6 cups) (1000 g)
-- 1 medium apples, raw (182 g)
-- 1 cup onions, raw (160 g)
+- 1 medium apples (182 g)
+- 1 cup onions (160 g)
 - 4 cups water (950 g)
-- 1/2 tsp ginger, ground (1 g)
-- 1/4 tsp cinnamon, ground (0.65 g)
-- 1/2 tsp salt, table (3 g)
-- 1 Tbsp per bowl sour cream, fat free (72 g) 🟡
+- 1/2 tsp ground ginger (1 g)
+- 1/4 tsp ground cinnamon (0.65 g)
+- 1/2 tsp table salt (3 g)
+- 72 g fat-free sour cream (12 g, about 1 Tbsp, per bowl) 🟡
 
 ## Method
 
 1. Simmer the squash, apple and onion in the water with the ground ginger and cinnamon 25 min.
-2. Blend until smooth and stir in the salt. Top each bowl with 1 Tbsp fat-free sour cream (included in the count).
+2. Blend until smooth and stir in the salt. Divide the soup into 6 equal bowls by weight, and top each with 12 g (1/6 of the 72 g) fat-free sour cream, which is included in the count (C48).
 
 **How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 6 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 
-- **1 Tbsp per bowl sour cream** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)
+- **72 g fat-free sour cream (12 g** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)
 
 ## Auditor changes vs. the submitted version
 
@@ -47,7 +47,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1 Tbsp per bowl sour cream, fat free (72 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
+- 72 g fat-free sour cream (12 g, about 1 Tbsp, per bowl) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 
@@ -61,13 +61,13 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 medium squash, peeled & cubed (~6 cups) (1000 g) | 1000.0 | Squash, winter, butternut, raw (`11485`) | 0.10 | 1.000 |
-| 1 medium apples, raw (182 g) | 182.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.309 |
-| 1 cup onions, raw (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
+| 1 medium apples (182 g) | 182.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.309 |
+| 1 cup onions (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
 | 4 cups water (950 g) | 950.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1/2 tsp ginger, ground (1 g) | 1 | Spices, ginger, ground (`02021`) | 4.24 | 0.042 |
-| 1/4 tsp cinnamon, ground (0.65 g) | 0.65 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
-| 1/2 tsp salt, table (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1 Tbsp per bowl sour cream, fat free (72 g) | 72.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
+| 1/2 tsp ground ginger (1 g) | 1 | Spices, ginger, ground (`02021`) | 4.24 | 0.042 |
+| 1/4 tsp ground cinnamon (0.65 g) | 0.65 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
+| 1/2 tsp table salt (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 72 g fat-free sour cream (12 g, about 1 Tbsp, per bowl) | 72.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
 | **Whole batch** | **2369** | | | **1.520** |
 | **Per serving (÷ 6)** | **≈ 395** raw input | | | **0.253** |
 

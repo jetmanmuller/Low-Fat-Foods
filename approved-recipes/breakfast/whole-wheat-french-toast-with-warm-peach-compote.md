@@ -17,17 +17,17 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 slices whole-wheat bread (64 g) (91%), 2 large egg whites (66 g) (5%), 1/4 cup milk (2%) |
+| **Biggest fat contributors** | 2 slices whole-wheat bread (64 g) (91%), 2 large egg whites (66 g) (5%), 1/4 cup nonfat (skim) milk (60 g) (2%) |
 
 ## Ingredients
 
 - 2 slices whole-wheat bread (64 g)
 - 2 large egg whites (66 g)
-- 1/4 cup milk, nonfat (60 g)
+- 1/4 cup nonfat (skim) milk (60 g)
 - 1/2 tsp vanilla extract (2 g)
-- 1/4 tsp cinnamon, ground (0.5 g)
-- 1/2 cup canned in juice peaches, canned (124 g)
-- 1 Tbsp syrups, maple (20 g)
+- 1/4 tsp ground cinnamon (0.5 g)
+- 1/2 cup canned peaches in juice (124 g)
+- 1 Tbsp maple syrup (20 g)
 
 ## Method
 
@@ -38,8 +38,8 @@
 ## Label checks (when shopping)
 
 - **2 large egg whites (66 g)** — 100% egg whites — never whole eggs or yolk
-- **1/4 cup milk** — fat free / skim, 0 g total fat
-- **1/2 cup canned in juice peaches** — peaches packed in 100% juice, 0 g fat
+- **1/4 cup nonfat (skim) milk (60 g)** — fat free / skim, 0 g total fat
+- **1/2 cup canned peaches in juice (124 g)** — peaches packed in 100% juice, 0 g fat
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -57,11 +57,11 @@ Handling:
 |---|---:|---|---:|---:|
 | 2 slices whole-wheat bread (64 g) | 64.0 | Bread, whole-wheat, commercially prepared (`18075`) | 3.50 | 2.240 |
 | 2 large egg whites (66 g) | 66.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.112 |
-| 1/4 cup milk, nonfat (60 g) | 60.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.048 |
+| 1/4 cup nonfat (skim) milk (60 g) | 60.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.048 |
 | 1/2 tsp vanilla extract (2 g) | 2 | Vanilla extract (`02050`) | 0.06 | 0.001 |
-| 1/4 tsp cinnamon, ground (0.5 g) | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
-| 1/2 cup canned in juice peaches, canned (124 g) | 124.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.037 |
-| 1 Tbsp syrups, maple (20 g) | 20.0 | Syrups, maple (`19353`) | 0.06 | 0.012 |
+| 1/4 tsp ground cinnamon (0.5 g) | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
+| 1/2 cup canned peaches in juice (124 g) | 124.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.037 |
+| 1 Tbsp maple syrup (20 g) | 20.0 | Syrups, maple (`19353`) | 0.06 | 0.012 |
 | **Whole batch** | **336** | | | **2.457** |
 | **Per serving (÷ 1)** | **≈ 336** raw input | | | **2.457** |
 

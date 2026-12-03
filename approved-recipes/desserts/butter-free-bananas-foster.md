@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B20, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/9a3487b/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 medium banana (118 g) (99%), pinch cinnamon (1%), 1/2 tsp vanilla extract (2 g) (0%) |
+| **Biggest fat contributors** | 1 medium banana (118 g) (99%), pinch ground cinnamon (0.3 g) (1%), 1/2 tsp vanilla extract (2 g) (0%) |
 
 ## Ingredients
 
 - 1 medium banana (118 g)
-- 1 Tbsp packed sugars, brown (12 g)
-- 4 tsp water, tap (20 g)
-- pinch cinnamon, ground (0.3 g)
+- 1 Tbsp packed brown sugar (12 g)
+- 4 tsp tap water (20 g)
+- pinch ground cinnamon (0.3 g)
 - 1/2 tsp vanilla extract (2 g)
 
 ## Method
@@ -45,9 +45,9 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 medium banana (118 g) | 118.0 | Bananas, raw (`09040`) | 0.33 | 0.389 |
-| 1 Tbsp packed sugars, brown (12 g) | 12.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
-| 4 tsp water, tap (20 g) | 20.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| pinch cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| 1 Tbsp packed brown sugar (12 g) | 12.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 4 tsp tap water (20 g) | 20.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| pinch ground cinnamon (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | 1/2 tsp vanilla extract (2 g) | 2 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | **Whole batch** | **152** | | | **0.394** |
 | **Per serving (÷ 1)** | **≈ 152** raw input | | | **0.394** |

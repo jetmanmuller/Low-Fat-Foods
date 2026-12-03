@@ -21,9 +21,9 @@
 
 - 1 small cucumber (150 g)
 - 1 medium tomato (120 g)
-- 2 Tbsp onions, raw (20 g)
+- 2 Tbsp onions (20 g)
 - 2 Tbsp fat-free Italian salad dressing, italian dressing (30 g)
-- pinch oregano, dried (0.2 g)
+- pinch dried oregano (0.2 g)
 
 ## Method
 
@@ -44,9 +44,9 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 small cucumber (150 g) | 150.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.165 |
 | 1 medium tomato (120 g) | 120.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.240 |
-| 2 Tbsp onions, raw (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 2 Tbsp onions (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
 | 2 Tbsp fat-free Italian salad dressing, italian dressing (30 g) | 30.0 | Salad dressing, italian dressing, fat-free (`04636`) | 0.87 | 0.261 |
-| pinch oregano, dried (0.2 g) | 0.2 | Spices, oregano, dried (`02027`) | 4.28 | 0.009 |
+| pinch dried oregano (0.2 g) | 0.2 | Spices, oregano, dried (`02027`) | 4.28 | 0.009 |
 | **Whole batch** | **320** | | | **0.695** |
 | **Per serving (÷ 1)** | **≈ 320** raw input | | | **0.695** |
 

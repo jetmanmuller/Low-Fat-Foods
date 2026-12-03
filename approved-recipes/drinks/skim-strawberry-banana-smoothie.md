@@ -21,7 +21,7 @@
 
 - 1 cup skim milk (245 g)
 - 76 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
-- 1 medium, frozen bananas, raw (118 g)
+- 1 medium, frozen bananas (118 g)
 - 1 tsp honey (7 g) 🟡
 
 ## Method
@@ -58,7 +58,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 cup skim milk (245 g) | 245.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.196 |
 | 76 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 76.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.198 |
-| 1 medium, frozen bananas, raw (118 g) | 118.0 | Bananas, raw (`09040`) | 0.33 | 0.389 |
+| 1 medium, frozen bananas (118 g) | 118.0 | Bananas, raw (`09040`) | 0.33 | 0.389 |
 | 1 tsp honey (7 g) | 7 | Honey (`19296`) | 0.00 | 0.000 |
 | **Whole batch** | **446** | | | **0.783** |
 | **Per serving (÷ 2)** | **≈ 223** raw input | | | **0.392** |

@@ -15,14 +15,14 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/2 tsp smoked paprika (1.15 g) (51%), 1/4 cup catsup (60 g) (21%), 3 Tbsp applesauce (16%) |
+| **Biggest fat contributors** | 1/2 tsp smoked paprika (1.15 g) (51%), 1/4 cup catsup (60 g) (21%), 3 Tbsp canned applesauce (46 g) (16%) |
 
 ## Ingredients
 
 - 1/4 cup catsup (60 g)
-- 3 Tbsp applesauce, canned (46 g)
-- 1 tsp vinegar, cider (5 g)
-- 1/2 tsp pepper, black (1.15 g)
+- 3 Tbsp canned applesauce (46 g)
+- 1 tsp cider vinegar (5 g)
+- 1/2 tsp black pepper (1.15 g)
 - 1/2 tsp smoked paprika (1.15 g)
 
 ## Method
@@ -56,9 +56,9 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1/4 cup catsup (60 g) | 60.0 | Catsup (`11935`) | 0.10 | 0.060 |
-| 3 Tbsp applesauce, canned (46 g) | 46.0 | Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity) (`09019`) | 0.10 | 0.046 |
-| 1 tsp vinegar, cider (5 g) | 5 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 1/2 tsp pepper, black (1.15 g) | 1.15 | Spices, pepper, black (`02030`) | 3.26 | 0.037 |
+| 3 Tbsp canned applesauce (46 g) | 46.0 | Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity) (`09019`) | 0.10 | 0.046 |
+| 1 tsp cider vinegar (5 g) | 5 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 1/2 tsp black pepper (1.15 g) | 1.15 | Spices, pepper, black (`02030`) | 3.26 | 0.037 |
 | 1/2 tsp smoked paprika (1.15 g) | 1.15 | Spices, paprika (`02028`) | 12.89 | 0.148 |
 | **Whole batch** | **113** | | | **0.292** |
 | **Per serving (÷ 4)** | **≈ 28** raw input | | | **0.073** |
