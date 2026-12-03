@@ -493,7 +493,7 @@ RECIPES = [
         flavor="Warm spice and caramelized apple juices; top with a spoon of plain nonfat yogurt if your total allows.",
         changes=[
             "Nutmeg halved (¼ → ⅛ tsp): nutmeg is 36 g fat/100 g and was ~20% of this dish's fat.",
-            "Unspecified 'sugar-free multi-use syrup' → maple syrup (measurable in USDA); sugar-free pancake syrup also OK.",
+            "Unspecified 'sugar-free multi-use syrup' → maple syrup (measurable in USDA). Other syrups are not included in this audited version (A110).",
         ],
     ),
     # --------------------------------------------------------------- drinks

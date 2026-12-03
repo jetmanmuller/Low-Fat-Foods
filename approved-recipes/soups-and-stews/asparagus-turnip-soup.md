@@ -40,7 +40,7 @@ A spring-green purée; turnip gives body like potato.
 
 ## Why it tastes good with so little fat
 
-Blend smooth and finish with lemon — the classic asparagus pairing.
+Blend smooth; the listed bottled lemon juice, simmered in as the method says, gives the classic asparagus brightness. Don't add extra lemon (D75).
 
 ## Auditor changes vs. the submitted version
 

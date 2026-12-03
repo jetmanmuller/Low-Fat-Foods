@@ -359,7 +359,13 @@
   "leftovers": "**Storage:** keep the blend in a clean, dry, airtight jar made only from sealed commercial spices, and use a clean dry spoon. Add it before cooking where you can. Follow the care team's rules for dried spices. No shelf-life claim is made."
  },
  "spice-blend-taco": {
-  "leftovers": "**Storage:** keep the blend in a clean, dry, airtight jar made only from sealed commercial spices, and use a clean dry spoon. Add it before cooking where you can. Follow the care team's rules for dried spices. No shelf-life claim is made."
+  "leftovers": "**Storage:** keep the blend in a clean, dry, airtight jar made only from sealed commercial spices, and use a clean dry spoon. Add it before cooking where you can. Follow the care team's rules for dried spices. No shelf-life claim is made.",
+  "step_edits": [
+   [
+    "so count both in the meal's fat total (A82).",
+    "so count both in the meal's fat total (A82). The beans are extra too: count their own fat (D75)."
+   ]
+  ]
  },
  "smoky-split-pea-and-potato-soup-with-whole-wheat-pita": {
   "notes": [
@@ -489,5 +495,36 @@
     "1 tsp dried basil"
    ]
   ]
+ },
+ "cinnamon-baked-apples": {
+  "text": [
+   [
+    "1 Tbsp pure maple syrup (or sugar-free pancake syrup)",
+    "1 Tbsp pure maple syrup"
+   ]
+  ],
+  "flavor": "Warm spice and caramelized apple juices. A yogurt topping is not included in this audited version; adding one needs its own count against the 1 g dessert limit (D75)."
+ },
+ "cream-of-rice-peach-bowl": {
+  "text": [
+   [
+    "1 tsp brown sugar or honey",
+    "1 tsp brown sugar"
+   ]
+  ]
+ },
+ "rice-noodle-vegetable-stir-fry": {
+  "text": [
+   [
+    "1 tsp sugar or honey",
+    "1 tsp sugar"
+   ]
+  ]
+ },
+ "asparagus-turnip-soup": {
+  "flavor": "Blend smooth; the listed bottled lemon juice, simmered in as the method says, gives the classic asparagus brightness. Don't add extra lemon (D75)."
+ },
+ "cabbage-green-bean-soup": {
+  "flavor": "Simmering cabbage with onion builds a sweet broth. The measured vinegar and pepper are simmered in; use only the listed amounts (D75)."
  }
 }

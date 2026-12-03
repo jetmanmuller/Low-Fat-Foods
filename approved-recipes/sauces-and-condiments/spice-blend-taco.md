@@ -29,7 +29,7 @@
 
 ## Method
 
-1. Mix. Simmer 2 tsp per cup of beans with the beans for at least 5 minutes. Never sprinkle it on finished or uncooked food. 2 tsp is 2 servings, so count both in the meal's fat total (A82).
+1. Mix. Simmer 2 tsp per cup of beans with the beans for at least 5 minutes. Never sprinkle it on finished or uncooked food. 2 tsp is 2 servings, so count both in the meal's fat total (A82). The beans are extra too: count their own fat (D75).
 2. Fat per tsp is far below plain chili powder (14 %) because half the blend is garlic and onion powder.
 3. Store-bought dry taco mix is listed at 0.00 in SR28, but check your brand's label.
 

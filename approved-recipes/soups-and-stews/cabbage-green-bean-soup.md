@@ -40,7 +40,7 @@ A light, brothy vegetable soup.
 
 ## Why it tastes good with so little fat
 
-Simmering cabbage with onion builds a sweet broth; finish with plenty of vinegar and pepper.
+Simmering cabbage with onion builds a sweet broth. The measured vinegar and pepper are simmered in; use only the listed amounts (D75).
 
 ## Auditor changes vs. the submitted version
 
