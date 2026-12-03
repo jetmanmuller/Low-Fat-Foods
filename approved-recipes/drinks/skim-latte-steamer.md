@@ -46,7 +46,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/2 cup brewed coffee (120 g) — cholesterol: unfiltered coffee (French press, boiled, Turkish, espresso-style) keeps coffee oils (cafestol) that can raise LDL cholesterol, decaf included; these recipes specify paper-filtered coffee and use 14209 (method not stated) as a generic fat stand-in; ask the care team about coffee and caffeine (D62)
+- 1/2 cup brewed coffee (120 g) — other ingredient: coffee — unfiltered coffee (French press, boiled, Turkish, espresso-style) keeps coffee oils (cafestol) that can raise LDL cholesterol, decaf included; these recipes specify paper-filtered coffee and use 14209 (method not stated) as a generic fat stand-in; ask the care team about coffee and caffeine (D62)
 
 Handling:
 

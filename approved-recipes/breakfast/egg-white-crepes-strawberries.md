@@ -52,7 +52,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- (recipe) — Pasteurized egg whites in thin crêpes can't be checked with a thermometer to 160 °F. Allowed under 'all other ingredients are ok', but please confirm.
+- (recipe) — Pasteurized egg whites in thin crêpes can't be checked with a thermometer to 160 °F. You approved egg whites (18:14Z); please confirm this thin, unprobed use is OK.
 
 Handling:
 

@@ -142,12 +142,12 @@
  },
  "egg-white-crepes-strawberries": {
   "check": [
-   "Pasteurized egg whites in thin crêpes can't be checked with a thermometer to 160 °F. Allowed under 'all other ingredients are ok', but please confirm."
+   "Pasteurized egg whites in thin crêpes can't be checked with a thermometer to 160 °F. You approved egg whites (18:14Z); please confirm this thin, unprobed use is OK."
   ]
  },
  "lemon-meringue-kisses": {
   "check": [
-   "Pasteurized egg whites in small dry meringues can't be checked with a thermometer to 160 °F. Allowed under 'all other ingredients are ok', but please confirm."
+   "Pasteurized egg whites in small dry meringues can't be checked with a thermometer to 160 °F. You approved egg whites (18:14Z); please confirm this thin, unprobed use is OK."
   ]
  },
  "ginger-lime-mushroom-potato-bowl": {
@@ -242,7 +242,7 @@
  },
  "oven-fish-and-chips-with-peas-and-yogurt-tartar-sauce": {
   "check": [
-   "The thin egg-white coating on the fish can't be probed to 160 °F with a thermometer (D56/B23). 'Dry and crisp, no wet egg white' is only a cooking cue. The fish itself is checked to 145 °F. Allowed under 'all other ingredients are ok', but please confirm."
+   "The thin egg-white coating on the fish can't be probed to 160 °F with a thermometer (D56/B23). 'Dry and crisp, no wet egg white' is only a cooking cue. The fish itself is checked to 145 °F. You approved egg whites (18:14Z); please confirm this thin, unprobed use is OK."
   ],
   "step_edits": [
    [
