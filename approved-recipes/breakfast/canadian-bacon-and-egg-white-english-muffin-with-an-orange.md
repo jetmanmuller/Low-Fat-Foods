@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.624 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 2.519 g) · saturated fat 0.50 g · cholesterol 17.2 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
 
 > ⚠️ **Near the limit** (2.624 of 3 g). Measure portions and add nothing extra.
 
@@ -24,7 +24,7 @@
 - 1 whole-wheat English muffin (66 g)
 - 1 slice (1 oz) canadian bacon, unprepared (28 g) 🟡
 - 3 large egg whites (99 g)
-- 1 slice nonfat mozzarella cheese, mozzarella (21 g)
+- 1 slice nonfat mozzarella cheese, mozzarella (21 g) 🟡
 - 1 slice tomatoes, red (30 g)
 - pinch pepper, black (0.1 g)
 - 1 medium orange (140 g)
@@ -48,6 +48,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 1 slice (1 oz) canadian bacon, unprepared (28 g) — other ingredient: cured meat (pork) — cholesterol and sodium; some neutropenic diets restrict deli/cured meats even when heated
+- 1 slice nonfat mozzarella cheese, mozzarella (21 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 

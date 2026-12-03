@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.293 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 0.198 g) · saturated fat 0.05 g · cholesterol 1.9 mg
 
-**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 3 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -22,7 +22,7 @@
 - 1 1/2 lb potatoes, white (680 g)
 - 1 cup diced celery, raw (101 g) 🟡
 - 1/4 cup minced onions, raw (40 g)
-- 1/2 cup sour cream, fat free (115 g)
+- 1/2 cup sour cream, fat free (115 g) 🟡
 - 1/4 cup yogurt, plain (61 g) 🟡
 - 1 tsp mustard, prepared (5 g)
 - 1 Tbsp vinegar, cider (15 g)
@@ -52,6 +52,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 1 cup diced celery, raw (101 g) — borderline produce: grooved stalks — scrub with a brush
+- 1/2 cup sour cream, fat free (115 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 - 1/4 cup yogurt, plain (61 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
 
 Handling:

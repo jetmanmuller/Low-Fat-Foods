@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.884 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 2.734 g) · saturated fat 0.54 g · cholesterol 53.8 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
 
 > ⚠️ **Near the limit** (2.884 of 3 g). Measure portions and add nothing extra.
 
@@ -31,7 +31,7 @@
 - 1/2 tsp oregano, dried (0.5 g)
 - 3 cups reduced-sodium chicken broth soup, chicken broth (720 g)
 - 1 Tbsp bottled lime juice, canned or bottled (15 g)
-- 1/2 cup fat-free sour cream (120 g)
+- 1/2 cup fat-free sour cream (120 g) 🟡
 
 ## Method
 
@@ -54,6 +54,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 10 oz raw chicken breast (280 g) — cholesterol: poultry — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+- 1/2 cup fat-free sour cream (120 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 

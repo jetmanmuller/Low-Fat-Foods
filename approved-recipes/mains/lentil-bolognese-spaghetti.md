@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.935 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 2.223 g) · saturated fat 0.38 g · cholesterol 3.6 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 > ⚠️ **Near the limit** (2.935 of 3 g). Measure portions and add nothing extra.
 
@@ -32,7 +32,7 @@
 - 1 tsp sugars, granulated (4 g)
 - 1/3 tsp salt, table (2 g)
 - 2 cups water, tap (480 g)
-- 3/4 cup shredded nonfat mozzarella cheese, mozzarella (80 g)
+- 3/4 cup shredded nonfat mozzarella cheese, mozzarella (80 g) 🟡
 
 ## Method
 
@@ -52,7 +52,9 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 3/4 cup shredded nonfat mozzarella cheese, mozzarella (80 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 

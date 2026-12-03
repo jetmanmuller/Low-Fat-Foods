@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.453 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 0.303 g) · saturated fat 0.07 g · cholesterol 2.7 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -29,7 +29,7 @@
 - 2 tsp sugars, granulated (8 g)
 - 3/4 tsp salt, table (4.5 g)
 - 6 cups water (1420 g)
-- 2 Tbsp per bowl sour cream, fat free (180 g)
+- 2 Tbsp per bowl sour cream, fat free (180 g) 🟡
 - 0.8 g (about 0.75 tsp) dried dill
 
 ## Method
@@ -58,6 +58,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 4 cups shredded cabbage, raw (280 g) — borderline produce: remove outer leaves and rinse; tight head is hard to scrub
+- 2 Tbsp per bowl sour cream, fat free (180 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 

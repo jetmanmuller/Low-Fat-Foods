@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.557 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 2.412 g) · saturated fat 0.62 g · cholesterol 44.9 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
 
 > ⚠️ **Near the limit** (2.557 of 3 g). Measure portions and add nothing extra.
 
@@ -29,7 +29,7 @@
 - 1/4 cup onions, raw (40 g)
 - 1 clove garlic, raw (3 g)
 - 1/2 tsp oregano, dried (0.5 g)
-- 3 Tbsp nonfat mozzarella cheese, mozzarella (20 g)
+- 3 Tbsp nonfat mozzarella cheese, mozzarella (20 g) 🟡
 - pinch salt, table (0.5 g)
 
 ## Method
@@ -48,6 +48,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 2.6 oz 99%-fat-free ground turkey (75 g) — cholesterol: poultry — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+- 3 Tbsp nonfat mozzarella cheese, mozzarella (20 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 

@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.496 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 2.396 g) · saturated fat 0.42 g · cholesterol 67.6 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
 
 > ⚠️ **Near the limit** (2.496 of 3 g). Measure portions and add nothing extra.
 
@@ -29,7 +29,7 @@
 - 2 tsp bottled lime juice, canned or bottled (10 g)
 - 1/8 tsp chili powder (0.3 g)
 - 1/8 tsp paprika (0.3 g)
-- 4 tsp fat-free sour cream (20 g)
+- 4 tsp fat-free sour cream (20 g) 🟡
 - pinch salt, table (0.4 g)
 
 ## Method
@@ -51,6 +51,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 5 oz Pacific cod fish, cod (140 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+- 4 tsp fat-free sour cream (20 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 

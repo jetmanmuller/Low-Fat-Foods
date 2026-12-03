@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.520 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 2.270 g) · saturated fat 0.41 g · cholesterol 6.3 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 3 item(s) are on the user's double-check list (see below).
 
 > ⚠️ **Near the limit** (2.520 of 3 g). Measure portions and add nothing extra.
 
@@ -27,8 +27,8 @@
 - 1/2 tomato (60 g)
 - 2 Tbsp onions, raw (20 g)
 - 1/4 cup jarred salsa, ready-to-serve (60 g) 🟡
-- 2 Tbsp fat-free sour cream (30 g)
-- 2 Tbsp shredded nonfat mozzarella cheese, mozzarella (20 g)
+- 2 Tbsp fat-free sour cream (30 g) 🟡
+- 2 Tbsp shredded nonfat mozzarella cheese, mozzarella (20 g) 🟡
 - 1/4 tsp chili powder (0.5 g)
 - 2 tsp bottled lime juice, canned or bottled (10 g)
 - 1/2 cup water, tap (120 g)
@@ -52,6 +52,8 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 1/4 cup jarred salsa, ready-to-serve (60 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
+- 2 Tbsp fat-free sour cream (30 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
+- 2 Tbsp shredded nonfat mozzarella cheese, mozzarella (20 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 

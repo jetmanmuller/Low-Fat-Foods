@@ -4,7 +4,7 @@
 
 **Fat:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.075 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 0.045 g) · saturated fat 0.02 g · cholesterol 0.9 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -20,7 +20,7 @@
 ## Ingredients
 
 - 2/3 cup plain skim yogurt (170 g) 🟡
-- 1/4 cup fat-free sour cream (60 g)
+- 1/4 cup fat-free sour cream (60 g) 🟡
 - 2 Tbsp skim milk (30 g)
 - 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g)
 - 1 tsp vinegar, distilled (5 g)
@@ -61,6 +61,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 2/3 cup plain skim yogurt (170 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+- 1/4 cup fat-free sour cream (60 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 
