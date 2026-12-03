@@ -33,6 +33,8 @@
 3. Sift the flour with the remaining sugar; fold it in gently in three additions with the vanilla.
 4. Bake 25–35 minutes until springy and the center reaches 160 °F. Cool upside-down, then cut into 8.
 
+**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Why it tastes good with so little fat
 
 Toppings (compote, berries, ice) are extra and not counted here — add their own per-serving fat.

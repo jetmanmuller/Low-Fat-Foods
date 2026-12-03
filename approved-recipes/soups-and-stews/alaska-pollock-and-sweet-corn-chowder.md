@@ -37,6 +37,8 @@
 2. Whisk the flour into the cold skim milk, stir it into the pot with the corn and its liquid, and simmer 3 min until thickened.
 3. Add the pollock in 1-inch pieces and simmer gently 5–6 min, until opaque and 145 °F. Season with the salt and pepper.
 
+**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **2 cups milk** — fat free / skim, 0 g total fat

@@ -34,6 +34,8 @@
 2. Fold in the cooked wild rice, parsley and salt. Bake covered at 350 °F for 20–25 min, until 165 °F in the center.
 3. Regular bread stuffing runs 3–4 g of fat per 100 g even before butter, because bread itself is 3.3 %.
 
+**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).

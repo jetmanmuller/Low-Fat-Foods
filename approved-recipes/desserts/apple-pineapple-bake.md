@@ -29,6 +29,8 @@
 2. Cover and bake at 350 °F until the apple is tender, about 30–40 minutes.
 3. Divide into 4 equal portions.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **150 g canned pineapple chunks in juice** — packed in 100% juice; 0 g fat

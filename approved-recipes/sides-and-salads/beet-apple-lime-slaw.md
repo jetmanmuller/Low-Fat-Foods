@@ -29,6 +29,8 @@
 1. Simmer the grated beet and apple, covered, in 200 g water for 20–25 minutes until tender; add the lime juice and simmer 2 minutes more (A37 #1).
 2. Mix well and divide the whole batch into 4 equal portions by weight, sharing every component evenly. Nothing else is added.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Auditor changes vs. the submitted version
 
 - Fat audit: no fat changes needed (passed as submitted). The later food-rule changes are listed below.

@@ -34,6 +34,8 @@
 2. Bake 50–55 min until set and 160 °F in the center. Cool, then chill.
 3. This spice mix replaces store pumpkin-pie spice, which is 12.6 % fat.
 
+**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1/2 cup fat-free egg substitute (audited as fresh egg white 01124** — 100% egg whites — never whole eggs or yolk

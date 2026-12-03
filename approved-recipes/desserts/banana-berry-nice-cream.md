@@ -31,6 +31,8 @@ Soft-serve texture from frozen fruit alone — no cocoa, no whipped topping.
 2. Simmer the canned strawberries in a small covered pan for 5 minutes, until they collapse and bubble; chill. Blend the bananas, cooked strawberries, milk and vanilla, scraping down often, until it looks like soft-serve.
 3. Eat immediately, or freeze 30 minutes for a firmer scoop. Divide into 3 portions.
 
+**How to portion (A82):** this makes 3 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/3 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Why it tastes good with so little fat
 
 Frozen banana's pectin whips into a creamy texture; strawberries add tartness and color.
@@ -41,7 +43,7 @@ Frozen banana's pectin whips into a creamy texture; strawberries add tartness an
 
 ## Auditor changes vs. the submitted version
 
-- Cocoa powder (13.7 g fat/100 g) and 'fat-free' whipped topping (5 g fat/100 g; hydrogenated oils) removed — both hard-banned.
+- Cocoa powder and 'fat-free' whipped topping are not included in this audited version. Adding either needs a new fat count (whipped topping can contain hydrogenated oils).
 - Yield drops from 5 to 3 half-cups without the whipped topping.
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - User rules v2: “1/2 cup frozen unsweetened strawberries” → “75 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) (replaces frozen strawberries)” (USDA `09317`); frozen strawberries is not easy to scrub clean. Fat recomputed.

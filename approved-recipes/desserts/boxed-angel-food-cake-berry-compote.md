@@ -30,6 +30,8 @@
 1. Bake the mix exactly as the box directs (water only; ungreased pan). Cool upside-down.
 2. Simmer the berries, sugar and lemon juice for 5 minutes, until saucy and bubbling all over. Spoon over slices.
 
+**How to portion (A82):** this makes 12 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/12 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1 tube cake from an angel food cake mix made with water only (≈ 596 g baked)** — mix whose ingredient list has no oil/shortening (e.g. Betty Crocker Angel Food — B checked FDC 2753721)

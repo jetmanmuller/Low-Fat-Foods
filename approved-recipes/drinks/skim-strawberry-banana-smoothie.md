@@ -28,6 +28,8 @@
 
 1. Simmer the strawberries with the honey in a small covered pan for 5 minutes; chill quickly. Blend with the remaining ingredients and ice until smooth.
 
+**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1 cup skim milk (245 g)** — fat free / skim, 0 g total fat

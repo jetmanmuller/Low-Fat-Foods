@@ -28,6 +28,8 @@
 1. Scrub the russets and slice them 1/16 inch thick on a mandoline. Toss with the vinegar and salt and let stand 10 min.
 2. Lay the slices in one layer on parchment-lined sheets (no spray) and bake at 400 °F for 15–25 min, rotating the pans, until golden and crisp. Pull out any thin slices that brown early. Cool on the pan.
 
+**How to portion (A82):** this makes 3 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/3 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.

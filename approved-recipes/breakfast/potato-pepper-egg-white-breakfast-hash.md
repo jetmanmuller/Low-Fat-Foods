@@ -32,6 +32,8 @@
 1. Dice boiled potatoes (leftovers work). Brown them in a hot nonstick skillet with 2–3 Tbsp water, adding splashes as it evaporates, 8 min.
 2. Add the onion, pepper, smoked paprika and salt and cook 4 min, until the pepper is soft. Pour in the egg whites and stir until firm (160 °F).
 
+**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **6 large egg whites (198 g)** — 100% egg whites — never whole eggs or yolk

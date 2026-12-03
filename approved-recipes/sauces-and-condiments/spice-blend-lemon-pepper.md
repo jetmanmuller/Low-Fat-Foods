@@ -29,6 +29,8 @@
 2. Black pepper is 3.3 % fat and white pepper 2.1 %; at ¼ of the blend that is still trace per teaspoon.
 3. Cook it in only: add it before or during cooking and keep cooking at least 2 minutes after adding. Never sprinkle it on finished or uncooked food.
 
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).

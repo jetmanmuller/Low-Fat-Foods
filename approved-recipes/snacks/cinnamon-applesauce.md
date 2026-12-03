@@ -29,6 +29,8 @@
 1. Peel and chop the apples. Simmer covered with water and lemon juice 15–20 min until soft.
 2. Stir in the cinnamon, simmer 2 more minutes, then mash.
 
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “1 Tbsp lemon juice, raw (15 g)” → bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (USDA `09153`); fat recomputed.

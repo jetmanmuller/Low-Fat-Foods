@@ -34,6 +34,8 @@
 1. Roughly chop the vegetables and simmer them, covered, in the tomato juice with the vinegar, salt and pepper for 20 minutes, until everything is tender. Blend until mostly smooth (vent the lid).
 2. Serve hot, or chill quickly in shallow covered containers for at least 1 hour. Divide into 8 portions (¾ cup).
 
+**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Why it tastes good with so little fat
 
 Classic gazpacho uses ¼ cup olive oil — the vinegar and very ripe tomatoes carry it instead.

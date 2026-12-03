@@ -28,6 +28,8 @@
 
 1. Whisk the orange juice, skim yogurt, honey and vanilla. Divide equally among 6 molds and freeze 6 h.
 
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1/2 cup yogurt** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)

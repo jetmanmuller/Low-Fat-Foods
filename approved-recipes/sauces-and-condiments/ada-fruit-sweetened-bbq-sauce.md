@@ -31,6 +31,8 @@
 2. Smoked paprika (12.9 %) and black pepper (3.3 %) carry nearly all the fat. They are measured exactly as ADA states, 1/2 tsp each.
 3. Source: https://diabetesfoodhub.org/recipes/fruit-sweetened-bbq-sauce (labeled 0 g fat).
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1/4 cup catsup (60 g)** — ketchup, 0 g fat

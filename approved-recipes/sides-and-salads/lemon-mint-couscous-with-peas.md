@@ -32,6 +32,8 @@
 1. Cook the dry couscous in water only (the 296 g (1¼ cups) boiling water, covered 5 min), with no butter or oil, then fluff it. The fat is counted on the DRY weight (0.64 g/100 g), which is more conservative than the cooked proxy (per A27).
 2. Simmer the mint with the lemon juice, salt and the 30 g (2 Tbsp) water for 1 minute, then fold it and the hot peas into the couscous.
 
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “1 Tbsp lemon juice, raw (15 g)” → bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (USDA `09153`); fat recomputed.

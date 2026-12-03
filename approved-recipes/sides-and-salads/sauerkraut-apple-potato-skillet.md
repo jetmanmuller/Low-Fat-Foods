@@ -31,6 +31,8 @@
 1. Boil the diced red potatoes 10 min until just tender; drain. The cooking water is poured off and not counted (A45).
 2. Water-sauté the onion and the diced apple with the pepper in 1/4 cup of the water 5 min. Add the sauerkraut with its liquid, the potatoes and the rest of the water. Cover and simmer 10 min, stirring once, until everything is steaming hot.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.

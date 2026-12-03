@@ -30,6 +30,8 @@
 
 1. Cook the entire weighed dry couscous in the measured water according to its package, using no oil; retain all cooking water. Separately heat canned plain pumpkin, pasteurized skim milk, sugar and cinnamon while stirring; fold the cooked couscous into the warm pumpkin mixture. Divide into two equal portions.
 
+**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **100 g skim (fat-free) milk** — fat free / skim, 0 g total fat

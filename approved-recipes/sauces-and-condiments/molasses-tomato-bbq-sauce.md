@@ -36,6 +36,8 @@
 1. Combine everything in a saucepan; simmer uncovered 15–20 min, stirring, until thick.
 2. Cool, then refrigerate within 2 hours and use within 2 days (care-team leftover rule), or as the care team allows; reheat only once. Freeze small portions if you need it to last longer. Use on oven-baked potato wedges, bean burgers, or grilled vegetables.
 
+**How to portion (A82):** this makes 16 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/16 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1 can (6 oz) canned** — no-salt-added tomato paste, 0 g fat, no oil

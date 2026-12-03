@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | **Category** | Sauces, Dressings & Condiments — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 6 — 2 Tbsp (enough for ~1 cup vegetables) |
+| **Servings** | 6 — 1 Tbsp (about 15 g, 1/6 of the batch; enough for about 1 cup vegetables) |
 | **One serving is** | 1/6 of the whole batch (≈ 15 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.98 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
@@ -31,6 +31,8 @@
 1. Whisk the ingredients. Marinate sliced zucchini, peppers, onion or eggplant for 30 min.
 2. Then grill or roast on parchment with no oil until the vegetables are fully tender; discard any leftover marinade (it touched raw vegetables).
 3. Replaces the earlier Worcestershire version, because Worcestershire contains anchovy (D13).
+
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Auditor changes vs. the submitted version
 

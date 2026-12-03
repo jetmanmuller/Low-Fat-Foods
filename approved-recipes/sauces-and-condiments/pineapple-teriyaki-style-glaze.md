@@ -32,8 +32,10 @@
 
 1. Whisk the cornstarch into the cold pineapple juice. Add the remaining ingredients.
 2. Bring to a boil and stir 1–2 min until glossy and thick.
-3. Balsamic vinegar gives the depth here. Worcestershire is not used because it contains anchovy (fish, an E1 hard ban; per D13).
+3. Balsamic vinegar gives the depth here. Worcestershire is not included in this audited version; any substitution needs a new fat count.
 4. Use it to glaze roasted vegetables, cellophane-noodle stir-fry, or baked sweet potato.
+
+**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

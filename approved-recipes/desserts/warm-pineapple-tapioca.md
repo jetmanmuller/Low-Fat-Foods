@@ -30,6 +30,8 @@
 2. Bring it to a boil, then simmer, stirring often, 12–15 min until the pearls are clear.
 3. Stir in the crushed canned pineapple with its juice and the sugar and simmer 3 min more. Eat warm, or chill within 2 h and eat within 2 days.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1 can (8 oz) crushed** — pineapple packed in 100% juice, 0 g fat

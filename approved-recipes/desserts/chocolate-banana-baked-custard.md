@@ -29,6 +29,8 @@
 
 1. Wash whole banana under running water before peeling; weigh peeled flesh and mash. Whisk pasteurized egg whites, milk, cocoa and sugar with banana; divide evenly into four oven-safe ramekins. Bake in a water bath at 325°F until each custard reaches 160°F throughout as measured with a food thermometer. Never taste uncooked mixture; serve promptly or chill promptly.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **300 g skim (fat-free) milk** — fat free / skim, 0 g total fat

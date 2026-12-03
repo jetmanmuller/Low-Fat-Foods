@@ -27,7 +27,7 @@
 ## Method
 
 1. Heat the skim milk with the maple syrup and 1/4 tsp of the spice blend until steaming, and froth it with a whisk. Add the brewed coffee.
-2. Do not use 'fat-free' creamer (E bans it).
+2. Don't swap in 'fat-free' creamer: it isn't in this audited version, and many brands contain oil, so it would need a new fat count.
 
 ## Label checks (when shopping)
 

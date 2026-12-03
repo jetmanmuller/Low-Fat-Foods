@@ -28,6 +28,8 @@
 1. Dissolve the gelatin mix in 1 cup boiling water. Add 1 cup cold water and chill until it starts to set.
 2. Fold in the mandarin/peach pieces and chill until firm.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1 small box (0.3 oz) gelatin desserts** — sugar-free gelatin mix, 0 g fat

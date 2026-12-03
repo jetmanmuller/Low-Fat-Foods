@@ -36,6 +36,8 @@
 2. Add the potatoes, green beans, tomatoes with green chilies, measured water and salt. Simmer covered 20 min.
 3. Off the heat, stir in the skim yogurt. Curry powder is 14 % fat, so it is capped at 2 g.
 
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1 can (10 oz) tomatoes** — canned tomatoes with green chilies, 0 g fat, no oil

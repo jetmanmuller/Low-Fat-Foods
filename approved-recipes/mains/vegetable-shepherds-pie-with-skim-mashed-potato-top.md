@@ -36,6 +36,8 @@
 2. Topping: boil and mash the potatoes with the skim milk and salt. Spread over the filling.
 3. Bake at 400 °F for 25 min. Cut into 6 equal portions.
 
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **2 Tbsp canned** — no-salt-added tomato paste, 0 g fat, no oil

@@ -28,6 +28,8 @@
 1. Mix the lemon juice with the water. Pour half of it equally into 4 molds and freeze until partly firm.
 2. Stir the rest of the lemon water into the grape juice, divide equally over the 4 molds and freeze solid.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **160 g (⅔ cup) 100% grape juice** — 100% juice, labelled pasteurized (or shelf-stable bottled), sealed; 0 g fat

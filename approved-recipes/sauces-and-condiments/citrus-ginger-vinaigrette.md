@@ -34,6 +34,8 @@
 2. Off the heat, whisk in the vinegar, lime juice, honey and salt.
 3. Chill. Good on cooked, chilled rice noodles or steamed vegetables.
 
+**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “1/2 cup orange juice, raw (124 g)” → pasteurized carton orange juice (not fresh-squeezed) (USDA `09209`); fat recomputed.

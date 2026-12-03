@@ -34,6 +34,8 @@
 2. Simmer the shoyu, vinegar, sugar and ginger for 1 minute and cool. Wash and peel the cucumber, then toss everything together, then divide each component evenly.
 3. Fat is counted on the DRY weight using SR28 dry soba 20114 (0.71 g/100 g). This is more conservative than the cooked proxy 0.10 (per A27/D17). Choose a standard wheat-buckwheat soba and check its label: some brands are higher, and E rules on whole-grain buckwheat.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **2 Tbsp low-sodium soy sauce (32 g)** — low-sodium soy sauce, 0 g fat, no sesame oil

@@ -27,6 +27,8 @@
 1. Stir juice and water in a shallow metal pan; freeze.
 2. Every 30–45 minutes scrape with a fork until it is all fluffy ice crystals (2–3 hours). Divide into 4.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1 cup (253 g) 100% Concord grape juice** — 100% juice, labelled pasteurized (or shelf-stable bottled), sealed; 0 g fat

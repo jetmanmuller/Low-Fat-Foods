@@ -31,6 +31,8 @@
 1. Simmer the cooked rice in the water with the ginger 40 min, stirring, until creamy.
 2. Stir in the shoyu, salt and scallions and simmer 2 more minutes. Stir well and divide evenly.
 
+**How to portion (A82):** this makes 3 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/3 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1 Tbsp low-sodium soy sauce (16 g)** — low-sodium soy sauce, 0 g fat, no sesame oil

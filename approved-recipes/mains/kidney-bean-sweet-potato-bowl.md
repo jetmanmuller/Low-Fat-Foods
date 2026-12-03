@@ -33,6 +33,8 @@
 2. Cook the onion in a nonstick pan with the 15 g (1 Tbsp) water until soft; add the beans, salt, lime juice and hot sauce and simmer 2–3 minutes until steaming hot.
 3. Divide the sweet potato and the bean topping into 2 equal portions by weight.
 
+**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **120 g (⅔ cup) cooked red kidney beans** — cooked from dry, or canned with no oil/lard — drain and rinse, then weigh. Dry kidney beans: soak at least 5 hours, discard the soak water, then boil briskly in fresh water for 30 minutes before simmering until tender — never slow-cook kidney beans from raw (Illinois Extension)

@@ -34,6 +34,8 @@
 2. Dice the chicken small and stir it in for the last 10 min, until it reaches 165 °F.
 3. Season with the soy sauce and white pepper and top with the thinly sliced scallions (simmer them 1 min if you prefer them cooked).
 
+**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Notes
 
 - Proposer's double-check notes: scallions: leafy tops are hard to scrub · poultry: cholesterol; cook to 165 °F

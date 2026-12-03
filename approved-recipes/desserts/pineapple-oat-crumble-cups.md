@@ -28,6 +28,8 @@
 
 1. Divide canned pineapple and its measured juice equally into an oven-safe dish; combine oats, cinnamon and sugar, scatter evenly, and bake at 350°F until bubbling and the oats are cooked and lightly browned. Divide fruit, liquid and topping equally among four cups.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **320 g canned pineapple in juice (with juice)** — pineapple packed in 100% juice, 0 g fat

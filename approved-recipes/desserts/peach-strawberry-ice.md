@@ -29,6 +29,8 @@
 2. Scrape with a fork every 30–45 minutes until icy.
 3. Divide into 4 equal portions. Nothing else is added.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **two 106 g single-serve no-sugar-added peach fruit cups** — no-sugar-added peaches, 0 g fat

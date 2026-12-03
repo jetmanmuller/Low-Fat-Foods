@@ -36,6 +36,8 @@
 3. Spread a little sauce in an 8-inch baking dish. Layer the tortillas, the bean filling and the sauce in 3 layers, finishing with sauce and the mozzarella.
 4. Cover and bake at 375 °F for 20 min, then uncovered for 5 min, until bubbling and 165 °F in the center.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **8 large egg whites (264 g)** — 100% egg whites — never whole eggs or yolk

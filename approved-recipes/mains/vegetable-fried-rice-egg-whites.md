@@ -36,6 +36,8 @@
 3. Add the egg and scallions and toss over the heat 1–2 minutes more, until everything is steaming.
 4. Low-sodium shoyu is counted at 0.30 g/100 g (allowed per E3).
 
+**How to portion (A82):** this makes 5 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/5 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **4 large egg whites (132 g)** — 100% egg whites — never whole eggs or yolk

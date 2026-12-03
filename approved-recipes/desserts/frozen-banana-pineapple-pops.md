@@ -27,6 +27,8 @@
 
 1. Blend the peeled bananas, canned pineapple and pineapple juice until smooth. Pour into 4 pop molds and freeze at least 4 h.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1 cup canned in juice pineapple** — pineapple packed in 100% juice, 0 g fat

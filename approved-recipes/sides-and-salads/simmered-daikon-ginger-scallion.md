@@ -31,6 +31,8 @@
 1. Peel the daikon and cut it into 3/4-inch half-moons. Simmer covered in the water with the ginger, shoyu and sugar 25–30 min, until a knife slides through.
 2. Add the sliced scallions and simmer 2 min more. Serve hot with the cooking liquid.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **2 Tbsp low-sodium soy sauce (32 g)** — low-sodium soy sauce, 0 g fat, no sesame oil

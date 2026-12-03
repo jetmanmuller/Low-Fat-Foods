@@ -28,6 +28,8 @@
 
 1. Simmer the strawberries and mint with the 30 g (2 Tbsp) water in a small covered pan for 5 minutes; cool and chill, then strain. Top with sparkling water and ice.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: added “2 Tbsp (30 g) water for cooking the strawberries” (USDA `14411`), used in the cooking step.

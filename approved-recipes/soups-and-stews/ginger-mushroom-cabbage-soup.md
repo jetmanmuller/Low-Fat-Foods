@@ -32,6 +32,8 @@
 1. Put the 800 g water in a pot with: 300 g green cabbage, shredded; 100 g canned sliced mushrooms, drained (weighed after draining); 100 g carrot, sliced; 10 g fresh ginger, sliced; 8 g (3 cloves) garlic, minced; 12 g (2 tsp) low-sodium soy sauce. Cover, bring to a boil and simmer 20–30 minutes until every vegetable is tender (no oil).
 2. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid. These are small side portions, not a complete meal.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Why it tastes good with so little fat
 
 Ginger, garlic and a little soy sauce make a savory broth; mushrooms add umami without meat.
@@ -43,7 +45,7 @@ Ginger, garlic and a little soy sauce make a savory broth; mushrooms add umami w
 ## Notes
 
 - Original, oil-free variation inspired by regional flavors (A), not a claim of traditional authenticity.
-- Soy sauce contains soy and wheat (allergens). Whole soy foods are banned, but soy sauce is allowed.
+- Soy sauce contains soy and wheat (allergens). Only soy sauce is used here; other soy foods are not part of this audited version.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

@@ -307,7 +307,7 @@ RECIPES = [
             I("1 Tbsp cornstarch (8 g)", "20027", 8),
             I("1/4 tsp salt, table (1.5 g)", "02047", 1.5),
         ],
-        steps=["Whisk the cornstarch into the cold pineapple juice. Add the remaining ingredients.", "Bring to a boil and stir 1–2 min until glossy and thick.", "Balsamic vinegar gives the depth here. Worcestershire is not used because it contains anchovy (fish, an E1 hard ban; per D13).", "Use it to glaze roasted vegetables, cellophane-noodle stir-fry, or baked sweet potato."],
+        steps=["Whisk the cornstarch into the cold pineapple juice. Add the remaining ingredients.", "Bring to a boil and stir 1–2 min until glossy and thick.", "Balsamic vinegar gives the depth here. Worcestershire is not included in this audited version; any substitution needs a new fat count.", "Use it to glaze roasted vegetables, cellophane-noodle stir-fry, or baked sweet potato."],
     ),
     Recipe(
         slug="sweet-and-sour-sauce", title="Sweet-and-Sour Sauce (oil-free)",
@@ -376,7 +376,7 @@ RECIPES = [
     ),
     Recipe(
         slug="balsamic-citrus-vegetable-marinade", title="Balsamic-Citrus Vegetable Marinade (fish-free)",
-        category="sauces-and-condiments", servings=6, serving_desc="2 Tbsp (enough for ~1 cup vegetables)",
+        category="sauces-and-condiments", servings=6, serving_desc="1 Tbsp (about 15 g, 1/6 of the batch; enough for about 1 cup vegetables)",
         origin="Agent B (B3–B8)", source_url="research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("2 Tbsp vinegar, balsamic (32 g)", "02069", 32),
@@ -460,7 +460,7 @@ RECIPES = [
     ),
     Recipe(
         slug="spice-blend-taco", title="Spice Blend: Low-Fat Taco Seasoning",
-        category="sauces-and-condiments", servings=9, serving_desc="1 tsp (~2.3 g)",
+        category="sauces-and-condiments", servings=9, serving_desc="1 tsp (about 2.3 g, 1/9 of the batch)",
         origin="Agent B (B3–B8)", source_url="research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("2 tsp garlic powder (6.2 g)", "02020", 6.2),
@@ -516,7 +516,7 @@ RECIPES = [
             I("1/2 Tbsp syrups, maple (10 g)", "19353", 10),
             I("1/4 tsp spice blend cinnamon, ground (0.4 g)", "02010", 0.4),
         ],
-        steps=["Heat the skim milk until steaming and froth it with a whisk. Add the brewed coffee.", "Stir in maple syrup and 1/4 tsp of the pumpkin-spice blend above. Do not use 'fat-free' creamer (E bans it)."],
+        steps=["Heat the skim milk until steaming and froth it with a whisk. Add the brewed coffee.", "Stir in maple syrup and 1/4 tsp of the pumpkin-spice blend above. Don't swap in 'fat-free' creamer: it isn't in this audited version, and many brands contain oil, so it would need a new fat count."],
     ),
     Recipe(
         slug="iced-citrus-black-tea-cooler", title="Iced Citrus Black-Tea Cooler",
@@ -1148,7 +1148,7 @@ RECIPES = [
     ),
     Recipe(
         slug="baked-veggie-egg-white-cups", title="Baked Veggie Egg-White Cups",
-        category="breakfast", servings=6, serving_desc="2 cups (1/6 of batch)",
+        category="breakfast", servings=6, serving_desc="2 muffin-size egg-white cups (1/6 of the batch)",
         origin="Agent B (B3–B8)", source_url="research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods",
         ingredients=[
             I("12 large egg whites (396 g)", "01124", 396, label="100% egg whites — never whole eggs or yolk"),

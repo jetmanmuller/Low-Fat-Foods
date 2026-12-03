@@ -34,6 +34,8 @@
 2. Crush the corn flakes with the brown sugar and cinnamon, then moisten with the egg white so it clumps. Scatter it over the fruit.
 3. Bake at 375 °F for 30–35 min, until the fruit bubbles all over and the topping is dry (the egg white in it must be fully cooked).
 
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **2 cups** — peaches packed in 100% juice, 0 g fat

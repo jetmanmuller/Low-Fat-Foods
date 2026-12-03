@@ -27,6 +27,8 @@
 
 1. Stir together the fat-free sour cream, horseradish and lemon. Rest 10 min.
 
+**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1/2 cup fat-free sour cream (115 g)** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)

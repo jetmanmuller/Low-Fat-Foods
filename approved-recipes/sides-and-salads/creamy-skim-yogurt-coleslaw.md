@@ -31,6 +31,8 @@
 1. Steam the shredded cabbage and carrot, covered, for 3–4 minutes until just tender; spread out and chill quickly. Whisk the yogurt, vinegar, sugar and salt together, then toss with the cooled vegetables. Eat within 2 days.
 2. Celery seed (25 % fat) is deliberately left out.
 
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1/2 cup yogurt** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)

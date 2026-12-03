@@ -36,6 +36,8 @@
 2. Add cooked lentils (1/2 cup dry ≈ 1 1/2 cups cooked), tomatoes, water and thyme.
 3. Simmer 20 min; stir in the canned spinach, lemon juice and salt and simmer 3 more minutes, until the canned spinach is fully wilted.
 
+**How to portion (A82):** this makes 7 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/7 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1 can (14.5 oz)** — no-salt-added canned tomatoes, 0 g fat, no oil

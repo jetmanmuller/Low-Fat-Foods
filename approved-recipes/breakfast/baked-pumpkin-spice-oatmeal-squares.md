@@ -38,6 +38,8 @@
 2. Whisk the pumpkin, skim milk, egg whites, maple syrup, vanilla, baking powder, cinnamon, ginger and salt. Stir in the oats.
 3. Spread in the pan and bake 35–40 min, until set in the middle and 160 °F inside. Cut into 4.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1 1/2 cups milk** — fat free / skim, 0 g total fat

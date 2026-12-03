@@ -30,6 +30,8 @@
 1. Warm the beans and scallions in a covered pan (or microwave) for 2–3 minutes, until steaming, then spread in a small dish. Stir lime into the yogurt and spread on top.
 2. Top with the salsa (jarred, shelf-stable only). Serve with steamed, chilled carrot and green-bean sticks. Raw dippers only if the care team allows washed raw produce; never raw bell pepper.
 
+**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1 can (16 oz / 445 g) fat-free refried beans** — must say FAT FREE and list no lard/oil (e.g. Old El Paso Fat Free, B checked FDC 2778417)

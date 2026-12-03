@@ -30,6 +30,8 @@
 1. Water-sauté the onion and garlic in 2 Tbsp of the measured water for 3 min.
 2. Add the tomatoes with green chilies and the remaining water. Simmer 3 min, fold in the cooked rice, and heat through.
 
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1 can (10 oz) tomatoes** — canned tomatoes with green chilies, 0 g fat, no oil

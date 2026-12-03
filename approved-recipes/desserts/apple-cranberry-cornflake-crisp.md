@@ -33,6 +33,8 @@
 3. Uncover, scatter the corn flakes evenly and bake about 5 minutes more.
 4. Divide the fruit and topping evenly into 4 portions.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Why it tastes good with so little fat
 
 Tart cranberries and cinnamon apples under a crunchy corn-flake top: a crisp without butter, oats or nuts.

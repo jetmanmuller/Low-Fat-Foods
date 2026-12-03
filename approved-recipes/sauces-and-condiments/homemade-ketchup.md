@@ -33,6 +33,8 @@
 1. Simmer everything 10 min, stirring, until thick. Cool, then refrigerate within 2 hours and use within 2 days (care-team leftover rule), or as the care team allows; reheat only once. Freeze small portions if you need it to last longer.
 2. Allspice and cloves are 9–13 % fat, so this uses a pinch only.
 
+**How to portion (A82):** this makes 16 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/16 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1 can (6 oz) canned** — no-salt-added tomato paste, 0 g fat, no oil

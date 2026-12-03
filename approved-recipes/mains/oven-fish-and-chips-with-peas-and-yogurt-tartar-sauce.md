@@ -33,7 +33,7 @@
 ## Method
 
 1. Scrub the produce under running water with a clean brush. Cut the potato into wedges, toss with the paprika and half the salt, and bake on parchment at 425 °F for 30–35 min, turning once.
-2. Dip the haddock in the beaten egg white, then press on the crushed corn flakes. Bake on parchment for the last 12–15 min, until it flakes and reaches 145 °F.
+2. Dip the haddock in the beaten egg white, then press on the crushed corn flakes. Bake on parchment for the last 12–15 min, until it flakes and reaches 145 °F, and the coating is dry and crisp with no wet egg white.
 3. Stir the yogurt, relish and lemon juice together for the tartar sauce. Heat the drained peas with the rest of the salt.
 
 ## Label checks (when shopping)

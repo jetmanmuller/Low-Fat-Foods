@@ -29,6 +29,8 @@
 
 1. Scrub whole pears and ginger under running water; peel ginger, core and slice pears. Simmer pears, ginger, sugar and water until tender. Add finely chopped dry-roasted almonds and simmer for a few minutes; divide solids and liquid equally.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Notes
 
 - Proposer's double-check notes: Dry-roasted almonds and their safe storage/handling; nut allergy.

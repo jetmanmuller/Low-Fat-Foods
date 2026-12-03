@@ -30,6 +30,8 @@
 1. Boil the water with the lemon zest for 1 minute, then dissolve the gelatin mix in it and add the bottled lemon juice. Chill until it is syrupy but not set, about 45 min.
 2. Whisk in the skim yogurt until frothy. Spoon into cups and chill 2 h.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1 small box lemon (0.3 oz) gelatin desserts** — sugar-free gelatin mix, 0 g fat

@@ -28,7 +28,7 @@
 
 ## Method
 
-1. Cook rice completely in water; simmer corn, tomatoes and garlic until hot. Cook shrimp separately until flesh is pearly and opaque, then stir in; eat the entire recipe.
+1. Cook rice completely in water; simmer corn, tomatoes and garlic until hot. Cook shrimp separately until opaque and firm and 145 °F on a food thermometer, then stir in; eat the entire recipe.
 
 ## Notes
 

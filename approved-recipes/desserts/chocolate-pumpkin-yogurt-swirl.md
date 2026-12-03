@@ -29,6 +29,8 @@
 
 1. Whisk cocoa, sugar and measured water into canned plain pumpkin; heat to a simmer while stirring and simmer 2 minutes. Cool promptly in a shallow container under refrigeration; fold in commercial plain skim-milk yogurt made from pasteurized milk and divide equally. Do not add toppings.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **240 g plain skim yogurt** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)

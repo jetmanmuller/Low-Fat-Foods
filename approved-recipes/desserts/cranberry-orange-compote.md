@@ -30,6 +30,8 @@
 1. Simmer everything until the dried cranberries are plump and the sauce thickens, about 10 minutes.
 2. Cool and divide into 4 portions. Contains added sugar.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Auditor changes vs. the submitted version
 
 - Fresh-squeezed orange juice (USDA 09206, 0.20 g/100 g) is the chosen SR28 proxy — the highest of the USDA orange-juice entries. That is a database comparison, not a guarantee about any particular carton.

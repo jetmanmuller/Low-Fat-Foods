@@ -34,6 +34,8 @@
 2. Simmer the garlic, dill and mint with the lemon juice and the 15 g (1 Tbsp) water in a small pan for 1 minute; cool. Stir it and the cucumber into the yogurt. Chill 30 min and use the same day.
 3. There is no olive oil drizzle. Use it on baked potatoes, as a dip, or on bean patties.
 
+**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1 cup plain skim yogurt (245 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)

@@ -30,6 +30,8 @@
 1. Stir the shoyu, water, garlic powder and onion powder together. Toss with the corn flakes in a bowl until evenly damp.
 2. Spread on parchment and bake at 250 °F for 15–20 min, stirring every 5 min, until dry and crisp. Cool and store airtight.
 
+**How to portion (A82):** this makes 3 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/3 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **3 cups cereals ready-to-eat** — plain corn flakes (not frosted/with nuts)

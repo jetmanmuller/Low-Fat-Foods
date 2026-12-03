@@ -31,6 +31,8 @@
 1. Simmer the tomatoes with the garlic, basil, pepper and salt in a covered nonstick pan for 8–10 minutes, until soft and saucy.
 2. Spoon tomatoes and all their juice over warm rice.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Why it tastes good with so little fat
 
 Salted tomatoes make their own 'dressing' that soaks into the rice.

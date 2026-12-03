@@ -37,6 +37,8 @@
 1. Simmer the beets, carrots, potato and onion in the water 20 min. Add the cabbage, tomato paste, sugar, vinegar, salt and dill and simmer 15 min more.
 2. Top with the fat-free sour cream.
 
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **2 Tbsp canned** — no-salt-added tomato paste, 0 g fat, no oil

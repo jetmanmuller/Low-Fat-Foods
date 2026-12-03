@@ -35,6 +35,8 @@
 3. Whisk in the balsamic, mustard and salt and boil 30 s more, then cool.
 4. Fat shown includes the seeds, so it is a worst case; straining lowers it further.
 
+**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1/2 tsp mustard** — prepared yellow mustard (mustard seed is fatty — measure it)

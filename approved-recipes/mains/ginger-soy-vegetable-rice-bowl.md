@@ -40,6 +40,8 @@ Stir-'fried' in water: sweet-salty-tangy ginger-soy glaze over crisp-tender vege
 3. Add the ginger, garlic and scallions for 1 minute, then pour in the sauce and toss until glossy.
 4. Divide the rice into 4 bowls (½ cup each), top with the vegetables.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Why it tastes good with so little fat
 
 Soy + honey + lime is the classic sweet-salty-sour triangle; ginger and scallion add the 'wok' aroma.

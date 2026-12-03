@@ -34,6 +34,8 @@
 3. Blend until smooth (vent the lid). Serve hot, or chill quickly in shallow covered containers.
 4. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid. These are small side portions, not a complete meal.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Notes
 
 - Original, oil-free variation inspired by regional flavors (A), not a claim of traditional authenticity.

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | **Category** | Breakfast — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 6 — 2 cups (1/6 of batch) |
+| **Servings** | 6 — 2 muffin-size egg-white cups (1/6 of the batch) |
 | **One serving is** | 1/6 of the whole batch (≈ 102 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.80 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
@@ -30,7 +30,9 @@
 
 1. Line a 12-cup muffin tin with parchment or silicone liners (no spray).
 2. Divide the canned spinach, red pepper, onion and tomato among the cups. Whisk the whites with the salt and pour over.
-3. Bake at 350 °F for 20–25 min, until firm and 160 °F in the center.
+3. Bake at 350 °F for 20–25 min, until firm and 160 °F in the center of a cup (check with a food thermometer).
+
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 

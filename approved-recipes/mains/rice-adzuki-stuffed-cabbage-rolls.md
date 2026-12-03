@@ -37,6 +37,8 @@
 2. Roll about 1/4 cup of filling in each leaf and pack the rolls seam-down in a dish.
 3. Pour over the tomato sauce thinned with water and the vinegar, plus the brown sugar. Cover and bake at 350 °F for 45 min, until the filling is 165 °F.
 
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1 cup canned** — canned tomato sauce, 0 g fat, no oil

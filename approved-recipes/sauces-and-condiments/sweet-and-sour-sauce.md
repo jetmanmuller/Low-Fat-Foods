@@ -30,6 +30,8 @@
 
 1. Whisk everything in a saucepan; boil 1 min, stirring, until thick and clear.
 
+**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **2 Tbsp catsup (34 g)** — ketchup, 0 g fat

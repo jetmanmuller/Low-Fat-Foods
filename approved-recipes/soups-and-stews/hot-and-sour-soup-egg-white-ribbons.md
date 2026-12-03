@@ -38,6 +38,8 @@
 2. Add the shoyu, vinegar and sugar. Whisk the cornstarch into 1/4 cup of the soup (cooled a little in a cup), stir it back in and simmer 1 min until lightly thickened.
 3. Lower to a gentle simmer and slowly pour in the pasteurized egg whites, stirring once to form ribbons. Add the sliced scallions and simmer 2 min more, until the egg is firm (160 °F). Serve hot.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **2 Tbsp low-sodium soy sauce (32 g)** — low-sodium soy sauce, 0 g fat, no sesame oil

@@ -28,6 +28,8 @@
 1. Toss everything in a baking dish (no grease), cover and bake at 375 °F until tender, 40–50 minutes.
 2. Mix well and divide the whole batch into 4 equal portions by weight, sharing every component evenly. Nothing else is added.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Auditor changes vs. the submitted version
 
 - None — passed as submitted.

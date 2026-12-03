@@ -32,9 +32,11 @@
 2. Stir in 32 g canned spinach, drained (replaces fresh spinach) and keep the soup at a steady simmer for 2 more minutes, so everything added is cooked (neutropenia rule: nothing raw is stirred in off the heat).
 3. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid. These are small side portions, not a complete meal.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Why it tastes good with so little fat
 
-Ginger and tomato with sweet potato echo West African stews; peanuts are left out (nuts are banned).
+Ginger and tomato with sweet potato echo West African stews; peanuts are not included in this audited version (adding them would need a new fat count).
 
 ## Label checks (when shopping)
 

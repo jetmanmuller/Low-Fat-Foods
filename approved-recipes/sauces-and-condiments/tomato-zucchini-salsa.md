@@ -34,6 +34,8 @@
 
 1. Simmer everything with the 30 g (2 Tbsp) water in a covered nonstick pan for 6–8 minutes, until the zucchini is soft and the salsa bubbles all over. Cool quickly in a shallow covered container in the fridge; use within 2 days.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Auditor changes vs. the submitted version
 
 - Fat audit: no fat changes needed (passed as published). The later food-rule changes are listed below.

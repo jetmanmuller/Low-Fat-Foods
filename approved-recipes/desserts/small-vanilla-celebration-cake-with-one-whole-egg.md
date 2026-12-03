@@ -30,6 +30,8 @@
 
 1. Use 50 g liquid whole egg excluding shell, preferably from a pasteurized product; whisk thoroughly with sugar, milk and vanilla. Fold in flour and low-sodium baking powder, transfer to a parchment-lined small baking dish. Bake at 350°F until the center reaches at least 160°F and a clean thermometer confirms it; cool, cut into eight equal pieces. Do not sample raw batter. This is an untested recipe; size and time vary.
 
+**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **120 g skim (fat-free) milk** — fat free / skim, 0 g total fat

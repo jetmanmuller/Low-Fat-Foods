@@ -28,6 +28,8 @@
 1. Dissolve the sugar in the water (warm it if needed); cool, then add lemon juice.
 2. Freeze in a shallow pan, scraping with a fork every 30–45 minutes until icy and fluffy.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Auditor changes vs. the submitted version
 
 - Fat audit: no fat changes needed (passed as submitted). The later food-rule changes are listed below.

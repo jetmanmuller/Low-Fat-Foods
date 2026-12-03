@@ -34,6 +34,8 @@
 1. Cut the carrots, parsnips, sweet potato and red onion into chunks. Toss with the maple syrup, cider vinegar, thyme and salt.
 2. Roast on parchment at 425 °F for 35–40 min, stirring twice. If it starts to scorch, sprinkle on up to the 15 g (1 Tbsp) water.
 
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: added “up to 1 Tbsp (15 g) water, if needed” (USDA `14411`), used in the cooking step.

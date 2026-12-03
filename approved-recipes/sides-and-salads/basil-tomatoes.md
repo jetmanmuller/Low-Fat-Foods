@@ -30,6 +30,8 @@
 1. Simmer everything in a covered nonstick pan for 8–10 minutes, until the tomatoes are soft and saucy.
 2. Divide into 4 equal portions. (Rice or potato served with it are extra and not counted here — see 'Basil Tomatoes over White Rice' for a counted combination.)
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Auditor changes vs. the submitted version
 
 - Fat audit: no fat changes needed (passed as published). The later food-rule changes are listed below.

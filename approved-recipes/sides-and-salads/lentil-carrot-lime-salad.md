@@ -30,6 +30,8 @@
 1. Simmer the carrot and onion, covered, in 100 g water for 6–8 minutes until tender; add the lentils and lime juice and simmer 2 minutes more. Serve warm, or chill quickly in a shallow covered container.
 2. Mix well and divide the whole batch into 4 equal portions by weight, sharing every component evenly. Nothing else is added.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **150 g (¾ cup) cooked lentils** — cooked from dry, or canned with no oil — drain and rinse, then weigh

@@ -31,6 +31,8 @@
 1. Simmer cooked short-grain rice with skim milk and sugar, stirring often, 25 min until creamy.
 2. Stir in the raisins and cinnamon and simmer 3 more minutes, then stir in the vanilla off the heat. Serve warm or cold.
 
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **3 cups milk** — fat free / skim, 0 g total fat

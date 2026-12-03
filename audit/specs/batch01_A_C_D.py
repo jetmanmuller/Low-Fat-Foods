@@ -471,7 +471,7 @@ RECIPES = [
         ],
         flavor="Frozen banana's pectin whips into a creamy texture; strawberries add tartness and color.",
         changes=[
-            "Cocoa powder (13.7 g fat/100 g) and 'fat-free' whipped topping (5 g fat/100 g; hydrogenated oils) removed — both hard-banned.",
+            "Cocoa powder and 'fat-free' whipped topping are not included in this audited version. Adding either needs a new fat count (whipped topping can contain hydrogenated oils).",
             "Yield drops from 5 to 3 half-cups without the whipped topping.",
         ],
     ),

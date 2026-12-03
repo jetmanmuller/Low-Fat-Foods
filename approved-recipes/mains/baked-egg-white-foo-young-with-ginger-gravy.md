@@ -32,6 +32,8 @@
 1. Whisk the whites and fold in the cabbage and scallions. Spoon 6 patties onto parchment and bake at 375 °F for 15–20 min, until firm and 160 °F in the center.
 2. Gravy: simmer the water, shoyu, ginger and cornstarch 1 min until thick, then spoon over the patties.
 
+**How to portion (A82):** this makes 3 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/3 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **8 large egg whites (264 g)** — 100% egg whites — never whole eggs or yolk

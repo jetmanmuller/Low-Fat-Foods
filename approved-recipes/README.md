@@ -18,7 +18,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | Recipe | Counts as | Fat / serving | Sat fat | Chol. | Serving | Proposed by |
 |---|---|---:|---:|---:|---|---|
 | [Oven Hash Browns (no oil)](breakfast/oven-hash-browns.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.183 g | 0.06 g | 0 mg | ~3/4 cup (1/2 of batch) | Agent B (B3–B8) |
-| [Baked Veggie Egg-White Cups](breakfast/baked-veggie-egg-white-cups.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.196 g | 0.01 g | 0 mg | 2 cups (1/6 of batch) | Agent B (B3–B8) |
+| [Baked Veggie Egg-White Cups](breakfast/baked-veggie-egg-white-cups.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.196 g | 0.01 g | 0 mg | 2 muffin-size egg-white cups (1/6 of the batch) | Agent B (B3–B8) |
 | [Peach-Cinnamon Nonfat Cottage Cheese Bowl](breakfast/peach-cinnamon-nonfat-cottage-cheese-bowl.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.258 g | 0.13 g | 5 mg | 1 bowl | Agent B (B3–B8) |
 | [Savory Rice Congee (Jook) with Ginger & Scallion](breakfast/savory-rice-congee-with-ginger-and-scallion.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.297 g | 0.08 g | 0 mg | ~1 1/2 cups (1/3 of batch) | Agent B (B3–B8) |
 | [Maple-Brown-Sugar Hot Wheat Cereal with Warm Cinnamon Pears](breakfast/hot-wheat-cereal-cinnamon-pears.md) | meal (limit ≤ 3 g) | ✅ 0.300 g | 0.07 g | 1 mg | 1 bowl (~1 1/2 cups) | Agent B (B12/B14, batches 5–6) |
@@ -273,7 +273,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 
 | Recipe | Counts as | Fat / serving | Sat fat | Chol. | Serving | Proposed by |
 |---|---|---:|---:|---:|---|---|
-| [Balsamic-Citrus Vegetable Marinade (fish-free)](sauces-and-condiments/balsamic-citrus-vegetable-marinade.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | 🟢 0.012 g | 0.00 g | n/a mg | 2 Tbsp (enough for ~1 cup vegetables) | Agent B (B3–B8) |
+| [Balsamic-Citrus Vegetable Marinade (fish-free)](sauces-and-condiments/balsamic-citrus-vegetable-marinade.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | 🟢 0.012 g | 0.00 g | n/a mg | 1 Tbsp (about 15 g, 1/6 of the batch; enough for about 1 cup vegetables) | Agent B (B3–B8) |
 | [Spice Blend: Lemon-Pepper (salt-free)](sauces-and-condiments/spice-blend-lemon-pepper.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.019 g | 0.01 g | 0 mg | 1 tsp (~2 g) | Agent B (B3–B8) |
 | [Spice Blend: All-Purpose Garlic-Herb](sauces-and-condiments/spice-blend-garlic-herb.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.022 g | 0.01 g | 0 mg | 1 tsp (~1.7 g) | Agent B (B3–B8) |
 | [Sweet-and-Sour Sauce (oil-free)](sauces-and-condiments/sweet-and-sour-sauce.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.024 g | 0.00 g | 0 mg | 2 Tbsp (~33 g) | Agent B (B3–B8) |
@@ -291,7 +291,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [ADA Fruit-Sweetened BBQ Sauce (recalculated)](sauces-and-condiments/ada-fruit-sweetened-bbq-sauce.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.073 g | 0.01 g | 0 mg | 2 Tbsp | Agent B (B3–B8) |
 | [Skim-Yogurt Ranch Dressing / Dip](sauces-and-condiments/skim-yogurt-ranch.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | 🟢 0.075 g | 0.02 g | 1 mg | 2 Tbsp (~30 g) | Agent B (B3–B8) |
 | [Horseradish Cream (sour-cream base)](sauces-and-condiments/horseradish-cream.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.085 g | 0.00 g | 1 mg | 1 Tbsp (~17 g) | Agent B (B3–B8) |
-| [Spice Blend: Low-Fat Taco Seasoning](sauces-and-condiments/spice-blend-taco.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.091 g | 0.02 g | 0 mg | 1 tsp (~2.3 g) | Agent B (B3–B8) |
+| [Spice Blend: Low-Fat Taco Seasoning](sauces-and-condiments/spice-blend-taco.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.091 g | 0.02 g | 0 mg | 1 tsp (about 2.3 g, 1/9 of the batch) | Agent B (B3–B8) |
 | [Tzatziki-Style Cucumber Yogurt Sauce](sauces-and-condiments/tzatziki-style-cucumber-yogurt-sauce.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | 🟢 0.094 g | 0.04 g | 1 mg | 1/4 cup (~50 g) | Agent B (B3–B8) |
 | [Green Chile-Cucumber Salsa Verde](sauces-and-condiments/green-chile-cucumber-salsa-verde.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | 🟢 0.096 g | 0.01 g | 0 mg | 1/4 cup (~50 g) | Agent B (B3–B8) |
 | [Thousand Island Dressing (oil-free)](sauces-and-condiments/thousand-island-dressing.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.097 g | 0.00 g | 1 mg | 2 Tbsp (~30 g) | Agent B (B3–B8) |

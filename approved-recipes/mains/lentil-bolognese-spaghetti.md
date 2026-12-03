@@ -40,6 +40,8 @@
 2. Add the dry lentils, crushed tomatoes, oregano, basil, sugar, salt and the rest of the water. Simmer, partly covered, 30 min, stirring, until the lentils are tender and the sauce is thick.
 3. Boil the spaghetti per the package and drain (that water is not counted). Divide it into 4, top with the sauce and 20 g mozzarella each.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1 can (28 oz) tomatoes** — canned crushed tomatoes, 0 g fat, no oil

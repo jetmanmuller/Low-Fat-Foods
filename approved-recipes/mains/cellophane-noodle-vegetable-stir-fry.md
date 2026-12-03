@@ -41,6 +41,8 @@
 3. In a hot nonstick wok, stir-fry vegetables in splashes of water 4–5 min.
 4. Add the noodles, sauce and scallions; toss 1–2 min until glossy and steaming. (No tamari/soy sauce, per auditor E.)
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **4 oz dry noodles (112 g)** — pure mung-bean (cellophane) noodles; no oil

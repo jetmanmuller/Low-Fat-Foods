@@ -34,6 +34,8 @@
 1. Whisk the pumpkin, egg whites, maple syrup, pineapple juice, cornstarch, cinnamon, ginger, vanilla and salt until smooth.
 2. Divide among 4 ramekins, set them in a pan of hot water (preparation water only: not eaten, not counted), and bake at 350 °F for 35–40 min, until set. Check the center of each cup with a food thermometer: it must read 160 °F. Serve warm or chilled.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **4 large egg whites (132 g)** — 100% egg whites — never whole eggs or yolk

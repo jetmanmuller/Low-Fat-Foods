@@ -27,6 +27,8 @@
 1. Mash or blend the peaches with their liquid; fold into the yogurt, leaving streaks.
 2. Divide between 2 ice-pop molds and freeze 4–6 hours. Run molds under warm water to release.
 
+**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **one 5.3 oz (150 g) single-serve container Chobani Nonfat Plain Greek yogurt (a container** — Chobani nonfat plain (USDA-analysed 0.24 g/100 g); the container must say it is made with pasteurized milk (check every time; D26). Live-culture yogurt needs the care team's OK

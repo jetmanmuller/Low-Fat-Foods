@@ -30,6 +30,8 @@
 
 1. Boil the vinegar, sugar, dill and salt for 1 minute and cool. Wash the whole cucumbers and onion under running water, scrub and peel the cucumbers, then slice thin. Toss with the cooled dressing and chill 1 h; eat within the day. Divide the solids and liquid evenly.
 
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “2 large cucumber, with peel (600 g)” → “2 large cucumber, with peel (600 g)” (USDA `11206`).

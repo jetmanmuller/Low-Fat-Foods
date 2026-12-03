@@ -34,6 +34,8 @@
 1. Water-sauté the onion and garlic with the oregano and basil in 2 Tbsp of the water 4 min.
 2. Add the frozen butternut cubes, tomato puree, sugar, salt and the remaining water. Cover and simmer 15–20 min, stirring twice, until the squash is tender and the sauce is thick. Serve hot; chill leftovers within 2 h.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.

@@ -28,6 +28,8 @@
 
 1. Simmer the apple juice with the cinnamon, ginger and orange zest 15 min. Strain out the ginger and zest, then serve hot.
 
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **4 cups apple juice** — 100% apple juice, 0 g fat

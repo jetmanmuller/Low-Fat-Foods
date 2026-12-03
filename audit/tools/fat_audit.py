@@ -636,6 +636,10 @@ def render_recipe(r: Recipe):
     out += ["", "## Method", ""]
     for i, s in enumerate(r.steps, 1):
         out.append(f"{i}. {s}")
+    if r.servings > 1:
+        out += ["", f"**How to portion (A82):** this makes {r.servings} servings, and the fat figures are per serving. Divide the "
+                    f"finished dish evenly: weigh it and serve 1/{r.servings} of the weight, splitting sauces, toppings and liquid "
+                    "evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat."]
     if r.flavor:
         out += ["", "## Why it tastes good with so little fat", "", r.flavor]
     label_lines = [f"- **{ing.text.split(',')[0]}** — {ing.label or DEFAULT_LABELS[ing.ndb]}" for ing in r.ingredients

@@ -32,6 +32,8 @@
 2. Add the balsamic, shoyu and all but 1/4 cup of the water; simmer 5 min.
 3. Whisk the cornstarch into the last 1/4 cup of cold water, stir it in and boil 1 min until thick. Use within 2 days; reheat to a boil.
 
+**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+
 ## Label checks (when shopping)
 
 - **1 Tbsp low-sodium soy sauce (16 g)** — low-sodium soy sauce, 0 g fat, no sesame oil
