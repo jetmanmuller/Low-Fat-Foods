@@ -102,7 +102,7 @@ class CurrentRulesTests(unittest.TestCase):
     def test_course_is_explicit_and_consistent(self):
         for recipe in self.data['recipes']:
             self.assertEqual(recipe['course'], 'meal' if recipe['kind'] == 'meal' else 'snack')
-        recipe = copy.deepcopy(self.data['recipes'][-1])
+        recipe = copy.deepcopy(next(r for r in self.data['recipes'] if r['kind'] == 'side'))
         recipe['course'] = 'meal'
         with self.assertRaises(ValueError):
             current.calculate(recipe)
