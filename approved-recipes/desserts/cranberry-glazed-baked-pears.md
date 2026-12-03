@@ -32,6 +32,10 @@
 
 **How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
+## Label checks (when shopping)
+
+- **Ingredient list (v3, D82):** for 1/2 cup canned whole-berry cranberry sauce (140 g), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
+
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.

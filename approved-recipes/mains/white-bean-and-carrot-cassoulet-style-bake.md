@@ -43,6 +43,10 @@
 
 **How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 2 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
+## Label checks (when shopping)
+
+- **Ingredient list (v3, D82):** for 2 Tbsp plain dry breadcrumbs (12 g), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
+
 ## Notes
 
 - Sodium (B27/D65): the proposer estimates about 902 mg per serving from generic USDA data, not a product label. E does not audit sodium. If the care team gives a sodium limit, check the labels on the broth, canned foods and fish.

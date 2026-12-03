@@ -31,6 +31,10 @@
 1. Scrub the produce under running water with a clean brush. Dice the tomato and toss it with the grated garlic, balsamic, oregano and salt.
 2. Spoon onto the matzo right before eating.
 
+## Label checks (when shopping)
+
+- **Ingredient list (v3, D82):** for 1 matzo board crackers, read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
+
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.

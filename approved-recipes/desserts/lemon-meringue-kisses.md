@@ -41,6 +41,7 @@ Dry and crisp all the way through — bake until fully dry, not chewy inside (fo
 ## Label checks (when shopping)
 
 - **4 large egg whites (132 g)** — whites separated from (pasteurized) shell eggs — Eggland's Best says its carton whites will not whip for meringue/angel food; no trace of yolk or the foam will fail
+- **Ingredient list (v3, D82):** for 1/4 tsp cream of tartar, read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Auditor changes vs. the submitted version
 

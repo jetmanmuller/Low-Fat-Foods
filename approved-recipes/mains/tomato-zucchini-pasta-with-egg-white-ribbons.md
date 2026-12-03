@@ -41,6 +41,7 @@
 
 - **180 g no-salt canned tomatoes** — no-salt-added canned tomatoes, 0 g fat, no oil
 - **180 g pasteurized egg whites** — 100% egg whites — never whole eggs or yolk
+- **Ingredient list (v3, D82):** for 70 g egg-free enriched pasta, read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Notes
 

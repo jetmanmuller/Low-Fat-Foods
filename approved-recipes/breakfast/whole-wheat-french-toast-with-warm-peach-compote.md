@@ -40,6 +40,7 @@
 - **2 large egg whites (66 g)** — 100% egg whites — never whole eggs or yolk
 - **1/4 cup nonfat (skim) milk (60 g)** — fat free / skim, 0 g total fat
 - **1/2 cup canned peaches in juice (124 g)** — peaches packed in 100% juice, 0 g fat
+- **Ingredient list (v3, D82):** for 2 slices whole-wheat bread (64 g), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 

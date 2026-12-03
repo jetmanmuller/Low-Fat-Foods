@@ -29,6 +29,10 @@
 
 1. Weigh rice noodles AFTER cooking in water; use the specified cooked amount and its dry-basis check. Simmer tomato, garlic, basil and water until all produce and herbs are fully cooked. Add the measured freshly cooked noodles and heat the whole portion thoroughly. Do not toss in raw basil afterward.
 
+## Label checks (when shopping)
+
+- **Ingredient list (v3, D82):** for 100 g rice noodles, read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
+
 ## Auditor changes vs. the submitted version
 
 - User rules v2: “3 g basil, fresh” → “0.6 g (about 0.75 tsp) dried basil” (USDA `02003`); fresh basil is not easy to scrub clean. Fat recomputed.

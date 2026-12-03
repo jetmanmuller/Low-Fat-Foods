@@ -39,6 +39,10 @@
 4. Meanwhile simmer the broth with the rest of the ginger, the garlic, tamari, sugar and vinegar for 2 min. Add the ribbons and simmer 2–3 min until tender.
 5. Put the noodles in a bowl, top with the vegetables and broth, lay the fish on top, and finish with the lime juice.
 
+## Label checks (when shopping)
+
+- **Ingredient list (v3, D82):** for 2 oz dry rice noodles (60 g), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
+
 ## Notes
 
 - Proposer's double-check notes: fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky

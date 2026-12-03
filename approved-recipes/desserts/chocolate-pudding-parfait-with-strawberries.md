@@ -26,6 +26,10 @@
 
 1. Layer the pudding cup with the 80 g canned strawberries and their syrup (D35/A56: the audited NDB 09317 includes the syrup, so don't drain).
 
+## Label checks (when shopping)
+
+- **Ingredient list (v3, D82):** for 1 fat-free chocolate pudding cup (4 oz) (113 g), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
+
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):

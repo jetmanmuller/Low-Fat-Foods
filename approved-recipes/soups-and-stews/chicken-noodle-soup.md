@@ -39,6 +39,10 @@
 
 **How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
+## Label checks (when shopping)
+
+- **Ingredient list (v3, D82):** for 2 cups dry egg-free noodles or rotini pasta, read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
+
 ## Notes
 
 - Proposer's double-check notes: celery: grooved stalks are harder to scrub · poultry: cholesterol; cook to 165 °F

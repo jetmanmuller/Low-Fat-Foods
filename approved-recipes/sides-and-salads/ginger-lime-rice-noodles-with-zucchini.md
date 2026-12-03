@@ -35,6 +35,10 @@
 4. Fold in ALL prepared starch, including all small pieces, and heat through. Zucchini/couscous and zucchini/noodles are bowls, not lettuce or cabbage wrappers.
 5. Eat the ENTIRE recipe as one side/snack portion, with no extra garnish or sauce. These retained small original portions are not all complete meals. Add its full screened fat to other components before comparing the complete plate with 3 g. Serve promptly; follow the shared ≤40°F refrigeration/2-hour (1-hour hot weather)/2-day leftover and 165°F reheat guidance. No transport, shelf-stability or clinical clearance is claimed.
 
+## Label checks (when shopping)
+
+- **Ingredient list (v3, D82):** for 55 g plain egg-free rice noodles, read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
+
 ## Notes
 
 - Proposer's double-check notes: Peeled onion, peeled garlic and scrubbed/peeled fresh ginger

@@ -34,6 +34,7 @@
 
 - **200 g canned peaches in juice** — peaches packed in 100% juice, 0 g fat
 - **35 g plain packaged cornflakes** — plain corn flakes (not frosted/with nuts)
+- **Ingredient list (v3, D82):** for 35 g plain packaged cornflakes, read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Notes
 

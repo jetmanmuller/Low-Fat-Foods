@@ -42,6 +42,10 @@
 
 **How to portion (A82/A98/A99):** this makes 2 servings. Weigh the cooked soup alone and serve half of it; serve half of the pita (32 g) on the side, and don't weigh the pita in with the soup. Eating two portions doubles the fat.
 
+## Label checks (when shopping)
+
+- **Ingredient list (v3, D82):** for 1 large whole-wheat pita (6.5-inch), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
+
 ## Notes
 
 - Sodium (B27/D65): the proposer estimates about 874 mg per serving from generic USDA data, not a product label. E does not audit sodium. If the care team gives a sodium limit, check the labels on the broth, canned foods and fish.

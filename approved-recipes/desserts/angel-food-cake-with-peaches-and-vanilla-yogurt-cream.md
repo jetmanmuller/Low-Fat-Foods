@@ -33,6 +33,7 @@
 
 - **1/12 of a cake (50 g)** — angel food mix whose ingredient list has no oil/shortening
 - **1/2 cup canned peaches (120 g)** — peaches packed in 100% juice, 0 g fat
+- **Ingredient list (v3, D82):** for 1/12 of a cake (50 g), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Notes
 

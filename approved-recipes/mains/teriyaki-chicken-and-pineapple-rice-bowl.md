@@ -34,6 +34,10 @@
 2. Scrub the produce under running water with a clean brush. Cut the chicken into bite-size pieces. Cook in a nonstick skillet with the remaining 2 Tbsp water, 5–6 min, until 165 °F.
 3. Add the red pepper, onion and ginger and cook 3 min, then the drained pineapple and teriyaki sauce, and simmer 1 min to glaze. Serve over the rice.
 
+## Label checks (when shopping)
+
+- **Ingredient list (v3, D82):** for 1 Tbsp bottled teriyaki sauce (18 g), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
+
 ## Notes
 
 - Proposer's double-check notes: poultry: cholesterol; cook to 165 °F

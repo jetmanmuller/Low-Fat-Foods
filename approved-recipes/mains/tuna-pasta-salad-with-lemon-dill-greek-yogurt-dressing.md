@@ -42,6 +42,7 @@
 ## Label checks (when shopping)
 
 - **1 tsp prepared mustard (5 g)** — prepared yellow mustard (mustard seed is fatty — measure it)
+- **Ingredient list (v3, D82):** for 1/2 cup dry rotini pasta (45 g), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Auditor changes vs. the submitted version
 

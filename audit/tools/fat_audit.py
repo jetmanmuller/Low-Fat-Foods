@@ -653,6 +653,11 @@ PORTION_OVERRIDES = {
 }
 
 
+# D82: packaged compound foods whose ingredient list (not just fat) must be checked against the v3 NO list.
+V3_LABEL_NDBS = {"18088", "19867", "19235", "20120", "20114", "20133", "20134", "16082", "04636", "06112", "08038",
+                 "08148", "08020", "19116", "19175", "06164", "09525", "19047", "19816", "18079"}
+
+
 def render_recipe(r: Recipe):
     t = r.totals()
     v = r.verdict()
@@ -717,6 +722,14 @@ def render_recipe(r: Recipe):
         out += ["", "## Why it tastes good with so little fat", "", r.flavor]
     label_lines = [f"- **{ing.text.split(',')[0]}** — {ing.label or DEFAULT_LABELS[ing.ndb]}" for ing in r.ingredients
                    if ing.label or ing.ndb in DEFAULT_LABELS]
+    v3 = [ing for ing in r.ingredients if ing.ndb in V3_LABEL_NDBS or ing.ndb[:2] == "18"]
+    if v3:
+        label_lines.append("- **Ingredient list (v3, D82):** for " + ", ".join(sorted({i.text.split(',')[0] for i in v3}))
+                           + ", read the full ingredient list as well as the fat line. It must contain **no whole egg or "
+                           "yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, "
+                           "per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually "
+                           "egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, "
+                           "choose another brand.")
     if label_lines:
         out += ["", "## Label checks (when shopping)", ""] + label_lines
     if r.changes:

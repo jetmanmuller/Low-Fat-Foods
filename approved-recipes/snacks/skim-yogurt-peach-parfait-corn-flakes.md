@@ -35,6 +35,7 @@
 - **1/2 cup plain skim yogurt (122 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
 - **1/2 cup juice-pack peaches WITH their juice (do not drain)** — peaches packed in 100% juice, 0 g fat
 - **1/2 cup plain corn flakes (14 g)** — plain corn flakes (not frosted/with nuts)
+- **Ingredient list (v3, D82):** for 1/2 cup plain corn flakes (14 g), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Auditor changes vs. the submitted version
 

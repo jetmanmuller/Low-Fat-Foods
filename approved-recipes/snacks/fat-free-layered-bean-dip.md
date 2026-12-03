@@ -37,6 +37,7 @@
 
 - **1 can (16 oz / 445 g) fat-free refried beans** — must say FAT FREE and list no lard/oil (e.g. Old El Paso Fat Free, B checked FDC 2778417)
 - **1/2 cup salsa** — jarred salsa with 0 g fat, no oil
+- **Ingredient list (v3, D82):** for 1/2 cup salsa, read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Auditor changes vs. the submitted version
 

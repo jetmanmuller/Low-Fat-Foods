@@ -34,6 +34,7 @@
 
 - **1/2 cup fat-free vanilla ice cream (66 g)** — fat-free vanilla ice cream: label 0 g fat; ingredients start with skim/nonfat milk; no cream, oil or mono- and diglycerides
 - **1/4 cup crushed pineapple canned in juice** — pineapple packed in 100% juice, 0 g fat
+- **Ingredient list (v3, D82):** for 1/2 cup fat-free vanilla ice cream (66 g), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Auditor changes vs. the submitted version
 

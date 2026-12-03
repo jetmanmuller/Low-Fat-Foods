@@ -35,6 +35,7 @@
 ## Label checks (when shopping)
 
 - **1 tube cake from an angel food cake mix made with water only (≈ 596 g baked)** — mix whose ingredient list has no oil/shortening (e.g. Betty Crocker Angel Food — B checked FDC 2753721)
+- **Ingredient list (v3, D82):** for 1 tube cake from an angel food cake mix made with water only (≈ 596 g baked), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Auditor changes vs. the submitted version
 

@@ -44,6 +44,7 @@ Glass noodles soak up the garlicky tomato sauce like angel-hair pasta.
 
 - **100 g (3.5 oz) dry cellophane (mung-bean) noodles** — ingredients only mung-bean starch (+ water/pea starch); no oil
 - **1/4 cup no-salt-added canned tomatoes** — no-salt-added canned tomatoes in juice; 0 g fat; no oil
+- **Ingredient list (v3, D82):** for 100 g (3.5 oz) dry cellophane (mung-bean) noodles, read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Auditor changes vs. the submitted version
 
