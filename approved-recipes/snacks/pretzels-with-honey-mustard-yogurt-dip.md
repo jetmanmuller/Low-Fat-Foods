@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Snacks — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 1 — ~3/4 oz pretzels + 3 Tbsp dip |
-| **One serving is** | 1/1 of the whole batch (≈ 72 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/1 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.09 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |

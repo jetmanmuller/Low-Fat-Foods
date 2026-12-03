@@ -12,7 +12,7 @@ Fluffy egg whites with wilted canned spinach, tomato, lime and hot sauce — coo
 |---|---|
 | **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 2 — ½ of the pan (≈ 1 cup) |
-| **One serving is** | 1/2 of the whole batch (≈ 224 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/2 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 2.59 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent C (C2) (Recipe 4) — auditor-revised |
 | **Audited by** | Agent E (auditor), 2026-12-03 |

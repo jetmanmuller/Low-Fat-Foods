@@ -10,7 +10,7 @@
 |---|---|
 | **Category** | Snacks — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 2 — 1/2 of the recipe |
-| **One serving is** | 1/2 of the whole batch (≈ 115 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/2 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.22 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent D (D39/D40/D43/D49, v2), D-v2-S3 |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c8e8ee3/research/agent-D-v2-savory-snacks.json |

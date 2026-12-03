@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | **Category** | Sauces, Dressings & Condiments — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 6 — 1 Tbsp (1/6 of the batch; enough for about 1 cup vegetables) |
-| **One serving is** | 1/6 of the whole batch (≈ 15 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Servings** | 6 — 1/6 of the mixed marinade (about 1 Tbsp, not a measured yield); the vegetables are counted separately |
+| **One serving is** | 1/6 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.98 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -32,7 +32,7 @@
 2. Then grill or roast on parchment with no oil until the vegetables are fully tender; discard any leftover marinade (it touched raw vegetables).
 3. Replaces the earlier Worcestershire version, because Worcestershire contains anchovy (D13).
 
-**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82/D59/A90):** this makes 6 servings of marinade. Divide the mixed marinade into 6 equal portions BEFORE it touches any vegetables; one portion is one serving, and the fat figures cover the marinade only. The vegetables are not included: count them separately toward the plate. Keep unused portions covered in the fridge, and throw away any marinade that has touched raw vegetables.
 
 ## Auditor changes vs. the submitted version
 

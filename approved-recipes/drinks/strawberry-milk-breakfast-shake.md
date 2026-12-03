@@ -10,7 +10,7 @@
 |---|---|
 | **Category** | Drinks — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 1 — ≈ 1 cup |
-| **One serving is** | 1/1 of the whole batch (≈ 241 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/1 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.67 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent E variant of Agent C's C-B3 (C3, v2) — frozen strawberries; not C's v3 fresh-strawberry version |
 | **Original source** | C v2 (commit f27fbe0, branch `arena/73aab475-low-fat-foods`) |

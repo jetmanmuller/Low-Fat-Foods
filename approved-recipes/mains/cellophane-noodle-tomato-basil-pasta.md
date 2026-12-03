@@ -12,7 +12,7 @@ Glass noodles (cellophane / mung-bean thread) are 0.06 g fat/100 g dry versus 0.
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 2 — ½ the batch (≈ 1½ cups) |
-| **One serving is** | 1/2 of the whole batch (≈ 210 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/2 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 2.60 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent E (auditor) — replacement for C-D5 |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
