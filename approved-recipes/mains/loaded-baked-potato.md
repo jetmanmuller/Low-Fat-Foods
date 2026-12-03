@@ -52,6 +52,7 @@
 Handling:
 
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Scallions (A103):** remove the outer layer and root, then rinse the bulb and the hollow green tops under running water, rubbing them with clean hands. Whether this counts as 'easy to scrub' is on the double-check list.
 - **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.

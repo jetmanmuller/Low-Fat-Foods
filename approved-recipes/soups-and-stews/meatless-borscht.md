@@ -63,6 +63,7 @@
 Handling:
 
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Cabbage (A103):** throw away the outer leaves, separate the leaves (or quarter the head and fan the layers apart), and rinse each leaf under running water, rubbing it with clean hands, before cutting. Whether this counts as 'easy to scrub' is a question on the double-check list. Rinsing lowers germs but doesn't remove them all, and the cabbage is cooked in every recipe.
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.

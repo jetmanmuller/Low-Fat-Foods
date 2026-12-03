@@ -59,6 +59,8 @@
 
 Handling:
 
+- **Cabbage (A103):** throw away the outer leaves, separate the leaves (or quarter the head and fan the layers apart), and rinse each leaf under running water, rubbing it with clean hands, before cutting. Whether this counts as 'easy to scrub' is a question on the double-check list. Rinsing lowers germs but doesn't remove them all, and the cabbage is cooked in every recipe.
+- **Scallions (A103):** remove the outer layer and root, then rinse the bulb and the hollow green tops under running water, rubbing them with clean hands. Whether this counts as 'easy to scrub' is on the double-check list.
 - **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.

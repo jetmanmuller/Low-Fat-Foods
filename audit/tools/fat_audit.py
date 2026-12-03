@@ -162,6 +162,7 @@ DRY_TO_COOKED = {
     "16069": ("16070", DRY_YIELD), "16049": ("16050", DRY_YIELD), "16014": ("16015", DRY_YIELD),
     "16001": ("16002", DRY_YIELD), "16032": ("16033", DRY_YIELD), "16027": ("16028", DRY_YIELD),
     "16085": ("16086", DRY_YIELD),  # split peas (B27)
+    "20005": ("20006", 2.86),       # pearled barley: no SR28 household yield; energy ratio 352/123 kcal (B29 assumption)
 }
 
 CONDITIONAL_NDB = {

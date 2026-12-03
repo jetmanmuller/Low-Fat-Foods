@@ -1,0 +1,58 @@
+"""Auto-imported from Agent B (B29, v2) JSON (https://github.com/jetmanmuller/Low-Fat-Foods/blob/568bac8/research/data/agent-B-v2-recipes.json) by audit/tools/import_swarm_json.py,
+then reviewed by Agent E. Fat values are re-derived from USDA by the engine."""
+
+RECIPES = [
+    Recipe(
+        slug="cod-kedgeree", title="Cod Kedgeree (curried rice with flaked cod, egg whites & peas)",
+        category="breakfast", servings=1, serving_desc="1 bowl",
+        origin="Agent B (B29, v2)", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/568bac8/research/data/agent-B-v2-recipes.json",
+        ingredients=[
+            I("about 4 oz Pacific cod fillet (110 g)", "15019", 110),
+            I("generous 1/4 cup dry long-grain rice (55 g)", "20044", 55),
+            I("2/3 cup water for the rice (165 g)", "14429", 165),
+            I("1/2 cup reduced-sodium chicken broth (for poaching; all used in the dish) (120 g)", "06183", 120),
+            I("3 large egg whites (pasteurized) (99 g)", "01124", 99, label="100% egg whites — never whole eggs or yolk"),
+            I("1/3 cup canned no-salt-added peas, drained (50 g)", "11813", 50),
+            I("1/2 small onion (60 g)", "11282", 60),
+            I("3/4 tsp mild curry powder (1.5 g)", "02015", 1.5),
+            I("2 tsp bottled lemon juice (commercially pasteurized) (10 g)", "09153", 10),
+            I("pinch table salt (0.5 g)", "02047", 0.5),
+            I("pinch black pepper (0.2 g)", "02030", 0.2),
+        ],
+        steps=["Rinse the rice (rinse water poured off, not counted), then cook it in the counted 165 g water until tender and the water is absorbed (fresh, eat hot).", "Meanwhile bring the broth to a simmer in a small covered pan, add the cod and poach gently 6–8 min, until it flakes and reaches 145 °F on a thermometer. Lift out the fish and keep the broth.", "Scrub the produce under running water with a clean brush. Dice the onion and soften it in a nonstick pan with 2 Tbsp of the poaching broth, 4 min. Stir in the curry powder for 30 seconds.", "Add the rice, the drained peas (canning liquid discarded) and the rest of the poaching broth; stir until hot and the broth is absorbed.", "In a separate clean nonstick pan (no oil), scramble the egg whites until fully set and 160 °F on a thermometer, so raw white never touches the rice (D70). Fold the cooked whites into the hot rice, then flake in the cod, add the lemon juice, salt and pepper, and fold together."],
+        notes=["Proposer's double-check notes: fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"],
+        course="meal",
+    ),
+    Recipe(
+        slug="warm-pearled-barley-breakfast-porridge-with-apple-cinnamon-and-skim-milk", title="Warm Pearled-Barley Breakfast Porridge with Apple, Cinnamon & Skim Milk",
+        category="breakfast", servings=1, serving_desc="1 large bowl",
+        origin="Agent B (B29, v2)", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/568bac8/research/data/agent-B-v2-recipes.json",
+        ingredients=[
+            I("scant 1/4 cup dry pearled barley (45 g)", "20005", 45),
+            I("1 1/4 cups water (simmered and absorbed) (300 g)", "14429", 300),
+            I("1 small apple (120 g)", "09003", 120),
+            I("1/4 tsp ground cinnamon (0.5 g)", "02010", 0.5),
+            I("2 tsp brown sugar (8 g)", "19334", 8),
+            I("1 cup skim milk (245 g)", "01085", 245, label="fat free / skim, 0 g total fat"),
+            I("3 Tbsp instant nonfat dry milk (15 g)", "01092", 15),
+            I("1/2 tsp vanilla extract (2 g)", "02050", 2),
+        ],
+        steps=["Rinse the barley (rinse water poured off, not counted). Simmer it in the counted 300 g water, covered, 40–45 min, stirring now and then, until tender and most of the water is absorbed. Cook it fresh; do not hold cooked barley warm.", "Scrub the produce under running water with a clean brush. Core and dice the apple, skin on. Add it with the cinnamon and brown sugar for the last 10 min.", "Whisk the dry milk into the skim milk, stir it into the barley, and heat until steaming (165 °F), stirring. Add the vanilla and eat hot."],
+        course="meal",
+    ),
+    Recipe(
+        slug="beans-on-whole-wheat-toast-with-an-egg-white-scramble-and-warm-tomato", title="Beans on Whole-Wheat Toast with an Egg-White Scramble & Warm Tomato",
+        category="breakfast", servings=1, serving_desc="1 plate",
+        origin="Agent B (B29, v2)", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/568bac8/research/data/agent-B-v2-recipes.json",
+        ingredients=[
+            I("3/4 cup vegetarian baked beans (with their sauce) (200 g)", "16006", 200),
+            I("1 slice whole-wheat bread (28 g)", "18075", 28),
+            I("3 large egg whites (pasteurized) (99 g)", "01124", 99, label="100% egg whites — never whole eggs or yolk"),
+            I("1 medium tomato (120 g)", "11529", 120),
+            I("pinch black pepper (0.2 g)", "02030", 0.2),
+            I("pinch table salt (0.3 g)", "02047", 0.3),
+        ],
+        steps=["Heat the vegetarian baked beans in a small pan until bubbling all the way through (165 °F).", "Scrub the produce under running water with a clean brush. Halve the tomato and warm it cut-side down in a nonstick pan (no oil), 3–4 min.", "Scramble the egg whites with the pepper and salt in the same pan until fully set and 160 °F.", "Toast the bread and spoon the beans over it; serve with the eggs and tomato."],
+        course="meal",
+    ),
+]

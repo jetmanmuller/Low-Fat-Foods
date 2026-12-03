@@ -335,7 +335,7 @@
    "Sodium (B27/D65): the proposer estimates about 909 mg per serving from generic USDA data, not a product label. E does not audit sodium. If the care team gives a sodium limit, check the labels on the broth, canned foods and fish."
   ]
  },
- "ginger-steamed-pollock-with-rice-noodles-and-carrot-zucchini": {
+ "ginger-steamed-pollock-with-rice-noodles-and-carrot-zucchini-ribbons": {
   "notes": [
    "Sodium (B27/D65/D67): the proposer estimates about 1265 mg per serving from generic USDA data, not a product label. The pollock (USDA 15066) is the largest single source, about 530 mg (42 %). Sodium varies by product, so check the labels on the fish, tamari and broth if the care team sets a limit. E does not audit sodium."
   ],
@@ -351,6 +351,21 @@
    "Sodium (B27/D65): the proposer estimates about 902 mg per serving from generic USDA data, not a product label. E does not audit sodium. If the care team gives a sodium limit, check the labels on the broth, canned foods and fish.",
    "Bean-form check (B27/A96/D67): USDA 16326 (canned low-sodium great northern beans) does not say whether it covers solids and liquid or drained beans, but this recipe uses the beans with their liquid. To be conservative, the headline uses a **sensitivity scenario** that also counts the beans as dry great northern beans (16024) ÷ 2.4 and keeps the higher result: about 2.42 g per serving, against 2.17 g on 16326. This is a second generic model, not a proven upper bound. A real can's fat and solids-to-liquid split may differ, so check the label.",
    "Fiber (A96/D66): about 21 g per serving (generic USDA estimate). That is a lot of fiber; during chemotherapy, ask the care team or oncology dietitian whether it suits current symptoms such as diarrhea or cramping. A smaller portion lowers fat and fiber together."
+  ]
+ },
+ "cod-kedgeree": {
+  "notes": [
+   "Sodium (B29): the proposer estimates about 983 mg per serving from generic USDA data, not a product label. E does not audit sodium. If the care team sets a limit, check the labels."
+  ]
+ },
+ "beans-on-whole-wheat-toast-with-an-egg-white-scramble-and-warm-tomato": {
+  "notes": [
+   "Sodium (B29): the proposer estimates about 1100 mg per serving from generic USDA data, not a product label. The baked beans supply about 690 mg. No-salt-added baked beans (USDA 43449, 0.40 g fat/100 g vs 0.37) would cut it, but would need a new fat count (about +0.06 g). E does not audit sodium. If the care team sets a limit, check the labels."
+  ]
+ },
+ "warm-pearled-barley-breakfast-porridge-with-apple-cinnamon-and-skim-milk": {
+  "notes": [
+   "Barley yield (B29): SR28 gives no cooked yield for pearled barley, so the engine assumes 2.86 (the ratio of raw to cooked energy) and counts the higher of the dry and cooked bases. At an assumed yield of 3.5, a serving would be about 1.14 g."
   ]
  }
 }
