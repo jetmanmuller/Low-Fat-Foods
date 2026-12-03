@@ -14,7 +14,7 @@ RECIPES = [
             I("5 g garlic, peeled", "11215", 5),
             I("350 g water", "14411", 350),
         ],
-        steps=["Cook rice completely in water; simmer corn, tomatoes and garlic until hot. Cook shrimp separately until flesh is pearly and opaque, then stir in; eat the entire recipe."],
+        steps=["Cook rice completely in water; simmer corn, tomatoes and garlic until hot. Cook shrimp separately until opaque and firm and 145 °F on a food thermometer, then stir in; eat the entire recipe."],
         notes=["Proposer's double-check notes: shellfish allergy and cholesterol · raw shrimp handling and specific product fat · canned corn and sodium"],
         course="meal",
     ),

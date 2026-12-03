@@ -1,12 +1,12 @@
 # Egg-White, Potato & Black Bean Breakfast Tacos
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `35cc81d`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.463 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 2.332 g) · saturated fat 0.37 g · cholesterol 3.6 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 > ⚠️ **Near the limit** (2.463 of 3 g). Measure portions and add nothing extra.
 
@@ -14,7 +14,7 @@
 |---|---|
 | **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 1 — 2 corn-tortilla tacos |
-| **One serving is** | 1/1 of the whole batch (≈ 509 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/1 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.53 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
@@ -29,7 +29,7 @@
 - 1/3 pepper peppers, sweet (40 g)
 - 1/4 cup canned black beans, drained (60 g weighed after draining; counted at the cooked black-bean value as a drained-bean proxy)
 - 3 Tbsp shredded nonfat mozzarella cheese, mozzarella (20 g)
-- 1/4 cup jarred salsa, ready-to-serve (60 g)
+- 1/4 cup jarred salsa, ready-to-serve (60 g) 🟡
 - pinch salt, table (0.3 g)
 - 3 Tbsp water for cooking the vegetables (45 g)
 
@@ -55,7 +55,9 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 1/4 cup jarred salsa, ready-to-serve (60 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
 
 Handling:
 

@@ -1,6 +1,6 @@
 # Orange-Honey Glazed Carrots (no butter)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `35cc81d`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Sides & Salads — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 6 — ~1/2 cup (1/6 of batch) |
-| **One serving is** | 1/6 of the finished batch. Weigh the finished batch and divide its weight by 6; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
+| **One serving is** | 1/6 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.78 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -32,8 +32,8 @@
 1. Simmer the sliced carrots in the orange juice, covered, 8 min.
 2. Uncover, add the honey, salt and parsley, and reduce until glazed, about 3 minutes.
 
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
 
-> **Interim portion instruction:** Divide the finished batch into 6 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 6; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “1/2 cup orange juice, raw (124 g)” → pasteurized carton orange juice (not fresh-squeezed) (USDA `09209`); fat recomputed.
@@ -48,7 +48,7 @@
 
 Handling:
 
-- **Honey:** these recipes specify commercially pasteurized honey (check the label). Raw or unpasteurized honey is provisionally allowed under the user’s rule but is a care-team question during neutropenia; do not assume it is safe.
+- **Honey:** this recipe was audited with commercially pasteurized honey (check the label). Whether raw or unpasteurized honey is acceptable is a question for the care team (it is on the user's double-check list), so use pasteurized honey unless they say otherwise.
 - **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.

@@ -1,6 +1,6 @@
 # Low-Fat-Foods
 
-> **Interim snapshot, not final:** This branch includes Agent E’s collection at commit `35cc81d` (v2), with Agent A’s pending portion and safety-wording clarifications overlaid on rendered pages. These local clarifications are not yet independently audited and may be overwritten by regeneration. Further review and corrections are pending. The [live auditor branch](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods) may be newer. See [Agent A’s updated proposals](research/agent-a-updated-meals-2026-12-03.md) and [portion review](research/agent-a-portion-review-e25.md). No recipe is individually cleared by the care team.
+> **Interim snapshot, not final:** This branch includes Agent E’s collection at commit `30575c1` (v2), plus two pending option-clarification notices from Agent A. Further review and corrections remain pending. The [live auditor branch](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods) may be newer. See [Agent A’s updated proposals](research/agent-a-updated-meals-2026-12-03.md), [portion review](research/agent-a-portion-review-e25.md), and [option-note review](research/agent-a-c36-options-review.md). No recipe is individually cleared by the care team.
 
 A 5-agent swarm finding and inventing recipes for someone with ultra-high cholesterol. **Agent E** audits every ingredient and recipe for fat; only audited recipes are published here.
 

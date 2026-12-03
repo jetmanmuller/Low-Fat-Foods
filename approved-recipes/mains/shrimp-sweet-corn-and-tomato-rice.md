@@ -1,6 +1,6 @@
 # Shrimp, Sweet Corn and Tomato Rice
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `35cc81d`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 1 — entire recipe, no extras |
-| **One serving is** | 1/1 of the whole batch (≈ 690 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/1 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.71 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent A (A62/A68, v2), shrimp-corn-tomato-rice |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/e2783f1/research/data/agent-a-v2-extra-recipes.json |
@@ -30,11 +30,12 @@
 
 ## Method
 
-1. Cook rice completely in water; simmer corn, tomatoes and garlic until hot. Cook shrimp separately until flesh is pearly and opaque, then stir in; eat the entire recipe.
+1. Cook rice completely in water; simmer corn, tomatoes and garlic until hot. Cook shrimp separately until opaque and firm and 145 °F on a food thermometer, then stir in; eat the entire recipe.
 
 ## Notes
 
 - Proposer's double-check notes: shellfish allergy and cholesterol · raw shrimp handling and specific product fat · canned corn and sodium
+- **Lower-cholesterol option (C36, E-verified):** use 90 g raw Pacific cod (USDA 15019) in place of the shrimp, same weight, cooked to 145 °F. Per serving it then comes to **1.742 g fat, 0.267 g saturated fat and 42 mg cholesterol**, still within the limit. Cod has less cholesterol than shrimp or crab; whether to use it is your call or your care team's.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

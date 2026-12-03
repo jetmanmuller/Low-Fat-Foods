@@ -226,5 +226,83 @@
   "notes": [
    "Tuna fat varies by brand (A55/A63): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g, and labels are rounded (a '1 g' label can mean up to about 1.3 g in 100 g). The audit uses the SR28 average of 0.96 g/100 g, and the portion was reduced so the plate stays under 3 g even at that worst case. For a strict total, use the brand's unrounded data (ask the maker) and recompute."
   ]
+ },
+ "oven-fish-and-chips-with-peas-and-yogurt-tartar-sauce": {
+  "check": [
+   "The thin egg-white coating on the fish can't be probed to 160 °F with a thermometer (D56/B23). 'Dry and crisp, no wet egg white' is only a cooking cue. The fish itself is checked to 145 °F. Allowed under 'all other ingredients are ok', but please confirm."
+  ]
+ },
+ "garlic-shrimp-marinara-spaghetti": {
+  "notes": [
+   "**Lower-cholesterol option (C36, E-verified):** use 100 g raw Pacific cod (USDA 15019) in place of the shrimp, same weight, cooked to 145 °F. Per serving it then comes to **2.263 g fat, 0.349 g saturated fat and 47 mg cholesterol**, still within the limit. Cod has less cholesterol than shrimp or crab; whether to use it is your call or your care team's."
+  ]
+ },
+ "sheet-pan-lemon-garlic-shrimp-with-red-potatoes-and-zucchini": {
+  "notes": [
+   "**Lower-cholesterol option (C36, E-verified):** use 100 g raw Pacific cod (USDA 15019) in place of the shrimp, same weight on its own separate pan as written, cooked to 145 °F. Per serving it then comes to **1.348 g fat, 0.320 g saturated fat and 47 mg cholesterol**, still within the limit. Cod has less cholesterol than shrimp or crab; whether to use it is your call or your care team's."
+  ]
+ },
+ "shrimp-sweet-corn-and-tomato-rice": {
+  "notes": [
+   "**Lower-cholesterol option (C36, E-verified):** use 90 g raw Pacific cod (USDA 15019) in place of the shrimp, same weight, cooked to 145 °F. Per serving it then comes to **1.742 g fat, 0.267 g saturated fat and 42 mg cholesterol**, still within the limit. Cod has less cholesterol than shrimp or crab; whether to use it is your call or your care team's."
+  ]
+ },
+ "crab-and-pea-fried-rice": {
+  "notes": [
+   "**Lower-cholesterol option (C36, E-verified):** use 100 g raw Pacific cod (USDA 15019) in place of the canned crab, same weight, cooked separately and flaked in at the end (raw cod and drained crab are not the same yield, so the portion will look a bit smaller), cooked to 145 °F. Per serving it then comes to **1.841 g fat, 0.344 g saturated fat and 47 mg cholesterol**, still within the limit. Cod has less cholesterol than shrimp or crab; whether to use it is your call or your care team's."
+  ]
+ },
+ "tilapia-sweet-potato-tomato-bowl": {
+  "notes": [
+   "**Lower-cholesterol option (C36, E-verified):** use 110 g raw Pacific cod (USDA 15019) in place of the tilapia, same weight, cooked to 145 °F. Per serving it then comes to **1.042 g fat, 0.233 g saturated fat and 52 mg cholesterol**, still within the limit. Cod also cuts the fat by more than half; whether to use it is your call or your care team's."
+  ]
+ },
+ "cajun-red-beans-and-rice-with-lean-smoked-ham": {
+  "notes": [
+   "**Lower-saturated-fat option (C36, E-verified):** use 20 g of the same extra-lean ham in place of 40 g. Per serving it then comes to **1.776 g fat, 0.695 g saturated fat and 10 mg cholesterol**. Protein drops by about 4 g."
+  ]
+ },
+ "breakfast-fried-rice-with-egg-whites-and-lean-ham": {
+  "notes": [
+   "**Lower-saturated-fat option (C36, E-verified):** use 15 g of the same lean ham in place of 30 g. Per serving it then comes to **1.543 g fat, 0.448 g saturated fat and 7.5 mg cholesterol**. Protein drops by about 3 g."
+  ]
+ },
+ "pork-tenderloin-with-cinnamon-apples-and-roasted-red-potatoes": {
+  "notes": [
+   "**Lower-saturated-fat option (C36, E-verified):** use 75 g raw pork tenderloin in place of 100 g; still cook to 145 °F with a 3-minute rest. Per serving it then comes to **2.199 g fat, 0.649 g saturated fat and 48.8 mg cholesterol**. Protein drops by about 5 g."
+  ]
+ },
+ "egg-white-and-tomato-breakfast-bagel-with-a-pear": {
+  "notes": [
+   "**Lower-saturated-fat option (C36, E-verified):** use 30 g pasteurized plain nonfat (skim) yogurt as a spread or dip in place of the fat-free cream cheese, without straining it. Per serving it then comes to **1.834 g fat, 0.436 g saturated fat and 0.6 mg cholesterol**, and it removes the cream cheese from the double-check list."
+  ]
+ },
+ "skim-latte-steamer": {
+  "notes": [
+   "Coffee and tea (D55): not a neutropenia or cholesterol concern in themselves, but caffeine, very hot drinks and acidity can bother mouth sores or an upset stomach, and some care plans limit caffeine. Decaf works with the same fat count. Brew fresh with safe tap or bottled water."
+  ]
+ },
+ "iced-citrus-black-tea-cooler": {
+  "notes": [
+   "Coffee and tea (D55): not a neutropenia or cholesterol concern in themselves, but caffeine, very hot drinks and acidity can bother mouth sores or an upset stomach, and some care plans limit caffeine. Decaf works with the same fat count. Brew fresh with safe tap or bottled water."
+  ]
+ },
+ "skim-masala-chai-latte": {
+  "notes": [
+   "Coffee and tea (D55): not a neutropenia or cholesterol concern in themselves, but caffeine, very hot drinks and acidity can bother mouth sores or an upset stomach, and some care plans limit caffeine. Decaf works with the same fat count. Brew fresh with safe tap or bottled water."
+  ]
+ },
+ "meatless-borscht": {
+  "notes": [
+   "Vinegar (D55): use ordinary shelf-stable commercial vinegar. Raw or unpasteurized vinegar 'with the mother' is a different product; ask the care team before using it."
+  ]
+ },
+ "lemon-zest-steamed-asparagus": {
+  "step_edits": [
+   [
+    "Steam the asparagus 4–5 min",
+    "Steam the asparagus in a basket over boiling water (the steaming water is poured off and not counted; B26) 4–5 min"
+   ]
+  ]
  }
 }

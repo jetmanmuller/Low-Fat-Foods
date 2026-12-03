@@ -1,6 +1,6 @@
 # Whole-Wheat Egg-White Pancakes with Greek Yogurt & Pears
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `35cc81d`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -11,8 +11,8 @@
 | | |
 |---|---|
 | **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
-| **Servings** | 4 — 3 pancakes + yogurt + pears |
-| **One serving is** | 1/4 of the finished batch. Weigh the finished batch and divide its weight by 4; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
+| **Servings** | 4 — 3 pancakes + yogurt + pears (1/4 of the batch) |
+| **One serving is** | 1/4 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 1.54 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
@@ -37,11 +37,11 @@
 ## Method
 
 1. Whisk the flours, baking powder, sugar and salt. Separately whisk the skim milk, egg whites, applesauce and vanilla, then stir into the dry mix until just combined.
-2. Cook 1/4-cup pours on a hot nonstick griddle (no oil) for 2–3 min per side, until cooked through. Makes 12.
+2. Cook 1/4-cup pours on a hot nonstick griddle (no oil) for 2–3 min per side, until no wet batter remains and the center of a test pancake reads 160 °F on a food thermometer. Makes 12.
 3. Serve 3 pancakes with 1/3 cup Greek yogurt, 1/2 cup canned pears and 1 Tbsp maple syrup each.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
 
-> **Interim portion instruction:** Divide the finished batch into 4 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 4; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **1 1/2 cups milk** — fat free / skim, 0 g total fat

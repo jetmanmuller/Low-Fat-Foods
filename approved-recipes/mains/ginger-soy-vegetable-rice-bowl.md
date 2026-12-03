@@ -1,6 +1,6 @@
 # Ginger-Soy Vegetable Rice Bowl
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `35cc81d`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -13,8 +13,8 @@ Stir-'fried' in water: sweet-salty-tangy ginger-soy glaze over crisp-tender vege
 | | |
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
-| **Servings** | 4 — ½ cup rice + ≈ 1 cup vegetables |
-| **One serving is** | 1/4 of the finished batch. Weigh the finished batch and divide its weight by 4; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
+| **Servings** | 4 — ½ cup rice + ≈ 1 cup vegetables (1/4 of the batch) |
+| **One serving is** | 1/4 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 2.58 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent C (C2) (Recipe 5) — auditor-revised |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
@@ -42,8 +42,8 @@ Stir-'fried' in water: sweet-salty-tangy ginger-soy glaze over crisp-tender vege
 3. Add the ginger, garlic and scallions for 1 minute, then pour in the sauce and toss until glossy.
 4. Divide the rice into 4 bowls (½ cup each), top with the vegetables.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
 
-> **Interim portion instruction:** Divide the finished batch into 4 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 4; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Why it tastes good with so little fat
 
 Soy + honey + lime is the classic sweet-salty-sour triangle; ginger and scallion add the 'wok' aroma.
@@ -73,7 +73,7 @@ Soy + honey + lime is the classic sweet-salty-sour triangle; ginger and scallion
 Handling:
 
 - **Rice:** cook it fresh and eat it hot (NCI favors freshly cooked rice during treatment). Cooked rice can grow *Bacillus cereus* if it sits warm, so cool any leftover rice fast, refrigerate it within 1 hour, eat it within 1 day, and reheat it only once, until steaming hot (165 °F).
-- **Honey:** these recipes specify commercially pasteurized honey (check the label). Raw or unpasteurized honey is provisionally allowed under the user’s rule but is a care-team question during neutropenia; do not assume it is safe.
+- **Honey:** this recipe was audited with commercially pasteurized honey (check the label). Whether raw or unpasteurized honey is acceptable is a question for the care team (it is on the user's double-check list), so use pasteurized honey unless they say otherwise.
 - **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.

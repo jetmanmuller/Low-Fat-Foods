@@ -1,18 +1,18 @@
 # Loaded Baked Potato (no butter, no cheese)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `35cc81d`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.448 g total fat** per serving · saturated fat 0.13 g · cholesterol 0.9 mg
 
-**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 3 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 1 — 1 medium potato |
-| **One serving is** | 1/1 of the whole batch (≈ 301 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/1 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 2.55 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B2) — auditor-revised |
 | **Original source** | `research/agent-B-recipes-computed.md` (branch `arena/481f69e4-low-fat-foods`) |
@@ -23,7 +23,7 @@
 
 - 1 medium (173 g) baked russet potato
 - 3 Tbsp plain nonfat yogurt 🟡
-- 1/4 cup salsa
+- 1/4 cup salsa 🟡
 - 2 Tbsp sliced scallions 🟡
 - pinch salt + black pepper
 - 1 tsp (5 g) water
@@ -48,6 +48,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 3 Tbsp plain nonfat yogurt — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+- 1/4 cup salsa — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
 - 2 Tbsp sliced scallions — borderline produce: remove the outer layer and rinse; leafy tops are hard to scrub
 
 Handling:

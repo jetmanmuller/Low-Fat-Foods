@@ -1,6 +1,6 @@
 # Molasses-Tomato BBQ Sauce (big batch, no oil)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `35cc81d`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -11,8 +11,8 @@
 | | |
 |---|---|
 | **Category** | Sauces, Dressings & Condiments — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 16 — 2 Tbsp (~35 g) |
-| **One serving is** | 1/16 of the finished batch. Weigh the finished batch and divide its weight by 16; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
+| **Servings** | 16 — 2 Tbsp (1/16 of the batch) |
+| **One serving is** | 1/16 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.92 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -38,8 +38,8 @@
 1. Combine everything in a saucepan; simmer uncovered 15–20 min, stirring, until thick.
 2. Cool, then refrigerate within 2 hours and use within 2 days (care-team leftover rule), or as the care team allows; reheat only once. Freeze small portions if you need it to last longer. Use on oven-baked potato wedges, bean burgers, or grilled vegetables.
 
+**How to portion (A82):** this makes 16 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/16 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
 
-> **Interim portion instruction:** Divide the finished batch into 16 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 16; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **1 can (6 oz) canned** — no-salt-added tomato paste, 0 g fat, no oil

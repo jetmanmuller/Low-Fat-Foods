@@ -17,10 +17,10 @@ class InterimPortionTests(unittest.TestCase):
             count += 1
             n = int(m[1])
             with self.subTest(page=page):
-                self.assertIn(f'1/{n} of the finished batch', text)
-                self.assertIn(f'finished batch into {n} equal servings', text)
-                self.assertIn('weigh and divide any separately served components separately', text)
-                self.assertNotRegex(text, r'\*\*One serving is\*\* \|[^\n]*raw/dry ingredient weight')
+                self.assertIn(f'1/{n} of the whole batch (by finished weight', text)
+                self.assertRegex(text, r'\*\*How to portion[^\n]*')
+                self.assertRegex(text, rf'\*\*How to portion[^\n]*(?:1/{n}|into {n} equal portions)')
+                self.assertNotRegex(text, r'\*\*One serving is\*\* \|[^\n]*≈\s*\d+\s*g')
         self.assertEqual(count, 220)
 
     def test_local_markdown_links_resolve(self):
@@ -41,11 +41,11 @@ class InterimPortionTests(unittest.TestCase):
     def test_high_priority_interim_labels(self):
         root = ROOT / 'approved-recipes'
         marinade = (root / 'sauces-and-condiments/balsamic-citrus-vegetable-marinade.md').read_text()
-        self.assertIn('one sixth of finished marinade (vegetables additional)', marinade)
+        self.assertIn('1/6 of the mixed marinade', marinade)
         cups = (root / 'breakfast/baked-veggie-egg-white-cups.md').read_text()
-        self.assertIn('2 individual muffin-sized cups (1/6 of batch)', cups)
+        self.assertIn('2 muffin-size egg-white cups (1/6 of the batch)', cups)
         taco = (root / 'sauces-and-condiments/spice-blend-taco.md').read_text()
-        self.assertIn('Count two servings if using 2 tsp', taco)
+        self.assertIn('2 tsp is 2 servings', taco)
 
 
 if __name__ == '__main__':

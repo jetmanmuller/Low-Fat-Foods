@@ -1,6 +1,6 @@
 # Meatless Borscht with Fat-Free Sour Cream
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `35cc81d`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Soups & Stews — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 6 — ~1 1/2 cups + 2 Tbsp sour cream |
-| **One serving is** | 1/6 of the finished batch. Weigh the finished batch and divide its weight by 6; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
+| **One serving is** | 1/6 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 2.54 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -39,8 +39,8 @@
 1. Simmer the beets, carrots, potato and onion in the water 20 min. Add the cabbage, tomato paste, sugar, vinegar, salt and dill and simmer 15 min more.
 2. Top with the fat-free sour cream.
 
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
 
-> **Interim portion instruction:** Divide the finished batch into 6 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 6; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **2 Tbsp canned** — no-salt-added tomato paste, 0 g fat, no oil
@@ -50,6 +50,10 @@
 
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - User rules v2: “2 Tbsp dill weed, fresh (4 g)” → “0.8 g (about 0.75 tsp) dried dill” (USDA `02017`); fresh dill is not easy to scrub clean. Fat recomputed.
+
+## Notes
+
+- Vinegar (D55): use ordinary shelf-stable commercial vinegar. Raw or unpasteurized vinegar 'with the mother' is a different product; ask the care team before using it.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

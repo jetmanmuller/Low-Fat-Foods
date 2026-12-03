@@ -1,6 +1,8 @@
 # Egg-White & Tomato Breakfast Bagel with a Pear
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `35cc81d`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+
+> ⚠️ **Option clarification pending:** The optional yogurt substitution introduces live-culture yogurt, which is a separate care-team double-check item. Use a pasteurized, sealed, refrigerated product; do not assume the substitution removes all questions.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -12,7 +14,7 @@
 |---|---|
 | **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 1 — 1 bagel + 1 pear |
-| **One serving is** | 1/1 of the whole batch (≈ 460 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/1 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.91 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
@@ -42,6 +44,7 @@
 ## Notes
 
 - Proposer's double-check notes: fat-free cream cheese: soft cheese; must be pasteurized
+- **Lower-saturated-fat option (C36, E-verified):** use 30 g pasteurized plain nonfat (skim) yogurt as a spread or dip in place of the fat-free cream cheese, without straining it. Per serving it then comes to **1.834 g fat, 0.436 g saturated fat and 0.6 mg cholesterol**, and it removes the cream cheese from the double-check list.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

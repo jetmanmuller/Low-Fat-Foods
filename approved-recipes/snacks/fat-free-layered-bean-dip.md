@@ -1,18 +1,18 @@
 # Layered Bean Dip
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `35cc81d`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.340 g total fat** per serving · saturated fat 0.07 g · cholesterol 0.7 mg
 
-**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 3 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
 | **Category** | Snacks — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 8 — ≈ ⅓ cup dip |
-| **One serving is** | 1/8 of the finished batch. Weigh the finished batch and divide its weight by 8; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
+| **Servings** | 8 — ≈ ⅓ cup dip (1/8 of the batch) |
+| **One serving is** | 1/8 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.65 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B2) |
 | **Original source** | `research/agent-B-recipes-computed.md` (branch `arena/481f69e4-low-fat-foods`) |
@@ -22,7 +22,7 @@
 ## Ingredients
 
 - 1 can (16 oz / 445 g) fat-free refried beans
-- 1/2 cup salsa
+- 1/2 cup salsa 🟡
 - 1/2 cup plain nonfat Greek yogurt 🟡
 - 2 Tbsp sliced scallions 🟡
 - 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed)
@@ -32,8 +32,8 @@
 1. Warm the beans and scallions in a covered pan (or microwave) for 2–3 minutes, until steaming, then spread in a small dish. Stir lime into the yogurt and spread on top.
 2. Top with the salsa (jarred, shelf-stable only). Serve with steamed, chilled carrot and green-bean sticks. Raw dippers only if the care team allows washed raw produce; never raw bell pepper.
 
+**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
 
-> **Interim portion instruction:** Divide the finished batch into 8 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 8; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **1 can (16 oz / 445 g) fat-free refried beans** — must say FAT FREE and list no lard/oil (e.g. Old El Paso Fat Free, B checked FDC 2778417)
@@ -53,6 +53,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
+- 1/2 cup salsa — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
 - 1/2 cup plain nonfat Greek yogurt — other ingredient: live-culture yogurt is restricted by some neutropenia diets
 - 2 Tbsp sliced scallions — borderline produce: remove the outer layer and rinse; leafy tops are hard to scrub
 

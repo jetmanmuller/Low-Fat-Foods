@@ -1,6 +1,6 @@
 # Skim 'Latte' Steamer with Cinnamon-Ginger Spice
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `35cc81d`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Drinks — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 1 — 1 mug (~300 ml) |
-| **One serving is** | 1/1 of the whole batch (≈ 313 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/1 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.81 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -29,7 +29,7 @@
 ## Method
 
 1. Heat the skim milk with the maple syrup and 1/4 tsp of the spice blend until steaming, and froth it with a whisk. Add the brewed coffee.
-2. Do not use 'fat-free' creamer (E bans it).
+2. Don't swap in 'fat-free' creamer: it isn't in this audited version, and many brands contain oil, so it would need a new fat count.
 
 ## Label checks (when shopping)
 
@@ -38,6 +38,10 @@
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
+
+## Notes
+
+- Coffee and tea (D55): not a neutropenia or cholesterol concern in themselves, but caffeine, very hot drinks and acidity can bother mouth sores or an upset stomach, and some care plans limit caffeine. Decaf works with the same fat count. Brew fresh with safe tap or bottled water.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

@@ -68,7 +68,7 @@ RECIPES = [
           I("160 g no-salt-added canned tomatoes with juice", "11885", 160, label=L_TOM),
           I("80 g onion, chopped", "11282", 80), I("8 g fresh ginger, grated", "11216", 8)],
          finish=[I("80 g fresh spinach, chopped", "11457", 80)],
-         flavor="Ginger and tomato with sweet potato echo West African stews; peanuts are left out (nuts are banned).",
+         flavor="Ginger and tomato with sweet potato echo West African stews; peanuts are not included in this audited version (adding them would need a new fat count).",
          extra_notes=["The spinach simmers 2 minutes until fully wilted. It is never served raw."]),
     soup("mediterranean-eggplant-zucchini-white-bean-soup", "Eggplant, Zucchini & White Bean Soup (Mediterranean-inspired)",
          [I("200 g eggplant, diced", "11209", 200), I("100 g zucchini, diced", "11477", 100),
@@ -81,7 +81,7 @@ RECIPES = [
           I("100 g carrot, sliced", "11124", 100), I("10 g fresh ginger, sliced", "11216", 10),
           I("8 g (3 cloves) garlic, minced", "11215", 8), I("12 g (2 tsp) low-sodium soy sauce", "16424", 12)],
          flavor="Ginger, garlic and a little soy sauce make a savory broth; mushrooms add umami without meat.",
-         extra_notes=["Soy sauce contains soy and wheat (allergens). Whole soy foods are banned, but soy sauce is allowed."]),
+         extra_notes=["Soy sauce contains soy and wheat (allergens). Only soy sauce is used here; other soy foods are not part of this audited version."]),
     # --- the three cold A28 dishes, replaced by A's cooked versions
     Recipe(slug="cooked-garden-vegetable-soup", title="Cooked Garden Vegetable Soup (replaces cold gazpacho)",
            category="soups-and-stews", servings=4, serving_desc=SERV, origin="Agent A (A28 #7 → A37 #3)", source_url=SRC,

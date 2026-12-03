@@ -1,6 +1,6 @@
 # Creamy Tomato-Basil Soup
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `35cc81d`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -14,7 +14,7 @@ Bright, creamy tomato soup thickened only by puréed tomatoes and skim milk.
 |---|---|
 | **Category** | Soups & Stews — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 10 — 1/10 of the finished batch (about ¾ cup; volume varies with simmering) |
-| **One serving is** | 1/10 of the finished batch. Weigh the finished batch and divide its weight by 10; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
+| **One serving is** | 1/10 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.62 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent A (A5) + Agent C (C2) — adapted from AHA |
 | **Original source** | https://recipes.heart.org/en/recipes/tomato-basil-soup |
@@ -39,8 +39,8 @@ Bright, creamy tomato soup thickened only by puréed tomatoes and skim milk.
 4. Purée with an immersion blender (or in a vented blender, in batches) until smooth.
 5. Divide the batch into 10 equal portions (about ¾ cup each). All of the basil goes in at step 2; no raw basil garnish.
 
+**How to portion (A82):** this makes 10 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/10 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
 
-> **Interim portion instruction:** Divide the finished batch into 10 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 10; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Why it tastes good with so little fat
 
 Baking soda rounds off acidity so the soup tastes creamy rather than sharp; basil added at the end stays fresh and perfumed.

@@ -1,6 +1,6 @@
 # Banana-Strawberry 'Nice Cream'
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `35cc81d`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -13,8 +13,8 @@ Soft-serve texture from frozen fruit alone — no cocoa, no whipped topping.
 | | |
 |---|---|
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 3 — ½ cup (≈ 130 g) |
-| **One serving is** | 1/3 of the finished batch. Weigh the finished batch and divide its weight by 3; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
+| **Servings** | 3 — ½ cup (1/3 of the batch) |
+| **One serving is** | 1/3 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.65 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent C (C2) (Recipe 8, plain alternative) — auditor-revised |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
@@ -33,8 +33,8 @@ Soft-serve texture from frozen fruit alone — no cocoa, no whipped topping.
 2. Simmer the canned strawberries in a small covered pan for 5 minutes, until they collapse and bubble; chill. Blend the bananas, cooked strawberries, milk and vanilla, scraping down often, until it looks like soft-serve.
 3. Eat immediately, or freeze 30 minutes for a firmer scoop. Divide into 3 portions.
 
+**How to portion (A82):** this makes 3 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/3 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
 
-> **Interim portion instruction:** Divide the finished batch into 3 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 3; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Why it tastes good with so little fat
 
 Frozen banana's pectin whips into a creamy texture; strawberries add tartness and color.
@@ -45,7 +45,7 @@ Frozen banana's pectin whips into a creamy texture; strawberries add tartness an
 
 ## Auditor changes vs. the submitted version
 
-- Cocoa powder (13.7 g fat/100 g) and 'fat-free' whipped topping (5 g fat/100 g; hydrogenated oils) removed — both hard-banned.
+- Cocoa powder and 'fat-free' whipped topping are not included in this audited version. Adding either needs a new fat count (whipped topping can contain hydrogenated oils).
 - Yield drops from 5 to 3 half-cups without the whipped topping.
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - User rules v2: “1/2 cup frozen unsweetened strawberries” → “75 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) (replaces frozen strawberries)” (USDA `09317`); frozen strawberries is not easy to scrub clean. Fat recomputed.

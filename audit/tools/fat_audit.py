@@ -537,6 +537,30 @@ def badge(v, r=None):
             "NO-DATA": "⚫ **INSUFFICIENT DATA** (an ingredient has no USDA fat value)"}[v]
 
 
+_SERV_G = _re.compile(r"\s*\((?:about|~|≈)?\s*[\d.]+\s*g(?:,\s*|\))|(?:about|~|≈)\s*[\d.]+\s*g,?\s*", _re.I)
+
+
+def serving_text(r):
+    """A84: serving descriptions show volume/count/fraction only. Gram figures in them were raw-input
+    estimates, not finished weights, so they are removed. The 'How to portion' line gives the weigh-and-divide rule."""
+    if r.slug in SERVING_OVERRIDES:
+        return SERVING_OVERRIDES[r.slug]
+    t = _SERV_G.sub(lambda m: " (" if m.group(0).rstrip().endswith(",") and "(" in m.group(0) else "", r.serving_desc or "")
+    t = _re.sub(r"\(\s*\)", "", t)
+    t = _re.sub(r"\(\s*", "(", t)
+    t = _re.sub(r"\s{2,}", " ", t).strip(" ,") or f"1/{r.servings} of the batch"
+    if r.servings > 1 and not _re.search(r"of (the )?(batch|pot|pan|skillet|recipe|tray|loaf)|\b1/\d|[¼½⅓⅙⅛]\s*(of|the)", t):
+        t += f" (1/{r.servings} of the batch)"
+    return t
+
+
+SERVING_OVERRIDES = {
+    "adzuki-bean-rice-bowl-pico": "1/4 of the batch: divide the beans, the rice and the pico each into 4 equal parts",
+    "egg-white-garden-scramble": "1 plate (the whole recipe)",
+    "balsamic-citrus-vegetable-marinade": "1/6 of the mixed marinade (about 1 Tbsp, not a measured yield); the vegetables are counted separately",
+}
+
+
 def _grams_cell(x):
     """B21: weights under 10 g get 2 decimals so per-line fat can be reproduced from the table."""
     if x >= 10:
@@ -592,6 +616,15 @@ DISCLAIMER = (
 )
 
 
+PORTION_OVERRIDES = {
+    "balsamic-citrus-vegetable-marinade": (
+        "**How to portion (A82/D59/A90):** this makes 6 servings of marinade. Divide the mixed marinade into 6 equal "
+        "portions BEFORE it touches any vegetables; one portion is one serving, and the fat figures cover the marinade only. "
+        "The vegetables are not included: count them separately toward the plate. Keep unused portions covered in the "
+        "fridge, and throw away any marinade that has touched raw vegetables."),
+}
+
+
 def render_recipe(r: Recipe):
     t = r.totals()
     v = r.verdict()
@@ -612,11 +645,11 @@ def render_recipe(r: Recipe):
     out += [
         "| | |", "|---|---|",
         f"| **Category** | {CATEGORY_TITLES.get(r.category, r.category)} — counts as a {course_label(r)} |",
-        f"| **Servings** | {r.servings} — {r.serving_desc} |",
+        f"| **Servings** | {r.servings} — {serving_text(r)} |",
         f"| **One serving is** | 1/{g(r.servings, 0) if float(r.servings).is_integer() else r.servings} of the whole batch "
-        f"(≈ {g(t['g'], 0)} g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb "
-        f"water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; "
-        f"cup sizes are approximate |",
+        f"(by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked "
+        f"portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are "
+        f"approximate |",
         f"| **Fat budget left** | {math.floor(max(0.0, r.limit() - sf) * 100) / 100:.2f} g (estimate, rounded down) of this {course_label(r).split(' (')[0]}'s {r.limit():g} g"
         + (" — room for a side or sauce, as long as the whole plate stays ≤ 3 g" if r.course_kind() == "meal" else "") + " |",
         f"| **Proposed by** | {r.origin} |",
@@ -636,6 +669,12 @@ def render_recipe(r: Recipe):
     out += ["", "## Method", ""]
     for i, s in enumerate(r.steps, 1):
         out.append(f"{i}. {s}")
+    if r.slug in PORTION_OVERRIDES:
+        out += ["", PORTION_OVERRIDES[r.slug]]
+    elif r.servings > 1:
+        out += ["", f"**How to portion (A82):** this makes {r.servings} servings, and the fat figures are per serving. Divide the "
+                    f"finished dish evenly: weigh it and serve 1/{r.servings} of the weight, splitting sauces, toppings and liquid "
+                    "evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat."]
     if r.flavor:
         out += ["", "## Why it tastes good with so little fat", "", r.flavor]
     label_lines = [f"- **{ing.text.split(',')[0]}** — {ing.label or DEFAULT_LABELS[ing.ndb]}" for ing in r.ingredients
@@ -662,6 +701,16 @@ def render_recipe(r: Recipe):
     return "\n".join(out)
 
 
+CHOL_FLAG = 100.0   # mg per serving (C36 attention flag, adjustable)
+SAT_FLAG = 1.0      # g per serving
+
+
+def _flag_cell(v, thr, unit, nd):
+    if v is None:
+        return f"? {unit}"
+    return f"{g(v, nd)} {unit}" + (" 🔎" if v >= thr else "")
+
+
 def render_index(approved):
     meals = [r for r in approved if r.course_kind() == "meal"]
     with_checks = [r for r in approved if rules_v2.check_items(r, usda())]
@@ -682,6 +731,9 @@ def render_index(approved):
         "- ✅ **PASS**: within the limit (3 g for a meal, 1 g for anything else)",
         "- ⚠️ 80 % of the limit or more: measure portions carefully",
         "- 🟡 contains an item on the user's [double-check list](../audit/USER_DOUBLE_CHECK.md)",
+        f"- 🔎 attention flag (C36): cholesterol ≥ {CHOL_FLAG:g} mg or saturated fat ≥ {SAT_FLAG:g} g per serving. "
+        "These are adjustable project thresholds, not clinical cut-offs; the page lists an audited lower-cholesterol "
+        "option. **?** means the USDA entry has no value for that nutrient (unknown, not zero).",
         "",
         f"**{len(approved)} recipes passed**: {len(meals)} meals and {len(approved) - len(meals)} snacks, desserts, sides, "
         f"sauces and drinks. **{len(with_checks)}** include an item on the double-check list.",
@@ -700,7 +752,7 @@ def render_index(approved):
             warn = " ⚠️" if r.near_limit() else ""
             chk = " 🟡" if rules_v2.check_items(r, usda()) else ""
             out.append(f"| [{r.title}]({cat}/{r.slug}.md){chk} | {course_label(r)} | {tier} {r.screened_fat():.3f} g{warn} | "
-                       f"{g(t['sat'])} g | {g(t['chol'], 0)} mg | {r.serving_desc} | {r.origin.split(' — ')[0]} |")
+                       f"{_flag_cell(t['sat'], SAT_FLAG, 'g', 2)} | {_flag_cell(t['chol'], CHOL_FLAG, 'mg', 0)} | {serving_text(r)} | {r.origin.split(' — ')[0]} |")
         out.append("")
     out += [DISCLAIMER, ""]
     return "\n".join(out)

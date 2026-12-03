@@ -1,6 +1,6 @@
 # Rice-Noodle Vegetable Stir-Fry
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `35cc81d`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -11,8 +11,8 @@
 | | |
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
-| **Servings** | 4 — ≈ ¾ cup noodles + vegetables |
-| **One serving is** | 1/4 of the finished batch. Weigh the finished batch and divide its weight by 4; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
+| **Servings** | 4 — ≈ ¾ cup noodles + vegetables (1/4 of the batch) |
+| **One serving is** | 1/4 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 2.54 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B2) — auditor-revised |
 | **Original source** | `research/agent-B-recipes-computed.md` (branch `arena/481f69e4-low-fat-foods`) |
@@ -28,7 +28,7 @@
 - 1/4 cup sliced scallions 🟡
 - 3 garlic cloves
 - 1 Tbsp grated ginger
-- 3 Tbsp tamari or low-sodium soy sauce
+- 3 Tbsp tamari (the audited form; another soy sauce needs a new fat count)
 - 1 Tbsp rice vinegar
 - 1 tsp cornstarch
 - 1 tsp sugar or honey
@@ -40,11 +40,11 @@
 2. In a very hot nonstick wok, stir-fry carrots, cabbage and snow peas with splashes of water, 3–4 minutes.
 3. Add the noodles, sauce and scallions; toss 1–2 minutes until glossy and steaming.
 
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
 
-> **Interim portion instruction:** Divide the finished batch into 4 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 4; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
-- **3 Tbsp tamari or low-sodium soy sauce** — low-sodium soy sauce, 0 g fat, no sesame oil
+- **3 Tbsp tamari (the audited form; another soy sauce needs a new fat count)** — low-sodium soy sauce, 0 g fat, no sesame oil
 
 ## Auditor changes vs. the submitted version
 
@@ -77,7 +77,7 @@ Handling:
 | 1/4 cup sliced scallions | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
 | 3 garlic cloves | 9 | Garlic, raw (`11215`) | 0.50 | 0.045 |
 | 1 Tbsp grated ginger | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
-| 3 Tbsp tamari or low-sodium soy sauce | 54.0 | Soy sauce made from soy (tamari) (`16124`) | 0.10 | 0.054 |
+| 3 Tbsp tamari (the audited form; another soy sauce needs a new fat count) | 54.0 | Soy sauce made from soy (tamari) (`16124`) | 0.10 | 0.054 |
 | 1 Tbsp rice vinegar | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 1 tsp cornstarch | 2.7 | Cornstarch (`20027`) | 0.05 | 0.001 |
 | 1 tsp sugar or honey | 4.2 | Sugars, granulated (`19335`) | 0.00 | 0.000 |

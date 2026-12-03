@@ -1,8 +1,6 @@
 # Spice Blend: Lemon-Pepper (salt-free)
 
-> ⚠️ **Form and portion clarification pending:** The audited 6 g lemon zest is raw weight: scrub the whole lemon, weigh the zest before drying, and use all of it. Then weigh the well-mixed finished blend and use one sixth. Drying changes its weight; the raw-input fraction is not the finished serving weight.
-
-> **Interim v2 snapshot:** Pinned to Agent E commit `35cc81d`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -13,17 +11,17 @@
 | | |
 |---|---|
 | **Category** | Sauces, Dressings & Condiments — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 6 — 1 tsp (~2 g) |
-| **One serving is** | 1/6 of the finished batch. Weigh the finished batch and divide its weight by 6; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
+| **Servings** | 6 — 1 tsp (1/6 of the batch) |
+| **One serving is** | 1/6 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.98 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 tsp pepper (65%), 1 tsp garlic powder (3.1 g) (20%), 1 Tbsp zest (16%) |
+| **Biggest fat contributors** | 1 tsp pepper (65%), 1 tsp garlic powder (3.1 g) (20%), 6 g fresh lemon zest from a scrubbed lemon (weighed BEFORE drying; use all of it) (16%) |
 
 ## Ingredients
 
-- 1 Tbsp zest, dried lemon peel, raw (6 g)
+- 6 g fresh lemon zest from a scrubbed lemon (weighed BEFORE drying; use all of it)
 - 1 tsp pepper, black (2.3 g)
 - 1 tsp garlic powder (3.1 g)
 
@@ -33,8 +31,8 @@
 2. Black pepper is 3.3 % fat and white pepper 2.1 %; at ¼ of the blend that is still trace per teaspoon.
 3. Cook it in only: add it before or during cooking and keep cooking at least 2 minutes after adding. Never sprinkle it on finished or uncooked food.
 
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
 
-> **Interim portion instruction:** Divide the finished batch into 6 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 6; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
@@ -45,6 +43,7 @@
 
 Handling:
 
+- **Citrus zest:** the zest is the fruit's outer skin, so scrub the whole lemon or orange under running water with a clean brush and dry it before zesting (B26). Use an unbruised fruit.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 
@@ -52,7 +51,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 Tbsp zest, dried lemon peel, raw (6 g) | 6 | Lemon peel, raw (`09156`) | 0.30 | 0.018 |
+| 6 g fresh lemon zest from a scrubbed lemon (weighed BEFORE drying; use all of it) | 6 | Lemon peel, raw (`09156`) | 0.30 | 0.018 |
 | 1 tsp pepper, black (2.3 g) | 2.3 | Spices, pepper, black (`02030`) | 3.26 | 0.075 |
 | 1 tsp garlic powder (3.1 g) | 3.1 | Spices, garlic powder (`02020`) | 0.73 | 0.023 |
 | **Whole batch** | **11** | | | **0.116** |

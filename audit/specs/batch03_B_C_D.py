@@ -346,7 +346,7 @@ RECIPES = [
             I("1/4 cup sliced scallions", "11291", 25),
             I("3 garlic cloves", "11215", 9),
             I("1 Tbsp grated ginger", "11216", 6),
-            I("3 Tbsp tamari or low-sodium soy sauce", "16124", 54, label=L_SOY),
+            I("3 Tbsp tamari (the audited form; another soy sauce needs a new fat count)", "16124", 54, label=L_SOY),
             I("1 Tbsp rice vinegar", "02048", 15),
             I("1 tsp cornstarch", "20027", 2.7),
             I("1 tsp sugar or honey", "19335", 4.2),
