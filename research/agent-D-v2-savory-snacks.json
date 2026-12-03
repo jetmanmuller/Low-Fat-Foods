@@ -265,6 +265,57 @@
         "cholesterol_mg": 0.0
       },
       "screened_fat_per_serving_g": 0.627
+    },
+    {
+      "id": "D-v2-S6",
+      "name": "Baked pears with cocoa-prune sauce",
+      "servings": 2,
+      "category": "snack",
+      "course": "snack",
+      "method": "Scrub whole unblemished pears under running water, then halve and core; weigh 300 g edible pear. Place pear halves cut-side down in a covered dish and bake at 350\u00b0F until tender. Separately simmer commercially packaged pitted dried prunes in the measured water until soft, then mash them; whisk in cocoa and bring the sauce to a simmer. Divide the pear and all sauce evenly into two portions; serve warm.",
+      "double_check": [
+        "Packaged dried prunes and cocoa: check with the care team for the person\u2019s neutropenia policy and safe storage. Verify the cocoa product\u2019s fat content; prune pits must be removed. Cocoa may irritate mouth sores."
+      ],
+      "ingredients": [
+        {
+          "ndb": "09252",
+          "grams": 300,
+          "description": "Pears, raw",
+          "fat_g_per_100g": 0.14,
+          "saturated_fat_g_per_100g": 0.022,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "09291",
+          "grams": 40,
+          "description": "Plums, dried (prunes), uncooked",
+          "fat_g_per_100g": 0.38,
+          "saturated_fat_g_per_100g": 0.088,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "19165",
+          "grams": 3,
+          "description": "Cocoa, dry powder, unsweetened",
+          "fat_g_per_100g": 13.7,
+          "saturated_fat_g_per_100g": 8.07,
+          "cholesterol_mg_per_100g": 0.0
+        },
+        {
+          "ndb": "14411",
+          "grams": 120,
+          "description": "Beverages, water, tap, drinking",
+          "fat_g_per_100g": 0.0,
+          "saturated_fat_g_per_100g": 0.0,
+          "cholesterol_mg_per_100g": 0.0
+        }
+      ],
+      "estimates_per_serving": {
+        "fat_g": 0.4915,
+        "saturated_fat_g": 0.17165,
+        "cholesterol_mg": 0.0
+      },
+      "screened_fat_per_serving_g": 0.4915
     }
   ]
 }

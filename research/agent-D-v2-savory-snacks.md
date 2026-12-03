@@ -81,3 +81,18 @@ Generic USDA SR28 nutrient 204 total fat, 606 saturated fat, 601 cholesterol, mi
 **Method:** Wash whole unblemished orange under running water before peeling. Weigh 180 g peeled orange flesh, removing any seeds. Whisk cocoa and sugar into the measured water and bring to a simmer; add the orange segments and gently heat through. Serve the whole measured portion warm.
 
 **Double-check:** Citrus and cocoa can irritate mouth sores; ask the oncology team. Cocoa fat varies by brand. Ask about safe handling of whole oranges and commercially packaged cocoa.
+
+## D-v2-S6 — Baked pears with cocoa-prune sauce
+
+**Yield:** 2 equal servings. **Per serving (estimated):** 0.4915 g fat, 0.1716 g saturated fat, 0.00 mg cholesterol.
+
+**Ingredients, whole batch:**
+
+- 300 g Pears, raw (SR28 09252, 0.14 g fat per 100 g)
+- 40 g Plums, dried (prunes), uncooked (SR28 09291, 0.38 g fat per 100 g)
+- 3 g Cocoa, dry powder, unsweetened (SR28 19165, 13.7 g fat per 100 g)
+- 120 g Beverages, water, tap, drinking (SR28 14411, 0.0 g fat per 100 g)
+
+**Method:** Scrub whole unblemished pears under running water, then halve and core; weigh 300 g edible pear. Place pear halves cut-side down in a covered dish and bake at 350°F until tender. Separately simmer commercially packaged pitted dried prunes in the measured water until soft, then mash them; whisk in cocoa and bring the sauce to a simmer. Divide the pear and all sauce evenly into two portions; serve warm.
+
+**Double-check:** Packaged dried prunes and cocoa: check with the care team for the person’s neutropenia policy and safe storage. Verify the cocoa product’s fat content; prune pits must be removed. Cocoa may irritate mouth sores.
