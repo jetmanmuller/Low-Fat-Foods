@@ -1,6 +1,6 @@
 # Baked Pears with Cocoa-Prune Sauce
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `34f4a7c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -29,6 +29,10 @@
 ## Method
 
 1. Scrub whole unblemished pears under running water, then halve and core; weigh 300 g edible pear. Place pear halves cut-side down in a covered dish and bake at 350°F until tender. Separately simmer commercially packaged pitted dried prunes in the measured water until soft, then mash them; whisk in cocoa and bring the sauce to a simmer. Divide the pear and all sauce evenly into two portions; serve warm.
+
+## Label checks (when shopping)
+
+- **3 g unsweetened cocoa powder** — regular unsweetened cocoa, label 0.5 g fat or less per 1 Tbsp (5 g). Not "high-fat" (22–24 %) cocoa. The audit uses USDA's 13.7 % average; a 0.5 g label allows up to about 15 %.
 
 ## Notes
 

@@ -214,7 +214,20 @@ HOLD_BANNER = ("> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The perso
                "See [`audit/NEUTROPENIC_STANDARD.md`]({rel}audit/NEUTROPENIC_STANDARD.md).")
 
 # Handling rules shown on every page whose recipe uses the ingredient (by NDB or class).
+def _rice_ndbs():
+    out = set()
+    path = os.path.join(ROOT, "data", "usda_sr28_fat.csv")
+    with open(path, newline="", encoding="utf-8") as fh:
+        for row in csv.reader(fh):
+            if row and row[1].startswith("Rice, "):
+                out.add(row[0])
+    return out
+
+
+RICE_NDBS = _rice_ndbs()
+
 HANDLING = [
+    (lambda n, c: n in RICE_NDBS, "**Rice:** cook it fresh and eat it hot (NCI favors freshly cooked rice during treatment). Cooked rice can grow *Bacillus cereus* if it sits warm, so cool any leftover rice fast, refrigerate it within 1 hour, eat it within 1 day, and reheat it only once, until steaming hot (165 °F)."),
     (lambda n, c: n == "01124", "**Egg whites:** use whites labelled pasteurized (carton or pasteurized shell eggs) and cook until firm and 160 °F (71 °C), checked with a food thermometer where the food is thick enough. No raw batter or meringue tasting."),
     (lambda n, c: n[:2] == "05" and c == "COOK", "**Raw poultry:** keep it cold and separate from other foods, on its own board; don't rinse it; cook to 165 °F (74 °C) checked with a food thermometer; wash hands, board and knife with hot soapy water afterwards."),
     (lambda n, c: n[:2] == "15" and c == "COOK", "**Raw fish or shellfish:** keep it cold and separate; cook to 145 °F (63 °C) — fish until opaque and it flakes with a fork, shrimp and scallops until opaque and firm; wash hands and tools afterwards."),

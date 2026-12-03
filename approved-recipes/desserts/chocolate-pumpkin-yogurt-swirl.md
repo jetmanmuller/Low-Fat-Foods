@@ -1,6 +1,6 @@
 # Chocolate Pumpkin Yogurt Swirl
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `34f4a7c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -34,6 +34,7 @@
 ## Label checks (when shopping)
 
 - **240 g plain skim yogurt** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **8 g unsweetened cocoa powder** — regular unsweetened cocoa, label 0.5 g fat or less per 1 Tbsp (5 g). Not "high-fat" (22–24 %) cocoa. The audit uses USDA's 13.7 % average; a 0.5 g label allows up to about 15 %.
 
 ## Notes
 

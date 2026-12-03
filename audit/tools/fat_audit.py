@@ -129,6 +129,12 @@ _BAN_ALLOW = [
     "cheese, cottage, nonfat", "fruit butters", "mature seeds", "seeds, sprouted", "oil-free",
 ]
 # Explicit NDB rules: ndb -> (reason, words one of which must appear in the label condition to allow it)
+# D50: label conditions that apply to every use of an ingredient (shown when the recipe line has none of its own).
+DEFAULT_LABELS = {
+    "19165": "regular unsweetened cocoa, label 0.5 g fat or less per 1 Tbsp (5 g). Not \"high-fat\" (22–24 %) cocoa. "
+             "The audit uses USDA's 13.7 % average; a 0.5 g label allows up to about 15 %.",
+}
+
 # D44/D46 (E4 rule): "fat-free" processed products that SR28 lists at exactly 0.00 g are screened at a floor
 # of 0.5 g fat per 100 g for product variation. A US "0 g" label still allows < 0.5 g per labeled serving.
 FAT_FREE_FLOOR = {"19867": 0.5, "01180": 0.5, "42304": 0.5}
@@ -625,7 +631,8 @@ def render_recipe(r: Recipe):
         out.append(f"{i}. {s}")
     if r.flavor:
         out += ["", "## Why it tastes good with so little fat", "", r.flavor]
-    label_lines = [f"- **{ing.text.split(',')[0]}** — {ing.label}" for ing in r.ingredients if ing.label]
+    label_lines = [f"- **{ing.text.split(',')[0]}** — {ing.label or DEFAULT_LABELS[ing.ndb]}" for ing in r.ingredients
+                   if ing.label or ing.ndb in DEFAULT_LABELS]
     if label_lines:
         out += ["", "## Label checks (when shopping)", ""] + label_lines
     if r.changes:
