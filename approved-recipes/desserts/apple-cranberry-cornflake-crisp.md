@@ -1,25 +1,26 @@
 # Apple-Cranberry Corn-Flake Crisp
 
-> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E, cross-checked against Agent B's independent review ([`audit/NFS_CROSSCHECK.md`](../../audit/NFS_CROSSCHECK.md)). It is **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.230 g total fat** per serving · saturated fat 0.03 g · cholesterol 0.0 mg
 
-**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.17 g total fat** per serving · saturated fat 0.03 g · cholesterol 0.0 mg
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
-| **Category** | Desserts |
+| **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — 1/4 of the dish |
-| **One serving is** | 1/4 of the whole batch (≈ 113 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the whole batch (≈ 100 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.77 g of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent D (D19) |
 | **Original source** | `research/agent-D-additional-dessert-proposals.md` (D19), branch `arena/0df6a083-low-fat-foods` |
-| **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 300 g raw apple with skin (73%), 80 g fresh cranberries (15%), 20 g plain corn flakes (about ¾ cup) (11%) |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 300 g raw apple with skin (55%), 30 g (3 Tbsp) sweetened dried cranberries (36%), 20 g plain corn flakes (about ¾ cup) (9%) |
 
 ## Ingredients
 
 - 300 g raw apple with skin, cored and sliced
-- 80 g fresh cranberries
+- 30 g (3 Tbsp) sweetened dried cranberries 🟡
 - 20 g plain corn flakes (about ¾ cup)
 - 10 g (2½ tsp) granulated sugar
 - 0.3 g (⅛ tsp) ground cinnamon
@@ -27,43 +28,46 @@
 
 ## Method
 
-1. Wash the whole apples (and cranberries) under running water; core and slice on a clean board.
-2. Toss the fruit, water, sugar and cinnamon in a small ungreased dish. Cover and bake at 350 °F until the apples are tender and the cranberries have burst and bubble (about 30–35 minutes).
+1. Scrub the whole apples under running water; core and slice them on a clean board.
+2. Toss the fruit, water, sugar and cinnamon in a small ungreased dish. Cover and bake at 350 °F until the apples are tender and the juices bubble and the dried cranberries are plump (about 30–35 minutes).
 3. Uncover, scatter the corn flakes evenly and bake about 5 minutes more.
 4. Divide the fruit and topping evenly into 4 portions.
 
-## Why it tastes good without fat
+## Why it tastes good with so little fat
 
 Tart cranberries and cinnamon apples under a crunchy corn-flake top: a crisp without butter, oats or nuts.
 
-## Label checks (required when shopping)
+## Label checks (when shopping)
 
 - **20 g plain corn flakes (about ¾ cup)** — plain corn flakes (not frosted/with nuts); 0 g fat on label
 
-## Neutropenic food-safety screen (preliminary)
+## Auditor changes vs. the submitted version
 
-Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+- User rules v2: “80 g fresh cranberries” → “30 g (3 Tbsp) sweetened dried cranberries” (USDA `09079`).
 
-- Fruit is baked until bubbling; corn flakes are a sealed shelf cereal (E9).
+## Food rules check (#User update, issue #1, 2026-12-03)
 
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-Handling rules for this recipe:
+- 30 g (3 Tbsp) sweetened dried cranberries — dried berry product — berries themselves are not scrubbable; commercially dried
+
+Handling:
 
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
-- **Dried spices and herbs:** add before or during cooking, never sprinkled on after.
-- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 300 g raw apple with skin, cored and sliced | 300.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.510 |
-| 80 g fresh cranberries | 80.0 | Cranberries, raw (`09078`) | 0.13 | 0.104 |
+| 30 g (3 Tbsp) sweetened dried cranberries | 30.0 | Cranberries, dried, sweetened (`09079`) | 1.09 | 0.327 |
 | 20 g plain corn flakes (about ¾ cup) | 20.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.080 |
 | 10 g (2½ tsp) granulated sugar | 10.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 0.3 g (⅛ tsp) ground cinnamon | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | 40 g (2½ Tbsp) water | 40.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| **Whole batch** | **450** | | | **0.698** |
-| **Per serving (÷ 4)** | **≈ 113** | | | **0.174** |
+| **Whole batch** | **400** | | | **0.921** |
+| **Per serving (÷ 4)** | **≈ 100** | | | **0.230** |
 
-> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

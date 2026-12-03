@@ -1,27 +1,28 @@
 # Cooked Pico de Gallo (salsa cocida)
 
-> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E, cross-checked against Agent B's independent review ([`audit/NFS_CROSSCHECK.md`](../../audit/NFS_CROSSCHECK.md)). It is **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.120 g total fat** per serving · saturated fat 0.02 g · cholesterol 0.0 mg
 
-**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.12 g total fat** per serving · saturated fat 0.02 g · cholesterol 0.0 mg
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
-| **Category** | Sauces, Dressings & Condiments |
+| **Category** | Sauces, Dressings & Condiments — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 8 — 1/4 cup (~55 g) |
 | **One serving is** | 1/8 of the whole batch (≈ 61 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.88 g of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
-| **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 2 cups diced tomatoes (76%), 1/2 cup diced (white or red) onions (8%), 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) (7%) |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 2 cups diced tomatoes (75%), 1/2 cup diced (white or red) onions (8%), 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) (7%) |
 
 ## Ingredients
 
 - 2 cups diced tomatoes, red (360 g)
 - 1/2 cup diced (white or red) onions, raw (80 g)
 - 1 pepper, minced peppers, jalapeno (14 g)
-- 1/4 cup chopped coriander (cilantro) leaves, raw (4 g)
+- 0.8 g (about 1.25 tsp) dried cilantro (coriander leaf)
 - 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g)
 - 1/4 tsp salt, table (1.5 g)
 
@@ -34,16 +35,17 @@
 - Neutropenia: “2 Tbsp lime juice, raw (30 g)” → bottled lime juice (commercially pasteurized — not fresh-squeezed) (USDA `09161`); fat recomputed.
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - Neutropenia: retitled from “Pico de Gallo”.
+- User rules v2: “1/4 cup chopped coriander (cilantro) leaves, raw (4 g)” → “0.8 g (about 1.25 tsp) dried cilantro (coriander leaf)” (USDA `02012`); fresh cilantro is not easy to scrub clean. Fat recomputed.
 
-## Neutropenic food-safety screen (preliminary)
+## Food rules check (#User update, issue #1, 2026-12-03)
 
-Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
 
-
-Handling rules for this recipe:
+Handling:
 
 - **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
-- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -52,10 +54,10 @@ Handling rules for this recipe:
 | 2 cups diced tomatoes, red (360 g) | 360.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.720 |
 | 1/2 cup diced (white or red) onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
 | 1 pepper, minced peppers, jalapeno (14 g) | 14.0 | Peppers, jalapeno, raw (`11979`) | 0.37 | 0.052 |
-| 1/4 cup chopped coriander (cilantro) leaves, raw (4 g) | 4.0 | Coriander (cilantro) leaves, raw (`11165`) | 0.52 | 0.021 |
+| 0.8 g (about 1.25 tsp) dried cilantro (coriander leaf) | 0.8 | Spices, coriander leaf, dried (`02012`) | 4.78 | 0.038 |
 | 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (30 g) | 30.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.069 |
 | 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| **Whole batch** | **490** | | | **0.942** |
-| **Per serving (÷ 8)** | **≈ 61** | | | **0.118** |
+| **Whole batch** | **486** | | | **0.959** |
+| **Per serving (÷ 8)** | **≈ 61** | | | **0.120** |
 
-> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

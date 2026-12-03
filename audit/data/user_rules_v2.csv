@@ -1,0 +1,45 @@
+ndb,description,rule,reason
+02044,"Basil, fresh",NO,fresh leafy herb — not easy to scrub clean (use dried basil)
+02045,"Dill weed, fresh",NO,fresh leafy herb — not easy to scrub clean (use dried dill)
+02049,"Thyme, fresh",NO,fresh leafy herb — not easy to scrub clean (use dried thyme)
+02065,"Spearmint, fresh",NO,fresh leafy herb — not easy to scrub clean (use dried mint)
+11297,"Parsley, fresh",NO,fresh leafy herb — not easy to scrub clean (use dried parsley)
+11165,"Coriander (cilantro) leaves, raw",NO,fresh leafy herb — not easy to scrub clean (use dried cilantro)
+11156,"Chives, raw",NO,fresh leafy herb — not easy to scrub clean (use freeze-dried chives)
+09050,"Blueberries, raw",NO,berry — not easy to scrub clean (use canned)
+09054,"Blueberries, frozen, unsweetened",NO,berry — not easy to scrub clean (use canned)
+09078,"Cranberries, raw",NO,berry — not easy to scrub clean (use canned sauce or dried)
+09042,"Blackberries, raw",NO,berry — not easy to scrub clean
+09302,"Raspberries, raw",NO,berry — not easy to scrub clean (use canned)
+09316,"Strawberries, raw",NO,berry — not easy to scrub clean (use canned)
+09318,"Strawberries, frozen, unsweetened",NO,berry — frozen is still not scrubbed (use canned)
+09181,"Melons, cantaloupe, raw",NO,netted rind cannot be scrubbed clean
+11090,"Broccoli, raw",NO,florets cannot be scrubbed clean
+11135,"Cauliflower, raw",NO,florets cannot be scrubbed clean
+11252,"Lettuce, iceberg, raw",NO,leafy green — not easy to scrub clean
+11457,"Spinach, raw",NO,leafy green — not easy to scrub clean (use canned spinach)
+11233,"Kale, raw",NO,leafy green — not easy to scrub clean
+11147,"Chard, swiss, raw",NO,leafy green — not easy to scrub clean
+11260,"Mushrooms, white, raw",NO,porous — cannot be scrubbed clean (use canned mushrooms)
+11266,"Mushrooms, brown, italian, or crimini, raw",NO,porous — cannot be scrubbed clean (use canned mushrooms)
+11043,"Mung bean sprouts, raw",NO,sprouts — not easy to clean (and a classic neutropenia exclusion)
+11109,"Cabbage, raw",CHECK,borderline produce: remove outer leaves and rinse; tight head is hard to scrub
+11112,"Cabbage, red, raw",CHECK,borderline produce: remove outer leaves and rinse; tight head is hard to scrub
+11116,"Cabbage, chinese (pak-choi), raw",CHECK,borderline produce: leafy stalks with soil at the base
+11143,"Celery, raw",CHECK,borderline produce: grooved stalks — scrub with a brush
+11291,"Onions, spring or scallions, raw",CHECK,borderline produce: remove the outer layer and rinse; leafy tops are hard to scrub
+11246,"Leeks, raw",CHECK,borderline produce: soil between layers — split and rinse well
+09132,"Grapes, red or green, raw",CHECK,borderline produce: smooth skins but small clustered fruit — rinse well
+09184,"Melons, honeydew, raw",CHECK,borderline produce: smooth rind — scrub before cutting
+09326,"Watermelon, raw",CHECK,borderline produce: smooth rind — scrub before cutting
+11011,"Asparagus, raw",CHECK,borderline produce: tips are hard to scrub
+11052,"Beans, snap, green, raw",CHECK,borderline produce: rinse and rub each pod
+11300,"Peas, edible-podded, raw",CHECK,borderline produce: rinse and rub each pod
+11278,"Okra, raw",CHECK,borderline produce: fuzzy skin — rinse and rub
+09236,"Peaches, raw",CHECK,borderline produce: fuzzy skin — scrub or peel
+09148,"Kiwifruit, raw",CHECK,borderline produce: fuzzy skin — peel
+09070,"Cherries, sweet, raw",CHECK,borderline produce: small fruit — rinse well
+09079,"Cranberries, dried, sweetened",CHECK,dried berry product — berries themselves are not scrubbable; commercially dried
+19296,"Honey",CHECK,other ingredient: raw/unpasteurized honey is a common neutropenia exclusion — buy pasteurized
+01118,"Yogurt, plain, skim milk",CHECK,other ingredient: live-culture yogurt is restricted by some neutropenia diets
+01314,"Yogurt, Greek, nonfat (Chobani)",CHECK,other ingredient: live-culture yogurt is restricted by some neutropenia diets

@@ -1,21 +1,22 @@
 # Tomato-Basil 'Pasta' with Glass Noodles
 
-> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E, cross-checked against Agent B's independent review ([`audit/NFS_CROSSCHECK.md`](../../audit/NFS_CROSSCHECK.md)). It is **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.399 g total fat** per serving · saturated fat 0.07 g · cholesterol 0.0 mg
 
-**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.39 g total fat** per serving · saturated fat 0.06 g · cholesterol 0.0 mg
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 Glass noodles (cellophane / mung-bean thread) are 0.06 g fat/100 g dry versus 0.93 g/100 g for cooked wheat pasta — so a full bowl fits under the line.
 
 | | |
 |---|---|
-| **Category** | Mains (Lunch & Dinner) |
+| **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 2 — ½ the batch (≈ 1½ cups) |
-| **One serving is** | 1/2 of the whole batch (≈ 214 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/2 of the whole batch (≈ 210 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 2.60 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent E (auditor) — replacement for C-D5 |
-| **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 2 medium tomatoes (63%), 1/4 cup no-salt-added canned tomatoes (19%), 100 g (3.5 oz) dry cellophane (mung-bean) noodles (8%) |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 2 medium tomatoes (62%), 1/4 cup no-salt-added canned tomatoes (19%), 1.6 g (about 2.25 tsp) dried basil (8%) |
 
 ## Ingredients
 
@@ -23,7 +24,7 @@ Glass noodles (cellophane / mung-bean thread) are 0.06 g fat/100 g dry versus 0.
 - 2 medium tomatoes, chopped
 - 2 garlic cloves, minced
 - 1/4 cup no-salt-added canned tomatoes
-- 8 g (≈ 16 leaves) fresh basil, torn
+- 1.6 g (about 2.25 tsp) dried basil
 - 1/2 tsp salt
 - 1 tsp sugar (balances acidity)
 
@@ -33,11 +34,11 @@ Glass noodles (cellophane / mung-bean thread) are 0.06 g fat/100 g dry versus 0.
 2. Simmer the fresh and canned tomatoes with garlic, salt and sugar in a nonstick pan 8–10 minutes until saucy.
 3. Stir the basil into the sauce, then toss the noodles in it over the heat for 1–2 minutes until steaming.
 
-## Why it tastes good without fat
+## Why it tastes good with so little fat
 
 Glass noodles soak up the garlicky tomato sauce like angel-hair pasta.
 
-## Label checks (required when shopping)
+## Label checks (when shopping)
 
 - **100 g (3.5 oz) dry cellophane (mung-bean) noodles** — ingredients only mung-bean starch (+ water/pea starch); no oil
 - **1/4 cup no-salt-added canned tomatoes** — no-salt-added canned tomatoes in juice; 0 g fat; no oil
@@ -45,15 +46,16 @@ Glass noodles soak up the garlicky tomato sauce like angel-hair pasta.
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
+- User rules v2: “8 g (≈ 16 leaves) fresh basil, torn” → “1.6 g (about 2.25 tsp) dried basil” (USDA `02003`); fresh basil is not easy to scrub clean. Fat recomputed.
 
-## Neutropenic food-safety screen (preliminary)
+## Food rules check (#User update, issue #1, 2026-12-03)
 
-Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
 
+Handling:
 
-Handling rules for this recipe:
-
-- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -63,10 +65,10 @@ Handling rules for this recipe:
 | 2 medium tomatoes, chopped | 246.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.492 |
 | 2 garlic cloves, minced | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1/4 cup no-salt-added canned tomatoes | 60.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.150 |
-| 8 g (≈ 16 leaves) fresh basil, torn | 8.0 | Basil, fresh (`02044`) | 0.64 | 0.051 |
+| 1.6 g (about 2.25 tsp) dried basil | 1.6 | Spices, basil, dried (`02003`) | 4.07 | 0.065 |
 | 1/2 tsp salt | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1 tsp sugar (balances acidity) | 4.2 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| **Whole batch** | **427** | | | **0.783** |
-| **Per serving (÷ 2)** | **≈ 214** | | | **0.392** |
+| **Whole batch** | **421** | | | **0.797** |
+| **Per serving (÷ 2)** | **≈ 210** | | | **0.399** |
 
-> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

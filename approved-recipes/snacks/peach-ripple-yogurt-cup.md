@@ -1,26 +1,25 @@
 # Peach-Ripple Greek Yogurt Cup
 
-> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E, cross-checked against Agent B's independent review ([`audit/NFS_CROSSCHECK.md`](../../audit/NFS_CROSSCHECK.md)). It is **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.424 g total fat** per serving · saturated fat 0.22 g · cholesterol 9.0 mg
 
-**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.42 g total fat** per serving · saturated fat 0.22 g · cholesterol 9.0 mg
-
-> ⚠️ **Near the limit** — measure portions and do not add extras; a bigger portion or an extra topping can push this over 0.5 g.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
-| **Category** | Snacks |
+| **Category** | Snacks — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 1 — 1 bowl |
 | **One serving is** | 1/1 of the whole batch (≈ 256 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.58 g of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent D (D2) (Recipe 3) |
 | **Original source** | `research/agent-D-original-recipes.md` on branch `arena/0df6a083-low-fat-foods` |
-| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
 | **Biggest fat contributors** | one 5.3 oz (150 g) single-serve container Chobani Nonfat Plain Greek yogurt (a container (85%), one 106 g single-serve cup Del Monte no-sugar-added diced peaches (15%) |
 
 ## Ingredients
 
-- one 5.3 oz (150 g) single-serve container Chobani Nonfat Plain Greek yogurt (a container, not a measuring cup)
+- one 5.3 oz (150 g) single-serve container Chobani Nonfat Plain Greek yogurt (a container, not a measuring cup) 🟡
 - one 106 g single-serve cup Del Monte no-sugar-added diced peaches, including liquid
 
 ## Method
@@ -28,7 +27,7 @@
 1. Mash half the peaches with a fork into their juice.
 2. Spoon yogurt into a bowl and swirl in the peaches.
 
-## Label checks (required when shopping)
+## Label checks (when shopping)
 
 - **one 5.3 oz (150 g) single-serve container Chobani Nonfat Plain Greek yogurt (a container** — must be Chobani nonfat plain (USDA analysed it at 0.24 g/100 g), and the container must say it is made with pasteurized milk (check every time; D26); generic nonfat Greek is 0.39 g/100 g and would push this to ≈ 0.65 g
 - **one 106 g single-serve cup Del Monte no-sugar-added diced peaches** — peaches in water/juice, 0 g fat
@@ -37,14 +36,16 @@
 
 - None — passed as submitted, **brand-locked to Chobani**.
 
-## Neutropenic food-safety screen (preliminary)
+## Food rules check (#User update, issue #1, 2026-12-03)
 
-Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
+- one 5.3 oz (150 g) single-serve container Chobani Nonfat Plain Greek yogurt (a container, not a measuring cup) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
 
-Handling rules for this recipe:
+Handling:
 
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -55,4 +56,4 @@ Handling rules for this recipe:
 | **Whole batch** | **256** | | | **0.424** |
 | **Per serving (÷ 1)** | **≈ 256** | | | **0.424** |
 
-> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

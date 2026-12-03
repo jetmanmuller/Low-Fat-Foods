@@ -48,7 +48,7 @@ RECIPES = [
           I("8 g (3 cloves) garlic, minced", "11215", 8), I("0.5 g (¼ tsp) ground cumin", "02014", 0.5)],
          late=[I("80 g canned white hominy INCLUDING its packing liquid", "20030", 80, label=L_HOM)],
          finish=[I("20 g (4 tsp) bottled lime juice (commercially pasteurized)", "09161", 20)],
-         flavor="Hominy gives the chewy corn character of pozole; cumin and lime carry the flavor with no meat or fat.",
+         flavor="Hominy gives the chewy corn character of pozole; cumin and lime carry the flavor without meat or added oil.",
          extra_notes=["Hominy varies by brand (A31): Hill Country Fare lists 0 g fat per 130 g, Bush's 0.5 g. The generic SR28 value 0.88 g/100 g is used. Check the label."]),
     soup("ginger-turmeric-sweet-potato-dal", "Ginger-Turmeric Sweet Potato Dal",
          [I("350 g raw sweet potato, peeled and diced", "11507", 350), I("80 g onion, chopped", "11282", 80),

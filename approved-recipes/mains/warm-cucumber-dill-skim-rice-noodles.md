@@ -1,19 +1,20 @@
 # Warm Cucumber-Dill Skim-Milk Rice Noodles
 
-> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E, cross-checked against Agent B's independent review ([`audit/NFS_CROSSCHECK.md`](../../audit/NFS_CROSSCHECK.md)). It is **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.384 g total fat** per serving · saturated fat 0.13 g · cholesterol 1.4 mg
 
-**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.39 g total fat** per serving · saturated fat 0.13 g · cholesterol 1.4 mg
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
-| **Category** | Mains (Lunch & Dinner) |
+| **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 1 — 1 portion (whole recipe) |
-| **One serving is** | 1/1 of the whole batch (≈ 451 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/1 of the whole batch (≈ 450 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 2.62 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent C (C16, v6 cooked), C-P3-N |
 | **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
-| **Audited by** | Agent E (auditor), 2026-12-02 |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
 | **Biggest fat contributors** | 40 g rice noodles (58%), 80 g cucumber (23%), 70 g milk (15%) |
 
 ## Ingredients
@@ -21,40 +22,39 @@
 - 40 g rice noodles, dry
 - 70 g milk, nonfat
 - 80 g cucumber, with peel
-- 1 g dill weed, fresh
+- 0.2 g (about 0.25 tsp) dried dill
 - 10 g bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed)
 - 250 g water, tap
 
 ## Method
 
-1. This replaces the cold yogurt salad; yogurt is replaced by the measured pasteurized skim milk. Weigh rice noodles DRY and cucumber/dill RAW. Cook/drain noodles according to package. Simmer cucumber, dill and measured bottled lemon juice in a little measured water until fully cooked. Add pasteurized skim milk and all prepared noodles; heat the whole portion thoroughly. No raw cucumber/dill, live-culture dairy decision or cold dressing.
+1. This replaces the cold yogurt salad; yogurt is replaced by the measured pasteurized skim milk. Weigh rice noodles DRY and cucumber/dill RAW. Cook the noodles in 200 g of the listed water (plus any extra the package asks for) and drain it away. Simmer cucumber, dill and measured bottled lemon juice in the remaining 50 g water until fully cooked. Add pasteurized skim milk and all prepared noodles; heat the whole portion thoroughly. No raw cucumber/dill, live-culture dairy decision or cold dressing.
 
-## Label checks (required when shopping)
+## Label checks (when shopping)
 
 - **70 g milk** — fat free / skim, 0 g total fat
 
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “10 g lemon juice, raw” → bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (USDA `09153`); fat recomputed.
+- User rules v2: “1 g dill weed, fresh” → “0.2 g (about 0.25 tsp) dried dill” (USDA `02017`); fresh dill is not easy to scrub clean. Fat recomputed.
 
 ## Notes
 
 - Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.
 - One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.
 
-## Neutropenic food-safety screen (preliminary)
+## Food rules check (#User update, issue #1, 2026-12-03)
 
-Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
 
-- C v6 cooked-process method: every fresh ingredient, herb, spice and citrus finisher is heated in the recipe; E checked each step (E9). Raw lime/lemon juice is swapped to bottled pasteurized juice regardless.
-
-
-Handling rules for this recipe:
+Handling:
 
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
-- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -63,10 +63,10 @@ Handling rules for this recipe:
 | 40 g rice noodles, dry | 40.0 | Rice noodles, dry (`20133`) | 0.56 | 0.224 |
 | 70 g milk, nonfat | 70.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.056 |
 | 80 g cucumber, with peel | 80.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.088 |
-| 1 g dill weed, fresh | 1.0 | Dill weed, fresh (`02045`) | 1.12 | 0.011 |
+| 0.2 g (about 0.25 tsp) dried dill | 0.2 | Spices, dill weed, dried (`02017`) | 4.36 | 0.009 |
 | 10 g bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
 | 250 g water, tap | 250.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| **Whole batch** | **451** | | | **0.386** |
-| **Per serving (÷ 1)** | **≈ 451** | | | **0.386** |
+| **Whole batch** | **450** | | | **0.384** |
+| **Per serving (÷ 1)** | **≈ 450** | | | **0.384** |
 
-> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

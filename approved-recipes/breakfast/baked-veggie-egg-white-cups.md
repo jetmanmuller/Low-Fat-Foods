@@ -1,25 +1,26 @@
 # Baked Veggie Egg-White Cups
 
-> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E, cross-checked against Agent B's independent review ([`audit/NFS_CROSSCHECK.md`](../../audit/NFS_CROSSCHECK.md)). It is **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.196 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
 
-**Fat screen:** 🟡 **FAT-FREE** (< 0.50 g fat/serving) — estimated **0.21 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
-| **Category** | Breakfast |
+| **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 6 — 2 cups (1/6 of batch) |
-| **One serving is** | 1/6 of the whole batch (≈ 105 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/6 of the whole batch (≈ 102 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 2.80 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
-| **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 12 large egg whites (396 g) (55%), 1/2 cup diced peppers (18%), 1/2 cup diced tomatoes (15%) |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 12 large egg whites (396 g) (57%), 1/2 cup diced peppers (19%), 1/2 cup diced tomatoes (15%) |
 
 ## Ingredients
 
 - 12 large egg whites (396 g)
-- 1 cup chopped spinach, raw (30 g)
+- 12 g canned spinach, drained (replaces fresh spinach)
 - 1/2 cup diced peppers, sweet (74 g)
 - 1/4 cup onions, raw (40 g)
 - 1/2 cup diced tomatoes, red (90 g)
@@ -28,38 +29,39 @@
 ## Method
 
 1. Line a 12-cup muffin tin with parchment or silicone liners (no spray).
-2. Divide the spinach, red pepper, onion and tomato among the cups. Whisk the whites with the salt and pour over.
+2. Divide the canned spinach, red pepper, onion and tomato among the cups. Whisk the whites with the salt and pour over.
 3. Bake at 350 °F for 20–25 min, until firm and 160 °F in the center.
 
-## Label checks (required when shopping)
+## Label checks (when shopping)
 
 - **12 large egg whites (396 g)** — 100% egg whites — never whole eggs or yolk
 
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
+- User rules v2: “1 cup chopped spinach, raw (30 g)” → “12 g canned spinach, drained (replaces fresh spinach)” (USDA `11461`); fresh spinach is not easy to scrub clean. Fat recomputed.
 
-## Neutropenic food-safety screen (preliminary)
+## Food rules check (#User update, issue #1, 2026-12-03)
 
-Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
 
-
-Handling rules for this recipe:
+Handling:
 
 - **Egg whites:** use whites labelled pasteurized (carton or pasteurized shell eggs) and cook until firm and 160 °F (71 °C), checked with a food thermometer where the food is thick enough. No raw batter or meringue tasting.
-- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 12 large egg whites (396 g) | 396.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.673 |
-| 1 cup chopped spinach, raw (30 g) | 30.0 | Spinach, raw (`11457`) | 0.39 | 0.117 |
+| 12 g canned spinach, drained (replaces fresh spinach) | 12.0 | Spinach, canned, regular pack, drained solids (`11461`) | 0.50 | 0.060 |
 | 1/2 cup diced peppers, sweet (74 g) | 74.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.222 |
 | 1/4 cup onions, raw (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
 | 1/2 cup diced tomatoes, red (90 g) | 90.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.180 |
 | 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| **Whole batch** | **632** | | | **1.232** |
-| **Per serving (÷ 6)** | **≈ 105** | | | **0.205** |
+| **Whole batch** | **614** | | | **1.175** |
+| **Per serving (÷ 6)** | **≈ 102** | | | **0.196** |
 
-> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

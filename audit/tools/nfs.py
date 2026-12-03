@@ -221,8 +221,7 @@ HANDLING = [
     (lambda n, c: n in ("09153", "09161", "09209", "09207", "09016", "09130", "09273", "11886", "43382"), "**Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs."),
     (lambda n, c: c == "PRECOOKED", "**Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F."),
     (lambda n, c: n in ("14411", "14429"), "**Water and ice:** some centers require boiled or bottled water; follow the care team."),
-    (lambda n, c: n.startswith("020") and c == "COOK", "**Dried spices and herbs:** add before or during cooking, never sprinkled on after."),
-    (lambda n, c: c in ("PEEL", "WASHED-RAW", "NEVER-RAW", "COOK"), "**Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives."),
+    (lambda n, c: c in ("PEEL", "WASHED-RAW", "NEVER-RAW", "COOK"), "**Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives."),
 ]
 
 

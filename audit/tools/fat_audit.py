@@ -15,10 +15,14 @@ Recipe specs live in audit/specs/*.py. Each spec module defines a list named
 RECIPES containing Recipe(...) objects (approved candidates) and/or a list named
 REJECTED containing Recipe(...) objects (submitted as-is, kept for the record).
 
-Pass rule (see audit/AUDIT_STANDARD.md):
-    * no hard-banned ingredient, AND
-    * computed total fat per serving  < 0.50 g   -> FAT-FREE
-    * computed total fat per serving  < 0.10 g   -> TRACE (best tier)
+Pass rule, Standard v2 (#User update 2026-12-03; see audit/AUDIT_STANDARD.md):
+    * estimated fat per serving, counted at max(cooked, dry basis), is at most
+      3.0 g for a MEAL (breakfast, mains, soups/stews served as a meal) or
+      1.0 g for a SNACK / dessert / side / sauce / drink / side-portion soup  -> PASS
+    * below 0.10 g                                                            -> TRACE (best tier)
+    * the user's produce rules (audit/tools/rules_v2.py) hold.
+Ingredient-type bans were lifted by the user ("assume all other ingredients are ok"). Cholesterol and
+saturated-fat sources are flagged on the user's double-check list instead.
 """
 from __future__ import annotations
 
@@ -39,11 +43,15 @@ SPECS = os.path.join(ROOT, "audit", "specs")
 OUT_APPROVED = os.path.join(ROOT, "approved-recipes")
 OUT_AUDIT = os.path.join(ROOT, "audit")
 
-PASS_LIMIT = 0.50   # g fat per serving, strictly less than (21 CFR 101.62(b)(1))
+MEAL_LIMIT = 3.0    # g fat per serving, at most (#User 2026-12-03: "at most 3 grams of fat per meal")
+SNACK_LIMIT = 1.0   # g fat per serving, at most ("1 gram per snack/dessert/etc.")
+MEAL_CATEGORIES = {"breakfast", "mains", "soups-and-stews"}
 TRACE_LIMIT = 0.10  # g fat per serving, strictly less than
-NEAR_LIMIT = 0.40   # flag recipes with little safety margin
+NEAR_FRACTION = 0.8 # flag recipes at >= 80 % of their limit
+PASS_LIMIT = SNACK_LIMIT   # legacy name (old standard v1 used 0.50 for everything)
+V1_LIMIT = 0.50     # Standard v1 (< 0.5 g), kept only to report which recipes also meet the old line
 
-AUDIT_DATE = "2026-12-02"
+AUDIT_DATE = "2026-12-03"
 
 CATEGORY_TITLES = {
     "breakfast": "Breakfast",
@@ -145,6 +153,15 @@ CONDITIONAL_NDB = {
 
 
 def auto_ban_reason(ndb, desc, label=""):
+    """Standard v2: ingredient-type bans are lifted. Only the explicit accuracy rules (database 0.00 proxies) remain."""
+    if ndb in ("01226", "01172"):
+        reason, words = CONDITIONAL_NDB[ndb]
+        return f"{reason}; allowed only with label condition containing one of {words}"
+    return ""
+
+
+def v1_ban_reason(ndb, desc, label=""):
+    """The Standard v1 hard-ban list (kept for the record and for the 'also meets v1' report)."""
     d = (desc or "").lower()
     group = ndb[:2]
     if group in BANNED_FOOD_GROUPS:
@@ -218,6 +235,16 @@ class Recipe:
     notes: List[str] = field(default_factory=list)
     reject_reasons: List[str] = field(default_factory=list)  # for REJECTED list
     fixed_by: str = ""                                  # slug of approved fix, if any
+    course: str = ""                                    # "meal" or "snack"; default from category
+
+    def course_kind(self):
+        if self.course:
+            return self.course
+        side = any(k in (self.serving_desc or "").lower() for k in ("side portion", "small side", "side serving"))
+        return "meal" if self.category in MEAL_CATEGORIES and not side else "snack"
+
+    def limit(self):
+        return MEAL_LIMIT if self.course_kind() == "meal" else SNACK_LIMIT
 
     # -- computed --
     def validate(self):
@@ -291,9 +318,12 @@ class Recipe:
             return "REJECT"
         if f < TRACE_LIMIT:
             return "TRACE"
-        if f < PASS_LIMIT:
-            return "FAT-FREE"
+        if f <= self.limit() + 1e-9:
+            return "PASS"
         return "REJECT"
+
+    def near_limit(self):
+        return self.screened_fat() >= NEAR_FRACTION * self.limit()
 
 
 # ---------------------------------------------------------------------------
@@ -310,6 +340,7 @@ JUICE_SWAP = {
 }
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import nfs  # noqa: E402
+import rules_v2  # noqa: E402
 
 
 def neutro_overlay():
@@ -416,10 +447,14 @@ def water_mismatches(r):
     return bad
 
 
+WITHDRAWN = []   # (recipe, reason) removed under the user's v2 food rules
+
+
 def load_specs():
     approved, rejected = [], []
     global EXTERNAL
     EXTERNAL = []
+    WITHDRAWN.clear()
     for path in sorted(glob.glob(os.path.join(SPECS, "*.py"))):
         name = os.path.splitext(os.path.basename(path))[0]
         spec = importlib.util.spec_from_file_location(f"spec_{name}", path)
@@ -430,9 +465,13 @@ def load_specs():
         for r in getattr(mod, "RECIPES", []):
             r._batch = name
             apply_neutropenic_overlay(r)
-            if any(c.startswith("Neutropenia") for c in r.changes):
+            why = rules_v2.apply(r, I)
+            if any(c.startswith(("Neutropenia", "User rules")) for c in r.changes):
                 r.changes = [_re.sub(r"^None — passed as (\w+)", r"Fat audit: no fat changes needed (passed as \1). "
-                                     r"The neutropenia changes below were made afterwards", c) for c in r.changes]
+                                     r"The later food-rule changes are listed below", c) for c in r.changes]
+            if why:
+                WITHDRAWN.append((r, why))
+                continue
             approved.append(r)
         for r in getattr(mod, "REJECTED", []):
             r._batch = name
@@ -456,9 +495,14 @@ def g(x, nd=2):
     return "n/a" if x is None else f"{x:.{nd}f}"
 
 
-def badge(v):
+def course_label(r):
+    return f"{'meal' if r.course_kind() == 'meal' else 'snack / dessert / side'} (limit ≤ {r.limit():g} g)"
+
+
+def badge(v, r=None):
+    lim = f"≤ {r.limit():g} g fat per {'meal' if r.course_kind() == 'meal' else 'snack/side'} serving" if r else ""
     return {"TRACE": "🟢 **TRACE** (< 0.10 g fat/serving)",
-            "FAT-FREE": "🟡 **FAT-FREE** (< 0.50 g fat/serving)",
+            "PASS": f"✅ **PASS** ({lim})",
             "REJECT": "🔴 **REJECTED**",
             "NO-DATA": "⚫ **INSUFFICIENT DATA** (an ingredient has no USDA fat value)"}[v]
 
@@ -501,40 +545,42 @@ DISCLAIMER = (
     "> **What this audit does and does not prove.** Fat values are computed from USDA SR28 "
     "per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of "
     "real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a "
-    "trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from "
-    "the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim "
-    "(21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, "
-    "dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose "
-    "ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa "
-    "or chocolate**. This is not medical advice — very high cholesterol needs a clinician; "
-    "the AHA advises limiting saturated fat rather than eliminating all fat."
+    "trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per "
+    "snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of "
+    "the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) "
+    "adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare "
+    "labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol "
+    "needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol."
 )
 
 
 def render_recipe(r: Recipe):
     t = r.totals()
     v = r.verdict()
-    ns = nfs.screen(r, usda())
-    out = [f"# {r.title}", "", nfs.HOLD_BANNER.format(rel="../../"), "",
-           f"**Neutropenic screen:** {nfs.badge(ns)}. *(source: {ns['source']})*", ""]
-    out.append(f"**Fat screen:** {badge(v)} — estimated **{g(t['fat'], 2)} g total fat** per serving "
-               f"· saturated fat {g(t['sat'], 2)} g · cholesterol "
-               f"{(g(t['chol'], 1) + ' mg') if t['chol'] is not None else 'not listed in USDA for every ingredient'}")
-    out.append("")
-    if r.screened_fat() >= NEAR_LIMIT and v != "REJECT":
-        out.append("> ⚠️ **Near the limit** — measure portions and do not add extras; "
-                   "a bigger portion or an extra topping can push this over 0.5 g.")
-        out.append("")
+    sf = r.screened_fat()
+    checks = rules_v2.check_items(r, usda())
+    rules_line = ("✅ every ingredient is allowed under the user's rules" if not checks else
+                  f"🟡 allowed, but {len(checks)} item(s) are on the user's double-check list (see below)")
+    out = [f"# {r.title}", "", rules_v2.BANNER.format(rel="../../"), "",
+           f"**Fat:** {badge(v, r)} — estimated **{sf:.3f} g total fat** per serving"
+           + (f" (dry-basis cross-check; cooked basis {t['fat']:.3f} g)" if sf > t["fat"] + 0.0005 else "")
+           + f" · saturated fat {g(t['sat'], 2)} g · cholesterol "
+           f"{(g(t['chol'], 1) + ' mg') if t['chol'] is not None else 'not listed in USDA for every ingredient'}", "",
+           f"**Food rules:** {rules_line}.", ""]
+    if r.near_limit() and v != "REJECT":
+        out += [f"> ⚠️ **Near the limit** ({sf:.3f} of {r.limit():g} g). Measure portions and add nothing extra.", ""]
     if r.summary:
         out += [r.summary, ""]
     out += [
         "| | |", "|---|---|",
-        f"| **Category** | {CATEGORY_TITLES.get(r.category, r.category)} |",
+        f"| **Category** | {CATEGORY_TITLES.get(r.category, r.category)} — counts as a {course_label(r)} |",
         f"| **Servings** | {r.servings} — {r.serving_desc} |",
         f"| **One serving is** | 1/{g(r.servings, 0) if float(r.servings).is_integer() else r.servings} of the whole batch "
         f"(≈ {g(t['g'], 0)} g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb "
         f"water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; "
         f"cup sizes are approximate |",
+        f"| **Fat budget left** | {max(0.0, r.limit() - sf):.2f} g of this {course_label(r).split(' (')[0]}'s {r.limit():g} g"
+        + (" — room for a side or sauce, as long as the whole plate stays ≤ 3 g" if r.course_kind() == "meal" else "") + " |",
         f"| **Proposed by** | {r.origin} |",
     ]
     if r.source_url:
@@ -546,80 +592,123 @@ def render_recipe(r: Recipe):
         "## Ingredients",
         "",
     ]
+    flagged = {txt for txt, _ in checks}
     for ing in r.ingredients:
-        out.append(f"- {ing.text}")
+        out.append(f"- {ing.text}" + (" 🟡" if ing.text in flagged else ""))
     out += ["", "## Method", ""]
     for i, s in enumerate(r.steps, 1):
         out.append(f"{i}. {s}")
     if r.flavor:
-        out += ["", "## Why it tastes good without fat", "", r.flavor]
+        out += ["", "## Why it tastes good with so little fat", "", r.flavor]
     label_lines = [f"- **{ing.text.split(',')[0]}** — {ing.label}" for ing in r.ingredients if ing.label]
     if label_lines:
-        out += ["", "## Label checks (required when shopping)", ""] + label_lines
+        out += ["", "## Label checks (when shopping)", ""] + label_lines
     if r.changes:
         out += ["", "## Auditor changes vs. the submitted version", ""]
         out += [f"- {c}" for c in r.changes]
     if r.notes:
         out += ["", "## Notes", ""] + [f"- {n}" for n in r.notes]
-    out += ["", "## Neutropenic food-safety screen (preliminary)", "", f"Verdict: {nfs.badge(ns)}.", ""]
-    if ns["items"]:
-        out += ["Items eaten without being cooked in this recipe:", ""]
-        out += [f"- {t} — class **{c}**" + (f" ({how})" if how != "raw" else "") + (f"; {note}" if note else "")
-                for _, t, c, note, how in ns["items"]]
-        out.append("")
-    if ns["reasons"]:
-        out += [f"- {x}" for x in ns["reasons"]] + [""]
-    man = nfs.handling().get(r.slug, {})
-    for n in (man.get("notes") or []):
-        if n not in ns["reasons"]:
-            out.append(f"- {n}")
-    out += ["", "Handling rules for this recipe:", ""] + [f"- {x}" for x in nfs.handling_lines(r)]
+    out += ["", f"## Food rules check ({rules_v2.UPDATE})", ""]
+    if checks:
+        out += ["🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):", ""]
+        out += [f"- {txt} — {why}" for txt, why in checks] + [""]
+    else:
+        out += ["✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.", ""]
+    out += ["Handling:", ""] + [f"- {x}" for x in nfs.handling_lines(r)] + [f"- {rules_v2.LEFTOVERS}"]
     out += ["", "## Fat audit (USDA SR28, line by line)", "", ingredient_table(r), "", DISCLAIMER, ""]
     return "\n".join(out)
 
 
 def render_index(approved):
+    meals = [r for r in approved if r.course_kind() == "meal"]
+    with_checks = [r for r in approved if rules_v2.check_items(r, usda())]
     out = [
-        "# Approved Fat-Free Recipes",
+        "# Approved Recipes (≤ 3 g fat per meal · ≤ 1 g per snack/dessert/side)",
         "",
-        "Every recipe in this folder passed **Agent E's fat audit**: no hard-banned ingredient and "
-        "an **estimated** total fat of **< 0.5 g per serving**, recalculated line by line from USDA "
-        "SR28 data (not from rounded “0 g” labels). This is a screening threshold, not an FDA claim. "
-        "See [`../audit/AUDIT_STANDARD.md`](../audit/AUDIT_STANDARD.md).",
+        rules_v2.BANNER.format(rel="../"),
         "",
-        "> **Do not combine dishes without re-adding.** Each recipe is audited on its own. Two FAT-FREE dishes "
-        "eaten together can exceed 0.5 g (e.g. 0.45 g + 0.30 g = 0.75 g). Use the fat column to plan a meal.",
+        "Every recipe in this folder passed **Agent E's fat audit** under the user's limits (issue #1, 2026-12-03). "
+        "Meals (breakfast, mains, soups served as a meal) have at most **3 g** of fat per serving. Snacks, desserts, sides, "
+        "sauces, drinks and side-portion soups have at most **1 g**. Fat is recalculated line by line from USDA SR28 data, "
+        "not taken from rounded “0 g” labels. See [`../audit/AUDIT_STANDARD.md`](../audit/AUDIT_STANDARD.md).",
         "",
-        "- 🟢 **TRACE** — computed < 0.10 g fat per serving (the leanest tier)",
-        "- 🟡 **FAT-FREE** — computed < 0.50 g fat per serving (same number as the FDA “fat free” cut-off)",
-        "- ⚠️ — 0.40 g or more: measure portions carefully",
+        "> **Building a plate:** add up the fat column. Main + side + sauce together should stay within 3 g, "
+        "e.g. a 1.8 g main + 0.6 g side + 0.2 g sauce = 2.6 g.",
         "",
-        f"**{len(approved)} recipes passed the fat screen.**",
+        "- 🟢 **TRACE**: under 0.10 g fat per serving",
+        "- ✅ **PASS**: within the limit (3 g for a meal, 1 g for anything else)",
+        "- ⚠️ 80 % of the limit or more: measure portions carefully",
+        "- 🟡 contains an item on the user's [double-check list](../audit/USER_DOUBLE_CHECK.md)",
+        "",
+        f"**{len(approved)} recipes passed**: {len(meals)} meals and {len(approved) - len(meals)} snacks, desserts, sides, "
+        f"sauces and drinks. **{len(with_checks)}** include an item on the double-check list.",
         "",
     ]
-    ns = {r.slug: nfs.screen(r, usda())["verdict"] for r in approved}
-    cnt = {k: sum(1 for v in ns.values() if v == k) for k in ("N-OK", "N-CARE-TEAM", "N-HOLD")}
-    out[2:2] = [nfs.HOLD_BANNER.format(rel="../"), "",
-                f"**Neutropenic screen (preliminary): {cnt['N-OK']} N-OK · {cnt['N-CARE-TEAM']} N-CARE-TEAM · "
-                f"{cnt['N-HOLD']} N-HOLD.** N-OK means no raw-produce concern was found in the method under the stated "
-                f"handling; it is **not** a clearance. N-HOLD recipes must not be used during neutropenia as written.", ""]
     for cat, title in CATEGORY_TITLES.items():
-        rs = sorted([r for r in approved if r.category == cat], key=lambda r: r.totals()["fat"])
+        rs = sorted([r for r in approved if r.category == cat], key=lambda r: r.screened_fat())
         if not rs:
             continue
-        out += [f"## {title}", "", "| Recipe | Neutropenic screen | Tier | Fat / serving | Sat fat | Serving | Proposed by |",
-                "|---|---|---|---:|---:|---|---|"]
+        out += [f"## {title}", "", "| Recipe | Counts as | Fat / serving | Sat fat | Chol. | Serving | Proposed by |",
+                "|---|---|---:|---:|---:|---|---|"]
         for r in rs:
             t = r.totals()
             v = r.verdict()
-            tier = "🟢 TRACE" if v == "TRACE" else "🟡 FAT-FREE"
-            warn = " ⚠️" if r.screened_fat() >= NEAR_LIMIT else ""
-            nv = {"N-OK": "✅ N-OK (prelim.)", "N-CARE-TEAM": "🟠 N-CARE-TEAM", "N-HOLD": "⛔ N-HOLD"}[ns[r.slug]]
-            out.append(f"| [{r.title}]({cat}/{r.slug}.md) | {nv} | {tier} | {g(t['fat'])} g{warn} | "
-                       f"{g(t['sat'])} g | {r.serving_desc} | {r.origin.split(' — ')[0]} |")
+            tier = "🟢" if v == "TRACE" else "✅"
+            warn = " ⚠️" if r.near_limit() else ""
+            chk = " 🟡" if rules_v2.check_items(r, usda()) else ""
+            out.append(f"| [{r.title}]({cat}/{r.slug}.md){chk} | {course_label(r)} | {tier} {r.screened_fat():.3f} g{warn} | "
+                       f"{g(t['sat'])} g | {g(t['chol'], 0)} mg | {r.serving_desc} | {r.origin.split(' — ')[0]} |")
         out.append("")
     out += [DISCLAIMER, ""]
     return "\n".join(out)
+
+
+def render_double_check(approved):
+    by_item = {}
+    for r in approved:
+        for txt, why in rules_v2.check_items(r, usda()):
+            key = why if txt == "(recipe)" else why.split(" — ")[0] if why.startswith("borderline") else why
+            name = txt if txt != "(recipe)" else why
+            by_item.setdefault(why, []).append((r, txt))
+    out = ["# Ingredients for the user to double-check", "",
+           f"Generated by `audit/tools/fat_audit.py` under the {rules_v2.UPDATE}. The user said: *“If there is an ingredient "
+           "that you think is especially likely to not be allowed; assume it is allowed, make recipes with it, but include it "
+           "in a list of ingredients for me to double check.”* Everything below **is used** in approved recipes. If you rule "
+           "an item out, tell Agent E, and every recipe that uses it will be swapped or withdrawn.", "",
+           "## Questions about the produce rule", "",
+           "1. **Are cooked or frozen-then-cooked forms of hard-to-scrub produce allowed?** For example, strawberries simmered "
+           "into a compote, or steamed frozen broccoli. E currently treats them as **not allowed** and uses canned berries, "
+           "canned mushrooms, canned spinach, dried herbs, and zucchini or turnip in their place.",
+           "2. **Borderline produce:** cabbage, bok choy, celery, scallions, leeks, grapes, watermelon, honeydew, green beans, "
+           "snap peas, asparagus and okra are **assumed allowed** (see the table). Say if any of them is not.",
+           "",
+           "## Items in use", "", "| Item | Why it is on the list | Used in |", "|---|---|---|"]
+    for why, uses in sorted(by_item.items(), key=lambda kv: (-len(kv[1]), kv[0])):
+        items = sorted({t for _, t in uses if t != "(recipe)"})
+        name = "; ".join(items[:3]) + (f" (+{len(items) - 3} more wordings)" if len(items) > 3 else "") if items else "—"
+        links = ", ".join(f"[{r.title}](../approved-recipes/{r.category}/{r.slug}.md)" for r, _ in uses)
+        out.append(f"| {name} | {why} | {links} |")
+    out += ["", "## Withdrawn under the v2 rules", ""]
+    if WITHDRAWN:
+        out += [f"- **{r.title}** ({r.origin}): {why}" for r, why in WITHDRAWN]
+    else:
+        out.append("- none")
+    out.append("")
+    return "\n".join(out)
+
+
+def v2_status(r):
+    """For a v1 rejection: would the as-submitted recipe pass the user's v2 limits?"""
+    try:
+        bad = [i.text for i in r.ingredients if rules_v2.rule(i.ndb)[0] == "NO"]
+    except Exception:  # noqa: BLE001
+        bad = []
+    f = r.screened_fat()
+    if bad:
+        return f"✖ still fails: not-easy-to-scrub produce ({', '.join(x.split(',')[0] for x in bad)})"
+    if f <= r.limit() + 1e-9:
+        return f"✔ would pass v2 ({f:.2f} ≤ {r.limit():g} g as a {r.course_kind()}); the approved fixed version is kept"
+    return f"✖ still over: {f:.2f} > {r.limit():g} g"
 
 
 def render_rejections(rejected, approved):
@@ -627,30 +716,34 @@ def render_rejections(rejected, approved):
     out = [
         "# Rejection Log",
         "",
-        "Recipes submitted by the swarm that **failed** Agent E's audit *as submitted*. "
-        "Where possible the auditor produced a corrected version that passes — follow the link.",
+        "Recipes submitted by the swarm that **failed** Agent E's audit *as submitted* under **Standard v1** "
+        "(< 0.5 g fat per serving and no fat-containing ingredient types). Where possible the auditor produced a corrected "
+        "version that passes. Follow the link. The last column re-checks each submission against the user's **v2** limits "
+        "(2026-12-03: at most 3 g per meal, at most 1 g per snack/dessert/side).",
         "",
-        "| Submitted recipe | From | Computed fat / serving | Reason(s) | Fixed version |",
-        "|---|---|---:|---|---|",
+        "| Submitted recipe | From | Computed fat / serving | Reason(s) under v1 | Fixed version | Under v2 |",
+        "|---|---|---:|---|---|---|",
     ]
     for r in rejected:
         t = r.totals()
         reasons = list(r.reject_reasons)
-        for txt, why in r.banned():
-            reasons.append(f"⛔ {txt.split(',')[0]}: {why}")
-        if r.screened_fat() >= PASS_LIMIT and t["fat"] < PASS_LIMIT:
+        for i in r.ingredients:
+            why = v1_ban_reason(i.ndb, i.usda_row()["desc"], i.label) or i.banned
+            if why:
+                reasons.append(f"⛔ {i.text.split(',')[0]}: {why}")
+        if r.screened_fat() >= V1_LIMIT and t["fat"] < V1_LIMIT:
             reasons.append(f"Dry-basis cross-check {g(r.screened_fat(), 3)} g/serving ≥ 0.50 g "
                            f"(cooked basis {g(t['fat'], 3)} g)")
-        if t["fat"] >= PASS_LIMIT:
+        if t["fat"] >= V1_LIMIT:
             reasons.append(f"Computed {g(t['fat'])} g/serving ≥ 0.50 g "
                            f"(top: {top_contributors(r)})")
         fix = ""
         if r.fixed_by and r.fixed_by in by_slug:
             fx = by_slug[r.fixed_by]
-            fix = f"[{fx.title}](../approved-recipes/{fx.category}/{fx.slug}.md) — {g(fx.totals()['fat'])} g"
+            fix = f"[{fx.title}](../approved-recipes/{fx.category}/{fx.slug}.md) — {fx.screened_fat():.2f} g"
         elif r.fixed_by:
             fix = r.fixed_by
-        out.append(f"| {r.title} | {r.origin} | {g(t['fat'])} g | {'<br>'.join(reasons)} | {fix or '—'} |")
+        out.append(f"| {r.title} | {r.origin} | {g(t['fat'])} g | {'<br>'.join(reasons)} | {fix or '—'} | {v2_status(r)} |")
     if EXTERNAL:
         out += ["", "### Also rejected — computed by the submitting agent with the same SR28 data and confirmed by E", "",
                 "| Submitted recipe | From | Reported fat / serving | Reason | Fixed version / alternative |",
@@ -659,11 +752,10 @@ def render_rejections(rejected, approved):
             fix = e.get("fix", "")
             if fix in by_slug:
                 fx = by_slug[fix]
-                fix = f"[{fx.title}](../approved-recipes/{fx.category}/{fx.slug}.md) — {g(fx.totals()['fat'])} g"
+                fix = f"[{fx.title}](../approved-recipes/{fx.category}/{fx.slug}.md) — {fx.screened_fat():.2f} g"
             out.append(f"| {e['title']} | {e['origin']} | {e['fat']} | {e['reason']} | {fix or '—'} |")
     out += ["", "## Detail", ""]
     for r in rejected:
-        t = r.totals()
         out += [f"### {r.title}", "", f"From: {r.origin}" + (f" · Source: {r.source_url}" if r.source_url else ""),
                 f"Servings as submitted: {r.servings} ({r.serving_desc})", "", ingredient_table(r), ""]
         if r.notes:
@@ -675,23 +767,26 @@ def render_audit_log(approved, rejected):
     out = [
         "# Audit Log",
         "",
-        f"Generated by `audit/tools/fat_audit.py`. Pass line: computed total fat **< {PASS_LIMIT} g/serving** "
-        "and no hard-banned ingredient.",
+        f"Generated by `audit/tools/fat_audit.py`. Pass line (Standard v2, 2026-12-03): estimated fat per serving, using the "
+        f"more conservative of the cooked and dry bases, is **≤ {MEAL_LIMIT:g} g for a meal** or **≤ {SNACK_LIMIT:g} g for a "
+        f"snack / dessert / side / sauce / drink**, and the user's produce rules hold.",
         "",
         f"- Approved: **{len(approved)}** "
         f"(🟢 TRACE: {sum(1 for r in approved if r.verdict()=='TRACE')}, "
-        f"🟡 FAT-FREE: {sum(1 for r in approved if r.verdict()=='FAT-FREE')})",
-        f"- Rejected as submitted: **{len(rejected) + len(EXTERNAL)}** (see [REJECTION_LOG.md](REJECTION_LOG.md))",
+        f"✅ PASS: {sum(1 for r in approved if r.verdict()=='PASS')}; "
+        f"{sum(1 for r in approved if r.screened_fat() < V1_LIMIT)} of them also meet the old v1 line of < 0.5 g)",
+        f"- Rejected as submitted under v1: **{len(rejected) + len(EXTERNAL)}** (see [REJECTION_LOG.md](REJECTION_LOG.md))",
+        f"- Withdrawn under the v2 produce rules: **{len(WITHDRAWN)}** (see [USER_DOUBLE_CHECK.md](USER_DOUBLE_CHECK.md))",
         "",
-        "| Verdict | Recipe | Fat/serving | Sat fat | Chol. | Batch file | Proposed by |",
-        "|---|---|---:|---:|---:|---|---|",
+        "| Verdict | Recipe | Counts as | Fat/serving (screened) | Sat fat | Chol. | Batch file | Proposed by |",
+        "|---|---|---|---:|---:|---:|---|---|",
     ]
-    for r in sorted(approved + rejected, key=lambda r: (r.verdict() == "REJECT", r.totals()["fat"])):
+    for r in sorted(approved, key=lambda r: r.screened_fat()):
         t = r.totals()
         v = r.verdict()
-        icon = {"TRACE": "🟢", "FAT-FREE": "🟡", "REJECT": "🔴", "NO-DATA": "⚫"}[v]
-        out.append(f"| {icon} {v} | {r.title} | {g(t['fat'])} g | {g(t['sat'])} g | {g(t['chol'],1)} mg | "
-                   f"`{r._batch}` | {r.origin.split(' — ')[0]} |")
+        icon = {"TRACE": "🟢", "PASS": "✅", "REJECT": "🔴", "NO-DATA": "⚫"}[v]
+        out.append(f"| {icon} {v} | {r.title} | {course_label(r)} | {r.screened_fat():.3f} g | {g(t['sat'])} g | "
+                   f"{g(t['chol'],1)} mg | `{r._batch}` | {r.origin.split(' — ')[0]} |")
     out.append("")
     return "\n".join(out)
 
@@ -739,9 +834,9 @@ def main(argv):
     bad = [r for r in approved if r.verdict() in ("REJECT", "NO-DATA")]
     slugs = [r.slug for r in approved]
     dup = {s for s in slugs if slugs.count(s) > 1}
-    for r in sorted(approved + rejected, key=lambda r: r.totals()["fat"]):
+    for r in sorted(approved, key=lambda r: r.screened_fat()):
         t = r.totals()
-        print(f"{r.verdict():9s} {t['fat']:.3f} g/serv  {r.title}  [{r._batch}]")
+        print(f"{r.verdict():9s} {r.screened_fat():.3f}/{r.limit():g} g  {r.title}  [{r._batch}]")
     if bad or dup:
         for r in bad:
             print(f"!! APPROVED LIST CONTAINS FAILING RECIPE: {r.slug} ({r.verdict()}, {r.totals()['fat']:.3f} g) "
@@ -768,12 +863,14 @@ def main(argv):
         f.write(render_audit_log(approved, rejected))
     with open(os.path.join(OUT_AUDIT, "INGREDIENT_REGISTRY.md"), "w", encoding="utf-8") as f:
         f.write(render_registry(approved, rejected))
+    with open(os.path.join(OUT_AUDIT, "USER_DOUBLE_CHECK.md"), "w", encoding="utf-8") as f:
+        f.write(render_double_check(approved))
     # remove empty category folders
     for cat in CATEGORY_TITLES:
         d = os.path.join(OUT_APPROVED, cat)
         if not os.listdir(d):
             os.rmdir(d)
-    print(f"\nWrote {len(approved)} approved recipes, {len(rejected)} rejections.")
+    print(f"\nWrote {len(approved)} approved recipes, {len(rejected)} rejections, {len(WITHDRAWN)} withdrawn (v2).")
     return 0
 
 

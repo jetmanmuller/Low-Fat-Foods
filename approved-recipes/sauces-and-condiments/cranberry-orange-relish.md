@@ -1,56 +1,62 @@
-# Cooked Cranberry-Orange Relish
+# Orange–Cranberry Relish (from canned whole-berry sauce)
 
-> ⛔ **NEUTROPENIA HOLD (#User update, 2026-12-02).** The person this project serves has chemotherapy-induced neutropenia. Every recipe here passed a *fat* screen, but **no recipe is cleared for this patient** until their oncology care team approves it. The neutropenic food-safety screen (NFS) below is a preliminary risk screen by Agent E, cross-checked against Agent B's independent review ([`audit/NFS_CROSSCHECK.md`](../../audit/NFS_CROSSCHECK.md)). It is **not** a clinical clearance or a safety guarantee. Centers' rules differ, and the care team's rules override ours. Also ask the care team whether an ultra-low-fat diet meets calorie, protein and essential-fat needs during treatment. See [`audit/NEUTROPENIC_STANDARD.md`](../../audit/NEUTROPENIC_STANDARD.md).
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Neutropenic screen:** ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval. *(source: manual (E))*
+**Fat:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.037 g total fat** per serving · saturated fat 0.00 g · cholesterol 0.0 mg
 
-**Fat screen:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.06 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
-| **Category** | Sauces, Dressings & Condiments |
+| **Category** | Sauces, Dressings & Condiments — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 10 — 1/4 cup (~50 g) |
-| **One serving is** | 1/10 of the whole batch (≈ 59 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/10 of the whole batch (≈ 49 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.96 g of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
-| **Audited by** | Agent E (auditor), 2026-12-02 |
-| **Biggest fat contributors** | 12 oz bag cranberries (69%), 1 medium orange (25%), peel of 1 orange (20 g) (6%) |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 340 g (one 14 oz can (46%), 1 medium orange (43%), peel of 1 orange (20 g) (11%) |
 
 ## Ingredients
 
-- 12 oz bag cranberries, raw (340 g)
+- 340 g (one 14 oz can, about 1¼ cups) canned whole-berry cranberry sauce
 - 1 medium orange, flesh (131 g)
 - peel of 1 orange (20 g)
-- 1/2 cup sugars, granulated (100 g)
 
 ## Method
 
-1. Wash the orange and cranberries. Pulse them (orange peel included, seeds removed) in a food processor until coarsely chopped, then simmer with the sugar in a covered pan for 8–10 minutes, until the berries pop and it bubbles all over.
-2. Cool, then chill. Then refrigerate within 2 hours and use within 2 days (care-team leftover rule), or as the care team allows; reheat only once.
+1. Scrub the orange under running water. Pulse it (peel included, seeds removed) in a food processor until coarsely chopped. Simmer it with the canned cranberry sauce in a covered pan for 5 minutes, until it bubbles all over. No sugar is needed, because the canned sauce is already sweetened.
+2. Cool, then chill. Then refrigerate within 2 hours and use within 2 days ; reheat only once.
 
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - Neutropenia: retitled from “Fresh Cranberry-Orange Relish”.
+- User rules v2: “12 oz bag cranberries, raw (340 g)” → “340 g (one 14 oz can, about 1¼ cups) canned whole-berry cranberry sauce” (USDA `09525`).
+- User rules v2: removed 1/2 cup sugars, granulated (100 g).
+- User rules v2: retitled from “Cooked Cranberry-Orange Relish”.
 
-## Neutropenic food-safety screen (preliminary)
+## Notes
 
-Verdict: ✅ **N-OK (preliminary)** — every fresh ingredient is cooked in the method, or is a sealed canned/pasteurized product; no concern identified under the stated handling. Still needs the care team's approval.
+- Fresh cranberries are not allowed under the user's rules because berries can't be scrubbed. Canned cranberry sauce is allowed.
 
+## Food rules check (#User update, issue #1, 2026-12-03)
 
-Handling rules for this recipe:
+✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
 
-- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); wash under running water before peeling or cutting; scrub firm produce; use clean boards and knives.
+Handling:
+
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 12 oz bag cranberries, raw (340 g) | 340.0 | Cranberries, raw (`09078`) | 0.13 | 0.442 |
+| 340 g (one 14 oz can, about 1¼ cups) canned whole-berry cranberry sauce | 340.0 | Cranberry sauce, whole, canned, OCEAN SPRAY (`09525`) | 0.05 | 0.170 |
 | 1 medium orange, flesh (131 g) | 131.0 | Oranges, raw, all commercial varieties (`09200`) | 0.12 | 0.157 |
 | peel of 1 orange (20 g) | 20.0 | Orange peel, raw (`09216`) | 0.20 | 0.040 |
-| 1/2 cup sugars, granulated (100 g) | 100.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| **Whole batch** | **591** | | | **0.639** |
-| **Per serving (÷ 10)** | **≈ 59** | | | **0.064** |
+| **Whole batch** | **491** | | | **0.367** |
+| **Per serving (÷ 10)** | **≈ 49** | | | **0.037** |
 
-> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. Our screening threshold is **< 0.5 g estimated fat per serving**, borrowed from the FDA's fat-free cut-off; passing it does **not** establish eligibility for an FDA nutrient claim (21 CFR 101.62 has further conditions). Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. Brands vary: buy products whose label says **0 g total fat** *and* whose ingredient list contains **no oil, butter, cream, egg yolk, nuts, seeds, coconut, cocoa or chocolate**. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat rather than eliminating all fat.
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.
