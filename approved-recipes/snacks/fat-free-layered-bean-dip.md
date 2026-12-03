@@ -1,6 +1,8 @@
 # Layered Bean Dip
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `28c26fd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `071bdbf`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+
+> ⚠️ **Produce confirmation pending:** This page contains produce whose ease of scrubbing is uncertain. Confirm the specific produce and form with the user and oncology team before use; produce that is not easy to scrub is not allowed under the user’s rule. Washing does not sterilize it.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -32,7 +34,7 @@
 1. Warm the beans and scallions in a covered pan (or microwave) for 2–3 minutes, until steaming, then spread in a small dish. Stir lime into the yogurt and spread on top.
 2. Top with the salsa (jarred, shelf-stable only). Serve with steamed, chilled carrot and green-bean sticks. Raw dippers only if the care team allows washed raw produce; never raw bell pepper.
 
-**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 8 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 
@@ -55,12 +57,13 @@
 
 - 1/2 cup salsa — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
 - 1/2 cup plain nonfat Greek yogurt — other ingredient: live-culture yogurt is restricted by some neutropenia diets
-- 2 Tbsp sliced scallions — borderline produce: remove the outer layer and rinse; leafy tops are hard to scrub
+- 2 Tbsp sliced scallions — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
 
 Handling:
 
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Scallions (A103):** remove the outer layer and root, then rinse the bulb and the hollow green tops under running water, rubbing them with clean hands. Whether this counts as 'easy to scrub' is on the double-check list.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 

@@ -1,6 +1,6 @@
 # Banana-Strawberry 'Nice Cream'
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `28c26fd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `071bdbf`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -33,7 +33,7 @@ Soft-serve texture from frozen fruit alone — no cocoa, no whipped topping.
 2. Simmer the canned strawberries in a small covered pan for 5 minutes, until they collapse and bubble; chill. Blend the bananas, cooked strawberries, milk and vanilla, scraping down often, until it looks like soft-serve.
 3. Eat immediately, or freeze 30 minutes for a firmer scoop. Divide into 3 portions.
 
-**How to portion (A82):** this makes 3 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/3 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 3 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/3 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 3 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Why it tastes good with so little fat
 

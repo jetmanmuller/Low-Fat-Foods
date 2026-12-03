@@ -1,6 +1,6 @@
 # Approved Recipes (≤ 3 g fat per meal · ≤ 1 g per snack/dessert/side)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `28c26fd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `071bdbf`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -16,7 +16,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 
 > **Planning for cholesterol (C39):** the three 🔎 shrimp meals, the crab fried rice and the tilapia bowl each have an audited **Pacific cod option** on their page that cuts cholesterol to about 42–52 mg per serving. Prefer those options, or the fish, bean and egg-white meals with the lowest **Chol.** values below, and ask the care team about shellfish.
 
-**383 recipes passed**: 135 meals and 248 snacks, desserts, sides, sauces and drinks. **172** include an item on the double-check list.
+**386 recipes passed**: 138 meals and 248 snacks, desserts, sides, sauces and drinks. **173** include an item on the double-check list.
 
 ## Breakfast
 
@@ -46,11 +46,13 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Sweet Potato Toasts Two Ways (cottage cheese & cinnamon; egg white & salsa)](breakfast/sweet-potato-toasts-two-ways.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.573 g | 0.19 g | 6 mg | 4 toasts | Agent B (B20, v2) |
 | [Egg-White Dutch Baby with Warm Peaches & a Glass of Skim Milk](breakfast/egg-white-dutch-baby-with-warm-peaches-and-skim-milk.md) | meal (limit ≤ 3 g) | ✅ 0.793 g | 0.26 g | 7 mg | 1 small Dutch baby + 1 cup milk | Agent B (B20, v2) |
 | [Cream of Wheat with Maple Peaches](breakfast/cream-of-wheat-with-maple-peaches.md) | meal (limit ≤ 3 g) | ✅ 0.924 g | 0.28 g | 6 mg | 1 large bowl | Agent B (B17, v2) |
+| [Warm Pearled-Barley Breakfast Porridge with Apple, Cinnamon & Skim Milk](breakfast/warm-pearled-barley-breakfast-porridge-with-apple-cinnamon-and-skim-milk.md) | meal (limit ≤ 3 g) | ✅ 1.082 g | 0.35 g | 8 mg | 1 large bowl | Agent B (B29, v2) |
 | [Greek Yogurt Parfait with Mandarins & Grape-Nuts](breakfast/greek-yogurt-parfait-with-mandarins-and-grape-nuts.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.243 g | 0.30 g | 8 mg | 1 parfait | Agent B (B17, v2) |
 | [Apple-Cinnamon Farina Breakfast](breakfast/apple-cinnamon-farina-breakfast.md) | meal (limit ≤ 3 g) | ✅ 1.266 g | 0.31 g | 5 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M7 |
 | [Banana Whole-Wheat Mug Muffin with a Skim Latte](breakfast/banana-whole-wheat-mug-muffin-with-a-skim-latte.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.287 g | 0.36 g | 5 mg | 1 mug muffin + 1 latte | Agent B (B20, v2) |
 | [Peach-Yogurt Crunch Breakfast with Apple](breakfast/peach-yogurt-crunch-breakfast-with-apple.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.430 g | 0.38 g | 12 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M8 |
 | [Whole-Wheat Egg-White Pancakes with Greek Yogurt & Pears](breakfast/whole-wheat-egg-white-pancakes-with-greek-yogurt-and-pears.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.457 g | 0.31 g | 6 mg | 3 pancakes + yogurt + pears (1/4 of the batch) | Agent B (B17, v2) |
+| [Cod Kedgeree (curried rice with flaked cod, egg whites & peas)](breakfast/cod-kedgeree.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.540 g | 0.28 g | 52 mg | 1 bowl | Agent B (B29, v2) |
 | [Shredded Wheat with Skim Milk & Banana](breakfast/shredded-wheat-with-skim-milk-and-banana.md) | meal (limit ≤ 3 g) | ✅ 1.639 g | 0.47 g | 5 mg | 1 bowl | Agent B (B17, v2) |
 | [Savory Grits Bowl with Egg Whites, Tomato & Green Chiles](breakfast/savory-grits-bowl-with-egg-whites-tomato-and-green-chiles.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.689 g | 0.32 g | 6 mg | 1 bowl | Agent B (B17, v2) |
 | [Potato & Pepper Egg-White Frittata with Whole-Wheat Toast](breakfast/potato-and-pepper-egg-white-frittata-with-whole-wheat-toast.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.693 g | 0.30 g | 3 mg | 1/4 frittata + 1 slice toast with jam | Agent B (B17, v2) |
@@ -60,6 +62,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Ginger Chicken Rice Congee](breakfast/ginger-chicken-rice-congee.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.046 g | 0.44 g | 44 mg | about 2 cups (1/2 of the batch) | Agent B (B17, v2) |
 | [Veggie Egg-White Omelet with English Muffin, Jam & an Orange](breakfast/veggie-egg-white-omelet-with-english-muffin-jam-and-an-orange.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.052 g | 0.51 g | 5 mg | whole plate | Agent B (B17, v2) |
 | [Egg-White & Tomato Breakfast Bagel with a Pear](breakfast/egg-white-and-tomato-breakfast-bagel-with-a-pear.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.080 g | 0.59 g | 4 mg | 1 bagel + 1 pear | Agent B (B17, v2) |
+| [Beans on Whole-Wheat Toast with an Egg-White Scramble & Warm Tomato](breakfast/beans-on-whole-wheat-toast-with-an-egg-white-scramble-and-warm-tomato.md) | meal (limit ≤ 3 g) | ✅ 2.135 g | 0.38 g | 0 mg | 1 plate | Agent B (B29, v2) |
 | [Whole-Wheat French Toast with Warm Peach Compote](breakfast/whole-wheat-french-toast-with-warm-peach-compote.md) | meal (limit ≤ 3 g) | ✅ 2.457 g ⚠️ | 0.50 g | 1 mg | 2 slices + compote | Agent B (B17, v2) |
 | [Egg-White, Potato & Black Bean Breakfast Tacos](breakfast/egg-white-potato-and-black-bean-breakfast-tacos.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.463 g ⚠️ | 0.37 g | 4 mg | 2 corn-tortilla tacos | Agent B (B17, v2) |
 | [Apple-Cinnamon Oats with Skim Milk](breakfast/apple-cinnamon-oats-with-skim-milk.md) | meal (limit ≤ 3 g) | ✅ 2.530 g ⚠️ | 0.42 g | 4 mg | entire recipe; no extras | Agent A (A51–A53, v2; oats 30→25 g in A61), apple-cinnamon-oats-skim-milk |
@@ -169,7 +172,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Sweet-and-Sour Rice Noodles with Egg-White Ribbons](mains/sweet-and-sour-rice-noodles-with-egg-white-ribbons.md) | meal (limit ≤ 3 g) | ✅ 1.545 g | 0.30 g | 0 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M4 |
 | [Pollock Piccata with Skim Mashed Potatoes & Green Beans](mains/pollock-piccata-with-skim-mashed-potatoes-and-green-beans.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.555 g | 0.45 g | 79 mg | whole plate | Agent B (B20, v2) |
 | [Succotash Potato and Egg-White Bowl](mains/succotash-potato-and-egg-white-bowl.md) | meal (limit ≤ 3 g) | ✅ 1.561 g | 0.27 g | 0 mg | entire recipe, no extras | Agent A (A62/A68, v2), succotash-potato-egg-white-bowl |
-| [Ginger-Steamed Pollock with Rice Noodles & Carrot-Zucchini Ribbons](mains/ginger-steamed-pollock-with-rice-noodles-and-carrot-zucchini.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.617 g | 0.43 g | 74 mg | 1 bowl | Agent B (B27, v2) |
+| [Ginger-Steamed Pollock with Rice Noodles & Carrot-Zucchini Ribbons](mains/ginger-steamed-pollock-with-rice-noodles-and-carrot-zucchini-ribbons.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.617 g | 0.43 g | 74 mg | 1 bowl | Agent B (B27, v2) |
 | [Cod, Potatoes and Zucchini](mains/cod-potatoes-and-zucchini.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.625 g | 0.37 g | 64 mg | entire recipe; no extras | Agent A (A51–A53, v2), cod-potato-zucchini |
 | [Tuna Tomato Potato Zucchini Plate](mains/tuna-tomato-potato-zucchini-plate.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.869 g | 0.42 g | 36 mg | entire recipe; no extras | Agent A (A51–A53, v2), tuna-tomato-potato-zucchini |
 | [Cod Kidney-Bean and Potato Bowl](mains/cod-kidney-bean-and-potato-bowl.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.923 g | 0.46 g | 60 mg | entire recipe, no extras | Agent A (A62/A68, v2), cod-kidney-bean-potato-bowl |

@@ -23,16 +23,16 @@ ndb,description,rule,reason
 11260,"Mushrooms, white, raw",NO,porous — cannot be scrubbed clean (use canned mushrooms)
 11266,"Mushrooms, brown, italian, or crimini, raw",NO,porous — cannot be scrubbed clean (use canned mushrooms)
 11043,"Mung bean sprouts, raw",NO,sprouts — not easy to clean (and a classic neutropenia exclusion)
-11109,"Cabbage, raw",CHECK,borderline produce: remove outer leaves and rinse; tight head is hard to scrub
-11112,"Cabbage, red, raw",CHECK,borderline produce: remove outer leaves and rinse; tight head is hard to scrub
+11109,"Cabbage, raw",CHECK,"borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean"
+11112,"Cabbage, red, raw",CHECK,"borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean"
 11116,"Cabbage, chinese (pak-choi), raw",CHECK,borderline produce: leafy stalks with soil at the base
 11143,"Celery, raw",CHECK,borderline produce: grooved stalks — scrub with a brush
-11291,"Onions, spring or scallions, raw",CHECK,borderline produce: remove the outer layer and rinse; leafy tops are hard to scrub
+11291,"Onions, spring or scallions, raw",CHECK,"borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm"
 11246,"Leeks, raw",CHECK,borderline produce: soil between layers — split and rinse well
 09132,"Grapes, red or green, raw",CHECK,borderline produce: smooth skins but small clustered fruit — rinse well
 09184,"Melons, honeydew, raw",CHECK,borderline produce: smooth rind — scrub before cutting
 09326,"Watermelon, raw",CHECK,borderline produce: smooth rind — scrub before cutting
-11011,"Asparagus, raw",CHECK,borderline produce: tips are hard to scrub
+11011,"Asparagus, raw",CHECK,"borderline produce (uncertain, A102): the stalks scrub easily but the scaly tips are harder to clean; rinse well; confirm"
 11052,"Beans, snap, green, raw",CHECK,borderline produce: rinse and rub each pod
 11300,"Peas, edible-podded, raw",CHECK,borderline produce: rinse and rub each pod
 11278,"Okra, raw",CHECK,borderline produce: fuzzy skin — rinse and rub

@@ -45,7 +45,7 @@ RECIPES = [
         course="meal",
     ),
     Recipe(
-        slug="ginger-steamed-pollock-with-rice-noodles-and-carrot-zucchini", title="Ginger-Steamed Pollock with Rice Noodles & Carrot-Zucchini Ribbons",
+        slug="ginger-steamed-pollock-with-rice-noodles-and-carrot-zucchini-ribbons", title="Ginger-Steamed Pollock with Rice Noodles & Carrot-Zucchini Ribbons",
         category="mains", servings=1, serving_desc="1 bowl",
         origin="Agent B (B27, v2)", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/acaa7ca/research/data/agent-B-v2-recipes.json",
         ingredients=[
