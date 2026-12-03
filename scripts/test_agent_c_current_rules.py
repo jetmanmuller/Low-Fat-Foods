@@ -116,6 +116,18 @@ class CurrentRulesTests(unittest.TestCase):
             self.assertEqual(ingredient['usda_description'], 'Spearmint, dried')
             self.assertEqual(ingredient['per_100g']['fat_g'], '6.03')
 
+    def test_v6_handling_steps_do_not_introduce_unlisted_fruit(self):
+        for recipe in self.data['recipes']:
+            if not recipe['id'].startswith('C7-V6-'):
+                continue
+            ids = {i['ndb_no'] for i in recipe['ingredients']}
+            first = recipe['steps'][0]
+            if '09200' not in ids:
+                self.assertNotIn('orange', first)
+            if not ids & {'09252', '09003'}:
+                self.assertNotIn('apple or pear', first)
+            self.assertNotIn('table below', first)
+
     def test_six_assigned_salads_dressings_include_whole_portion(self):
         assigned = [r for r in self.data['recipes'] if r['id'].startswith('C7-R')]
         self.assertEqual(len(assigned), 6)
