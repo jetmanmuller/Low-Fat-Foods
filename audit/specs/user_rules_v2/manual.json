@@ -533,5 +533,15 @@
  },
  "cabbage-green-bean-soup": {
   "flavor": "Simmering cabbage with onion builds a sweet broth. The measured vinegar and pepper are simmered in; use only the listed amounts (D75)."
+ },
+ "egg-drop-soup-cup-with-creamed-corn": {
+  "notes": [
+   "Sodium (B32): the proposer estimates about 855 mg per serving from generic USDA data, mostly from the broth and tamari. E does not audit sodium."
+  ]
+ },
+ "english-muffin-mini-pizza": {
+  "notes": [
+   "The other half of the muffin is not part of this snack. Keep it sealed for another day; eating it adds about 0.5 g fat (B32)."
+  ]
  }
 }
