@@ -17,15 +17,34 @@ Use only whole, unblemished, easy-to-scrub produce as in the user update (here: 
 5. **Apple-cinnamon oats with skim milk — ~2.290 g.** Dry plain oats 30 g (08120, 6.52); pasteurized skim milk 200 g (01085, 0.08); apple with skin 100 g (09003, 0.17); ground cinnamon 0.3 g (02010, 1.24); drinking water 150 g. Simmer diced apple and oats in water until fully cooked, stir in milk and cinnamon and heat through. This is a breakfast meal, not a ≤1 g snack; suitability of oats and whole grains should be confirmed if the care team advises a special fiber restriction.
 6. **Black bean and potato tomato chili with rice — ~2.054 g.** Dry black beans 70 g (16014, 1.42); dry white rice 40 g (20044, 0.66); no-salt-added canned tomato in juice 200 g (11885, 0.25); raw potato 150 g (11352, 0.09); onion 50 g (11282, 0.10); cumin 0.5 g (02014, 22.27); water 300 g for stew, plus separate preparation water for beans and rice (drained/discarded). Sort/soak beans, discard soaking water and boil in fresh water until tender. Cook rice separately and drain. Simmer chopped potato, onion, tomato, cumin and 300 g water until potatoes are tender, add all cooked beans and heat through; serve over all the cooked rice. Do not substitute canned beans without recalculating.
 
+7. **Tuna, tomato, potato and zucchini plate — ~2.869 g.** Drained canned light tuna in water 100 g (15121, 0.96); raw skin-on potato 250 g (11352, 0.09); raw tomato 150 g (11529, 0.20); raw zucchini 120 g (11477, 0.32); olive oil exactly 1 g (04053, 100); water 150 g. Simmer potato and zucchini in measured water until tender; gently warm the drained canned tuna and tomato with the precisely weighed oil and combine. This has a **small margin** under 3 g and product composition varies. Ask the care team about canned tuna, sodium and mercury, and use product-specific unrounded fat values where possible.
+
 ## Snacks and desserts — 1 g total fat or less, estimated
 
-7. **Peach-cinnamon yogurt cup — ~0.353 g.** Plain pasteurized nonfat regular yogurt 170 g (01118, 0.18); canned peaches **including juice** 150 g (09238, 0.03); cinnamon 0.2 g (02010, 1.24). Briefly simmer peaches and cinnamon, cool promptly, then mix with yogurt. Verify product pasteurization and the care team's policy on cultured dairy.
-8. **Warm apple and milk — ~0.406 g.** Apple with skin 180 g (09003, 0.17); pasteurized skim milk 120 g (01085, 0.08); cinnamon 0.3 g (02010, 1.24); water 80 g. Simmer diced apple and cinnamon in water until tender; serve with measured milk. Entire amount is one snack.
-9. **Egg-white potato-tomato bowl — ~0.590 g.** Pasteurized egg white 150 g (generic fresh egg white proxy 01124, 0.17); raw potato 150 g (11352, 0.09); raw tomato 100 g (11529, 0.20); water 150 g. Simmer diced vegetables until tender. Add pasteurized egg whites, stir and cook until the egg dish reaches **160°F** throughout using a thermometer; eat the entire portion. Product fat and safe preparation must be checked.
+8. **Peach-cinnamon yogurt cup — ~0.353 g.** Plain pasteurized nonfat regular yogurt 170 g (01118, 0.18); canned peaches **including juice** 150 g (09238, 0.03); cinnamon 0.2 g (02010, 1.24). Briefly simmer peaches and cinnamon, cool promptly, then mix with yogurt. Verify product pasteurization and the care team's policy on cultured dairy.
+9. **Warm apple and milk — ~0.406 g.** Apple with skin 180 g (09003, 0.17); pasteurized skim milk 120 g (01085, 0.08); cinnamon 0.3 g (02010, 1.24); water 80 g. Simmer diced apple and cinnamon in water until tender; serve with measured milk. Entire amount is one snack.
+10. **Egg-white potato-tomato bowl — ~0.590 g.** Pasteurized egg white 150 g (generic fresh egg white proxy 01124, 0.17); raw potato 150 g (11352, 0.09); raw tomato 100 g (11529, 0.20); water 150 g. Simmer diced vegetables until tender. Add pasteurized egg whites, stir and cook until the egg dish reaches **160°F** throughout using a thermometer; eat the entire portion. Product fat and safe preparation must be checked.
+
+## Estimated saturated fat and cholesterol
+
+The [machine-readable specs](data/agent-a-v2-recipes.json) include every weight, food identifier, method, and a dish-specific double-check list. These are generic SR28 estimates, not laboratory measurements; a missing underlying value must not be assumed zero.
+
+| Dish | Total fat g | Saturated fat g | Cholesterol mg |
+|---|---:|---:|---:|
+| Lentil-rice stew | 2.045 | 0.382 | 0 |
+| White bean pasta | 2.061 | 0.428 | 0 |
+| Chicken rice | 2.796 | 0.541 | 44.8 |
+| Cod potato | 1.625 | 0.369 | 64.5 |
+| Apple oats | 2.290 | 0.474 | 4.0 |
+| Black bean chili rice | 2.054 | 0.462 | 0 |
+| Tuna potato | 2.869 | 0.554 | 36.0 |
+| Peach yogurt snack | 0.353 | 0.204 | 3.4 |
+| Apple milk snack | 0.406 | 0.119 | 2.4 |
+| Egg-white potato snack | 0.590 | 0.066 | 0 |
 
 ## Ingredients to double-check with the care team
 
-These are **not extra project bans**; the user asked us to assume ingredients are permitted while flagging especially relevant ones. Ask about (1) dry lentils/beans, oats and other fiber-rich foods, especially with digestive symptoms; (2) chicken, cod and eggs, including temperature, purchase and cross-contamination precautions; (3) pasteurized yogurt with live cultures and pasteurized milk; (4) whole tomatoes/zucchini versus firm scrubbed produce, plus onion and garlic, and whether the team considers them easy enough to clean; (5) peppery/acidic tomato and citrus if mouth sores are present; and (6) local drinking water, storage/leftover rules, allergies, sodium and any treatment-specific food interactions. Avoid interpreting the user's broad permission as a guarantee that raw or undercooked animal foods or unpasteurized products are safe; these candidates intentionally use proper cooking and pasteurized dairy. A food thermometer should be used for safety temperatures.
+These are **not extra project bans**; the user asked us to assume ingredients are permitted while flagging especially relevant ones. Ask about (1) dry lentils/beans, oats and other fiber-rich foods, especially with digestive symptoms; (2) chicken, cod, canned tuna and eggs, including tuna mercury exposure, including temperature, purchase and cross-contamination precautions; (3) pasteurized yogurt with live cultures and pasteurized milk; (4) whole tomatoes/zucchini versus firm scrubbed produce, plus onion and garlic, and whether the team considers them easy enough to clean; (5) peppery/acidic tomato and citrus if mouth sores are present; and (6) local drinking water, storage/leftover rules, allergies, sodium and any treatment-specific food interactions. Avoid interpreting the user's broad permission as a guarantee that raw or undercooked animal foods or unpasteurized products are safe; these candidates intentionally use proper cooking and pasteurized dairy. A food thermometer should be used for safety temperatures.
 
 ## Sources and calculations
 

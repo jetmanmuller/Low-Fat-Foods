@@ -1,0 +1,547 @@
+[
+  {
+    "id": "cumin-lentil-rice-vegetable-stew",
+    "name": "Cumin lentil-rice vegetable stew",
+    "group": "updated_v2",
+    "category": "meal",
+    "serves": 1,
+    "serving": "entire recipe; no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "16069",
+        "sr28_description": "Lentils, raw",
+        "grams": 70,
+        "fat_g_per_100g": 1.06
+      },
+      {
+        "ndb": "20044",
+        "sr28_description": "Rice, white, long-grain, regular, raw, enriched",
+        "grams": 50,
+        "fat_g_per_100g": 0.66
+      },
+      {
+        "ndb": "11529",
+        "sr28_description": "Tomatoes, red, ripe, raw, year round average",
+        "grams": 150,
+        "fat_g_per_100g": 0.2
+      },
+      {
+        "ndb": "11477",
+        "sr28_description": "Squash, summer, zucchini, includes skin, raw",
+        "grams": 100,
+        "fat_g_per_100g": 0.32
+      },
+      {
+        "ndb": "11124",
+        "sr28_description": "Carrots, raw",
+        "grams": 80,
+        "fat_g_per_100g": 0.24
+      },
+      {
+        "ndb": "11282",
+        "sr28_description": "Onions, raw",
+        "grams": 50,
+        "fat_g_per_100g": 0.1
+      },
+      {
+        "ndb": "02014",
+        "sr28_description": "Spices, cumin seed",
+        "grams": 0.5,
+        "fat_g_per_100g": 22.27
+      },
+      {
+        "ndb": "14411",
+        "sr28_description": "Beverages, water, tap, drinking",
+        "grams": 600,
+        "fat_g_per_100g": 0.0
+      }
+    ],
+    "method": [
+      "Simmer sorted, rinsed lentils, diced washed vegetables and cumin in water; add rice in time to cook everything until tender. Eat all."
+    ],
+    "double_check": [
+      "dry lentils and their fiber",
+      "onion",
+      "cumin"
+    ],
+    "estimated_total_fat_g_per_serving": 2.0454,
+    "estimated_saturated_fat_g_per_serving": 0.3821,
+    "estimated_cholesterol_mg_per_serving": 0.0,
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+  },
+  {
+    "id": "white-bean-tomato-zucchini-pasta",
+    "name": "White bean tomato-zucchini pasta",
+    "group": "updated_v2",
+    "category": "meal",
+    "serves": 1,
+    "serving": "entire recipe; no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "16049",
+        "sr28_description": "Beans, white, mature seeds, raw",
+        "grams": 60,
+        "fat_g_per_100g": 0.85
+      },
+      {
+        "ndb": "20120",
+        "sr28_description": "Pasta, dry, enriched",
+        "grams": 60,
+        "fat_g_per_100g": 1.51
+      },
+      {
+        "ndb": "11529",
+        "sr28_description": "Tomatoes, red, ripe, raw, year round average",
+        "grams": 150,
+        "fat_g_per_100g": 0.2
+      },
+      {
+        "ndb": "11477",
+        "sr28_description": "Squash, summer, zucchini, includes skin, raw",
+        "grams": 100,
+        "fat_g_per_100g": 0.32
+      },
+      {
+        "ndb": "11215",
+        "sr28_description": "Garlic, raw",
+        "grams": 5,
+        "fat_g_per_100g": 0.5
+      },
+      {
+        "ndb": "14411",
+        "sr28_description": "Beverages, water, tap, drinking",
+        "grams": 200,
+        "fat_g_per_100g": 0.0
+      }
+    ],
+    "method": [
+      "Soak beans, discard water and boil in fresh preparation water until tender; cook and drain pasta separately. Simmer chopped vegetables and garlic in 200 g measured sauce water until tender, add all beans and pasta, heat through."
+    ],
+    "double_check": [
+      "dry beans and their fiber",
+      "garlic"
+    ],
+    "estimated_total_fat_g_per_serving": 2.061,
+    "estimated_saturated_fat_g_per_serving": 0.4281,
+    "estimated_cholesterol_mg_per_serving": 0.0,
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+  },
+  {
+    "id": "chicken-rice-vegetables",
+    "name": "Chicken rice and vegetables",
+    "group": "updated_v2",
+    "category": "meal",
+    "serves": 1,
+    "serving": "entire recipe; no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "05314",
+        "sr28_description": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, with added solution, raw",
+        "grams": 70,
+        "fat_g_per_100g": 3.0
+      },
+      {
+        "ndb": "20044",
+        "sr28_description": "Rice, white, long-grain, regular, raw, enriched",
+        "grams": 40,
+        "fat_g_per_100g": 0.66
+      },
+      {
+        "ndb": "11124",
+        "sr28_description": "Carrots, raw",
+        "grams": 100,
+        "fat_g_per_100g": 0.24
+      },
+      {
+        "ndb": "11477",
+        "sr28_description": "Squash, summer, zucchini, includes skin, raw",
+        "grams": 60,
+        "fat_g_per_100g": 0.32
+      },
+      {
+        "ndb": "14411",
+        "sr28_description": "Beverages, water, tap, drinking",
+        "grams": 300,
+        "fat_g_per_100g": 0.0
+      }
+    ],
+    "method": [
+      "Simmer rice and diced vegetables in measured water until cooked. Separately cook chicken without oil to 165 F by thermometer. Eat whole amount."
+    ],
+    "double_check": [
+      "chicken cross-contamination and safe cooking; actual fat depends on product",
+      "near 3 g estimate, obtain unrounded actual chicken data"
+    ],
+    "estimated_total_fat_g_per_serving": 2.796,
+    "estimated_saturated_fat_g_per_serving": 0.5409,
+    "estimated_cholesterol_mg_per_serving": 44.8,
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+  },
+  {
+    "id": "cod-potato-zucchini",
+    "name": "Cod, potatoes and zucchini",
+    "group": "updated_v2",
+    "category": "meal",
+    "serves": 1,
+    "serving": "entire recipe; no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "15015",
+        "sr28_description": "Fish, cod, Atlantic, raw",
+        "grams": 150,
+        "fat_g_per_100g": 0.67
+      },
+      {
+        "ndb": "11352",
+        "sr28_description": "Potatoes, flesh and skin, raw",
+        "grams": 250,
+        "fat_g_per_100g": 0.09
+      },
+      {
+        "ndb": "11477",
+        "sr28_description": "Squash, summer, zucchini, includes skin, raw",
+        "grams": 100,
+        "fat_g_per_100g": 0.32
+      },
+      {
+        "ndb": "11282",
+        "sr28_description": "Onions, raw",
+        "grams": 50,
+        "fat_g_per_100g": 0.1
+      },
+      {
+        "ndb": "11215",
+        "sr28_description": "Garlic, raw",
+        "grams": 5,
+        "fat_g_per_100g": 0.5
+      },
+      {
+        "ndb": "14411",
+        "sr28_description": "Beverages, water, tap, drinking",
+        "grams": 250,
+        "fat_g_per_100g": 0.0
+      }
+    ],
+    "method": [
+      "Simmer diced potato, zucchini, onion and garlic in measured water until tender. Separately bake cod without oil until 145 F by thermometer. Serve with all vegetables and liquid."
+    ],
+    "double_check": [
+      "fish type, safe preparation and product fat",
+      "onion and garlic"
+    ],
+    "estimated_total_fat_g_per_serving": 1.625,
+    "estimated_saturated_fat_g_per_serving": 0.3685,
+    "estimated_cholesterol_mg_per_serving": 64.5,
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+  },
+  {
+    "id": "apple-cinnamon-oats-skim-milk",
+    "name": "Apple-cinnamon oats with skim milk",
+    "group": "updated_v2",
+    "category": "meal",
+    "serves": 1,
+    "serving": "entire recipe; no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "08120",
+        "sr28_description": "Cereals, oats, regular and quick, not fortified, dry",
+        "grams": 30,
+        "fat_g_per_100g": 6.52
+      },
+      {
+        "ndb": "01085",
+        "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+        "grams": 200,
+        "fat_g_per_100g": 0.08
+      },
+      {
+        "ndb": "09003",
+        "sr28_description": "Apples, raw, with skin",
+        "grams": 100,
+        "fat_g_per_100g": 0.17
+      },
+      {
+        "ndb": "02010",
+        "sr28_description": "Spices, cinnamon, ground",
+        "grams": 0.3,
+        "fat_g_per_100g": 1.24
+      },
+      {
+        "ndb": "14411",
+        "sr28_description": "Beverages, water, tap, drinking",
+        "grams": 150,
+        "fat_g_per_100g": 0.0
+      }
+    ],
+    "method": [
+      "Simmer oats and diced apple in water until cooked, stir in pasteurized skim milk and cinnamon and heat through."
+    ],
+    "double_check": [
+      "oats/fiber tolerance",
+      "pasteurized milk"
+    ],
+    "estimated_total_fat_g_per_serving": 2.2897,
+    "estimated_saturated_fat_g_per_serving": 0.474,
+    "estimated_cholesterol_mg_per_serving": 4.0,
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+  },
+  {
+    "id": "black-bean-potato-tomato-chili-rice",
+    "name": "Black bean potato tomato chili with rice",
+    "group": "updated_v2",
+    "category": "meal",
+    "serves": 1,
+    "serving": "entire recipe; no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "16014",
+        "sr28_description": "Beans, black, mature seeds, raw",
+        "grams": 70,
+        "fat_g_per_100g": 1.42
+      },
+      {
+        "ndb": "20044",
+        "sr28_description": "Rice, white, long-grain, regular, raw, enriched",
+        "grams": 40,
+        "fat_g_per_100g": 0.66
+      },
+      {
+        "ndb": "11885",
+        "sr28_description": "Tomatoes, red, ripe, canned, packed in tomato juice, no salt added",
+        "grams": 200,
+        "fat_g_per_100g": 0.25
+      },
+      {
+        "ndb": "11352",
+        "sr28_description": "Potatoes, flesh and skin, raw",
+        "grams": 150,
+        "fat_g_per_100g": 0.09
+      },
+      {
+        "ndb": "11282",
+        "sr28_description": "Onions, raw",
+        "grams": 50,
+        "fat_g_per_100g": 0.1
+      },
+      {
+        "ndb": "02014",
+        "sr28_description": "Spices, cumin seed",
+        "grams": 0.5,
+        "fat_g_per_100g": 22.27
+      },
+      {
+        "ndb": "14411",
+        "sr28_description": "Beverages, water, tap, drinking",
+        "grams": 300,
+        "fat_g_per_100g": 0.0
+      }
+    ],
+    "method": [
+      "Soak and boil dry beans until tender; discard soaking and preparation water. Cook and drain rice separately. Simmer vegetables, tomatoes, cumin and 300 g water until tender; add all beans, heat through and serve over all rice."
+    ],
+    "double_check": [
+      "dry beans and fiber tolerance",
+      "onion",
+      "canned tomatoes acidity"
+    ],
+    "estimated_total_fat_g_per_serving": 2.0543,
+    "estimated_saturated_fat_g_per_serving": 0.4624,
+    "estimated_cholesterol_mg_per_serving": 0.0,
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+  },
+  {
+    "id": "peach-cinnamon-yogurt",
+    "name": "Peach-cinnamon yogurt cup",
+    "group": "updated_v2",
+    "category": "snack",
+    "serves": 1,
+    "serving": "entire recipe; no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "01118",
+        "sr28_description": "Yogurt, plain, skim milk, 13 grams protein per 8 ounce",
+        "grams": 170,
+        "fat_g_per_100g": 0.18
+      },
+      {
+        "ndb": "09238",
+        "sr28_description": "Peaches, canned, juice pack, solids and liquids",
+        "grams": 150,
+        "fat_g_per_100g": 0.03
+      },
+      {
+        "ndb": "02010",
+        "sr28_description": "Spices, cinnamon, ground",
+        "grams": 0.2,
+        "fat_g_per_100g": 1.24
+      }
+    ],
+    "method": [
+      "Briefly simmer peaches with juice and cinnamon, cool promptly and mix with pasteurized nonfat yogurt."
+    ],
+    "double_check": [
+      "pasteurized live-culture yogurt",
+      "canned peaches including liquid"
+    ],
+    "estimated_total_fat_g_per_serving": 0.3535,
+    "estimated_saturated_fat_g_per_serving": 0.2039,
+    "estimated_cholesterol_mg_per_serving": 3.4,
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+  },
+  {
+    "id": "warm-apple-and-milk",
+    "name": "Warm apple and milk",
+    "group": "updated_v2",
+    "category": "snack",
+    "serves": 1,
+    "serving": "entire recipe; no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "09003",
+        "sr28_description": "Apples, raw, with skin",
+        "grams": 180,
+        "fat_g_per_100g": 0.17
+      },
+      {
+        "ndb": "01085",
+        "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+        "grams": 120,
+        "fat_g_per_100g": 0.08
+      },
+      {
+        "ndb": "02010",
+        "sr28_description": "Spices, cinnamon, ground",
+        "grams": 0.3,
+        "fat_g_per_100g": 1.24
+      },
+      {
+        "ndb": "14411",
+        "sr28_description": "Beverages, water, tap, drinking",
+        "grams": 80,
+        "fat_g_per_100g": 0.0
+      }
+    ],
+    "method": [
+      "Simmer diced apple and cinnamon in measured water until tender; serve with measured pasteurized skim milk."
+    ],
+    "double_check": [
+      "pasteurized milk"
+    ],
+    "estimated_total_fat_g_per_serving": 0.4057,
+    "estimated_saturated_fat_g_per_serving": 0.1186,
+    "estimated_cholesterol_mg_per_serving": 2.4,
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+  },
+  {
+    "id": "egg-white-potato-tomato-bowl",
+    "name": "Egg-white potato tomato bowl",
+    "group": "updated_v2",
+    "category": "snack",
+    "serves": 1,
+    "serving": "entire recipe; no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "01124",
+        "sr28_description": "Egg, white, raw, fresh",
+        "grams": 150,
+        "fat_g_per_100g": 0.17
+      },
+      {
+        "ndb": "11352",
+        "sr28_description": "Potatoes, flesh and skin, raw",
+        "grams": 150,
+        "fat_g_per_100g": 0.09
+      },
+      {
+        "ndb": "11529",
+        "sr28_description": "Tomatoes, red, ripe, raw, year round average",
+        "grams": 100,
+        "fat_g_per_100g": 0.2
+      },
+      {
+        "ndb": "14411",
+        "sr28_description": "Beverages, water, tap, drinking",
+        "grams": 150,
+        "fat_g_per_100g": 0.0
+      }
+    ],
+    "method": [
+      "Simmer diced potato and tomato until tender, add pasteurized egg white and cook until dish reaches 160 F by thermometer."
+    ],
+    "double_check": [
+      "egg product pasteurization, 160 F and actual composition",
+      "tomato acidity"
+    ],
+    "estimated_total_fat_g_per_serving": 0.59,
+    "estimated_saturated_fat_g_per_serving": 0.0655,
+    "estimated_cholesterol_mg_per_serving": 0.0,
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+  },
+  {
+    "id": "tuna-tomato-potato-zucchini",
+    "name": "Tuna tomato potato zucchini plate",
+    "group": "updated_v2",
+    "category": "meal",
+    "serves": 1,
+    "serving": "entire recipe; no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "15121",
+        "sr28_description": "Fish, tuna, light, canned in water, drained solids",
+        "grams": 100,
+        "fat_g_per_100g": 0.96
+      },
+      {
+        "ndb": "11352",
+        "sr28_description": "Potatoes, flesh and skin, raw",
+        "grams": 250,
+        "fat_g_per_100g": 0.09
+      },
+      {
+        "ndb": "11529",
+        "sr28_description": "Tomatoes, red, ripe, raw, year round average",
+        "grams": 150,
+        "fat_g_per_100g": 0.2
+      },
+      {
+        "ndb": "11477",
+        "sr28_description": "Squash, summer, zucchini, includes skin, raw",
+        "grams": 120,
+        "fat_g_per_100g": 0.32
+      },
+      {
+        "ndb": "04053",
+        "sr28_description": "Oil, olive, salad or cooking",
+        "grams": 1,
+        "fat_g_per_100g": 100.0
+      },
+      {
+        "ndb": "14411",
+        "sr28_description": "Beverages, water, tap, drinking",
+        "grams": 150,
+        "fat_g_per_100g": 0.0
+      }
+    ],
+    "method": [
+      "Simmer diced potato and zucchini in measured water until tender; gently warm drained canned tuna and tomato with exactly 1 g olive oil, and combine. Eat the full dish."
+    ],
+    "double_check": [
+      "canned tuna mercury and sodium; product actual fat",
+      "1 g oil must be accurately weighed; raw tuna is not implied"
+    ],
+    "estimated_total_fat_g_per_serving": 2.869,
+    "estimated_saturated_fat_g_per_serving": 0.5544,
+    "estimated_cholesterol_mg_per_serving": 36.0,
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+  }
+]
