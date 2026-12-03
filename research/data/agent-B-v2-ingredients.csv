@@ -77,9 +77,9 @@ Scrub-clean produce,11477,"Squash, summer, zucchini, includes skin, raw",1 mediu
 Scrub-clean produce,11124,"Carrots, raw",1 medium,61,0.146,0.023,0,0.6,25,5,15,3.9,SCRUB,
 Scrub-clean produce,11821,"Peppers, sweet, red, raw",1 medium,119,0.357,0.032,0,1.2,37,12,36,3.3,SCRUB,
 Scrub-clean produce,11282,"Onions, raw",1 medium,110,0.11,0.046,0,1.2,44,4,11,11.0,SCRUB,
-Canned produce (allowed),11056,"Beans, snap, green, canned, regular pack, drained solids",1 cup drained,135,0.553,0.126,0,1.4,28,18,55,2.6,BORDERLINE,canned green beans: canned form of many-part produce; pending your confirmation
+Canned produce (allowed),11056,"Beans, snap, green, canned, regular pack, drained solids",1 cup drained,135,0.553,0.126,0,1.4,28,18,55,2.6,OTHER,
 Canned produce (allowed),11771,"Corn, sweet, yellow, canned, no salt added, solids and liquids",1/2 cup,128,0.986,0.099,0,2.5,78,33,99,2.5,OTHER,
-Canned produce (allowed),11311,"Peas, green, canned, drained solids, rinsed in tap water",1/2 cup,80,0.76,0.136,0,3.5,57,25,76,4.6,BORDERLINE,canned peas: canned form of many-part produce; pending your confirmation (20:44Z did not mention canned)
+Canned produce (allowed),11311,"Peas, green, canned, drained solids, rinsed in tap water",1/2 cup,80,0.76,0.136,0,3.5,57,25,76,4.6,OTHER,
 Canned produce (allowed),11461,"Spinach, canned, regular pack, drained solids",1/2 cup,107,0.535,0.087,0,3.0,25,18,54,5.6,OTHER,
 Canned produce (allowed),11264,"Mushrooms, canned, drained solids",1/2 cup,78,0.226,0.03,0,1.5,20,8,23,6.4,OTHER,
 Canned produce (allowed),11693,"Tomatoes, crushed, canned",1/2 cup,121,0.339,0.048,0,2.0,39,11,34,5.9,OTHER,

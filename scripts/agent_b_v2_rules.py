@@ -55,14 +55,6 @@ BORDERLINE = {
     "09160": "fresh-squeezed lime juice: not pasteurized", "09206": "fresh-squeezed orange juice: not pasteurized",
     "09236": "fresh peaches: fuzzy skin; scrub or peel",
     "09148": "kiwi: fuzzy skin; peel",
-    # E67/E68: canned forms of the newly excluded many-part produce, and dry split peas, are CHECK pending the user
-    # (14:02Z said canned is OK; 20:44Z did not mention canned forms).
-    "11311": "canned peas: canned form of many-part produce; pending your confirmation (20:44Z did not mention canned)",
-    "11813": "canned no-salt peas: canned form of many-part produce; pending your confirmation",
-    "11056": "canned green beans: canned form of many-part produce; pending your confirmation",
-    "11729": "canned green beans (no salt): canned form of many-part produce; pending your confirmation",
-    "09072": "canned sweet cherries: canned form of many-part produce; pending your confirmation",
-    "16085": "dry split peas: dried peas; pending your confirmation",
 }
 
 NOT = {
@@ -74,12 +66,13 @@ NOT = {
     "11156": "chives", "11165": "cilantro", "02044": "fresh basil", "02045": "fresh dill", "11297": "fresh parsley",
     "02065": "fresh spearmint", "02049": "fresh thyme",
     # Standard v4 (#User 2026-12-03T20:44:14Z): many-part produce, fresh, frozen, cooked or dried; canned is exempt.
-    # (Dried raisins/cranberries: E65 conservative interim reading, per D89, not an explicit user ban.)
+    # (Raisins and dried cranberries: explicit user NO at 21:18Z.)
     "11109": "cabbage", "11112": "red cabbage", "11116": "bok choy", "11143": "celery", "11291": "scallions",
     "11246": "leeks", "09132": "grapes", "09070": "cherries", "11011": "asparagus", "11278": "okra",
     "11280": "frozen okra", "11052": "fresh green beans", "11300": "snow peas", "11313": "frozen peas",
     "11312": "frozen peas (cooked)", "11304": "fresh green peas", "11098": "Brussels sprouts", "09078": "fresh cranberries",
-    "09298": "raisins (interim)", "09079": "dried cranberries (interim)",
+    "09298": "raisins (user NO, 21:18Z)", "09079": "dried cranberries (user NO, 21:18Z)",
+    "16085": "dried split peas (user NO, 21:18Z)",
 }
 
 # NOT item -> (replacement SR28 description, gram factor, note)
@@ -127,6 +120,7 @@ SWAPS = {
     "09078": ("Cranberry sauce, canned, sweetened", 1.0, "canned cranberry sauce"),
     "09298": ("Apricots, dried, sulfured, uncooked", 1.0, "chopped dried apricots"),
     "09079": ("Apricots, dried, sulfured, uncooked", 1.0, "chopped dried apricots"),
+    "16085": ("Lentils, raw", 1.0, "dry lentils (same weight; E70)"),
 }
 
 # Non-produce items that are allowed under "assume all other ingredients are OK", but that the user
@@ -149,6 +143,10 @@ V3_NO = {
     "15172": "scallops (seafood other than fish)", "12063": "almonds (nuts)", "16390": "peanuts (treated as nuts)",
     "11439": "sauerkraut", "01123": "whole egg (whites or substitute only)", "01125": "egg yolk",
     "07977": "ham (deli/cured pork)", "10130": "Canadian bacon (cured pork)",
+    # Standard v5 (#User 2026-12-03T21:18:57Z): canned peas, canned green beans and canned cherries are OK;
+    # dried split peas, commercially dried raisins and dried cranberries are NOT.
+    "16085": "dried split peas (user NO, 21:18Z)", "09298": "raisins (user NO, 21:18Z)",
+    "09079": "dried cranberries (user NO, 21:18Z)",
 }
 
 

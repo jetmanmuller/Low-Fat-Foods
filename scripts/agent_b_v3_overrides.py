@@ -569,6 +569,85 @@ V4_REPLACEMENTS = {'Apple-Raisin Oat Porridge with Greek Yogurt': {'name': 'Appl
                                                        'approved-recipes/snacks/corn-flake-pretzel-and-apricot-crunch-mix.md'}}
 V3_REPLACEMENTS.update(V4_REPLACEMENTS)
 
+# Standard v5 (#User 2026-12-03T21:18:57Z: dried split peas NO): E70 @f75f082 lentil version of the B27 soup.
+V5_REPLACEMENTS = {'Smoky Split Pea & Potato Soup (no ham) with Whole-Wheat Pita': {'name': 'Smoky Lentil & Potato Soup (no ham) with '
+                                                                          'Whole-Wheat Pita',
+                                                                  'serves': 2,
+                                                                  'serving': '1/2 of the cooked soup by weight + 1/2 '
+                                                                             'pita (32 g) on the side',
+                                                                  'method': ['Rinse the dry lentils in a strainer '
+                                                                             'and pick out any stones; the rinse '
+                                                                             'water is poured off and not counted.',
+                                                                             'Scrub the produce under running water '
+                                                                             'with a clean brush. Dice the potato '
+                                                                             '(skin on, matching the USDA item), '
+                                                                             'carrots and onion; mince the garlic.',
+                                                                             'Put the lentils, vegetables, garlic, '
+                                                                             'broth, the counted 720 g water, smoked '
+                                                                             'paprika and pepper in a pot. Bring to '
+                                                                             'a full boil, then cover and simmer '
+                                                                             '35–45 min, stirring now and then, '
+                                                                             'until the lentils are very soft and '
+                                                                             'starting to fall apart.',
+                                                                             'Mash or blend part of the soup for a '
+                                                                             'thick texture. Stir in the lemon juice '
+                                                                             'and salt and bring back to a boil '
+                                                                             'before serving.',
+                                                                             'Warm the pita and cut it in half; '
+                                                                             'serve half a pita with each bowl. '
+                                                                             'Divide the soup into 2 equal portions '
+                                                                             'by weight.'],
+                                                                  'ingredients': [('Lentils, raw',
+                                                                                   140,
+                                                                                   '2/3 cup dry lentils, brown or '
+                                                                                   'green (140 g)'),
+                                                                                  ('Potatoes, red, flesh and skin, '
+                                                                                   'raw',
+                                                                                   200,
+                                                                                   '1 medium red potato (200 g)'),
+                                                                                  ('Carrots, raw',
+                                                                                   150,
+                                                                                   '2 medium carrots (150 g)'),
+                                                                                  ('Onions, raw',
+                                                                                   120,
+                                                                                   '1 medium onion (120 g)'),
+                                                                                  ('Garlic, raw',
+                                                                                   8,
+                                                                                   '2 cloves garlic (8 g)'),
+                                                                                  ('Soup, chicken broth, '
+                                                                                   'less/reduced sodium, ready to '
+                                                                                   'serve',
+                                                                                   360,
+                                                                                   '1 1/2 cups reduced-sodium '
+                                                                                   'chicken broth (360 g)'),
+                                                                                  ('Beverages, water, tap, municipal',
+                                                                                   720,
+                                                                                   '3 cups water (simmered and eaten '
+                                                                                   'as part of the soup) (720 g)'),
+                                                                                  ('Spices, paprika',
+                                                                                   1,
+                                                                                   '1/2 tsp smoked or sweet paprika '
+                                                                                   '(1 g)'),
+                                                                                  ('Spices, pepper, black',
+                                                                                   0.3,
+                                                                                   'pinch black pepper (0.3 g)'),
+                                                                                  ('Lemon juice from concentrate, '
+                                                                                   'canned or bottled',
+                                                                                   10,
+                                                                                   '2 tsp bottled lemon juice '
+                                                                                   '(commercially pasteurized) (10 '
+                                                                                   'g)'),
+                                                                                  ('Salt, table',
+                                                                                   1,
+                                                                                   'scant 1/4 tsp table salt (1 g)'),
+                                                                                  ('Bread, pita, whole-wheat',
+                                                                                   64,
+                                                                                   '1 large whole-wheat pita '
+                                                                                   '(6.5-inch), shared (64 g)')],
+                                                                  'source': 'E70 f75f082 '
+                                                                            'approved-recipes/soups-and-stews/smoky-lentil-and-potato-soup-with-whole-wheat-pita.md'}}
+V3_REPLACEMENTS.update(V5_REPLACEMENTS)
+
 
 def apply_v3(recipes):
     """Swap each affected recipe (matched by its old name) for the E54 version, keeping kind/category/batch."""

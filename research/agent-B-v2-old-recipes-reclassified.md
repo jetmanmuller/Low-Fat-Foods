@@ -9,7 +9,7 @@ Swaps change only the ingredient: use the dried or canned item in the same metho
 at one third the weight, fresh mushrooms become canned, and spinach becomes canned spinach.
 The fat-after-swap number already includes the higher fat of dried herbs.
 
-**Summary:** 51 OK as written · 19 OK but on the double-check list · 64 need a swap.
+**Summary:** 52 OK as written · 18 OK but on the double-check list · 64 need a swap.
 
 | Group | Recipe | Fat g/serving now | After swap | Status | Swaps | Double-check |
 |---|---|---:|---:|---|---|---|
@@ -67,7 +67,7 @@ The fat-after-swap number already includes the higher fat of dried herbs.
 | batch3 | Potato, Pepper & Egg-White Breakfast Hash | 0.454 | 0.454 | OK as written | — | — |
 | batch3 | Egg-White Crêpes with Strawberries | 0.441 | 0.420 | NEEDS SWAP | strawberries (1 cup sliced) → canned strawberries | — |
 | batch3 | Stovetop Skim-Milk Tapioca Pudding (no yolk) | 0.128 | 0.128 | OK as written | — | — |
-| batch3 | Cinnamon-Raisin Skim-Milk Rice Pudding | 0.223 | 0.226 | NEEDS SWAP | raisins (interim) (1/4 cup) → chopped dried apricots | — |
+| batch3 | Cinnamon-Raisin Skim-Milk Rice Pudding | 0.223 | 0.226 | NEEDS SWAP | raisins (user NO, 21:18Z) (1/4 cup) → chopped dried apricots | — |
 | batch3 | Oil-Free Ratatouille | 0.460 | 0.466 | NEEDS SWAP | fresh basil (2 Tbsp chopped) → dried basil, 1/3 the weight | — |
 | batch3 | Creamy Potato-Leek Soup (skim milk, no butter) | 0.293 | 0.216 | NEEDS SWAP | leeks (2 leeks, white & light green, sliced) → onion; chives (2 Tbsp) → onion powder, 1/4 the weight | — |
 | batch3 | Butternut Squash & Apple Soup | 0.313 | 0.313 | OK as written | — | — |
@@ -140,10 +140,10 @@ The fat-after-swap number already includes the higher fat of dried herbs.
 | batch6 | Pumpkin-Pie Farina | 0.347 | 0.347 | OK as written | — | — |
 | batch6 | Ginger-Scallion Congee (plain rice porridge) | 0.382 | 0.368 | NEEDS SWAP | scallions (2 Tbsp sliced) → onion | — |
 | batch6 | Maple-Cinnamon Baked Sweet Potato Breakfast Bowl | 0.221 | 0.221 | OK as written | — | — |
-| batch6 | Warm Skim-Milk Rice Pudding with Raisins | 0.337 | 0.342 | NEEDS SWAP | raisins (interim) (2 Tbsp) → chopped dried apricots | — |
+| batch6 | Warm Skim-Milk Rice Pudding with Raisins | 0.337 | 0.342 | NEEDS SWAP | raisins (user NO, 21:18Z) (2 Tbsp) → chopped dried apricots | — |
 | batch6 | Warm Pineapple Tapioca | 0.047 | 0.047 | OK as written | — | — |
 | batch6 | Stewed Prune & Apricot Compote | 0.135 | 0.135 | OK, double-check | — | prunes (dried fruit, can't be scrubbed), dried apricots (dried fruit) |
 | batch6 | Cranberry-Glazed Baked Pears | 0.145 | 0.145 | OK as written | — | — |
-| batch6 | Sweet Cherry Kissel (cornstarch fruit pudding) | 0.025 | 0.025 | OK, double-check | — | canned sweet cherries |
+| batch6 | Sweet Cherry Kissel (cornstarch fruit pudding) | 0.025 | 0.025 | OK as written | — | — |
 | batch6 | Apricot-Yogurt Fool (cooked apricot, cold yogurt) | 0.143 | 0.143 | OK as written | — | — |
 | batch6 | Cinnamon-Molasses Baked Apples | 0.317 | 0.317 | OK as written | — | — |

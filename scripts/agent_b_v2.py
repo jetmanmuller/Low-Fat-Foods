@@ -117,7 +117,7 @@ def recipes_v2(by_desc, nut):
             errors.append(f"{r['name']}: not-allowed produce {bad}")
         v3 = [f"{i[0]} ({why})" for i in r["ingredients"] if (why := v3_no_reason(by_desc[i[0]], i[0]))]
         if v3:
-            errors.append(f"{r['name']}: not allowed under the user's decisions (18:14Z / 20:44Z): {v3}")
+            errors.append(f"{r['name']}: not allowed under the user's decisions (18:14Z / 20:44Z / 21:18Z): {v3}")
         out.append(dict(r, per=per, rows=rows, limit=lim, border=border, dc=dc))
     if errors:
         raise SystemExit("v2 check failed:\n" + "\n".join(errors))
@@ -130,7 +130,7 @@ def render_recipes(recs) -> str:
          f"- **Meal: at most {MEAL_MAX_G:.0f} g fat for the whole plate.** Every component listed is counted: protein, starch, vegetables, sauce, bread and fruit.",
          f"- **Snack, dessert or drink: at most {SNACK_MAX_G:.0f} g fat.**",
          "- **Produce:** only fruit and vegetables that are easy to scrub clean, plus canned produce and pasteurized juice. Fresh herbs, berries, broccoli, leafy greens and fresh mushrooms are not used; dried herbs and canned versions stand in for them.",
-         "- **Standard v3/v4 (the user's decisions of 18:14Z and 20:44Z):** fish only (no shrimp, crab, scallops or other seafood); egg whites or egg substitute only; deli meat only if low-fat chicken or turkey; cooked lean meat is fine; no nuts or peanuts; no sauerkraut. No many-part produce (cabbage, bok choy, celery, scallions, leeks, grapes, cherries, asparagus, okra, Brussels sprouts, fresh or frozen green beans and peas, snow peas). Canned produce is generally allowed (14:02Z), but canned peas, canned green beans, canned cherries and dry split peas are ⚠️ pending your confirmation, because 20:44Z did not mention canned forms. Raisins and dried cranberries are out as a conservative interim choice, not an explicit user ban. Watermelon and honeydew are allowed. Packaged spices, tap water, fat-free sour cream, nonfat mozzarella, paper-filtered coffee and hard fat-free ice cream are approved. The generator fails if a recipe contains a banned item. The pages replaced under these rules are E's recounted versions, copied exactly (`scripts/agent_b_v3_overrides.py`).",
+         "- **Standard v3–v5 (the user's decisions of 18:14Z, 20:44Z and 21:18Z):** fish only (no shrimp, crab, scallops or other seafood); egg whites or egg substitute only; deli meat only if low-fat chicken or turkey; cooked lean meat is fine; no nuts or peanuts; no sauerkraut. No many-part produce (cabbage, bok choy, celery, scallions, leeks, grapes, cherries, asparagus, okra, Brussels sprouts, fresh or frozen green beans and peas, snow peas). Canned produce is allowed, including canned peas, canned green beans and canned cherries (confirmed 21:18Z). Dried split peas, raisins and dried cranberries are not allowed (21:18Z). Watermelon and honeydew are allowed. Packaged spices, tap water, fat-free sour cream, nonfat mozzarella, paper-filtered coffee and hard fat-free ice cream are approved. The generator fails if a recipe contains a banned item. The pages replaced under these rules are E's recounted versions, copied exactly (`scripts/agent_b_v3_overrides.py`).",
          "- **Other ingredients:** lean fish, lean cooked meat and poultry, egg whites and fat-free dairy are used. Items still uncertain are flagged ⚠️ and collected in [`agent-B-v2-double-check-list.md`](agent-B-v2-double-check-list.md).",
          "",
          "Fat is summed from USDA SR28 values for the exact gram weights, with nothing rounded. Following E's V2-1a, dry pasta, rice, oats, couscous and lentils are also counted on the SR28 cooked basis × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, lentils 2.4), and the higher figure is the one shown and checked. These are estimates, not lab assays, and brands vary, so pick products whose label shows 0 g fat or the lowest fat available. No oil, butter or spray is used.",
@@ -403,8 +403,8 @@ def double_check_list(recs, old, gl):
     L += [f"| {n} | {t} |" for n, t in DOUBLE_CHECK.items() if not any(k[0] == n for k in used)]
     L += ["", "## Not allowed (hard to scrub clean, or many-part produce per your 20:44Z decision)", "",
           ", ".join(sorted(set(NOT.values()))) + ".",
-          "", "Canned peas, canned green beans, canned cherries and dry split peas are kept provisionally and flagged ⚠️ above, pending your confirmation. Raisins and dried cranberries are excluded as a conservative interim choice (your",
-          "20:44Z message did not name dried fruit); say if they should come back. Also not allowed under your 18:14Z decisions:",
+          "", "Canned forms of these are allowed, including canned peas, canned green beans and canned cherries (your 21:18Z answer).",
+          "Dried split peas, raisins and dried cranberries are not allowed (21:18Z). Also not allowed under your 18:14Z decisions:",
           "shellfish and other non-fish seafood, nuts and peanuts, sauerkraut, whole egg or yolk, and deli meat other than",
           "low-fat chicken or turkey.", ""]
     (RES / "agent-B-v2-double-check-list.md").write_text("\n".join(L))

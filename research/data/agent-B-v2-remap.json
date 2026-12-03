@@ -1800,7 +1800,7 @@
     "ndb": "09032",
     "sr28_description": "Apricots, dried, sulfured, uncooked",
     "grams": 36.0,
-    "household": "chopped dried apricots (replaces 1/4 cup raisins (interim))"
+    "household": "chopped dried apricots (replaces 1/4 cup raisins (user NO, 21:18Z))"
    },
    {
     "ndb": "02010",
@@ -1816,7 +1816,7 @@
    }
   ],
   "method": [
-   "v2 produce swap: raisins (interim) → chopped dried apricots. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "v2 produce swap: raisins (user NO, 21:18Z) → chopped dried apricots. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
    "Simmer cooked short-grain rice with skim milk and sugar, stirring often, 25 min until creamy.",
    "Stir in the raisins, cinnamon and vanilla. Serve warm or cold."
   ]
@@ -4923,7 +4923,7 @@
     "ndb": "09032",
     "sr28_description": "Apricots, dried, sulfured, uncooked",
     "grams": 20.0,
-    "household": "chopped dried apricots (replaces 2 Tbsp raisins (interim))"
+    "household": "chopped dried apricots (replaces 2 Tbsp raisins (user NO, 21:18Z))"
    },
    {
     "ndb": "02010",
@@ -4945,7 +4945,7 @@
    }
   ],
   "method": [
-   "v2 produce swap: raisins (interim) → chopped dried apricots. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
+   "v2 produce swap: raisins (user NO, 21:18Z) → chopped dried apricots. Use the replacement wherever the steps below name the original. Drain canned items; add canned mushrooms, spinach and green beans for the last 5 minutes of cooking; add dried herbs with the liquid so they soften.",
    "Simmer the RAW rice in the water, covered, 10 min until the water is absorbed.",
    "Add the skim milk, sugar, raisins, cinnamon and salt. Simmer gently, uncovered, stirring often, 20–25 min until creamy and the rice is very soft.",
    "Stir in the vanilla. Eat warm, or chill within 2 h and eat within 2 days."
