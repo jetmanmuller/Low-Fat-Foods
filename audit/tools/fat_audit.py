@@ -21,8 +21,8 @@ Pass rule, Standard v2 (#User update 2026-12-03; see audit/AUDIT_STANDARD.md):
       1.0 g for a SNACK / dessert / side / sauce / drink / side-portion soup  -> PASS
     * below 0.10 g                                                            -> TRACE (best tier)
     * the user's produce rules (audit/tools/rules_v2.py) hold.
-Ingredient-type bans were lifted by the user ("assume all other ingredients are ok"). Cholesterol and
-saturated-fat sources are flagged on the user's double-check list instead.
+The user's 18:14Z ingredient decisions (v3) are enforced: a page with a not-allowed item fails the build.
+Items the user has not yet ruled on are listed on audit/USER_DOUBLE_CHECK.md.
 """
 from __future__ import annotations
 
@@ -32,6 +32,7 @@ import json
 import glob
 import importlib.util
 import os
+import re
 import sys
 from dataclasses import dataclass, field
 from typing import List, Optional
@@ -873,6 +874,50 @@ def care_team_questions(approved):
     return out
 
 
+def status_block(approved):
+    flagged = sum(1 for r in approved if rules_v2.check_items(r, usda()))
+    meals = sum(1 for r in approved if r.course_kind() == "meal")
+    return ["## Where things stand (updated 2026-12-03, after #User 18:46Z request)", "",
+            f"- **{len(approved)} approved recipes** ({meals} meals, {len(approved) - meals} snacks, desserts, sides, sauces "
+            f"and drinks). **{flagged}** of them use at least one item in the *Items in use* table below (marked 🟡 on the page).",
+            "- **Every page already follows your 18:14Z decisions.** The build refuses any page with shellfish, nuts or peanuts, "
+            "sauerkraut, whole egg or yolk, or deli meat other than low-fat chicken or turkey.",
+            "- **Newest meals (B35):** pepper steak (lean beef eye of round), pork tenderloin rice bowl, chicken souvlaki pita, "
+            "mini turkey meatloaves, and yellowfin tuna steak. All are cooked meat or fish, which you approved, so none of them "
+            "adds a question here. The yellowfin page asks the care team how often to eat it (mercury).",
+            "- **Still waiting on you:** your approved-produce list. Until it arrives, E keeps the scrub-clean rule and the "
+            "produce questions below.", ""]
+
+
+def scrub_ok_produce(approved):
+    """Fresh produce E treats as easy to scrub (not flagged), so the user's produce list can confirm or veto it."""
+    U = usda()
+    cnt = {}
+    for r in approved:
+        for i in {i.ndb for i in r.ingredients}:
+            d = U[i]["desc"] if i in U else ""
+            if i[:2] in ("09", "11") and ", raw" in d.lower() and rules_v2.rule(i)[0] == "OK":
+                cnt.setdefault(i, set()).add(r.slug)
+    if not cnt:
+        return []
+    def nm(n):
+        d = U[n]["desc"]
+        d = re.sub(r",? ?(raw|fresh)\b.*$", "", d, flags=re.I).strip(" ,")
+        for a, b in ((", flesh and skin", " (skin on)"), (", includes skin", ""), (", red, ripe", ""),
+                     (", with peel", " (unpeeled)"), ("Squash, summer, ", ""), ("Squash, winter, ", "squash, "),
+                     ("Peppers, sweet, ", "bell pepper, "), ("Peppers, hot chili, ", "chili pepper, "),
+                     ("Peppers, ", "pepper, "), ("Yambean (jicama)", "jicama"), ("Radishes, oriental", "daikon radish")):
+            d = d.replace(a, b)
+        return d[:1].lower() + d[1:]
+    names = {}
+    for n, s in cnt.items():
+        names.setdefault(nm(n), set()).update(s)
+    items = sorted(names.items(), key=lambda kv: (-len(kv[1]), kv[0]))
+    return ["4. **Fresh produce E treats as easy to scrub, so it carries no 🟡** (for your produce list to confirm or veto; "
+            "number of pages in parentheses): " + "; ".join(f"{k} ({len(v)})" for k, v in items) + ". "
+            "If any of these is not on your approved list, tell E and every page that uses it will be swapped or withdrawn."]
+
+
 def render_double_check(approved):
     by_item = {}
     for r in approved:
@@ -885,7 +930,7 @@ def render_double_check(approved):
            "that you think is especially likely to not be allowed; assume it is allowed, make recipes with it, but include it "
            "in a list of ingredients for me to double check.”* Everything in **Items in use** below is used in approved recipes. If you rule "
            "an item out, tell Agent E, and every recipe that uses it will be swapped or withdrawn.", "",
-           ] + care_team_questions(approved) + [
+           ] + status_block(approved) + care_team_questions(approved) + [
            "## Questions about the produce rule", "",
            "1. **Are cooked or frozen-then-cooked forms of hard-to-scrub produce allowed?** For example, strawberries simmered "
            "into a compote, or steamed frozen broccoli. E currently treats them as **not allowed** and uses canned berries, "
@@ -900,6 +945,7 @@ def render_double_check(approved):
            "in most recipes. Most recipes cook them into the dish, but some sprinkle them on at the end (for example, cinnamon on "
            "fruit or yogurt, or pepper on a finished plate). They are assumed allowed. Some care teams restrict spices that are "
            "not cooked. Say if they are not allowed, or allowed only when cooked.",
+           ] + scrub_ok_produce(approved) + [
            "",
            "## Items in use", "", "| Item | Why it is on the list | Used in |", "|---|---|---|"]
     for why, uses in sorted(by_item.items(), key=lambda kv: (-len(kv[1]), kv[0])):
