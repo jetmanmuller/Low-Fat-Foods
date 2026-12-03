@@ -1,25 +1,25 @@
-# Smoky Split Pea & Potato Soup (no ham) with Whole-Wheat Pita
+# Smoky Lentil & Potato Soup (no ham) with Whole-Wheat Pita
 
-> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are generally OK, but **canned peas, canned green beans and canned cherries are 🟡, pending your confirmation** after 20:44Z. **Approved by the user (18:14Z, 20:44Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, cooked meat, commercially packaged herbs and spices (even added after cooking), local tap water, sealed pasteurized cultured fat-free sour cream, sealed nonfat mozzarella made with pasteurized milk, paper-filtered coffee (including decaf) in the listed amounts, sealed commercial hard fat-free ice cream, and watermelon (honeydew is included by E as the same kind of few-part, easily cleaned fruit). **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), deli meat other than low-fat chicken or turkey, and fresh or frozen many-part produce such as cabbage, celery, scallions, leeks, grapes, asparagus, green beans, peas and okra. E has also removed raisins and dried cranberries for now (an interim choice, not your ban). All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z, 20:44Z and 21:18Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, including canned peas, canned green beans and canned cherries (21:18Z). **Approved by the user (18:14Z, 20:44Z, 21:18Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, cooked meat, commercially packaged herbs and spices (even added after cooking), local tap water, sealed pasteurized cultured fat-free sour cream, sealed nonfat mozzarella made with pasteurized milk, paper-filtered coffee (including decaf) in the listed amounts, sealed commercial hard fat-free ice cream, and watermelon (honeydew is included by E as the same kind of few-part, easily cleaned fruit). **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), deli meat other than low-fat chicken or turkey, and fresh or frozen many-part produce such as cabbage, celery, scallions, leeks, grapes, asparagus, green beans, peas and okra; dried split peas, raisins and dried cranberries (21:18Z). All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.832 g total fat** per serving · saturated fat 0.27 g · cholesterol 0.0 mg
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.762 g total fat** per serving · saturated fat 0.26 g · cholesterol 0.0 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
 | **Category** | Soups & Stews — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 2 — 1/2 of the cooked soup by weight + 1/2 pita (32 g) on the side |
 | **One serving is** | 1/2 of the cooked soup by weight + 1/2 pita (32 g) on the side; see **How to portion** under the method (the gram total in the audit table is raw/dry input weight, not a portion size) |
-| **Fat budget left** | 1.16 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Fat budget left** | 1.23 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B27, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/acaa7ca/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2/3 cup dry split peas (140 g) (44%), 1 large whole-wheat pita (6.5-inch) (30%), 2 medium carrots (150 g) (10%) |
+| **Biggest fat contributors** | 2/3 cup dry lentils (42%), 1 large whole-wheat pita (6.5-inch) (31%), 2 medium carrots (150 g) (10%) |
 
 ## Ingredients
 
-- 2/3 cup dry split peas (140 g) 🟡
+- 2/3 cup dry lentils, brown or green (140 g)
 - 1 medium red potato (200 g)
 - 2 medium carrots (150 g)
 - 1 medium onion (120 g)
@@ -34,9 +34,9 @@
 
 ## Method
 
-1. Rinse the dry split peas in a strainer and pick out any stones; the rinse water is poured off and not counted.
+1. Rinse the dry lentils in a strainer and pick out any stones; the rinse water is poured off and not counted.
 2. Scrub the produce under running water with a clean brush. Dice the potato (skin on, matching the USDA item), carrots and onion; mince the garlic.
-3. Put the peas, vegetables, garlic, broth, the counted 720 g water, smoked paprika and pepper in a pot. Bring to a full boil, then cover and simmer 50–60 min, stirring now and then, until the peas fall apart.
+3. Put the lentils, vegetables, garlic, broth, the counted 720 g water, smoked paprika and pepper in a pot. Bring to a full boil, then cover and simmer 35–45 min, stirring now and then, until the lentils are very soft and starting to fall apart.
 4. Mash or blend part of the soup for a thick texture. Stir in the lemon juice and salt and bring back to a boil before serving.
 5. Warm the pita and cut it in half; serve half a pita with each bowl. Divide the soup into 2 equal portions by weight.
 
@@ -46,17 +46,22 @@
 
 - **Ingredient list (v3, D82):** for 1 large whole-wheat pita (6.5-inch), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
+## Auditor changes vs. the submitted version
+
+- User rules v2: “2/3 cup dry split peas (140 g)” → “2/3 cup dry lentils, brown or green (140 g)” (USDA `16069`).
+- User rules v2: retitled from “Smoky Split Pea & Potato Soup (no ham) with Whole-Wheat Pita”.
+- User rules v2: page renamed from `smoky-split-pea-and-potato-soup-with-whole-wheat-pita`.
+
 ## Notes
 
 - Sodium (B27/D65): the proposer estimates about 874 mg per serving from generic USDA data, not a product label. E does not audit sodium. If the care team gives a sodium limit, check the labels on the broth, canned foods and fish.
-- Fiber (A96/D66): about 25 g per serving (generic USDA estimate). That is a lot of fiber; during chemotherapy, ask the care team or oncology dietitian whether it suits current symptoms such as diarrhea or cramping. A smaller portion lowers fat and fiber together.
+- Fiber (A96/D66): about 15 g per serving (E's rough generic USDA estimate; lower than the old split-pea version). That is still a lot of fiber; during chemotherapy, ask the care team or oncology dietitian whether it suits current symptoms such as diarrhea or cramping. A smaller portion lowers fat and fiber together.
 - Portioning (A98): weigh the cooked soup alone and divide it by 2. Serve half of the 64 g pita (32 g) on the side; don't weigh the pita in with the soup.
+- Changed under the user's decision of 2026-12-03 21:18Z (dried split peas are not allowed): the 140 g dry split peas are replaced by 140 g dry lentils, and the fat was recounted by E.
 
-## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z, 20:44Z and 21:18Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 2/3 cup dry split peas (140 g) — dried split peas (pending your confirmation): a dried legume cooked like lentils, not fresh produce; your 20:44Z answer named peas as many-part produce, so E kept them only provisionally; please confirm (D89/C59)
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 
@@ -70,7 +75,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 2/3 cup dry split peas (140 g) | 140.0 | Peas, green, split, mature seeds, raw (`16085`) | 1.16 | 1.624 |
+| 2/3 cup dry lentils, brown or green (140 g) | 140.0 | Lentils, raw (`16069`) | 1.06 | 1.484 |
 | 1 medium red potato (200 g) | 200.0 | Potatoes, red, flesh and skin, raw (`11355`) | 0.14 | 0.280 |
 | 2 medium carrots (150 g) | 150.0 | Carrots, raw (`11124`) | 0.24 | 0.360 |
 | 1 medium onion (120 g) | 120.0 | Onions, raw (`11282`) | 0.10 | 0.120 |
@@ -82,11 +87,11 @@ Handling:
 | 2 tsp bottled lemon juice (commercially pasteurized) (10 g) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
 | scant 1/4 tsp table salt (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1 large whole-wheat pita (6.5-inch), shared (64 g) | 64.0 | Bread, pita, whole-wheat (`18042`) | 1.71 | 1.094 |
-| **Whole batch** | **1774** | | | **3.664** |
-| **Per serving (÷ 2)** | **≈ 887** raw input | | | **1.832** |
+| **Whole batch** | **1774** | | | **3.524** |
+| **Per serving (÷ 2)** | **≈ 887** raw input | | | **1.762** |
 
 *Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
-**Cooked/dry cross-check:** 1.832 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
+**Cooked/dry cross-check:** 1.762 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

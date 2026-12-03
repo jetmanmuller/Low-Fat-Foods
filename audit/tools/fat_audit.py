@@ -599,7 +599,7 @@ SERVING_OVERRIDES = {
     "ginger-pollock-fish-balls-with-tamari-lime-dip": "half the cooked balls by weight (about 4) + half the dip",
     "adzuki-bean-rice-bowl-pico": "1/4 of the batch: divide the beans, the rice and the pico each into 4 equal parts",
     "egg-white-garden-scramble": "1 plate (the whole recipe)",
-    "smoky-split-pea-and-potato-soup-with-whole-wheat-pita": "1/2 of the cooked soup by weight + 1/2 pita (32 g) on the side",
+    "smoky-lentil-and-potato-soup-with-whole-wheat-pita": "1/2 of the cooked soup by weight + 1/2 pita (32 g) on the side",
     "cucumber-chips-with-ranch": "1 cup cucumber + all of the quick yogurt-onion dip",
     "no-oil-oven-fries-ketchup": "1/2 of the fries + 1/2 of the quick ketchup",
     "fat-free-layered-bean-dip": "1/8 of the layered dip + 1/8 of the steamed carrots (from 480 g raw)",
@@ -670,7 +670,7 @@ PORTION_OVERRIDES = {
     "ginger-pollock-fish-balls-with-tamari-lime-dip": (
         "**How to portion (D78/D79):** this makes 2 servings. Divide the cooked fish balls into 2 equal shares by weight "
         "(about 4 balls each) and the simmered dip into 2 equal shares by weight, keeping them separate. Eating both portions doubles the fat."),
-    "smoky-split-pea-and-potato-soup-with-whole-wheat-pita": (
+    "smoky-lentil-and-potato-soup-with-whole-wheat-pita": (
         "**How to portion (A82/A98/A99):** this makes 2 servings. Weigh the cooked soup alone and serve half of it; "
         "serve half of the pita (32 g) on the side, and don't weigh the pita in with the soup. Eating two portions doubles the fat."),
     "balsamic-citrus-vegetable-marinade": (
@@ -888,28 +888,18 @@ def care_team_questions(approved):
            "few-part produce with an easily cleaned outside, such as watermelon, is included.", "",
            f"**What E changed for 20:44Z (Standard v4):** {_v4_pages(approved)} pages were reworked and recounted. The build "
            "now refuses cabbage (all kinds), bok choy, celery, scallions, leeks, grapes, cherries, asparagus, fresh or frozen "
-           "green beans and peas, snow peas and okra. As a **conservative interim choice (not your explicit ban)**, E also "
-           "removed raisins and dried cranberries, as dried forms of excluded produce. Canned forms were kept under your 14:02Z "
-           "rule but are marked 🟡 where the fresh food is now excluded (see the questions below). Swaps: cabbage → turnip (stuffed cabbage rolls → stuffed peppers; red cabbage → red bell "
+           "green beans and peas, snow peas and okra. Canned forms were kept under your 14:02Z rule (confirmed at 21:18Z). "
+           "Swaps: cabbage → turnip (stuffed cabbage rolls → stuffed peppers; red cabbage → red bell "
            "pepper), celery → green bell pepper, scallions and leeks → onion, bok choy, asparagus and okra → zucchini, snow "
            "peas → red bell pepper, fresh green beans → canned green beans, frozen peas → canned peas, grapes → canned "
            "pineapple, raisins → dried apricots, dried cranberries → canned whole-berry cranberry sauce. Watermelon and "
            "honeydew no longer carry a 🟡.", "",
-           "**Your 20:44Z answers settled six item questions** (spices, tap water, sour cream, mozzarella, coffee, ice cream) "
-           "**and most of the produce questions.** Three follow-ups remain from the 20:44Z wording:", "",
-           "| # | Yes/no question | Pages |", "|---:|---|---:|"]
-    U = usda()
-    def n_with(ndbs):
-        return sum(1 for r in approved if any(i.ndb in ndbs for i in r.ingredients))
-    qs = [("Are **canned** forms of many-part produce still OK (canned green peas, canned green beans, canned cherries)? "
-           "Your 14:02Z rule allows canned vegetables and fruit; your 20:44Z answer didn't mention canned forms.",
-           n_with({"11311", "11813", "11056", "11729", "09072"})),
-          ("Are **dried split peas** (a dried legume cooked like lentils) OK?", n_with({"16085"})),
-          ("Are commercially dried **raisins and dried cranberries** OK? E removed them for now (0 pages use them); a yes "
-           "lets them come back.", 0)]
-    out += [f"| {k} | {q} | {n} |" for k, (q, n) in enumerate(qs, 1)]
-    out += ["", "Canned berries, canned mushrooms and canned spinach are not on this list: your 20:44Z answer replied to a "
-            "question that described E using them in place of fresh, and it kept that approach.", ""]
+           "**21:18Z:** canned peas, canned green beans and canned cherries: **yes**. Dried split peas: **no** (the one "
+           "split-pea soup now uses dry lentils and is renamed Smoky Lentil & Potato Soup, 1.762 g per serving). Commercially "
+           "dried raisins and dried cranberries: **no** (they were already replaced: raisins → dried apricots, dried "
+           "cranberries → canned whole-berry cranberry sauce).", "",
+           "**All of the care-team and produce questions E asked are now answered.** The rows under *Items in use* are the "
+           "only open items.", ""]
     return out
 
 
@@ -921,13 +911,13 @@ def _v4_pages(approved):
 def status_block(approved):
     flagged = sum(1 for r in approved if rules_v2.check_items(r, usda()))
     meals = sum(1 for r in approved if r.course_kind() == "meal")
-    return ["## Where things stand (updated 2026-12-03, after your 20:44Z answers)", "",
+    return ["## Where things stand (updated 2026-12-03, after your 21:18Z answers)", "",
             f"- **{len(approved)} approved recipes** ({meals} meals, {len(approved) - meals} snacks, desserts, sides, sauces "
             f"and drinks). **{flagged}** of them use at least one item in the *Items in use* table below (marked 🟡 on the page).",
             "- **Every page already follows your 18:14Z decisions.** The build refuses any page with shellfish, nuts or peanuts, "
             "sauerkraut, whole egg or yolk, or deli meat other than low-fat chicken or turkey.",
-            "- **Your 20:44Z answers are applied (Standard v4).** Every page follows them. Where the wording left a question "
-            "(canned peas, green beans and cherries; dried split peas), E kept the item provisionally and marked it 🟡.",
+            "- **Your 20:44Z and 21:18Z answers are applied (Standard v4/v5).** Every page follows them. Each follow-up question "
+            "was settled by your 21:18Z answers.",
             "- **Newest meals (B35):** pepper steak (lean beef eye of round), pork tenderloin rice bowl, chicken souvlaki pita, "
             "mini turkey meatloaves, and yellowfin tuna steak. All are cooked meat or fish, which you approved. The yellowfin "
             "page asks the care team how often to eat it (mercury).",

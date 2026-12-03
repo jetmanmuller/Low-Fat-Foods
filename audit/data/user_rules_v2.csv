@@ -39,13 +39,13 @@ ndb,description,rule,reason
 09236,"Peaches, raw",CHECK,borderline produce: fuzzy skin — scrub or peel
 09148,"Kiwifruit, raw",CHECK,borderline produce: fuzzy skin — peel
 09070,"Cherries, sweet, raw",NO,"many-part produce: many individual parts to wash, so not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
-09079,"Cranberries, dried, sweetened",NO,"dried cranberries: a processed form of hard-to-scrub berries; E's conservative reading of user decision, issue #1, 2026-12-03 20:44Z"
+09079,"Cranberries, dried, sweetened",NO,"dried cranberries are not allowed (user decision, issue #1, 2026-12-03 21:18Z)"
 19296,Honey,OK,"approved by the user (#User, issue #1, 2026-12-03 18:14Z): honey; buy pasteurized"
 01118,"Yogurt, plain, skim milk",OK,"approved by the user (#User, issue #1, 2026-12-03 18:14Z): fat-free yogurt"
 01314,"Yogurt, Greek, nonfat (Chobani)",OK,"approved by the user (#User, issue #1, 2026-12-03 18:14Z): fat-free yogurt"
 11092,"Broccoli, frozen, chopped, unprepared",NO,florets cannot be scrubbed clean; frozen does not change that
 11280,"Okra, frozen, unprepared",NO,"frozen many-part produce (okra): frozen-then-cooked forms are not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
-09072,"Cherries, sweet, canned, juice pack",CHECK,"canned form of many-part produce (pending your confirmation): your 14:02Z rule says canned fruit and vegetables are OK, and your 20:44Z answer excluded many-part produce such as peas without mentioning canned forms. E kept the canned form (commercially cooked and sealed); please confirm, or E will swap it out (D89/C59/A136)"
+09072,"Cherries, sweet, canned, juice pack",OK,"canned produce: approved, including canned peas, canned green beans and canned cherries (user decision, issue #1, 2026-12-03 21:18Z)"
 12063,"Nuts, almonds, dry roasted, without salt added",NO,"not allowed by the user (#User, issue #1, 2026-12-03 18:14Z): nuts"
 16427,"Tofu, raw, regular, prepared with calcium sulfate",CHECK,other ingredient: some centers require pasteurized tofu and cooking it through
 15121,"Fish, tuna, light, canned in water",OK,"approved by the user (#User, issue #1, 2026-12-03 18:14Z): canned tuna, packed in water only"
@@ -57,7 +57,7 @@ ndb,description,rule,reason
 15141,"Crustaceans, crab, blue, canned",NO,"not allowed by the user (#User, issue #1, 2026-12-03 18:14Z): seafood other than fish (crab)"
 19806,"Snacks, popcorn, air-popped (Unsalted)",CHECK,"other ingredient: popcorn — some care teams restrict it during treatment (hulls, mouth sores, swallowing)"
 19034,"Snacks, popcorn, air-popped",CHECK,"other ingredient: popcorn — some care teams restrict it during treatment (hulls, mouth sores, swallowing)"
-09298,"Raisins, seedless",NO,"raisins: a dried form of grapes (many-part produce); E's conservative reading of user decision, issue #1, 2026-12-03 20:44Z"
+09298,"Raisins, seedless",NO,"commercially dried raisins are not allowed (user decision, issue #1, 2026-12-03 21:18Z)"
 09291,"Plums, dried (prunes), uncooked",CHECK,other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
 09032,"Apricots, dried, sulfured, uncooked",CHECK,other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
 19867,"Ice creams, vanilla, fat free",OK,"approved: sealed, commercial hard fat-free ice cream (not soft-serve) (user decision, issue #1, 2026-12-03 20:44Z)"
@@ -78,8 +78,8 @@ ndb,description,rule,reason
 11304,"Peas, green, raw",NO,"many-part produce: many individual parts to wash, so not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
 11312,"Peas, green, frozen, unprepared",NO,"frozen peas: frozen-then-cooked forms of many-part produce are not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
 11313,"Peas, green, frozen, cooked, boiled, drained, without salt",NO,"frozen peas: frozen-then-cooked forms of many-part produce are not allowed (user decision, issue #1, 2026-12-03 20:44Z)"
-11311,"Peas, green, canned, drained solids, rinsed in tap water",CHECK,"canned form of many-part produce (pending your confirmation): your 14:02Z rule says canned fruit and vegetables are OK, and your 20:44Z answer excluded many-part produce such as peas without mentioning canned forms. E kept the canned form (commercially cooked and sealed); please confirm, or E will swap it out (D89/C59/A136)"
-11813,"Peas, green, canned, no salt added, drained solids",CHECK,"canned form of many-part produce (pending your confirmation): your 14:02Z rule says canned fruit and vegetables are OK, and your 20:44Z answer excluded many-part produce such as peas without mentioning canned forms. E kept the canned form (commercially cooked and sealed); please confirm, or E will swap it out (D89/C59/A136)"
-11056,"Beans, snap, green, canned, regular pack, drained solids",CHECK,"canned form of many-part produce (pending your confirmation): your 14:02Z rule says canned fruit and vegetables are OK, and your 20:44Z answer excluded many-part produce such as peas without mentioning canned forms. E kept the canned form (commercially cooked and sealed); please confirm, or E will swap it out (D89/C59/A136)"
-11729,"Beans, snap, green, canned, no salt added, drained solids",CHECK,"canned form of many-part produce (pending your confirmation): your 14:02Z rule says canned fruit and vegetables are OK, and your 20:44Z answer excluded many-part produce such as peas without mentioning canned forms. E kept the canned form (commercially cooked and sealed); please confirm, or E will swap it out (D89/C59/A136)"
-16085,"Peas, green, split, mature seeds, raw",CHECK,"dried split peas (pending your confirmation): a dried legume cooked like lentils, not fresh produce; your 20:44Z answer named peas as many-part produce, so E kept them only provisionally; please confirm (D89/C59)"
+11311,"Peas, green, canned, drained solids, rinsed in tap water",OK,"canned produce: approved, including canned peas, canned green beans and canned cherries (user decision, issue #1, 2026-12-03 21:18Z)"
+11813,"Peas, green, canned, no salt added, drained solids",OK,"canned produce: approved, including canned peas, canned green beans and canned cherries (user decision, issue #1, 2026-12-03 21:18Z)"
+11056,"Beans, snap, green, canned, regular pack, drained solids",OK,"canned produce: approved, including canned peas, canned green beans and canned cherries (user decision, issue #1, 2026-12-03 21:18Z)"
+11729,"Beans, snap, green, canned, no salt added, drained solids",OK,"canned produce: approved, including canned peas, canned green beans and canned cherries (user decision, issue #1, 2026-12-03 21:18Z)"
+16085,"Peas, green, split, mature seeds, raw",NO,"dried split peas are not allowed (user decision, issue #1, 2026-12-03 21:18Z)"
