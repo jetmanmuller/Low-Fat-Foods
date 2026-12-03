@@ -520,9 +520,17 @@ def load_specs():
             r.notes = [n.replace("fish or shellfish: cholesterol;", "fish: cholesterol (fish is user-approved; shellfish is not allowed);")
                        for n in ([r.notes] if isinstance(r.notes, str) else r.notes)]
             r.notes = [n for n in (_v4_note(n) for n in r.notes) if n]
-            r.steps = [st.replace("(neutropenia rule: no raw herbs, juice or spices added after the heat is off)",
-                                  "(the juice or vinegar is simmered in; packaged herbs and spices may also go in after cooking, "
-                                  "per your 20:44Z answer)") for st in r.steps]
+            _V4_STEP = [("(neutropenia rule: no raw herbs, juice or spices added after the heat is off)",
+                         "(the juice or vinegar is simmered in; packaged herbs and spices may also go in after cooking, "
+                         "per your 20:44Z answer)"),
+                        ("(neutropenia rule: nothing raw is stirred in off the heat)",
+                         "(packaged herbs and spices may also go in after cooking, per your 20:44Z answer)"),
+                        ("Yogurt is assumed allowed under the new rule and listed for double-check; it is part of the fat total.",
+                         "Fat-free yogurt is approved by the user (18:14Z); it is part of the fat total."),
+                        ("Yogurt is assumed allowed and listed for double-check.",
+                         "Fat-free yogurt is approved by the user (18:14Z).")]
+            for _a, _b in _V4_STEP:
+                r.steps = [st.replace(_a, _b) for st in r.steps]
             for _ndb, _txt in rules_v2.overlay().get(_orig_slug, {}).get("relabel", {}).items():
                 _hit = [i for i in r.ingredients if i.ndb == _ndb]
                 if not _hit:
@@ -887,7 +895,8 @@ def care_team_questions(approved):
            "peas → red bell pepper, fresh green beans → canned green beans, frozen peas → canned peas, grapes → canned "
            "pineapple, raisins → dried apricots, dried cranberries → canned whole-berry cranberry sauce. Watermelon and "
            "honeydew no longer carry a 🟡.", "",
-           "**All seven earlier care-team questions are answered.** Three new questions follow from the 20:44Z wording:", "",
+           "**Your 20:44Z answers settled six item questions** (spices, tap water, sour cream, mozzarella, coffee, ice cream) "
+           "**and most of the produce questions.** Three follow-ups remain from the 20:44Z wording:", "",
            "| # | Yes/no question | Pages |", "|---:|---|---:|"]
     U = usda()
     def n_with(ndbs):
@@ -917,7 +926,8 @@ def status_block(approved):
             f"and drinks). **{flagged}** of them use at least one item in the *Items in use* table below (marked 🟡 on the page).",
             "- **Every page already follows your 18:14Z decisions.** The build refuses any page with shellfish, nuts or peanuts, "
             "sauerkraut, whole egg or yolk, or deli meat other than low-fat chicken or turkey.",
-            "- **Your 20:44Z answers are applied (Standard v4).** Every page follows them; see *Your answers so far* below.",
+            "- **Your 20:44Z answers are applied (Standard v4).** Every page follows them. Where the wording left a question "
+            "(canned peas, green beans and cherries; dried split peas), E kept the item provisionally and marked it 🟡.",
             "- **Newest meals (B35):** pepper steak (lean beef eye of round), pork tenderloin rice bowl, chicken souvlaki pita, "
             "mini turkey meatloaves, and yellowfin tuna steak. All are cooked meat or fish, which you approved. The yellowfin "
             "page asks the care team how often to eat it (mercury).",

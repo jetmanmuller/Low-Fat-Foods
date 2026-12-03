@@ -550,7 +550,7 @@
     "Count both servings in the meal's fat total (A82)."
    ]
   ],
-  "serving_desc": "about 2.3 g, roughly ¾ tsp (1/9 of the batch by weight; the blend is about 21 g, or 7¾ tsp, D90)"
+  "serving_desc": "roughly ¾ tsp (1/9 of the batch by weight; the whole blend is about 7¾ tsp, so weigh it, D90)"
  },
  "smoky-split-pea-and-potato-soup-with-whole-wheat-pita": {
   "notes": [
@@ -1121,6 +1121,18 @@
    [
     "then fold it and the hot peas into the couscous.",
     "Meanwhile drain the canned peas, weigh 134 g, and heat them, covered, until steaming (about 2 min), stirring with a clean spoon (D90). Fold the mint mixture and the hot peas into the couscous."
+   ]
+  ]
+ },
+ "rice-noodle-vegetable-pho-style-soup": {
+  "step_edits": [
+   [
+    "Simmer the water with the onion, ginger and cinnamon 20 min",
+    "Simmer the water with the 160 g sliced onion, ginger and cinnamon 20 min"
+   ],
+   [
+    "then add the chopped onion, cilantro and lime juice",
+    "then add the 25 g finely chopped onion, cilantro and lime juice (D91)"
    ]
   ]
  }
