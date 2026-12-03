@@ -49,6 +49,7 @@ Hominy gives the chewy corn character of pozole; cumin and lime carry the flavor
 
 - Original, oil-free variation inspired by regional flavors (A), not a claim of traditional authenticity.
 - Hominy varies by brand (A31): Hill Country Fare lists 0 g fat per 130 g, Bush's 0.5 g. The generic SR28 value 0.88 g/100 g is used. Check the label.
+- Hominy form (A112): USDA 20030 ('Hominy, canned, white') doesn't say whether it covers solids and liquid or drained hominy. This recipe weighs the hominy WITH its packing liquid. If 20030 is solids plus liquid, the count matches. If it is drained solids, 80 g with liquid contains fewer solids, and the packing liquid carries almost no fat, so the count is likely high, not low. It is still a generic stand-in, not a measured value; check the can's label.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

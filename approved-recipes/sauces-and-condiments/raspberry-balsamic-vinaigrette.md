@@ -33,7 +33,7 @@
 1. Simmer canned raspberries, orange juice and honey 3 min; mash and strain out seeds (removes most of the berry-seed fat).
 2. Whisk the cornstarch into the cold water, add to the pan and boil 30 s until it thickens slightly. This replaces the body that oil normally gives.
 3. Whisk in the balsamic, mustard and salt and boil 30 s more, then cool.
-4. Fat shown includes the seeds, so it is a worst case; straining lowers it further.
+4. Fat shown counts the seeds as if eaten; straining may remove some, but no credit is taken for it.
 
 **How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 8 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 

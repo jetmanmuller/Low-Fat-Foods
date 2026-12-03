@@ -127,9 +127,9 @@ RECIPES = [
             I("150 g water", "14411", 150),
         ],
         steps=["Simmer diced potato and zucchini in measured water until tender; gently warm the drained canned tuna and tomato in a nonstick pan (no oil), and combine. Eat the full dish."],
-        notes=["Proposer's double-check notes: canned tuna mercury and sodium; product actual fat · 1 g oil must be accurately weighed; raw tuna is not implied"],
+        notes=["Proposer's double-check notes: canned tuna mercury and sodium; product actual fat; raw tuna is not implied · no oil in this audited version (A63); added oil needs a new count (D77)"],
         course="meal",
-        changes=["Auditor (A63): dropped the 1 g olive oil to leave margin for brand variation in tuna fat. A rounded '1 g' label can mean up to 1.33 g in 100 g of drained tuna."],
+        changes=["Auditor (A63): dropped the 1 g olive oil to leave margin for brand variation in tuna fat. A 1.33 g/100 g tuna is used below only as an illustrative sensitivity scenario (A112), not a label bound."],
     ),
     Recipe(
         slug="tilapia-sweet-potato-tomato-bowl", title="Tilapia Sweet Potato Tomato Bowl",
@@ -162,7 +162,7 @@ RECIPES = [
         steps=["Cook pasta in separate preparation water and drain. Simmer canned tomato, diced zucchini and garlic with 100 g measured sauce water until tender. Add drained tuna, heat through, and toss all with pasta."],
         notes=["Proposer's double-check notes: canned tuna mercury, sodium and actual fat · near 3 g; use unrounded product data"],
         course="meal",
-        changes=["Dry pasta cut from 75 g to 45 g and drained tuna from 100 g to 85 g. At 75 g pasta the recipe is 3.499 g when the pasta is also counted at the SR28 cooked value (75 g dry ≈ 187 g cooked × 0.93 g/100 g). The smaller tuna portion (A63) leaves margin for brand variation: even a worst-case 1.33 g/100 g tuna keeps the plate under 3 g."],
+        changes=["Dry pasta cut from 75 g to 45 g and drained tuna from 100 g to 85 g. At 75 g pasta the recipe is 3.499 g when the pasta is also counted at the SR28 cooked value (75 g dry ≈ 187 g cooked × 0.93 g/100 g). The smaller tuna portion (A63) leaves margin for brand variation: in an illustrative sensitivity scenario at 1.33 g/100 g tuna (other ingredients at generic estimates) the plate stays under 3 g; this is not a guaranteed upper bound (A112)."],
     ),
     Recipe(
         slug="white-bean-cumin-rice-with-tomato", title="White Bean Cumin Rice with Tomato",

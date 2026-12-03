@@ -31,12 +31,12 @@
 
 ## Auditor changes vs. the submitted version
 
-- Auditor (A63): dropped the 1 g olive oil to leave margin for brand variation in tuna fat. A rounded '1 g' label can mean up to 1.33 g in 100 g of drained tuna.
+- Auditor (A63): dropped the 1 g olive oil to leave margin for brand variation in tuna fat. A 1.33 g/100 g tuna is used below only as an illustrative sensitivity scenario (A112), not a label bound.
 
 ## Notes
 
-- Proposer's double-check notes: canned tuna mercury and sodium; product actual fat · 1 g oil must be accurately weighed; raw tuna is not implied
-- Tuna fat varies by brand (A55/A63): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g, and labels are rounded (a '1 g' label can mean up to about 1.3 g in 100 g). The audit uses the SR28 average of 0.96 g/100 g, and the portion was reduced so the plate stays under 3 g even at that worst case. For a strict total, use the brand's unrounded data (ask the maker) and recompute.
+- Proposer's double-check notes: canned tuna mercury and sodium; product actual fat; raw tuna is not implied · no oil in this audited version (A63); added oil needs a new count (D77)
+- Tuna fat varies by brand (A55/A63/A112): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g. Labels are rounded: under FDA rounding, a '1 g per 113 g' label means about 0.75 to under 1.25 g, or under about 1.11 g per 100 g. The audit uses the SR28 average of 0.96 g/100 g. The portion was reduced so that, in an illustrative sensitivity scenario at 1.33 g/100 g tuna with every other ingredient held at its generic estimate, the plate still comes in under 3 g. That scenario is not a guaranteed upper bound for a real can or a real plate. For a strict total, use the brand's unrounded data (ask the maker) and recompute.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

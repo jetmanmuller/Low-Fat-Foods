@@ -174,7 +174,7 @@ RECIPES = [
             I("1/2 tsp mustard, prepared (2.5 g)", "02046", 2.5, label="prepared yellow mustard (mustard seed is fatty — measure it)"),
             I("1/8 tsp salt, table (0.75 g)", "02047", 0.75),
         ],
-        steps=["Simmer raspberries, orange juice and honey 3 min; mash and strain out seeds (removes most of the berry-seed fat).", "Whisk the cornstarch into the cold water, add to the pan and boil 30 s until it thickens slightly. This replaces the body that oil normally gives.", "Cool, then whisk in balsamic, the Dijon-style yellow mustard, and salt.", "Fat shown includes the seeds, so it is a worst case; straining lowers it further."],
+        steps=["Simmer raspberries, orange juice and honey 3 min; mash and strain out seeds (removes most of the berry-seed fat).", "Whisk the cornstarch into the cold water, add to the pan and boil 30 s until it thickens slightly. This replaces the body that oil normally gives.", "Cool, then whisk in balsamic, the Dijon-style yellow mustard, and salt.", "Fat shown counts the seeds as if eaten; straining may remove some, but no credit is taken for it."],
     ),
     Recipe(
         slug="citrus-ginger-vinaigrette", title="Citrus-Ginger Vinaigrette (oil-free, soy-free)",
