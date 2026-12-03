@@ -55,6 +55,14 @@ BORDERLINE = {
     "09160": "fresh-squeezed lime juice: not pasteurized", "09206": "fresh-squeezed orange juice: not pasteurized",
     "09236": "fresh peaches: fuzzy skin; scrub or peel",
     "09148": "kiwi: fuzzy skin; peel",
+    # E67/E68: canned forms of the newly excluded many-part produce, and dry split peas, are CHECK pending the user
+    # (14:02Z said canned is OK; 20:44Z did not mention canned forms).
+    "11311": "canned peas: canned form of many-part produce; pending your confirmation (20:44Z did not mention canned)",
+    "11813": "canned no-salt peas: canned form of many-part produce; pending your confirmation",
+    "11056": "canned green beans: canned form of many-part produce; pending your confirmation",
+    "11729": "canned green beans (no salt): canned form of many-part produce; pending your confirmation",
+    "09072": "canned sweet cherries: canned form of many-part produce; pending your confirmation",
+    "16085": "dry split peas: dried peas; pending your confirmation",
 }
 
 NOT = {

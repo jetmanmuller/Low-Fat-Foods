@@ -5,7 +5,7 @@ Written to the #User UPDATE, issue #1, 2026-12-03T14:02:39Z:
 - **Meal: at most 3 g fat for the whole plate.** Every component listed is counted: protein, starch, vegetables, sauce, bread and fruit.
 - **Snack, dessert or drink: at most 1 g fat.**
 - **Produce:** only fruit and vegetables that are easy to scrub clean, plus canned produce and pasteurized juice. Fresh herbs, berries, broccoli, leafy greens and fresh mushrooms are not used; dried herbs and canned versions stand in for them.
-- **Standard v3/v4 (the user's decisions of 18:14Z and 20:44Z):** fish only (no shrimp, crab, scallops or other seafood); egg whites or egg substitute only; deli meat only if low-fat chicken or turkey; cooked lean meat is fine; no nuts or peanuts; no sauerkraut. No many-part produce (cabbage, bok choy, celery, scallions, leeks, grapes, cherries, asparagus, okra, Brussels sprouts, fresh or frozen green beans and peas, snow peas); canned forms stay allowed. Raisins and dried cranberries are out as a conservative interim choice, not an explicit user ban. Watermelon and honeydew are allowed. Packaged spices, tap water, fat-free sour cream, nonfat mozzarella, paper-filtered coffee and hard fat-free ice cream are approved. The generator fails if a recipe contains a banned item. The pages replaced under these rules are E's recounted versions, copied exactly (`scripts/agent_b_v3_overrides.py`).
+- **Standard v3/v4 (the user's decisions of 18:14Z and 20:44Z):** fish only (no shrimp, crab, scallops or other seafood); egg whites or egg substitute only; deli meat only if low-fat chicken or turkey; cooked lean meat is fine; no nuts or peanuts; no sauerkraut. No many-part produce (cabbage, bok choy, celery, scallions, leeks, grapes, cherries, asparagus, okra, Brussels sprouts, fresh or frozen green beans and peas, snow peas). Canned produce is generally allowed (14:02Z), but canned peas, canned green beans, canned cherries and dry split peas are ⚠️ pending your confirmation, because 20:44Z did not mention canned forms. Raisins and dried cranberries are out as a conservative interim choice, not an explicit user ban. Watermelon and honeydew are allowed. Packaged spices, tap water, fat-free sour cream, nonfat mozzarella, paper-filtered coffee and hard fat-free ice cream are approved. The generator fails if a recipe contains a banned item. The pages replaced under these rules are E's recounted versions, copied exactly (`scripts/agent_b_v3_overrides.py`).
 - **Other ingredients:** lean fish, lean cooked meat and poultry, egg whites and fat-free dairy are used. Items still uncertain are flagged ⚠️ and collected in [`agent-B-v2-double-check-list.md`](agent-B-v2-double-check-list.md).
 
 Fat is summed from USDA SR28 values for the exact gram weights, with nothing rounded. Following E's V2-1a, dry pasta, rice, oats, couscous and lentils are also counted on the SR28 cooked basis × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, lentils 2.4), and the higher figure is the one shown and checked. These are estimates, not lab assays, and brands vary, so pick products whose label shows 0 g fat or the lowest fat available. No oil, butter or spray is used.
@@ -29,7 +29,7 @@ Chill leftovers within 2 h and follow the care team's time limit.
 | breakfast | [Ginger Chicken Rice Congee](#ginger-chicken-rice-congee) | about 2 cups | **2.04** (1.96 as listed) | ≤ 3 | 0.44 | 44 | 22 | 273 | 1144 |  |
 | breakfast | [Turkey & Red Potato Breakfast Hash with Egg Whites](#turkey-red-potato-breakfast-hash-with-egg-whites) | 1 plate | **2.67** | ≤ 3 | 0.41 | 45 | 32 | 311 | 409 |  |
 | breakfast | [Greek Yogurt Parfait with Mandarins & Grape-Nuts](#greek-yogurt-parfait-with-mandarins-grape-nuts) | 1 parfait | **1.24** | ≤ 3 | 0.30 | 8 | 21 | 276 | 207 |  |
-| mains | [Lemon-Dill Baked Cod with Roasted Potatoes & Green Beans](#lemon-dill-baked-cod-with-roasted-potatoes-green-beans) | whole plate | **1.91** | ≤ 3 | 0.41 | 73 | 37 | 369 | 820 |  |
+| mains | [Lemon-Dill Baked Cod with Roasted Potatoes & Green Beans](#lemon-dill-baked-cod-with-roasted-potatoes-green-beans) | whole plate | **1.91** | ≤ 3 | 0.41 | 73 | 37 | 369 | 820 | ⚠️ double-check |
 | mains | [Chicken Fajita Rice Bowl](#chicken-fajita-rice-bowl) | 1 large bowl | **2.91** (2.81 as listed) | ≤ 3 | 0.59 | 55 | 23 | 362 | 799 |  |
 | mains | [Turkey Breast & Sweet Potato Sheet-Pan Supper](#turkey-breast-sweet-potato-sheet-pan-supper) | whole plate | **2.68** | ≤ 3 | 0.47 | 48 | 27 | 342 | 602 |  |
 | mains | [Garlic Cod Marinara Spaghetti](#garlic-cod-marinara-spaghetti) | 1 large plate | **2.26** (1.86 as listed) | ≤ 3 | 0.35 | 47 | 26 | 350 | 876 |  |
@@ -44,9 +44,9 @@ Chill leftovers within 2 h and follow the care team's time limit.
 | mains | [Ginger Cod & Vegetable Rice (no oil)](#ginger-cod-vegetable-rice-no-oil) | 1 large bowl | **2.21** (2.08 as listed) | ≤ 3 | 0.44 | 70 | 33 | 495 | 1098 |  |
 | breakfast | [Banana-Cinnamon Oatmeal with Skim Milk (breakfast)](#banana-cinnamon-oatmeal-with-skim-milk-breakfast) | 1 bowl | **2.72** (2.16 as listed) | ≤ 3 | 0.53 | 5 | 12 | 289 | 223 |  |
 | breakfast | [Egg-White & Tomato Breakfast Bagel with a Pear](#egg-white-tomato-breakfast-bagel-with-a-pear) | 1 bagel + 1 pear | **2.08** | ≤ 3 | 0.59 | 4 | 27 | 446 | 899 |  |
-| mains | [Loaded Baked Potato Dinner](#loaded-baked-potato-dinner) | 1 large potato + toppings + green beans | **1.98** (1.63 as listed) | ≤ 3 | 0.33 | 9 | 28 | 503 | 1504 |  |
+| mains | [Loaded Baked Potato Dinner](#loaded-baked-potato-dinner) | 1 large potato + toppings + green beans | **1.98** (1.63 as listed) | ≤ 3 | 0.33 | 9 | 28 | 503 | 1504 | ⚠️ double-check |
 | soups-and-stews | [Chicken Noodle Soup](#chicken-noodle-soup) | ~2 cups (1/4 of pot) | **2.97** (2.64 as listed) | ≤ 3 | 0.56 | 51 | 27 | 297 | 895 |  |
-| mains | [Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce](#oven-fish-chips-with-peas-and-yogurt-tartar-sauce) | whole plate | **2.17** | ≤ 3 | 0.45 | 94 | 47 | 553 | 1288 |  |
+| mains | [Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce](#oven-fish-chips-with-peas-and-yogurt-tartar-sauce) | whole plate | **2.17** | ≤ 3 | 0.45 | 94 | 47 | 553 | 1288 | ⚠️ double-check |
 | snacks | [Cinnamon-Sugar Air-Popped Popcorn](#cinnamon-sugar-air-popped-popcorn) | ~2 1/2 cups popped | **0.82** | ≤ 1 | 0.12 | 0 | 2 | 86 | 118 |  |
 | snacks | [Pretzels with Honey-Mustard Yogurt Dip](#pretzels-with-honey-mustard-yogurt-dip) | ~3/4 oz pretzels + 3 Tbsp dip | **0.90** | ≤ 1 | 0.14 | 2 | 6 | 131 | 321 |  |
 | snacks | [Apple Slices with Maple-Cinnamon Yogurt Dip](#apple-slices-with-maple-cinnamon-yogurt-dip) | 1 apple + 1/3 cup dip | **0.65** | ≤ 1 | 0.15 | 4 | 9 | 170 | 34 |  |
@@ -66,10 +66,10 @@ Chill leftovers within 2 h and follow the care team's time limit.
 | mains | [Baked Cod Tacos with Cucumber-Tomato Salsa](#baked-cod-tacos-with-cucumber-tomato-salsa) | 2 tacos | **2.50** (2.40 as listed) | ≤ 3 | 0.42 | 68 | 26 | 258 | 647 |  |
 | mains | [Turkey & Rice Stuffed Green Peppers](#turkey-rice-stuffed-green-peppers) | 2 pepper halves | **2.56** (2.41 as listed) | ≤ 3 | 0.62 | 45 | 29 | 292 | 532 |  |
 | soups-and-stews | [Alaska Pollock & Sweet Corn Chowder (meal bowl)](#alaska-pollock-sweet-corn-chowder-meal-bowl) | about 2 cups | **2.23** | ≤ 3 | 0.53 | 74 | 38 | 491 | 1417 |  |
-| mains | [Cod & Pea 'Fried' Rice (no oil)](#cod-pea-fried-rice-no-oil) | 1 large bowl | **1.84** (1.73 as listed) | ≤ 3 | 0.34 | 47 | 31 | 407 | 1145 |  |
+| mains | [Cod & Pea 'Fried' Rice (no oil)](#cod-pea-fried-rice-no-oil) | 1 large bowl | **1.84** (1.73 as listed) | ≤ 3 | 0.34 | 47 | 31 | 407 | 1145 | ⚠️ double-check |
 | mains | [Egg-White Shakshuka with Whole-Wheat French Bread](#egg-white-shakshuka-with-whole-wheat-french-bread) | 1 skillet + bread | **2.13** | ≤ 3 | 0.17 | 0 | 30 | 337 | 1065 |  |
 | mains | [Cajun Red Beans & Rice with Deli Turkey](#cajun-red-beans-rice-with-deli-turkey) | 1 bowl | **1.57** (1.48 as listed) | ≤ 3 | 0.42 | 18 | 21 | 361 | 722 | ⚠️ double-check |
-| mains | [Lemon-Pepper Pacific Cod with Couscous & Maple Carrots](#lemon-pepper-pacific-cod-with-couscous-maple-carrots) | whole plate | **1.79** | ≤ 3 | 0.36 | 80 | 36 | 400 | 1261 |  |
+| mains | [Lemon-Pepper Pacific Cod with Couscous & Maple Carrots](#lemon-pepper-pacific-cod-with-couscous-maple-carrots) | whole plate | **1.79** | ≤ 3 | 0.36 | 80 | 36 | 400 | 1261 | ⚠️ double-check |
 | snacks | [Black Bean Dip with Carrot, Cucumber & Pepper Sticks](#black-bean-dip-with-carrot-cucumber-pepper-sticks) | 1/3 cup dip + 1 1/2 cups vegetables | **0.77** | ≤ 1 | 0.15 | 0 | 8 | 148 | 606 |  |
 | snacks | [Warm Chili-Lime Pineapple Spears](#warm-chili-lime-pineapple-spears) | about 1 cup | **0.21** | ≤ 1 | 0.02 | 0 | 1 | 86 | 88 |  |
 | snacks | [Quick-Pickled Cucumber & Carrot Ribbons](#quick-pickled-cucumber-carrot-ribbons) | about 3/4 cup | **0.21** | ≤ 1 | 0.05 | 0 | 1 | 54 | 226 |  |
@@ -90,7 +90,7 @@ Chill leftovers within 2 h and follow the care team's time limit.
 | breakfast | [Breakfast 'Fried' Rice with Egg Whites & Deli Turkey (no oil)](#breakfast-fried-rice-with-egg-whites-deli-turkey-no-oil) | 1 bowl | **1.39** (1.30 as listed) | ≤ 3 | 0.24 | 13 | 27 | 325 | 853 | ⚠️ double-check |
 | breakfast | [Banana Whole-Wheat Mug Muffin with a Skim Latte](#banana-whole-wheat-mug-muffin-with-a-skim-latte) | 1 mug muffin + 1 latte | **1.29** | ≤ 3 | 0.36 | 5 | 18 | 305 | 409 |  |
 | mains | [Sheet-Pan Lemon-Garlic Cod with Red Potatoes & Zucchini](#sheet-pan-lemon-garlic-cod-with-red-potatoes-zucchini) | whole pan | **1.35** | ≤ 3 | 0.32 | 47 | 22 | 283 | 598 |  |
-| mains | [Pollock Piccata with Skim Mashed Potatoes & Green Beans](#pollock-piccata-with-skim-mashed-potatoes-green-beans) | whole plate | **1.50** | ≤ 3 | 0.44 | 79 | 31 | 366 | 1465 |  |
+| mains | [Pollock Piccata with Skim Mashed Potatoes & Green Beans](#pollock-piccata-with-skim-mashed-potatoes-green-beans) | whole plate | **1.50** | ≤ 3 | 0.44 | 79 | 31 | 366 | 1465 | ⚠️ double-check |
 | mains | [Teriyaki Chicken & Pineapple Rice Bowl](#teriyaki-chicken-pineapple-rice-bowl) | 1 bowl | **2.29** (2.21 as listed) | ≤ 3 | 0.47 | 44 | 19 | 338 | 729 |  |
 | mains | [Baked Cod & Potato Cakes with Yogurt Tartar Sauce and Beets](#baked-cod-potato-cakes-with-yogurt-tartar-sauce-and-beets) | 2 cakes + sauce + beets | **1.35** | ≤ 3 | 0.30 | 69 | 37 | 388 | 1169 |  |
 | soups-and-stews | [Chicken Tortilla Soup with Baked Tortilla Strips (meal bowl)](#chicken-tortilla-soup-with-baked-tortilla-strips-meal-bowl) | about 2 cups + strips | **2.34** | ≤ 3 | 0.40 | 29 | 18 | 186 | 1396 |  |
@@ -98,11 +98,11 @@ Chill leftovers within 2 h and follow the care team's time limit.
 | desserts | [Butter-Free Bananas Foster](#butter-free-bananas-foster) | 1 banana with sauce | **0.39** | ≤ 1 | 0.13 | 0 | 1 | 157 | 5 |  |
 | desserts | [Frozen Cocoa-Glazed Banana Coins](#frozen-cocoa-glazed-banana-coins) | about 12 coins | **0.60** | ≤ 1 | 0.27 | 0 | 1 | 125 | 2 | ⚠️ double-check |
 | desserts | [Dairy-Free Baked Pumpkin Custard Cups](#dairy-free-baked-pumpkin-custard-cups) | 1 ramekin | **0.41** | ≤ 1 | 0.16 | 0 | 5 | 133 | 160 |  |
-| soups-and-stews | [Smoky Split Pea & Potato Soup (no ham) with Whole-Wheat Pita](#smoky-split-pea-potato-soup-no-ham-with-whole-wheat-pita) | about 2 cups soup + 1/2 pita | **1.83** | ≤ 3 | 0.27 | 0 | 26 | 476 | 874 |  |
+| soups-and-stews | [Smoky Split Pea & Potato Soup (no ham) with Whole-Wheat Pita](#smoky-split-pea-potato-soup-no-ham-with-whole-wheat-pita) | about 2 cups soup + 1/2 pita | **1.83** | ≤ 3 | 0.27 | 0 | 26 | 476 | 874 | ⚠️ double-check |
 | mains | [Mild Pacific Cod & Zucchini Curry with Rice](#mild-pacific-cod-zucchini-curry-with-rice) | 1 plate | **2.12** (2.03 as listed) | ≤ 3 | 0.47 | 73 | 34 | 411 | 909 |  |
 | mains | [Ginger-Steamed Pollock with Rice Noodles & Carrot-Zucchini Ribbons](#ginger-steamed-pollock-with-rice-noodles-carrot-zucchini-ribbons) | 1 bowl | **1.62** | ≤ 3 | 0.43 | 74 | 28 | 402 | 1265 |  |
 | mains | [White Bean & Carrot Cassoulet-Style Bake (no sausage)](#white-bean-carrot-cassoulet-style-bake-no-sausage) | 1/2 of the dish (about 1 1/2 cups) | **2.42** (2.17 as listed) | ≤ 3 | 0.56 | 0 | 27 | 467 | 902 |  |
-| breakfast | [Cod Kedgeree (curried rice with flaked cod, egg whites & peas)](#cod-kedgeree-curried-rice-with-flaked-cod-egg-whites-peas) | 1 bowl | **1.54** (1.44 as listed) | ≤ 3 | 0.28 | 52 | 36 | 402 | 983 |  |
+| breakfast | [Cod Kedgeree (curried rice with flaked cod, egg whites & peas)](#cod-kedgeree-curried-rice-with-flaked-cod-egg-whites-peas) | 1 bowl | **1.54** (1.44 as listed) | ≤ 3 | 0.28 | 52 | 36 | 402 | 983 | ⚠️ double-check |
 | breakfast | [Warm Pearled-Barley Breakfast Porridge with Apple, Cinnamon & Skim Milk](#warm-pearled-barley-breakfast-porridge-with-apple-cinnamon-skim-milk) | 1 large bowl | **1.08** (1.04 as listed) | ≤ 3 | 0.35 | 8 | 18 | 395 | 202 |  |
 | breakfast | [Beans on Whole-Wheat Toast with an Egg-White Scramble & Warm Tomato](#beans-on-whole-wheat-toast-with-an-egg-white-scramble-warm-tomato) | 1 plate | **2.13** | ≤ 3 | 0.38 | 0 | 25 | 332 | 1100 |  |
 | snacks | [Egg-Drop Soup Cup with Creamed Corn](#egg-drop-soup-cup-with-creamed-corn) | 1 large mug (about 1 1/2 cups) | **0.40** | ≤ 1 | 0.05 | 0 | 11 | 118 | 855 |  |
@@ -111,7 +111,7 @@ Chill leftovers within 2 h and follow the care team's time limit.
 | mains | [Pepper Steak (lean eye of round) with Rice](#pepper-steak-lean-eye-of-round-with-rice) | 1 plate | **2.39** (2.30 as listed) | ≤ 3 | 0.78 | 33 | 21 | 334 | 722 |  |
 | mains | [Pork Tenderloin 'Al Pastor' Rice Bowl with Roasted Pineapple & Salsa](#pork-tenderloin-al-pastor-rice-bowl-with-roasted-pineapple-salsa) | 1 bowl | **2.35** (2.26 as listed) | ≤ 3 | 0.64 | 46 | 20 | 346 | 512 |  |
 | mains | [Chicken Souvlaki Pita Half with Tzatziki & Tomato-Cucumber Salad](#chicken-souvlaki-pita-half-with-tzatziki-tomato-cucumber-salad) | 1 filled pita half + salad | **2.57** | ≤ 3 | 0.51 | 46 | 23 | 220 | 377 |  |
-| mains | [Mini Turkey Meatloaves with Ketchup Glaze, Mashed Potatoes & Green Beans](#mini-turkey-meatloaves-with-ketchup-glaze-mashed-potatoes-green-beans) | half the cooked meatloaf by weight (about 2 loaves) + half the mash by weight + half the green beans by weight | **2.33** | ≤ 3 | 0.60 | 48 | 30 | 355 | 712 |  |
+| mains | [Mini Turkey Meatloaves with Ketchup Glaze, Mashed Potatoes & Green Beans](#mini-turkey-meatloaves-with-ketchup-glaze-mashed-potatoes-green-beans) | half the cooked meatloaf by weight (about 2 loaves) + half the mash by weight + half the green beans by weight | **2.33** | ≤ 3 | 0.60 | 48 | 30 | 355 | 712 | ⚠️ double-check |
 | mains | [Yellowfin Tuna Steak with Pineapple-Ginger Glaze, Rice & Roasted Zucchini](#yellowfin-tuna-steak-with-pineapple-ginger-glaze-rice-roasted-zucchini) | 1 plate | **1.76** (1.66 as listed) | ≤ 3 | 0.49 | 55 | 41 | 440 | 422 |  |
 
 ## Baked Pumpkin-Spice Oatmeal Squares
@@ -438,7 +438,7 @@ _Largest fat source: Yogurt, Greek, plain, nonfat (0.66 g per serving). Every li
 |---|---:|---|---:|
 | 6 oz cod fillet | 170 g | Fish, cod, Atlantic, raw (15015) | 1.139 |
 | 1 large russet | 250 g | Potatoes, russet, flesh and skin, raw (11353) | 0.200 |
-| 3/4 cup canned, drained | 120 g | Beans, snap, green, canned, regular pack, drained solids (11056) | 0.492 |
+| 3/4 cup canned, drained ⚠️ | 120 g | Beans, snap, green, canned, regular pack, drained solids (11056) | 0.492 |
 | 1 Tbsp bottled | 15 g | Lemon juice from concentrate, canned or bottled (09153) | 0.011 |
 | 1/2 tsp | 0.5 g | Spices, dill weed, dried (02017) | 0.022 |
 | 1/8 tsp | 0.3 g | Spices, paprika (02028) | 0.039 |
@@ -452,6 +452,8 @@ _Largest fat source: Yogurt, Greek, plain, nonfat (0.66 g per serving). Every li
 1. Scrub the produce under running water with a clean brush. Cut the potato into 1-inch cubes, toss with the paprika, garlic powder and half the salt, and roast on parchment at 425 °F for 30–35 min, turning once.
 2. For the last 15 min, put the cod on a parchment-lined pan. Pour on the lemon juice and sprinkle with the dill, pepper and the rest of the salt. Bake at 425 °F for 12–15 min, until it flakes and reaches 145 °F.
 3. Heat the drained green beans in a small pan with 2 Tbsp of the water, then plate everything together.
+
+**Double-check:** canned green beans: canned form of many-part produce; pending your confirmation.
 
 _Largest fat source: Fish, cod, Atlantic, raw (1.14 g per serving). Every listed gram is used and nothing else is added._
 
@@ -821,13 +823,15 @@ _Largest fat source: Bagels, plain, enriched, with calcium propionate (includes 
 | 1/4 cup shredded nonfat mozzarella | 30 g | Cheese, mozzarella, nonfat (42304) | 0.000 |
 | 2 1/2 Tbsp fat-free sour cream | 40 g | Sour cream, fat free (01180) | 0.000 |
 | 1/8 tsp | 0.3 g | Spices, chili powder (02009) | 0.043 |
-| 2/3 cup canned, drained | 100 g | Beans, snap, green, canned, regular pack, drained solids (11056) | 0.410 |
+| 2/3 cup canned, drained ⚠️ | 100 g | Beans, snap, green, canned, regular pack, drained solids (11056) | 0.410 |
 
 **Method**
 
 1. Scrub the produce under running water with a clean brush. Pierce the potato and bake at 425 °F for 50–60 min until soft.
 2. Heat the black beans and the corn, each with its canning liquid (both are counted with liquid), and the chili powder for 4–5 min, until most of the liquid cooks off. Heat the green beans separately.
 3. Split the potato and top it with the beans, salsa, mozzarella and sour cream. Serve the green beans on the side.
+
+**Double-check:** canned green beans: canned form of many-part produce; pending your confirmation.
 
 _Largest fat source: Corn, sweet, yellow, canned, no salt added, solids and liquids (0.46 g per serving). Every listed gram is used and nothing else is added._
 
@@ -870,13 +874,15 @@ _Largest fat source: Chicken, broiler or fryers, breast, skinless, boneless, mea
 | 2 1/2 Tbsp nonfat Greek yogurt | 40 g | Yogurt, Greek, plain, nonfat (01256) | 0.156 |
 | 1 Tbsp | 15 g | Pickle relish, sweet (11945) | 0.070 |
 | 1 tsp bottled | 5 g | Lemon juice from concentrate, canned or bottled (09153) | 0.004 |
-| 1/2 cup canned, drained | 80 g | Peas, green, canned, drained solids, rinsed in tap water (11311) | 0.760 |
+| 1/2 cup canned, drained ⚠️ | 80 g | Peas, green, canned, drained solids, rinsed in tap water (11311) | 0.760 |
 
 **Method**
 
 1. Scrub the produce under running water with a clean brush. Cut the potato into wedges, toss with the paprika and half the salt, and bake on parchment at 425 °F for 30–35 min, turning once.
 2. Dip the haddock in the beaten egg white, then press on the crushed corn flakes. Bake on parchment for the last 12–15 min, until it flakes and reaches 145 °F.
 3. Stir the yogurt, relish and lemon juice together for the tartar sauce. Heat the drained peas with the rest of the salt.
+
+**Double-check:** canned peas: canned form of many-part produce; pending your confirmation (20:44Z did not mention canned).
 
 _Largest fat source: Fish, haddock, raw (0.77 g per serving). Every listed gram is used and nothing else is added._
 
@@ -1252,7 +1258,7 @@ _Largest fat source: Corn, sweet, yellow, canned, no salt added, solids and liqu
 | 1/3 cup dry rice (60 g) | 60 g | Rice, white, long-grain, regular, raw, enriched (20044) | 0.396 |
 | 2/3 cup + 2 Tbsp water (180 g: 150 g for the rice, 30 g for the vegetables) | 180 g | Beverages, water, tap, municipal (14429) | 0.000 |
 | 2 large egg whites (66 g) | 66 g | Egg, white, raw, fresh (01124) | 0.112 |
-| scant 1/2 cup canned green peas, drained and rinsed (60 g, weighed after rinsing) | 60 g | Peas, green, canned, drained solids, rinsed in tap water (11311) | 0.570 |
+| scant 1/2 cup canned green peas, drained and rinsed (60 g, weighed after rinsing) ⚠️ | 60 g | Peas, green, canned, drained solids, rinsed in tap water (11311) | 0.570 |
 | 1 small carrot (50 g) | 50 g | Carrots, raw (11124) | 0.120 |
 | 3 Tbsp onions (30 g) | 30 g | Onions, raw (11282) | 0.030 |
 | 1 tsp grated fresh ginger (5 g) | 5 g | Ginger root, raw (11216) | 0.037 |
@@ -1264,6 +1270,8 @@ _Largest fat source: Corn, sweet, yellow, canned, no salt added, solids and liqu
 2. Poach the cod in a covered pan with a little extra water (poured off and not counted) for 6–8 min, until opaque, flaking with a fork and 145 °F in the thickest part. Lift it onto a clean plate and flake it.
 3. Scrub the produce under running water with a clean brush. Soften the diced carrot, onion and grated ginger in a nonstick pan with the remaining 30 g of the counted water, 4 min. Add the rice and the drained peas.
 4. In a separate clean nonstick pan (no oil), scramble the egg whites until fully set and 160 °F on a thermometer, so raw white touches no other food (A106). Fold the cooked whites and the flaked cod into the rice with the soy sauce, and heat the whole mixture until steaming (165 °F).
+
+**Double-check:** canned peas: canned form of many-part produce; pending your confirmation (20:44Z did not mention canned).
 
 _Largest fat source: Peas, green, canned, drained solids, rinsed in tap water (0.57 g per serving). Every listed gram is used and nothing else is added._
 
@@ -1335,7 +1343,7 @@ _Largest fat source: Beans, kidney, red, mature seeds, canned, solids and liquid
 | 1 Tbsp bottled | 15 g | Lemon juice from concentrate, canned or bottled (09153) | 0.011 |
 | 1/8 tsp | 0.2 g | Spices, pepper, black (02030) | 0.007 |
 | 1/2 tsp | 0.3 g | Spices, parsley, dried (02029) | 0.016 |
-| 2/3 cup canned, drained | 100 g | Beans, snap, green, canned, regular pack, drained solids (11056) | 0.410 |
+| 2/3 cup canned, drained ⚠️ | 100 g | Beans, snap, green, canned, regular pack, drained solids (11056) | 0.410 |
 | pinch | 0.4 g | Salt, table (02047) | 0.000 |
 
 **Method**
@@ -1343,6 +1351,8 @@ _Largest fat source: Beans, kidney, red, mature seeds, canned, solids and liquid
 1. Scrub the produce under running water with a clean brush. Slice the carrots and simmer in a covered pan with the 3 Tbsp listed water and the maple syrup for 8–10 min, uncovering at the end to glaze.
 2. Bring the broth to a boil, stir in the couscous, cover, and let stand 5 min off the heat. Fluff with the parsley.
 3. Bake the cod on parchment at 425 °F with the lemon juice and pepper for 12 min, until it flakes and reaches 145 °F. Heat the green beans and plate everything.
+
+**Double-check:** canned green beans: canned form of many-part produce; pending your confirmation.
 
 _Largest fat source: Fish, cod, Pacific, raw (may have been previously frozen) (0.70 g per serving). Every listed gram is used and nothing else is added._
 
@@ -1694,7 +1704,7 @@ _Largest fat source: Wheat flour, white, all-purpose, enriched, bleached (0.29 g
 | 1/2 cup + 2 Tbsp tap water (150 g) | 150 g | Beverages, water, tap, municipal (14429) | 0.000 |
 | 1 oz low-fat, low-salt deli turkey breast (30 g) ⚠️ | 30 g | Turkey breast, low salt, prepackaged or deli, luncheon meat (07046) | 0.249 |
 | 4 large egg whites (132 g) | 132 g | Egg, white, raw, fresh (01124) | 0.224 |
-| 1/4 cup canned green peas, drained and rinsed (40 g weighed after rinsing) | 40 g | Peas, green, canned, drained solids, rinsed in tap water (11311) | 0.380 |
+| 1/4 cup canned green peas, drained and rinsed (40 g weighed after rinsing) ⚠️ | 40 g | Peas, green, canned, drained solids, rinsed in tap water (11311) | 0.380 |
 | 1/2 carrot (40 g) | 40 g | Carrots, raw (11124) | 0.096 |
 | 3 Tbsp onions (30 g) | 30 g | Onions, raw (11282) | 0.030 |
 | 1 tsp soy sauce made from soy and wheat (shoyu) (5 g) | 5 g | Soy sauce made from soy and wheat (shoyu) (16123) | 0.028 |
@@ -1705,7 +1715,7 @@ _Largest fat source: Wheat flour, white, all-purpose, enriched, bleached (0.29 g
 2. Scrub the produce under running water with a clean brush. Cook the diced deli turkey, carrot and onion in a nonstick pan with the remaining 2 Tbsp water, 4 min, until the turkey is steaming (165 °F). Add the rice and the drained, rinsed peas.
 3. In a separate clean nonstick pan (no oil), scramble the egg whites until fully set and 160 °F on a thermometer, so raw white touches no other food (A106). Fold the cooked whites into the rice with the soy sauce and heat until steaming (165 °F) (B31).
 
-**Double-check:** deli turkey or chicken: low-fat only (no pork or beef deli meat); heat until steaming (165 °F).
+**Double-check:** canned peas: canned form of many-part produce; pending your confirmation (20:44Z did not mention canned); deli turkey or chicken: low-fat only (no pork or beef deli meat); heat until steaming (165 °F).
 
 _Largest fat source: Peas, green, canned, drained solids, rinsed in tap water (0.38 g per serving). Every listed gram is used and nothing else is added._
 
@@ -1770,7 +1780,7 @@ _Largest fat source: Squash, summer, zucchini, includes skin, raw (0.48 g per se
 | 1 Tbsp, drained | 9 g | Capers, canned (02054) | 0.077 |
 | 1 large russet | 250 g | Potatoes, russet, flesh and skin, raw (11353) | 0.200 |
 | 1/4 cup | 60 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.048 |
-| 2/3 cup canned, drained | 100 g | Beans, snap, green, canned, regular pack, drained solids (11056) | 0.410 |
+| 2/3 cup canned, drained ⚠️ | 100 g | Beans, snap, green, canned, regular pack, drained solids (11056) | 0.410 |
 | pinch | 0.5 g | Salt, table (02047) | 0.000 |
 | pinch | 0.1 g | Spices, pepper, black (02030) | 0.003 |
 
@@ -1779,6 +1789,8 @@ _Largest fat source: Squash, summer, zucchini, includes skin, raw (0.48 g per se
 1. Scrub the produce under running water with a clean brush. Cube the scrubbed potato, skin on (it is weighed raw with skin, matching the USDA item), and boil it in a separate pot of plain water until tender, 12–15 min. Drain (that water is discarded), then mash with the hot skim milk and half the salt.
 2. Dust the pollock with the flour and cook in a hot nonstick skillet (no oil) 3 min per side. Add the broth, lemon juice and capers, cover, and simmer 3–4 min, until the fish flakes and reaches 145 °F and the sauce thickens.
 3. Heat the drained green beans and plate everything, spooning the sauce over the fish.
+
+**Double-check:** canned green beans: canned form of many-part produce; pending your confirmation.
 
 _Largest fat source: Fish, pollock, Alaska, raw (may have been previously frozen) (0.70 g per serving). Every listed gram is used and nothing else is added._
 
@@ -1953,7 +1965,7 @@ _Largest fat source: Pumpkin, canned, without salt (0.30 g per serving). Every l
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
-| 2/3 cup dry split peas | 140 g | Peas, green, split, mature seeds, raw (16085) | 1.624 |
+| 2/3 cup dry split peas ⚠️ | 140 g | Peas, green, split, mature seeds, raw (16085) | 1.624 |
 | 1 medium red potato | 200 g | Potatoes, red, flesh and skin, raw (11355) | 0.280 |
 | 2 medium carrots | 150 g | Carrots, raw (11124) | 0.360 |
 | 1 medium onion | 120 g | Onions, raw (11282) | 0.120 |
@@ -1973,6 +1985,8 @@ _Largest fat source: Pumpkin, canned, without salt (0.30 g per serving). Every l
 3. Put the peas, vegetables, garlic, broth, the counted 720 g water, smoked paprika and pepper in a pot. Bring to a full boil, then cover and simmer 50–60 min, stirring now and then, until the peas fall apart.
 4. Mash or blend part of the soup for a thick texture. Stir in the lemon juice and salt and bring back to a boil before serving.
 5. Divide the cooked soup alone into 2 equal portions by weight. Warm the pita, cut it in half, and serve 32 g (half) on the side of each bowl; do not weigh it in with the soup.
+
+**Double-check:** dry split peas: dried peas; pending your confirmation.
 
 _Largest fat source: Peas, green, split, mature seeds, raw (0.81 g per serving). Every listed gram is used and nothing else is added._
 
@@ -2071,7 +2085,7 @@ _Largest fat source: Beans, great northern, mature seeds, canned, low sodium (1.
 | 2/3 cup water for the rice | 165 g | Beverages, water, tap, municipal (14429) | 0.000 |
 | 1/2 cup reduced-sodium chicken broth (for poaching; all used in the dish) | 120 g | Soup, chicken broth, less/reduced sodium, ready to serve (06183) | 0.000 |
 | 3 large egg whites (pasteurized) | 99 g | Egg, white, raw, fresh (01124) | 0.168 |
-| 1/3 cup canned no-salt-added peas, drained | 50 g | Peas, green, canned, no salt added, drained solids (11813) | 0.175 |
+| 1/3 cup canned no-salt-added peas, drained ⚠️ | 50 g | Peas, green, canned, no salt added, drained solids (11813) | 0.175 |
 | 1/2 small onion | 60 g | Onions, raw (11282) | 0.060 |
 | 3/4 tsp mild curry powder | 1.5 g | Spices, curry powder (02015) | 0.210 |
 | 2 tsp bottled | 10 g | Lemon juice from concentrate, canned or bottled (09153) | 0.007 |
@@ -2085,6 +2099,8 @@ _Largest fat source: Beans, great northern, mature seeds, canned, low sodium (1.
 3. Scrub the produce under running water with a clean brush. Dice the onion and soften it in a nonstick pan with 2 Tbsp of the poaching broth, 4 min. Stir in the curry powder for 30 seconds.
 4. Add the rice, the drained peas (canning liquid discarded) and the rest of the poaching broth; stir until hot and the broth is absorbed.
 5. In a separate clean nonstick pan (no oil), scramble the egg whites until fully set and 160 °F. Fold them into the hot rice, flake in the cod, add the lemon juice, salt and pepper, and fold together.
+
+**Double-check:** canned no-salt peas: canned form of many-part produce; pending your confirmation.
 
 _Largest fat source: Fish, cod, Pacific, raw (may have been previously frozen) (0.45 g per serving). Every listed gram is used and nothing else is added._
 
@@ -2309,7 +2325,7 @@ _Largest fat source: Chicken, broiler or fryers, breast, skinless, boneless, mea
 | scant 1/4 tsp, divided | 1 g | Salt, table (02047) | 0.000 |
 | 2 medium russet potatoes | 400 g | Potatoes, russet, flesh and skin, raw (11353) | 0.320 |
 | 1/3 cup skim milk | 80 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.064 |
-| 1 cup canned green beans, drained | 160 g | Beans, snap, green, canned, regular pack, drained solids (11056) | 0.656 |
+| 1 cup canned green beans, drained ⚠️ | 160 g | Beans, snap, green, canned, regular pack, drained solids (11056) | 0.656 |
 
 **Method**
 
@@ -2320,6 +2336,8 @@ _Largest fat source: Chicken, broiler or fryers, breast, skinless, boneless, mea
 5. Meanwhile boil the potatoes in a separate pot of plain water until tender. Drain (water discarded) and mash with the skim milk and the rest of the salt.
 6. Heat the drained canned green beans (canning liquid discarded) until steaming.
 7. Weigh the 4 cooked loaves together and give each person half of that weight (about 2 loaves; cut a slice from one if needed). Divide the mash and the green beans separately, each into 2 equal portions by weight (A128). **How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 2 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
+
+**Double-check:** canned green beans: canned form of many-part produce; pending your confirmation.
 
 _Largest fat source: Ground turkey, fat free, raw (1.66 g per serving). Every listed gram is used and nothing else is added._
 

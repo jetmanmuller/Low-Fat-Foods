@@ -1200,7 +1200,9 @@
    "sodium": 819.56,
    "screened": 1.91
   },
-  "double_check": [],
+  "double_check": [
+   "canned green beans: canned form of many-part produce; pending your confirmation"
+  ],
   "ingredients": [
    {
     "ndb": "15015",
@@ -2739,7 +2741,9 @@
    "sodium": 1503.9,
    "screened": 1.98
   },
-  "double_check": [],
+  "double_check": [
+   "canned green beans: canned form of many-part produce; pending your confirmation"
+  ],
   "ingredients": [
    {
     "ndb": "11353",
@@ -2924,7 +2928,9 @@
    "sodium": 1287.51,
    "screened": 2.17
   },
-  "double_check": [],
+  "double_check": [
+   "canned peas: canned form of many-part produce; pending your confirmation (20:44Z did not mention canned)"
+  ],
   "ingredients": [
    {
     "ndb": "15033",
@@ -4283,7 +4289,9 @@
    "sodium": 1145.21,
    "screened": 1.84
   },
-  "double_check": [],
+  "double_check": [
+   "canned peas: canned form of many-part produce; pending your confirmation (20:44Z did not mention canned)"
+  ],
   "ingredients": [
    {
     "ndb": "15019",
@@ -4586,7 +4594,9 @@
    "sodium": 1261.34,
    "screened": 1.79
   },
-  "double_check": [],
+  "double_check": [
+   "canned green beans: canned form of many-part produce; pending your confirmation"
+  ],
   "ingredients": [
    {
     "ndb": "15019",
@@ -5875,6 +5885,7 @@
    "screened": 1.39
   },
   "double_check": [
+   "canned peas: canned form of many-part produce; pending your confirmation (20:44Z did not mention canned)",
    "deli turkey or chicken: low-fat only (no pork or beef deli meat); heat until steaming (165 °F)"
   ],
   "ingredients": [
@@ -6148,7 +6159,9 @@
    "sodium": 1465.45,
    "screened": 1.5
   },
-  "double_check": [],
+  "double_check": [
+   "canned green beans: canned form of many-part produce; pending your confirmation"
+  ],
   "ingredients": [
    {
     "ndb": "15066",
@@ -6872,7 +6885,9 @@
    "sodium": 873.93,
    "screened": 1.83
   },
-  "double_check": [],
+  "double_check": [
+   "dry split peas: dried peas; pending your confirmation"
+  ],
   "ingredients": [
    {
     "ndb": "16085",
@@ -7309,7 +7324,9 @@
    "sodium": 982.95,
    "screened": 1.54
   },
-  "double_check": [],
+  "double_check": [
+   "canned no-salt peas: canned form of many-part produce; pending your confirmation"
+  ],
   "ingredients": [
    {
     "ndb": "15019",
@@ -8186,7 +8203,9 @@
    "sodium": 711.62,
    "screened": 2.33
   },
-  "double_check": [],
+  "double_check": [
+   "canned green beans: canned form of many-part produce; pending your confirmation"
+  ],
   "ingredients": [
    {
     "ndb": "05662",

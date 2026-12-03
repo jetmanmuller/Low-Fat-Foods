@@ -9,7 +9,7 @@ Swaps change only the ingredient: use the dried or canned item in the same metho
 at one third the weight, fresh mushrooms become canned, and spinach becomes canned spinach.
 The fat-after-swap number already includes the higher fat of dried herbs.
 
-**Summary:** 52 OK as written · 18 OK but on the double-check list · 64 need a swap.
+**Summary:** 51 OK as written · 19 OK but on the double-check list · 64 need a swap.
 
 | Group | Recipe | Fat g/serving now | After swap | Status | Swaps | Double-check |
 |---|---|---:|---:|---|---|---|
@@ -144,6 +144,6 @@ The fat-after-swap number already includes the higher fat of dried herbs.
 | batch6 | Warm Pineapple Tapioca | 0.047 | 0.047 | OK as written | — | — |
 | batch6 | Stewed Prune & Apricot Compote | 0.135 | 0.135 | OK, double-check | — | prunes (dried fruit, can't be scrubbed), dried apricots (dried fruit) |
 | batch6 | Cranberry-Glazed Baked Pears | 0.145 | 0.145 | OK as written | — | — |
-| batch6 | Sweet Cherry Kissel (cornstarch fruit pudding) | 0.025 | 0.025 | OK as written | — | — |
+| batch6 | Sweet Cherry Kissel (cornstarch fruit pudding) | 0.025 | 0.025 | OK, double-check | — | canned sweet cherries |
 | batch6 | Apricot-Yogurt Fool (cooked apricot, cold yogurt) | 0.143 | 0.143 | OK as written | — | — |
 | batch6 | Cinnamon-Molasses Baked Apples | 0.317 | 0.317 | OK as written | — | — |
