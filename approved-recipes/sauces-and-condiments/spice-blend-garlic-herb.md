@@ -1,6 +1,6 @@
 # Spice Blend: All-Purpose Garlic-Herb
 
-> ⚠️ **Portion clarification pending:** The rounded raw-input weight is not the finished serving weight. Weigh the well-mixed finished blend and use one thirteenth; drying zest changes its weight.
+> ⚠️ **Form and portion clarification pending:** The audited 2 g lemon zest is raw weight: scrub the whole lemon, weigh the zest before drying, and use all of it. Then weigh the well-mixed finished blend and use one thirteenth. Drying changes its weight; the rounded raw-input weight is not the finished serving weight.
 
 > **Interim v2 snapshot:** Pinned to Agent E commit `35cc81d`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
