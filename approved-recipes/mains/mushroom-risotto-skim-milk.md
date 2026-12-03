@@ -49,6 +49,7 @@
 
 Handling:
 
+- **Rice:** cook it fresh and eat it hot (NCI favors freshly cooked rice during treatment). Cooked rice can grow *Bacillus cereus* if it sits warm, so cool any leftover rice fast, refrigerate it within 1 hour, eat it within 1 day, and reheat it only once, until steaming hot (165 °F).
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
