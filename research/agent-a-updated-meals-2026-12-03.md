@@ -10,12 +10,12 @@ Use only whole, unblemished, easy-to-scrub produce as in the user update (here: 
 
 ## Meals — 3 g total fat or less, estimated
 
-1. **Cumin lentil-rice vegetable stew — ~2.045 g.** Dry lentils 70 g (16069, 1.06 g fat/100 g); dry white rice 50 g (20044, 0.66); raw tomato 150 g (11529, 0.20); raw zucchini 100 g (11477, 0.32); raw carrot 80 g (11124, 0.24); onion 50 g (11282, 0.10); ground cumin 0.5 g (02014, 22.27); drinking water 600 g (14411, 0). Rinse/sort lentils, rinse rice, then simmer lentils, diced vegetables and cumin in water; add rice in time to cook both completely, topping up with drinking water if necessary. Eat the whole batch. Exact amount of added water changes yield, not fat; no unlisted toppings.
-2. **White bean, tomato and zucchini pasta — ~2.061 g.** Dry white beans 60 g (16049, 0.85); dry enriched pasta 60 g (20120, 1.51); tomato 150 g (11529, 0.20); zucchini 100 g (11477, 0.32); garlic 5 g (11215, 0.50); water 200 g for sauce, plus separate preparation water for beans and pasta (drained/discarded). Sort and soak beans; discard soaking water and boil in fresh water until thoroughly tender. Simmer chopped vegetables and garlic in the measured sauce water until tender; cook pasta separately per package and drain. Add entire cooked bean and pasta quantities to sauce and heat through; eat whole dish. **No substitution of canned beans without recalculating.**
-3. **Chicken, rice and vegetables — ~2.796 g.** Raw skinless boneless chicken breast, specifically the SR28 with-added-solution proxy, 70 g (05314, 3.00); dry white rice 40 g (20044, 0.66); raw carrot 100 g (11124, 0.24); raw zucchini 60 g (11477, 0.32); water 300 g. Simmer rice and vegetables in water until fully cooked. Separately cook chicken without oil until the thickest part reaches **165°F** on a food thermometer; combine with rice and vegetables. This margin is small and **actual chicken fat varies substantially**—use the exact product's unrounded information or make a new calculation; the proxy does not certify a purchase. Wash hands and utensils after raw chicken; do not wash chicken.
+1. **Cumin lentil-rice vegetable stew — ~2.135 g screened.** Dry lentils 70 g (16069, 1.06 g fat/100 g); dry white rice 50 g (20044, 0.66); raw tomato 150 g (11529, 0.20); raw zucchini 100 g (11477, 0.32); raw carrot 80 g (11124, 0.24); onion 50 g (11282, 0.10); ground cumin 0.5 g (02014, 22.27); drinking water 600 g (14411, 0). Rinse/sort lentils, rinse rice, then simmer lentils, diced vegetables and cumin in water; add rice in time to cook both completely, topping up with drinking water if necessary. Eat the whole batch. Exact amount of added water changes yield, not fat; no unlisted toppings.
+2. **White bean, tomato and zucchini pasta — ~2.550 g screened.** Dry white beans 60 g (16049, 0.85); dry enriched pasta 60 g (20120, 1.51); tomato 150 g (11529, 0.20); zucchini 100 g (11477, 0.32); garlic 5 g (11215, 0.50); water 200 g for sauce, plus separate preparation water for beans and pasta (drained/discarded). Sort and soak beans; discard soaking water and boil in fresh water until thoroughly tender. Simmer chopped vegetables and garlic in the measured sauce water until tender; cook pasta separately per package and drain. Add entire cooked bean and pasta quantities to sauce and heat through; eat whole dish. **No substitution of canned beans without recalculating.**
+3. **Chicken, rice and vegetables — ~2.868 g screened.** Raw skinless boneless chicken breast, specifically the SR28 with-added-solution proxy, 70 g (05314, 3.00); dry white rice 40 g (20044, 0.66); raw carrot 100 g (11124, 0.24); raw zucchini 60 g (11477, 0.32); water 300 g. Simmer rice and vegetables in water until fully cooked. Separately cook chicken without oil until the thickest part reaches **165°F** on a food thermometer; combine with rice and vegetables. This margin is small and **actual chicken fat varies substantially**—use the exact product's unrounded information or make a new calculation; the proxy does not certify a purchase. Wash hands and utensils after raw chicken; do not wash chicken.
 4. **Cod, potatoes and zucchini — ~1.625 g.** Raw Atlantic cod 150 g (15015, 0.67); raw skin-on potato 250 g (11352, 0.09); raw zucchini 100 g (11477, 0.32); onion 50 g (11282, 0.10); garlic 5 g (11215, 0.50); water 250 g. Simmer diced potato, zucchini, onion and garlic in water until tender. Separately bake cod without added fat until it reaches **145°F** in the thickest part; serve with all the vegetables and liquid. Check the actual fish product; varieties and processing differ.
-5. **Apple-cinnamon oats with skim milk — ~2.290 g.** Dry plain oats 30 g (08120, 6.52); pasteurized skim milk 200 g (01085, 0.08); apple with skin 100 g (09003, 0.17); ground cinnamon 0.3 g (02010, 1.24); drinking water 150 g. Simmer diced apple and oats in water until fully cooked, stir in milk and cinnamon and heat through. This is a breakfast meal, not a ≤1 g snack; suitability of oats and whole grains should be confirmed if the care team advises a special fiber restriction.
-6. **Black bean and potato tomato chili with rice — ~2.054 g.** Dry black beans 70 g (16014, 1.42); dry white rice 40 g (20044, 0.66); no-salt-added canned tomato in juice 200 g (11885, 0.25); raw potato 150 g (11352, 0.09); onion 50 g (11282, 0.10); cumin 0.5 g (02014, 22.27); water 300 g for stew, plus separate preparation water for beans and rice (drained/discarded). Sort/soak beans, discard soaking water and boil in fresh water until tender. Cook rice separately and drain. Simmer chopped potato, onion, tomato, cumin and 300 g water until potatoes are tender, add all cooked beans and heat through; serve over all the cooked rice. Do not substitute canned beans without recalculating.
+5. **Apple-cinnamon oats with skim milk — ~1.964 g raw-basis; ~2.530 g on E's cooked-yield sensitivity.** Dry plain oats 25 g (08120, 6.52); pasteurized skim milk 200 g (01085, 0.08); apple with skin 100 g (09003, 0.17); ground cinnamon 0.3 g (02010, 1.24); drinking water 150 g. Simmer diced apple and oats in water until fully cooked, stir in milk and cinnamon and heat through. This is a breakfast meal, not a ≤1 g snack; suitability of oats and whole grains should be confirmed if the care team advises a special fiber restriction.
+6. **Black bean and potato tomato chili with rice — ~2.126 g screened.** Dry black beans 70 g (16014, 1.42); dry white rice 40 g (20044, 0.66); no-salt-added canned tomato in juice 200 g (11885, 0.25); raw potato 150 g (11352, 0.09); onion 50 g (11282, 0.10); cumin 0.5 g (02014, 22.27); water 300 g for stew, plus separate preparation water for beans and rice (drained/discarded). Sort/soak beans, discard soaking water and boil in fresh water until tender. Cook rice separately and drain. Simmer chopped potato, onion, tomato, cumin and 300 g water until potatoes are tender, add all cooked beans and heat through; serve over all the cooked rice. Do not substitute canned beans without recalculating.
 
 7. **Tuna, tomato, potato and zucchini plate — ~2.869 g.** Drained canned light tuna in water 100 g (15121, 0.96); raw skin-on potato 250 g (11352, 0.09); raw tomato 150 g (11529, 0.20); raw zucchini 120 g (11477, 0.32); olive oil exactly 1 g (04053, 100); water 150 g. Simmer potato and zucchini in measured water until tender; gently warm the drained canned tuna and tomato with the precisely weighed oil and combine. This has a **small margin** under 3 g and product composition varies. Ask the care team about canned tuna, sodium and mercury, and use product-specific unrounded fat values where possible.
 
@@ -24,8 +24,8 @@ Use only whole, unblemished, easy-to-scrub produce as in the user update (here: 
 All are single entire servings. Water amounts below are retained except separate bean soaking and cooking water or pasta cooking water, which are discarded. They use the same washing, handling, exact-weight and clinical-review requirements above.
 
 - **Tilapia sweet potato bowl:** raw tilapia 110 g, raw sweet potato 220 g, raw tomato 100 g, raw zucchini 80 g, garlic 5 g, water 200 g. Simmer diced vegetables and garlic until tender; separately bake fish to 145°F by thermometer. Estimated **2.461 g fat**, 0.783 g saturated, 55 mg cholesterol. Check the actual fish product and care-team guidance.
-- **Tuna tomato zucchini pasta:** canned light tuna in water, drained 100 g; dry enriched pasta 75 g; canned no-salt tomatoes with juice 180 g; zucchini 100 g; garlic 5 g; water 100 g plus separate drained pasta-cooking water. Cook and drain pasta. Simmer tomato, zucchini and garlic in 100 g water until tender, add tuna and heat through, toss with all the pasta. Estimated **2.888 g fat**, 0.568 g saturated, 36 mg cholesterol. Very little margin; verify tuna type, mercury, sodium and exact product fat.
-- **White bean cumin rice:** dry white beans 100 g, dry white rice 60 g, raw carrot 100 g, raw tomato 150 g, ground cumin 0.6 g, olive oil 0.5 g, water 200 g plus separate bean/rice preparation water, discarded. Soak and boil beans until tender; cook/drain rice. Simmer carrot, tomato and cumin in 200 g water until tender, then add beans, rice and precisely weighed oil and heat through. Estimated **2.420 g fat**, 0.484 g saturated, 0 mg cholesterol. Check fiber tolerance and whether the oil can be accurately measured.
+- **Tuna tomato zucchini pasta:** canned light tuna in water, drained 100 g; dry enriched pasta 50 g; canned no-salt tomatoes with juice 180 g; zucchini 100 g; garlic 5 g; water 100 g plus separate drained pasta-cooking water. Cook and drain pasta. Simmer tomato, zucchini and garlic in 100 g water until tender, add tuna and heat through, toss with all the pasta. Estimated **2.510 g fat on the dry basis**, about **2.918 g on E’s cooked-yield sensitivity**, 0.499 g saturated and 36 mg cholesterol on the raw basis. Very little margin; verify tuna type, mercury, sodium and exact product fat.
+- **White bean cumin rice:** dry white beans 100 g, dry white rice 60 g, raw carrot 100 g, raw tomato 150 g, ground cumin 0.6 g, olive oil 0.5 g, water 200 g plus separate bean/rice preparation water, discarded. Soak and boil beans until tender; cook/drain rice. Simmer carrot, tomato and cumin in 200 g water until tender, then add beans, rice and precisely weighed oil and heat through. Estimated **2.528 g screened fat**, 0.484 g saturated, 0 mg cholesterol. Check fiber tolerance and whether the oil can be accurately measured.
 - **Chicken lentil tomato soup:** raw skinless chicken breast with added solution 60 g, dry lentils 30 g, raw tomato 150 g, raw carrot 80 g, onion 50 g, garlic 5 g, water 500 g. Simmer lentils and chopped vegetables until tender; separately cook chicken to 165°F using a thermometer and add it to soup with clean utensils. Estimated **2.685 g fat**, 0.470 g saturated, 38.4 mg cholesterol. Verify actual chicken fat and handling.
 - **Tofu vegetable rice bowl:** raw regular tofu 40 g, dry white rice 50 g, tomato 100 g, zucchini 80 g, garlic 5 g, water 250 g. Cook rice; simmer diced vegetables and garlic until tender using water from measured total, add tofu and heat thoroughly. Estimated **2.723 g fat**, 0.466 g saturated, 0 mg cholesterol. Check tofu type, soy allergy, product fat and safe handling.
 
@@ -37,25 +37,27 @@ All are single entire servings. Water amounts below are retained except separate
 
 ## Estimated saturated fat and cholesterol
 
-The [machine-readable specs](data/agent-a-v2-recipes.json) include every weight, food identifier, method, and a dish-specific double-check list. These are generic SR28 estimates, not laboratory measurements; a missing underlying value must not be assumed zero.
+For oats, pasta, rice and legumes, E also checks an alternate cooked-proxy/yield basis; this can exceed the raw-basis totals in this draft. E11 rejected the earlier 75 g tuna pasta on that basis; this draft now uses E’s 50 g corrected quantity. Consult E’s newer audit for the conservative figure; all proposals await final integration.
 
-| Dish | Total fat g | Saturated fat g | Cholesterol mg |
+The [machine-readable specs](data/agent-a-v2-recipes.json) include every weight, food identifier, method, and a dish-specific double-check list. These are generic SR28 estimates, not laboratory measurements; a missing underlying value must not be assumed zero. Saturated fat and cholesterol remain on the raw-input basis. The screened value is the higher of raw versus assumed cooked-yield values for each susceptible starch or pulse, summed across the recipe; yield is a sensitivity check, not proof of product composition.
+
+| Dish | Screened total fat g | Saturated fat g (input basis) | Cholesterol mg (input basis) |
 |---|---:|---:|---:|
-| Lentil-rice stew | 2.045 | 0.382 | 0 |
-| White bean pasta | 2.061 | 0.428 | 0 |
-| Chicken rice | 2.796 | 0.541 | 44.8 |
-| Cod potato | 1.625 | 0.369 | 64.5 |
-| Apple oats | 2.290 | 0.474 | 4.0 |
-| Black bean chili rice | 2.054 | 0.462 | 0 |
-| Tuna potato | 2.869 | 0.554 | 36.0 |
-| Tilapia sweet potato | 2.461 | 0.783 | 55.0 |
-| Tuna pasta | 2.888 | 0.568 | 36.0 |
-| White bean cumin rice | 2.420 | 0.484 | 0 |
-| Chicken lentil soup | 2.685 | 0.470 | 38.4 |
-| Tofu rice | 2.723 | 0.466 | 0 |
-| Peach yogurt snack | 0.353 | 0.204 | 3.4 |
-| Apple milk snack | 0.406 | 0.119 | 2.4 |
-| Egg-white potato snack | 0.590 | 0.066 | 0 |
+| Cumin lentil-rice vegetable stew | 2.135 | 0.382 | 0.0 |
+| White bean tomato-zucchini pasta | 2.550 | 0.428 | 0.0 |
+| Chicken rice and vegetables | 2.868 | 0.541 | 44.8 |
+| Cod, potatoes and zucchini | 1.625 | 0.368 | 64.5 |
+| Apple-cinnamon oats with skim milk | 2.530 | 0.418 | 4.0 |
+| Black bean potato tomato chili with rice | 2.126 | 0.462 | 0.0 |
+| Peach-cinnamon yogurt cup | 0.353 | 0.204 | 3.4 |
+| Warm apple and milk | 0.406 | 0.119 | 2.4 |
+| Egg-white potato tomato bowl | 0.590 | 0.066 | 0.0 |
+| Tuna tomato potato zucchini plate | 2.869 | 0.554 | 36.0 |
+| Tilapia sweet potato tomato bowl | 2.461 | 0.783 | 55.0 |
+| Tuna tomato zucchini pasta | 2.917 | 0.499 | 36.0 |
+| White bean cumin rice with tomato | 2.528 | 0.484 | 0.0 |
+| Chicken lentil tomato soup | 2.685 | 0.470 | 38.4 |
+| Tofu vegetable rice bowl | 2.813 | 0.466 | 0.0 |
 
 ## Ingredients to double-check with the care team
 

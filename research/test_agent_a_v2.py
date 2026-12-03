@@ -48,8 +48,21 @@ class CandidateDataTests(unittest.TestCase):
                         self.assertIsNone(r[output])
                     else:
                         self.assertAlmostEqual(r[output], expected, delta=0.000051)
-                self.assertLessEqual(r['estimated_total_fat_g_per_serving'],
-                                     3.0 if r['course'] == 'meal' else 1.0)
+                # E11 yield assumptions are sensitivity proxies, not assays of a product.
+                cooked = {'20044': ('20045', 3.0), '20120': ('20121', 2.5),
+                          '08120': ('08121', 5.78), '16069': ('16070', 2.4),
+                          '16049': ('16050', 2.4), '16014': ('16015', 2.4)}
+                total = 0.0
+                for ing in r['ingredients']:
+                    ndb = ing['ndb']
+                    rate = float(self.foods[ndb]['fat_g_per_100g'])
+                    if ndb in cooked:
+                        other, yield_factor = cooked[ndb]
+                        rate = max(rate, float(self.foods[other]['fat_g_per_100g']) * yield_factor)
+                    total += ing['grams'] * rate / 100
+                screened = total / r['serves']
+                self.assertAlmostEqual(r['estimated_conservative_fat_g_per_serving'], screened, delta=0.000006)
+                self.assertLessEqual(screened, 3.0 if r['course'] == 'meal' else 1.0)
 
 
 if __name__ == '__main__':

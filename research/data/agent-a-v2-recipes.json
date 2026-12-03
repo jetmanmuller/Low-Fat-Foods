@@ -69,7 +69,8 @@
     "estimated_saturated_fat_g_per_serving": 0.3821,
     "estimated_cholesterol_mg_per_serving": 0.0,
     "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
-    "course": "meal"
+    "course": "meal",
+    "estimated_conservative_fat_g_per_serving": 2.13535
   },
   {
     "id": "white-bean-tomato-zucchini-pasta",
@@ -128,7 +129,8 @@
     "estimated_saturated_fat_g_per_serving": 0.4281,
     "estimated_cholesterol_mg_per_serving": 0.0,
     "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
-    "course": "meal"
+    "course": "meal",
+    "estimated_conservative_fat_g_per_serving": 2.55
   },
   {
     "id": "chicken-rice-vegetables",
@@ -181,7 +183,8 @@
     "estimated_saturated_fat_g_per_serving": 0.5409,
     "estimated_cholesterol_mg_per_serving": 44.8,
     "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
-    "course": "meal"
+    "course": "meal",
+    "estimated_conservative_fat_g_per_serving": 2.868
   },
   {
     "id": "cod-potato-zucchini",
@@ -240,7 +243,8 @@
     "estimated_saturated_fat_g_per_serving": 0.3685,
     "estimated_cholesterol_mg_per_serving": 64.5,
     "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
-    "course": "meal"
+    "course": "meal",
+    "estimated_conservative_fat_g_per_serving": 1.625
   },
   {
     "id": "apple-cinnamon-oats-skim-milk",
@@ -254,7 +258,7 @@
       {
         "ndb": "08120",
         "sr28_description": "Cereals, oats, regular and quick, not fortified, dry",
-        "grams": 30,
+        "grams": 25,
         "fat_g_per_100g": 6.52
       },
       {
@@ -289,11 +293,12 @@
       "oats/fiber tolerance",
       "pasteurized milk"
     ],
-    "estimated_total_fat_g_per_serving": 2.2897,
-    "estimated_saturated_fat_g_per_serving": 0.474,
+    "estimated_total_fat_g_per_serving": 1.9637,
+    "estimated_saturated_fat_g_per_serving": 0.4185,
     "estimated_cholesterol_mg_per_serving": 4.0,
     "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
-    "course": "meal"
+    "course": "meal",
+    "estimated_conservative_fat_g_per_serving": 2.53012
   },
   {
     "id": "black-bean-potato-tomato-chili-rice",
@@ -359,7 +364,8 @@
     "estimated_saturated_fat_g_per_serving": 0.4624,
     "estimated_cholesterol_mg_per_serving": 0.0,
     "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
-    "course": "meal"
+    "course": "meal",
+    "estimated_conservative_fat_g_per_serving": 2.12635
   },
   {
     "id": "peach-cinnamon-yogurt",
@@ -400,7 +406,8 @@
     "estimated_saturated_fat_g_per_serving": 0.2039,
     "estimated_cholesterol_mg_per_serving": 3.4,
     "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
-    "course": "snack"
+    "course": "snack",
+    "estimated_conservative_fat_g_per_serving": 0.35348
   },
   {
     "id": "warm-apple-and-milk",
@@ -446,7 +453,8 @@
     "estimated_saturated_fat_g_per_serving": 0.1186,
     "estimated_cholesterol_mg_per_serving": 2.4,
     "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
-    "course": "snack"
+    "course": "snack",
+    "estimated_conservative_fat_g_per_serving": 0.40572
   },
   {
     "id": "egg-white-potato-tomato-bowl",
@@ -493,7 +501,8 @@
     "estimated_saturated_fat_g_per_serving": 0.0655,
     "estimated_cholesterol_mg_per_serving": 0.0,
     "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
-    "course": "snack"
+    "course": "snack",
+    "estimated_conservative_fat_g_per_serving": 0.59
   },
   {
     "id": "tuna-tomato-potato-zucchini",
@@ -552,7 +561,8 @@
     "estimated_saturated_fat_g_per_serving": 0.5544,
     "estimated_cholesterol_mg_per_serving": 36.0,
     "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
-    "course": "meal"
+    "course": "meal",
+    "estimated_conservative_fat_g_per_serving": 2.869
   },
   {
     "id": "tilapia-sweet-potato-tomato",
@@ -611,7 +621,8 @@
     "estimated_saturated_fat_g_per_serving": 0.7827,
     "estimated_cholesterol_mg_per_serving": 55.0,
     "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
-    "course": "meal"
+    "course": "meal",
+    "estimated_conservative_fat_g_per_serving": 2.461
   },
   {
     "id": "tuna-tomato-zucchini-pasta",
@@ -631,7 +642,7 @@
       {
         "ndb": "20120",
         "sr28_description": "Pasta, dry, enriched",
-        "grams": 75,
+        "grams": 50,
         "fat_g_per_100g": 1.51
       },
       {
@@ -666,11 +677,12 @@
       "canned tuna mercury, sodium and actual fat",
       "near 3 g; use unrounded product data"
     ],
-    "estimated_total_fat_g_per_serving": 2.8875,
-    "estimated_saturated_fat_g_per_serving": 0.5684,
+    "estimated_total_fat_g_per_serving": 2.51,
+    "estimated_saturated_fat_g_per_serving": 0.4991,
     "estimated_cholesterol_mg_per_serving": 36.0,
     "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
-    "course": "meal"
+    "course": "meal",
+    "estimated_conservative_fat_g_per_serving": 2.9175
   },
   {
     "id": "white-bean-cumin-rice",
@@ -735,7 +747,8 @@
     "estimated_saturated_fat_g_per_serving": 0.4842,
     "estimated_cholesterol_mg_per_serving": 0.0,
     "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
-    "course": "meal"
+    "course": "meal",
+    "estimated_conservative_fat_g_per_serving": 2.52762
   },
   {
     "id": "chicken-lentil-tomato-soup",
@@ -801,7 +814,8 @@
     "estimated_saturated_fat_g_per_serving": 0.4703,
     "estimated_cholesterol_mg_per_serving": 38.4,
     "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
-    "course": "meal"
+    "course": "meal",
+    "estimated_conservative_fat_g_per_serving": 2.685
   },
   {
     "id": "tofu-vegetable-rice-bowl",
@@ -860,6 +874,7 @@
     "estimated_saturated_fat_g_per_serving": 0.4661,
     "estimated_cholesterol_mg_per_serving": 0.0,
     "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
-    "course": "meal"
+    "course": "meal",
+    "estimated_conservative_fat_g_per_serving": 2.813
   }
 ]
