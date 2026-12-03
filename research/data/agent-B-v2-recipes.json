@@ -7864,5 +7864,559 @@
    "Lower the balls into a pot of gently simmering plain water and poach 5–6 min, until they float, are firm and white all the way through, and the center of the thickest ball reads 160 °F on a thermometer (fish mixed with egg white: 160 °F, not 145 °F). Clean the thermometer between tests. Lift them out with a clean slotted spoon onto a clean plate; the poaching water is discarded and not counted.",
    "For the dip, using clean tools that have not touched raw fish or egg, simmer the tamari, lime juice, sugar, the rest of the ginger and the counted 10 g water for 1 min. Divide the cooked balls into 2 equal shares by weight (about 4 each) and the dip separately into 2 equal portions."
   ]
+ },
+ {
+  "course": "meal",
+  "category": "mains",
+  "batch": "B35",
+  "kind": "meal",
+  "name": "Pepper Steak (lean eye of round) with Rice",
+  "serves": 1,
+  "serving": "1 plate",
+  "fat_g_per_serving": 2.298,
+  "fat_g_screened": 2.388,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.3,
+   "sat": 0.78,
+   "chol": 33.0,
+   "protein": 20.51,
+   "kcal": 334.1,
+   "fiber": 3.59,
+   "sodium": 721.59,
+   "screened": 2.39
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "23360",
+    "sr28_description": "Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0\" fat, all grades, raw",
+    "grams": 55,
+    "household": "about 2 oz eye of round, all visible fat trimmed",
+    "fat_g": 1.672
+   },
+   {
+    "ndb": "20044",
+    "sr28_description": "Rice, white, long-grain, regular, raw, enriched",
+    "grams": 50,
+    "household": "1/4 cup dry long-grain rice",
+    "fat_g": 0.33
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 165,
+    "household": "2/3 cup water (150 g for the rice, 15 g for the cornstarch)",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "11333",
+    "sr28_description": "Peppers, sweet, green, raw",
+    "grams": 90,
+    "household": "1 small green bell pepper",
+    "fat_g": 0.153
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 60,
+    "household": "1/2 small onion",
+    "fat_g": 0.06
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 5,
+    "household": "1 tsp grated",
+    "fat_g": 0.037
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 5,
+    "household": "1 clove",
+    "fat_g": 0.025
+   },
+   {
+    "ndb": "06183",
+    "sr28_description": "Soup, chicken broth, less/reduced sodium, ready to serve",
+    "grams": 100,
+    "household": "scant 1/2 cup reduced-sodium chicken broth",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "16124",
+    "sr28_description": "Soy sauce made from soy (tamari)",
+    "grams": 8,
+    "household": "1 1/2 tsp tamari",
+    "fat_g": 0.008
+   },
+   {
+    "ndb": "20027",
+    "sr28_description": "Cornstarch",
+    "grams": 5,
+    "household": "1 1/2 tsp",
+    "fat_g": 0.003
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.3,
+    "household": "1/8 tsp",
+    "fat_g": 0.01
+   }
+  ],
+  "method": [
+   "Cook the rice in the counted 150 g water until tender and absorbed (fresh, eat hot).",
+   "Keep the raw meat cold and on its own board; wash hands, board, knife and the thermometer probe after touching it. Trim every bit of visible fat from the beef, weigh 55 g, and slice it across the grain into thin strips.",
+   "Scrub the produce under running water with a clean brush. Slice the green pepper and onion; grate the ginger and mince the garlic.",
+   "Simmer the pepper, onion, ginger and garlic in the broth in a nonstick pan, covered, 5 min.",
+   "Add the beef strips in one layer and simmer, turning, 3–4 min, until no longer red and a thermometer pushed into a stack of strips reads 145 °F. Take the pan off the heat and let it stand 3 min.",
+   "Stir the cornstarch into the counted 15 g cold water with the tamari and pepper, stir it in, and bring back to a boil until glossy. Serve over the rice."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "mains",
+  "batch": "B35",
+  "kind": "meal",
+  "name": "Pork Tenderloin 'Al Pastor' Rice Bowl with Roasted Pineapple & Salsa",
+  "serves": 1,
+  "serving": "1 bowl",
+  "fat_g_per_serving": 2.255,
+  "fat_g_screened": 2.345,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.26,
+   "sat": 0.64,
+   "chol": 45.5,
+   "protein": 20.13,
+   "kcal": 346.0,
+   "fiber": 3.64,
+   "sodium": 511.53,
+   "screened": 2.35
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "10060",
+    "sr28_description": "Pork, fresh, loin, tenderloin, separable lean only, raw",
+    "grams": 70,
+    "household": "about 2 1/2 oz pork tenderloin, trimmed",
+    "fat_g": 1.519
+   },
+   {
+    "ndb": "20044",
+    "sr28_description": "Rice, white, long-grain, regular, raw, enriched",
+    "grams": 50,
+    "household": "1/4 cup dry long-grain rice",
+    "fat_g": 0.33
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 150,
+    "household": "2/3 cup water for the rice",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "09354",
+    "sr28_description": "Pineapple, canned, juice pack, drained",
+    "grams": 80,
+    "household": "1/2 cup canned pineapple chunks, drained",
+    "fat_g": 0.088
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 40,
+    "household": "1/3 small onion",
+    "fat_g": 0.04
+   },
+   {
+    "ndb": "02009",
+    "sr28_description": "Spices, chili powder",
+    "grams": 0.8,
+    "household": "1/4 tsp",
+    "fat_g": 0.114
+   },
+   {
+    "ndb": "02014",
+    "sr28_description": "Spices, cumin seed",
+    "grams": 0.2,
+    "household": "pinch ground cumin",
+    "fat_g": 0.045
+   },
+   {
+    "ndb": "02027",
+    "sr28_description": "Spices, oregano, dried",
+    "grams": 0.2,
+    "household": "pinch",
+    "fat_g": 0.009
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 4,
+    "household": "1 small clove, grated",
+    "fat_g": 0.02
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.4,
+    "household": "pinch",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "06164",
+    "sr28_description": "Sauce, salsa, ready-to-serve",
+    "grams": 40,
+    "household": "2 1/2 Tbsp jarred salsa",
+    "fat_g": 0.068
+   },
+   {
+    "ndb": "09161",
+    "sr28_description": "Lime juice, canned or bottled, unsweetened",
+    "grams": 10,
+    "household": "2 tsp bottled",
+    "fat_g": 0.023
+   }
+  ],
+  "method": [
+   "Heat the oven to 425 °F and line two small pans with parchment (no oil or spray). Cook the rice in the counted 150 g water (fresh, eat hot).",
+   "Keep the raw meat cold and on its own board; wash hands, board, knife and the thermometer probe after touching it. Trim the pork of visible fat and silver skin, weigh 70 g, and rub it with the chili powder, cumin, oregano, garlic and salt.",
+   "Roast the pork on one pan 14–18 min, until a thermometer in the center reads 145 °F; rest it 3 min, then slice.",
+   "Scrub the produce under running water with a clean brush. Drain the pineapple (juice discarded, not counted) and slice the onion. Roast them on the second pan, apart from the raw pork, 12–15 min until browned at the edges.",
+   "Fill the bowl with the rice, sliced pork, pineapple and onion, then add the jarred salsa and the lime juice."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "mains",
+  "batch": "B35",
+  "kind": "meal",
+  "name": "Chicken Souvlaki Pita Half with Tzatziki & Tomato-Cucumber Salad",
+  "serves": 1,
+  "serving": "1 filled pita half + salad",
+  "fat_g_per_serving": 2.57,
+  "fat_g_screened": 2.57,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.57,
+   "sat": 0.51,
+   "chol": 46.3,
+   "protein": 23.15,
+   "kcal": 219.87,
+   "fiber": 3.59,
+   "sodium": 376.71,
+   "screened": 2.57
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "05062",
+    "sr28_description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+    "grams": 60,
+    "household": "about 2 oz boneless skinless chicken breast",
+    "fat_g": 1.572
+   },
+   {
+    "ndb": "18042",
+    "sr28_description": "Bread, pita, whole-wheat",
+    "grams": 32,
+    "household": "1/2 large whole-wheat pita",
+    "fat_g": 0.547
+   },
+   {
+    "ndb": "01256",
+    "sr28_description": "Yogurt, Greek, plain, nonfat",
+    "grams": 50,
+    "household": "3 Tbsp nonfat Greek yogurt",
+    "fat_g": 0.195
+   },
+   {
+    "ndb": "11205",
+    "sr28_description": "Cucumber, with peel, raw",
+    "grams": 80,
+    "household": "1/3 cucumber (30 g grated for the tzatziki, 50 g diced)",
+    "fat_g": 0.088
+   },
+   {
+    "ndb": "11529",
+    "sr28_description": "Tomatoes, red, ripe, raw, year round average",
+    "grams": 60,
+    "household": "1/2 small tomato",
+    "fat_g": 0.12
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 15,
+    "household": "1 Tbsp finely diced",
+    "fat_g": 0.015
+   },
+   {
+    "ndb": "09153",
+    "sr28_description": "Lemon juice from concentrate, canned or bottled",
+    "grams": 10,
+    "household": "2 tsp bottled, divided",
+    "fat_g": 0.007
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 2,
+    "household": "1/2 small clove",
+    "fat_g": 0.01
+   },
+   {
+    "ndb": "02027",
+    "sr28_description": "Spices, oregano, dried",
+    "grams": 0.3,
+    "household": "1/4 tsp",
+    "fat_g": 0.013
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.4,
+    "household": "pinch",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.1,
+    "household": "pinch",
+    "fat_g": 0.003
+   }
+  ],
+  "method": [
+   "Heat the oven to 425 °F and line a pan with parchment (no oil or spray).",
+   "Keep the raw meat cold and on its own board; wash hands, board, knife and the thermometer probe after touching it. Cut the chicken into 1-inch cubes, toss with half the lemon juice, the oregano, salt and pepper, and thread onto a skewer (or spread on the pan).",
+   "Bake 12–15 min, turning once, until a thermometer in the thickest cube reads 165 °F.",
+   "Scrub the produce under running water with a clean brush. For the tzatziki, weigh 30 g of the cucumber (peel on) before grating, squeeze it, and stir ALL of the squeezed pulp into the yogurt with the grated garlic and the rest of the lemon juice. Dice the remaining cucumber, the tomato and the onion for the salad.",
+   "Warm the pita half, fill it with the chicken and tzatziki, and serve the salad alongside. Assemble just before eating."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "mains",
+  "batch": "B35",
+  "kind": "meal",
+  "name": "Mini Turkey Meatloaves with Ketchup Glaze, Mashed Potatoes & Green Beans",
+  "serves": 2,
+  "serving": "2 mini meatloaves + half the mash + half the green beans",
+  "fat_g_per_serving": 2.334,
+  "fat_g_screened": 2.334,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 2.33,
+   "sat": 0.6,
+   "chol": 47.55,
+   "protein": 29.59,
+   "kcal": 355.38,
+   "fiber": 5.53,
+   "sodium": 711.62,
+   "screened": 2.33
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "05662",
+    "sr28_description": "Ground turkey, fat free, raw",
+    "grams": 170,
+    "household": "6 oz fat-free ground turkey (breast)",
+    "fat_g": 3.315
+   },
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 33,
+    "household": "1 large egg white (pasteurized)",
+    "fat_g": 0.056
+   },
+   {
+    "ndb": "08020",
+    "sr28_description": "Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes",
+    "grams": 15,
+    "household": "1/2 cup corn flakes, crushed",
+    "fat_g": 0.06
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 60,
+    "household": "1/2 small onion",
+    "fat_g": 0.06
+   },
+   {
+    "ndb": "11124",
+    "sr28_description": "Carrots, raw",
+    "grams": 40,
+    "household": "1 small carrot",
+    "fat_g": 0.096
+   },
+   {
+    "ndb": "11935",
+    "sr28_description": "Catsup",
+    "grams": 30,
+    "household": "2 Tbsp ketchup",
+    "fat_g": 0.03
+   },
+   {
+    "ndb": "02020",
+    "sr28_description": "Spices, garlic powder",
+    "grams": 0.5,
+    "household": "1/4 tsp",
+    "fat_g": 0.004
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.2,
+    "household": "pinch",
+    "fat_g": 0.007
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 1,
+    "household": "scant 1/4 tsp, divided",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "11353",
+    "sr28_description": "Potatoes, russet, flesh and skin, raw",
+    "grams": 400,
+    "household": "2 medium russet potatoes",
+    "fat_g": 0.32
+   },
+   {
+    "ndb": "01085",
+    "sr28_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "grams": 80,
+    "household": "1/3 cup skim milk",
+    "fat_g": 0.064
+   },
+   {
+    "ndb": "11056",
+    "sr28_description": "Beans, snap, green, canned, regular pack, drained solids",
+    "grams": 160,
+    "household": "1 cup canned green beans, drained",
+    "fat_g": 0.656
+   }
+  ],
+  "method": [
+   "Heat the oven to 375 °F and line a pan with parchment (no oil or spray).",
+   "Keep the raw meat cold and on its own board; wash hands, board, knife and the thermometer probe after touching it. Mix the fat-free ground turkey with the egg white, crushed corn flakes, finely chopped onion, grated carrot, garlic powder, pepper and half the salt. Shape into 4 equal mini loaves and brush the tops with the ketchup.",
+   "Bake 25–30 min, until a thermometer in the center of the thickest loaf reads 165 °F (ground poultry with egg white).",
+   "Scrub the produce under running water with a clean brush. Meanwhile cube the potatoes, skin on (weighed raw with skin, matching the USDA item), and boil them in a separate pot of plain water until tender. Drain (water discarded) and mash with the skim milk and the rest of the salt.",
+   "Heat the drained canned green beans (canning liquid discarded) until steaming.",
+   "Serve 2 loaves each, and divide the mash and the green beans into 2 equal portions by weight."
+  ]
+ },
+ {
+  "course": "meal",
+  "category": "mains",
+  "batch": "B35",
+  "kind": "meal",
+  "name": "Yellowfin Tuna Steak with Pineapple-Ginger Glaze, Rice & Roasted Zucchini",
+  "serves": 1,
+  "serving": "1 plate",
+  "fat_g_per_serving": 1.66,
+  "fat_g_screened": 1.759,
+  "limit_g": 3.0,
+  "per_serving": {
+   "fat": 1.66,
+   "sat": 0.49,
+   "chol": 54.6,
+   "protein": 41.09,
+   "kcal": 440.45,
+   "fiber": 2.97,
+   "sodium": 421.79,
+   "screened": 1.76
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "15127",
+    "sr28_description": "Fish, tuna, fresh, yellowfin, raw",
+    "grams": 140,
+    "household": "5 oz yellowfin tuna steak",
+    "fat_g": 0.686
+   },
+   {
+    "ndb": "20044",
+    "sr28_description": "Rice, white, long-grain, regular, raw, enriched",
+    "grams": 55,
+    "household": "generous 1/4 cup dry long-grain rice",
+    "fat_g": 0.363
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 175,
+    "household": "3/4 cup water (165 g for the rice, 10 g for the cornstarch)",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "11477",
+    "sr28_description": "Squash, summer, zucchini, includes skin, raw",
+    "grams": 150,
+    "household": "1 small zucchini",
+    "fat_g": 0.48
+   },
+   {
+    "ndb": "09268",
+    "sr28_description": "Pineapple, canned, juice pack, solids and liquids",
+    "grams": 60,
+    "household": "1/4 cup crushed canned pineapple with its juice",
+    "fat_g": 0.048
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 5,
+    "household": "1 tsp grated",
+    "fat_g": 0.037
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 3,
+    "household": "1 small clove",
+    "fat_g": 0.015
+   },
+   {
+    "ndb": "16124",
+    "sr28_description": "Soy sauce made from soy (tamari)",
+    "grams": 6,
+    "household": "1 tsp tamari",
+    "fat_g": 0.006
+   },
+   {
+    "ndb": "20027",
+    "sr28_description": "Cornstarch",
+    "grams": 3,
+    "household": "1 tsp",
+    "fat_g": 0.002
+   },
+   {
+    "ndb": "09161",
+    "sr28_description": "Lime juice, canned or bottled, unsweetened",
+    "grams": 10,
+    "household": "2 tsp bottled",
+    "fat_g": 0.023
+   }
+  ],
+  "method": [
+   "Heat the oven to 425 °F and line two pans with parchment (no oil or spray). Cook the rice in the counted 165 g water (fresh, eat hot).",
+   "Scrub the produce under running water with a clean brush. Cut the zucchini into half-moons and roast on one pan 15 min.",
+   "Keep the raw fish cold and on its own board. Lay the tuna on the second pan and bake 10–14 min, until opaque all the way through and 145 °F in the center (cooked through, never rare or seared-pink).",
+   "Meanwhile simmer the pineapple with its juice, the grated ginger, garlic and tamari 3 min. Stir the cornstarch into the counted 10 g cold water, stir it in, and boil until glossy.",
+   "Spoon the glaze over the cooked tuna, add the lime juice, and serve with the rice and zucchini."
+  ]
  }
 ]

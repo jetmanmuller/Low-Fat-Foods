@@ -107,6 +107,11 @@ Chill leftovers within 2 h and follow the care team's time limit.
 | snacks | [Egg-Drop Soup Cup with Creamed Corn](#egg-drop-soup-cup-with-creamed-corn) | 1 large mug (about 1 1/2 cups) | **0.40** | ≤ 1 | 0.05 | 0 | 11 | 118 | 855 |  |
 | snacks | [English-Muffin Mini Pizza (nonfat mozzarella)](#english-muffin-mini-pizza-nonfat-mozzarella) | 1 pizza (half an English muffin) | **0.69** (0.61 as listed) | ≤ 1 | 0.09 | 3 | 7 | 97 | 386 | ⚠️ double-check |
 | snacks | [Ginger Pollock Fish Balls with Tamari-Lime Dip](#ginger-pollock-fish-balls-with-tamari-lime-dip) | half the cooked fish balls by weight (about 4) + half the dip | **0.33** | ≤ 1 | 0.09 | 28 | 10 | 80 | 550 |  |
+| mains | [Pepper Steak (lean eye of round) with Rice](#pepper-steak-lean-eye-of-round-with-rice) | 1 plate | **2.39** (2.30 as listed) | ≤ 3 | 0.78 | 33 | 21 | 334 | 722 |  |
+| mains | [Pork Tenderloin 'Al Pastor' Rice Bowl with Roasted Pineapple & Salsa](#pork-tenderloin-al-pastor-rice-bowl-with-roasted-pineapple-salsa) | 1 bowl | **2.35** (2.26 as listed) | ≤ 3 | 0.64 | 46 | 20 | 346 | 512 |  |
+| mains | [Chicken Souvlaki Pita Half with Tzatziki & Tomato-Cucumber Salad](#chicken-souvlaki-pita-half-with-tzatziki-tomato-cucumber-salad) | 1 filled pita half + salad | **2.57** | ≤ 3 | 0.51 | 46 | 23 | 220 | 377 |  |
+| mains | [Mini Turkey Meatloaves with Ketchup Glaze, Mashed Potatoes & Green Beans](#mini-turkey-meatloaves-with-ketchup-glaze-mashed-potatoes-green-beans) | 2 mini meatloaves + half the mash + half the green beans | **2.33** | ≤ 3 | 0.60 | 48 | 30 | 355 | 712 |  |
+| mains | [Yellowfin Tuna Steak with Pineapple-Ginger Glaze, Rice & Roasted Zucchini](#yellowfin-tuna-steak-with-pineapple-ginger-glaze-rice-roasted-zucchini) | 1 plate | **1.76** (1.66 as listed) | ≤ 3 | 0.49 | 55 | 41 | 440 | 422 |  |
 
 ## Baked Pumpkin-Spice Oatmeal Squares
 
@@ -2231,3 +2236,146 @@ _Largest fat source: English muffins, plain, enriched, without calcium propionat
 4. For the dip, using clean tools that have not touched raw fish or egg, simmer the tamari, lime juice, sugar, the rest of the ginger and the counted 10 g water for 1 min. Divide the cooked balls into 2 equal shares by weight (about 4 each) and the dip separately into 2 equal portions.
 
 _Largest fat source: Fish, pollock, Alaska, raw (may have been previously frozen) (0.25 g per serving). Every listed gram is used and nothing else is added._
+
+## Pepper Steak (lean eye of round) with Rice
+
+**Meal** · serves 1 (1 plate) · **2.39 g fat per serving** (cooked/dry screen; 2.30 g as listed) (limit 3 g) · 0.78 g sat fat · 33 mg cholesterol · 21 g protein · 334 kcal · 3.6 g fiber · 722 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| about 2 oz eye of round, all visible fat trimmed | 55 g | Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0" fat, all grades, raw (23360) | 1.672 |
+| 1/4 cup dry long-grain rice | 50 g | Rice, white, long-grain, regular, raw, enriched (20044) | 0.330 |
+| 2/3 cup water (150 g for the rice, 15 g for the cornstarch) | 165 g | Beverages, water, tap, municipal (14429) | 0.000 |
+| 1 small green bell pepper | 90 g | Peppers, sweet, green, raw (11333) | 0.153 |
+| 1/2 small onion | 60 g | Onions, raw (11282) | 0.060 |
+| 1 tsp grated | 5 g | Ginger root, raw (11216) | 0.037 |
+| 1 clove | 5 g | Garlic, raw (11215) | 0.025 |
+| scant 1/2 cup reduced-sodium chicken broth | 100 g | Soup, chicken broth, less/reduced sodium, ready to serve (06183) | 0.000 |
+| 1 1/2 tsp tamari | 8 g | Soy sauce made from soy (tamari) (16124) | 0.008 |
+| 1 1/2 tsp | 5 g | Cornstarch (20027) | 0.003 |
+| 1/8 tsp | 0.3 g | Spices, pepper, black (02030) | 0.010 |
+
+**Method**
+
+1. Cook the rice in the counted 150 g water until tender and absorbed (fresh, eat hot).
+2. Keep the raw meat cold and on its own board; wash hands, board, knife and the thermometer probe after touching it. Trim every bit of visible fat from the beef, weigh 55 g, and slice it across the grain into thin strips.
+3. Scrub the produce under running water with a clean brush. Slice the green pepper and onion; grate the ginger and mince the garlic.
+4. Simmer the pepper, onion, ginger and garlic in the broth in a nonstick pan, covered, 5 min.
+5. Add the beef strips in one layer and simmer, turning, 3–4 min, until no longer red and a thermometer pushed into a stack of strips reads 145 °F. Take the pan off the heat and let it stand 3 min.
+6. Stir the cornstarch into the counted 15 g cold water with the tamari and pepper, stir it in, and bring back to a boil until glossy. Serve over the rice.
+
+_Largest fat source: Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0" fat, all grades, raw (1.67 g per serving). Every listed gram is used and nothing else is added._
+
+## Pork Tenderloin 'Al Pastor' Rice Bowl with Roasted Pineapple & Salsa
+
+**Meal** · serves 1 (1 bowl) · **2.35 g fat per serving** (cooked/dry screen; 2.26 g as listed) (limit 3 g) · 0.64 g sat fat · 46 mg cholesterol · 20 g protein · 346 kcal · 3.6 g fiber · 512 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| about 2 1/2 oz pork tenderloin, trimmed | 70 g | Pork, fresh, loin, tenderloin, separable lean only, raw (10060) | 1.519 |
+| 1/4 cup dry long-grain rice | 50 g | Rice, white, long-grain, regular, raw, enriched (20044) | 0.330 |
+| 2/3 cup water for the rice | 150 g | Beverages, water, tap, municipal (14429) | 0.000 |
+| 1/2 cup canned pineapple chunks, drained | 80 g | Pineapple, canned, juice pack, drained (09354) | 0.088 |
+| 1/3 small onion | 40 g | Onions, raw (11282) | 0.040 |
+| 1/4 tsp | 0.8 g | Spices, chili powder (02009) | 0.114 |
+| pinch ground cumin | 0.2 g | Spices, cumin seed (02014) | 0.045 |
+| pinch | 0.2 g | Spices, oregano, dried (02027) | 0.009 |
+| 1 small clove, grated | 4 g | Garlic, raw (11215) | 0.020 |
+| pinch | 0.4 g | Salt, table (02047) | 0.000 |
+| 2 1/2 Tbsp jarred salsa | 40 g | Sauce, salsa, ready-to-serve (06164) | 0.068 |
+| 2 tsp bottled | 10 g | Lime juice, canned or bottled, unsweetened (09161) | 0.023 |
+
+**Method**
+
+1. Heat the oven to 425 °F and line two small pans with parchment (no oil or spray). Cook the rice in the counted 150 g water (fresh, eat hot).
+2. Keep the raw meat cold and on its own board; wash hands, board, knife and the thermometer probe after touching it. Trim the pork of visible fat and silver skin, weigh 70 g, and rub it with the chili powder, cumin, oregano, garlic and salt.
+3. Roast the pork on one pan 14–18 min, until a thermometer in the center reads 145 °F; rest it 3 min, then slice.
+4. Scrub the produce under running water with a clean brush. Drain the pineapple (juice discarded, not counted) and slice the onion. Roast them on the second pan, apart from the raw pork, 12–15 min until browned at the edges.
+5. Fill the bowl with the rice, sliced pork, pineapple and onion, then add the jarred salsa and the lime juice.
+
+_Largest fat source: Pork, fresh, loin, tenderloin, separable lean only, raw (1.52 g per serving). Every listed gram is used and nothing else is added._
+
+## Chicken Souvlaki Pita Half with Tzatziki & Tomato-Cucumber Salad
+
+**Meal** · serves 1 (1 filled pita half + salad) · **2.57 g fat per serving** (limit 3 g) · 0.51 g sat fat · 46 mg cholesterol · 23 g protein · 220 kcal · 3.6 g fiber · 377 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| about 2 oz boneless skinless chicken breast | 60 g | Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (05062) | 1.572 |
+| 1/2 large whole-wheat pita | 32 g | Bread, pita, whole-wheat (18042) | 0.547 |
+| 3 Tbsp nonfat Greek yogurt | 50 g | Yogurt, Greek, plain, nonfat (01256) | 0.195 |
+| 1/3 cucumber (30 g grated for the tzatziki, 50 g diced) | 80 g | Cucumber, with peel, raw (11205) | 0.088 |
+| 1/2 small tomato | 60 g | Tomatoes, red, ripe, raw, year round average (11529) | 0.120 |
+| 1 Tbsp finely diced | 15 g | Onions, raw (11282) | 0.015 |
+| 2 tsp bottled, divided | 10 g | Lemon juice from concentrate, canned or bottled (09153) | 0.007 |
+| 1/2 small clove | 2 g | Garlic, raw (11215) | 0.010 |
+| 1/4 tsp | 0.3 g | Spices, oregano, dried (02027) | 0.013 |
+| pinch | 0.4 g | Salt, table (02047) | 0.000 |
+| pinch | 0.1 g | Spices, pepper, black (02030) | 0.003 |
+
+**Method**
+
+1. Heat the oven to 425 °F and line a pan with parchment (no oil or spray).
+2. Keep the raw meat cold and on its own board; wash hands, board, knife and the thermometer probe after touching it. Cut the chicken into 1-inch cubes, toss with half the lemon juice, the oregano, salt and pepper, and thread onto a skewer (or spread on the pan).
+3. Bake 12–15 min, turning once, until a thermometer in the thickest cube reads 165 °F.
+4. Scrub the produce under running water with a clean brush. For the tzatziki, weigh 30 g of the cucumber (peel on) before grating, squeeze it, and stir ALL of the squeezed pulp into the yogurt with the grated garlic and the rest of the lemon juice. Dice the remaining cucumber, the tomato and the onion for the salad.
+5. Warm the pita half, fill it with the chicken and tzatziki, and serve the salad alongside. Assemble just before eating.
+
+_Largest fat source: Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (1.57 g per serving). Every listed gram is used and nothing else is added._
+
+## Mini Turkey Meatloaves with Ketchup Glaze, Mashed Potatoes & Green Beans
+
+**Meal** · serves 2 (2 mini meatloaves + half the mash + half the green beans) · **2.33 g fat per serving** (limit 3 g) · 0.60 g sat fat · 48 mg cholesterol · 30 g protein · 355 kcal · 5.5 g fiber · 712 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 6 oz fat-free ground turkey (breast) | 170 g | Ground turkey, fat free, raw (05662) | 3.315 |
+| 1 large egg white (pasteurized) | 33 g | Egg, white, raw, fresh (01124) | 0.056 |
+| 1/2 cup corn flakes, crushed | 15 g | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (08020) | 0.060 |
+| 1/2 small onion | 60 g | Onions, raw (11282) | 0.060 |
+| 1 small carrot | 40 g | Carrots, raw (11124) | 0.096 |
+| 2 Tbsp ketchup | 30 g | Catsup (11935) | 0.030 |
+| 1/4 tsp | 0.5 g | Spices, garlic powder (02020) | 0.004 |
+| pinch | 0.2 g | Spices, pepper, black (02030) | 0.007 |
+| scant 1/4 tsp, divided | 1 g | Salt, table (02047) | 0.000 |
+| 2 medium russet potatoes | 400 g | Potatoes, russet, flesh and skin, raw (11353) | 0.320 |
+| 1/3 cup skim milk | 80 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.064 |
+| 1 cup canned green beans, drained | 160 g | Beans, snap, green, canned, regular pack, drained solids (11056) | 0.656 |
+
+**Method**
+
+1. Heat the oven to 375 °F and line a pan with parchment (no oil or spray).
+2. Keep the raw meat cold and on its own board; wash hands, board, knife and the thermometer probe after touching it. Mix the fat-free ground turkey with the egg white, crushed corn flakes, finely chopped onion, grated carrot, garlic powder, pepper and half the salt. Shape into 4 equal mini loaves and brush the tops with the ketchup.
+3. Bake 25–30 min, until a thermometer in the center of the thickest loaf reads 165 °F (ground poultry with egg white).
+4. Scrub the produce under running water with a clean brush. Meanwhile cube the potatoes, skin on (weighed raw with skin, matching the USDA item), and boil them in a separate pot of plain water until tender. Drain (water discarded) and mash with the skim milk and the rest of the salt.
+5. Heat the drained canned green beans (canning liquid discarded) until steaming.
+6. Serve 2 loaves each, and divide the mash and the green beans into 2 equal portions by weight.
+
+_Largest fat source: Ground turkey, fat free, raw (1.66 g per serving). Every listed gram is used and nothing else is added._
+
+## Yellowfin Tuna Steak with Pineapple-Ginger Glaze, Rice & Roasted Zucchini
+
+**Meal** · serves 1 (1 plate) · **1.76 g fat per serving** (cooked/dry screen; 1.66 g as listed) (limit 3 g) · 0.49 g sat fat · 55 mg cholesterol · 41 g protein · 440 kcal · 3.0 g fiber · 422 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 5 oz yellowfin tuna steak | 140 g | Fish, tuna, fresh, yellowfin, raw (15127) | 0.686 |
+| generous 1/4 cup dry long-grain rice | 55 g | Rice, white, long-grain, regular, raw, enriched (20044) | 0.363 |
+| 3/4 cup water (165 g for the rice, 10 g for the cornstarch) | 175 g | Beverages, water, tap, municipal (14429) | 0.000 |
+| 1 small zucchini | 150 g | Squash, summer, zucchini, includes skin, raw (11477) | 0.480 |
+| 1/4 cup crushed canned pineapple with its juice | 60 g | Pineapple, canned, juice pack, solids and liquids (09268) | 0.048 |
+| 1 tsp grated | 5 g | Ginger root, raw (11216) | 0.037 |
+| 1 small clove | 3 g | Garlic, raw (11215) | 0.015 |
+| 1 tsp tamari | 6 g | Soy sauce made from soy (tamari) (16124) | 0.006 |
+| 1 tsp | 3 g | Cornstarch (20027) | 0.002 |
+| 2 tsp bottled | 10 g | Lime juice, canned or bottled, unsweetened (09161) | 0.023 |
+
+**Method**
+
+1. Heat the oven to 425 °F and line two pans with parchment (no oil or spray). Cook the rice in the counted 165 g water (fresh, eat hot).
+2. Scrub the produce under running water with a clean brush. Cut the zucchini into half-moons and roast on one pan 15 min.
+3. Keep the raw fish cold and on its own board. Lay the tuna on the second pan and bake 10–14 min, until opaque all the way through and 145 °F in the center (cooked through, never rare or seared-pink).
+4. Meanwhile simmer the pineapple with its juice, the grated ginger, garlic and tamari 3 min. Stir the cornstarch into the counted 10 g cold water, stir it in, and boil until glossy.
+5. Spoon the glaze over the cooked tuna, add the lime juice, and serve with the rice and zucchini.
+
+_Largest fat source: Fish, tuna, fresh, yellowfin, raw (0.69 g per serving). Every listed gram is used and nothing else is added._
