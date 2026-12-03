@@ -1,0 +1,206 @@
+{
+  "recipe_count": 383,
+  "basis": "as-listed edible inputs, divided by stated servings; not cooked yield",
+  "tradeoffs": [
+    {
+      "slug": "garlic-shrimp-marinara-spaghetti",
+      "category": "mains",
+      "base": {
+        "screened_fat_g": 2.86296,
+        "cholesterol_mg": 126.0,
+        "protein_g": 24.49551,
+        "kcal": 351.718
+      },
+      "option": {
+        "screened_fat_g": 2.26296,
+        "cholesterol_mg": 47.0,
+        "protein_g": 26.15551,
+        "kcal": 349.718
+      },
+      "protein_delta_g": 1.6600000000000001,
+      "energy_delta_kcal": -2.0
+    },
+    {
+      "slug": "sheet-pan-lemon-garlic-shrimp-with-red-potatoes-and-zucchini",
+      "category": "mains",
+      "base": {
+        "screened_fat_g": 1.94821,
+        "cholesterol_mg": 126.0,
+        "protein_g": 20.68019,
+        "kcal": 284.651
+      },
+      "option": {
+        "screened_fat_g": 1.34821,
+        "cholesterol_mg": 47.0,
+        "protein_g": 22.340189999999996,
+        "kcal": 282.651
+      },
+      "protein_delta_g": 1.6599999999999966,
+      "energy_delta_kcal": -2.0
+    },
+    {
+      "slug": "shrimp-sweet-corn-and-tomato-rice",
+      "category": "mains",
+      "base": {
+        "screened_fat_g": 2.2820000000000005,
+        "cholesterol_mg": 113.4,
+        "protein_g": 18.6055,
+        "kcal": 314.59999999999997
+      },
+      "option": {
+        "screened_fat_g": 1.742,
+        "cholesterol_mg": 42.3,
+        "protein_g": 20.0995,
+        "kcal": 312.8
+      },
+      "protein_delta_g": 1.4939999999999998,
+      "energy_delta_kcal": -1.7999999999999545
+    },
+    {
+      "slug": "crab-and-pea-fried-rice",
+      "category": "mains",
+      "base": {
+        "screened_fat_g": 2.1707,
+        "cholesterol_mg": 97.0,
+        "protein_g": 33.65,
+        "kcal": 420.72
+      },
+      "option": {
+        "screened_fat_g": 1.8407000000000002,
+        "cholesterol_mg": 47.0,
+        "protein_g": 31.04,
+        "kcal": 406.72
+      },
+      "protein_delta_g": -2.6099999999999994,
+      "energy_delta_kcal": -14.0
+    },
+    {
+      "slug": "tilapia-sweet-potato-tomato-bowl",
+      "category": "mains",
+      "base": {
+        "screened_fat_g": 2.461,
+        "cholesterol_mg": 55.0,
+        "protein_g": 27.708,
+        "kcal": 333.84999999999997
+      },
+      "option": {
+        "screened_fat_g": 1.0419999999999998,
+        "cholesterol_mg": 51.7,
+        "protein_g": 22.417,
+        "kcal": 304.15000000000003
+      },
+      "protein_delta_g": -5.290999999999997,
+      "energy_delta_kcal": -29.699999999999932
+    },
+    {
+      "slug": "cajun-red-beans-and-rice-with-lean-smoked-ham",
+      "category": "mains",
+      "base": {
+        "screened_fat_g": 2.3178,
+        "cholesterol_mg": 20.0,
+        "protein_g": 19.20595,
+        "kcal": 373.73600000000005
+      },
+      "option": {
+        "screened_fat_g": 1.7758,
+        "cholesterol_mg": 10.0,
+        "protein_g": 15.501949999999999,
+        "kcal": 345.53600000000006
+      },
+      "protein_delta_g": -3.7040000000000024,
+      "energy_delta_kcal": -28.19999999999999
+    },
+    {
+      "slug": "pork-tenderloin-with-cinnamon-apples-and-roasted-red-potatoes",
+      "category": "mains",
+      "base": {
+        "screened_fat_g": 2.74118,
+        "cholesterol_mg": 65.0,
+        "protein_g": 25.26883,
+        "kcal": 349.72599999999994
+      },
+      "option": {
+        "screened_fat_g": 2.19868,
+        "cholesterol_mg": 48.75,
+        "protein_g": 20.03133,
+        "kcal": 322.47599999999994
+      },
+      "protein_delta_g": -5.237500000000001,
+      "energy_delta_kcal": -27.25
+    }
+  ],
+  "existing_zero_known_cholesterol_meals_20g_protein_350kcal": [
+    {
+      "slug": "cumin-lentil-rice-vegetable-stew",
+      "screened_fat_g": 2.13535,
+      "cholesterol_mg": 0.0,
+      "protein_g": 24.719050000000003,
+      "kcal": 527.575
+    },
+    {
+      "slug": "black-bean-potato-tomato-chili-with-rice",
+      "screened_fat_g": 2.1263499999999995,
+      "cholesterol_mg": 0.0,
+      "protein_g": 23.26605,
+      "kcal": 554.075
+    },
+    {
+      "slug": "tomato-lentil-rice-supper",
+      "screened_fat_g": 2.21007,
+      "cholesterol_mg": 0.0,
+      "protein_g": 24.13296,
+      "kcal": 571.1700000000001
+    },
+    {
+      "slug": "sweet-and-sour-rice-noodles-with-egg-white-ribbons",
+      "screened_fat_g": 1.545,
+      "cholesterol_mg": 0.0,
+      "protein_g": 28.229100000000003,
+      "kcal": 506.18
+    },
+    {
+      "slug": "hearty-lentil-vegetable-soup-with-french-bread",
+      "screened_fat_g": 2.4518375,
+      "cholesterol_mg": 0.0,
+      "protein_g": 25.5684375,
+      "kcal": 449.94250000000005
+    },
+    {
+      "slug": "succotash-potato-and-egg-white-bowl",
+      "screened_fat_g": 1.5610000000000002,
+      "cholesterol_mg": 0.0,
+      "protein_g": 30.495,
+      "kcal": 432.1
+    },
+    {
+      "slug": "corn-lentil-and-carrot-stew",
+      "screened_fat_g": 2.3850000000000002,
+      "cholesterol_mg": 0.0,
+      "protein_g": 20.352999999999998,
+      "kcal": 389.3
+    },
+    {
+      "slug": "savory-egg-white-semolina-with-white-bean-tomato-carrot-ragout",
+      "screened_fat_g": 2.02767,
+      "cholesterol_mg": 0.0,
+      "protein_g": 39.958905,
+      "kcal": 558.6685
+    },
+    {
+      "slug": "smoky-split-pea-and-potato-soup-with-whole-wheat-pita",
+      "screened_fat_g": 1.8320400000000001,
+      "cholesterol_mg": 0.0,
+      "protein_g": 25.868685000000003,
+      "kcal": 476.1865
+    },
+    {
+      "slug": "white-bean-and-carrot-cassoulet-style-bake",
+      "screened_fat_g": 2.165915,
+      "cholesterol_mg": 0.0,
+      "protein_g": 26.699059999999996,
+      "kcal": 466.8265
+    }
+  ],
+  "snapshot": "13be05119bc499027de9b660d834698ec87f2167",
+  "nutrient_source": "USDA SR28 NUT_DATA, ADD_NUTR, CHG_NUTR, DEL_NUTR; protein 203 and kcal 208"
+}
