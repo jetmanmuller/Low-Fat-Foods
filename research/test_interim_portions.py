@@ -23,6 +23,21 @@ class InterimPortionTests(unittest.TestCase):
                 self.assertNotRegex(text, r'\*\*One serving is\*\* \|[^\n]*raw/dry ingredient weight')
         self.assertEqual(count, 220)
 
+    def test_local_markdown_links_resolve(self):
+        pages = [ROOT / 'README.md']
+        pages.extend((ROOT / 'approved-recipes').rglob('*.md'))
+        pages.extend((ROOT / 'audit').glob('*.md'))
+        pages.append(ROOT / 'research/agent-a-portion-review-e25.md')
+        broken = []
+        for page in pages:
+            for target in re.findall(r'\]\(([^)\s]+)', page.read_text()):
+                if target.startswith(('http:', 'https:', '#', 'mailto:')):
+                    continue
+                path = target.split('#', 1)[0].split('?', 1)[0]
+                if path and not (page.parent / path).exists():
+                    broken.append((str(page.relative_to(ROOT)), target))
+        self.assertEqual(broken, [])
+
     def test_high_priority_interim_labels(self):
         root = ROOT / 'approved-recipes'
         marinade = (root / 'sauces-and-condiments/balsamic-citrus-vegetable-marinade.md').read_text()
