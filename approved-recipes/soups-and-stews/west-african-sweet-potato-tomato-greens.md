@@ -67,7 +67,7 @@ Handling:
 | 400 g raw sweet potato, peeled and diced | 400.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.200 |
 | 160 g no-salt-added canned tomatoes with juice | 160.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.400 |
 | 80 g onion, chopped | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 8 g fresh ginger, grated | 8.0 | Ginger root, raw (`11216`) | 0.75 | 0.060 |
+| 8 g fresh ginger, grated | 8 | Ginger root, raw (`11216`) | 0.75 | 0.060 |
 | 32 g canned spinach, drained (replaces fresh spinach) | 32.0 | Spinach, canned, regular pack, drained solids (`11461`) | 0.50 | 0.160 |
 | **Whole batch** | **1480** | | | **0.900** |
 | **Per serving (÷ 4)** | **≈ 370** | | | **0.225** |

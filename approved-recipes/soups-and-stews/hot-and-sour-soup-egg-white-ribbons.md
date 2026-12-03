@@ -68,11 +68,11 @@ Handling:
 | 113 g canned sliced mushrooms, drained (weighed after draining) | 113.0 | Mushrooms, canned, drained solids (`11264`) | 0.29 | 0.328 |
 | 1 can (8 oz), drained (can liquid poured off), cut in strips bamboo shoots, canned (130 g) | 130.0 | Bamboo shoots, canned, drained solids (`11028`) | 0.40 | 0.520 |
 | 1 small, julienned carrots, raw (60 g) | 60.0 | Carrots, raw (`11124`) | 0.24 | 0.144 |
-| 1 Tbsp grated ginger root, raw (6 g) | 6.0 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
-| 1/2 tsp pepper, white (1 g) | 1.0 | Spices, pepper, white (`02032`) | 2.12 | 0.021 |
+| 1 Tbsp grated ginger root, raw (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 1/2 tsp pepper, white (1 g) | 1 | Spices, pepper, white (`02032`) | 2.12 | 0.021 |
 | 2 Tbsp low-sodium soy sauce (32 g) | 32.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.096 |
 | 3 Tbsp vinegar, distilled (45 g) | 45.0 | Vinegar, distilled (`02053`) | 0.00 | 0.000 |
-| 1 tsp sugars, granulated (4 g) | 4.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 tsp sugars, granulated (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 2 Tbsp cornstarch (16 g) | 16.0 | Cornstarch (`20027`) | 0.05 | 0.008 |
 | 3 large egg whites (pasteurized) (99 g) | 99.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.168 |
 | 1/4 cup sliced onions, spring or scallions (includes tops and bulb) (25 g) | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |

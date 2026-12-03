@@ -61,7 +61,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 medium-large sweet potato (200 g) | 200.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.100 |
 | 1/3 cup nonfat cottage cheese (85 g) | 85.0 | Cheese, cottage, nonfat, uncreamed, dry, large or small curd (`01014`) | 0.29 | 0.246 |
-| 1 tsp syrups, maple (5 g) | 5.0 | Syrups, maple (`19353`) | 0.06 | 0.003 |
+| 1 tsp syrups, maple (5 g) | 5 | Syrups, maple (`19353`) | 0.06 | 0.003 |
 | pinch cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | 3 large egg whites (99 g) | 99.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.168 |
 | 2 Tbsp jarred salsa, ready-to-serve (30 g) | 30.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.051 |

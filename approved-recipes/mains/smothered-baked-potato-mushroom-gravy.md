@@ -58,8 +58,8 @@ Handling:
 | 1 medium russet, ~7 oz raw potatoes, russet (200 g) | 200.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.160 |
 | 57 g canned sliced mushrooms, drained (weighed after draining) | 57.0 | Mushrooms, canned, drained solids (`11264`) | 0.29 | 0.165 |
 | 2 Tbsp chopped onions, raw (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
-| 1 tsp low-sodium soy sauce (4 g) | 4.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.012 |
-| 1/2 Tbsp cornstarch (4 g) | 4.0 | Cornstarch (`20027`) | 0.05 | 0.002 |
+| 1 tsp low-sodium soy sauce (4 g) | 4 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.012 |
+| 1/2 Tbsp cornstarch (4 g) | 4 | Cornstarch (`20027`) | 0.05 | 0.002 |
 | pinch thyme, dried (0.1 g) | 0.1 | Spices, thyme, dried (`02042`) | 7.43 | 0.007 |
 | 1/2 cup, divided water, tap (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **405** | | | **0.367** |

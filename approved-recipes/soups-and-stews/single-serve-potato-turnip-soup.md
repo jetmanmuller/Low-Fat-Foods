@@ -66,7 +66,7 @@ Handling:
 | 70 g turnip, peeled and cubed (replaces cauliflower) | 70.0 | Turnips, raw (`11564`) | 0.10 | 0.070 |
 | 100 g milk, nonfat | 100.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.080 |
 | 20 g onions, raw | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
-| 2 g garlic, raw | 2.0 | Garlic, raw (`11215`) | 0.50 | 0.010 |
+| 2 g garlic, raw | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
 | 0.6 g (about 1.25 tsp) dried parsley | 0.6 | Spices, parsley, dried (`02029`) | 5.48 | 0.033 |
 | 0.3 g pepper, black | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
 | 100 g water, tap | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |

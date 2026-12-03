@@ -59,7 +59,7 @@ Handling:
 | 150 g tomato | 150.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.300 |
 | 80 g carrot | 80.0 | Carrots, raw (`11124`) | 0.24 | 0.192 |
 | 50 g onion, peeled | 50.0 | Onions, raw (`11282`) | 0.10 | 0.050 |
-| 5 g garlic, peeled | 5.0 | Garlic, raw (`11215`) | 0.50 | 0.025 |
+| 5 g garlic, peeled | 5 | Garlic, raw (`11215`) | 0.50 | 0.025 |
 | 500 g water | 500.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **875** | | | **2.685** |
 | **Per serving (÷ 1)** | **≈ 875** | | | **2.685** |

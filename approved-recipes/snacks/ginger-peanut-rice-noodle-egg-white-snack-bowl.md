@@ -66,10 +66,10 @@ Handling:
 | 60 g verified pasteurized egg whites, BEFORE cooking | 60.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.102 |
 | 60 g whole carrot, RAW | 60.0 | Carrots, raw (`11124`) | 0.24 | 0.144 |
 | 0.7 g commercially DRY-ROASTED unsalted peanuts, weighed finely crushed; no peanut butter | 0.7 | Peanuts, all types, dry-roasted, without salt (`16390`) | 49.66 | 0.348 |
-| 2 g scrubbed/peeled ginger, RAW | 2.0 | Ginger root, raw (`11216`) | 0.75 | 0.015 |
-| 6 g low-sodium shoyu soy sauce, no sesame oil | 6.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.018 |
-| 6 g cider vinegar | 6.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 2 g white sugar | 2.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 2 g scrubbed/peeled ginger, RAW | 2 | Ginger root, raw (`11216`) | 0.75 | 0.015 |
+| 6 g low-sodium shoyu soy sauce, no sesame oil | 6 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.018 |
+| 6 g cider vinegar | 6 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 2 g white sugar | 2 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 60 g potable water retained in sauce | 60.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **222** | | | **0.767** |
 | **Per serving (÷ 1)** | **≈ 222** | | | **0.767** |

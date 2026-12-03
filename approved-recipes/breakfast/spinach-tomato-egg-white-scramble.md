@@ -78,9 +78,9 @@ Handling:
 | 12 g canned spinach, drained (replaces fresh spinach) | 12.0 | Spinach, canned, regular pack, drained solids (`11461`) | 0.50 | 0.060 |
 | 1/2 cup diced fresh tomato | 90.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.180 |
 | 1/4 cup chopped onion | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
-| 1 garlic clove, minced | 3.0 | Garlic, raw (`11215`) | 0.50 | 0.015 |
+| 1 garlic clove, minced | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
 | 0.8 g (about 1.25 tsp) dried cilantro (coriander leaf) | 0.8 | Spices, coriander leaf, dried (`02012`) | 4.78 | 0.038 |
-| 1/8 tsp (0.29 g) ground black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
+| 1/8 tsp (0.29 g) ground black pepper | 0.29 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
 | 1 small pinch (0.4 g) salt | 0.4 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) | 15.4 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.035 |
 | 1/2 tsp hot sauce | 2.4 | Sauce, ready-to-serve, pepper, TABASCO (`06169`) | 0.76 | 0.018 |

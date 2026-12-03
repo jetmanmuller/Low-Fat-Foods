@@ -68,7 +68,7 @@ Handling:
 | scant 1/2 cup peas, green (60 g) | 60.0 | Peas, green, canned, drained solids, rinsed in tap water (`11311`) | 0.95 | 0.570 |
 | 1 small carrot (50 g) | 50.0 | Carrots, raw (`11124`) | 0.24 | 0.120 |
 | 3 Tbsp onions, raw (30 g) | 30.0 | Onions, raw (`11282`) | 0.10 | 0.030 |
-| 1 tsp grated ginger root, raw (5 g) | 5.0 | Ginger root, raw (`11216`) | 0.75 | 0.037 |
+| 1 tsp grated ginger root, raw (5 g) | 5 | Ginger root, raw (`11216`) | 0.75 | 0.037 |
 | 2 tsp soy sauce made from soy and wheat (shoyu) (10 g) | 10.0 | Soy sauce made from soy and wheat (shoyu) (`16123`) | 0.57 | 0.057 |
 | **Whole batch** | **561** | | | **2.063** |
 | **Per serving (÷ 1)** | **≈ 561** | | | **2.063** |

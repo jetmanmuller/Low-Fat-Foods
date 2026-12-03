@@ -44,7 +44,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 small butternut squash, peeled (600 g) | 600.0 | Squash, winter, butternut, raw (`11485`) | 0.10 | 0.600 |
 | 1 Tbsp + 1 tsp syrups, maple (20 g) | 20.0 | Syrups, maple (`19353`) | 0.06 | 0.012 |
-| 1/2 tsp cinnamon, ground (1 g) | 1.0 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.012 |
+| 1/2 tsp cinnamon, ground (1 g) | 1 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.012 |
 | pinch salt, table (0.8 g) | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **622** | | | **0.624** |
 | **Per serving (÷ 4)** | **≈ 155** | | | **0.156** |

@@ -62,7 +62,7 @@ Handling:
 | 1/4 tsp thyme, dried (0.3 g) | 0.3 | Spices, thyme, dried (`02042`) | 7.43 | 0.022 |
 | scant 1/4 tsp garlic powder (0.5 g) | 0.5 | Spices, garlic powder (`02020`) | 0.73 | 0.004 |
 | pinch pepper, black (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
-| scant 1/4 tsp salt, table (1 g) | 1.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| scant 1/4 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **462** | | | **2.677** |
 | **Per serving (÷ 1)** | **≈ 462** | | | **2.677** |
 

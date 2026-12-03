@@ -60,7 +60,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 150 g whole cucumber WITH peel, RAW | 150.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.165 |
 | 100 g pasteurized plain SKIM yogurt | 100.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.180 |
-| 8 g pasteurized bottled lemon juice | 8.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.006 |
+| 8 g pasteurized bottled lemon juice | 8 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.006 |
 | 0.4 g garlic powder | 0.4 | Spices, garlic powder (`02020`) | 0.73 | 0.003 |
 | 0.1 g black pepper | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
 | 15 g water for seasoning | 15.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |

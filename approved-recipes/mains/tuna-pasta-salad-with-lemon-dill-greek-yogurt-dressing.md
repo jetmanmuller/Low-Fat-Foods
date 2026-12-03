@@ -79,7 +79,7 @@ Handling:
 | 1/4 pepper peppers, sweet (40 g) | 40.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.120 |
 | 2 Tbsp onions, raw (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
 | 2 tsp bottled lemon juice from concentrate, canned or bottled (10 g) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
-| 1 tsp mustard, prepared (5 g) | 5.0 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.167 |
+| 1 tsp mustard, prepared (5 g) | 5 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.167 |
 | 1/2 tsp dill weed, dried (0.5 g) | 0.5 | Spices, dill weed, dried (`02017`) | 4.36 | 0.022 |
 | pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | pinch pepper, black (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |

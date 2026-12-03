@@ -71,8 +71,8 @@ Handling:
 | 1 cup snow peas | 63.0 | Peas, edible-podded, raw (`11300`) | 0.20 | 0.126 |
 | 1/2 cup carrot strips | 61.0 | Carrots, raw (`11124`) | 0.24 | 0.146 |
 | 1/4 cup sliced scallions | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
-| 3 garlic cloves | 9.0 | Garlic, raw (`11215`) | 0.50 | 0.045 |
-| 1 Tbsp grated ginger | 6.0 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 3 garlic cloves | 9 | Garlic, raw (`11215`) | 0.50 | 0.045 |
+| 1 Tbsp grated ginger | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
 | 3 Tbsp tamari or low-sodium soy sauce | 54.0 | Soy sauce made from soy (tamari) (`16124`) | 0.10 | 0.054 |
 | 1 Tbsp rice vinegar | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 1 tsp cornstarch | 2.7 | Cornstarch (`20027`) | 0.05 | 0.001 |

@@ -53,9 +53,9 @@ Handling:
 |---|---:|---|---:|---:|
 | 1/4 cup catsup (60 g) | 60.0 | Catsup (`11935`) | 0.10 | 0.060 |
 | 3 Tbsp applesauce, canned (46 g) | 46.0 | Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity) (`09019`) | 0.10 | 0.046 |
-| 1 tsp vinegar, cider (5 g) | 5.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 1/2 tsp pepper, black (1.15 g) | 1.1 | Spices, pepper, black (`02030`) | 3.26 | 0.037 |
-| 1/2 tsp smoked paprika (1.15 g) | 1.1 | Spices, paprika (`02028`) | 12.89 | 0.148 |
+| 1 tsp vinegar, cider (5 g) | 5 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 1/2 tsp pepper, black (1.15 g) | 1.15 | Spices, pepper, black (`02030`) | 3.26 | 0.037 |
+| 1/2 tsp smoked paprika (1.15 g) | 1.15 | Spices, paprika (`02028`) | 12.89 | 0.148 |
 | **Whole batch** | **113** | | | **0.292** |
 | **Per serving (÷ 4)** | **≈ 28** | | | **0.073** |
 

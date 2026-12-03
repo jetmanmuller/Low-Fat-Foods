@@ -64,7 +64,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 400 g pasteurized fat-free (skim) milk | 400.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.320 |
 | 240 g cucumber with peel, diced | 240.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.264 |
-| 4 g garlic | 4.0 | Garlic, raw (`11215`) | 0.50 | 0.020 |
+| 4 g garlic | 4 | Garlic, raw (`11215`) | 0.50 | 0.020 |
 | 0.8 g (about 1.5 tsp) dried mint (spearmint) | 0.8 | Spearmint, dried (`02066`) | 6.03 | 0.048 |
 | 20 g (4 tsp) bottled lemon juice (commercially pasteurized) | 20.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.014 |
 | 150 g water | 150.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |

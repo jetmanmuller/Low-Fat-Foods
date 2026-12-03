@@ -59,7 +59,7 @@ Handling:
 | 50 g commercially canned WHITE beans, SOLIDS AND PACKING LIQUID; NOT drained | 50.0 | Beans, white, mature seeds, canned (`16051`) | 0.29 | 0.145 |
 | 100 g whole cucumber WITH peel, RAW | 100.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.110 |
 | 10 g pasteurized bottled lemon juice | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
-| 2 g peeled garlic, RAW | 2.0 | Garlic, raw (`11215`) | 0.50 | 0.010 |
+| 2 g peeled garlic, RAW | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
 | 0.2 g ground cumin | 0.2 | Spices, cumin seed (`02014`) | 22.27 | 0.045 |
 | 0.2 g paprika | 0.2 | Spices, paprika (`02028`) | 12.89 | 0.026 |
 | 15 g potable water retained in dip | 15.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |

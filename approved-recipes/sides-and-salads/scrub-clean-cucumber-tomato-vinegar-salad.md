@@ -55,7 +55,7 @@ Handling:
 | 120 g whole tomato, RAW | 120.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.240 |
 | 20 g peeled onion, RAW | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
 | 15 g cider vinegar | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 3 g white sugar | 3.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 3 g white sugar | 3 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 0.1 g black pepper | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
 | 15 g water | 15.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **323** | | | **0.428** |

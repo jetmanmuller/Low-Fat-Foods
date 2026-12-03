@@ -69,8 +69,8 @@ Handling:
 | ~3/4 cup peas, green (134 g) | 134.0 | Peas, green, frozen, cooked, boiled, drained, without salt (`11313`) | 0.27 | 0.362 |
 | 1 cup diced carrots, raw (128 g) | 128.0 | Carrots, raw (`11124`) | 0.24 | 0.307 |
 | 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) | 50.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.095 |
-| 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
-| 1 Tbsp grated ginger root, raw (6 g) | 6.0 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1 Tbsp grated ginger root, raw (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
 | 2 Tbsp low-sodium soy sauce (32 g) | 32.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.096 |
 | 3 Tbsp water for the wok (45 g) | 45.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **1007** | | | **2.060** |

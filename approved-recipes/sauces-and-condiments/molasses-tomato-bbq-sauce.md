@@ -65,7 +65,7 @@ Handling:
 | 1 Tbsp balsamic (replaces Worcestershire, which contains anchovy) vinegar, balsamic (16 g) | 16.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
 | 1 tsp garlic powder (3.1 g) | 3.1 | Spices, garlic powder (`02020`) | 0.73 | 0.023 |
 | 1 tsp onion powder (2.4 g) | 2.4 | Spices, onion powder (`02026`) | 1.04 | 0.025 |
-| 1/2 tsp smoked paprika (1.15 g) | 1.1 | Spices, paprika (`02028`) | 12.89 | 0.148 |
+| 1/2 tsp smoked paprika (1.15 g) | 1.15 | Spices, paprika (`02028`) | 12.89 | 0.148 |
 | 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/2 cup water (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **563** | | | **1.157** |

@@ -49,7 +49,7 @@ Handling:
 | 2 small zucchini squash, summer (300 g) | 300.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.960 |
 | 2 medium tomatoes (250 g) | 250.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.500 |
 | 1/2 onion (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1 tsp basil, dried (0.5 g) | 0.5 | Spices, basil, dried (`02003`) | 4.07 | 0.020 |
 | pinch salt, table (0.8 g) | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
 | pinch pepper, black (0.1 g) | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |

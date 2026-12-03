@@ -63,10 +63,10 @@ Handling:
 |---|---:|---|---:|---:|
 | 100 g (3.5 oz) dry cellophane (mung-bean) noodles | 100.0 | Noodles, chinese, cellophane or long rice (mung beans), dehydrated (`16082`) | 0.06 | 0.060 |
 | 2 medium tomatoes, chopped | 246.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.492 |
-| 2 garlic cloves, minced | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2 garlic cloves, minced | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1/4 cup no-salt-added canned tomatoes | 60.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.150 |
 | 1.6 g (about 2.25 tsp) dried basil | 1.6 | Spices, basil, dried (`02003`) | 4.07 | 0.065 |
-| 1/2 tsp salt | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 tsp salt | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1 tsp sugar (balances acidity) | 4.2 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | **Whole batch** | **421** | | | **0.797** |
 | **Per serving (÷ 2)** | **≈ 210** | | | **0.399** |

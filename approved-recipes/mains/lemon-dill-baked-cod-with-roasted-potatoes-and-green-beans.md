@@ -66,7 +66,7 @@ Handling:
 | 1/8 tsp paprika (0.3 g) | 0.3 | Spices, paprika (`02028`) | 12.89 | 0.039 |
 | scant 1/4 tsp garlic powder (0.5 g) | 0.5 | Spices, garlic powder (`02020`) | 0.73 | 0.004 |
 | pinch pepper, black (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
-| scant 1/4 tsp salt, table (1 g) | 1.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| scant 1/4 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 2 Tbsp water, tap (30 g) | 30.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **588** | | | **1.972** |
 | **Per serving (÷ 1)** | **≈ 588** | | | **1.972** |

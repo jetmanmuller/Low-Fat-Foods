@@ -62,8 +62,8 @@ Handling:
 | 120 g (⅔ cup) cooked white beans, drained | 120.0 | Beans, white, mature seeds, cooked, boiled, without salt (`16050`) | 0.35 | 0.420 |
 | 40 g (¼ cup) chopped onion | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
 | 1/4 tsp salt | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/8 tsp black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
-| 1 tsp (5 g) cider vinegar | 5.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 1/8 tsp black pepper | 0.29 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
+| 1 tsp (5 g) cider vinegar | 5 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 2 Tbsp (30 g) water | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **697** | | | **0.919** |
 | **Per serving (÷ 2)** | **≈ 348** | | | **0.460** |

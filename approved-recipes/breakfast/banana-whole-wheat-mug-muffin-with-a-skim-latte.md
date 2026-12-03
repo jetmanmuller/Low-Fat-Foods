@@ -59,9 +59,9 @@ Handling:
 | 1/2 large banana (70 g) | 70.0 | Bananas, raw (`09040`) | 0.33 | 0.231 |
 | 1 large egg white (33 g) | 33.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.056 |
 | 1/4 cup whole-wheat flour (30 g) | 30.0 | Wheat flour, whole-grain (`20080`) | 2.50 | 0.750 |
-| 1/2 tsp leavening agents, baking powder (2 g) | 2.0 | Leavening agents, baking powder, double-acting, straight phosphate (`18370`) | 0.00 | 0.000 |
+| 1/2 tsp leavening agents, baking powder (2 g) | 2 | Leavening agents, baking powder, double-acting, straight phosphate (`18370`) | 0.00 | 0.000 |
 | 2 tsp syrups, maple (10 g) | 10.0 | Syrups, maple (`19353`) | 0.06 | 0.006 |
-| 1/4 tsp vanilla extract (1 g) | 1.0 | Vanilla extract (`02050`) | 0.06 | 0.001 |
+| 1/4 tsp vanilla extract (1 g) | 1 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | pinch cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | pinch salt, table (0.2 g) | 0.2 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1 cup + 2 Tbsp milk, nonfat (270 g) | 270.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.216 |

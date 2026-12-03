@@ -66,8 +66,8 @@ Handling:
 | 350 g raw sweet potato, peeled and diced | 350.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.175 |
 | 80 g onion, chopped | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
 | 100 g no-salt-added canned tomatoes with juice | 100.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.250 |
-| 8 g fresh ginger, grated | 8.0 | Ginger root, raw (`11216`) | 0.75 | 0.060 |
-| 1 g (½ tsp) ground turmeric | 1.0 | Spices, turmeric, ground (`02043`) | 3.25 | 0.033 |
+| 8 g fresh ginger, grated | 8 | Ginger root, raw (`11216`) | 0.75 | 0.060 |
+| 1 g (½ tsp) ground turmeric | 1 | Spices, turmeric, ground (`02043`) | 3.25 | 0.033 |
 | 0.5 g (¼ tsp) ground cumin | 0.5 | Spices, cumin seed (`02014`) | 22.27 | 0.111 |
 | 160 g cooked lentils, drained | 160.0 | Lentils, mature seeds, cooked, boiled, without salt (`16070`) | 0.38 | 0.608 |
 | **Whole batch** | **1500** | | | **1.317** |

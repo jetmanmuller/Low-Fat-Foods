@@ -58,7 +58,7 @@ Handling:
 | 2 slices whole-wheat bread (64 g) | 64.0 | Bread, whole-wheat, commercially prepared (`18075`) | 3.50 | 2.240 |
 | 2 large egg whites (66 g) | 66.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.112 |
 | 1/4 cup milk, nonfat (60 g) | 60.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.048 |
-| 1/2 tsp vanilla extract (2 g) | 2.0 | Vanilla extract (`02050`) | 0.06 | 0.001 |
+| 1/2 tsp vanilla extract (2 g) | 2 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | 1/4 tsp cinnamon, ground (0.5 g) | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
 | 1/2 cup canned in juice peaches, canned (124 g) | 124.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.037 |
 | 1 Tbsp syrups, maple (20 g) | 20.0 | Syrups, maple (`19353`) | 0.06 | 0.012 |

@@ -47,10 +47,10 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | ~2 1/2 cups popped snacks, popcorn (18 g) | 18.0 | Snacks, popcorn, air-popped (`19034`) | 4.54 | 0.817 |
-| 1 tsp sugars, granulated (4 g) | 4.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 tsp sugars, granulated (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 1/8 tsp cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1 tsp, misted water, tap (5 g) | 5.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1 tsp, misted water, tap (5 g) | 5 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **28** | | | **0.821** |
 | **Per serving (÷ 1)** | **≈ 28** | | | **0.821** |
 

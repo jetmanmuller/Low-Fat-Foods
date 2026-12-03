@@ -47,9 +47,9 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 4 cups apple juice, canned or bottled (948 g) | 948.0 | Apple juice, canned or bottled, unsweetened, without added ascorbic acid (`09016`) | 0.13 | 1.232 |
-| 1/4 tsp cinnamon, ground (0.65 g) | 0.7 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
-| 4 thin slices ginger root, raw (6 g) | 6.0 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
-| 2 strips zest orange peel, raw (4 g) | 4.0 | Orange peel, raw (`09216`) | 0.20 | 0.008 |
+| 1/4 tsp cinnamon, ground (0.65 g) | 0.65 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
+| 4 thin slices ginger root, raw (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 2 strips zest orange peel, raw (4 g) | 4 | Orange peel, raw (`09216`) | 0.20 | 0.008 |
 | **Whole batch** | **959** | | | **1.293** |
 | **Per serving (÷ 6)** | **≈ 160** | | | **0.216** |
 

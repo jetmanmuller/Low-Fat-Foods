@@ -71,7 +71,7 @@ Handling:
 | 1.75 oz dry spaghetti (50 g) | 50.0 | Pasta, dry, enriched (`20120`) | 1.51 | 0.755 |
 | 3/4 cup tomatoes, crushed (200 g) | 200.0 | Tomatoes, crushed, canned (`11693`) | 0.28 | 0.560 |
 | 1/3 cup chopped onions, raw (50 g) | 50.0 | Onions, raw (`11282`) | 0.10 | 0.050 |
-| 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1/2 tsp basil, dried (0.5 g) | 0.5 | Spices, basil, dried (`02003`) | 4.07 | 0.020 |
 | 1/4 tsp oregano, dried (0.3 g) | 0.3 | Spices, oregano, dried (`02027`) | 4.28 | 0.013 |
 | pinch pepper, red or cayenne (0.1 g) | 0.1 | Spices, pepper, red or cayenne (`02031`) | 17.27 | 0.017 |

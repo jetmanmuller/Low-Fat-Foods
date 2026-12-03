@@ -53,7 +53,7 @@ Handling:
 | 1 cup water, tap (240 g) | 240.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 1 Tbsp sugars, granulated (12 g) | 12.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 1/8 tsp cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
-| 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g) | 5.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
+| 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
 | **Whole batch** | **377** | | | **0.541** |
 | **Per serving (÷ 4)** | **≈ 94** | | | **0.135** |
 

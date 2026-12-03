@@ -61,7 +61,7 @@ Handling:
 | 1 small box lemon (0.3 oz) gelatin desserts, dry mix (10 g) | 10.0 | Gelatin desserts, dry mix, reduced calorie, with aspartame (`19175`) | 0.00 | 0.000 |
 | 1 cup boiling water (237 g) | 237.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
-| 1 tsp zest lemon peel, raw (2 g) | 2.0 | Lemon peel, raw (`09156`) | 0.30 | 0.006 |
+| 1 tsp zest lemon peel, raw (2 g) | 2 | Lemon peel, raw (`09156`) | 0.30 | 0.006 |
 | 1 cup plain skim yogurt (245 g) | 245.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.441 |
 | **Whole batch** | **509** | | | **0.458** |
 | **Per serving (÷ 4)** | **≈ 127** | | | **0.114** |

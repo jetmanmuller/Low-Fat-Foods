@@ -51,7 +51,7 @@ Handling:
 | 320 g canned pineapple in juice (with juice) | 320.0 | Pineapple, canned, juice pack, solids and liquids (`09268`) | 0.08 | 0.256 |
 | 24 g rolled or quick oats (dry) | 24.0 | Cereals, oats, regular and quick, not fortified, dry (`08120`) | 6.52 | 1.565 |
 | 0.5 g ground cinnamon | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
-| 8 g granulated sugar | 8.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 8 g granulated sugar | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | **Whole batch** | **352** | | | **1.827** |
 | **Per serving (÷ 4)** | **≈ 88** | | | **0.457** |
 

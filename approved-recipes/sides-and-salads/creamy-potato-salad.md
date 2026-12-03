@@ -67,10 +67,10 @@ Handling:
 | 1/4 cup minced onions, raw (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
 | 1/2 cup sour cream, fat free (115 g) | 115.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
 | 1/4 cup yogurt, plain (61 g) | 61.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.110 |
-| 1 tsp mustard, prepared (5 g) | 5.0 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.167 |
+| 1 tsp mustard, prepared (5 g) | 5 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.167 |
 | 1 Tbsp vinegar, cider (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 0.4 g (about 0.5 tsp) dried dill | 0.4 | Spices, dill weed, dried (`02017`) | 4.36 | 0.017 |
-| 1/2 tsp salt, table (3 g) | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 tsp salt, table (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **1020** | | | **1.186** |
 | **Per serving (÷ 6)** | **≈ 170** | | | **0.198** |
 

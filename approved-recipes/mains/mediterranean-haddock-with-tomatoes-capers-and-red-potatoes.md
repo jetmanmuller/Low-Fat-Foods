@@ -60,8 +60,8 @@ Handling:
 | 6 oz haddock fillet fish, haddock (170 g) | 170.0 | Fish, haddock, raw (`15033`) | 0.45 | 0.765 |
 | 2 medium red potatoes (250 g) | 250.0 | Potatoes, red, flesh and skin, raw (`11355`) | 0.14 | 0.350 |
 | 3/4 cup canned tomatoes in juice (200 g) | 200.0 | Tomatoes, red, ripe, canned, packed in tomato juice (`11531`) | 0.25 | 0.500 |
-| 1 Tbsp, drained capers, canned (9 g) | 9.0 | Capers, canned (`02054`) | 0.86 | 0.077 |
-| 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1 Tbsp, drained capers, canned (9 g) | 9 | Capers, canned (`02054`) | 0.86 | 0.077 |
+| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1/2 tsp oregano, dried (0.5 g) | 0.5 | Spices, oregano, dried (`02027`) | 4.28 | 0.021 |
 | 1 small zucchini squash, summer (150 g) | 150.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.480 |
 | 2 tsp bottled lemon juice from concentrate, canned or bottled (10 g) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |

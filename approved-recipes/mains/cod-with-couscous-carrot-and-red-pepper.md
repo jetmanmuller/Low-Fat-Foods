@@ -55,7 +55,7 @@ Handling:
 | 60 g couscous, dry | 60.0 | Couscous, dry (`20028`) | 0.64 | 0.384 |
 | 100 g carrot | 100.0 | Carrots, raw (`11124`) | 0.24 | 0.240 |
 | 100 g red bell pepper | 100.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.300 |
-| 5 g garlic, peeled | 5.0 | Garlic, raw (`11215`) | 0.50 | 0.025 |
+| 5 g garlic, peeled | 5 | Garlic, raw (`11215`) | 0.50 | 0.025 |
 | 300 g water | 300.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **725** | | | **2.021** |
 | **Per serving (÷ 1)** | **≈ 725** | | | **2.021** |

@@ -64,7 +64,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 40 g couscous, dry | 40.0 | Couscous, dry (`20028`) | 0.64 | 0.256 |
 | 40 g canned sliced mushrooms, drained (weighed after draining) | 40.0 | Mushrooms, canned, drained solids (`11264`) | 0.29 | 0.116 |
-| 3 g garlic, raw | 3.0 | Garlic, raw (`11215`) | 0.50 | 0.015 |
+| 3 g garlic, raw | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
 | 0.4 g (about 0.75 tsp) dried parsley | 0.4 | Spices, parsley, dried (`02029`) | 5.48 | 0.022 |
 | 30 g onions, raw | 30.0 | Onions, raw (`11282`) | 0.10 | 0.030 |
 | 100 g milk, nonfat | 100.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.080 |

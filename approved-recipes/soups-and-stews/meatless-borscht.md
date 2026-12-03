@@ -71,7 +71,7 @@ Handling:
 | 1 cup onions, raw (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
 | 2 Tbsp canned, paste (33 g) | 33.0 | Tomato products, canned, paste, without salt added (`11546`) | 0.47 | 0.155 |
 | 2 Tbsp vinegar, cider (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 2 tsp sugars, granulated (8 g) | 8.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 2 tsp sugars, granulated (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 3/4 tsp salt, table (4.5 g) | 4.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 6 cups water (1420 g) | 1420.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 2 Tbsp per bowl sour cream, fat free (180 g) | 180.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |

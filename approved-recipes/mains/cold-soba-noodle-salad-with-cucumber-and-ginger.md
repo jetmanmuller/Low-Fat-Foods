@@ -64,8 +64,8 @@ Handling:
 | 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) | 25.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.048 |
 | 2 Tbsp low-sodium soy sauce (32 g) | 32.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.096 |
 | 2 Tbsp vinegar, cider (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 2 tsp sugars, granulated (8 g) | 8.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1 Tbsp grated ginger root, raw (6 g) | 6.0 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 2 tsp sugars, granulated (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 Tbsp grated ginger root, raw (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
 | **Whole batch** | **468** | | | **1.762** |
 | **Per serving (÷ 4)** | **≈ 117** | | | **0.440** |
 

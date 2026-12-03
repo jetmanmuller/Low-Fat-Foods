@@ -59,7 +59,7 @@ Handling:
 | 1 1/4 cups canned tomatoes in juice (300 g) | 300.0 | Tomatoes, red, ripe, canned, packed in tomato juice (`11531`) | 0.25 | 0.750 |
 | 1 small red pepper (100 g) | 100.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.300 |
 | 1/2 small onion (60 g) | 60.0 | Onions, raw (`11282`) | 0.10 | 0.060 |
-| 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1/4 tsp paprika (0.5 g) | 0.5 | Spices, paprika (`02028`) | 12.89 | 0.064 |
 | 1/8 tsp ground cumin seed (0.3 g) | 0.3 | Spices, cumin seed (`02014`) | 22.27 | 0.067 |
 | pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |

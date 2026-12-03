@@ -67,9 +67,9 @@ Handling:
 | 180 g canned white beans WITH their liquid (not drained) | 180.0 | Beans, white, mature seeds, canned (`16051`) | 0.29 | 0.522 |
 | 150 g no-salt-added canned tomatoes with their juice | 150.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.375 |
 | 100 g carrot (raw weight) | 100.0 | Carrots, raw (`11124`) | 0.24 | 0.240 |
-| 4 g garlic, peeled | 4.0 | Garlic, raw (`11215`) | 0.50 | 0.020 |
+| 4 g garlic, peeled | 4 | Garlic, raw (`11215`) | 0.50 | 0.020 |
 | 0.4 g dried basil | 0.4 | Spices, basil, dried (`02003`) | 4.07 | 0.016 |
-| 0.15 g ground black pepper | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.005 |
+| 0.15 g ground black pepper | 0.15 | Spices, pepper, black (`02030`) | 3.26 | 0.005 |
 | 450 g water (350 g for the semolina + 100 g for the ragout) | 450.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **1100** | | | **2.028** |
 | **Per serving (÷ 1)** | **≈ 1100** | | | **2.028** |

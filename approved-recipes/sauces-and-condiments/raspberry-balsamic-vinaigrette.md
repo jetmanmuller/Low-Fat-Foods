@@ -65,11 +65,11 @@ Handling:
 | 62 g canned raspberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 62.0 | Raspberries, canned, red, heavy syrup pack, solids and liquids (`09304`) | 0.12 | 0.074 |
 | 1/4 cup pasteurized carton orange juice (not fresh-squeezed) (62 g) | 62.0 | Orange juice, chilled, includes from concentrate (`09209`) | 0.12 | 0.074 |
 | 1 Tbsp honey (21 g) | 21.0 | Honey (`19296`) | 0.00 | 0.000 |
-| 1/2 Tbsp cornstarch (4 g) | 4.0 | Cornstarch (`20027`) | 0.05 | 0.002 |
+| 1/2 Tbsp cornstarch (4 g) | 4 | Cornstarch (`20027`) | 0.05 | 0.002 |
 | 1/4 cup water (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 2 Tbsp vinegar, balsamic (32 g) | 32.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
 | 1/2 tsp mustard, prepared (2.5 g) | 2.5 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.083 |
-| 1/8 tsp salt, table (0.75 g) | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp salt, table (0.75 g) | 0.75 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **244** | | | **0.234** |
 | **Per serving (÷ 8)** | **≈ 31** | | | **0.029** |
 

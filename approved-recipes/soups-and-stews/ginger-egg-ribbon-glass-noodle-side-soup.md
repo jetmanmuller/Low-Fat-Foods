@@ -66,8 +66,8 @@ Handling:
 | 100 g whole zucchini WITH skin, RAW; replaces bok choy | 100.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.320 |
 | 30 g carrots, raw; weighed RAW after washing/trimming | 30.0 | Carrots, raw (`11124`) | 0.24 | 0.072 |
 | 80 g verified pasteurized egg whites, weighed BEFORE cooking | 80.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.136 |
-| 2 g ginger root, raw; peeled/rinsed, RAW edible input | 2.0 | Ginger root, raw (`11216`) | 0.75 | 0.015 |
-| 2 g garlic, raw; peeled/rinsed, RAW edible input | 2.0 | Garlic, raw (`11215`) | 0.50 | 0.010 |
+| 2 g ginger root, raw; peeled/rinsed, RAW edible input | 2 | Ginger root, raw (`11216`) | 0.75 | 0.015 |
+| 2 g garlic, raw; peeled/rinsed, RAW edible input | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
 | 10 g commercially PASTEURIZED bottled lime juice | 10.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.023 |
 | 400 g potable water retained in dish; see starch preparation water note | 400.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **684** | | | **0.612** |

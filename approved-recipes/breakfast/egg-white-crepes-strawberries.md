@@ -66,10 +66,10 @@ Handling:
 | 1/2 cup wheat flour, white (62 g) | 62.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.608 |
 | 3/4 cup milk, nonfat (183 g) | 183.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.146 |
 | 2 large egg whites (66 g) | 66.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.112 |
-| 1 tsp sugars, granulated (4 g) | 4.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1/8 tsp salt, table (0.75 g) | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 tsp sugars, granulated (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/8 tsp salt, table (0.75 g) | 0.75 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 152 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 152.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.395 |
-| 1 Tbsp sugars, powdered (8 g) | 8.0 | Sugars, powdered (`19336`) | 0.00 | 0.000 |
+| 1 Tbsp sugars, powdered (8 g) | 8 | Sugars, powdered (`19336`) | 0.00 | 0.000 |
 | 2 Tbsp (30 g) water for cooking the strawberries | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **506** | | | **1.261** |
 | **Per serving (÷ 3)** | **≈ 169** | | | **0.420** |

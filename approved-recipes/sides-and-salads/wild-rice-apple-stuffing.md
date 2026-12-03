@@ -62,7 +62,7 @@ Handling:
 | 1 cup diced apples, raw (125 g) | 125.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.212 |
 | 1 tsp poultry seasoning (1.5 g) | 1.5 | Spices, poultry seasoning (`02034`) | 7.53 | 0.113 |
 | 1.6 g (about 1 Tbsp) dried parsley | 1.6 | Spices, parsley, dried (`02029`) | 5.48 | 0.088 |
-| 1/2 tsp salt, table (3 g) | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 tsp salt, table (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/2 cup water, tap (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **1004** | | | **2.418** |
 | **Per serving (÷ 8)** | **≈ 126** | | | **0.302** |

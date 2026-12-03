@@ -54,7 +54,7 @@ Handling:
 | 120 g whole beet, RAW edible weight after trimming/peeling | 120.0 | Beets, raw (`11080`) | 0.17 | 0.204 |
 | 100 g whole tomato, RAW | 100.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.200 |
 | 15 g balsamic vinegar | 15.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
-| 5 g pasteurized bottled lemon juice | 5.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
+| 5 g pasteurized bottled lemon juice | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
 | 0.1 g ground cumin | 0.1 | Spices, cumin seed (`02014`) | 22.27 | 0.022 |
 | 15 g water for cumin | 15.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **255** | | | **0.430** |

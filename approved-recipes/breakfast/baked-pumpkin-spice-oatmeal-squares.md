@@ -67,11 +67,11 @@ Handling:
 | 1 1/2 cups milk, nonfat (360 g) | 360.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.288 |
 | 3 large egg whites (99 g) | 99.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.168 |
 | 2 Tbsp + 2 tsp syrups, maple (40 g) | 40.0 | Syrups, maple (`19353`) | 0.06 | 0.024 |
-| 1 tsp vanilla extract (4 g) | 4.0 | Vanilla extract (`02050`) | 0.06 | 0.002 |
-| 1 tsp leavening agents, baking powder (4 g) | 4.0 | Leavening agents, baking powder, double-acting, straight phosphate (`18370`) | 0.00 | 0.000 |
+| 1 tsp vanilla extract (4 g) | 4 | Vanilla extract (`02050`) | 0.06 | 0.002 |
+| 1 tsp leavening agents, baking powder (4 g) | 4 | Leavening agents, baking powder, double-acting, straight phosphate (`18370`) | 0.00 | 0.000 |
 | 1 tsp cinnamon, ground (2.6 g) | 2.6 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.032 |
 | 1/4 tsp ginger, ground (0.5 g) | 0.5 | Spices, ginger, ground (`02021`) | 4.24 | 0.021 |
-| 1/8 tsp salt, table (1 g) | 1.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **861** | | | **8.380** |
 | **Per serving (÷ 4)** | **≈ 215** | | | **2.095** |
 

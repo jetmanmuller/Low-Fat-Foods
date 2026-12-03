@@ -53,7 +53,7 @@ Handling:
 | 3 cups cooked rice, white (474 g) | 474.0 | Rice, white, long-grain, regular, enriched, cooked (`20045`) | 0.28 | 1.327 |
 | 1 can (10 oz) tomatoes, red (283 g) | 283.0 | Tomatoes, red, ripe, canned, with green chilies (`11537`) | 0.08 | 0.226 |
 | 1/2 cup onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1/4 cup water, tap (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **903** | | | **1.664** |
 | **Per serving (÷ 6)** | **≈ 150** | | | **0.277** |

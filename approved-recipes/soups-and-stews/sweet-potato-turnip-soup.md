@@ -64,10 +64,10 @@ Handling:
 | 400 g (3 cups) peeled, cubed sweet potato | 400.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.200 |
 | 200 g turnip, peeled and cubed (replaces cauliflower) | 200.0 | Turnips, raw (`11564`) | 0.10 | 0.200 |
 | 120 g (≈ ¾ cup) chopped onion | 120.0 | Onions, raw (`11282`) | 0.10 | 0.120 |
-| 8 g (≈ 3 cloves) garlic | 8.0 | Garlic, raw (`11215`) | 0.50 | 0.040 |
+| 8 g (≈ 3 cloves) garlic | 8 | Garlic, raw (`11215`) | 0.50 | 0.040 |
 | 800 g (about 3.5 cups) water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| 1/2 tsp (3 g) salt | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/8 tsp ground black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
+| 1/2 tsp (3 g) salt | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp ground black pepper | 0.29 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
 | 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed), simmered in for the last 2 minutes | 15.4 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.035 |
 | **Whole batch** | **1547** | | | **0.605** |
 | **Per serving (÷ 4)** | **≈ 387** | | | **0.151** |

@@ -62,12 +62,12 @@ Handling:
 | 3.5 oz raw tenderloin pork, fresh (100 g) | 100.0 | Pork, fresh, loin, tenderloin, separable lean only, raw (`10060`) | 2.17 | 2.170 |
 | 3 small red potatoes (200 g) | 200.0 | Potatoes, red, flesh and skin, raw (`11355`) | 0.14 | 0.280 |
 | 1 small apple (150 g) | 150.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.255 |
-| 1 tsp sugars, brown (5 g) | 5.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1 tsp sugars, brown (5 g) | 5 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | 1/8 tsp cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | 1/4 tsp thyme, dried (0.3 g) | 0.3 | Spices, thyme, dried (`02042`) | 7.43 | 0.022 |
 | scant 1/4 tsp garlic powder (0.5 g) | 0.5 | Spices, garlic powder (`02020`) | 0.73 | 0.004 |
 | pinch pepper, black (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
-| scant 1/4 tsp salt, table (1 g) | 1.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| scant 1/4 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/4 cup water, tap (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **517** | | | **2.741** |
 | **Per serving (÷ 1)** | **≈ 517** | | | **2.741** |

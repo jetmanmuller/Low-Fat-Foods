@@ -58,7 +58,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 cup brewed tea (2 bags) (237 g) | 237.0 | Beverages, tea, black, brewed, prepared with tap water (`14355`) | 0.00 | 0.000 |
 | 1 cup milk, nonfat (245 g) | 245.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.196 |
-| 1 tsp grated ginger root, raw (3 g) | 3.0 | Ginger root, raw (`11216`) | 0.75 | 0.022 |
+| 1 tsp grated ginger root, raw (3 g) | 3 | Ginger root, raw (`11216`) | 0.75 | 0.022 |
 | scant 1/4 tsp cinnamon, ground (0.5 g) | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
 | pinch cardamom (0.3 g) | 0.3 | Spices, cardamom (`02006`) | 6.70 | 0.020 |
 | 2 tsp honey (14 g) | 14.0 | Honey (`19296`) | 0.00 | 0.000 |

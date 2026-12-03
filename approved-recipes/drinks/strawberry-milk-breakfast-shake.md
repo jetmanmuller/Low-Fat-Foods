@@ -57,7 +57,7 @@ Handling:
 | 80 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) (replaces frozen strawberries) | 80.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.208 |
 | 150 g (⅔ cup) skim milk | 150.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.120 |
 | 10 g (1½ tsp) honey | 10.0 | Honey (`19296`) | 0.00 | 0.000 |
-| 1 g (¼ tsp) vanilla extract | 1.0 | Vanilla extract (`02050`) | 0.06 | 0.001 |
+| 1 g (¼ tsp) vanilla extract | 1 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | **Whole batch** | **241** | | | **0.329** |
 | **Per serving (÷ 1)** | **≈ 241** | | | **0.329** |
 

@@ -56,7 +56,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 300 g raw green cabbage, shredded | 300.0 | Cabbage, raw (`11109`) | 0.10 | 0.300 |
 | 200 g canned sliced mushrooms, drained (weighed after draining) | 200.0 | Mushrooms, canned, drained solids (`11264`) | 0.29 | 0.580 |
-| 6 g (2 cloves) garlic, minced | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 6 g (2 cloves) garlic, minced | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 0.8 g (about 1.5 tsp) dried parsley | 0.8 | Spices, parsley, dried (`02029`) | 5.48 | 0.044 |
 | 100 g (scant ½ cup) water | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **607** | | | **0.954** |

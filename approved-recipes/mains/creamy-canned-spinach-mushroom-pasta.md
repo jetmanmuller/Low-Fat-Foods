@@ -64,8 +64,8 @@ Handling:
 | 100 g commercially canned spinach, DRAINED solids | 100.0 | Spinach, canned, regular pack, drained solids (`11461`) | 0.50 | 0.500 |
 | 90 g commercially canned mushrooms, DRAINED solids | 90.0 | Mushrooms, canned, drained solids (`11264`) | 0.29 | 0.261 |
 | 180 g pasteurized ordinary skim milk | 180.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.144 |
-| 8 g cornstarch | 8.0 | Cornstarch (`20027`) | 0.05 | 0.004 |
-| 3 g peeled garlic, RAW | 3.0 | Garlic, raw (`11215`) | 0.50 | 0.015 |
+| 8 g cornstarch | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
+| 3 g peeled garlic, RAW | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
 | 0.2 g ground black pepper | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
 | 50 g water retained in sauce | 50.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **511** | | | **2.139** |

@@ -58,7 +58,7 @@ Handling:
 | 50 g white long-grain rice (dry) | 50.0 | Rice, white, long-grain, regular, raw, enriched (`20044`) | 0.66 | 0.330 |
 | 100 g tomato | 100.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.200 |
 | 80 g zucchini (raw weight) | 80.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.256 |
-| 5 g garlic, peeled | 5.0 | Garlic, raw (`11215`) | 0.50 | 0.025 |
+| 5 g garlic, peeled | 5 | Garlic, raw (`11215`) | 0.50 | 0.025 |
 | 250 g water | 250.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **525** | | | **2.723** |
 | **Per serving (÷ 1)** | **≈ 525** | | | **2.723** |

@@ -55,7 +55,7 @@ Handling:
 | 250 g potato with skin (raw weight) | 250.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.225 |
 | 100 g zucchini (raw weight) | 100.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.320 |
 | 50 g onion, peeled | 50.0 | Onions, raw (`11282`) | 0.10 | 0.050 |
-| 5 g garlic, peeled | 5.0 | Garlic, raw (`11215`) | 0.50 | 0.025 |
+| 5 g garlic, peeled | 5 | Garlic, raw (`11215`) | 0.50 | 0.025 |
 | 250 g water | 250.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **805** | | | **1.625** |
 | **Per serving (÷ 1)** | **≈ 805** | | | **1.625** |

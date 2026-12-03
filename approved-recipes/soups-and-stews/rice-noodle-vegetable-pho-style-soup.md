@@ -70,7 +70,7 @@ Handling:
 | 6 cups water, tap (1420 g) | 1420.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 1 cup sliced onions, raw (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
 | 2 Tbsp sliced ginger root, raw (12 g) | 12.0 | Ginger root, raw (`11216`) | 0.75 | 0.090 |
-| 1/4 tsp cinnamon, ground (0.65 g) | 0.7 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
+| 1/4 tsp cinnamon, ground (0.65 g) | 0.65 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
 | 2 Tbsp low-sodium soy sauce (32 g) | 32.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.096 |
 | 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 2 cups bok choy cabbage, chinese (pak-choi) (140 g) | 140.0 | Cabbage, chinese (pak-choi), raw (`11116`) | 0.20 | 0.280 |

@@ -49,7 +49,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 150 g oranges, raw | 150.0 | Oranges, raw, all commercial varieties (`09200`) | 0.12 | 0.180 |
 | 40 g carrots, raw | 40.0 | Carrots, raw (`11124`) | 0.24 | 0.096 |
-| 2 g ginger root, raw | 2.0 | Ginger root, raw (`11216`) | 0.75 | 0.015 |
+| 2 g ginger root, raw | 2 | Ginger root, raw (`11216`) | 0.75 | 0.015 |
 | 150 g water, tap | 150.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **342** | | | **0.291** |
 | **Per serving (÷ 1)** | **≈ 342** | | | **0.291** |

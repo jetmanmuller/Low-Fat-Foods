@@ -61,7 +61,7 @@ Handling:
 | 1/2 cup shredded carrots, raw (64 g) | 64.0 | Carrots, raw (`11124`) | 0.24 | 0.154 |
 | 1/2 cup yogurt, plain (122 g) | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
 | 1 Tbsp vinegar, cider (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 2 tsp sugars, granulated (8 g) | 8.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 2 tsp sugars, granulated (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **566** | | | **0.729** |
 | **Per serving (÷ 6)** | **≈ 94** | | | **0.122** |

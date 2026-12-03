@@ -46,7 +46,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 Tbsp zest, dried lemon peel, raw (6 g) | 6.0 | Lemon peel, raw (`09156`) | 0.30 | 0.018 |
+| 1 Tbsp zest, dried lemon peel, raw (6 g) | 6 | Lemon peel, raw (`09156`) | 0.30 | 0.018 |
 | 1 tsp pepper, black (2.3 g) | 2.3 | Spices, pepper, black (`02030`) | 3.26 | 0.075 |
 | 1 tsp garlic powder (3.1 g) | 3.1 | Spices, garlic powder (`02020`) | 0.73 | 0.023 |
 | **Whole batch** | **11** | | | **0.116** |

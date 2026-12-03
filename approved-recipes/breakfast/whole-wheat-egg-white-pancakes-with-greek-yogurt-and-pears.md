@@ -72,7 +72,7 @@ Handling:
 | 1 1/2 cups milk, nonfat (360 g) | 360.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.288 |
 | 3 large egg whites (99 g) | 99.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.168 |
 | 1/4 cup applesauce, canned (60 g) | 60.0 | Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity) (`09019`) | 0.10 | 0.060 |
-| 1 tsp vanilla extract (4 g) | 4.0 | Vanilla extract (`02050`) | 0.06 | 0.002 |
+| 1 tsp vanilla extract (4 g) | 4 | Vanilla extract (`02050`) | 0.06 | 0.002 |
 | 1 1/3 cups nonfat Greek yogurt (340 g) | 340.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 1.326 |
 | 2 cups canned in juice pears, canned (496 g) | 496.0 | Pears, canned, juice pack, solids and liquids (`09254`) | 0.07 | 0.347 |
 | 1/4 cup syrups, maple (80 g) | 80.0 | Syrups, maple (`19353`) | 0.06 | 0.048 |

@@ -60,12 +60,12 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 30 g pasteurized plain SKIM yogurt | 30.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.054 |
-| 5 g pasteurized ordinary skim milk | 5.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.004 |
-| 5 g pasteurized bottled lemon juice | 5.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
+| 5 g pasteurized ordinary skim milk | 5 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.004 |
+| 5 g pasteurized bottled lemon juice | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
 | 0.2 g garlic powder | 0.2 | Spices, garlic powder (`02020`) | 0.73 | 0.001 |
 | 0.2 g onion powder | 0.2 | Spices, onion powder (`02026`) | 1.04 | 0.002 |
-| 0.05 g black pepper | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.002 |
-| 5 g water for seasoning | 5.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 0.05 g black pepper | 0.05 | Spices, pepper, black (`02030`) | 3.26 | 0.002 |
+| 5 g water for seasoning | 5 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **45** | | | **0.067** |
 | **Per serving (÷ 1)** | **≈ 45** | | | **0.067** |
 

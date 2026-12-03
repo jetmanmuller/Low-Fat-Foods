@@ -48,7 +48,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 100 g carrot | 100.0 | Carrots, raw (`11124`) | 0.24 | 0.240 |
 | 100 g zucchini (raw weight) | 100.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.320 |
-| 5 g fresh ginger, peeled | 5.0 | Ginger root, raw (`11216`) | 0.75 | 0.037 |
+| 5 g fresh ginger, peeled | 5 | Ginger root, raw (`11216`) | 0.75 | 0.037 |
 | 100 g water | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **305** | | | **0.598** |
 | **Per serving (÷ 1)** | **≈ 305** | | | **0.598** |

@@ -74,10 +74,10 @@ Handling:
 | 200 g (1 cup) cooked lentils, drained | 200.0 | Lentils, mature seeds, cooked, boiled, without salt (`16070`) | 0.38 | 0.760 |
 | 160 g (1 cup) chopped onion | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
 | 100 g (≈ ½ cup) no-salt-added canned tomatoes with juice | 100.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.250 |
-| 5 g (≈ 2 cloves) garlic | 5.0 | Garlic, raw (`11215`) | 0.50 | 0.025 |
+| 5 g (≈ 2 cloves) garlic | 5 | Garlic, raw (`11215`) | 0.50 | 0.025 |
 | 800 g (about 3.5 cups) water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| 1/2 tsp (3 g) salt | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/8 tsp ground black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
+| 1/2 tsp (3 g) salt | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp ground black pepper | 0.29 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
 | 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed), simmered in for the last 2 minutes | 15.4 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.035 |
 | **Whole batch** | **1884** | | | **1.540** |
 | **Per serving (÷ 4)** | **≈ 471** | | | **0.385** |

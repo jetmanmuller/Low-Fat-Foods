@@ -44,7 +44,7 @@ Handling:
 | 3/4 cup canned, drained beets, canned (120 g) | 120.0 | Beets, canned, drained solids (`11084`) | 0.14 | 0.168 |
 | 1/2 orange (70 g) | 70.0 | Oranges, raw, all commercial varieties (`09200`) | 0.12 | 0.084 |
 | 1 Tbsp vinegar, cider (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 1 tsp sugars, granulated (4 g) | 4.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 tsp sugars, granulated (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | **Whole batch** | **209** | | | **0.252** |
 | **Per serving (÷ 1)** | **≈ 209** | | | **0.252** |
 

@@ -69,7 +69,7 @@ Handling:
 | 100 g green bell pepper, chopped | 100.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.170 |
 | 80 g onion, chopped | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
 | 100 g celery, chopped | 100.0 | Celery, raw (`11143`) | 0.17 | 0.170 |
-| 8 g (3 cloves) garlic, minced | 8.0 | Garlic, raw (`11215`) | 0.50 | 0.040 |
+| 8 g (3 cloves) garlic, minced | 8 | Garlic, raw (`11215`) | 0.50 | 0.040 |
 | 0.5 g (¼ tsp) dried thyme | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |
 | 0.5 g (¼ tsp) paprika | 0.5 | Spices, paprika (`02028`) | 12.89 | 0.064 |
 | **Whole batch** | **1489** | | | **1.442** |

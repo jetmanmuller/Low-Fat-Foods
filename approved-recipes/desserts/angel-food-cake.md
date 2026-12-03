@@ -61,8 +61,8 @@ Handling:
 | 240 g (≈ 7–8 large) egg whites, room temperature | 240.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.408 |
 | 80 g (⅔ cup) all-purpose flour, sifted | 80.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.784 |
 | 140 g (⅔ cup + 1 Tbsp) granulated sugar | 140.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 3 g (1 tsp) cream of tartar | 3.0 | Leavening agents, cream of tartar (`18373`) | 0.00 | 0.000 |
-| 2 g (½ tsp) vanilla extract | 2.0 | Vanilla extract (`02050`) | 0.06 | 0.001 |
+| 3 g (1 tsp) cream of tartar | 3 | Leavening agents, cream of tartar (`18373`) | 0.00 | 0.000 |
+| 2 g (½ tsp) vanilla extract | 2 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | pinch salt | 0.4 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **465** | | | **1.193** |
 | **Per serving (÷ 8)** | **≈ 58** | | | **0.149** |

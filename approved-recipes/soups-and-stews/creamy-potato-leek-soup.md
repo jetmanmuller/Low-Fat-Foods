@@ -65,7 +65,7 @@ Handling:
 | 1/2 cup onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
 | 3 cups water (710 g) | 710.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 1 cup milk, nonfat (245 g) | 245.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.196 |
-| 1/2 tsp salt, table (3 g) | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 tsp salt, table (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/4 tsp pepper, white (0.5 g) | 0.5 | Spices, pepper, white (`02032`) | 2.12 | 0.011 |
 | 0.4 g (about 2 Tbsp) freeze-dried chives | 0.4 | Chives, freeze-dried (`11615`) | 3.50 | 0.014 |
 | **Whole batch** | **1817** | | | **1.435** |

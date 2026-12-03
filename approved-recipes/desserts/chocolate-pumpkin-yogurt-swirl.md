@@ -57,7 +57,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 200 g canned pumpkin, no salt | 200.0 | Pumpkin, canned, without salt (`11424`) | 0.28 | 0.560 |
 | 240 g plain skim yogurt | 240.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.432 |
-| 8 g unsweetened cocoa powder | 8.0 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 1.096 |
+| 8 g unsweetened cocoa powder | 8 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 1.096 |
 | 16 g granulated sugar | 16.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 40 g water | 40.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **504** | | | **2.088** |

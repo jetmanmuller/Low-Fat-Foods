@@ -56,7 +56,7 @@ Handling:
 | 45 g white long-grain rice (dry) | 45.0 | Rice, white, long-grain, regular, raw, enriched (`20044`) | 0.66 | 0.297 |
 | 100 g canned sweet corn, weighed WITH its liquid | 100.0 | Corn, sweet, yellow, canned, brine pack, regular pack, solids and liquids (`11170`) | 0.77 | 0.770 |
 | 100 g tomato | 100.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.200 |
-| 5 g garlic, peeled | 5.0 | Garlic, raw (`11215`) | 0.50 | 0.025 |
+| 5 g garlic, peeled | 5 | Garlic, raw (`11215`) | 0.50 | 0.025 |
 | 350 g water | 350.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **690** | | | **2.201** |
 | **Per serving (÷ 1)** | **≈ 690** | | | **2.201** |

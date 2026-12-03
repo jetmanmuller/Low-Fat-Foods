@@ -76,7 +76,7 @@ Handling:
 | 1/4 cup fat-free sour cream (60 g) | 60.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
 | 2 Tbsp skim milk (30 g) | 30.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.024 |
 | 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
-| 1 tsp vinegar, distilled (5 g) | 5.0 | Vinegar, distilled (`02053`) | 0.00 | 0.000 |
+| 1 tsp vinegar, distilled (5 g) | 5 | Vinegar, distilled (`02053`) | 0.00 | 0.000 |
 | 1/2 tsp garlic powder (1.6 g) | 1.6 | Spices, garlic powder (`02020`) | 0.73 | 0.012 |
 | 1 tsp onion powder (2.4 g) | 2.4 | Spices, onion powder (`02026`) | 1.04 | 0.025 |
 | 0.4 g (about 2 Tbsp) freeze-dried chives | 0.4 | Chives, freeze-dried (`11615`) | 3.50 | 0.014 |

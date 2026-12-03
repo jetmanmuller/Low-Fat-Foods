@@ -72,9 +72,9 @@ Handling:
 |---|---:|---|---:|---:|
 | 3 cans (14.5 oz / 411 g each) no-salt-added diced tomatoes, with juice | 1233.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 3.083 |
 | 2 cups fat-free (skim) milk | 490.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.392 |
-| 1/2 tsp garlic powder | 1.6 | Spices, garlic powder (`02020`) | 0.73 | 0.011 |
-| 1/2 tsp ground black pepper | 1.1 | Spices, pepper, black (`02030`) | 3.26 | 0.037 |
-| 1/8 tsp salt | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 tsp garlic powder | 1.55 | Spices, garlic powder (`02020`) | 0.73 | 0.011 |
+| 1/2 tsp ground black pepper | 1.15 | Spices, pepper, black (`02030`) | 3.26 | 0.037 |
+| 1/8 tsp salt | 0.75 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 5.8 g (about 3 Tbsp) dried basil | 5.8 | Spices, basil, dried (`02003`) | 4.07 | 0.236 |
 | 1/2 tsp baking soda | 2.3 | Leavening agents, baking soda (`18372`) | 0.00 | 0.000 |
 | **Whole batch** | **1735** | | | **3.759** |

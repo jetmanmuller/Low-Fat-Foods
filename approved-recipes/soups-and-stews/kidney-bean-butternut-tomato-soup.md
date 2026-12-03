@@ -74,10 +74,10 @@ Handling:
 | 400 g (≈ 2¾ cups) peeled, cubed butternut squash | 400.0 | Squash, winter, butternut, raw (`11485`) | 0.10 | 0.400 |
 | 160 g (⅔ cup) no-salt-added canned tomatoes with juice | 160.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.400 |
 | 80 g (½ cup) chopped onion | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 1 g (½ tsp) sweet or smoked paprika | 1.0 | Spices, paprika (`02028`) | 12.89 | 0.129 |
+| 1 g (½ tsp) sweet or smoked paprika | 1 | Spices, paprika (`02028`) | 12.89 | 0.129 |
 | 800 g (about 3.5 cups) water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| 1/2 tsp (3 g) salt | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/8 tsp ground black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
+| 1/2 tsp (3 g) salt | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp ground black pepper | 0.29 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
 | 1 Tbsp cider vinegar, simmered in for the last 2 minutes | 14.9 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | **Whole batch** | **1619** | | | **1.818** |
 | **Per serving (÷ 4)** | **≈ 405** | | | **0.455** |

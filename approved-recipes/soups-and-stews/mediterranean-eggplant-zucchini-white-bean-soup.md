@@ -64,7 +64,7 @@ Handling:
 | 200 g eggplant, diced | 200.0 | Eggplant, raw (`11209`) | 0.18 | 0.360 |
 | 100 g zucchini, diced | 100.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.320 |
 | 120 g no-salt-added canned tomatoes with juice | 120.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.300 |
-| 6 g (2 cloves) garlic, minced | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 6 g (2 cloves) garlic, minced | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 150 g cooked white beans, drained | 150.0 | Beans, white, mature seeds, cooked, boiled, without salt (`16050`) | 0.35 | 0.525 |
 | **Whole batch** | **1376** | | | **1.535** |
 | **Per serving (÷ 4)** | **≈ 344** | | | **0.384** |

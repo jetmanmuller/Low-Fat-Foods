@@ -71,7 +71,7 @@ Handling:
 | 2 Tbsp wheat flour, white (16 g) | 16.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.157 |
 | 2 cups reduced-sodium broth soup, chicken broth (480 g) | 480.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
 | 1/2 tsp thyme, dried (0.6 g) | 0.6 | Spices, thyme, dried (`02042`) | 7.43 | 0.045 |
-| 1/8 tsp salt, table (1 g) | 1.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
 | pinch pepper, black (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
 | **Whole batch** | **2148** | | | **4.455** |
 | **Per serving (÷ 2)** | **≈ 1074** | | | **2.227** |

@@ -55,7 +55,7 @@ Handling:
 | 1 Tbsp parsley, dried (1.6 g) | 1.6 | Spices, parsley, dried (`02029`) | 5.48 | 0.088 |
 | 1 tsp basil, dried (0.7 g) | 0.7 | Spices, basil, dried (`02003`) | 4.07 | 0.028 |
 | 1/2 tsp pepper, white (1.2 g) | 1.2 | Spices, pepper, white (`02032`) | 2.12 | 0.025 |
-| 1 tsp zest (dried) lemon peel, raw (2 g) | 2.0 | Lemon peel, raw (`09156`) | 0.30 | 0.006 |
+| 1 tsp zest (dried) lemon peel, raw (2 g) | 2 | Lemon peel, raw (`09156`) | 0.30 | 0.006 |
 | **Whole batch** | **22** | | | **0.290** |
 | **Per serving (÷ 13)** | **≈ 2** | | | **0.022** |
 

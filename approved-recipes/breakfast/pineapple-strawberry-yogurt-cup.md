@@ -68,9 +68,9 @@ Handling:
 | 1/2 cup (122 g) plain nonfat yogurt | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
 | 1/2 cup fresh pineapple chunks | 82.0 | Pineapple, raw, all varieties (`09266`) | 0.12 | 0.098 |
 | 55 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) (replaces frozen strawberries) | 55.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.143 |
-| 1 tsp honey | 7.0 | Honey (`19296`) | 0.00 | 0.000 |
-| pinch ground cinnamon (1/8 tsp) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
-| 1/4 tsp vanilla extract | 1.0 | Vanilla extract (`02050`) | 0.06 | 0.001 |
+| 1 tsp honey | 7 | Honey (`19296`) | 0.00 | 0.000 |
+| pinch ground cinnamon (1/8 tsp) | 0.33 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| 1/4 tsp vanilla extract | 1 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | **Whole batch** | **267** | | | **0.466** |
 | **Per serving (÷ 1)** | **≈ 267** | | | **0.466** |
 

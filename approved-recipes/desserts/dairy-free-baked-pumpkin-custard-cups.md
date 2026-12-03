@@ -57,11 +57,11 @@ Handling:
 | 4 large egg whites (132 g) | 132.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.224 |
 | 1/4 cup syrups, maple (80 g) | 80.0 | Syrups, maple (`19353`) | 0.06 | 0.048 |
 | 1/2 cup pineapple juice, canned or bottled (120 g) | 120.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.144 |
-| 1 Tbsp cornstarch (8 g) | 8.0 | Cornstarch (`20027`) | 0.05 | 0.004 |
-| 3/4 tsp cinnamon, ground (2 g) | 2.0 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.025 |
+| 1 Tbsp cornstarch (8 g) | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
+| 3/4 tsp cinnamon, ground (2 g) | 2 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.025 |
 | 1/4 tsp ginger, ground (0.5 g) | 0.5 | Spices, ginger, ground (`02021`) | 4.24 | 0.021 |
-| 1 tsp vanilla extract (4 g) | 4.0 | Vanilla extract (`02050`) | 0.06 | 0.002 |
-| 1/8 tsp salt, table (1 g) | 1.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 tsp vanilla extract (4 g) | 4 | Vanilla extract (`02050`) | 0.06 | 0.002 |
+| 1/8 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **772** | | | **1.659** |
 | **Per serving (÷ 4)** | **≈ 193** | | | **0.415** |
 

@@ -51,7 +51,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 500 g raw turnips, peeled and cut in wedges | 500.0 | Turnips, raw (`11564`) | 0.10 | 0.500 |
 | 0.5 g (a pinch, about ¼ tsp) dried rosemary, crushed | 0.5 | Spices, rosemary, dried (`02036`) | 15.22 | 0.076 |
-| 8 g (2 cloves) garlic, minced | 8.0 | Garlic, raw (`11215`) | 0.50 | 0.040 |
+| 8 g (2 cloves) garlic, minced | 8 | Garlic, raw (`11215`) | 0.50 | 0.040 |
 | 100 g (scant ½ cup) water for steaming | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **608** | | | **0.616** |
 | **Per serving (÷ 4)** | **≈ 152** | | | **0.154** |

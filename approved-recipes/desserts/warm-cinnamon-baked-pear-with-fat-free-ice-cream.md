@@ -53,7 +53,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 medium pear pears, raw (170 g) | 170.0 | Pears, raw (`09252`) | 0.14 | 0.238 |
-| 1 tsp sugars, brown (5 g) | 5.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1 tsp sugars, brown (5 g) | 5 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | 1/4 tsp cinnamon, ground (0.5 g) | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
 | 1/2 cup fat-free vanilla ice creams, vanilla (66 g) | 66.0 | Ice creams, vanilla, fat free (`19867`) | 0.00 | 0.000 |
 | **Whole batch** | **242** | | | **0.244** |

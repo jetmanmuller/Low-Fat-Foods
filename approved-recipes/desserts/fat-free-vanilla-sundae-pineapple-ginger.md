@@ -59,9 +59,9 @@ Handling:
 |---|---:|---|---:|---:|
 | 2 cups ice creams, vanilla (284 g) | 284.0 | Ice creams, vanilla, fat free (`19867`) | 0.00 | 0.000 |
 | 1 cup crushed in juice pineapple, canned (249 g) | 249.0 | Pineapple, canned, juice pack, solids and liquids (`09268`) | 0.08 | 0.199 |
-| 2 tsp sugars, brown (9 g) | 9.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
-| 1/2 Tbsp grated ginger root, raw (3 g) | 3.0 | Ginger root, raw (`11216`) | 0.75 | 0.022 |
-| 1/2 Tbsp cornstarch (4 g) | 4.0 | Cornstarch (`20027`) | 0.05 | 0.002 |
+| 2 tsp sugars, brown (9 g) | 9 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1/2 Tbsp grated ginger root, raw (3 g) | 3 | Ginger root, raw (`11216`) | 0.75 | 0.022 |
+| 1/2 Tbsp cornstarch (4 g) | 4 | Cornstarch (`20027`) | 0.05 | 0.002 |
 | **Whole batch** | **549** | | | **0.224** |
 | **Per serving (÷ 4)** | **≈ 137** | | | **0.056** |
 

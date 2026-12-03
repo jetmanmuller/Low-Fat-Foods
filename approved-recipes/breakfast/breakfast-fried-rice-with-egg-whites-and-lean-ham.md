@@ -68,7 +68,7 @@ Handling:
 | 1/4 cup canned green peas, drained and rinsed (40 g weighed after rinsing) | 40.0 | Peas, green, canned, drained solids, rinsed in tap water (`11311`) | 0.95 | 0.380 |
 | 1/2 carrot (40 g) | 40.0 | Carrots, raw (`11124`) | 0.24 | 0.096 |
 | 3 Tbsp onions, raw (30 g) | 30.0 | Onions, raw (`11282`) | 0.10 | 0.030 |
-| 1 tsp soy sauce made from soy and wheat (shoyu) (5 g) | 5.0 | Soy sauce made from soy and wheat (shoyu) (`16123`) | 0.57 | 0.028 |
+| 1 tsp soy sauce made from soy and wheat (shoyu) (5 g) | 5 | Soy sauce made from soy and wheat (shoyu) (`16123`) | 0.57 | 0.028 |
 | **Whole batch** | **472** | | | **1.869** |
 | **Per serving (÷ 1)** | **≈ 472** | | | **1.869** |
 

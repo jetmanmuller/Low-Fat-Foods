@@ -65,7 +65,7 @@ Handling:
 | 1/4 cup salsa | 65.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.111 |
 | 2 Tbsp sliced scallions | 12.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.023 |
 | pinch salt + black pepper | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
-| 1 tsp (5 g) water | 5.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 1 tsp (5 g) water | 5 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **301** | | | **0.448** |
 | **Per serving (÷ 1)** | **≈ 301** | | | **0.448** |
 

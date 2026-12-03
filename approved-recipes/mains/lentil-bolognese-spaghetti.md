@@ -69,10 +69,10 @@ Handling:
 | 1 large carrots, raw (100 g) | 100.0 | Carrots, raw (`11124`) | 0.24 | 0.240 |
 | 1 medium onions, raw (150 g) | 150.0 | Onions, raw (`11282`) | 0.10 | 0.150 |
 | 4 cloves garlic, raw (12 g) | 12.0 | Garlic, raw (`11215`) | 0.50 | 0.060 |
-| 1 tsp oregano, dried (1 g) | 1.0 | Spices, oregano, dried (`02027`) | 4.28 | 0.043 |
-| 1 tsp basil, dried (1 g) | 1.0 | Spices, basil, dried (`02003`) | 4.07 | 0.041 |
-| 1 tsp sugars, granulated (4 g) | 4.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1/3 tsp salt, table (2 g) | 2.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 tsp oregano, dried (1 g) | 1 | Spices, oregano, dried (`02027`) | 4.28 | 0.043 |
+| 1 tsp basil, dried (1 g) | 1 | Spices, basil, dried (`02003`) | 4.07 | 0.041 |
+| 1 tsp sugars, granulated (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/3 tsp salt, table (2 g) | 2 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 2 cups water, tap (480 g) | 480.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 3/4 cup shredded nonfat mozzarella cheese, mozzarella (80 g) | 80.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
 | **Whole batch** | **2080** | | | **8.893** |

@@ -69,10 +69,10 @@ Handling:
 | 400 g (≈ 3 cups) asparagus, cut in 1-inch pieces | 400.0 | Asparagus, raw (`11011`) | 0.12 | 0.480 |
 | 400 g (≈ 3 cups) peeled, cubed turnip | 400.0 | Turnips, raw (`11564`) | 0.10 | 0.400 |
 | 120 g (≈ ¾ cup) chopped onion | 120.0 | Onions, raw (`11282`) | 0.10 | 0.120 |
-| 8 g (≈ 3 cloves) garlic | 8.0 | Garlic, raw (`11215`) | 0.50 | 0.040 |
+| 8 g (≈ 3 cloves) garlic | 8 | Garlic, raw (`11215`) | 0.50 | 0.040 |
 | 800 g (about 3.5 cups) water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| 1/2 tsp (3 g) salt | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/8 tsp ground black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
+| 1/2 tsp (3 g) salt | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp ground black pepper | 0.29 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
 | 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed), simmered in for the last 2 minutes | 15.2 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
 | **Whole batch** | **1747** | | | **1.060** |
 | **Per serving (÷ 4)** | **≈ 437** | | | **0.265** |

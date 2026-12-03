@@ -62,7 +62,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 2 cups, drained (keep 1/4 cup juice) peaches, canned (500 g) | 500.0 | Peaches, canned, heavy syrup, drained (`09370`) | 0.18 | 0.900 |
 | 148 g canned blueberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 148.0 | Blueberries, canned, heavy syrup, solids and liquids (`09052`) | 0.33 | 0.488 |
-| 1 Tbsp cornstarch (8 g) | 8.0 | Cornstarch (`20027`) | 0.05 | 0.004 |
+| 1 Tbsp cornstarch (8 g) | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
 | 2 Tbsp sugars, granulated (25 g) | 25.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 1 cup flakes, crushed cereals ready-to-eat, kellogg (28 g) | 28.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.112 |
 | 2 Tbsp sugars, brown (27 g) | 27.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |

@@ -58,7 +58,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 227 g canned sliced mushrooms, drained (weighed after draining) | 227.0 | Mushrooms, canned, drained solids (`11264`) | 0.29 | 0.658 |
 | 1/2 cup chopped onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1 Tbsp low-sodium soy sauce (16 g) | 16.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.048 |
 | 2 Tbsp cornstarch (16 g) | 16.0 | Cornstarch (`20027`) | 0.05 | 0.008 |
 | 1/2 tsp thyme, dried (0.5 g) | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |

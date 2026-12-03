@@ -74,8 +74,8 @@ Handling:
 | 1.6 g (about 2.75 tsp) dried cilantro (coriander leaf) | 1.6 | Spices, coriander leaf, dried (`02012`) | 4.78 | 0.076 |
 | 40 g (≈ 2½ Tbsp) bottled lime juice (commercially pasteurized — not fresh-squeezed) | 40.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.092 |
 | 800 g (about 3.5 cups) water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| 1/2 tsp (3 g) salt | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/8 tsp ground black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
+| 1/2 tsp (3 g) salt | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp ground black pepper | 0.29 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
 | 1/2 tsp (2.4 g) plain hot sauce (e.g. Tabasco) | 2.4 | Sauce, ready-to-serve, pepper, TABASCO (`06169`) | 0.76 | 0.018 |
 | **Whole batch** | **1287** | | | **1.640** |
 | **Per serving (÷ 4)** | **≈ 322** | | | **0.410** |

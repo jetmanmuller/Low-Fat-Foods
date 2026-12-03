@@ -62,7 +62,7 @@ Handling:
 | 1 large (301 g) cucumber | 301.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.331 |
 | 1 cup chopped green bell pepper | 149.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.253 |
 | 1/2 cup chopped onion | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 2 garlic cloves | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2 garlic cloves | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1 cup no-salt-added tomato juice | 243.0 | Tomato juice, canned, without salt added (`11886`) | 0.29 | 0.705 |
 | 2 Tbsp red wine or sherry vinegar | 30.0 | Vinegar, red wine (`02068`) | 0.00 | 0.000 |
 | 3/4 tsp salt | 4.5 | Salt, table (`02047`) | 0.00 | 0.000 |

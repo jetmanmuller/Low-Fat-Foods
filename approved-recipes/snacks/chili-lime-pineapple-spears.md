@@ -46,7 +46,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 160 g canned pineapple spears in juice, weighed WITH the juice before draining | 160.0 | Pineapple, canned, juice pack, solids and liquids (`09268`) | 0.08 | 0.128 |
-| 1 tsp bottled lime juice, canned or bottled (5 g) | 5.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.012 |
+| 1 tsp bottled lime juice, canned or bottled (5 g) | 5 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.012 |
 | 1/8 tsp chili powder (0.3 g) | 0.3 | Spices, chili powder (`02009`) | 14.28 | 0.043 |
 | pinch salt, table (0.2 g) | 0.2 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **166** | | | **0.182** |

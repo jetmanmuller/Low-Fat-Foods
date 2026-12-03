@@ -62,7 +62,7 @@ Handling:
 | 2 Tbsp honey (42 g) | 42.0 | Honey (`19296`) | 0.00 | 0.000 |
 | 1 Tbsp vinegar, cider (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 1/4 tsp garlic powder (0.8 g) | 0.8 | Spices, garlic powder (`02020`) | 0.73 | 0.006 |
-| 1/8 tsp salt, table (0.75 g) | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp salt, table (0.75 g) | 0.75 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **244** | | | **0.813** |
 | **Per serving (÷ 8)** | **≈ 30** | | | **0.102** |
 

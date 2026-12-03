@@ -60,7 +60,7 @@ Handling:
 | 1/2 cup diced apples, raw (63 g) | 63.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.107 |
 | 1/4 cup milk, nonfat (61 g) | 61.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.049 |
 | 1/2 Tbsp syrups, maple (10 g) | 10.0 | Syrups, maple (`19353`) | 0.06 | 0.006 |
-| 1/4 tsp cinnamon, ground (0.65 g) | 0.7 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
+| 1/4 tsp cinnamon, ground (0.65 g) | 0.65 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
 | 2 Tbsp (30 g) water for the apples | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **409** | | | **0.414** |
 | **Per serving (÷ 1)** | **≈ 409** | | | **0.414** |

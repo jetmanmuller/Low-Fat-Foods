@@ -68,7 +68,7 @@ Handling:
 | 3/4 cup water, tap (180 g) | 180.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | ~5 medium, peeled potatoes, white (800 g) | 800.0 | Potatoes, white, flesh and skin, raw (`11354`) | 0.10 | 0.800 |
 | 1/2 cup milk, nonfat (122 g) | 122.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.098 |
-| 1/2 tsp salt, table (3 g) | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 tsp salt, table (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **1790** | | | **2.398** |
 | **Per serving (÷ 6)** | **≈ 298** | | | **0.400** |
 

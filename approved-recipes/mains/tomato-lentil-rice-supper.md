@@ -65,7 +65,7 @@ Handling:
 | 180 g no-salt canned tomatoes WITH juice | 180.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.450 |
 | 100 g whole carrot, RAW edible weight | 100.0 | Carrots, raw (`11124`) | 0.24 | 0.240 |
 | 60 g peeled onion, RAW | 60.0 | Onions, raw (`11282`) | 0.10 | 0.060 |
-| 4 g peeled garlic, RAW | 4.0 | Garlic, raw (`11215`) | 0.50 | 0.020 |
+| 4 g peeled garlic, RAW | 4 | Garlic, raw (`11215`) | 0.50 | 0.020 |
 | 0.6 g ground cumin | 0.6 | Spices, cumin seed (`02014`) | 22.27 | 0.134 |
 | 0.5 g paprika | 0.5 | Spices, paprika (`02028`) | 12.89 | 0.064 |
 | 10 g commercially pasteurized bottled lemon juice | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |

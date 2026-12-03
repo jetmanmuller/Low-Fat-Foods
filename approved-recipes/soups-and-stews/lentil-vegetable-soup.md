@@ -68,7 +68,7 @@ Handling:
 | 1 cup chopped carrots, raw (128 g) | 128.0 | Carrots, raw (`11124`) | 0.24 | 0.307 |
 | 1 cup chopped celery, raw (101 g) | 101.0 | Celery, raw (`11143`) | 0.17 | 0.172 |
 | 1 cup chopped onions, raw (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
-| 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1 can (14.5 oz), no salt added tomatoes, red (411 g) | 411.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 1.028 |
 | 3 cups water (not broth) (710 g) | 710.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 24 g canned spinach, drained (replaces fresh spinach) | 24.0 | Spinach, canned, regular pack, drained solids (`11461`) | 0.50 | 0.120 |

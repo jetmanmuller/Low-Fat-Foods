@@ -57,7 +57,7 @@ Handling:
 | 200 g cucumber with peel, chopped | 200.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.220 |
 | 100 g green bell pepper, chopped | 100.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.170 |
 | 60 g onion, chopped | 60.0 | Onions, raw (`11282`) | 0.10 | 0.060 |
-| 4 g garlic | 4.0 | Garlic, raw (`11215`) | 0.50 | 0.020 |
+| 4 g garlic | 4 | Garlic, raw (`11215`) | 0.50 | 0.020 |
 | 30 g (2 Tbsp) cider vinegar | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 400 g water | 400.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **1034** | | | **0.950** |

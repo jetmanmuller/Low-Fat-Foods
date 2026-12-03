@@ -57,9 +57,9 @@ Handling:
 |---|---:|---|---:|---:|
 | 120 g whole apple WITH skin, RAW edible weight | 120.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.204 |
 | 150 g pasteurized ordinary skim milk | 150.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.120 |
-| 8 g cornstarch | 8.0 | Cornstarch (`20027`) | 0.05 | 0.004 |
-| 6 g white sugar | 6.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1 g vanilla extract | 1.0 | Vanilla extract (`02050`) | 0.06 | 0.001 |
+| 8 g cornstarch | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
+| 6 g white sugar | 6 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 g vanilla extract | 1 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | 0.3 g ground cinnamon | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | 30 g water | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **315** | | | **0.332** |

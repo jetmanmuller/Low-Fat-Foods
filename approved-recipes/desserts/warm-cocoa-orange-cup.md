@@ -51,8 +51,8 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 180 g peeled orange segments (from a scrubbed whole orange) | 180.0 | Oranges, raw, all commercial varieties (`09200`) | 0.12 | 0.216 |
-| 3 g unsweetened cocoa powder | 3.0 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 0.411 |
-| 6 g granulated sugar | 6.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 3 g unsweetened cocoa powder | 3 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 0.411 |
+| 6 g granulated sugar | 6 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 50 g water | 50.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **239** | | | **0.627** |
 | **Per serving (÷ 1)** | **≈ 239** | | | **0.627** |

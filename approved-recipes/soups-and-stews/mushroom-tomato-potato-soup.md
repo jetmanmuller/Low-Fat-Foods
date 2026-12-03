@@ -75,8 +75,8 @@ Handling:
 | 100 g (⅔ cup) chopped onion | 100.0 | Onions, raw (`11282`) | 0.10 | 0.100 |
 | 0.8 g (about 1.5 tsp) dried parsley | 0.8 | Spices, parsley, dried (`02029`) | 5.48 | 0.044 |
 | 800 g (about 3.5 cups) water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| 1/2 tsp (3 g) salt | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/8 tsp ground black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
+| 1/2 tsp (3 g) salt | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp ground black pepper | 0.29 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
 | 1 Tbsp cider vinegar, simmered in for the last 2 minutes | 14.9 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | **Whole batch** | **1639** | | | **1.361** |
 | **Per serving (÷ 4)** | **≈ 410** | | | **0.340** |

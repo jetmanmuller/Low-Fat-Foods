@@ -70,11 +70,11 @@ Handling:
 | 1 small carrots, raw (60 g) | 60.0 | Carrots, raw (`11124`) | 0.24 | 0.144 |
 | 1/2 small squash, summer (80 g) | 80.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.256 |
 | 1/3 cup canned bamboo shoots, canned (60 g) | 60.0 | Bamboo shoots, canned, drained solids (`11028`) | 0.40 | 0.240 |
-| 1 Tbsp grated ginger root, raw (6 g) | 6.0 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
-| 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1 Tbsp grated ginger root, raw (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1 Tbsp low-sodium soy sauce made from soy and wheat (shoyu), low sodium (16 g) | 16.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.048 |
-| 1 tsp sugars, granulated (4 g) | 4.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 2 tsp cornstarch (6 g) | 6.0 | Cornstarch (`20027`) | 0.05 | 0.003 |
+| 1 tsp sugars, granulated (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 2 tsp cornstarch (6 g) | 6 | Cornstarch (`20027`) | 0.05 | 0.003 |
 | 3/4 cup + 4 Tbsp water, tap (240 g) | 240.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **778** | | | **2.203** |
 | **Per serving (÷ 1)** | **≈ 778** | | | **2.203** |

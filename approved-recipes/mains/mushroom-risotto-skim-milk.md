@@ -62,7 +62,7 @@ Handling:
 | 3/4 cup raw (weighed DRY) rice, white (150 g) | 150.0 | Rice, white, medium-grain, raw, enriched (`20050`) | 0.58 | 0.870 |
 | 227 g canned sliced mushrooms, drained (weighed after draining) | 227.0 | Mushrooms, canned, drained solids (`11264`) | 0.29 | 0.658 |
 | 1/2 cup chopped onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1/2 tsp thyme, dried (0.5 g) | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |
 | 1/2 cup milk, nonfat (122 g) | 122.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.098 |
 | 1/8 tsp pepper, black (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |

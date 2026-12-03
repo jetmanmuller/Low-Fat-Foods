@@ -63,10 +63,10 @@ Handling:
 | 1/4 cup finely chopped red onion | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
 | 0.8 g (about 1.25 tsp) dried cilantro (coriander leaf) | 0.8 | Spices, coriander leaf, dried (`02012`) | 4.78 | 0.038 |
 | 1 small jalapeño, seeded and minced | 14.0 | Peppers, jalapeno, raw (`11979`) | 0.37 | 0.052 |
-| 2 garlic cloves, minced | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2 garlic cloves, minced | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 2 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) | 30.8 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.071 |
 | 1/4 tsp salt | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/4 tsp black pepper | 0.6 | Spices, pepper, black (`02030`) | 3.26 | 0.019 |
+| 1/4 tsp black pepper | 0.58 | Spices, pepper, black (`02030`) | 3.26 | 0.019 |
 | 2 Tbsp (30 g) water | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **366** | | | **0.875** |
 | **Per serving (÷ 4)** | **≈ 91** | | | **0.219** |

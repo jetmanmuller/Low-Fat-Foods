@@ -49,7 +49,7 @@ Handling:
 | 2 Tbsp sugars, granulated (25 g) | 25.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 3 Tbsp cornstarch (24 g) | 24.0 | Cornstarch (`20027`) | 0.05 | 0.012 |
 | 3/4 cup, divided water, tap (180 g) | 180.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g) | 5.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
+| 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
 | **Whole batch** | **659** | | | **0.101** |
 | **Per serving (÷ 4)** | **≈ 165** | | | **0.025** |
 

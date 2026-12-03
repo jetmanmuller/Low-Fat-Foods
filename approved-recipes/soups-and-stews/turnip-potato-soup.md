@@ -73,11 +73,11 @@ Handling:
 | 214 g turnip, peeled and cubed (replaces cauliflower) | 214.0 | Turnips, raw (`11564`) | 0.10 | 0.214 |
 | 1 medium russet potato (≈ 7 oz), peeled and diced | 200.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.180 |
 | 1/2 medium onion, chopped | 55.0 | Onions, raw (`11282`) | 0.10 | 0.055 |
-| 2 garlic cloves, minced | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2 garlic cloves, minced | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1 cup (221 g) water | 221.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | 2 cups fat-free (skim) milk | 490.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.392 |
-| 1/2 tsp garlic powder | 1.6 | Spices, garlic powder (`02020`) | 0.73 | 0.011 |
-| 1/2 tsp ground black pepper | 1.1 | Spices, pepper, black (`02030`) | 3.26 | 0.037 |
+| 1/2 tsp garlic powder | 1.55 | Spices, garlic powder (`02020`) | 0.73 | 0.011 |
+| 1/2 tsp ground black pepper | 1.15 | Spices, pepper, black (`02030`) | 3.26 | 0.037 |
 | 1/4 tsp salt | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 0.4 g (about 2 Tbsp) freeze-dried chives | 0.4 | Chives, freeze-dried (`11615`) | 3.50 | 0.014 |
 | **Whole batch** | **1191** | | | **0.934** |

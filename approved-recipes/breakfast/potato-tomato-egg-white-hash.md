@@ -60,7 +60,7 @@ Handling:
 | 80 g egg, white | 80.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.136 |
 | 60 g tomatoes, red | 60.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.120 |
 | 20 g onions, raw | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
-| 2 g garlic, raw | 2.0 | Garlic, raw (`11215`) | 0.50 | 0.010 |
+| 2 g garlic, raw | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
 | 0.3 g pepper, black | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
 | 20 g water, tap | 20.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **302** | | | **0.452** |

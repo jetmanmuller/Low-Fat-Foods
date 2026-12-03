@@ -62,10 +62,10 @@ Handling:
 | 1 can (28 oz) tomatoes, crushed (794 g) | 794.0 | Tomatoes, crushed, canned (`11693`) | 0.28 | 2.223 |
 | 2 Tbsp canned, paste (33 g) | 33.0 | Tomato products, canned, paste, without salt added (`11546`) | 0.47 | 0.155 |
 | 1/2 cup chopped onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 3 cloves garlic, raw (9 g) | 9.0 | Garlic, raw (`11215`) | 0.50 | 0.045 |
-| 1 tsp oregano, dried (1 g) | 1.0 | Spices, oregano, dried (`02027`) | 4.28 | 0.043 |
-| 1 g (about 1.5 tsp) dried basil | 1.0 | Spices, basil, dried (`02003`) | 4.07 | 0.041 |
-| 1 tsp sugars, granulated (4 g) | 4.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 3 cloves garlic, raw (9 g) | 9 | Garlic, raw (`11215`) | 0.50 | 0.045 |
+| 1 tsp oregano, dried (1 g) | 1 | Spices, oregano, dried (`02027`) | 4.28 | 0.043 |
+| 1 g (about 1.5 tsp) dried basil | 1 | Spices, basil, dried (`02003`) | 4.07 | 0.041 |
+| 1 tsp sugars, granulated (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/4 cup water (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **984** | | | **2.587** |

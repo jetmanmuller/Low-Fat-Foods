@@ -69,9 +69,9 @@ Handling:
 | 1/4 small red onion, thinly sliced | 28.0 | Onions, raw (`11282`) | 0.10 | 0.028 |
 | 2 Tbsp apple-cider or rice vinegar | 29.8 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) | 15.2 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
-| 1 tsp honey | 7.0 | Honey (`19296`) | 0.00 | 0.000 |
+| 1 tsp honey | 7 | Honey (`19296`) | 0.00 | 0.000 |
 | 1/4 tsp salt | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/4 tsp black pepper | 0.6 | Spices, pepper, black (`02030`) | 3.26 | 0.019 |
+| 1/4 tsp black pepper | 0.58 | Spices, pepper, black (`02030`) | 3.26 | 0.019 |
 | 1.5 g (about 1 Tbsp) dried parsley | 1.5 | Spices, parsley, dried (`02029`) | 5.48 | 0.082 |
 | 0.2 g (about 0.25 tsp) dried dill | 0.2 | Spices, dill weed, dried (`02017`) | 4.36 | 0.009 |
 | **Whole batch** | **932** | | | **1.604** |

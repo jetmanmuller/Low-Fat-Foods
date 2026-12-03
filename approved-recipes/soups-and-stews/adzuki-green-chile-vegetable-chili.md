@@ -66,9 +66,9 @@ Handling:
 | 1 cup chopped peppers, sweet (149 g) | 149.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.447 |
 | 1 cup chopped squash, summer (124 g) | 124.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.397 |
 | 1 pepper peppers, jalapeno (14 g) | 14.0 | Peppers, jalapeno, raw (`11979`) | 0.37 | 0.052 |
-| 3 cloves garlic, raw (9 g) | 9.0 | Garlic, raw (`11215`) | 0.50 | 0.045 |
+| 3 cloves garlic, raw (9 g) | 9 | Garlic, raw (`11215`) | 0.50 | 0.045 |
 | 1 tsp chili powder (2.7 g) | 2.7 | Spices, chili powder (`02009`) | 14.28 | 0.386 |
-| 1 tsp oregano, dried (1 g) | 1.0 | Spices, oregano, dried (`02027`) | 4.28 | 0.043 |
+| 1 tsp oregano, dried (1 g) | 1 | Spices, oregano, dried (`02027`) | 4.28 | 0.043 |
 | 1 1/2 cups water (355 g) | 355.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **1969** | | | **3.243** |
 | **Per serving (÷ 8)** | **≈ 246** | | | **0.405** |

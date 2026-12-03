@@ -54,7 +54,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 300 g pear, cored (edible weight) | 300.0 | Pears, raw (`09252`) | 0.14 | 0.420 |
 | 40 g pitted dried prunes (sealed package) | 40.0 | Plums, dried (prunes), uncooked (`09291`) | 0.38 | 0.152 |
-| 3 g unsweetened cocoa powder | 3.0 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 0.411 |
+| 3 g unsweetened cocoa powder | 3 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 0.411 |
 | 120 g water | 120.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **463** | | | **0.983** |
 | **Per serving (÷ 2)** | **≈ 232** | | | **0.491** |

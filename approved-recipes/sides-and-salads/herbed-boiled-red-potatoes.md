@@ -55,7 +55,7 @@ Handling:
 | 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
 | 1.6 g (about 1 Tbsp) dried parsley | 1.6 | Spices, parsley, dried (`02029`) | 5.48 | 0.088 |
 | 0.4 g (about 2 Tbsp) freeze-dried chives | 0.4 | Chives, freeze-dried (`11615`) | 3.50 | 0.014 |
-| 1/2 tsp salt, table (3 g) | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 tsp salt, table (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **700** | | | **1.064** |
 | **Per serving (÷ 6)** | **≈ 117** | | | **0.177** |
 

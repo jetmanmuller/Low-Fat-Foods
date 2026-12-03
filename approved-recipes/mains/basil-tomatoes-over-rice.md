@@ -58,8 +58,8 @@ Handling:
 | 2 medium ripe tomatoes, diced | 246.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.492 |
 | 1 tsp chopped garlic | 2.8 | Garlic, raw (`11215`) | 0.50 | 0.014 |
 | 1 tsp dried basil (or 1/4 cup chopped fresh) | 0.7 | Spices, basil, dried (`02003`) | 4.07 | 0.028 |
-| 1/8 tsp black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
-| 1/2 tsp salt (optional) | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp black pepper | 0.29 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
+| 1/2 tsp salt (optional) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 2 cups cooked long-grain white rice | 316.0 | Rice, white, long-grain, regular, enriched, cooked (`20045`) | 0.28 | 0.885 |
 | **Whole batch** | **569** | | | **1.429** |
 | **Per serving (÷ 4)** | **≈ 142** | | | **0.357** |

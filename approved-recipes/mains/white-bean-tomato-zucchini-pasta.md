@@ -54,7 +54,7 @@ Handling:
 | 60 g dry pasta | 60.0 | Pasta, dry, enriched (`20120`) | 1.51 | 0.906 |
 | 150 g tomato | 150.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.300 |
 | 100 g zucchini (raw weight) | 100.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.320 |
-| 5 g garlic, peeled | 5.0 | Garlic, raw (`11215`) | 0.50 | 0.025 |
+| 5 g garlic, peeled | 5 | Garlic, raw (`11215`) | 0.50 | 0.025 |
 | 200 g water | 200.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **575** | | | **2.061** |
 | **Per serving (÷ 1)** | **≈ 575** | | | **2.061** |

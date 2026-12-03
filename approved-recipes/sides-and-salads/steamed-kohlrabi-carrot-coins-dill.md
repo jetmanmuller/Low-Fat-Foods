@@ -47,7 +47,7 @@ Handling:
 | 2 medium bulbs, peeled kohlrabi, raw (400 g) | 400.0 | Kohlrabi, raw (`11241`) | 0.10 | 0.400 |
 | 3 medium carrots, raw (200 g) | 200.0 | Carrots, raw (`11124`) | 0.24 | 0.480 |
 | 1 Tbsp bottled pasteurized lemon juice from concentrate, canned or bottled (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
-| 1 tsp dill weed, dried (1 g) | 1.0 | Spices, dill weed, dried (`02017`) | 4.36 | 0.044 |
+| 1 tsp dill weed, dried (1 g) | 1 | Spices, dill weed, dried (`02017`) | 4.36 | 0.044 |
 | 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **618** | | | **0.934** |
 | **Per serving (÷ 4)** | **≈ 154** | | | **0.234** |

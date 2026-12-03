@@ -54,7 +54,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 3 Tbsp dry farina, unenriched (35 g) | 35.0 | Cereals, farina, unenriched, dry (`08172`) | 0.50 | 0.175 |
 | 2 1/2 Tbsp pumpkin, canned (40 g) | 40.0 | Pumpkin, canned, without salt (`11424`) | 0.28 | 0.112 |
-| 2 tsp packed sugars, brown (8 g) | 8.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 2 tsp packed sugars, brown (8 g) | 8 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | 1/8 tsp cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | pinch ginger, ground (0.2 g) | 0.2 | Spices, ginger, ground (`02021`) | 4.24 | 0.008 |
 | pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |

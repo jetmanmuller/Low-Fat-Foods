@@ -66,7 +66,7 @@ Handling:
 | 1/4 cup, with liquid corn, sweet (60 g) | 60.0 | Corn, sweet, yellow, canned, no salt added, solids and liquids (`11771`) | 0.77 | 0.462 |
 | 1/2 onion (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
 | 2/3 pepper peppers, sweet (80 g) | 80.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.240 |
-| 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1/4 tsp ground cumin seed (0.5 g) | 0.5 | Spices, cumin seed (`02014`) | 22.27 | 0.111 |
 | 1/4 tsp chili powder (0.5 g) | 0.5 | Spices, chili powder (`02009`) | 14.28 | 0.071 |
 | 1 Tbsp bottled lime juice, canned or bottled (15 g) | 15.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.035 |

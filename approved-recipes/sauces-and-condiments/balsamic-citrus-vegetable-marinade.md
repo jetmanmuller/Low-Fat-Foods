@@ -58,9 +58,9 @@ Handling:
 | 2 Tbsp vinegar, balsamic (32 g) | 32.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
 | 2 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (30 g) | 30.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.021 |
 | 1 Tbsp pasteurized carton orange juice (not fresh-squeezed) (15 g) | 15.0 | Orange juice, chilled, includes from concentrate (`09209`) | 0.12 | 0.018 |
-| 1 tsp honey (7 g) | 7.0 | Honey (`19296`) | 0.00 | 0.000 |
-| 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
-| 1/8 tsp salt, table (0.75 g) | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 tsp honey (7 g) | 7 | Honey (`19296`) | 0.00 | 0.000 |
+| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1/8 tsp salt, table (0.75 g) | 0.75 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **91** | | | **0.069** |
 | **Per serving (÷ 6)** | **≈ 15** | | | **0.012** |
 

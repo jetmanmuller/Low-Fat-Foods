@@ -51,8 +51,8 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 lb asparagus, raw (454 g) | 454.0 | Asparagus, raw (`11011`) | 0.12 | 0.545 |
 | 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
-| 1 tsp zest lemon peel, raw (2 g) | 2.0 | Lemon peel, raw (`09156`) | 0.30 | 0.006 |
-| 1/8 tsp salt, table (0.75 g) | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 tsp zest lemon peel, raw (2 g) | 2 | Lemon peel, raw (`09156`) | 0.30 | 0.006 |
+| 1/8 tsp salt, table (0.75 g) | 0.75 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **472** | | | **0.561** |
 | **Per serving (÷ 4)** | **≈ 118** | | | **0.140** |
 

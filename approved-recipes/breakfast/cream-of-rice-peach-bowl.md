@@ -62,7 +62,7 @@ Handling:
 | 1/2 cup (122 g) diced peaches canned in water/juice | 122.0 | Peaches, canned, water pack, solids and liquids (`09237`) | 0.06 | 0.073 |
 | 1/4 cup (61 g) skim milk | 61.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.049 |
 | 1 tsp brown sugar or honey | 4.5 | Sugars, brown (`19334`) | 0.00 | 0.000 |
-| 1/8 tsp ground cinnamon | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| 1/8 tsp ground cinnamon | 0.33 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | **Whole batch** | **432** | | | **0.370** |
 | **Per serving (÷ 1)** | **≈ 432** | | | **0.370** |
 

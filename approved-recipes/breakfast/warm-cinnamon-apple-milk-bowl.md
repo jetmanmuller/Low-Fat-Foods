@@ -56,7 +56,7 @@ Handling:
 | 100 g apples, raw | 100.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.170 |
 | 150 g milk, nonfat | 150.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.120 |
 | 10 g sugars, granulated | 10.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1 g cinnamon, ground | 1.0 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.012 |
+| 1 g cinnamon, ground | 1 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.012 |
 | 50 g water, tap | 50.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **311** | | | **0.302** |
 | **Per serving (÷ 1)** | **≈ 311** | | | **0.302** |

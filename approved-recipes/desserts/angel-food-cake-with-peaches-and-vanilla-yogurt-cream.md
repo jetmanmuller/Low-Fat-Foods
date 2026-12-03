@@ -56,8 +56,8 @@ Handling:
 | 1/12 of a cake (50 g) | 50.0 | Cake, angelfood, dry mix, prepared (`18088`) | 0.30 | 0.150 |
 | 1/2 cup canned peaches, canned (120 g) | 120.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.036 |
 | 2 1/2 Tbsp nonfat Greek yogurt (40 g) | 40.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.156 |
-| 1 tsp sugars, granulated (4 g) | 4.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1/4 tsp vanilla extract (1 g) | 1.0 | Vanilla extract (`02050`) | 0.06 | 0.001 |
+| 1 tsp sugars, granulated (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/4 tsp vanilla extract (1 g) | 1 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | **Whole batch** | **215** | | | **0.343** |
 | **Per serving (÷ 1)** | **≈ 215** | | | **0.343** |
 

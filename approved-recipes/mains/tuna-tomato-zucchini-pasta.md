@@ -66,7 +66,7 @@ Handling:
 | 45 g dry pasta | 45.0 | Pasta, dry, enriched (`20120`) | 1.51 | 0.679 |
 | 180 g canned tomatoes in juice, no salt added | 180.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.450 |
 | 100 g zucchini (raw weight) | 100.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.320 |
-| 5 g garlic, peeled | 5.0 | Garlic, raw (`11215`) | 0.50 | 0.025 |
+| 5 g garlic, peeled | 5 | Garlic, raw (`11215`) | 0.50 | 0.025 |
 | 100 g water | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **515** | | | **2.290** |
 | **Per serving (÷ 1)** | **≈ 515** | | | **2.290** |

@@ -53,7 +53,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 corn tortilla (6-inch) (26 g) | 26.0 | Tortillas, ready-to-bake or -fry, corn (`18363`) | 2.85 | 0.741 |
 | 1/4 cup jarred salsa, ready-to-serve (60 g) | 60.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.102 |
-| 1/2 tsp bottled lime juice, canned or bottled (3 g) | 3.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.007 |
+| 1/2 tsp bottled lime juice, canned or bottled (3 g) | 3 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.007 |
 | pinch salt, table (0.2 g) | 0.2 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **89** | | | **0.850** |
 | **Per serving (÷ 1)** | **≈ 89** | | | **0.850** |

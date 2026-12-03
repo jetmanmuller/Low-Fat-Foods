@@ -537,6 +537,13 @@ def badge(v, r=None):
             "NO-DATA": "⚫ **INSUFFICIENT DATA** (an ingredient has no USDA fat value)"}[v]
 
 
+def _grams_cell(x):
+    """B21: weights under 10 g get 2 decimals so per-line fat can be reproduced from the table."""
+    if x >= 10:
+        return g(x, 1)
+    return f"{x:.2f}".rstrip("0").rstrip(".")
+
+
 def ingredient_table(r: Recipe):
     lines = [
         "| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |",
@@ -546,7 +553,7 @@ def ingredient_table(r: Recipe):
         u, f, _, _ = ing.row()
         flag = " ⛔" if ing.ban_reason() else ""
         lines.append(
-            f"| {ing.text}{flag} | {g(ing.grams, 1)} | {u['desc']} (`{ing.ndb}`) | "
+            f"| {ing.text}{flag} | {_grams_cell(ing.grams)} | {u['desc']} (`{ing.ndb}`) | "
             f"{g(u['fat'])} | {g(f, 3)} |")
     t = r.totals()
     lines.append(f"| **Whole batch** | **{g(t['batch_g'], 0)}** | | | **{g(t['batch_fat'], 3)}** |")

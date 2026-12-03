@@ -60,7 +60,7 @@ Handling:
 | 1 small-medium russet, ~6 oz raw potatoes, russet (170 g) | 170.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.136 |
 | 60 g zucchini, diced (replaces frozen broccoli) | 60.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.192 |
 | 1/2 cup milk, nonfat (122 g) | 122.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.098 |
-| 1 Tbsp cornstarch (8 g) | 8.0 | Cornstarch (`20027`) | 0.05 | 0.004 |
+| 1 Tbsp cornstarch (8 g) | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
 | scant 1/4 tsp garlic powder (0.5 g) | 0.5 | Spices, garlic powder (`02020`) | 0.73 | 0.004 |
 | scant 1/4 tsp onion powder (0.5 g) | 0.5 | Spices, onion powder (`02026`) | 1.04 | 0.005 |
 | pinch (color) turmeric, ground (0.2 g) | 0.2 | Spices, turmeric, ground (`02043`) | 3.25 | 0.007 |

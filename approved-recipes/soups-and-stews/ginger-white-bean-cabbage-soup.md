@@ -69,10 +69,10 @@ Handling:
 | 300 g (≈ 3⅓ cups) chopped green cabbage | 300.0 | Cabbage, raw (`11109`) | 0.10 | 0.300 |
 | 150 g (≈ 1 cup) chopped carrot | 150.0 | Carrots, raw (`11124`) | 0.24 | 0.360 |
 | 10 g (≈ 1 Tbsp) grated fresh ginger | 10.0 | Ginger root, raw (`11216`) | 0.75 | 0.075 |
-| 8 g (≈ 3 cloves) garlic | 8.0 | Garlic, raw (`11215`) | 0.50 | 0.040 |
+| 8 g (≈ 3 cloves) garlic | 8 | Garlic, raw (`11215`) | 0.50 | 0.040 |
 | 800 g (about 3.5 cups) water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| 1/2 tsp (3 g) salt | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/8 tsp ground black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
+| 1/2 tsp (3 g) salt | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp ground black pepper | 0.29 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
 | 1 Tbsp rice vinegar, simmered in for the last 2 minutes | 14.9 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | **Whole batch** | **1466** | | | **1.414** |
 | **Per serving (÷ 4)** | **≈ 367** | | | **0.354** |

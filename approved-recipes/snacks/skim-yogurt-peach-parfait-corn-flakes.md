@@ -61,7 +61,7 @@ Handling:
 | 1/2 cup plain skim yogurt (122 g) | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
 | 1/2 cup juice-pack peaches WITH their juice (do not drain), canned (124 g) | 124.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.037 |
 | 1/2 cup cereals ready-to-eat, kellogg (14 g) | 14.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.056 |
-| 1 tsp honey (7 g) | 7.0 | Honey (`19296`) | 0.00 | 0.000 |
+| 1 tsp honey (7 g) | 7 | Honey (`19296`) | 0.00 | 0.000 |
 | **Whole batch** | **267** | | | **0.313** |
 | **Per serving (÷ 1)** | **≈ 267** | | | **0.313** |
 

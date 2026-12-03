@@ -51,7 +51,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 1/2 cup fat-free sour cream (115 g) | 115.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
 | 1 Tbsp horseradish, prepared (15 g) | 15.0 | Horseradish, prepared (`02055`) | 0.69 | 0.103 |
-| 1 tsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (5 g) | 5.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
+| 1 tsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (5 g) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
 | **Whole batch** | **135** | | | **0.107** |
 | **Per serving (÷ 8)** | **≈ 17** | | | **0.013** |
 

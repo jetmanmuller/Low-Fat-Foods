@@ -68,7 +68,7 @@ Handling:
 | 1 cup plain skim yogurt (245 g) | 245.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.441 |
 | 1/2 large, grated & squeezed cucumber, washed and peeled (150 g) | 150.0 | Cucumber, peeled, raw (`11206`) | 0.16 | 0.240 |
 | 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
-| 1 clove garlic, raw (3 g) | 3.0 | Garlic, raw (`11215`) | 0.50 | 0.015 |
+| 1 clove garlic, raw (3 g) | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
 | 0.4 g (about 0.5 tsp) dried dill | 0.4 | Spices, dill weed, dried (`02017`) | 4.36 | 0.017 |
 | 0.4 g (about 0.75 tsp) dried mint (spearmint) | 0.4 | Spearmint, dried (`02066`) | 6.03 | 0.024 |
 | 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |

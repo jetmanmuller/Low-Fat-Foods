@@ -55,7 +55,7 @@ Handling:
 | 2 cups frozen chunks pineapple, raw (330 g) | 330.0 | Pineapple, raw, all varieties (`09266`) | 0.12 | 0.396 |
 | 1/4 cup milk, nonfat (61 g) | 61.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.049 |
 | 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (15 g) | 15.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.035 |
-| 2 tsp sugars, granulated (8 g) | 8.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 2 tsp sugars, granulated (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | **Whole batch** | **414** | | | **0.479** |
 | **Per serving (÷ 3)** | **≈ 138** | | | **0.160** |
 

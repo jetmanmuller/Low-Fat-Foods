@@ -81,7 +81,7 @@ Handling:
 | 2 tsp bottled lemon juice from concentrate, canned or bottled (10 g) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
 | 1 tsp parsley, dried (0.5 g) | 0.5 | Spices, parsley, dried (`02029`) | 5.48 | 0.027 |
 | 1/4 tsp paprika (0.5 g) | 0.5 | Spices, paprika (`02028`) | 12.89 | 0.064 |
-| 1/8 tsp salt, table (1 g) | 1.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/2 cup nonfat Greek yogurt (120 g) | 120.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.468 |
 | 2 Tbsp sweet relish pickle relish, sweet (30 g) | 30.0 | Pickle relish, sweet (`11945`) | 0.47 | 0.141 |
 | 1 1/2 cups canned, drained beets, canned (240 g) | 240.0 | Beets, canned, drained solids (`11084`) | 0.14 | 0.336 |

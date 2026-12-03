@@ -66,7 +66,7 @@ Handling:
 | 100 g canned sliced mushrooms, drained (weighed after draining) | 100.0 | Mushrooms, canned, drained solids (`11264`) | 0.29 | 0.290 |
 | 100 g carrot, sliced | 100.0 | Carrots, raw (`11124`) | 0.24 | 0.240 |
 | 10 g fresh ginger, sliced | 10.0 | Ginger root, raw (`11216`) | 0.75 | 0.075 |
-| 8 g (3 cloves) garlic, minced | 8.0 | Garlic, raw (`11215`) | 0.50 | 0.040 |
+| 8 g (3 cloves) garlic, minced | 8 | Garlic, raw (`11215`) | 0.50 | 0.040 |
 | 12 g (2 tsp) low-sodium soy sauce | 12.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.036 |
 | **Whole batch** | **1330** | | | **0.981** |
 | **Per serving (÷ 4)** | **≈ 332** | | | **0.245** |

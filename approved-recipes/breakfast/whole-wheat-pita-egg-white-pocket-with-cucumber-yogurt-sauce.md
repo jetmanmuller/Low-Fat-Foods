@@ -70,7 +70,7 @@ Handling:
 | 1/2 tomato (60 g) | 60.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.120 |
 | 1/3 cucumber (60 g) | 60.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.066 |
 | 2 1/2 Tbsp nonfat Greek yogurt (40 g) | 40.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.156 |
-| 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g) | 5.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
+| 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
 | pinch dill weed, dried (0.2 g) | 0.2 | Spices, dill weed, dried (`02017`) | 4.36 | 0.009 |
 | pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1 medium orange (140 g) | 140.0 | Oranges, raw, all commercial varieties (`09200`) | 0.12 | 0.168 |

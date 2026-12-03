@@ -51,9 +51,9 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 400 g pear | 400.0 | Pears, raw (`09252`) | 0.14 | 0.560 |
-| 4 g fresh ginger, peeled | 4.0 | Ginger root, raw (`11216`) | 0.75 | 0.030 |
-| 4 g dry-roasted unsalted almonds | 4.0 | Nuts, almonds, dry roasted, without salt added (`12063`) | 52.54 | 2.102 |
-| 8 g granulated sugar | 8.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 4 g fresh ginger, peeled | 4 | Ginger root, raw (`11216`) | 0.75 | 0.030 |
+| 4 g dry-roasted unsalted almonds | 4 | Nuts, almonds, dry roasted, without salt added (`12063`) | 52.54 | 2.102 |
+| 8 g granulated sugar | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 150 g water | 150.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **566** | | | **2.692** |
 | **Per serving (÷ 4)** | **≈ 142** | | | **0.673** |

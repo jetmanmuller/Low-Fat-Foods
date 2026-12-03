@@ -51,7 +51,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 300 g raw green beans, trimmed | 300.0 | Beans, snap, green, raw (`11052`) | 0.22 | 0.660 |
 | 150 g raw tomato, chopped | 150.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.300 |
-| 4 g (1 large clove) garlic, minced | 4.0 | Garlic, raw (`11215`) | 0.50 | 0.020 |
+| 4 g (1 large clove) garlic, minced | 4 | Garlic, raw (`11215`) | 0.50 | 0.020 |
 | 100 g (scant ½ cup) water | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **554** | | | **0.980** |
 | **Per serving (÷ 4)** | **≈ 138** | | | **0.245** |

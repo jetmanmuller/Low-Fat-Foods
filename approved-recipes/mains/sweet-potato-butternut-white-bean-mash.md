@@ -63,7 +63,7 @@ Handling:
 | 120 g (⅔ cup) cooked white beans, drained | 120.0 | Beans, white, mature seeds, cooked, boiled, without salt (`16050`) | 0.35 | 0.420 |
 | 100 g (⅔ cup) chopped onion | 100.0 | Onions, raw (`11282`) | 0.10 | 0.100 |
 | 1/4 tsp salt | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/8 tsp (0.33 g) ground cinnamon | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| 1/8 tsp (0.33 g) ground cinnamon | 0.33 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | 1 Tbsp (15 g) water | 15.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **837** | | | **0.924** |
 | **Per serving (÷ 2)** | **≈ 418** | | | **0.462** |

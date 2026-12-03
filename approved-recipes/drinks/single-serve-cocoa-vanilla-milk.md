@@ -51,9 +51,9 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 200 g skim (fat-free) milk | 200.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.160 |
-| 3 g unsweetened cocoa powder | 3.0 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 0.411 |
-| 7 g granulated sugar | 7.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1 g vanilla extract | 1.0 | Vanilla extract (`02050`) | 0.06 | 0.001 |
+| 3 g unsweetened cocoa powder | 3 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 0.411 |
+| 7 g granulated sugar | 7 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 g vanilla extract | 1 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | **Whole batch** | **211** | | | **0.572** |
 | **Per serving (÷ 1)** | **≈ 211** | | | **0.572** |
 

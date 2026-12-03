@@ -78,11 +78,11 @@ Handling:
 | 160 g (⅔ cup) no-salt-added canned tomatoes with juice | 160.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.400 |
 | 80 g (½ cup) chopped onion | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
 | 40 g (1 medium) green chili pepper (Anaheim/poblano), chopped | 40.0 | Peppers, hot chili, green, raw (`11670`) | 0.20 | 0.080 |
-| 8 g (≈ 3 cloves) garlic | 8.0 | Garlic, raw (`11215`) | 0.50 | 0.040 |
+| 8 g (≈ 3 cloves) garlic | 8 | Garlic, raw (`11215`) | 0.50 | 0.040 |
 | 0.5 g (¼ tsp) ground cumin | 0.5 | Spices, cumin seed (`02014`) | 22.27 | 0.111 |
 | 800 g (about 3.5 cups) water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| 1/2 tsp (3 g) salt | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/8 tsp ground black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
+| 1/2 tsp (3 g) salt | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp ground black pepper | 0.29 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
 | 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed), simmered in for the last 2 minutes | 15.4 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.035 |
 | **Whole batch** | **1627** | | | **1.756** |
 | **Per serving (÷ 4)** | **≈ 407** | | | **0.439** |

@@ -65,7 +65,7 @@ Handling:
 | 1.4 oz extra-lean ham (40 g) | 40.0 | Ham, smoked, extra lean, low sodium (`07977`) | 2.71 | 1.084 |
 | 1/2 pepper peppers, sweet (60 g) | 60.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.102 |
 | 1/3 cup onions, raw (50 g) | 50.0 | Onions, raw (`11282`) | 0.10 | 0.050 |
-| 1 clove garlic, raw (3 g) | 3.0 | Garlic, raw (`11215`) | 0.50 | 0.015 |
+| 1 clove garlic, raw (3 g) | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
 | 1/4 cup tomatoes, red (60 g) | 60.0 | Tomatoes, red, ripe, canned, packed in tomato juice (`11531`) | 0.25 | 0.150 |
 | 1/8 tsp paprika (0.3 g) | 0.3 | Spices, paprika (`02028`) | 12.89 | 0.039 |
 | pinch pepper, red or cayenne (0.1 g) | 0.1 | Spices, pepper, red or cayenne (`02031`) | 17.27 | 0.017 |

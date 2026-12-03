@@ -66,12 +66,12 @@ Handling:
 | 180 g pasteurized egg whites, BEFORE cooking | 180.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.306 |
 | 100 g whole carrot, RAW | 100.0 | Carrots, raw (`11124`) | 0.24 | 0.240 |
 | 150 g whole zucchini, RAW | 150.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.480 |
-| 6 g fresh ginger, scrubbed/peeled, RAW | 6.0 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
-| 3 g peeled garlic, RAW | 3.0 | Garlic, raw (`11215`) | 0.50 | 0.015 |
+| 6 g fresh ginger, scrubbed/peeled, RAW | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 3 g peeled garlic, RAW | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
 | 12 g low-sodium shoyu, no sesame oil | 12.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.036 |
 | 15 g cider vinegar | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 8 g white sugar | 8.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 6 g plain cornstarch | 6.0 | Cornstarch (`20027`) | 0.05 | 0.003 |
+| 8 g white sugar | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 6 g plain cornstarch | 6 | Cornstarch (`20027`) | 0.05 | 0.003 |
 | 130 g water retained in sauce | 130.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **685** | | | **1.545** |
 | **Per serving (÷ 1)** | **≈ 685** | | | **1.545** |

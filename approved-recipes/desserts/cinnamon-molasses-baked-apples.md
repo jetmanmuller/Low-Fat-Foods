@@ -49,7 +49,7 @@ Handling:
 | 4 medium apples, raw (720 g) | 720.0 | Apples, raw, with skin (`09003`) | 0.17 | 1.224 |
 | 1 Tbsp molasses (20 g) | 20.0 | Molasses (`19304`) | 0.10 | 0.020 |
 | 1 1/2 Tbsp packed sugars, brown (18 g) | 18.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
-| 1/2 tsp cinnamon, ground (1 g) | 1.0 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.012 |
+| 1/2 tsp cinnamon, ground (1 g) | 1 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.012 |
 | 1/8 tsp ginger, ground (0.3 g) | 0.3 | Spices, ginger, ground (`02021`) | 4.24 | 0.013 |
 | 1/2 cup water, tap (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **879** | | | **1.269** |

@@ -66,8 +66,8 @@ Handling:
 | 50 g cucumber, with peel, raw; weighed RAW after washing/trimming | 50.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.055 |
 | 0.1 g packaged DRIED spearmint; no fresh mint | 0.1 | Spearmint, dried (`02066`) | 6.03 | 0.006 |
 | 10 g commercially PASTEURIZED bottled lime juice | 10.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.023 |
-| 5 g sugars, granulated | 5.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 2 g ginger root, raw; peeled/rinsed, RAW edible input | 2.0 | Ginger root, raw (`11216`) | 0.75 | 0.015 |
+| 5 g sugars, granulated | 5 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 2 g ginger root, raw; peeled/rinsed, RAW edible input | 2 | Ginger root, raw (`11216`) | 0.75 | 0.015 |
 | 250 g potable water retained in dish; see starch preparation water note | 250.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **482** | | | **0.494** |
 | **Per serving (÷ 1)** | **≈ 482** | | | **0.494** |

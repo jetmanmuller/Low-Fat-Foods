@@ -54,7 +54,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 medium banana (120 g) | 120.0 | Bananas, raw (`09040`) | 0.33 | 0.396 |
-| 1 1/2 tsp cocoa, dry powder (3 g) | 3.0 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 0.411 |
+| 1 1/2 tsp cocoa, dry powder (3 g) | 3 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 0.411 |
 | 2 Tbsp milk, nonfat (30 g) | 30.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.024 |
 | 2 tsp syrups, maple (10 g) | 10.0 | Syrups, maple (`19353`) | 0.06 | 0.006 |
 | **Whole batch** | **163** | | | **0.837** |

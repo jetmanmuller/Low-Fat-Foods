@@ -54,7 +54,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 300 g raw turnip, peeled and diced | 300.0 | Turnips, raw (`11564`) | 0.10 | 0.300 |
 | 150 g raw apple with skin, cored and diced | 150.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.255 |
-| 4 g (1½ tsp) grated fresh ginger | 4.0 | Ginger root, raw (`11216`) | 0.75 | 0.030 |
+| 4 g (1½ tsp) grated fresh ginger | 4 | Ginger root, raw (`11216`) | 0.75 | 0.030 |
 | 400 g (1⅔ cups) water for simmering | 400.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **854** | | | **0.585** |
 | **Per serving (÷ 4)** | **≈ 214** | | | **0.146** |

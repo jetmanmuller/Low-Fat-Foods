@@ -52,7 +52,7 @@ Handling:
 | 1/4 cup vinegar, cider (60 g) | 60.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 3 Tbsp packed sugars, brown (37 g) | 37.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | 2 Tbsp catsup (34 g) | 34.0 | Catsup (`11935`) | 0.10 | 0.034 |
-| 1 Tbsp cornstarch (8 g) | 8.0 | Cornstarch (`20027`) | 0.05 | 0.004 |
+| 1 Tbsp cornstarch (8 g) | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
 | 2 Tbsp water (30 g) | 30.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **294** | | | **0.188** |
 | **Per serving (÷ 8)** | **≈ 37** | | | **0.024** |

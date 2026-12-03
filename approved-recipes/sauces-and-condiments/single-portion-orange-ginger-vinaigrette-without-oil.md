@@ -53,9 +53,9 @@ Handling:
 |---|---:|---|---:|---:|
 | 20 g commercially PASTEURIZED carton orange juice | 20.0 | Orange juice, chilled, includes from concentrate (`09209`) | 0.12 | 0.024 |
 | 10 g cider vinegar | 10.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 3 g white sugar | 3.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1 g cornstarch | 1.0 | Cornstarch (`20027`) | 0.05 | 0.001 |
-| 1 g scrubbed/peeled fresh ginger, RAW | 1.0 | Ginger root, raw (`11216`) | 0.75 | 0.007 |
+| 3 g white sugar | 3 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 g cornstarch | 1 | Cornstarch (`20027`) | 0.05 | 0.001 |
+| 1 g scrubbed/peeled fresh ginger, RAW | 1 | Ginger root, raw (`11216`) | 0.75 | 0.007 |
 | 15 g water | 15.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **50** | | | **0.032** |
 | **Per serving (÷ 1)** | **≈ 50** | | | **0.032** |

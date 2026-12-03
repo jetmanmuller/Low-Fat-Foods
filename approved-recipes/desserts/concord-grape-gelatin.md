@@ -51,7 +51,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 envelope (7 g) unflavored gelatin | 7.0 | Gelatins, dry powder, unsweetened (`19177`) | 0.10 | 0.007 |
+| 1 envelope (7 g) unflavored gelatin | 7 | Gelatins, dry powder, unsweetened (`19177`) | 0.10 | 0.007 |
 | 1 cup (253 g) 100% Concord grape juice | 253.0 | Grape juice, canned or bottled, unsweetened, with added ascorbic acid (`09130`) | 0.13 | 0.329 |
 | 1 cup (237 g) water | 237.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **497** | | | **0.336** |

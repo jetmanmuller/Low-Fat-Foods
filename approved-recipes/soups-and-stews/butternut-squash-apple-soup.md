@@ -60,9 +60,9 @@ Handling:
 | 1 medium apples, raw (182 g) | 182.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.309 |
 | 1 cup onions, raw (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
 | 4 cups water (950 g) | 950.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1/2 tsp ginger, ground (1 g) | 1.0 | Spices, ginger, ground (`02021`) | 4.24 | 0.042 |
-| 1/4 tsp cinnamon, ground (0.65 g) | 0.7 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
-| 1/2 tsp salt, table (3 g) | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 tsp ginger, ground (1 g) | 1 | Spices, ginger, ground (`02021`) | 4.24 | 0.042 |
+| 1/4 tsp cinnamon, ground (0.65 g) | 0.65 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
+| 1/2 tsp salt, table (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1 Tbsp per bowl sour cream, fat free (72 g) | 72.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
 | **Whole batch** | **2369** | | | **1.520** |
 | **Per serving (÷ 6)** | **≈ 395** | | | **0.253** |

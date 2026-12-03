@@ -64,9 +64,9 @@ Handling:
 | 1 cup chopped peppers, sweet (149 g) | 149.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.253 |
 | 1 cup chopped onions, raw (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
 | 1 can (14.5 oz) tomatoes, red (411 g) | 411.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 1.028 |
-| 3 cloves garlic, raw (9 g) | 9.0 | Garlic, raw (`11215`) | 0.50 | 0.045 |
+| 3 cloves garlic, raw (9 g) | 9 | Garlic, raw (`11215`) | 0.50 | 0.045 |
 | 1/2 tsp thyme, dried (0.5 g) | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |
-| 1 g (about 1.5 tsp) dried basil | 1.0 | Spices, basil, dried (`02003`) | 4.07 | 0.041 |
+| 1 g (about 1.5 tsp) dried basil | 1 | Spices, basil, dried (`02003`) | 4.07 | 0.041 |
 | 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/4 cup water (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **1366** | | | **2.770** |

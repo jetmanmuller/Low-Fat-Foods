@@ -55,7 +55,7 @@ Handling:
 | 150 g whole zucchini WITH skin, RAW | 150.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.480 |
 | 100 g whole cucumber WITH peel, RAW | 100.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.110 |
 | 15 g pasteurized bottled lemon juice | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
-| 2 g peeled garlic, RAW | 2.0 | Garlic, raw (`11215`) | 0.50 | 0.010 |
+| 2 g peeled garlic, RAW | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
 | 0.3 g dRIED basil, not fresh | 0.3 | Spices, basil, dried (`02003`) | 4.07 | 0.012 |
 | 0.1 g black pepper | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
 | 20 g water for aromatics | 20.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |

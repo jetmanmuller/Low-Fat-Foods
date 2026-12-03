@@ -60,7 +60,7 @@ Handling:
 | 60 g tomatoes, red, ripe, raw, year round average; weighed RAW after washing/trimming | 60.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.120 |
 | 20 g onions, raw; peeled/rinsed, RAW edible input | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
 | 0.3 g packaged DRIED basil; no fresh basil | 0.3 | Spices, basil, dried (`02003`) | 4.07 | 0.012 |
-| 2 g garlic, raw; peeled/rinsed, RAW edible input | 2.0 | Garlic, raw (`11215`) | 0.50 | 0.010 |
+| 2 g garlic, raw; peeled/rinsed, RAW edible input | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
 | 100 g potable water retained in dish; see starch preparation water note | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **357** | | | **0.802** |
 | **Per serving (÷ 1)** | **≈ 357** | | | **0.802** |

@@ -56,8 +56,8 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 cup slices cucumber, washed and peeled (104 g) | 104.0 | Cucumber, peeled, raw (`11206`) | 0.16 | 0.166 |
 | ranch: yogurt share (17 g) | 17.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.031 |
-| ranch: sour cream share (6 g) | 6.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
-| ranch: seasoning share onion powder (0.25 g) | 0.2 | Spices, onion powder (`02026`) | 1.04 | 0.003 |
+| ranch: sour cream share (6 g) | 6 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
+| ranch: seasoning share onion powder (0.25 g) | 0.25 | Spices, onion powder (`02026`) | 1.04 | 0.003 |
 | **Whole batch** | **127** | | | **0.200** |
 | **Per serving (÷ 1)** | **≈ 127** | | | **0.200** |
 

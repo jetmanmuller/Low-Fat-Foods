@@ -50,8 +50,8 @@ Handling:
 | 1 large carrot (80 g) | 80.0 | Carrots, raw (`11124`) | 0.24 | 0.192 |
 | 1/4 cup vinegar, cider (60 g) | 60.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 1/4 cup water, tap (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 2 tsp sugars, granulated (8 g) | 8.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1/8 tsp salt, table (1 g) | 1.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 2 tsp sugars, granulated (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/8 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/4 tsp dill weed, dried (0.3 g) | 0.3 | Spices, dill weed, dried (`02017`) | 4.36 | 0.013 |
 | **Whole batch** | **409** | | | **0.425** |
 | **Per serving (÷ 2)** | **≈ 205** | | | **0.213** |

@@ -59,7 +59,7 @@ Handling:
 | 2 cups (490 g) fat-free milk | 490.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.392 |
 | 2 Tbsp + 2 tsp (20 g) cornstarch | 20.0 | Cornstarch (`20027`) | 0.05 | 0.010 |
 | 1 Tbsp + 1 tsp (15 g) sugar | 15.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1/2 tsp (2 g) vanilla extract | 2.0 | Vanilla extract (`02050`) | 0.06 | 0.001 |
+| 1/2 tsp (2 g) vanilla extract | 2 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | pinch salt | 0.4 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **527** | | | **0.403** |
 | **Per serving (÷ 4)** | **≈ 132** | | | **0.101** |

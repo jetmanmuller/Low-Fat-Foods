@@ -56,7 +56,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 7 g (1 envelope) plain unflavored gelatin | 7.0 | Gelatins, dry powder, unsweetened (`19177`) | 0.10 | 0.007 |
+| 7 g (1 envelope) plain unflavored gelatin | 7 | Gelatins, dry powder, unsweetened (`19177`) | 0.10 | 0.007 |
 | 360 g (1½ cups) fat-free milk, cold | 360.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.288 |
 | 100 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 100.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.260 |
 | 120 g (½ cup) water, divided | 120.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |

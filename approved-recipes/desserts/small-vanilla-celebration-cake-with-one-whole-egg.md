@@ -58,8 +58,8 @@ Handling:
 | 70 g all-purpose flour | 70.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.686 |
 | 120 g skim (fat-free) milk | 120.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.096 |
 | 60 g granulated sugar | 60.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 3 g low-sodium baking powder | 3.0 | Leavening agents, baking powder, low-sodium (`18371`) | 0.40 | 0.012 |
-| 3 g vanilla extract | 3.0 | Vanilla extract (`02050`) | 0.06 | 0.002 |
+| 3 g low-sodium baking powder | 3 | Leavening agents, baking powder, low-sodium (`18371`) | 0.40 | 0.012 |
+| 3 g vanilla extract | 3 | Vanilla extract (`02050`) | 0.06 | 0.002 |
 | **Whole batch** | **306** | | | **5.551** |
 | **Per serving (÷ 8)** | **≈ 38** | | | **0.694** |
 

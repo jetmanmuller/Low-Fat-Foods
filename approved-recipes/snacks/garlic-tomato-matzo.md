@@ -46,8 +46,8 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 matzo board crackers, matzo (28 g) | 28.0 | Crackers, matzo, plain (`18217`) | 1.40 | 0.392 |
 | 1 small tomato (80 g) | 80.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.160 |
-| 1 small clove garlic, raw (3 g) | 3.0 | Garlic, raw (`11215`) | 0.50 | 0.015 |
-| 1 tsp vinegar, balsamic (5 g) | 5.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
+| 1 small clove garlic, raw (3 g) | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
+| 1 tsp vinegar, balsamic (5 g) | 5 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
 | pinch oregano, dried (0.2 g) | 0.2 | Spices, oregano, dried (`02027`) | 4.28 | 0.009 |
 | pinch salt, table (0.2 g) | 0.2 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **116** | | | **0.576** |

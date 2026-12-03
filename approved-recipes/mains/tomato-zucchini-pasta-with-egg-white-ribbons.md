@@ -65,7 +65,7 @@ Handling:
 | 180 g no-salt canned tomatoes, WITH juice | 180.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.450 |
 | 120 g whole zucchini, RAW edible weight | 120.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.384 |
 | 180 g pasteurized egg whites, BEFORE cooking | 180.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.306 |
-| 4 g peeled garlic clove, RAW | 4.0 | Garlic, raw (`11215`) | 0.50 | 0.020 |
+| 4 g peeled garlic clove, RAW | 4 | Garlic, raw (`11215`) | 0.50 | 0.020 |
 | 0.5 g packaged dried basil | 0.5 | Spices, basil, dried (`02003`) | 4.07 | 0.020 |
 | 0.2 g ground black pepper | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
 | 100 g water retained in sauce | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |

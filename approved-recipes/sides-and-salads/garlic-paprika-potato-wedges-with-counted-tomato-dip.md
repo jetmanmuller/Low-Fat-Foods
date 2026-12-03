@@ -58,8 +58,8 @@ Handling:
 | 60 g no-salt canned tomatoes WITH juice | 60.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.150 |
 | 0.5 g paprika | 0.5 | Spices, paprika (`02028`) | 12.89 | 0.064 |
 | 0.5 g garlic powder | 0.5 | Spices, garlic powder (`02020`) | 0.73 | 0.004 |
-| 5 g cider vinegar | 5.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 3 g white sugar | 3.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 5 g cider vinegar | 5 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 3 g white sugar | 3 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 30 g water retained in dip | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **279** | | | **0.380** |
 | **Per serving (÷ 1)** | **≈ 279** | | | **0.380** |

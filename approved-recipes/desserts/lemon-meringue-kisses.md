@@ -65,7 +65,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 4 large egg whites (132 g), room temperature | 132.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.224 |
 | 1 cup (200 g) granulated sugar | 200.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1/4 tsp cream of tartar | 0.8 | Leavening agents, cream of tartar (`18373`) | 0.00 | 0.000 |
+| 1/4 tsp cream of tartar | 0.75 | Leavening agents, cream of tartar (`18373`) | 0.00 | 0.000 |
 | 1 tsp (4.2 g) vanilla extract | 4.2 | Vanilla extract (`02050`) | 0.06 | 0.003 |
 | **Whole batch** | **337** | | | **0.227** |
 | **Per serving (÷ 12)** | **≈ 28** | | | **0.019** |
