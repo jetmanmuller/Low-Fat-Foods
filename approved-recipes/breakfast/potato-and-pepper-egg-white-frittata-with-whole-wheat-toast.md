@@ -1,10 +1,8 @@
 # Potato & Pepper Egg-White Frittata with Whole-Wheat Toast
 
-> ⚠️ **New user restrictions pending collection-wide recheck (2026-12-03):** Seafood other than fish, sauerkraut and nuts are not approved. Use egg whites or egg substitute only; deli meat must be low-fat chicken or turkey; canned tuna must be in water. Fish, honey, jarred salsa, fat-free cottage cheese, cream cheese and yogurt are approved. Cook meat thoroughly to its safe temperature. Approved produce details are forthcoming. Existing recipes and check flags may not yet reflect these updates; do not use a conflicting recipe as written.
+> **Interim v3 snapshot:** Pinned to Agent E commit `ceb6820`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
-
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.693 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 1.623 g) · saturated fat 0.30 g · cholesterol 2.8 mg
 
@@ -14,7 +12,7 @@
 |---|---|
 | **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 4 — 1/4 frittata + 1 slice toast with jam |
-| **One serving is** | 1/4 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
 | **Fat budget left** | 1.30 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
@@ -27,11 +25,11 @@
 - 3 medium red potatoes (400 g)
 - 1 large red pepper (150 g)
 - 1 medium onion (110 g)
-- 1/4 cup milk, nonfat (60 g)
-- 1/2 cup shredded nonfat mozzarella cheese, mozzarella (56 g) 🟡
-- 1/2 tsp oregano, dried (0.5 g)
-- 1/3 tsp salt, table (2 g)
-- pinch pepper, black (0.3 g)
+- 1/4 cup nonfat (skim) milk (60 g)
+- 1/2 cup shredded nonfat mozzarella cheese (56 g) 🟡
+- 1/2 tsp dried oregano (0.5 g)
+- 1/3 tsp table salt (2 g)
+- pinch black pepper (0.3 g)
 - 4 slices whole-wheat bread (128 g)
 - 4 Tbsp jam jams and preserves (80 g)
 - 3 Tbsp water for softening the vegetables (45 g)
@@ -48,7 +46,8 @@
 ## Label checks (when shopping)
 
 - **about 13–14 large egg whites (or 1 3/4 cups + 2 Tbsp pasteurized carton whites) (446 g)** — 100% egg whites — never whole eggs or yolk
-- **1/4 cup milk** — fat free / skim, 0 g total fat
+- **1/4 cup nonfat (skim) milk (60 g)** — fat free / skim, 0 g total fat
+- **Ingredient list (v3, D82):** for 4 slices whole-wheat bread (128 g), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Auditor changes vs. the submitted version
 
@@ -59,11 +58,11 @@
 
 - Proposer's double-check notes (whole egg since removed by C36): cook to 160 °F · nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/2 cup shredded nonfat mozzarella cheese, mozzarella (56 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
+- 1/2 cup shredded nonfat mozzarella cheese (56 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 
@@ -72,6 +71,7 @@ Handling:
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -81,11 +81,11 @@ Handling:
 | 3 medium red potatoes (400 g) | 400.0 | Potatoes, red, flesh and skin, raw (`11355`) | 0.14 | 0.560 |
 | 1 large red pepper (150 g) | 150.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.450 |
 | 1 medium onion (110 g) | 110.0 | Onions, raw (`11282`) | 0.10 | 0.110 |
-| 1/4 cup milk, nonfat (60 g) | 60.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.048 |
-| 1/2 cup shredded nonfat mozzarella cheese, mozzarella (56 g) | 56.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
-| 1/2 tsp oregano, dried (0.5 g) | 0.5 | Spices, oregano, dried (`02027`) | 4.28 | 0.021 |
-| 1/3 tsp salt, table (2 g) | 2 | Salt, table (`02047`) | 0.00 | 0.000 |
-| pinch pepper, black (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
+| 1/4 cup nonfat (skim) milk (60 g) | 60.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.048 |
+| 1/2 cup shredded nonfat mozzarella cheese (56 g) | 56.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
+| 1/2 tsp dried oregano (0.5 g) | 0.5 | Spices, oregano, dried (`02027`) | 4.28 | 0.021 |
+| 1/3 tsp table salt (2 g) | 2 | Salt, table (`02047`) | 0.00 | 0.000 |
+| pinch black pepper (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
 | 4 slices whole-wheat bread (128 g) | 128.0 | Bread, whole-wheat, commercially prepared (`18075`) | 3.50 | 4.480 |
 | 4 Tbsp jam jams and preserves (80 g) | 80.0 | Jams and preserves (`19297`) | 0.07 | 0.056 |
 | 3 Tbsp water for softening the vegetables (45 g) | 45.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |

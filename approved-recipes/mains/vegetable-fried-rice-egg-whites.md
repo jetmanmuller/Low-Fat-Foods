@@ -1,12 +1,10 @@
 # Vegetable 'Fried' Rice with Egg Whites (no oil)
 
-> ⚠️ **New user restrictions pending collection-wide recheck (2026-12-03):** Seafood other than fish, sauerkraut and nuts are not approved. Use egg whites or egg substitute only; deli meat must be low-fat chicken or turkey; canned tuna must be in water. Fish, honey, jarred salsa, fat-free cottage cheese, cream cheese and yogurt are approved. Cook meat thoroughly to its safe temperature. Approved produce details are forthcoming. Existing recipes and check flags may not yet reflect these updates; do not use a conflicting recipe as written.
-
-> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v3 snapshot:** Pinned to Agent E commit `ceb6820`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > ⚠️ **Produce confirmation pending:** This page contains produce whose ease of scrubbing is uncertain. Confirm the specific produce and form with the user and oncology team before use; produce that is not easy to scrub is not allowed under the user’s rule. Washing does not sterilize it.
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.412 g total fat** per serving · saturated fat 0.08 g · cholesterol 0.0 mg
 
@@ -16,22 +14,22 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 5 — ~1 cup (1/5 of the batch) |
-| **One serving is** | 1/5 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/5 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
 | **Fat budget left** | 2.58 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 cups cooked rice (44%), ~3/4 cup peas (18%), 1 cup diced carrots (15%) |
+| **Biggest fat contributors** | 3 cups cooked white rice (474 g) (44%), ~3/4 cup green peas (134 g) (18%), 1 cup diced carrots (128 g) (15%) |
 
 ## Ingredients
 
-- 3 cups cooked rice, white (474 g)
+- 3 cups cooked white rice (474 g)
 - 4 large egg whites (132 g)
-- ~3/4 cup peas, green (134 g)
-- 1 cup diced carrots, raw (128 g)
-- 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) 🟡
-- 2 cloves garlic, raw (6 g)
-- 1 Tbsp grated ginger root, raw (6 g)
+- ~3/4 cup green peas (134 g)
+- 1 cup diced carrots (128 g)
+- 1/2 cup scallions (includes tops and bulb) (50 g) 🟡
+- 2 cloves garlic (6 g)
+- 1 Tbsp grated fresh ginger (6 g)
 - 2 Tbsp low-sodium soy sauce (32 g)
 - 3 Tbsp water for the wok (45 g)
 
@@ -53,11 +51,11 @@
 
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
+- 1/2 cup scallions (includes tops and bulb) (50 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
 
 Handling:
 
@@ -68,18 +66,19 @@ Handling:
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 3 cups cooked rice, white (474 g) | 474.0 | Rice, white, short-grain, enriched, cooked (`20053`) | 0.19 | 0.901 |
+| 3 cups cooked white rice (474 g) | 474.0 | Rice, white, short-grain, enriched, cooked (`20053`) | 0.19 | 0.901 |
 | 4 large egg whites (132 g) | 132.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.224 |
-| ~3/4 cup peas, green (134 g) | 134.0 | Peas, green, frozen, cooked, boiled, drained, without salt (`11313`) | 0.27 | 0.362 |
-| 1 cup diced carrots, raw (128 g) | 128.0 | Carrots, raw (`11124`) | 0.24 | 0.307 |
-| 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) | 50.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.095 |
-| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
-| 1 Tbsp grated ginger root, raw (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| ~3/4 cup green peas (134 g) | 134.0 | Peas, green, frozen, cooked, boiled, drained, without salt (`11313`) | 0.27 | 0.362 |
+| 1 cup diced carrots (128 g) | 128.0 | Carrots, raw (`11124`) | 0.24 | 0.307 |
+| 1/2 cup scallions (includes tops and bulb) (50 g) | 50.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.095 |
+| 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1 Tbsp grated fresh ginger (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
 | 2 Tbsp low-sodium soy sauce (32 g) | 32.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.096 |
 | 3 Tbsp water for the wok (45 g) | 45.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **1007** | | | **2.060** |

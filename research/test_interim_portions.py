@@ -26,6 +26,9 @@ class InterimPortionTests(unittest.TestCase):
                 elif page.name == 'ginger-pollock-fish-balls-with-tamari-lime-dip.md':
                     self.assertIn('half the cooked balls by weight', text)
                     self.assertIn('the simmered dip into 2 equal shares by weight', text)
+                elif page.name == 'fat-free-layered-bean-dip.md':
+                    self.assertIn('1/8 of the layered dip + 1/8 of the steamed carrots', text)
+                    self.assertIn('Weigh the steamed carrots separately', text)
                 else:
                     self.assertIn(f'1/{n} of the whole batch (by finished weight', text)
                     self.assertRegex(text, rf'\*\*How to portion[^\n]*1/{n}')

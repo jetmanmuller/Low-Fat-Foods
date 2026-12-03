@@ -1,10 +1,8 @@
 # Ginger-Lime Rice Noodles with Zucchini
 
-> ⚠️ **New user restrictions pending collection-wide recheck (2026-12-03):** Seafood other than fish, sauerkraut and nuts are not approved. Use egg whites or egg substitute only; deli meat must be low-fat chicken or turkey; canned tuna must be in water. Fish, honey, jarred salsa, fat-free cottage cheese, cream cheese and yogurt are approved. Cook meat thoroughly to its safe temperature. Approved produce details are forthcoming. Existing recipes and check flags may not yet reflect these updates; do not use a conflicting recipe as written.
+> **Interim v3 snapshot:** Pinned to Agent E commit `ceb6820`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
-
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.724 g total fat** per serving · saturated fat 0.18 g · cholesterol 0.0 mg
 
@@ -14,20 +12,20 @@
 |---|---|
 | **Category** | Sides & Salads — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 1 — 1 portion (whole recipe) |
-| **One serving is** | 1/1 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | the whole recipe: eat all of it; anything added (a side, sauce or topping) counts toward the limit (D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size) |
 | **Fat budget left** | 0.27 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent C (C27, v7 replacement of v6), C7-V6-M5 |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/73aab475-low-fat-foods/recipes/agent-C-v7-current-rules.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 100 g whole zucchini WITH skin (44%), 55 g plain egg-free rice noodles (43%), 20 g carrots (7%) |
+| **Biggest fat contributors** | 100 g whole zucchini WITH skin (44%), 55 g plain egg-free rice noodles (43%), 20 g carrots; weighed RAW after washing/trimming (7%) |
 
 ## Ingredients
 
 - 55 g plain egg-free rice noodles, DRY
 - 100 g whole zucchini WITH skin, RAW; replaces cabbage
-- 20 g carrots, raw; weighed RAW after washing/trimming
-- 2 g ginger root, raw; peeled/rinsed, RAW edible input
-- 2 g garlic, raw; peeled/rinsed, RAW edible input
+- 20 g carrots; weighed RAW after washing/trimming
+- 2 g fresh ginger; peeled/rinsed, RAW edible input
+- 2 g garlic; peeled/rinsed, RAW edible input
 - 10 g commercially PASTEURIZED bottled lime juice
 - 50 g potable water retained in dish; see starch preparation water note
 
@@ -39,11 +37,15 @@
 4. Fold in ALL prepared starch, including all small pieces, and heat through. Zucchini/couscous and zucchini/noodles are bowls, not lettuce or cabbage wrappers.
 5. Eat the ENTIRE recipe as one side/snack portion, with no extra garnish or sauce. These retained small original portions are not all complete meals. Add its full screened fat to other components before comparing the complete plate with 3 g. Serve promptly; follow the shared ≤40°F refrigeration/2-hour (1-hour hot weather)/2-day leftover and 165°F reheat guidance. No transport, shelf-stability or clinical clearance is claimed.
 
+## Label checks (when shopping)
+
+- **Ingredient list (v3, D82):** for 55 g plain egg-free rice noodles, read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
+
 ## Notes
 
 - Proposer's double-check notes: Peeled onion, peeled garlic and scrubbed/peeled fresh ginger
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
 
@@ -53,6 +55,7 @@ Handling:
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -60,9 +63,9 @@ Handling:
 |---|---:|---|---:|---:|
 | 55 g plain egg-free rice noodles, DRY | 55.0 | Rice noodles, dry (`20133`) | 0.56 | 0.308 |
 | 100 g whole zucchini WITH skin, RAW; replaces cabbage | 100.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.320 |
-| 20 g carrots, raw; weighed RAW after washing/trimming | 20.0 | Carrots, raw (`11124`) | 0.24 | 0.048 |
-| 2 g ginger root, raw; peeled/rinsed, RAW edible input | 2 | Ginger root, raw (`11216`) | 0.75 | 0.015 |
-| 2 g garlic, raw; peeled/rinsed, RAW edible input | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
+| 20 g carrots; weighed RAW after washing/trimming | 20.0 | Carrots, raw (`11124`) | 0.24 | 0.048 |
+| 2 g fresh ginger; peeled/rinsed, RAW edible input | 2 | Ginger root, raw (`11216`) | 0.75 | 0.015 |
+| 2 g garlic; peeled/rinsed, RAW edible input | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
 | 10 g commercially PASTEURIZED bottled lime juice | 10.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.023 |
 | 50 g potable water retained in dish; see starch preparation water note | 50.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **239** | | | **0.724** |

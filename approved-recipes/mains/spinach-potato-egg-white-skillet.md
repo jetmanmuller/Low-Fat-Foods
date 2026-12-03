@@ -1,10 +1,8 @@
 # Spinach-Tomato Egg-White Skillet
 
-> ⚠️ **New user restrictions pending collection-wide recheck (2026-12-03):** Seafood other than fish, sauerkraut and nuts are not approved. Use egg whites or egg substitute only; deli meat must be low-fat chicken or turkey; canned tuna must be in water. Fish, honey, jarred salsa, fat-free cottage cheese, cream cheese and yogurt are approved. Cook meat thoroughly to its safe temperature. Approved produce details are forthcoming. Existing recipes and check flags may not yet reflect these updates; do not use a conflicting recipe as written.
+> **Interim v3 snapshot:** Pinned to Agent E commit `ceb6820`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
-
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.373 g total fat** per serving · saturated fat 0.05 g · cholesterol 0.0 mg
 
@@ -14,23 +12,23 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 1 — 1 portion (whole recipe) |
-| **One serving is** | 1/1 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | the whole recipe: eat all of it; anything added (a side, sauce or topping) counts toward the limit (D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size) |
 | **Fat budget left** | 0.62 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent C (C16, v6 cooked), C-D4r-N |
 | **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 80 g egg (36%), 50 g tomatoes (27%), 12 g canned spinach (16%) |
+| **Biggest fat contributors** | 80 g egg white (36%), 50 g tomatoes (27%), 12 g canned spinach (16%) |
 
 ## Ingredients
 
-- 80 g egg, white
+- 80 g egg white
 - 12 g canned spinach, drained (replaces fresh spinach)
-- 50 g tomatoes, red
-- 60 g potatoes, flesh and skin
-- 10 g onions, raw
+- 50 g tomatoes
+- 60 g potatoes, with skin
+- 10 g onions
 - 5 g bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed)
-- 0.3 g pepper, black
-- 40 g water, tap
+- 0.3 g black pepper
+- 40 g tap water
 
 ## Method
 
@@ -38,7 +36,7 @@
 
 ## Label checks (when shopping)
 
-- **80 g egg** — 100% egg whites — never whole eggs or yolk
+- **80 g egg white** — 100% egg whites — never whole eggs or yolk
 
 ## Auditor changes vs. the submitted version
 
@@ -50,7 +48,7 @@
 - Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.
 - One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
@@ -61,19 +59,20 @@ Handling:
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 80 g egg, white | 80.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.136 |
+| 80 g egg white | 80.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.136 |
 | 12 g canned spinach, drained (replaces fresh spinach) | 12.0 | Spinach, canned, regular pack, drained solids (`11461`) | 0.50 | 0.060 |
-| 50 g tomatoes, red | 50.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.100 |
-| 60 g potatoes, flesh and skin | 60.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.054 |
-| 10 g onions, raw | 10.0 | Onions, raw (`11282`) | 0.10 | 0.010 |
+| 50 g tomatoes | 50.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.100 |
+| 60 g potatoes, with skin | 60.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.054 |
+| 10 g onions | 10.0 | Onions, raw (`11282`) | 0.10 | 0.010 |
 | 5 g bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
-| 0.3 g pepper, black | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
-| 40 g water, tap | 40.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| 0.3 g black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
+| 40 g tap water | 40.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **257** | | | **0.373** |
 | **Per serving (÷ 1)** | **≈ 257** raw input | | | **0.373** |
 

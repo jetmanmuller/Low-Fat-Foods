@@ -1,10 +1,8 @@
 # Apple-Balsamic Zucchini
 
-> ⚠️ **New user restrictions pending collection-wide recheck (2026-12-03):** Seafood other than fish, sauerkraut and nuts are not approved. Use egg whites or egg substitute only; deli meat must be low-fat chicken or turkey; canned tuna must be in water. Fish, honey, jarred salsa, fat-free cottage cheese, cream cheese and yogurt are approved. Cook meat thoroughly to its safe temperature. Approved produce details are forthcoming. Existing recipes and check flags may not yet reflect these updates; do not use a conflicting recipe as written.
+> **Interim v3 snapshot:** Pinned to Agent E commit `ceb6820`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
-
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.621 g total fat** per serving · saturated fat 0.15 g · cholesterol not listed in USDA for every ingredient
 
@@ -14,20 +12,20 @@
 |---|---|
 | **Category** | Sides & Salads — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 1 — 1 portion (whole recipe) |
-| **One serving is** | 1/1 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | the whole recipe: eat all of it; anything added (a side, sauce or topping) counts toward the limit (D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size) |
 | **Fat budget left** | 0.37 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent C (C27, v7 replacement of v6), C7-V6-G4 |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/73aab475-low-fat-foods/recipes/agent-C-v7-current-rules.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 150 g whole zucchini WITH skin (77%), 70 g apples (19%), 20 g onions (3%) |
+| **Biggest fat contributors** | 150 g whole zucchini WITH skin (77%), 70 g apples (19%), 20 g onions; peeled/rinsed (3%) |
 
 ## Ingredients
 
 - 150 g whole zucchini WITH skin, RAW; replaces red cabbage
-- 70 g apples, raw, with skin; weighed RAW after washing/trimming
-- 20 g onions, raw; peeled/rinsed, RAW edible input
-- 10 g vinegar, balsamic
-- 0.2 g spices, cinnamon, ground; packaged DRIED seasoning
+- 70 g apples, with skin; weighed RAW after washing/trimming
+- 20 g onions; peeled/rinsed, RAW edible input
+- 10 g balsamic vinegar
+- 0.2 g spices, ground cinnamon; packaged DRIED seasoning
 - 60 g potable water retained in dish; see starch preparation water note
 
 ## Method
@@ -40,7 +38,7 @@
 
 - Proposer's double-check notes: Packaged DRIED basil, parsley, dill, mint, thyme, rosemary, cumin, paprika, cinnamon, garlic/onion powders and black pepper · Peeled onion, peeled garlic and scrubbed/peeled fresh ginger
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
 
@@ -49,16 +47,17 @@ Handling:
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 150 g whole zucchini WITH skin, RAW; replaces red cabbage | 150.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.480 |
-| 70 g apples, raw, with skin; weighed RAW after washing/trimming | 70.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.119 |
-| 20 g onions, raw; peeled/rinsed, RAW edible input | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
-| 10 g vinegar, balsamic | 10.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
-| 0.2 g spices, cinnamon, ground; packaged DRIED seasoning | 0.2 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.002 |
+| 70 g apples, with skin; weighed RAW after washing/trimming | 70.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.119 |
+| 20 g onions; peeled/rinsed, RAW edible input | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 10 g balsamic vinegar | 10.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
+| 0.2 g spices, ground cinnamon; packaged DRIED seasoning | 0.2 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.002 |
 | 60 g potable water retained in dish; see starch preparation water note | 60.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **310** | | | **0.621** |
 | **Per serving (÷ 1)** | **≈ 310** raw input | | | **0.621** |

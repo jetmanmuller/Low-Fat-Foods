@@ -1,14 +1,12 @@
 # Pork Tenderloin with Cinnamon Apples & Roasted Red Potatoes
 
-> ⚠️ **New user restrictions pending collection-wide recheck (2026-12-03):** Seafood other than fish, sauerkraut and nuts are not approved. Use egg whites or egg substitute only; deli meat must be low-fat chicken or turkey; canned tuna must be in water. Fish, honey, jarred salsa, fat-free cottage cheese, cream cheese and yogurt are approved. Cook meat thoroughly to its safe temperature. Approved produce details are forthcoming. Existing recipes and check flags may not yet reflect these updates; do not use a conflicting recipe as written.
+> **Interim v3 snapshot:** Pinned to Agent E commit `ceb6820`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
-
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.741 g total fat** per serving · saturated fat 0.82 g · cholesterol 65.0 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 > ⚠️ **Near the limit** (2.741 of 3 g). Measure portions and add nothing extra.
 
@@ -16,25 +14,25 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 1 — whole plate |
-| **One serving is** | 1/1 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | the whole recipe: eat all of it; anything added (a side, sauce or topping) counts toward the limit (D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size) |
 | **Fat budget left** | 0.25 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3.5 oz raw tenderloin pork (79%), 3 small red potatoes (200 g) (10%), 1 small apple (150 g) (9%) |
+| **Biggest fat contributors** | 3.5 oz raw pork tenderloin (100 g) (79%), 3 small red potatoes (200 g) (10%), 1 small apple (150 g) (9%) |
 
 ## Ingredients
 
-- 3.5 oz raw tenderloin pork, fresh (100 g) 🟡
+- 3.5 oz raw pork tenderloin (100 g)
 - 3 small red potatoes (200 g)
 - 1 small apple (150 g)
-- 1 tsp sugars, brown (5 g)
-- 1/8 tsp cinnamon, ground (0.3 g)
-- 1/4 tsp thyme, dried (0.3 g)
+- 1 tsp brown sugar (5 g)
+- 1/8 tsp ground cinnamon (0.3 g)
+- 1/4 tsp dried thyme (0.3 g)
 - scant 1/4 tsp garlic powder (0.5 g)
-- pinch pepper, black (0.2 g)
-- scant 1/4 tsp salt, table (1 g)
-- 1/4 cup water, tap (60 g)
+- pinch black pepper (0.2 g)
+- scant 1/4 tsp table salt (1 g)
+- 1/4 cup tap water (60 g)
 
 ## Method
 
@@ -47,11 +45,9 @@
 - Proposer's double-check notes: pork: cholesterol; cook to 145 °F with a 3-minute rest (cured pork: heat to 165 °F)
 - **Lower-saturated-fat option (C36, E-verified):** use 75 g raw pork tenderloin in place of 100 g; still cook to 145 °F with a 3-minute rest. Per serving it then comes to **2.199 g fat, 0.649 g saturated fat and 48.8 mg cholesterol**. Protein drops by about 5 g and energy by about 27 kcal (C42).
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 3.5 oz raw tenderloin pork, fresh (100 g) — cholesterol: pork — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
 
 Handling:
 
@@ -59,21 +55,22 @@ Handling:
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 3.5 oz raw tenderloin pork, fresh (100 g) | 100.0 | Pork, fresh, loin, tenderloin, separable lean only, raw (`10060`) | 2.17 | 2.170 |
+| 3.5 oz raw pork tenderloin (100 g) | 100.0 | Pork, fresh, loin, tenderloin, separable lean only, raw (`10060`) | 2.17 | 2.170 |
 | 3 small red potatoes (200 g) | 200.0 | Potatoes, red, flesh and skin, raw (`11355`) | 0.14 | 0.280 |
 | 1 small apple (150 g) | 150.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.255 |
-| 1 tsp sugars, brown (5 g) | 5 | Sugars, brown (`19334`) | 0.00 | 0.000 |
-| 1/8 tsp cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
-| 1/4 tsp thyme, dried (0.3 g) | 0.3 | Spices, thyme, dried (`02042`) | 7.43 | 0.022 |
+| 1 tsp brown sugar (5 g) | 5 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1/8 tsp ground cinnamon (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| 1/4 tsp dried thyme (0.3 g) | 0.3 | Spices, thyme, dried (`02042`) | 7.43 | 0.022 |
 | scant 1/4 tsp garlic powder (0.5 g) | 0.5 | Spices, garlic powder (`02020`) | 0.73 | 0.004 |
-| pinch pepper, black (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
-| scant 1/4 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/4 cup water, tap (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| pinch black pepper (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
+| scant 1/4 tsp table salt (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/4 cup tap water (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **517** | | | **2.741** |
 | **Per serving (÷ 1)** | **≈ 517** raw input | | | **2.741** |
 

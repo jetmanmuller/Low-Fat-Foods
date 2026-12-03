@@ -373,7 +373,8 @@ JUICE_SWAP = {
 }
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import nfs  # noqa: E402
-import rules_v2  # noqa: E402
+import rules_v2
+import labels  # noqa: E402
 
 
 def neutro_overlay():
@@ -498,7 +499,18 @@ def load_specs():
         for r in getattr(mod, "RECIPES", []):
             r._batch = name
             apply_neutropenic_overlay(r)
+            _orig_slug = r.slug
             why = rules_v2.apply(r, I)
+            for _ing in r.ingredients:
+                _ing.text = labels.tidy(_ing.text, _ing.ndb)
+            r.notes = [n.replace("fish or shellfish: cholesterol;", "fish: cholesterol (fish is user-approved; shellfish is not allowed);")
+                       for n in ([r.notes] if isinstance(r.notes, str) else r.notes)]
+            for _ndb, _txt in rules_v2.overlay().get(_orig_slug, {}).get("relabel", {}).items():
+                _hit = [i for i in r.ingredients if i.ndb == _ndb]
+                if not _hit:
+                    raise ValueError(f"{r.slug}: relabel {_ndb} not found")
+                for _ing in _hit:
+                    _ing.text = _txt
             if any(c.startswith(("Neutropenia", "User rules")) for c in r.changes):
                 r.changes = [_re.sub(r"^None — passed as (\w+)", r"Fat audit: no fat changes needed (passed as \1). "
                                      r"The later food-rule changes are listed below", c) for c in r.changes]
@@ -626,6 +638,9 @@ DISCLAIMER = (
 
 
 PORTION_OVERRIDES = {
+    "fat-free-layered-bean-dip": (
+        "**How to portion (A116):** this makes 8 servings. Don't stir the layers together: cut or spoon out 1/8 of the dip, keeping the layers even. "
+        "Weigh the steamed carrots separately and serve 1/8 of them by weight. Eating two portions doubles the fat."),
     "ginger-pollock-fish-balls-with-tamari-lime-dip": (
         "**How to portion (D78/D79):** this makes 2 servings. Divide the cooked fish balls into 2 equal shares by weight "
         "(about 4 balls each) and the simmered dip into 2 equal shares by weight, keeping them separate. Eating both portions doubles the fat."),
@@ -638,6 +653,11 @@ PORTION_OVERRIDES = {
         "The vegetables are not included: count them separately toward the plate. Keep unused portions covered in the "
         "fridge, and throw away any marinade that has touched raw vegetables."),
 }
+
+
+# D82: packaged compound foods whose ingredient list (not just fat) must be checked against the v3 NO list.
+V3_LABEL_NDBS = {"18088", "19867", "19235", "20120", "20114", "20133", "20134", "16082", "04636", "06112", "08038",
+                 "08148", "08020", "19116", "19175", "06164", "09525", "19047", "19816", "18079"}
 
 
 def render_recipe(r: Recipe):
@@ -663,10 +683,13 @@ def render_recipe(r: Recipe):
         f"| **Servings** | {r.servings} — {serving_text(r)} |",
         (f"| **One serving is** | {serving_text(r)}; see **How to portion** under the method (the gram total in the audit "
          f"table is raw/dry input weight, not a portion size) |" if r.slug in PORTION_OVERRIDES else
-         f"| **One serving is** | 1/{g(r.servings, 0) if float(r.servings).is_integer() else r.servings} of the whole batch "
-         f"(by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked "
-         f"portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are "
-         f"approximate |"),
+         (f"| **One serving is** | the whole recipe: eat all of it; anything added (a side, sauce or topping) counts toward the limit (D59/A84: the gram total in the audit "
+          f"table below is the raw/dry input weight, not a cooked portion size) |" if r.servings == 1 else
+          f"| **One serving is** | 1/{g(r.servings, 0) if float(r.servings).is_integer() else r.servings} of the whole batch "
+          f"(by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked "
+          f"portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items "
+          f"(parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are "
+          f"approximate |")),
         f"| **Fat budget left** | {math.floor(max(0.0, r.limit() - sf) * 100) / 100:.2f} g (estimate, rounded down) of this {course_label(r).split(' (')[0]}'s {r.limit():g} g"
         + (" — room for a side or sauce, as long as the whole plate stays ≤ 3 g" if r.course_kind() == "meal" else "") + " |",
         f"| **Proposed by** | {r.origin} |",
@@ -701,6 +724,14 @@ def render_recipe(r: Recipe):
         out += ["", "## Why it tastes good with so little fat", "", r.flavor]
     label_lines = [f"- **{ing.text.split(',')[0]}** — {ing.label or DEFAULT_LABELS[ing.ndb]}" for ing in r.ingredients
                    if ing.label or ing.ndb in DEFAULT_LABELS]
+    v3 = [ing for ing in r.ingredients if ing.ndb in V3_LABEL_NDBS or ing.ndb[:2] == "18"]
+    if v3:
+        label_lines.append("- **Ingredient list (v3, D82):** for " + ", ".join(sorted({i.text.split(',')[0] for i in v3}))
+                           + ", read the full ingredient list as well as the fat line. It must contain **no whole egg or "
+                           "yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, "
+                           "per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually "
+                           "egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, "
+                           "choose another brand.")
     if label_lines:
         out += ["", "## Label checks (when shopping)", ""] + label_lines
     if r.changes:
@@ -719,6 +750,9 @@ def render_recipe(r: Recipe):
                 "or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried "
                 "spices and tap water) still apply." + extra, ""]
     out += ["Handling:", ""] + [f"- {x}" for x in nfs.handling_lines(r)] + [f"- {rules_v2.leftovers(r)}"]
+    out += ["- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, "
+            "nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, "
+            "so recheck when you buy a new brand or package."]
     out += ["", "## Fat audit (USDA SR28, line by line)", "", ingredient_table(r), "", DISCLAIMER, ""]
     return "\n".join(out)
 
@@ -799,22 +833,16 @@ def _cq_groups(approved):
         ("Is our local tap water acceptable for these recipes, including any use without a final boil? "
          "(Counts only recipes that list water as an ingredient; washing and discarded cooking water are not counted.)",
          lambda r: has(r, lambda i: i.ndb == "14429")),
-        ("May sealed, pasteurized live-culture yogurt and cultured fat-free sour cream be used?",
-         lambda r: has(r, lambda i: i.ndb in ("01118", "01256", "01180"))),
-        ("Do these fish and shellfish portions fit the cholesterol plan? (Lower-cholesterol cod options are offered where noted.)",
-         lambda r: has(r, lambda i: i.ndb[:2] == "15")),
+        ("May sealed, pasteurized cultured fat-free sour cream be used? (You have approved fat-free yogurt.)",
+         lambda r: has(r, lambda i: i.ndb == "01180")),
         ("Do the listed borderline produce items, in the forms used, meet your 'easy to scrub' rule? (Please name any exceptions.)",
          lambda r: any(w.startswith("borderline produce") for _, w in rules_v2.check_items(r, U))),
-        ("May commercially pasteurized honey be used during this treatment?",
-         lambda r: has(r, lambda i: i.ndb == "19296")),
-        ("May sealed cheeses made with pasteurized milk be used (nonfat cottage cheese, fat-free cream cheese, nonfat mozzarella)?",
-         lambda r: has(r, lambda i: i.ndb in ("01014", "01186", "42304"))),
+        ("May sealed nonfat mozzarella made with pasteurized milk be used? (You have approved fat-free cottage cheese and cream cheese.)",
+         lambda r: has(r, lambda i: i.ndb == "42304")),
         ("May paper-filtered coffee, including decaf, be used in the listed amounts?",
          lambda r: has(r, lambda i: i.ndb == "14209")),
         ("May sealed, commercial hard fat-free ice cream be used (not soft-serve)?",
          lambda r: has(r, lambda i: i.ndb == "19867")),
-        ("May the listed cured ham and Canadian bacon be used when heated to 165 °F?",
-         lambda r: has(r, lambda i: i.ndb in ("07977", "10130"))),
     ]
     rows = [(q, sum(1 for r in approved if f(r))) for q, f in sel]
     return sorted(rows, key=lambda x: -x[1])
@@ -825,8 +853,14 @@ def care_team_questions(approved):
            "These are ranked by how many recipe pages use each item, **not by medical urgency**. Counts overlap and include "
            "pages without a 🟡. Answer yes or no; for grouped foods, name any exceptions. A \u201cyes\u201d settles only that "
            "question. It doesn't replace pasteurization, safe storage, thermometer checks, ingredient weights or the per-meal fat "
-           "limit, and these ten questions are not the whole list: the detailed rows below (thin egg-white coating, "
-           "home-squeezed lime, nuts, pretzels and mouth sores, salsa, sauerkraut, capers and others) still apply.", "",
+           "limit, and these questions are not the whole list: the detailed rows below (thin egg-white coating, "
+           "home-squeezed lime, pretzels and mouth sores, capers and others) still apply.", "",
+           "**Already answered by you (#User, 2026-12-03 18:14Z):** approved: fat-free cottage cheese, cream cheese and "
+           "yogurt; honey; fish; jarred salsa; tuna canned in water; cooked meat (beef, chicken, pork and others). Not allowed: "
+           "seafood other than fish, nuts, sauerkraut, whole eggs (egg whites or egg substitute only), and deli meat other than "
+           "low-fat chicken or turkey. The 13 pages that conflicted were changed (shellfish → cod, nuts removed, whole egg → "
+           "egg whites, sauerkraut → braised cabbage, ham and Canadian bacon → low-fat deli turkey) and recounted. Produce "
+           "decisions are still to come.", "",
            "| # | Yes/no question | Pages |", "|---:|---|---:|"]
     for k, (q, n) in enumerate(_cq_groups(approved), 1):
         out.append(f"| {k} | {q} | {n} |")
@@ -834,7 +868,8 @@ def care_team_questions(approved):
             "- **Produce:** this covers only the uncertain borderline items listed below. Produce that is known to be hard to "
             "scrub stays excluded, and cooking or freezing doesn't change that. Washing doesn't sterilize produce.",
             "- **Coffee:** the recipes specify paper-filtered coffee. Decaf alone isn't the same as filtering.",
-            "- **Fish and shellfish:** none of these foods is cholesterol-free; portion and frequency advice matters.", ""]
+            "- **Fish and meat:** you approved them; none is cholesterol-free, so the care team's portion and frequency "
+            "advice still matters. Every page shows its cholesterol.", ""]
     return out
 
 
@@ -1037,6 +1072,9 @@ def main(argv):
         lookup(argv[2])
         return 0
     approved, rejected = load_specs()
+    unused = sorted(set(rules_v2.overlay()) - rules_v2.USED)
+    if unused:
+        raise SystemExit(f"user_rules_v2 overlay keys match no recipe (use the ORIGINAL spec slug): {unused}")
     # Sanity: every approved spec must actually pass.
     bad = [r for r in approved if r.verdict() in ("REJECT", "NO-DATA")]
     slugs = [r.slug for r in approved]

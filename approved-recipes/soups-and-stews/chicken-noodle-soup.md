@@ -1,16 +1,14 @@
 # Chicken Noodle Soup
 
-> ⚠️ **New user restrictions pending collection-wide recheck (2026-12-03):** Seafood other than fish, sauerkraut and nuts are not approved. Use egg whites or egg substitute only; deli meat must be low-fat chicken or turkey; canned tuna must be in water. Fish, honey, jarred salsa, fat-free cottage cheese, cream cheese and yogurt are approved. Cook meat thoroughly to its safe temperature. Approved produce details are forthcoming. Existing recipes and check flags may not yet reflect these updates; do not use a conflicting recipe as written.
-
-> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v3 snapshot:** Pinned to Agent E commit `ceb6820`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > ⚠️ **Produce confirmation pending:** This page contains produce whose ease of scrubbing is uncertain. Confirm the specific produce and form with the user and oncology team before use; produce that is not easy to scrub is not allowed under the user’s rule. Washing does not sterilize it.
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.969 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 2.643 g) · saturated fat 0.55 g · cholesterol 51.1 mg
 
-**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 > ⚠️ **Near the limit** (2.969 of 3 g). Measure portions and add nothing extra.
 
@@ -18,25 +16,25 @@
 |---|---|
 | **Category** | Soups & Stews — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 4 — ~2 cups (1/4 of pot) |
-| **One serving is** | 1/4 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
 | **Fat budget left** | 0.03 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 10 oz raw chicken breast (280 g) (69%), 2 cups dry egg-free noodles or rotini pasta (23%), 2 medium carrots (3%) |
+| **Biggest fat contributors** | 10 oz raw chicken breast (280 g) (69%), 2 cups dry egg-free noodles or rotini pasta (23%), 2 medium carrots (150 g) (3%) |
 
 ## Ingredients
 
-- 10 oz raw chicken breast (280 g) 🟡
+- 10 oz raw chicken breast (280 g)
 - 2 cups dry egg-free noodles or rotini pasta, dry (160 g)
-- 2 medium carrots, raw (150 g)
-- 2 stalks celery, raw (100 g) 🟡
-- 1 medium onions, raw (150 g)
-- 3 cloves garlic, raw (8 g)
-- 1/2 tsp thyme, dried (0.5 g)
-- 1 Tbsp parsley, dried (1 g)
-- 1/8 tsp pepper, black (0.3 g)
-- 6 cups reduced-sodium chicken broth soup, chicken broth (1440 g)
+- 2 medium carrots (150 g)
+- 2 stalks celery (100 g) 🟡
+- 1 medium onions (150 g)
+- 3 cloves garlic (8 g)
+- 1/2 tsp dried thyme (0.5 g)
+- 1 Tbsp dried parsley (1 g)
+- 1/8 tsp black pepper (0.3 g)
+- 6 cups reduced-sodium chicken broth (1440 g)
 
 ## Method
 
@@ -45,22 +43,26 @@
 
 **How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
+## Label checks (when shopping)
+
+- **Ingredient list (v3, D82):** for 2 cups dry egg-free noodles or rotini pasta, read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
+
 ## Notes
 
 - Proposer's double-check notes: celery: grooved stalks are harder to scrub · poultry: cholesterol; cook to 165 °F
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 10 oz raw chicken breast (280 g) — cholesterol: poultry — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
-- 2 stalks celery, raw (100 g) — borderline produce: grooved stalks — scrub with a brush
+- 2 stalks celery (100 g) — borderline produce: grooved stalks — scrub with a brush
 
 Handling:
 
 - **Raw poultry:** keep it cold and separate from other foods, on its own board; don't rinse it; cook to 165 °F (74 °C) checked with a food thermometer; wash hands, board and knife with hot soapy water afterwards.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -68,14 +70,14 @@ Handling:
 |---|---:|---|---:|---:|
 | 10 oz raw chicken breast (280 g) | 280.0 | Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (`05062`) | 2.62 | 7.336 |
 | 2 cups dry egg-free noodles or rotini pasta, dry (160 g) | 160.0 | Pasta, dry, enriched (`20120`) | 1.51 | 2.416 |
-| 2 medium carrots, raw (150 g) | 150.0 | Carrots, raw (`11124`) | 0.24 | 0.360 |
-| 2 stalks celery, raw (100 g) | 100.0 | Celery, raw (`11143`) | 0.17 | 0.170 |
-| 1 medium onions, raw (150 g) | 150.0 | Onions, raw (`11282`) | 0.10 | 0.150 |
-| 3 cloves garlic, raw (8 g) | 8 | Garlic, raw (`11215`) | 0.50 | 0.040 |
-| 1/2 tsp thyme, dried (0.5 g) | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |
-| 1 Tbsp parsley, dried (1 g) | 1 | Spices, parsley, dried (`02029`) | 5.48 | 0.055 |
-| 1/8 tsp pepper, black (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
-| 6 cups reduced-sodium chicken broth soup, chicken broth (1440 g) | 1440.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
+| 2 medium carrots (150 g) | 150.0 | Carrots, raw (`11124`) | 0.24 | 0.360 |
+| 2 stalks celery (100 g) | 100.0 | Celery, raw (`11143`) | 0.17 | 0.170 |
+| 1 medium onions (150 g) | 150.0 | Onions, raw (`11282`) | 0.10 | 0.150 |
+| 3 cloves garlic (8 g) | 8 | Garlic, raw (`11215`) | 0.50 | 0.040 |
+| 1/2 tsp dried thyme (0.5 g) | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |
+| 1 Tbsp dried parsley (1 g) | 1 | Spices, parsley, dried (`02029`) | 5.48 | 0.055 |
+| 1/8 tsp black pepper (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
+| 6 cups reduced-sodium chicken broth (1440 g) | 1440.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
 | **Whole batch** | **2290** | | | **10.574** |
 | **Per serving (÷ 4)** | **≈ 572** raw input | | | **2.643** |
 

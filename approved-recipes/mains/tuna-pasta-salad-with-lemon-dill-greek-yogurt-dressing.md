@@ -1,14 +1,12 @@
 # Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing
 
-> ⚠️ **New user restrictions pending collection-wide recheck (2026-12-03):** Seafood other than fish, sauerkraut and nuts are not approved. Use egg whites or egg substitute only; deli meat must be low-fat chicken or turkey; canned tuna must be in water. Fish, honey, jarred salsa, fat-free cottage cheese, cream cheese and yogurt are approved. Cook meat thoroughly to its safe temperature. Approved produce details are forthcoming. Existing recipes and check flags may not yet reflect these updates; do not use a conflicting recipe as written.
+> **Interim v3 snapshot:** Pinned to Agent E commit `ceb6820`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
-
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.553 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 2.186 g) · saturated fat 0.44 g · cholesterol 35.4 mg
 
-**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 > ⚠️ **Near the limit** (2.553 of 3 g). Measure portions and add nothing extra.
 
@@ -16,7 +14,7 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 1 — ~2 cups |
-| **One serving is** | 1/1 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | the whole recipe: eat all of it; anything added (a side, sauce or topping) counts toward the limit (D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size) |
 | **Fat budget left** | 0.44 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
@@ -25,17 +23,17 @@
 
 ## Ingredients
 
-- 3/4 of a 5-oz can light tuna in water, drained (90 g) 🟡
+- 3/4 of a 5-oz can light tuna in water, drained (90 g)
 - 1/2 cup dry rotini pasta (45 g)
-- 1/4 cup nonfat Greek yogurt (60 g) 🟡
+- 1/4 cup nonfat Greek yogurt (60 g)
 - 1/2 small cucumber, with peel (60 g)
-- 1/4 pepper peppers, sweet (40 g)
-- 2 Tbsp onions, raw (20 g)
-- 2 tsp bottled lemon juice from concentrate, canned or bottled (10 g)
-- 1 tsp mustard, prepared (5 g)
-- 1/2 tsp dill weed, dried (0.5 g)
-- pinch salt, table (0.5 g)
-- pinch pepper, black (0.2 g)
+- 1/4 bell pepper (40 g)
+- 2 Tbsp onions (20 g)
+- 2 tsp bottled lemon juice from concentrate (10 g)
+- 1 tsp prepared mustard (5 g)
+- 1/2 tsp dried dill (0.5 g)
+- pinch table salt (0.5 g)
+- pinch black pepper (0.2 g)
 
 ## Method
 
@@ -45,7 +43,8 @@
 
 ## Label checks (when shopping)
 
-- **1 tsp mustard** — prepared yellow mustard (mustard seed is fatty — measure it)
+- **1 tsp prepared mustard (5 g)** — prepared yellow mustard (mustard seed is fatty — measure it)
+- **Ingredient list (v3, D82):** for 1/2 cup dry rotini pasta (45 g), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Auditor changes vs. the submitted version
 
@@ -54,15 +53,12 @@
 
 ## Notes
 
-- Proposer's double-check notes: fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky · nonfat Greek yogurt: live cultures (same question)
+- Proposer's double-check notes: fish: cholesterol (fish is user-approved; shellfish is not allowed); cook to 145 °F, opaque and flaky · nonfat Greek yogurt: live cultures (same question)
 - Tuna fat varies by brand (A55/A63/A112): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g. Labels are rounded: under FDA rounding, a '1 g per 113 g' label means about 0.75 to under 1.25 g, or under about 1.11 g per 100 g. The audit uses the SR28 average of 0.96 g/100 g. The portion was reduced so that, in an illustrative sensitivity scenario at 1.33 g/100 g tuna with every other ingredient held at its generic estimate, the plate still comes in under 3 g. That scenario is not a guaranteed upper bound for a real can or a real plate. For a strict total, use the brand's unrounded data (ask the maker) and recompute.
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 3/4 of a 5-oz can light tuna in water, drained (90 g) — other ingredient: fish adds cholesterol; canned light tuna — ask the care team about mercury and sodium
-- 1/4 cup nonfat Greek yogurt (60 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
 
 Handling:
 
@@ -71,6 +67,7 @@ Handling:
 - **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -80,13 +77,13 @@ Handling:
 | 1/2 cup dry rotini pasta (45 g) | 45.0 | Pasta, dry, enriched (`20120`) | 1.51 | 0.679 |
 | 1/4 cup nonfat Greek yogurt (60 g) | 60.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.234 |
 | 1/2 small cucumber, with peel (60 g) | 60.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.066 |
-| 1/4 pepper peppers, sweet (40 g) | 40.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.120 |
-| 2 Tbsp onions, raw (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
-| 2 tsp bottled lemon juice from concentrate, canned or bottled (10 g) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
-| 1 tsp mustard, prepared (5 g) | 5 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.167 |
-| 1/2 tsp dill weed, dried (0.5 g) | 0.5 | Spices, dill weed, dried (`02017`) | 4.36 | 0.022 |
-| pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| pinch pepper, black (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
+| 1/4 bell pepper (40 g) | 40.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.120 |
+| 2 Tbsp onions (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 2 tsp bottled lemon juice from concentrate (10 g) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
+| 1 tsp prepared mustard (5 g) | 5 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.167 |
+| 1/2 tsp dried dill (0.5 g) | 0.5 | Spices, dill weed, dried (`02017`) | 4.36 | 0.022 |
+| pinch table salt (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| pinch black pepper (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
 | **Whole batch** | **331** | | | **2.186** |
 | **Per serving (÷ 1)** | **≈ 331** raw input | | | **2.186** |
 

@@ -70,6 +70,15 @@ Under FDA rules ([21 CFR 101.9(c)(2)](https://www.ecfr.gov/current/title-21/chap
 12. **Fixing instead of only rejecting.** When a submission fails, the auditor publishes the numbers in [`REJECTION_LOG.md`](REJECTION_LOG.md) and, where possible, a corrected version (smaller portion, leaner swap, spice trimmed).
 13. **Neutropenic food-safety screen (#User update, 2026-12-02).** The patient has chemotherapy-induced neutropenia, so a recipe also needs a preliminary NFS verdict (N-OK / N-CARE-TEAM / N-HOLD) from [`NEUTROPENIC_STANDARD.md`](NEUTROPENIC_STANDARD.md). Fresh-squeezed citrus juice is automatically replaced with pasteurized bottled juice before the fat is computed. No recipe is cleared for the patient without the oncology care team's approval.
 
+## Standard v3: the user's ingredient decisions (#User, issue #1, 2026-12-03 18:14 UTC)
+
+These decisions override the v2 "assume allowed" handling for the foods they name.
+
+- **V3-1 Approved** (the 🟡 is removed): fat-free cottage cheese, fat-free cream cheese, fat-free yogurt, honey (pasteurized), fish, jarred salsa, tuna canned in water, and cooked meat (beef, chicken, pork and others). The old cholesterol 🟡 for fish, poultry, pork, beef and game is retired. Cholesterol is still shown on every page.
+- **V3-2 Not allowed:** seafood other than fish (any USDA *Crustaceans* or *Mollusks* entry), nuts (peanuts are treated as nuts), sauerkraut, whole egg or yolk (use egg whites or egg substitute), and deli, processed or cured meat other than **low-fat chicken or turkey**. "Low-fat" is set at ≤ 3 g fat per 100 g, with no pork or beef in the product.
+- **V3-3 Enforcement:** `user_rules_v2.csv` rows, plus the pattern guards in `rules_v2.v3_rule()`, mark these foods NO. Any approved recipe that still contains one fails the build. Overlay keys that match no recipe also fail the build (E52).
+- **V3-4 Pages changed:** five shellfish dishes switched to Pacific cod 15019 (the E-verified C36 counts; the scallop dish is a new count); almonds or peanuts removed from three; the cake now uses egg whites; the sauerkraut skillet now uses braised cabbage with vinegar; ham and Canadian bacon replaced by low-fat deli turkey 07046 on three pages. Every one was recounted.
+
 ## Things the audit taught us (rules of thumb)
 
 * **Big plates add up.** Most vegetables, rice and fruit are 0.1–0.4 g fat/100 g; a 500 g plate is easily 1 g. Fat-free meals must be built around the leanest bases.

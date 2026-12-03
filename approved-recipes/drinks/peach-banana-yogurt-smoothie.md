@@ -1,52 +1,48 @@
 # Peach-Banana Yogurt Smoothie
 
-> ⚠️ **New user restrictions pending collection-wide recheck (2026-12-03):** Seafood other than fish, sauerkraut and nuts are not approved. Use egg whites or egg substitute only; deli meat must be low-fat chicken or turkey; canned tuna must be in water. Fish, honey, jarred salsa, fat-free cottage cheese, cream cheese and yogurt are approved. Cook meat thoroughly to its safe temperature. Approved produce details are forthcoming. Existing recipes and check flags may not yet reflect these updates; do not use a conflicting recipe as written.
+> **Interim v3 snapshot:** Pinned to Agent E commit `ceb6820`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
-
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.564 g total fat** per serving · saturated fat 0.21 g · cholesterol 5.4 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
 | **Category** | Drinks — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 1 — ~1 1/2 cups |
-| **One serving is** | 1/1 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | the whole recipe: eat all of it; anything added (a side, sauce or topping) counts toward the limit (D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size) |
 | **Fat budget left** | 0.43 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/4 cup nonfat Greek yogurt (60 g) (41%), 1/2 banana (60 g) (35%), 1/2 cup milk (17%) |
+| **Biggest fat contributors** | 1/4 cup nonfat Greek yogurt (60 g) (41%), 1/2 banana (60 g) (35%), 1/2 cup nonfat (skim) milk (120 g) (17%) |
 
 ## Ingredients
 
-- 1/2 cup canned, with juice peaches, canned (120 g)
+- 1/2 cup canned peaches with juice (120 g)
 - 1/2 banana (60 g)
-- 1/2 cup milk, nonfat (120 g)
-- 1/4 cup nonfat Greek yogurt (60 g) 🟡
-- 1/2 cup ice water, tap (60 g)
+- 1/2 cup nonfat (skim) milk (120 g)
+- 1/4 cup nonfat Greek yogurt (60 g)
+- 60 g ice or cold tap water (about 1/4 cup)
 
 ## Method
 
-1. Blend the peaches with their juice, the peeled banana, skim milk, yogurt and ice until smooth.
+1. Blend the peaches with their juice, the peeled banana, skim milk, yogurt and the 60 g ice or water until smooth.
 
 ## Label checks (when shopping)
 
-- **1/2 cup canned** — peaches packed in 100% juice, 0 g fat
-- **1/2 cup milk** — fat free / skim, 0 g total fat
+- **1/2 cup canned peaches with juice (120 g)** — peaches packed in 100% juice, 0 g fat
+- **1/2 cup nonfat (skim) milk (120 g)** — fat free / skim, 0 g total fat
 
 ## Notes
 
 - Proposer's double-check notes: nonfat Greek yogurt: live cultures (same question)
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 1/4 cup nonfat Greek yogurt (60 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
 
 Handling:
 
@@ -54,16 +50,17 @@ Handling:
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **No-cook dish:** assemble it right before eating and eat it right away. Don't leave it out more than 2 hours (1 hour above 90 °F). Refrigerate any leftovers at once and eat them within 1 day; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1/2 cup canned, with juice peaches, canned (120 g) | 120.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.036 |
+| 1/2 cup canned peaches with juice (120 g) | 120.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.036 |
 | 1/2 banana (60 g) | 60.0 | Bananas, raw (`09040`) | 0.33 | 0.198 |
-| 1/2 cup milk, nonfat (120 g) | 120.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.096 |
+| 1/2 cup nonfat (skim) milk (120 g) | 120.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.096 |
 | 1/4 cup nonfat Greek yogurt (60 g) | 60.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.234 |
-| 1/2 cup ice water, tap (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 60 g ice or cold tap water (about 1/4 cup) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **420** | | | **0.564** |
 | **Per serving (÷ 1)** | **≈ 420** raw input | | | **0.564** |
 

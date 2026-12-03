@@ -1,35 +1,33 @@
 # Sweet Potato & Adzuki Bean Stuffed Peppers
 
-> ⚠️ **New user restrictions pending collection-wide recheck (2026-12-03):** Seafood other than fish, sauerkraut and nuts are not approved. Use egg whites or egg substitute only; deli meat must be low-fat chicken or turkey; canned tuna must be in water. Fish, honey, jarred salsa, fat-free cottage cheese, cream cheese and yogurt are approved. Cook meat thoroughly to its safe temperature. Approved produce details are forthcoming. Existing recipes and check flags may not yet reflect these updates; do not use a conflicting recipe as written.
+> **Interim v3 snapshot:** Pinned to Agent E commit `ceb6820`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
-
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.446 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 0.377 g) · saturated fat 0.12 g · cholesterol 0.3 mg
 
-**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 4 — 1 stuffed pepper half (1/4 of the batch) |
-| **One serving is** | 1/4 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
 | **Fat budget left** | 2.55 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 large green peppers (330 g) (37%), 1 cup mashed sweet potato (20%), 1 cup cooked beans (15%) |
+| **Biggest fat contributors** | 2 large green peppers (330 g) (37%), 1 cup mashed sweet potato (20%), 1 cup cooked adzuki beans (230 g) (15%) |
 
 ## Ingredients
 
 - 2 large green peppers (330 g)
 - 1 cup mashed sweet potato, cooked (200 g)
-- 1 cup cooked beans, adzuki (230 g)
-- 1/2 cup salsa, ready-to-serve (130 g) 🟡
+- 1 cup cooked adzuki beans (230 g)
+- 1/2 cup salsa (130 g)
 - 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (15 g)
 - 1/2 tsp garlic powder (1.6 g)
-- 1/4 cup yogurt, plain (61 g) 🟡
+- 1/4 cup plain nonfat (skim) yogurt (61 g)
 - 0.8 g (about 1.25 tsp) dried cilantro (coriander leaf)
 
 ## Method
@@ -42,8 +40,9 @@
 
 ## Label checks (when shopping)
 
-- **1/2 cup salsa** — jarred salsa, 0 g fat, no oil in ingredient list
-- **1/4 cup yogurt** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **1/2 cup salsa (130 g)** — jarred salsa, 0 g fat, no oil in ingredient list
+- **1/4 cup plain nonfat (skim) yogurt (61 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **Ingredient list (v3, D82):** for 1/2 cup salsa (130 g), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Auditor changes vs. the submitted version
 
@@ -51,12 +50,9 @@
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - User rules v2: “1/4 cup coriander (cilantro) leaves, raw (4 g)” → “0.8 g (about 1.25 tsp) dried cilantro (coriander leaf)” (USDA `02012`); fresh cilantro is not easy to scrub clean. Fat recomputed.
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 1/2 cup salsa, ready-to-serve (130 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
-- 1/4 cup yogurt, plain (61 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 
@@ -65,6 +61,7 @@ Handling:
 - **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -72,11 +69,11 @@ Handling:
 |---|---:|---|---:|---:|
 | 2 large green peppers (330 g) | 330.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.561 |
 | 1 cup mashed sweet potato, cooked (200 g) | 200.0 | Sweet potato, cooked, baked in skin, flesh, without salt (`11508`) | 0.15 | 0.300 |
-| 1 cup cooked beans, adzuki (230 g) | 230.0 | Beans, adzuki, mature seeds, cooked, boiled, without salt (`16002`) | 0.10 | 0.230 |
-| 1/2 cup salsa, ready-to-serve (130 g) | 130.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.221 |
+| 1 cup cooked adzuki beans (230 g) | 230.0 | Beans, adzuki, mature seeds, cooked, boiled, without salt (`16002`) | 0.10 | 0.230 |
+| 1/2 cup salsa (130 g) | 130.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.221 |
 | 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (15 g) | 15.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.035 |
 | 1/2 tsp garlic powder (1.6 g) | 1.6 | Spices, garlic powder (`02020`) | 0.73 | 0.012 |
-| 1/4 cup yogurt, plain (61 g) | 61.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.110 |
+| 1/4 cup plain nonfat (skim) yogurt (61 g) | 61.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.110 |
 | 0.8 g (about 1.25 tsp) dried cilantro (coriander leaf) | 0.8 | Spices, coriander leaf, dried (`02012`) | 4.78 | 0.038 |
 | **Whole batch** | **968** | | | **1.506** |
 | **Per serving (÷ 4)** | **≈ 242** raw input | | | **0.377** |

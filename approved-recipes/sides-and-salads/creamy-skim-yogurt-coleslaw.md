@@ -1,36 +1,34 @@
 # Creamy Skim-Yogurt Slaw (steamed cabbage)
 
-> ⚠️ **New user restrictions pending collection-wide recheck (2026-12-03):** Seafood other than fish, sauerkraut and nuts are not approved. Use egg whites or egg substitute only; deli meat must be low-fat chicken or turkey; canned tuna must be in water. Fish, honey, jarred salsa, fat-free cottage cheese, cream cheese and yogurt are approved. Cook meat thoroughly to its safe temperature. Approved produce details are forthcoming. Existing recipes and check flags may not yet reflect these updates; do not use a conflicting recipe as written.
-
-> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v3 snapshot:** Pinned to Agent E commit `ceb6820`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > ⚠️ **Produce confirmation pending:** This page contains produce whose ease of scrubbing is uncertain. Confirm the specific produce and form with the user and oncology team before use; produce that is not easy to scrub is not allowed under the user’s rule. Washing does not sterilize it.
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.122 g total fat** per serving · saturated fat 0.05 g · cholesterol 0.4 mg
 
-**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
 | **Category** | Sides & Salads — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 6 — ~2/3 cup (1/6 of batch) |
-| **One serving is** | 1/6 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/6 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
 | **Fat budget left** | 0.87 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 4 cups shredded cabbage (49%), 1/2 cup yogurt (30%), 1/2 cup shredded carrots (21%) |
+| **Biggest fat contributors** | 4 cups shredded cabbage (356 g) (49%), 1/2 cup plain nonfat (skim) yogurt (122 g) (30%), 1/2 cup shredded carrots (64 g) (21%) |
 
 ## Ingredients
 
-- 4 cups shredded cabbage, raw (356 g) 🟡
-- 1/2 cup shredded carrots, raw (64 g)
-- 1/2 cup yogurt, plain (122 g) 🟡
-- 1 Tbsp vinegar, cider (15 g)
-- 2 tsp sugars, granulated (8 g)
-- 1/4 tsp salt, table (1.5 g)
+- 4 cups shredded cabbage (356 g) 🟡
+- 1/2 cup shredded carrots (64 g)
+- 1/2 cup plain nonfat (skim) yogurt (122 g)
+- 1 Tbsp cider vinegar (15 g)
+- 2 tsp granulated sugar (8 g)
+- 1/4 tsp table salt (1.5 g)
 
 ## Method
 
@@ -41,19 +39,18 @@
 
 ## Label checks (when shopping)
 
-- **1/2 cup yogurt** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **1/2 cup plain nonfat (skim) yogurt (122 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
 
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - Neutropenia: retitled from “Creamy Skim-Yogurt Coleslaw”.
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 4 cups shredded cabbage, raw (356 g) — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
-- 1/2 cup yogurt, plain (122 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+- 4 cups shredded cabbage (356 g) — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
 
 Handling:
 
@@ -61,17 +58,18 @@ Handling:
 - **Cabbage (A103):** throw away the outer leaves, separate the leaves (or quarter the head and fan the layers apart), and rinse each leaf under running water, rubbing it with clean hands, before cutting. Whether this counts as 'easy to scrub' is a question on the double-check list. Rinsing lowers germs but doesn't remove them all, and the cabbage is cooked in every recipe.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 4 cups shredded cabbage, raw (356 g) | 356.0 | Cabbage, raw (`11109`) | 0.10 | 0.356 |
-| 1/2 cup shredded carrots, raw (64 g) | 64.0 | Carrots, raw (`11124`) | 0.24 | 0.154 |
-| 1/2 cup yogurt, plain (122 g) | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
-| 1 Tbsp vinegar, cider (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 2 tsp sugars, granulated (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 4 cups shredded cabbage (356 g) | 356.0 | Cabbage, raw (`11109`) | 0.10 | 0.356 |
+| 1/2 cup shredded carrots (64 g) | 64.0 | Carrots, raw (`11124`) | 0.24 | 0.154 |
+| 1/2 cup plain nonfat (skim) yogurt (122 g) | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
+| 1 Tbsp cider vinegar (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 2 tsp granulated sugar (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **566** | | | **0.729** |
 | **Per serving (÷ 6)** | **≈ 94** raw input | | | **0.122** |
 

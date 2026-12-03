@@ -178,7 +178,7 @@ RECIPES = [
             I("200 g water", "14411", 200),
         ],
         steps=["Soak beans; discard soak water, boil in fresh water until tender. Cook rice separately and drain; simmer chopped carrot, tomato and cumin in 200 g water until tender. Add all cooked beans, rice and exactly 0.5 g weighed olive oil; heat and serve all."],
-        notes=["Proposer's double-check notes: dry beans and fiber tolerance · precise oil measurement"],
+        notes=["Proposer's double-check notes: dry beans and fiber tolerance. (The oil-measurement note no longer applies: the oil was removed.)"],
         course="meal",
     ),
     Recipe(

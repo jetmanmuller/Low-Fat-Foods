@@ -1,10 +1,8 @@
 # Egg-White Crêpes with Strawberries
 
-> ⚠️ **New user restrictions pending collection-wide recheck (2026-12-03):** Seafood other than fish, sauerkraut and nuts are not approved. Use egg whites or egg substitute only; deli meat must be low-fat chicken or turkey; canned tuna must be in water. Fish, honey, jarred salsa, fat-free cottage cheese, cream cheese and yogurt are approved. Cook meat thoroughly to its safe temperature. Approved produce details are forthcoming. Existing recipes and check flags may not yet reflect these updates; do not use a conflicting recipe as written.
+> **Interim v3 snapshot:** Pinned to Agent E commit `ceb6820`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
-
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.420 g total fat** per serving · saturated fat 0.07 g · cholesterol 1.2 mg
 
@@ -14,22 +12,22 @@
 |---|---|
 | **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 3 — 2 crêpes + 1/3 cup berries |
-| **One serving is** | 1/3 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/3 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
 | **Fat budget left** | 2.57 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/2 cup wheat flour (48%), 152 g canned strawberries (31%), 3/4 cup milk (12%) |
+| **Biggest fat contributors** | 1/2 cup all-purpose white flour (62 g) (48%), 152 g canned strawberries (31%), 3/4 cup nonfat (skim) milk (183 g) (12%) |
 
 ## Ingredients
 
-- 1/2 cup wheat flour, white (62 g)
-- 3/4 cup milk, nonfat (183 g)
+- 1/2 cup all-purpose white flour (62 g)
+- 3/4 cup nonfat (skim) milk (183 g)
 - 2 large egg whites (66 g)
-- 1 tsp sugars, granulated (4 g)
-- 1/8 tsp salt, table (0.75 g)
+- 1 tsp granulated sugar (4 g)
+- 1/8 tsp table salt (0.75 g)
 - 152 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
-- 1 Tbsp sugars, powdered (8 g)
+- 1 Tbsp powdered sugar (8 g)
 - 2 Tbsp (30 g) water for cooking the strawberries
 
 ## Method
@@ -43,7 +41,7 @@
 
 ## Label checks (when shopping)
 
-- **3/4 cup milk** — fat free / skim, 0 g total fat
+- **3/4 cup nonfat (skim) milk (183 g)** — fat free / skim, 0 g total fat
 - **2 large egg whites (66 g)** — 100% egg whites — never whole eggs or yolk
 
 ## Auditor changes vs. the submitted version
@@ -52,7 +50,7 @@
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - User rules v2: “1 cup sliced strawberries, raw (152 g)” → “152 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
@@ -64,18 +62,19 @@ Handling:
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1/2 cup wheat flour, white (62 g) | 62.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.608 |
-| 3/4 cup milk, nonfat (183 g) | 183.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.146 |
+| 1/2 cup all-purpose white flour (62 g) | 62.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.608 |
+| 3/4 cup nonfat (skim) milk (183 g) | 183.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.146 |
 | 2 large egg whites (66 g) | 66.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.112 |
-| 1 tsp sugars, granulated (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1/8 tsp salt, table (0.75 g) | 0.75 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 tsp granulated sugar (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/8 tsp table salt (0.75 g) | 0.75 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 152 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 152.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.395 |
-| 1 Tbsp sugars, powdered (8 g) | 8 | Sugars, powdered (`19336`) | 0.00 | 0.000 |
+| 1 Tbsp powdered sugar (8 g) | 8 | Sugars, powdered (`19336`) | 0.00 | 0.000 |
 | 2 Tbsp (30 g) water for cooking the strawberries | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **506** | | | **1.261** |
 | **Per serving (÷ 3)** | **≈ 169** raw input | | | **0.420** |

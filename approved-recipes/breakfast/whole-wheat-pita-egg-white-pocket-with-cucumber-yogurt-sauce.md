@@ -1,38 +1,36 @@
 # Whole-Wheat Pita Egg-White Pocket with Cucumber-Yogurt Sauce
 
-> ⚠️ **New user restrictions pending collection-wide recheck (2026-12-03):** Seafood other than fish, sauerkraut and nuts are not approved. Use egg whites or egg substitute only; deli meat must be low-fat chicken or turkey; canned tuna must be in water. Fish, honey, jarred salsa, fat-free cottage cheese, cream cheese and yogurt are approved. Cook meat thoroughly to its safe temperature. Approved produce details are forthcoming. Existing recipes and check flags may not yet reflect these updates; do not use a conflicting recipe as written.
+> **Interim v3 snapshot:** Pinned to Agent E commit `ceb6820`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
-
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.874 g total fat** per serving · saturated fat 0.22 g · cholesterol 2.0 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
 | **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 1 — 1 stuffed pita + 1 orange |
-| **One serving is** | 1/1 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | the whole recipe: eat all of it; anything added (a side, sauce or topping) counts toward the limit (D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size) |
 | **Fat budget left** | 1.12 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B20, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/9a3487b/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 large whole-wheat pita (6.5-inch) bread (58%), 4 large egg whites (132 g) (12%), 1 medium orange (140 g) (9%) |
+| **Biggest fat contributors** | 1 large whole-wheat pita (6.5-inch) pita bread (64 g) (58%), 4 large egg whites (132 g) (12%), 1 medium orange (140 g) (9%) |
 
 ## Ingredients
 
-- 1 large whole-wheat pita (6.5-inch) bread, pita (64 g)
+- 1 large whole-wheat pita (6.5-inch) pita bread (64 g)
 - 4 large egg whites (132 g)
-- 2 Tbsp onions, raw (20 g)
-- 1/4 tsp oregano, dried (0.3 g)
+- 2 Tbsp onions (20 g)
+- 1/4 tsp dried oregano (0.3 g)
 - 1/2 tomato (60 g)
 - 1/3 cucumber (60 g)
-- 2 1/2 Tbsp nonfat Greek yogurt (40 g) 🟡
-- 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g)
-- pinch dill weed, dried (0.2 g)
-- pinch salt, table (0.3 g)
+- 2 1/2 Tbsp nonfat Greek yogurt (40 g)
+- 1 tsp bottled lemon juice from concentrate (5 g)
+- pinch dried dill (0.2 g)
+- pinch table salt (0.3 g)
 - 1 medium orange (140 g)
 
 ## Method
@@ -44,16 +42,15 @@
 ## Label checks (when shopping)
 
 - **4 large egg whites (132 g)** — 100% egg whites — never whole eggs or yolk
+- **Ingredient list (v3, D82):** for 1 large whole-wheat pita (6.5-inch) pita bread (64 g), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Notes
 
 - Proposer's double-check notes: nonfat Greek yogurt: live cultures (same question)
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 2 1/2 Tbsp nonfat Greek yogurt (40 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
 
 Handling:
 
@@ -62,21 +59,22 @@ Handling:
 - **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 large whole-wheat pita (6.5-inch) bread, pita (64 g) | 64.0 | Bread, pita, whole-wheat (`18042`) | 1.71 | 1.094 |
+| 1 large whole-wheat pita (6.5-inch) pita bread (64 g) | 64.0 | Bread, pita, whole-wheat (`18042`) | 1.71 | 1.094 |
 | 4 large egg whites (132 g) | 132.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.224 |
-| 2 Tbsp onions, raw (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
-| 1/4 tsp oregano, dried (0.3 g) | 0.3 | Spices, oregano, dried (`02027`) | 4.28 | 0.013 |
+| 2 Tbsp onions (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 1/4 tsp dried oregano (0.3 g) | 0.3 | Spices, oregano, dried (`02027`) | 4.28 | 0.013 |
 | 1/2 tomato (60 g) | 60.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.120 |
 | 1/3 cucumber (60 g) | 60.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.066 |
 | 2 1/2 Tbsp nonfat Greek yogurt (40 g) | 40.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.156 |
-| 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
-| pinch dill weed, dried (0.2 g) | 0.2 | Spices, dill weed, dried (`02017`) | 4.36 | 0.009 |
-| pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 tsp bottled lemon juice from concentrate (5 g) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
+| pinch dried dill (0.2 g) | 0.2 | Spices, dill weed, dried (`02017`) | 4.36 | 0.009 |
+| pinch table salt (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1 medium orange (140 g) | 140.0 | Oranges, raw, all commercial varieties (`09200`) | 0.12 | 0.168 |
 | **Whole batch** | **522** | | | **1.874** |
 | **Per serving (÷ 1)** | **≈ 522** raw input | | | **1.874** |

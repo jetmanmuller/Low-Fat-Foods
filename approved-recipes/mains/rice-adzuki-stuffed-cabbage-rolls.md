@@ -1,12 +1,10 @@
 # Rice & Adzuki Stuffed Cabbage Rolls
 
-> ⚠️ **New user restrictions pending collection-wide recheck (2026-12-03):** Seafood other than fish, sauerkraut and nuts are not approved. Use egg whites or egg substitute only; deli meat must be low-fat chicken or turkey; canned tuna must be in water. Fish, honey, jarred salsa, fat-free cottage cheese, cream cheese and yogurt are approved. Cook meat thoroughly to its safe temperature. Approved produce details are forthcoming. Existing recipes and check flags may not yet reflect these updates; do not use a conflicting recipe as written.
-
-> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v3 snapshot:** Pinned to Agent E commit `ceb6820`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > ⚠️ **Produce confirmation pending:** This page contains produce whose ease of scrubbing is uncertain. Confirm the specific produce and form with the user and oncology team before use; produce that is not easy to scrub is not allowed under the user’s rule. Washing does not sterilize it.
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.395 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 0.372 g) · saturated fat 0.09 g · cholesterol 0.0 mg
 
@@ -16,26 +14,26 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 6 — 2 small rolls with sauce (1/6 of the batch) |
-| **One serving is** | 1/6 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/6 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
 | **Fat budget left** | 2.60 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 cups cooked rice (40%), 1 cup canned (33%), 12 large leaves cabbage (11%) |
+| **Biggest fat contributors** | 2 cups cooked white rice (316 g) (40%), 1 cup canned tomato sauce (245 g) (33%), 12 large leaves cabbage (240 g) (11%) |
 
 ## Ingredients
 
-- 12 large leaves cabbage, raw (240 g) 🟡
-- 2 cups cooked rice, white (316 g)
-- 1/2 cup cooked beans, adzuki (115 g)
-- 1/2 cup minced onions, raw (80 g)
-- 2 cloves garlic, raw (6 g)
+- 12 large leaves cabbage (240 g) 🟡
+- 2 cups cooked white rice (316 g)
+- 1/2 cup cooked adzuki beans (115 g)
+- 1/2 cup minced onions (80 g)
+- 2 cloves garlic (6 g)
 - 1/2 tsp paprika (1.15 g)
-- 1/4 tsp salt, table (1.5 g)
-- 1 cup canned, sauce (245 g)
-- 1/2 cup water, tap (120 g)
-- 1 Tbsp vinegar, cider (15 g)
-- 2 tsp sugars, brown (9 g)
+- 1/4 tsp table salt (1.5 g)
+- 1 cup canned tomato sauce (245 g)
+- 1/2 cup tap water (120 g)
+- 1 Tbsp cider vinegar (15 g)
+- 2 tsp brown sugar (9 g)
 
 ## Method
 
@@ -47,17 +45,17 @@
 
 ## Label checks (when shopping)
 
-- **1 cup canned** — canned tomato sauce, 0 g fat, no oil
+- **1 cup canned tomato sauce (245 g)** — canned tomato sauce, 0 g fat, no oil
 
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 12 large leaves cabbage, raw (240 g) — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
+- 12 large leaves cabbage (240 g) — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
 
 Handling:
 
@@ -67,22 +65,23 @@ Handling:
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 12 large leaves cabbage, raw (240 g) | 240.0 | Cabbage, raw (`11109`) | 0.10 | 0.240 |
-| 2 cups cooked rice, white (316 g) | 316.0 | Rice, white, long-grain, regular, enriched, cooked (`20045`) | 0.28 | 0.885 |
-| 1/2 cup cooked beans, adzuki (115 g) | 115.0 | Beans, adzuki, mature seeds, cooked, boiled, without salt (`16002`) | 0.10 | 0.115 |
-| 1/2 cup minced onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 12 large leaves cabbage (240 g) | 240.0 | Cabbage, raw (`11109`) | 0.10 | 0.240 |
+| 2 cups cooked white rice (316 g) | 316.0 | Rice, white, long-grain, regular, enriched, cooked (`20045`) | 0.28 | 0.885 |
+| 1/2 cup cooked adzuki beans (115 g) | 115.0 | Beans, adzuki, mature seeds, cooked, boiled, without salt (`16002`) | 0.10 | 0.115 |
+| 1/2 cup minced onions (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
+| 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1/2 tsp paprika (1.15 g) | 1.15 | Spices, paprika (`02028`) | 12.89 | 0.148 |
-| 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1 cup canned, sauce (245 g) | 245.0 | Tomato products, canned, sauce (`11549`) | 0.30 | 0.735 |
-| 1/2 cup water, tap (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1 Tbsp vinegar, cider (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 2 tsp sugars, brown (9 g) | 9 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 cup canned tomato sauce (245 g) | 245.0 | Tomato products, canned, sauce (`11549`) | 0.30 | 0.735 |
+| 1/2 cup tap water (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1 Tbsp cider vinegar (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 2 tsp brown sugar (9 g) | 9 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | **Whole batch** | **1149** | | | **2.233** |
 | **Per serving (÷ 6)** | **≈ 191** raw input | | | **0.372** |
 

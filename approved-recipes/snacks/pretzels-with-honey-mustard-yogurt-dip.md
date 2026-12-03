@@ -1,14 +1,12 @@
 # Pretzels with Honey-Mustard Yogurt Dip
 
-> ⚠️ **New user restrictions pending collection-wide recheck (2026-12-03):** Seafood other than fish, sauerkraut and nuts are not approved. Use egg whites or egg substitute only; deli meat must be low-fat chicken or turkey; canned tuna must be in water. Fish, honey, jarred salsa, fat-free cottage cheese, cream cheese and yogurt are approved. Cook meat thoroughly to its safe temperature. Approved produce details are forthcoming. Existing recipes and check flags may not yet reflect these updates; do not use a conflicting recipe as written.
+> **Interim v3 snapshot:** Pinned to Agent E commit `ceb6820`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
-
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.901 g total fat** per serving · saturated fat 0.14 g · cholesterol 2.0 mg
 
-**Food rules:** 🟡 allowed, but 3 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 > ⚠️ **Near the limit** (0.901 of 1 g). Measure portions and add nothing extra.
 
@@ -16,19 +14,19 @@
 |---|---|
 | **Category** | Snacks — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 1 — ~3/4 oz pretzels + 3 Tbsp dip |
-| **One serving is** | 1/1 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | the whole recipe: eat all of it; anything added (a side, sauce or topping) counts toward the limit (D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size) |
 | **Fat budget left** | 0.09 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | ~3/4 oz (about 10 small twists) snacks (72%), 2 1/2 Tbsp nonfat Greek yogurt (40 g) (17%), 1/2 tsp mustard (11%) |
+| **Biggest fat contributors** | ~3/4 oz (about 10 small twists) snacks (72%), 2 1/2 Tbsp nonfat Greek yogurt (40 g) (17%), 1/2 tsp prepared mustard (3 g) (11%) |
 
 ## Ingredients
 
 - ~3/4 oz (about 10 small twists) snacks, pretzels (22 g) 🟡
-- 2 1/2 Tbsp nonfat Greek yogurt (40 g) 🟡
-- 1/2 tsp mustard, prepared (3 g)
-- 1 tsp pasteurized honey (7 g) 🟡
+- 2 1/2 Tbsp nonfat Greek yogurt (40 g)
+- 1/2 tsp prepared mustard (3 g)
+- 1 tsp pasteurized honey (7 g)
 
 ## Method
 
@@ -36,25 +34,25 @@
 
 ## Label checks (when shopping)
 
-- **1/2 tsp mustard** — prepared yellow mustard (mustard seed is fatty — measure it)
+- **1/2 tsp prepared mustard (3 g)** — prepared yellow mustard (mustard seed is fatty — measure it)
+- **Ingredient list (v3, D82):** for ~3/4 oz (about 10 small twists) snacks, read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Notes
 
 - Proposer's double-check notes: nonfat Greek yogurt: live cultures (same question) · honey: raw or unpasteurized honey is often restricted with low white-cell counts; buy commercial pasteurized
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - ~3/4 oz (about 10 small twists) snacks, pretzels (22 g) — other ingredient: hard pretzels — crunchy and salty; may be hard to eat with mouth sores or swallowing problems (D55, like popcorn)
-- 2 1/2 Tbsp nonfat Greek yogurt (40 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
-- 1 tsp pasteurized honey (7 g) — other ingredient: raw/unpasteurized honey is a common neutropenia exclusion — buy pasteurized
 
 Handling:
 
 - **Honey:** this recipe was audited with commercially pasteurized honey (check the label). Whether raw or unpasteurized honey is acceptable is a question for the care team (it is on the user's double-check list), so use pasteurized honey unless they say otherwise.
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **No-cook dish:** assemble it right before eating and eat it right away. Don't leave it out more than 2 hours (1 hour above 90 °F). Refrigerate any leftovers at once and eat them within 1 day; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -62,7 +60,7 @@ Handling:
 |---|---:|---|---:|---:|
 | ~3/4 oz (about 10 small twists) snacks, pretzels (22 g) | 22.0 | Snacks, pretzels, hard, plain, salted (`19047`) | 2.93 | 0.645 |
 | 2 1/2 Tbsp nonfat Greek yogurt (40 g) | 40.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.156 |
-| 1/2 tsp mustard, prepared (3 g) | 3 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.100 |
+| 1/2 tsp prepared mustard (3 g) | 3 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.100 |
 | 1 tsp pasteurized honey (7 g) | 7 | Honey (`19296`) | 0.00 | 0.000 |
 | **Whole batch** | **72** | | | **0.901** |
 | **Per serving (÷ 1)** | **≈ 72** raw input | | | **0.901** |
