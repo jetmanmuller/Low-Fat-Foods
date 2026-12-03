@@ -1,10 +1,10 @@
 # Warm Cinnamon Baked Pear with Fat-Free Ice Cream
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `2ccfb5f`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `34f4a7c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.574 g total fat** per serving (screened basis: cooked/dry cross-check and the 0.5 g/100 g floor for zero-listed fat-free products; as-listed basis 0.244 g) · saturated fat 0.04 g · cholesterol 0.0 mg
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.574 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 0.244 g) · saturated fat 0.04 g · cholesterol 0.0 mg
 
 **Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
@@ -42,7 +42,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/2 cup fat-free vanilla ice creams, vanilla (66 g) — other ingredient: fat-free ice cream — sealed, commercially packaged hard ice cream only (never soft-serve); fat is screened at 0.5 g/100 g because a 0 g label is rounded
+- 1/2 cup fat-free vanilla ice creams, vanilla (66 g) — other ingredient: fat-free ice cream — sealed, commercially packaged hard ice cream only (never soft-serve); fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption, not a guaranteed maximum; real products vary)
 
 Handling:
 

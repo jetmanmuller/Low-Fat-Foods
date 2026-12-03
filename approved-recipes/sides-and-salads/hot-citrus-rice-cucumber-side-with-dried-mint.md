@@ -1,10 +1,10 @@
 # Hot Citrus-Rice Cucumber Side with Dried Mint
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `2ccfb5f`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `34f4a7c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.411 g total fat** per serving (screened basis: cooked/dry cross-check and the 0.5 g/100 g floor for zero-listed fat-free products; as-listed basis 0.357 g) · saturated fat 0.08 g · cholesterol 0.0 mg
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.411 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 0.357 g) · saturated fat 0.08 g · cholesterol 0.0 mg
 
 **Food rules:** ✅ every ingredient is allowed under the user's rules.
 
@@ -30,7 +30,7 @@
 
 ## Method
 
-1. Use the exact ingredient table below rather than the historical v6 method. Wash hands/equipment. Wash whole unblemished produce under running water before cutting; scrub firm surfaces, gently rub delicate skins, peel/rinse onion/garlic, scrub/peel ginger and peel orange before weighing edible segments. Core pear/apple. All listed vegetables/fruit are weighed RAW except the explicitly baked potato/canned ingredients. No fresh leafy herbs or excluded fresh/frozen produce.
+1. Use only the exact ingredient table for this version, not the historical v6 method. Wash hands/equipment. Wash whole unblemished produce under running water before cutting; scrub firm surfaces and gently rub delicate skins. Wash the whole orange before peeling, then weigh only the listed edible segments. Weigh vegetables/fruit RAW except any explicitly baked potato or canned ingredients. No fresh leafy herbs, excluded fresh/frozen produce or additional fruit/vegetables are included.
 2. Cook the ENTIRE listed DRY rice/noodles/couscous fully according to its package using EXTRA potable preparation water; do not merely moisten dry noodles. Drain only excess preparation water, retaining all prepared starch for this portion. The separately listed water is for the sauce/simmer and is retained except evaporation. No oil, butter, salt or seasoning packet added. No assumed finished serving weight.
 3. Chop/grate the listed solid produce small. In a saucepan combine ALL measured produce (including any baked potato/canned ingredients), the listed water, all dried seasonings, measured juice/vinegar, sugar/vanilla if listed. Simmer gently, stirring, until vegetables/fruit are tender; add only potable water if needed to prevent scorching. Keep all measured seasonings/liquid in the dish except evaporation.
 4. Fold in ALL prepared starch, including all small pieces, and heat through. Zucchini/couscous and zucchini/noodles are bowls, not lettuce or cabbage wrappers.

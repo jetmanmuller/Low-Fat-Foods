@@ -13,7 +13,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.00 | 0.000 | Soup, chicken broth, less/reduced sodium, ready to serve | `06183` | 6 |
 | 0.00 | 0.002 | Beverages, tea, black, brewed, prepared with tap water | `14355` | 2 |
 | 0.00 | 0.000 | Beverages, water, bottled, PERRIER | `14384` | 2 |
-| 0.00 | 0.000 | Beverages, water, tap, drinking | `14411` | 158 |
+| 0.00 | 0.000 | Beverages, water, tap, drinking | `14411` | 159 |
 | 0.00 | 0.000 | Beverages, water, tap, municipal | `14429` | 73 |
 | 0.00 | 0.000 | Leavening agents, baking powder, double-acting, straight phosphate | `18370` | 2 |
 | 0.00 | 0.000 | Leavening agents, baking soda | `18372` | 1 |
@@ -83,7 +83,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.13 | 0.034 | Potatoes, baked, flesh and skin, without salt | `11674` | 3 |
 | 0.13 | 0.010 | Cranberry juice, unsweetened | `43382` | 1 |
 | 0.14 | 0.038 | Melons, honeydew, raw | `09184` | 1 |
-| 0.14 | 0.022 | Pears, raw | `09252` | 6 |
+| 0.14 | 0.022 | Pears, raw | `09252` | 7 |
 | 0.14 | 0.022 | Beets, canned, drained solids | `11084` | 1 |
 | 0.14 | 0.035 | Potatoes, red, flesh and skin, raw | `11355` | 7 |
 | 0.14 | 0.034 | Sauerkraut, canned, solids and liquids | `11439` | 1 |
@@ -150,7 +150,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.36 | 0.125 | Beans, kidney, red, mature seeds, canned, solids and liquids | `16034` | 2 |
 | 0.37 | 0.092 | Peppers, jalapeno, raw | `11979` | 6 |
 | 0.38 | 0.092 | Mangos, raw | `09176` | 4 |
-| 0.38 | 0.088 | Plums, dried (prunes), uncooked | `09291` | 2 |
+| 0.38 | 0.088 | Plums, dried (prunes), uncooked | `09291` | 3 |
 | 0.38 | 0.053 | Lentils, mature seeds, cooked, boiled, without salt | `16070` | 10 |
 | 0.39 | 0.117 | Yogurt, Greek, plain, nonfat | `01256` | 11 |
 | 0.40 | 0.116 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes | `08020` | 7 |
@@ -258,7 +258,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 9.51 | 3.126 | Egg, whole, raw, fresh | `01123` | 2 |
 | 12.89 | 2.140 | Spices, paprika | `02028` | 23 |
 | 13.00 | 3.952 | Spices, cloves, ground | `02011` | 1 |
-| 13.70 | 8.070 | Cocoa, dry powder, unsweetened | `19165` | 6 |
+| 13.70 | 8.070 | Cocoa, dry powder, unsweetened | `19165` | 7 |
 | 14.01 | 1.648 | Spices, curry powder | `02015` | 1 |
 | 14.28 | 2.462 | Spices, chili powder | `02009` | 8 |
 | 15.22 | 7.371 | Spices, rosemary, dried | `02036` | 2 |

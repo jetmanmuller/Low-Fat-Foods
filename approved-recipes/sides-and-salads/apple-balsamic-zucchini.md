@@ -1,6 +1,6 @@
 # Apple-Balsamic Zucchini
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `2ccfb5f`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `34f4a7c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -30,7 +30,7 @@
 
 ## Method
 
-1. Use the exact ingredient table below rather than the historical v6 method. Wash hands/equipment. Wash whole unblemished produce under running water before cutting; scrub firm surfaces, gently rub delicate skins, peel/rinse onion/garlic, scrub/peel ginger and peel orange before weighing edible segments. Core pear/apple. All listed vegetables/fruit are weighed RAW except the explicitly baked potato/canned ingredients. No fresh leafy herbs or excluded fresh/frozen produce.
+1. Use only the exact ingredient table for this version, not the historical v6 method. Wash hands/equipment. Wash whole unblemished produce under running water before cutting; scrub firm surfaces and gently rub delicate skins. Peel/rinse the listed onion or garlic before cutting. Core the listed apple or pear before weighing its edible portion; keep the skin if the table says WITH skin. Weigh vegetables/fruit RAW except any explicitly baked potato or canned ingredients. No fresh leafy herbs, excluded fresh/frozen produce or additional fruit/vegetables are included.
 2. Chop/grate the listed solid produce small. In a saucepan combine ALL measured produce (including any baked potato/canned ingredients), the listed water, all dried seasonings, measured juice/vinegar, sugar/vanilla if listed. Simmer gently, stirring, until vegetables/fruit are tender; add only potable water if needed to prevent scorching. Keep all measured seasonings/liquid in the dish except evaporation.
 3. Eat the ENTIRE recipe as one side/snack portion, with no extra garnish or sauce. These retained small original portions are not all complete meals. Add its full screened fat to other components before comparing the complete plate with 3 g. Serve promptly; follow the shared ≤40°F refrigeration/2-hour (1-hour hot weather)/2-day leftover and 165°F reheat guidance. No transport, shelf-stability or clinical clearance is claimed.
 

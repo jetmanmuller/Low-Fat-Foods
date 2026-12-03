@@ -1,6 +1,6 @@
 # Smoky Paprika Popcorn
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `2ccfb5f`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `34f4a7c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -14,8 +14,8 @@
 | **Servings** | 1 — 1 portion (whole recipe) |
 | **One serving is** | 1/1 of the whole batch (≈ 16 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.30 g (estimate, rounded down) of this snack / dessert / side's 1 g |
-| **Proposed by** | Agent D (D39/D40/D43, v2), D-v2-S1 |
-| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/82de555/research/agent-D-v2-savory-snacks.json |
+| **Proposed by** | Agent D (D39/D40/D43/D49, v2), D-v2-S1 |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c8e8ee3/research/agent-D-v2-savory-snacks.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
 | **Biggest fat contributors** | 15 g air-popped popcorn (90%), 0.5 g paprika (9%), 0.5 g garlic powder (1%) |
 
