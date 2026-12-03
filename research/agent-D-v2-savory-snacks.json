@@ -1,5 +1,5 @@
 {
-  "status": "PROPOSAL: requires independent E audit and individualized oncology advice",
+  "status": "HISTORICAL PROPOSALS \u2014 superseded by user ingredient decisions of 2026-12-03 18:14Z and 20:44Z; not a current permission or safety review",
   "standard": "2026-12-03: each complete snack \u22641 g total fat",
   "data_source": "USDA SR28 NUT_DATA nutrients 204, 606, 601; generic estimates not product measurements",
   "recipes": [
@@ -317,5 +317,6 @@
       },
       "screened_fat_per_serving_g": 0.4915
     }
-  ]
+  ],
+  "superseded_notice": "Contains or may describe now-prohibited ingredients (including nuts or whole eggs); new produce review pending. Use the auditor\u2019s latest version, not these proposal records."
 }

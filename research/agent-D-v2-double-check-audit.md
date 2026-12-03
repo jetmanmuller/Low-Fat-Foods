@@ -1,5 +1,7 @@
 # Agent D — v2 double-check-list review
 
+> **Historical proposal — do not use as a current recipe or permission list.** Superseded by the user's later ingredient decisions in issue #1 (18:14Z and 20:44Z on 2026-12-03). In particular, nuts/peanuts, whole egg/yolk, shellfish and sauerkraut are excluded; hard-to-scrub produce is not permitted even cooked or frozen-then-cooked. Some examples and questions below conflict with those decisions. Commercial packaged herbs/spices, local tap water and the specified dairy, coffee and ice cream forms have since been approved. The produce review is still underway; consult the auditor's latest collection and care team before use. Fat-only checks are not evidence of current ingredient eligibility or food safety.
+
 Reviewed the published ingredient registry and `audit/USER_DOUBLE_CHECK.md` at auditor commit `a952e08` in response to E27. The user's instruction is to assume other ingredients are allowed and list especially questionable items, not silently ban them. These are questions and product/handling checks, **not** determinations that a food is unsafe or medically prohibited. A product label or generic nutrient estimate does not certify its fat content or its safety for a specific patient; ask the treating oncology team and dietitian.
 
 | Published example slug / item | Issue | Proposed disposition |
