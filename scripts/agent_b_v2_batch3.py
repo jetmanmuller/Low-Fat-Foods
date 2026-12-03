@@ -73,7 +73,7 @@ BATCH3 = [
         "serves": 1, "serving": "1 bowl",
         "method": ["Cook the rice in 1/2 cup of the water, covered, 18 min (or use freshly cooked rice).",
                    SCRUBN + "Cook the diced ham, carrot and onion in a nonstick pan with the remaining 2 Tbsp water, 4 min, until the ham is steaming (165 °F). Add the rice and the peas (drained and rinsed with tap water, weighed after rinsing).",
-                   "Push to one side, scramble the egg whites until fully set (160 °F), then fold together with the soy sauce."],
+                   "In a separate clean nonstick pan (no oil), scramble the egg whites until fully set (160 °F). Fold them into the rice with the soy sauce and heat until steaming (165 °F)."],
         "ingredients": [(RICE, 45, "1/4 cup dry rice"), (W, 150, "1/2 cup + 2 Tbsp"), ("Ham, smoked, extra lean, low sodium", 30, "1 oz extra-lean ham"),
                         (EW, 132, "4 large egg whites"), ("Peas, green, canned, drained solids, rinsed in tap water", 40, "1/4 cup, drained and rinsed (weigh after rinsing)"),
                         (CARROT, 40, "1/2 carrot"), (ONION, 30, "3 Tbsp"), (SOY, 5, "1 tsp")],

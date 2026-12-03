@@ -155,7 +155,7 @@ BREAKFASTS = [
         "serves": 1, "serving": "1 plate",
         "method": [SCRUBN + "Dice the potato and simmer it 6 min in a separate pot of plain water. Drain (that water is discarded and not counted).",
                    "Brown the diced turkey in a nonstick pan with 2 Tbsp of the listed water until 165 °F. Add the potato, onion, red pepper and paprika and cook 6–8 min, adding the rest of the water in splashes as needed.",
-                   "Push to one side, scramble the egg whites until fully set (160 °F), and fold together."],
+                   "In a separate clean nonstick pan (no oil), scramble the egg whites until fully set (160 °F), then fold them into the hot hash."],
         "ingredients": [("Turkey, retail parts, breast, meat only, raw", 85, "3 oz turkey breast"), (REDPOT, 200, "2 small red potatoes"),
                         (RED_PEP, 60, "1/2 pepper"), (ONION, 50, "1/2 small onion"), ("Spices, paprika", 0.5, "1/4 tsp"),
                         (EW, 66, "2 large egg whites"), (W, 60, "1/4 cup water"), (SALT, 0.5, "pinch"), (PEP, 0.1, "pinch")],

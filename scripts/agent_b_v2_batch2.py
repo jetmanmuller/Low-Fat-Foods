@@ -86,7 +86,7 @@ BATCH2 = [
         "serves": 1, "serving": "1 large bowl",
         "method": ["Cook the rice in 2/3 cup of the water; spread it out to cool slightly (or use freshly cooked rice).",
                    SCRUBN + "Cook the diced carrot, onion and grated ginger in a nonstick pan with 2 Tbsp of the listed water, 4 min. Add the rice and the drained peas.",
-                   "Push to the side, scramble the egg whites until fully set (160 °F), then fold in the crab and soy sauce and heat until steaming (165 °F)."],
+                   "In a separate clean nonstick pan (no oil), scramble the egg whites until fully set (160 °F). Fold them into the rice with the crab and soy sauce and heat until steaming (165 °F)."],
         "ingredients": [("Crustaceans, crab, blue, canned", 100, "1 can (about 3.5 oz), drained"), (RICE, 60, "1/3 cup dry rice"),
                         (W, 180, "3/4 cup (2/3 cup for the rice, 2 Tbsp for the vegetables)"), (EW, 66, "2 large egg whites"),
                         ("Peas, green, canned, drained solids, rinsed in tap water", 60, "scant 1/2 cup"), (CARROT, 50, "1 small carrot"),

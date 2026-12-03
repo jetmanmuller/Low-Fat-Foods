@@ -413,7 +413,7 @@ _Largest fat source: Chicken, broiler or fryers, breast, skinless, boneless, mea
 
 1. Scrub the produce under running water with a clean brush. Dice the potato and simmer it 6 min in a separate pot of plain water. Drain (that water is discarded and not counted).
 2. Brown the diced turkey in a nonstick pan with 2 Tbsp of the listed water until 165 °F. Add the potato, onion, red pepper and paprika and cook 6–8 min, adding the rest of the water in splashes as needed.
-3. Push to one side, scramble the egg whites until fully set (160 °F), and fold together.
+3. In a separate clean nonstick pan (no oil), scramble the egg whites until fully set (160 °F), then fold them into the hot hash.
 
 **Double-check:** poultry: cholesterol; cook to 165 °F.
 
@@ -1328,7 +1328,7 @@ _Largest fat source: Corn, sweet, yellow, canned, no salt added, solids and liqu
 
 1. Cook the rice in 2/3 cup of the water; spread it out to cool slightly (or use freshly cooked rice).
 2. Scrub the produce under running water with a clean brush. Cook the diced carrot, onion and grated ginger in a nonstick pan with 2 Tbsp of the listed water, 4 min. Add the rice and the drained peas.
-3. Push to the side, scramble the egg whites until fully set (160 °F), then fold in the crab and soy sauce and heat until steaming (165 °F).
+3. In a separate clean nonstick pan (no oil), scramble the egg whites until fully set (160 °F). Fold them into the rice with the crab and soy sauce and heat until steaming (165 °F).
 
 **Double-check:** fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky.
 
@@ -1778,7 +1778,7 @@ _Largest fat source: Wheat flour, white, all-purpose, enriched, bleached (0.29 g
 
 1. Cook the rice in 1/2 cup of the water, covered, 18 min (or use freshly cooked rice).
 2. Scrub the produce under running water with a clean brush. Cook the diced ham, carrot and onion in a nonstick pan with the remaining 2 Tbsp water, 4 min, until the ham is steaming (165 °F). Add the rice and the peas (drained and rinsed with tap water, weighed after rinsing).
-3. Push to one side, scramble the egg whites until fully set (160 °F), then fold together with the soy sauce.
+3. In a separate clean nonstick pan (no oil), scramble the egg whites until fully set (160 °F). Fold them into the rice with the soy sauce and heat until steaming (165 °F).
 
 **Double-check:** processed meat (deli or cured): sodium and processing; heat until steaming (165 °F).
 
