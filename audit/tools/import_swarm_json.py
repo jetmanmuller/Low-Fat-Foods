@@ -115,7 +115,8 @@ def records(data, fmt):
     if fmt == "B":
         for r in data:
             yield dict(name=r["name"], servings=r["serves"], serving=r.get("serving", ""),
-                       method=r.get("method", []),
+                       method=r.get("method", []), course=r.get("course", ""), category=r.get("category", ""),
+                       checks=[str(c) for c in r.get("double_check", [])],
                        ings=[(i["ndb"], i["grams"], i.get("household", ""), i.get("sr28_description", ""))
                              for i in r["ingredients"]])
     elif fmt == "C":
@@ -228,7 +229,7 @@ def main():
             continue
         slug = m.get("slug") or slugify(r["name"])
         KIND_CAT = {"side": "sides-and-salads", "dessert": "desserts", "condiment": "sauces-and-condiments"}
-        cat = m.get("category") or (KIND_CAT.get(r.get("kind")) or guess_category(r["name"], r["course"])
+        cat = m.get("category") or r.get("category") or (KIND_CAT.get(r.get("kind")) or guess_category(r["name"], r["course"])
                                     if a.format == "v2" else "mains")
         title = m.get("title", r["name"])
         origin = a.origin if (r.get("id") and r["id"] in a.origin) else a.origin + (f", {r['id']}" if r.get("id") else "")

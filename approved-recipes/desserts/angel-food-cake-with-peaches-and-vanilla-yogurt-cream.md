@@ -1,0 +1,64 @@
+# Angel Food Cake with Peaches & Vanilla Yogurt Cream
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.343 g total fat** per serving · saturated fat 0.07 g · cholesterol 2.0 mg
+
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+
+| | |
+|---|---|
+| **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
+| **Servings** | 1 — 1 slice + topping |
+| **One serving is** | 1/1 of the whole batch (≈ 215 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.66 g of this snack / dessert / side's 1 g |
+| **Proposed by** | Agent B (B17, v2) |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 2 1/2 Tbsp nonfat Greek yogurt (40 g) (46%), 1/12 of a cake (50 g) (44%), 1/2 cup canned peaches (11%) |
+
+## Ingredients
+
+- 1/12 of a cake (50 g)
+- 1/2 cup canned peaches, canned (120 g)
+- 2 1/2 Tbsp nonfat Greek yogurt (40 g) 🟡
+- 1 tsp sugars, granulated (4 g)
+- 1/4 tsp vanilla extract (1 g)
+
+## Method
+
+1. Stir the yogurt, sugar and vanilla together. Top the cake slice with the peaches and the yogurt cream.
+
+## Label checks (when shopping)
+
+- **1/12 of a cake (50 g)** — angel food mix whose ingredient list has no oil/shortening
+- **1/2 cup canned peaches** — peaches packed in 100% juice, 0 g fat
+
+## Notes
+
+- Proposer's double-check notes: nonfat Greek yogurt: live cultures (same question)
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 2 1/2 Tbsp nonfat Greek yogurt (40 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+
+Handling:
+
+- **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 1/12 of a cake (50 g) | 50.0 | Cake, angelfood, dry mix, prepared (`18088`) | 0.30 | 0.150 |
+| 1/2 cup canned peaches, canned (120 g) | 120.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.036 |
+| 2 1/2 Tbsp nonfat Greek yogurt (40 g) | 40.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.156 |
+| 1 tsp sugars, granulated (4 g) | 4.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/4 tsp vanilla extract (1 g) | 1.0 | Vanilla extract (`02050`) | 0.06 | 0.001 |
+| **Whole batch** | **215** | | | **0.343** |
+| **Per serving (÷ 1)** | **≈ 215** | | | **0.343** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

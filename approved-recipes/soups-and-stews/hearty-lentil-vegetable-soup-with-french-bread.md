@@ -1,0 +1,77 @@
+# Hearty Lentil-Vegetable Soup with French Bread
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.452 g total fat** per serving · saturated fat 0.47 g · cholesterol 0.0 mg
+
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
+
+> ⚠️ **Near the limit** (2.452 of 3 g). Measure portions and add nothing extra.
+
+| | |
+|---|---|
+| **Category** | Soups & Stews — counts as a meal (limit ≤ 3 g) |
+| **Servings** | 4 — ~2 cups soup + 1 slice bread (1/4 of batch) |
+| **One serving is** | 1/4 of the whole batch (≈ 644 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.55 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Proposed by** | Agent B (B17, v2) |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 4 slices (50 g each) bread (49%), 1 cup dry lentils (22%), 1 can (14.5 oz) tomatoes (10%) |
+
+## Ingredients
+
+- 1 cup dry lentils, raw (200 g)
+- 2 medium carrots, raw (150 g)
+- 2 small potatoes, russet (300 g)
+- 1 medium onions, raw (150 g)
+- 4 cloves garlic, raw (12 g)
+- 1 can (14.5 oz) tomatoes, red (411 g)
+- 1 can (13.5 oz), drained spinach, canned (150 g)
+- 1/2 tsp ground cumin (1 g)
+- 1/2 tsp thyme, dried (0.5 g)
+- 1/3 tsp salt, table (2 g)
+- 4 cups reduced-sodium chicken broth soup, chicken broth (1000 g)
+- 4 slices (50 g each) bread, french or vienna (includes sourdough) (200 g)
+
+## Method
+
+1. Scrub the produce under running water with a clean brush. Dice the carrots, potatoes and onion. Water-sauté the onion and garlic in 1/4 cup of the broth for 4 min.
+2. Add the rinsed dry lentils, carrots, potatoes, canned tomatoes with juice, cumin, thyme, salt and the rest of the broth. Simmer, covered, 30–35 min until the lentils are soft.
+3. Stir in the drained canned spinach and heat 3 min. Serve each bowl with one 50 g slice of the bread.
+
+## Label checks (when shopping)
+
+- **1 can (14.5 oz) tomatoes** — no-salt-added canned tomatoes, 0 g fat, no oil
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
+
+Handling:
+
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 1 cup dry lentils, raw (200 g) | 200.0 | Lentils, raw (`16069`) | 1.06 | 2.120 |
+| 2 medium carrots, raw (150 g) | 150.0 | Carrots, raw (`11124`) | 0.24 | 0.360 |
+| 2 small potatoes, russet (300 g) | 300.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.240 |
+| 1 medium onions, raw (150 g) | 150.0 | Onions, raw (`11282`) | 0.10 | 0.150 |
+| 4 cloves garlic, raw (12 g) | 12.0 | Garlic, raw (`11215`) | 0.50 | 0.060 |
+| 1 can (14.5 oz) tomatoes, red (411 g) | 411.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 1.028 |
+| 1 can (13.5 oz), drained spinach, canned (150 g) | 150.0 | Spinach, canned, regular pack, drained solids (`11461`) | 0.50 | 0.750 |
+| 1/2 tsp ground cumin (1 g) | 1.0 | Spices, cumin seed (`02014`) | 22.27 | 0.223 |
+| 1/2 tsp thyme, dried (0.5 g) | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |
+| 1/3 tsp salt, table (2 g) | 2.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 4 cups reduced-sodium chicken broth soup, chicken broth (1000 g) | 1000.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
+| 4 slices (50 g each) bread, french or vienna (includes sourdough) (200 g) | 200.0 | Bread, french or vienna (includes sourdough) (`18029`) | 2.42 | 4.840 |
+| **Whole batch** | **2576** | | | **9.807** |
+| **Per serving (÷ 4)** | **≈ 644** | | | **2.452** |
+
+**Cooked/dry cross-check:** 2.452 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

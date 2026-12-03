@@ -1,0 +1,69 @@
+# Turkey Breast & Sweet Potato Sheet-Pan Supper
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.677 g total fat** per serving · saturated fat 0.47 g · cholesterol 47.7 mg
+
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+
+> ⚠️ **Near the limit** (2.677 of 3 g). Measure portions and add nothing extra.
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
+| **Servings** | 1 — whole plate |
+| **One serving is** | 1/1 of the whole batch (≈ 462 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.32 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Proposed by** | Agent B (B17, v2) |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 3 oz raw turkey breast (90 g) (78%), 1 small zucchini squash (14%), 1 medium-large sweet potato (5%) |
+
+## Ingredients
+
+- 3 oz raw turkey breast (90 g) 🟡
+- 1 medium-large sweet potato, raw (250 g)
+- 1 small zucchini squash, summer (120 g)
+- 1/8 tsp paprika (0.3 g)
+- 1/4 tsp thyme, dried (0.3 g)
+- scant 1/4 tsp garlic powder (0.5 g)
+- pinch pepper, black (0.2 g)
+- scant 1/4 tsp salt, table (1 g)
+
+## Method
+
+1. Scrub the produce under running water with a clean brush. Cube the sweet potato and zucchini. Toss the sweet potato with half the paprika and salt and roast on parchment at 425 °F for 15 min.
+2. Rub the turkey with the thyme, garlic powder, pepper and the rest of the paprika and salt. Add it and the zucchini to the pan and roast 15–20 min more, until the turkey reaches 165 °F. Rest 3 min, then slice.
+
+## Notes
+
+- Proposer's double-check notes: poultry: cholesterol; cook to 165 °F
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 3 oz raw turkey breast (90 g) — cholesterol: poultry — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+
+Handling:
+
+- **Raw poultry:** keep it cold and separate from other foods, on its own board; don't rinse it; cook to 165 °F (74 °C) checked with a food thermometer; wash hands, board and knife with hot soapy water afterwards.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 3 oz raw turkey breast (90 g) | 90.0 | Turkey, retail parts, breast, meat only, raw (`05710`) | 2.33 | 2.097 |
+| 1 medium-large sweet potato, raw (250 g) | 250.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.125 |
+| 1 small zucchini squash, summer (120 g) | 120.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.384 |
+| 1/8 tsp paprika (0.3 g) | 0.3 | Spices, paprika (`02028`) | 12.89 | 0.039 |
+| 1/4 tsp thyme, dried (0.3 g) | 0.3 | Spices, thyme, dried (`02042`) | 7.43 | 0.022 |
+| scant 1/4 tsp garlic powder (0.5 g) | 0.5 | Spices, garlic powder (`02020`) | 0.73 | 0.004 |
+| pinch pepper, black (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
+| scant 1/4 tsp salt, table (1 g) | 1.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| **Whole batch** | **462** | | | **2.677** |
+| **Per serving (÷ 1)** | **≈ 462** | | | **2.677** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

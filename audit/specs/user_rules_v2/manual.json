@@ -180,5 +180,32 @@
   "notes": [
    "Tuna fat varies by brand (A55): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g. The audit uses the SR28 average, 0.96 g/100 g. Choose a can whose label lists ≤ 1 g fat per can and weigh the drained tuna. Labels are rounded, so this keeps a margin rather than proving the total."
   ]
+ },
+ "potato-and-pepper-egg-white-frittata-with-whole-wheat-toast": {
+  "add_ingredients": [
+   [
+    "3 Tbsp water for softening the vegetables (45 g)",
+    "14429",
+    45
+   ]
+  ]
+ },
+ "egg-white-potato-and-black-bean-breakfast-tacos": {
+  "add_ingredients": [
+   [
+    "3 Tbsp water for cooking the vegetables (45 g)",
+    "14429",
+    45
+   ]
+  ]
+ },
+ "turkey-and-red-potato-breakfast-hash-with-egg-whites": {
+  "add_ingredients": [
+   [
+    "2 Tbsp water for browning plus a splash as needed (about 45 g)",
+    "14429",
+    45
+   ]
+  ]
  }
 }

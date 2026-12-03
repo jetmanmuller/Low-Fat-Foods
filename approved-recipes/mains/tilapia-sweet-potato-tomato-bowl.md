@@ -44,7 +44,7 @@
 
 Handling:
 
-- **Raw fish:** keep it cold and separate; cook to 145 °F (63 °C), until it is opaque and flakes with a fork; wash hands and tools afterwards.
+- **Raw fish or shellfish:** keep it cold and separate; cook to 145 °F (63 °C) — fish until opaque and it flakes with a fork, shrimp and scallops until opaque and firm; wash hands and tools afterwards.
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.

@@ -229,3 +229,42 @@ ndb,usda_description,nfs_class,note
 20044,"Rice, white, long-grain, raw",COOK,
 20050,"Rice, white, medium-grain, raw",COOK,
 20120,"Pasta, dry, enriched",COOK,
+01186,"Cheese, cream, fat free",SHELF,
+02031,"Spices, pepper, red or cayenne",COOK,dried spice
+04636,"Salad dressing, italian, fat-free",SHELF,shelf-stable bottled dressing; refrigerate after opening
+05062,"Chicken breast, skinless, boneless, raw",COOK,raw poultry: cook to 165 °F
+05710,"Turkey breast, meat only, raw",COOK,raw poultry: cook to 165 °F
+06183,"Soup, chicken broth, reduced sodium, ready to serve",SHELF,bring to a boil
+08038,"Cereals, GRAPE-NUTS",SHELF,
+08090,"Cereals, corn grits, dry",COOK,
+08104,"Cereals, farina / CREAM OF WHEAT quick, dry",COOK,
+08148,"Cereals, Shredded Wheat",SHELF,
+09219,"Tangerines (mandarin), canned, juice pack",SHELF,
+10060,"Pork tenderloin, lean, raw",COOK,raw pork: cook to 145 °F + 3 min rest
+10130,Canadian bacon,COOK,cured meat: heat until steaming (165 °F)
+11056,"Beans, snap, green, canned",SHELF,
+11311,"Peas, green, canned",SHELF,
+11329,"Peppers, hot chili, green, canned",SHELF,
+11771,"Corn, sweet, canned, no salt",SHELF,
+15033,"Fish, haddock, raw",COOK,raw fish: cook to 145 °F
+15066,"Fish, pollock, raw",COOK,raw fish: cook to 145 °F
+15149,"Shrimp, raw",COOK,"raw shellfish: cook until opaque, 145 °F"
+15172,"Scallop, raw",COOK,"raw shellfish: cook until opaque and firm, 145 °F"
+16018,"Beans, black turtle, canned",SHELF,
+16051,"Beans, white, canned",SHELF,
+16123,Soy sauce (shoyu),SHELF,
+18001,"Bagels, plain",SHELF,
+18029,"Bread, french or vienna",SHELF,
+18075,"Bread, whole-wheat",SHELF,
+18258,"English muffins, plain",SHELF,
+18266,"English muffins, whole-wheat",SHELF,
+18363,"Tortillas, corn",SHELF,
+18370,"Baking powder, double-acting",SHELF,
+19034,"Popcorn, air-popped",SHELF,
+19047,"Pretzels, hard",SHELF,
+19235,"Pudding, chocolate, fat free, ready-to-eat",SHELF,"sealed, refrigerated pudding cups"
+19297,Jams and preserves,SHELF,
+19345,"Chocolate syrup, lite",SHELF,
+19816,"Rice cakes, plain",SHELF,
+20080,"Wheat flour, whole-grain",COOK,
+42304,"Cheese, mozzarella, nonfat",SHELF,

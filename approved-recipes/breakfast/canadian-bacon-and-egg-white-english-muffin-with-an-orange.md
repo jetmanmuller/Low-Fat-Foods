@@ -1,0 +1,74 @@
+# Canadian Bacon & Egg-White English Muffin with an Orange
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.519 g total fat** per serving · saturated fat 0.50 g · cholesterol 17.2 mg
+
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+
+> ⚠️ **Near the limit** (2.519 of 3 g). Measure portions and add nothing extra.
+
+| | |
+|---|---|
+| **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
+| **Servings** | 1 — 1 sandwich + 1 orange |
+| **One serving is** | 1/1 of the whole batch (≈ 384 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.48 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Proposed by** | Agent B (B17, v2) |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 1 whole-wheat English muffin (66 g) (55%), 1 slice (1 oz) canadian bacon (29%), 3 large egg whites (99 g) (7%) |
+
+## Ingredients
+
+- 1 whole-wheat English muffin (66 g)
+- 1 slice (1 oz) canadian bacon, unprepared (28 g) 🟡
+- 3 large egg whites (99 g)
+- 1 slice nonfat mozzarella cheese, mozzarella (21 g)
+- 1 slice tomatoes, red (30 g)
+- pinch pepper, black (0.1 g)
+- 1 medium orange (140 g)
+
+## Method
+
+1. Brown the Canadian bacon in a dry nonstick pan until hot (165 °F).
+2. Cook the egg whites as a flat round in the same pan until fully set (160 °F). Top with the mozzarella to melt.
+3. Scrub the produce under running water with a clean brush. Toast the muffin and build the sandwich with the bacon, egg and tomato slice. Peel the orange to serve alongside.
+
+## Label checks (when shopping)
+
+- **3 large egg whites (99 g)** — 100% egg whites — never whole eggs or yolk
+
+## Notes
+
+- Proposer's double-check notes: Canadian bacon: processed (cured) pork; high sodium; heat until steaming (165 °F) · nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 1 slice (1 oz) canadian bacon, unprepared (28 g) — other ingredient: cured meat (pork) — cholesterol and sodium; some neutropenic diets restrict deli/cured meats even when heated
+
+Handling:
+
+- **Egg whites:** use whites labelled pasteurized (carton or pasteurized shell eggs) and cook until firm and 160 °F (71 °C), checked with a food thermometer where the food is thick enough. No raw batter or meringue tasting.
+- **Canadian bacon (cured meat):** heat until steaming hot, 165 °F (74 °C), right before eating; many neutropenic diets do not allow cold deli or cured meats.
+- **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 1 whole-wheat English muffin (66 g) | 66.0 | English muffins, whole-wheat (`18266`) | 2.10 | 1.386 |
+| 1 slice (1 oz) canadian bacon, unprepared (28 g) | 28.0 | Canadian bacon, unprepared (`10130`) | 2.62 | 0.734 |
+| 3 large egg whites (99 g) | 99.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.168 |
+| 1 slice nonfat mozzarella cheese, mozzarella (21 g) | 21.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
+| 1 slice tomatoes, red (30 g) | 30.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.060 |
+| pinch pepper, black (0.1 g) | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
+| 1 medium orange (140 g) | 140.0 | Oranges, raw, all commercial varieties (`09200`) | 0.12 | 0.168 |
+| **Whole batch** | **384** | | | **2.519** |
+| **Per serving (÷ 1)** | **≈ 384** | | | **2.519** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

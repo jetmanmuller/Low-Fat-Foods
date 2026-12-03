@@ -1,0 +1,78 @@
+# Black Bean & Sweet Potato Corn-Tortilla Tacos
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.270 g total fat** per serving · saturated fat 0.41 g · cholesterol 6.3 mg
+
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
+| **Servings** | 1 — 2 tacos |
+| **One serving is** | 1/1 of the whole batch (≈ 652 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.73 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Proposed by** | Agent B (B17, v2) |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 2 corn tortillas (6-inch) (52 g) (65%), 1/2 cup canned (17%), 1/2 tomato (60 g) (5%) |
+
+## Ingredients
+
+- 2 corn tortillas (6-inch) (52 g)
+- 1/2 cup canned, with liquid beans, black turtle (130 g)
+- 1 small sweet potato, raw (150 g)
+- 1/2 tomato (60 g)
+- 2 Tbsp onions, raw (20 g)
+- 1/4 cup jarred salsa, ready-to-serve (60 g)
+- 2 Tbsp fat-free sour cream (30 g)
+- 2 Tbsp shredded nonfat mozzarella cheese, mozzarella (20 g)
+- 1/4 tsp chili powder (0.5 g)
+- 2 tsp bottled lime juice, canned or bottled (10 g)
+- 1/2 cup water, tap (120 g)
+
+## Method
+
+1. Scrub the produce under running water with a clean brush. Dice the sweet potato and simmer it in the water, covered, 10 min until tender. Add the black beans with their liquid and the chili powder and simmer 3 min, mashing lightly.
+2. Warm the tortillas in a dry skillet. Fill with the bean mix, diced tomato and onion, mozzarella, salsa and sour cream, then squeeze on the lime.
+
+## Label checks (when shopping)
+
+- **1/4 cup jarred salsa** — jarred salsa, 0 g fat, no oil in ingredient list
+- **2 Tbsp fat-free sour cream (30 g)** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)
+
+## Notes
+
+- Proposer's double-check notes: jarred salsa: shelf-stable only, not refrigerated fresh salsa · fat-free sour cream: pasteurized cultured dairy · nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
+
+Handling:
+
+- **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 2 corn tortillas (6-inch) (52 g) | 52.0 | Tortillas, ready-to-bake or -fry, corn (`18363`) | 2.85 | 1.482 |
+| 1/2 cup canned, with liquid beans, black turtle (130 g) | 130.0 | Beans, black turtle, mature seeds, canned (`16018`) | 0.29 | 0.377 |
+| 1 small sweet potato, raw (150 g) | 150.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.075 |
+| 1/2 tomato (60 g) | 60.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.120 |
+| 2 Tbsp onions, raw (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 1/4 cup jarred salsa, ready-to-serve (60 g) | 60.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.102 |
+| 2 Tbsp fat-free sour cream (30 g) | 30.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
+| 2 Tbsp shredded nonfat mozzarella cheese, mozzarella (20 g) | 20.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
+| 1/4 tsp chili powder (0.5 g) | 0.5 | Spices, chili powder (`02009`) | 14.28 | 0.071 |
+| 2 tsp bottled lime juice, canned or bottled (10 g) | 10.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.023 |
+| 1/2 cup water, tap (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| **Whole batch** | **652** | | | **2.270** |
+| **Per serving (÷ 1)** | **≈ 652** | | | **2.270** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

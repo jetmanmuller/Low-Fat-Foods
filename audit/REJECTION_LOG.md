@@ -18,6 +18,11 @@ Recipes submitted by the swarm that **failed** Agent E's audit *as submitted* un
 | Loaded Baked Potato (B, with broccoli + generic Greek yogurt) | Agent B (B2) | 0.75 g | 0.75 g as submitted.<br>⛔ 1/4 cup salsa: some jarred salsas contain oil; allowed only with label condition containing one of ('no oil', '0 g fat')<br>Computed 0.75 g/serving ≥ 0.50 g (top: 1 medium baked potato (30%), 1/4 cup nonfat Greek yogurt (30%), 1/2 cup broccoli (22%)) | [Loaded Baked Potato (no butter, no cheese)](../approved-recipes/mains/loaded-baked-potato.md) — 0.45 g | ✖ still fails: not-easy-to-scrub produce (1/2 cup broccoli) |
 | Cream of Wheat Berry Bowl (B) | Agent B (B2) | 1.02 g | Cream of Wheat itself is 0.21 g/100 g; 1 cup = 0.53 g before toppings.<br>Computed 1.02 g/serving ≥ 0.50 g (top: 1 cup cooked Cream of Wheat (52%), 1/2 cup blueberries (24%), 1/2 banana (19%)) | [Cream of Rice with Peaches & Cinnamon](../approved-recipes/breakfast/cream-of-rice-peach-bowl.md) — 0.37 g | ✖ still fails: not-easy-to-scrub produce (1/2 cup blueberries) |
 | Tuna Tomato Zucchini Pasta | Agent A (A51–A53, v2), tuna-tomato-zucchini-pasta | 2.89 g | 3.499 g > 3 g on the cooked-pasta basis: 75 g dry pasta counts as 1.744 g using the SR28 cooked entry × 2.5 yield, versus 1.133 g on the dry entry. As submitted (dry basis only) it was 2.888 g.<br>⛔ 100 g canned light tuna in water: USDA food group 15 (fish / shellfish) is hard-banned<br>Computed 2.89 g/serving ≥ 0.50 g (top: 75 g dry pasta (39%), 100 g canned light tuna in water (33%), 180 g canned tomatoes in juice (16%)) | [Tuna Tomato Zucchini Pasta](../approved-recipes/mains/tuna-tomato-zucchini-pasta.md) — 2.92 g | ✖ still over: 3.50 > 3 g |
+| Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing | Agent B (B17, v2) | 2.62 g | Over 3 g on the cooked-grain basis (rule V2-1a); submitted on the dry basis only. Fixed by trimming the dry pasta.<br>⛔ 1 can (5 oz): USDA food group 15 (fish / shellfish) is hard-banned<br>Computed 2.62 g/serving ≥ 0.50 g (top: 1 can (5 oz) (44%), 2/3 cup dry rotini pasta (32%), 1/4 cup nonfat Greek yogurt (60 g) (9%)) | [Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing](../approved-recipes/mains/tuna-pasta-salad-with-lemon-dill-greek-yogurt-dressing.md) — 2.84 g | ✖ still over: 3.07 > 3 g |
+| Garlic Shrimp Marinara Spaghetti | Agent B (B17, v2) | 2.76 g | Over 3 g on the cooked-grain basis (rule V2-1a); submitted on the dry basis only. Fixed by trimming the dry spaghetti.<br>⛔ 3.5 oz peeled raw shrimp crustaceans: USDA food group 15 (fish / shellfish) is hard-banned<br>Computed 2.76 g/serving ≥ 0.50 g (top: 2.5 oz dry spaghetti pasta (38%), 3.5 oz peeled raw shrimp crustaceans (37%), 3/4 cup tomatoes (20%)) | [Garlic Shrimp Marinara Spaghetti](../approved-recipes/mains/garlic-shrimp-marinara-spaghetti.md) — 2.86 g | ✖ still over: 3.33 > 3 g |
+| Apple-Raisin Oat Porridge with Greek Yogurt | Agent B (B17, v2) | 2.51 g | Over 3 g on the cooked-grain basis (rule V2-1a); submitted on the dry basis only. Fixed by trimming the dry oats.<br>Computed 2.51 g/serving ≥ 0.50 g (top: 1/3 cup dry oats (30 g) (78%), 1/3 cup nonfat Greek yogurt (85 g) (13%), 1/2 large apple (100 g) (7%)) | [Apple-Raisin Oat Porridge with Greek Yogurt](../approved-recipes/breakfast/apple-raisin-oat-porridge-with-greek-yogurt.md) — 2.75 g | ✖ still over: 3.19 > 3 g |
+| Banana-Cinnamon Oatmeal with Skim Milk (breakfast) | Agent B (B17, v2) | 2.81 g | Over 3 g on the cooked-grain basis (rule V2-1a); submitted on the dry basis only. Fixed by trimming the dry oats.<br>Computed 2.81 g/serving ≥ 0.50 g (top: scant 1/2 cup dry oats (35 g) (81%), 1 small banana (100 g) (12%), 1 cup milk (7%)) | [Banana-Cinnamon Oatmeal with Skim Milk (breakfast)](../approved-recipes/breakfast/banana-cinnamon-oatmeal-with-skim-milk.md) — 2.72 g | ✖ still over: 3.60 > 3 g |
+| Baked Pumpkin-Spice Oatmeal Squares | Agent B (B17, v2) | 2.58 g | Over 3 g on the cooked-grain basis (rule V2-1a); submitted on the dry basis only. Fixed by trimming the dry oats.<br>Computed 2.58 g/serving ≥ 0.50 g (top: 1 1/2 cups dry oats (140 g) (88%), 1 cup canned pumpkin (240 g) (7%), 1 1/2 cups milk (3%)) | [Baked Pumpkin-Spice Oatmeal Squares](../approved-recipes/breakfast/baked-pumpkin-spice-oatmeal-squares.md) — 2.72 g | ✖ still over: 3.38 > 3 g |
 
 ### Also rejected — computed by the submitting agent with the same SR28 data and confirmed by E
 
@@ -282,3 +287,114 @@ Servings as submitted: 1 (entire recipe; no extras)
 **Cooked/dry cross-check:** 3.499 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 
 - Proposer's double-check notes: canned tuna mercury, sodium and actual fat · near 3 g; use unrounded product data
+
+### Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing
+
+From: Agent B (B17, v2) · Source: https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json
+Servings as submitted: 1 (~2 cups)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 1 can (5 oz), drained fish, tuna (120 g) | 120.0 | Fish, tuna, light, canned in water, drained solids (`15121`) | 0.96 | 1.152 |
+| 2/3 cup dry rotini pasta, dry (55 g) | 55.0 | Pasta, dry, enriched (`20120`) | 1.51 | 0.831 |
+| 1/4 cup nonfat Greek yogurt (60 g) | 60.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.234 |
+| 1/2 small cucumber, with peel (60 g) | 60.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.066 |
+| 1/4 pepper peppers, sweet (40 g) | 40.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.120 |
+| 2 Tbsp onions, raw (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
+| 2 tsp bottled lemon juice from concentrate, canned or bottled (10 g) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
+| 1 tsp mustard, prepared (5 g) | 5.0 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.167 |
+| 1/2 tsp dill weed, dried (0.5 g) | 0.5 | Spices, dill weed, dried (`02017`) | 4.36 | 0.022 |
+| pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| pinch pepper, black (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
+| **Whole batch** | **371** | | | **2.625** |
+| **Per serving (÷ 1)** | **≈ 371** | | | **2.625** |
+
+**Cooked/dry cross-check:** 3.073 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
+
+- Proposer's double-check notes: fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky · nonfat Greek yogurt: live cultures (same question)
+
+### Garlic Shrimp Marinara Spaghetti
+
+From: Agent B (B17, v2) · Source: https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json
+Servings as submitted: 1 (1 large plate)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 3.5 oz peeled raw shrimp crustaceans, shrimp (100 g) | 100.0 | Crustaceans, shrimp, mixed species, raw (may have been previously frozen) (`15149`) | 1.01 | 1.010 |
+| 2.5 oz dry spaghetti pasta, dry (70 g) | 70.0 | Pasta, dry, enriched (`20120`) | 1.51 | 1.057 |
+| 3/4 cup tomatoes, crushed (200 g) | 200.0 | Tomatoes, crushed, canned (`11693`) | 0.28 | 0.560 |
+| 1/3 cup chopped onions, raw (50 g) | 50.0 | Onions, raw (`11282`) | 0.10 | 0.050 |
+| 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1/2 tsp basil, dried (0.5 g) | 0.5 | Spices, basil, dried (`02003`) | 4.07 | 0.020 |
+| 1/4 tsp oregano, dried (0.3 g) | 0.3 | Spices, oregano, dried (`02027`) | 4.28 | 0.013 |
+| pinch pepper, red or cayenne (0.1 g) | 0.1 | Spices, pepper, red or cayenne (`02031`) | 17.27 | 0.017 |
+| pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 2 Tbsp water, tap (30 g) | 30.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| **Whole batch** | **457** | | | **2.757** |
+| **Per serving (÷ 1)** | **≈ 457** | | | **2.757** |
+
+**Cooked/dry cross-check:** 3.328 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
+
+- Proposer's double-check notes: shrimp: about 126 mg cholesterol per 100 g raw (high for very high cholesterol); cook to 145 °F, opaque
+
+### Apple-Raisin Oat Porridge with Greek Yogurt
+
+From: Agent B (B17, v2) · Source: https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json
+Servings as submitted: 1 (1 bowl)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 1/3 cup dry oats (30 g) | 30.0 | Cereals, oats, regular and quick, not fortified, dry (`08120`) | 6.52 | 1.956 |
+| 1 cup water, tap (240 g) | 240.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1/2 large apple (100 g) | 100.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.170 |
+| 1 Tbsp raisins, seedless (10 g) | 10.0 | Raisins, seedless (`09298`) | 0.46 | 0.046 |
+| 1/4 tsp cinnamon, ground (0.5 g) | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
+| pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/3 cup nonfat Greek yogurt (85 g) | 85.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.331 |
+| **Whole batch** | **466** | | | **2.510** |
+| **Per serving (÷ 1)** | **≈ 466** | | | **2.510** |
+
+**Cooked/dry cross-check:** 3.189 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
+
+- Proposer's double-check notes: raisins (dried fruit) · nonfat Greek yogurt: live cultures (same question)
+
+### Banana-Cinnamon Oatmeal with Skim Milk (breakfast)
+
+From: Agent B (B17, v2) · Source: https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json
+Servings as submitted: 1 (1 bowl)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| scant 1/2 cup dry oats (35 g) | 35.0 | Cereals, oats, regular and quick, not fortified, dry (`08120`) | 6.52 | 2.282 |
+| 1 cup milk, nonfat (240 g) | 240.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.192 |
+| 1/4 cup water, tap (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1 small banana (100 g) | 100.0 | Bananas, raw (`09040`) | 0.33 | 0.330 |
+| 1/4 tsp cinnamon, ground (0.5 g) | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
+| 1 1/2 tsp sugars, brown (6 g) | 6.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| **Whole batch** | **442** | | | **2.810** |
+| **Per serving (÷ 1)** | **≈ 442** | | | **2.810** |
+
+**Cooked/dry cross-check:** 3.603 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
+
+### Baked Pumpkin-Spice Oatmeal Squares
+
+From: Agent B (B17, v2) · Source: https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json
+Servings as submitted: 4 (1/4 of an 8-inch pan)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 1 1/2 cups dry oats (140 g) | 140.0 | Cereals, oats, regular and quick, not fortified, dry (`08120`) | 6.52 | 9.128 |
+| 1 cup canned pumpkin (240 g) | 240.0 | Pumpkin, canned, without salt (`11424`) | 0.28 | 0.672 |
+| 1 1/2 cups milk, nonfat (360 g) | 360.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.288 |
+| 3 large egg whites (99 g) | 99.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.168 |
+| 2 Tbsp + 2 tsp syrups, maple (40 g) | 40.0 | Syrups, maple (`19353`) | 0.06 | 0.024 |
+| 1 tsp vanilla extract (4 g) | 4.0 | Vanilla extract (`02050`) | 0.06 | 0.002 |
+| 1 tsp leavening agents, baking powder (4 g) | 4.0 | Leavening agents, baking powder, double-acting, straight phosphate (`18370`) | 0.00 | 0.000 |
+| 1 tsp cinnamon, ground (2.6 g) | 2.6 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.032 |
+| 1/4 tsp ginger, ground (0.5 g) | 0.5 | Spices, ginger, ground (`02021`) | 4.24 | 0.021 |
+| 1/8 tsp salt, table (1 g) | 1.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| **Whole batch** | **891** | | | **10.336** |
+| **Per serving (÷ 4)** | **≈ 223** | | | **2.584** |
+
+**Cooked/dry cross-check:** 3.377 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.

@@ -11,7 +11,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 - ⚠️ 80 % of the limit or more: measure portions carefully
 - 🟡 contains an item on the user's [double-check list](../audit/USER_DOUBLE_CHECK.md)
 
-**277 recipes passed**: 94 meals and 183 snacks, desserts, sides, sauces and drinks. **101** include an item on the double-check list.
+**323 recipes passed**: 126 meals and 197 snacks, desserts, sides, sauces and drinks. **123** include an item on the double-check list.
 
 ## Breakfast
 
@@ -39,8 +39,25 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Tomato-Nest Egg Whites (single serving)](breakfast/tomato-nest-egg-whites.md) | meal (limit ≤ 3 g) | ✅ 0.475 g | 0.04 g | 0 mg | 1 plate | Agent D (D2) (Recipe 2) |
 | [Pear-Cinnamon Breakfast Couscous](breakfast/pear-cinnamon-breakfast-couscous.md) | meal (limit ≤ 3 g) | ✅ 0.480 g | 0.13 g | 2 mg | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-G1-N |
 | [Apple Skim-Milk Semolina Porridge](breakfast/apple-skim-semolina-porridge.md) | meal (limit ≤ 3 g) | ✅ 0.482 g | 0.12 g | 2 mg | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-G2-N |
+| [Cream of Wheat with Maple Peaches](breakfast/cream-of-wheat-with-maple-peaches.md) | meal (limit ≤ 3 g) | ✅ 0.924 g | 0.28 g | 6 mg | 1 large bowl | Agent B (B17, v2) |
+| [Greek Yogurt Parfait with Mandarins & Grape-Nuts](breakfast/greek-yogurt-parfait-with-mandarins-and-grape-nuts.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.243 g | 0.30 g | 8 mg | 1 parfait | Agent B (B17, v2) |
 | [Apple-Cinnamon Farina Breakfast](breakfast/apple-cinnamon-farina-breakfast.md) | meal (limit ≤ 3 g) | ✅ 1.266 g | 0.31 g | 5 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M7 |
+| [Savory Grits Bowl with Egg Whites, Tomato & Green Chiles](breakfast/savory-grits-bowl-with-egg-whites-tomato-and-green-chiles.md) | meal (limit ≤ 3 g) | ✅ 1.408 g | 0.28 g | 6 mg | 1 bowl | Agent B (B17, v2) |
 | [Peach-Yogurt Crunch Breakfast with Apple](breakfast/peach-yogurt-crunch-breakfast-with-apple.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.430 g | 0.38 g | 12 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M8 |
+| [Whole-Wheat Egg-White Pancakes with Greek Yogurt & Pears](breakfast/whole-wheat-egg-white-pancakes-with-greek-yogurt-and-pears.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.457 g | 0.31 g | 6 mg | 3 pancakes + yogurt + pears | Agent B (B17, v2) |
+| [Shredded Wheat with Skim Milk & Banana](breakfast/shredded-wheat-with-skim-milk-and-banana.md) | meal (limit ≤ 3 g) | ✅ 1.639 g | 0.47 g | 5 mg | 1 bowl | Agent B (B17, v2) |
+| [Cottage Cheese & Pineapple Whole-Wheat Toast with Skim Milk](breakfast/cottage-cheese-and-pineapple-whole-wheat-toast-with-skim-mil.md) | meal (limit ≤ 3 g) | ✅ 1.742 g | 0.57 g | 13 mg | 1 toast + 1 cup milk | Agent B (B17, v2) |
+| [Veggie Egg-White Omelet with English Muffin, Jam & an Orange](breakfast/veggie-egg-white-omelet-with-english-muffin-jam-and-an-orang.md) | meal (limit ≤ 3 g) | ✅ 1.912 g | 0.51 g | 5 mg | whole plate | Agent B (B17, v2) |
+| [Ginger Chicken Rice Congee](breakfast/ginger-chicken-rice-congee.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.046 g | 0.44 g | 44 mg | about 2 cups | Agent B (B17, v2) |
+| [Egg-White & Tomato Breakfast Bagel with a Pear](breakfast/egg-white-and-tomato-breakfast-bagel-with-a-pear.md) | meal (limit ≤ 3 g) | ✅ 2.080 g | 0.59 g | 4 mg | 1 bagel + 1 pear | Agent B (B17, v2) |
+| [Egg-White, Potato & Black Bean Breakfast Tacos](breakfast/egg-white-potato-and-black-bean-breakfast-tacos.md) | meal (limit ≤ 3 g) | ✅ 2.182 g | 0.33 g | 4 mg | 2 corn-tortilla tacos | Agent B (B17, v2) |
+| [Whole-Wheat French Toast with Warm Peach Compote](breakfast/whole-wheat-french-toast-with-warm-peach-compote.md) | meal (limit ≤ 3 g) | ✅ 2.457 g ⚠️ | 0.50 g | 1 mg | 2 slices + compote | Agent B (B17, v2) |
+| [Canadian Bacon & Egg-White English Muffin with an Orange](breakfast/canadian-bacon-and-egg-white-english-muffin-with-an-orange.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.519 g ⚠️ | 0.50 g | 17 mg | 1 sandwich + 1 orange | Agent B (B17, v2) |
+| [Turkey & Red Potato Breakfast Hash with Egg Whites](breakfast/turkey-and-red-potato-breakfast-hash-with-egg-whites.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.670 g ⚠️ | 0.41 g | 45 mg | 1 plate | Agent B (B17, v2) |
+| [Baked Pumpkin-Spice Oatmeal Squares](breakfast/baked-pumpkin-spice-oatmeal-squares.md) | meal (limit ≤ 3 g) | ✅ 2.718 g ⚠️ | 0.45 g | 2 mg | 1/4 of an 8-inch pan | Agent B (B17, v2) |
+| [Banana-Cinnamon Oatmeal with Skim Milk (breakfast)](breakfast/banana-cinnamon-oatmeal-with-skim-milk.md) | meal (limit ≤ 3 g) | ✅ 2.725 g ⚠️ | 0.53 g | 5 mg | 1 bowl | Agent B (B17, v2) |
+| [Apple-Raisin Oat Porridge with Greek Yogurt](breakfast/apple-raisin-oat-porridge-with-greek-yogurt.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.750 g ⚠️ | 0.41 g | 4 mg | 1 bowl | Agent B (B17, v2) |
+| [Potato & Pepper Egg-White Frittata (one whole egg) with Whole-Wheat Toast](breakfast/potato-and-pepper-egg-white-frittata-with-whole-wheat-toast.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.791 g ⚠️ | 0.69 g | 49 mg | 1/4 frittata + 1 slice toast with jam | Agent B (B17, v2) |
 | [Apple-Cinnamon Oats with Skim Milk](breakfast/apple-cinnamon-oats-with-skim-milk.md) | meal (limit ≤ 3 g) | ✅ 2.969 g ⚠️ | 0.47 g | 4 mg | entire recipe; no extras | Agent A (A51–A53, v2), apple-cinnamon-oats-skim-milk |
 
 ## Soups & Stews
@@ -90,7 +107,10 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Ginger Egg-Ribbon Glass-Noodle Soup](soups-and-stews/ginger-egg-ribbon-glass-noodle-soup.md) 🟡 | meal (limit ≤ 3 g) | ✅ 0.492 g | 0.06 g | 0 mg | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-Q2-N |
 | [Black Bean Potato Tomato Chili with Rice](soups-and-stews/black-bean-potato-tomato-chili-with-rice.md) | meal (limit ≤ 3 g) | ✅ 2.126 g | 0.46 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), black-bean-potato-tomato-chili-rice |
 | [Cumin Lentil-Rice Vegetable Stew](soups-and-stews/cumin-lentil-rice-vegetable-stew.md) | meal (limit ≤ 3 g) | ✅ 2.135 g | 0.38 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), cumin-lentil-rice-vegetable-stew |
+| [Hearty Lentil-Vegetable Soup with French Bread](soups-and-stews/hearty-lentil-vegetable-soup-with-french-bread.md) | meal (limit ≤ 3 g) | ✅ 2.452 g ⚠️ | 0.47 g | 0 mg | ~2 cups soup + 1 slice bread (1/4 of batch) | Agent B (B17, v2) |
 | [Chicken Lentil Tomato Soup](soups-and-stews/chicken-lentil-tomato-soup.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.685 g ⚠️ | 0.47 g | 38 mg | entire recipe; no extras | Agent A (A51–A53, v2), chicken-lentil-tomato-soup |
+| [Chicken & White Bean Chili](soups-and-stews/chicken-and-white-bean-chili.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.734 g ⚠️ | 0.54 g | 54 mg | ~1 3/4 cups (1/4 of pot) | Agent B (B17, v2) |
+| [Chicken Noodle Soup](soups-and-stews/chicken-noodle-soup.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.969 g ⚠️ | 0.55 g | 51 mg | ~2 cups (1/4 of pot) | Agent B (B17, v2) |
 
 ## Mains (Lunch & Dinner)
 
@@ -137,17 +157,29 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Loaded Potato, Egg Whites and Canned Green Beans](mains/loaded-potato-egg-whites-and-canned-green-beans.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.492 g | 0.32 g | 1 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M3 |
 | [Sweet-and-Sour Rice Noodles with Egg-White Ribbons](mains/sweet-and-sour-rice-noodles-with-egg-white-ribbons.md) | meal (limit ≤ 3 g) | ✅ 1.545 g | 0.30 g | 0 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M4 |
 | [Cod, Potatoes and Zucchini](mains/cod-potatoes-and-zucchini.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.625 g | 0.37 g | 64 mg | entire recipe; no extras | Agent A (A51–A53, v2), cod-potato-zucchini |
+| [Loaded Baked Potato Dinner](mains/loaded-baked-potato-dinner.md) | meal (limit ≤ 3 g) | ✅ 1.684 g | 0.34 g | 9 mg | 1 large potato + toppings + green beans | Agent B (B17, v2) |
+| [Lemon-Dill Baked Cod with Roasted Potatoes & Green Beans](mains/lemon-dill-baked-cod-with-roasted-potatoes-and-green-beans.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.972 g | 0.43 g | 73 mg | whole plate | Agent B (B17, v2) |
+| [Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce](mains/oven-fish-and-chips-with-peas-and-yogurt-tartar-sauce.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.170 g | 0.45 g | 94 mg | whole plate | Agent B (B17, v2) |
 | [Tomato-Lentil Rice Supper](mains/tomato-lentil-rice-supper.md) | meal (limit ≤ 3 g) | ✅ 2.210 g | 0.37 g | 0 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M2 |
+| [Blackened Pollock with Rice & Sweet Corn](mains/blackened-pollock-with-rice-and-sweet-corn.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.233 g | 0.42 g | 69 mg | whole plate | Agent B (B17, v2) |
+| [Black Bean & Sweet Potato Corn-Tortilla Tacos](mains/black-bean-and-sweet-potato-corn-tortilla-tacos.md) | meal (limit ≤ 3 g) | ✅ 2.270 g | 0.41 g | 6 mg | 2 tacos | Agent B (B17, v2) |
 | [Sweet-Potato Pinto Rice Bowl](mains/sweet-potato-pinto-rice-bowl.md) | meal (limit ≤ 3 g) | ✅ 2.323 g | n/a g | 0 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M6 |
+| [Ginger Scallop & Vegetable Rice (no oil)](mains/ginger-scallop-and-vegetable-rice.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.329 g | 0.51 g | 36 mg | 1 large bowl | Agent B (B17, v2) |
 | [Tilapia Sweet Potato Tomato Bowl](mains/tilapia-sweet-potato-tomato-bowl.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.461 g ⚠️ | 0.78 g | 55 mg | entire recipe; no extras | Agent A (A51–A53, v2), tilapia-sweet-potato-tomato |
 | [White Bean Cumin Rice with Tomato](mains/white-bean-cumin-rice-with-tomato.md) | meal (limit ≤ 3 g) | ✅ 2.528 g ⚠️ | 0.48 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), white-bean-cumin-rice |
 | [White Bean Tomato-Zucchini Pasta](mains/white-bean-tomato-zucchini-pasta.md) | meal (limit ≤ 3 g) | ✅ 2.550 g ⚠️ | 0.43 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), white-bean-tomato-zucchini-pasta |
+| [Turkey Breast & Sweet Potato Sheet-Pan Supper](mains/turkey-breast-and-sweet-potato-sheet-pan-supper.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.677 g ⚠️ | 0.47 g | 48 mg | whole plate | Agent B (B17, v2) |
+| [Pork Tenderloin with Cinnamon Apples & Roasted Red Potatoes](mains/pork-tenderloin-with-cinnamon-apples-and-roasted-red-potatoe.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.741 g ⚠️ | 0.82 g | 65 mg | whole plate | Agent B (B17, v2) |
 | [Creamy Canned-Spinach Mushroom Pasta](mains/creamy-canned-spinach-mushroom-pasta.md) | meal (limit ≤ 3 g) | ✅ 2.791 g ⚠️ | 0.44 g | 4 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M5 |
 | [Portable Lemon Pasta, Pinto and Cucumber Lunch](mains/portable-lemon-pasta-pinto-and-cucumber-lunch.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.800 g ⚠️ | n/a g | 1 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M9 |
 | [Tofu Vegetable Rice Bowl](mains/tofu-vegetable-rice-bowl.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.813 g ⚠️ | 0.47 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), tofu-vegetable-rice-bowl |
 | [Tomato-Zucchini Pasta with Egg-White Ribbons](mains/tomato-zucchini-pasta-with-egg-white-ribbons.md) | meal (limit ≤ 3 g) | ✅ 2.814 g ⚠️ | 0.37 g | 0 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M1 |
+| [Lentil Bolognese Spaghetti](mains/lentil-bolognese-spaghetti.md) | meal (limit ≤ 3 g) | ✅ 2.835 g ⚠️ | 0.38 g | 4 mg | ~2 cups (1/4 of batch) | Agent B (B17, v2) |
+| [Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing](mains/tuna-pasta-salad-with-lemon-dill-greek-yogurt-dressing.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.841 g ⚠️ | 0.51 g | 46 mg | ~2 cups | Agent B (B17, v2) |
+| [Garlic Shrimp Marinara Spaghetti](mains/garlic-shrimp-marinara-spaghetti.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.863 g ⚠️ | 0.52 g | 126 mg | 1 large plate | Agent B (B17, v2) |
 | [Chicken Rice and Vegetables](mains/chicken-rice-and-vegetables.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.868 g ⚠️ | 0.54 g | 45 mg | entire recipe; no extras | Agent A (A51–A53, v2), chicken-rice-vegetables |
 | [Tuna Tomato Potato Zucchini Plate](mains/tuna-tomato-potato-zucchini-plate.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.869 g ⚠️ | 0.55 g | 36 mg | entire recipe; no extras | Agent A (A51–A53, v2), tuna-tomato-potato-zucchini |
+| [Chicken Fajita Rice Bowl](mains/chicken-fajita-rice-bowl.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.913 g ⚠️ | 0.59 g | 55 mg | 1 large bowl | Agent B (B17, v2) |
 | [Tuna Tomato Zucchini Pasta](mains/tuna-tomato-zucchini-pasta.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.917 g ⚠️ | 0.50 g | 36 mg | entire recipe; no extras | Agent A (A51–A53, v2), tuna-tomato-zucchini-pasta |
 
 ## Sides & Salads
@@ -251,10 +283,18 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Skim Yogurt Peach Parfait with Corn Flakes](snacks/skim-yogurt-peach-parfait-corn-flakes.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.313 g | 0.16 g | 2 mg | 1 parfait | Agent B (B3–B8) |
 | [Cinnamon Baked Apple Chips](snacks/cinnamon-baked-apple-chips.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.317 g | 0.05 g | 0 mg | ~1/2 cup chips (from 1 apple) | Agent B (B3–B8) |
 | [Layered Bean Dip](snacks/fat-free-layered-bean-dip.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.340 g | 0.07 g | 1 mg | ≈ ⅓ cup dip | Agent B (B2) |
+| [Mandarin Cottage-Cheese Cup](snacks/mandarin-cottage-cheese-cup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.355 g | 0.19 g | 8 mg | 1 cup | Agent B (B17, v2) |
 | [Cucumber Sticks with Counted Lemon-Yogurt Dip](snacks/cucumber-sticks-with-counted-lemon-yogurt-dip.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.357 g | 0.18 g | 2 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-S2 |
 | [Peach-Ripple Greek Yogurt Cup](snacks/peach-ripple-yogurt-cup.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.424 g | 0.22 g | 9 mg | 1 bowl | Agent D (D2) (Recipe 3) |
 | [Frozen Grapes & Mango Cup](snacks/frozen-grapes-and-mango-cup.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.570 g | 0.16 g | 0 mg | 1 1/2 cups | Agent B (B3–B8) |
 | [Egg-White Potato Tomato Bowl](snacks/egg-white-potato-tomato-bowl.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.590 g | 0.07 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), egg-white-potato-tomato-bowl |
+| [Apple Slices with Maple-Cinnamon Yogurt Dip](snacks/apple-slices-with-maple-cinnamon-yogurt-dip.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.647 g | 0.15 g | 4 mg | 1 apple + 1/3 cup dip | Agent B (B17, v2) |
+| [Cucumber-Tomato Salad with Fat-Free Italian](snacks/cucumber-tomato-salad-with-fat-free-italian.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.695 g | 0.19 g | 1 mg | ~1 1/2 cups | Agent B (B17, v2) |
+| [Rice Cakes with Fat-Free Cream Cheese & Jam](snacks/rice-cakes-with-fat-free-cream-cheese-and-jam.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.714 g | 0.23 g | 2 mg | 2 rice cakes | Agent B (B17, v2) |
+| [Cinnamon-Sugar Air-Popped Popcorn](snacks/cinnamon-sugar-air-popped-popcorn.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.821 g ⚠️ | 0.12 g | 0 mg | ~2 1/2 cups popped | Agent B (B17, v2) |
+| [Baked Corn-Tortilla Chips with Salsa](snacks/baked-corn-tortilla-chips-with-salsa.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.850 g ⚠️ | 0.13 g | 0 mg | 8 chips + 1/4 cup salsa | Agent B (B17, v2) |
+| [Pretzels with Honey-Mustard Yogurt Dip](snacks/pretzels-with-honey-mustard-yogurt-dip.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.901 g ⚠️ | 0.14 g | 2 mg | ~3/4 oz pretzels + 3 Tbsp dip | Agent B (B17, v2) |
+| [Tomato & Dried-Basil Bruschetta](snacks/tomato-and-dried-basil-bruschetta.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.904 g ⚠️ | 0.19 g | n/a mg | 2 small toasts | Agent B (B17, v2) |
 
 ## Desserts
 
@@ -293,20 +333,25 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Cinnamon Baked Apples](desserts/cinnamon-baked-apples.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.222 g | 0.05 g | 0 mg | ½ cup | Agent A (A5) (A5 #4) + Agent C (C2) (Recipe 9) |
 | [Cinnamon-Raisin Skim-Milk Rice Pudding](desserts/cinnamon-raisin-rice-pudding.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.223 g | 0.10 g | 2 mg | ~2/3 cup | Agent B (B3–B8) |
 | [Apple-Cranberry Corn-Flake Crisp](desserts/apple-cranberry-cornflake-crisp.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.230 g | 0.03 g | 0 mg | 1/4 of the dish | Agent D (D19) |
+| [Warm Cinnamon Baked Pear with Fat-Free Ice Cream](desserts/warm-cinnamon-baked-pear-with-fat-free-ice-cream.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.244 g | 0.04 g | 0 mg | 1 pear + 1/2 cup ice cream | Agent B (B17, v2) |
 | [Angel Food Cake (boxed mix) with Warm Berry Compote](desserts/boxed-angel-food-cake-berry-compote.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.263 g | 0.03 g | 0 mg | 1 slice + ≈ 3 Tbsp compote | Agent B (B2) |
 | [Peach-Blueberry Crisp with Corn-Flake Topping (no butter)](desserts/peach-blueberry-crisp.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.263 g | 0.02 g | 0 mg | ~2/3 cup | Agent B (B3–B8) |
 | [Crustless Pumpkin Pie (no yolk, no cream)](desserts/crustless-pumpkin-pie.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.277 g | 0.14 g | 2 mg | 1/8 pie | Agent B (B3–B8) |
 | [Cinnamon-Molasses Baked Apples](desserts/cinnamon-molasses-baked-apples.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.317 g | 0.05 g | 0 mg | 1 apple + syrup | Agent B (B12/B14, batches 5–6) |
 | [Warm Apple-Vanilla Skim Pudding](desserts/warm-apple-vanilla-skim-pudding.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.332 g | 0.12 g | 3 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-S1 |
+| [Angel Food Cake with Peaches & Vanilla Yogurt Cream](desserts/angel-food-cake-with-peaches-and-vanilla-yogurt-cream.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.343 g | 0.07 g | 2 mg | 1 slice + topping | Agent B (B17, v2) |
 | [Banana-Strawberry 'Nice Cream'](desserts/banana-berry-nice-cream.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.347 g | 0.11 g | 1 mg | ½ cup (≈ 130 g) | Agent C (C2) (Recipe 8, plain alternative) |
 | [Dark Cocoa Vanilla Pudding](desserts/dark-cocoa-vanilla-pudding.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.373 g | 0.23 g | 2 mg | 1/4 of the recipe | Agent D (D33, v2), D-v2-01 |
 | [Cooked Mango-Pineapple Sorbet](desserts/mango-pineapple-sorbet.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.380 g | 0.08 g | 0 mg | ½ cup | Agent B (B2) |
 | [Mango-Lime Sorbet](desserts/mango-lime-sorbet.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.465 g | 0.11 g | 0 mg | ~1/2 cup (1/4 of batch) | Agent B (B3–B8) |
 | [Chocolate Pumpkin Yogurt Swirl](desserts/chocolate-pumpkin-yogurt-swirl.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.522 g | 0.30 g | 1 mg | 1/4 of the recipe | Agent D (D33, v2), D-v2-04 |
+| [Fat-Free Banana Split](desserts/fat-free-banana-split.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.523 g | 0.12 g | 0 mg | 1 banana split | Agent B (B17, v2) |
+| [Chocolate Pudding Parfait with Strawberries](desserts/chocolate-pudding-parfait-with-strawberries.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.547 g | 0.01 g | 1 mg | 1 parfait | Agent B (B17, v2) |
 | [Chocolate Banana Baked Custard](desserts/chocolate-banana-baked-custard.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.567 g | 0.26 g | 2 mg | 1/4 of the recipe | Agent D (D33, v2), D-v2-06 |
 | [Pineapple-Oat Crumble Cups](desserts/pineapple-oat-crumble-cups.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.593 g | 0.07 g | 0 mg | 1/4 of the recipe | Agent D (D33, v2), D-v2-05 |
 | [Warm Almond-Ginger Pears](desserts/warm-almond-ginger-pears.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.673 g | 0.06 g | 0 mg | 1/4 of the recipe | Agent D (D33, v2), D-v2-07 |
 | [Small Vanilla Celebration Cake with One Whole Egg](desserts/small-vanilla-celebration-cake-with-one-whole-egg.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.694 g | 0.22 g | 24 mg | 1/8 of the recipe | Agent D (D33, v2), D-v2-03 |
+| [Frozen Banana-Cocoa 'Nice Cream'](desserts/frozen-banana-cocoa-nice-cream.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.837 g ⚠️ | 0.39 g | 1 mg | ~3/4 cup | Agent B (B17, v2) |
 | [Apple, Oat and Almond Crisp](desserts/apple-oat-and-almond-crisp.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.961 g ⚠️ | 0.12 g | 0 mg | 1/4 of the recipe | Agent D (D33, v2), D-v2-02 |
 
 ## Drinks
@@ -328,6 +373,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Strawberry Milk Breakfast Shake](drinks/strawberry-milk-breakfast-shake.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.329 g | 0.10 g | 3 mg | ≈ 1 cup | Agent E variant of Agent C's C-B3 (C3, v2) |
 | [Skim Strawberry-Banana Smoothie](drinks/skim-strawberry-banana-smoothie.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.392 g | 0.14 g | 2 mg | 1 1/4 cups | Agent B (B3–B8) |
 | [Summer Breeze Smoothie (NHLBI, recalculated)](drinks/summer-breeze-smoothie.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.406 g | 0.15 g | 2 mg | ≈ 1 cup | Agent B (B2) |
+| [Peach-Banana Yogurt Smoothie](drinks/peach-banana-yogurt-smoothie.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.564 g | 0.21 g | 5 mg | ~1 1/2 cups | Agent B (B17, v2) |
 | [Single-Serve Cocoa Vanilla Milk](drinks/single-serve-cocoa-vanilla-milk.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.572 g | 0.35 g | 4 mg | 1 portion (whole recipe) | Agent D (D33, v2), D-v2-08 |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

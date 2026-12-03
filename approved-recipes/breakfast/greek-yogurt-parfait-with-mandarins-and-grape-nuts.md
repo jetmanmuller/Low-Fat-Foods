@@ -1,0 +1,59 @@
+# Greek Yogurt Parfait with Mandarins & Grape-Nuts
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.243 g total fat** per serving · saturated fat 0.30 g · cholesterol 8.5 mg
+
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+
+| | |
+|---|---|
+| **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
+| **Servings** | 1 — 1 parfait |
+| **One serving is** | 1/1 of the whole batch (≈ 331 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 1.76 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Proposed by** | Agent B (B17, v2) |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 6 oz nonfat Greek yogurt (170 g) (53%), 1/4 cup cereals ready-to-eat (44%), 1/2 cup canned tangerines (3%) |
+
+## Ingredients
+
+- 6 oz nonfat Greek yogurt (170 g) 🟡
+- 1/2 cup canned tangerines, (mandarin oranges) (124 g)
+- 1/4 cup cereals ready-to-eat, post (30 g)
+- 1 tsp honey (7 g) 🟡
+
+## Method
+
+1. Layer the yogurt, drained mandarins and cereal in a glass and drizzle with the honey. Eat right away so the cereal stays crunchy.
+
+## Notes
+
+- Proposer's double-check notes: nonfat Greek yogurt: live cultures (same question) · honey: raw or unpasteurized honey is often restricted with low white-cell counts; buy commercial pasteurized
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 6 oz nonfat Greek yogurt (170 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+- 1 tsp honey (7 g) — other ingredient: raw/unpasteurized honey is a common neutropenia exclusion — buy pasteurized
+
+Handling:
+
+- **Honey:** commercially pasteurized honey only (check the label). Raw or unpasteurized honey is out.
+- **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 6 oz nonfat Greek yogurt (170 g) | 170.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.663 |
+| 1/2 cup canned tangerines, (mandarin oranges) (124 g) | 124.0 | Tangerines, (mandarin oranges), canned, juice pack (`09219`) | 0.03 | 0.037 |
+| 1/4 cup cereals ready-to-eat, post (30 g) | 30.0 | Cereals ready-to-eat, POST, GRAPE-NUTS Cereal (`08038`) | 1.81 | 0.543 |
+| 1 tsp honey (7 g) | 7.0 | Honey (`19296`) | 0.00 | 0.000 |
+| **Whole batch** | **331** | | | **1.243** |
+| **Per serving (÷ 1)** | **≈ 331** | | | **1.243** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.
