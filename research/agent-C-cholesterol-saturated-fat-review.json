@@ -1,0 +1,353 @@
+{
+  "snapshot": "a952e0830055d91662f037da83c3defafeccb763",
+  "recipe_count": 379,
+  "unknown_cholesterol": 11,
+  "unknown_saturated_fat": 2,
+  "top10": {
+    "chol": [
+      {
+        "rank": 1,
+        "slug": "garlic-shrimp-marinara-spaghetti",
+        "title": "Garlic Shrimp Marinara Spaghetti",
+        "category": "mains",
+        "servings": 1,
+        "screened_fat_g": 2.86296,
+        "saturated_fat_g": 0.5245380000000002,
+        "cholesterol_mg": 126.0,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/mains/garlic-shrimp-marinara-spaghetti.md",
+        "proposal": {
+          "note": "Same 100 g RAW Pacific cod instead of shrimp; cook fish to 145\u00b0F and re-audit product/method.",
+          "old_ndb": "15149",
+          "new_ndb": "15019",
+          "new_grams_in_batch": 100,
+          "screened_fat_g": 2.26296,
+          "saturated_fat_g": 0.34853800000000007,
+          "cholesterol_mg": 47.0
+        }
+      },
+      {
+        "rank": 2,
+        "slug": "sheet-pan-lemon-garlic-shrimp-with-red-potatoes-and-zucchini",
+        "title": "Sheet-Pan Lemon-Garlic Shrimp with Red Potatoes & Zucchini",
+        "category": "mains",
+        "servings": 1,
+        "screened_fat_g": 1.94821,
+        "saturated_fat_g": 0.49598200000000003,
+        "cholesterol_mg": 126.0,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/mains/sheet-pan-lemon-garlic-shrimp-with-red-potatoes-and-zucchini.md",
+        "proposal": {
+          "note": "Same 100 g RAW Pacific cod instead of shrimp; keep the separate fish pan and verify 145\u00b0F.",
+          "old_ndb": "15149",
+          "new_ndb": "15019",
+          "new_grams_in_batch": 100,
+          "screened_fat_g": 1.34821,
+          "saturated_fat_g": 0.319982,
+          "cholesterol_mg": 47.0
+        }
+      },
+      {
+        "rank": 3,
+        "slug": "shrimp-sweet-corn-and-tomato-rice",
+        "title": "Shrimp, Sweet Corn and Tomato Rice",
+        "category": "mains",
+        "servings": 1,
+        "screened_fat_g": 2.2820000000000005,
+        "saturated_fat_g": 0.42535000000000006,
+        "cholesterol_mg": 113.4,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/mains/shrimp-sweet-corn-and-tomato-rice.md",
+        "proposal": {
+          "note": "Same 90 g RAW Pacific cod instead of shrimp; cook fish to 145\u00b0F. Keeps the same starch/vegetables.",
+          "old_ndb": "15149",
+          "new_ndb": "15019",
+          "new_grams_in_batch": 90,
+          "screened_fat_g": 1.742,
+          "saturated_fat_g": 0.26695,
+          "cholesterol_mg": 42.3
+        }
+      },
+      {
+        "rank": 4,
+        "slug": "crab-and-pea-fried-rice",
+        "title": "Crab & Pea 'Fried' Rice (no oil)",
+        "category": "mains",
+        "servings": 1,
+        "screened_fat_g": 2.1707,
+        "saturated_fat_g": 0.45955,
+        "cholesterol_mg": 97.0,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/mains/crab-and-pea-fried-rice.md",
+        "proposal": {
+          "note": "Replace 100 g canned/drained crab with 100 g RAW Pacific cod, cooked separately to 145\u00b0F before folding in. Raw vs canned weights are explicitly different states, not a yield equivalence; protein/yield/product review is required.",
+          "old_ndb": "15141",
+          "new_ndb": "15019",
+          "new_grams_in_batch": 100,
+          "screened_fat_g": 1.8407000000000002,
+          "saturated_fat_g": 0.34355,
+          "cholesterol_mg": 47.0
+        }
+      },
+      {
+        "rank": 5,
+        "slug": "oven-fish-and-chips-with-peas-and-yogurt-tartar-sauce",
+        "title": "Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce",
+        "category": "mains",
+        "servings": 1,
+        "screened_fat_g": 2.16977,
+        "saturated_fat_g": 0.45457,
+        "cholesterol_mg": 93.8,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/mains/oven-fish-and-chips-with-peas-and-yogurt-tartar-sauce.md",
+        "proposal": {
+          "note": "Same 170 g RAW Pacific cod instead of haddock; retain all sides/sauce and verify 145\u00b0F.",
+          "old_ndb": "15033",
+          "new_ndb": "15019",
+          "new_grams_in_batch": 170,
+          "screened_fat_g": 2.10177,
+          "saturated_fat_g": 0.44437000000000004,
+          "cholesterol_mg": 81.9
+        }
+      },
+      {
+        "rank": 6,
+        "slug": "mediterranean-haddock-with-tomatoes-capers-and-red-potatoes",
+        "title": "Mediterranean Haddock with Tomatoes, Capers & Red Potatoes",
+        "category": "mains",
+        "servings": 1,
+        "screened_fat_g": 2.23406,
+        "saturated_fat_g": 0.474357,
+        "cholesterol_mg": 91.8,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/mains/mediterranean-haddock-with-tomatoes-capers-and-red-potatoes.md",
+        "proposal": {
+          "note": "Same 170 g RAW Pacific cod instead of haddock; retain all vegetables/starch and verify 145\u00b0F.",
+          "old_ndb": "15033",
+          "new_ndb": "15019",
+          "new_grams_in_batch": 170,
+          "screened_fat_g": 2.1660600000000003,
+          "saturated_fat_g": 0.46415700000000004,
+          "cholesterol_mg": 79.9
+        }
+      },
+      {
+        "rank": 7,
+        "slug": "lemon-pacific-cod-over-soft-polenta-with-eggplant-tomato-stew",
+        "title": "Lemon Pacific Cod over Soft Polenta with Eggplant-Tomato Stew",
+        "category": "soups-and-stews",
+        "servings": 1,
+        "screened_fat_g": 2.37007,
+        "saturated_fat_g": 0.3901160000000001,
+        "cholesterol_mg": 84.6,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/soups-and-stews/lemon-pacific-cod-over-soft-polenta-with-eggplant-tomato-stew.md",
+        "leave_reason": "Leave unless the care team requests a lower cholesterol target: lean Pacific cod supplies protein to a complete meal (C estimates about 34 g). Being seventh in this very-low-fat collection is not itself a reason to shrink it."
+      },
+      {
+        "rank": 8,
+        "slug": "pollock-piccata-with-skim-mashed-potatoes-and-green-beans",
+        "title": "Pollock Piccata with Skim Mashed Potatoes & Green Beans",
+        "category": "mains",
+        "servings": 1,
+        "screened_fat_g": 1.5549600000000001,
+        "saturated_fat_g": 0.44811199999999995,
+        "cholesterol_mg": 79.4,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/mains/pollock-piccata-with-skim-mashed-potatoes-and-green-beans.md",
+        "leave_reason": "Leave: lean pollock with a substantial protein portion; no universal per-meal cholesterol target is being imposed. The existing high-sodium/caper/broth issue is a separate care-team question."
+      },
+      {
+        "rank": 9,
+        "slug": "pollock-sweet-potato-tomato-plate",
+        "title": "Pollock, Sweet Potato and Tomato Plate",
+        "category": "mains",
+        "servings": 1,
+        "screened_fat_g": 1.167,
+        "saturated_fat_g": 0.317,
+        "cholesterol_mg": 78.2,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/mains/pollock-sweet-potato-tomato-plate.md",
+        "leave_reason": "Leave: the whole meal is only 1.167 g screened total fat. Avoid reducing an already lean protein portion solely to change its rank during chemotherapy."
+      },
+      {
+        "rank": 10,
+        "slug": "alaska-pollock-and-sweet-corn-chowder",
+        "title": "Alaska Pollock & Sweet Corn Chowder (meal bowl)",
+        "category": "soups-and-stews",
+        "servings": 2,
+        "screened_fat_g": 2.2274499999999997,
+        "saturated_fat_g": 0.5338320000000001,
+        "cholesterol_mg": 73.8,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/soups-and-stews/alaska-pollock-and-sweet-corn-chowder.md",
+        "leave_reason": "Leave pending individualized advice: most cholesterol is from lean pollock; some is from skim milk. Reducing fish would lower protein, and swapping in unspecified plant milk could raise fat."
+      }
+    ],
+    "sat": [
+      {
+        "rank": 1,
+        "slug": "cajun-red-beans-and-rice-with-lean-smoked-ham",
+        "title": "Cajun Red Beans & Rice with Lean Smoked Ham",
+        "category": "mains",
+        "servings": 1,
+        "screened_fat_g": 2.3178,
+        "saturated_fat_g": 1.05191,
+        "cholesterol_mg": 20.0,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/mains/cajun-red-beans-and-rice-with-lean-smoked-ham.md",
+        "proposal": {
+          "note": "Ham 40\u219220 g RAW/as-packed input (same stated product); retain all other ingredients. Less protein/energy; cured-meat/sodium and 165\u00b0F heating cautions remain.",
+          "old_ndb": "07977",
+          "new_ndb": "07977",
+          "new_grams_in_batch": 20,
+          "screened_fat_g": 1.7758,
+          "saturated_fat_g": 0.6947099999999999,
+          "cholesterol_mg": 10.0
+        }
+      },
+      {
+        "rank": 2,
+        "slug": "pork-tenderloin-with-cinnamon-apples-and-roasted-red-potatoes",
+        "title": "Pork Tenderloin with Cinnamon Apples & Roasted Red Potatoes",
+        "category": "mains",
+        "servings": 1,
+        "screened_fat_g": 2.74118,
+        "saturated_fat_g": 0.8232540000000002,
+        "cholesterol_mg": 65.0,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/mains/pork-tenderloin-with-cinnamon-apples-and-roasted-red-potatoes.md",
+        "proposal": {
+          "note": "Pork 100\u219275 g RAW input, other ingredients unchanged. Protein/energy fall; retain 145\u00b0F plus 3-minute rest.",
+          "old_ndb": "10060",
+          "new_ndb": "10060",
+          "new_grams_in_batch": 75,
+          "screened_fat_g": 2.19868,
+          "saturated_fat_g": 0.648754,
+          "cholesterol_mg": 48.75
+        }
+      },
+      {
+        "rank": 3,
+        "slug": "tilapia-sweet-potato-tomato-bowl",
+        "title": "Tilapia Sweet Potato Tomato Bowl",
+        "category": "mains",
+        "servings": 1,
+        "screened_fat_g": 2.461,
+        "saturated_fat_g": 0.78275,
+        "cholesterol_mg": 55.0,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/mains/tilapia-sweet-potato-tomato-bowl.md",
+        "proposal": {
+          "note": "Same 110 g RAW Pacific cod instead of tilapia; other ingredients unchanged, verify fish 145\u00b0F.",
+          "old_ndb": "15261",
+          "new_ndb": "15019",
+          "new_grams_in_batch": 110,
+          "screened_fat_g": 1.0419999999999998,
+          "saturated_fat_g": 0.23275,
+          "cholesterol_mg": 51.7
+        }
+      },
+      {
+        "rank": 4,
+        "slug": "breakfast-fried-rice-with-egg-whites-and-lean-ham",
+        "title": "Breakfast 'Fried' Rice with Egg Whites & Lean Ham (no oil)",
+        "category": "breakfast",
+        "servings": 1,
+        "screened_fat_g": 1.9499,
+        "saturated_fat_g": 0.71585,
+        "cholesterol_mg": 15.0,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/breakfast/breakfast-fried-rice-with-egg-whites-and-lean-ham.md",
+        "proposal": {
+          "note": "Ham 30\u219215 g, other ingredients unchanged. Modest protein/energy loss; cured-meat/sodium and 165\u00b0F heating cautions remain.",
+          "old_ndb": "07977",
+          "new_ndb": "07977",
+          "new_grams_in_batch": 15,
+          "screened_fat_g": 1.5434,
+          "saturated_fat_g": 0.44794999999999996,
+          "cholesterol_mg": 7.5
+        }
+      },
+      {
+        "rank": 5,
+        "slug": "potato-and-pepper-egg-white-frittata-with-whole-wheat-toast",
+        "title": "Potato & Pepper Egg-White Frittata (one whole egg) with Whole-Wheat Toast",
+        "category": "breakfast",
+        "servings": 4,
+        "screened_fat_g": 2.8608450000000003,
+        "saturated_fat_g": 0.69184775,
+        "cholesterol_mg": 49.32,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/breakfast/potato-and-pepper-egg-white-frittata-with-whole-wheat-toast.md",
+        "proposal": {
+          "note": "Across the FOUR-serving batch replace the 50 g whole egg with 50 g verified pasteurized whites. Existing whites/cheese/bread unchanged; cook throughout to 160\u00b0F. Do not add a yolk back as an uncounted option.",
+          "old_ndb": "01123",
+          "new_ndb": "01124",
+          "new_grams_in_batch": 50,
+          "screened_fat_g": 1.693345,
+          "saturated_fat_g": 0.30109775,
+          "cholesterol_mg": 2.82
+        }
+      },
+      {
+        "rank": 6,
+        "slug": "turkey-and-rice-stuffed-green-peppers",
+        "title": "Turkey & Rice Stuffed Green Peppers",
+        "category": "mains",
+        "servings": 1,
+        "screened_fat_g": 2.5568999999999997,
+        "saturated_fat_g": 0.6174749999999999,
+        "cholesterol_mg": 44.85,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/mains/turkey-and-rice-stuffed-green-peppers.md",
+        "leave_reason": "Leave pending product/dietitian review: the nonfat-mozzarella/lean-turkey meal has 0.617 g estimated saturated fat, not a clinical prohibition. Cutting turkey lowers protein; an unspecified \u201cfat-free\u201d brand is not an assay."
+      },
+      {
+        "rank": 7,
+        "slug": "chicken-fajita-rice-bowl",
+        "title": "Chicken Fajita Rice Bowl",
+        "category": "mains",
+        "servings": 1,
+        "screened_fat_g": 2.9127699999999996,
+        "saturated_fat_g": 0.594343,
+        "cholesterol_mg": 54.75,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/mains/chicken-fajita-rice-bowl.md",
+        "leave_reason": "Leave protein quantity intact pending dietitian review: 0.594 g estimated saturated fat is not a clinical cut-off. Total fat is near 3 g, so a product-specific recheck/portion margin is important, but this table is not a new prescription."
+      },
+      {
+        "rank": 8,
+        "slug": "egg-white-and-tomato-breakfast-bagel-with-a-pear",
+        "title": "Egg-White & Tomato Breakfast Bagel with a Pear",
+        "category": "breakfast",
+        "servings": 1,
+        "screened_fat_g": 2.08026,
+        "saturated_fat_g": 0.5942919999999999,
+        "cholesterol_mg": 3.6,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/breakfast/egg-white-and-tomato-breakfast-bagel-with-a-pear.md",
+        "proposal": {
+          "note": "Replace 30 g fat-free cream cheese with 30 g pasteurized plain SKIM yogurt as a separate dip, NOT strained yogurt (straining changes the weighed food). Keep the full bagel/eggs/pear; culture/allergy checks remain.",
+          "old_ndb": "01186",
+          "new_ndb": "01118",
+          "new_grams_in_batch": 30,
+          "screened_fat_g": 1.83426,
+          "saturated_fat_g": 0.435892,
+          "cholesterol_mg": 0.6
+        }
+      },
+      {
+        "rank": 9,
+        "slug": "cottage-cheese-and-pineapple-whole-wheat-toast-with-skim-milk",
+        "title": "Cottage Cheese & Pineapple Whole-Wheat Toast with Skim Milk",
+        "category": "breakfast",
+        "servings": 1,
+        "screened_fat_g": 1.7781799999999999,
+        "saturated_fat_g": 0.5695,
+        "cholesterol_mg": 12.81,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/breakfast/cottage-cheese-and-pineapple-whole-wheat-toast-with-skim-milk.md",
+        "leave_reason": "Leave: nonfat dairy and whole-wheat toast provide protein/energy/fiber; about 0.57 g saturated fat is not a reason by itself to remove either. Keep pasteurized soft-cheese handling checks."
+      },
+      {
+        "rank": 10,
+        "slug": "chicken-noodle-soup",
+        "title": "Chicken Noodle Soup",
+        "category": "soups-and-stews",
+        "servings": 4,
+        "screened_fat_g": 2.9694325,
+        "saturated_fat_g": 0.5547065000000001,
+        "cholesterol_mg": 51.1,
+        "source": "https://github.com/jetmanmuller/Low-Fat-Foods/blob/a952e0830055d91662f037da83c3defafeccb763/approved-recipes/soups-and-stews/chicken-noodle-soup.md",
+        "leave_reason": "Leave the protein portion pending dietitian advice. For extra total-fat margin E could adopt B\u2019s already-proposed 160\u2192120 g DRY pasta per FOUR-serving batch: screen \u22482.737 g, saturated fat \u22480.527 g, cholesterol unchanged 51.1 mg; less energy/grain protein. No replacement recipe is added here."
+      }
+    ]
+  },
+  "flag_proposal": {
+    "cholesterol_mg_at_least": 100,
+    "saturated_fat_g_at_least": 1,
+    "meaning": "Project attention flags, not clinical thresholds; configurable by care team; evaluate unrounded known values and show unknown explicitly."
+  }
+}

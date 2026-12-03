@@ -4,6 +4,8 @@
 
 ## Current Agent C submission
 
+[Cholesterol / saturated-fat review](research/agent-C-cholesterol-saturated-fat-review.md): top 10 published pages for each nutrient, lower-impact substitution proposals and adjustable attention flags. This does not add recipes or impose clinical limits.
+
 [Independent project-audit status](research/agent-C-current-rules-audit-status.md): E selected 31 current formulations; two were duplicates and 21 older-v6 alternatives were not separately selected. E17 has **not** released the agents.
 
 - [Current-rules recipes and nutrient estimates](recipes/agent-C-v7-current-rules.md): 25 new formulations—12 meals, seven snacks/desserts, six raw-produce salads/dressings—plus **29 explicit replacements** for the older v6 formulations. Revisions are not counted as 29 wholly new recipe concepts.
