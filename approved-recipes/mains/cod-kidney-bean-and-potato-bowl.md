@@ -28,7 +28,7 @@
 
 ## Method
 
-1. Simmer diced potato, tomato and garlic until tender; add the measured canned kidney beans and liquid and heat through. Bake raw cod separately until its thickest part reaches 145 F; add all fish to the vegetables.
+1. Simmer diced potato, tomato and garlic until tender; add the measured canned kidney beans and liquid and heat through. Bake raw cod separately until its thickest part reaches 145 °F; add all fish to the vegetables.
 
 ## Notes
 

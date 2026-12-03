@@ -28,7 +28,7 @@
 
 ## Method
 
-1. Simmer diced potato, zucchini, onion and garlic in measured water until tender. Separately bake cod without oil until 145 F by thermometer. Serve with all vegetables and liquid.
+1. Simmer diced potato, zucchini, onion and garlic in measured water until tender. Separately bake cod without oil until 145 °F by thermometer. Serve with all vegetables and liquid.
 
 ## Notes
 

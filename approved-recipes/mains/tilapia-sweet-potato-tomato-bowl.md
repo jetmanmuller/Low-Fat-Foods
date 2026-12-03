@@ -30,7 +30,7 @@
 
 ## Method
 
-1. Simmer diced sweet potato, tomato, zucchini and garlic in measured water until tender. Separately bake tilapia to 145 F on a food thermometer; serve all together.
+1. Simmer diced sweet potato, tomato, zucchini and garlic in measured water until tender. Separately bake tilapia to 145 °F on a food thermometer; serve all together.
 
 ## Notes
 

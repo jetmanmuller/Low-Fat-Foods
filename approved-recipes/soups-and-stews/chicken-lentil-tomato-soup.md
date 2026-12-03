@@ -31,7 +31,7 @@
 
 ## Method
 
-1. Simmer rinsed lentils and washed chopped vegetables in water until tender. Separately cook chicken to 165 F by thermometer, using clean utensils; add all chicken to hot soup.
+1. Simmer rinsed lentils and washed chopped vegetables in water until tender. Separately cook chicken to 165 °F by thermometer, using clean utensils; add all chicken to hot soup.
 
 ## Notes
 

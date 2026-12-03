@@ -29,7 +29,7 @@
 
 ## Method
 
-1. Simmer rice and diced vegetables in measured water until cooked. Separately cook chicken without oil to 165 F by thermometer. Eat whole amount.
+1. Simmer rice and diced vegetables in measured water until cooked. Separately cook chicken without oil to 165 °F by thermometer. Eat whole amount.
 
 ## Notes
 

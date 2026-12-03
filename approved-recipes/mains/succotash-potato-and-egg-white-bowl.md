@@ -27,7 +27,7 @@
 
 ## Method
 
-1. Simmer diced potato and onion in water until tender. Add the entire measured canned succotash including its liquid; heat through. Stir in pasteurized liquid egg whites and cook until the dish reaches 160 F throughout, using a food thermometer.
+1. Simmer diced potato and onion in water until tender. Add the entire measured canned succotash including its liquid; heat through. Stir in pasteurized liquid egg whites and cook until the dish reaches 160 °F throughout, using a food thermometer.
 
 ## Label checks (when shopping)
 

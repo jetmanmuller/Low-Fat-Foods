@@ -27,7 +27,7 @@
 
 ## Method
 
-1. Scrub and rinse whole sweet potato and tomato, dice and simmer with chopped onion until tender. Bake Alaska pollock separately to 145 F in the thickest part, measured by thermometer; serve with all the vegetables and cooking liquid.
+1. Scrub and rinse whole sweet potato and tomato, dice and simmer with chopped onion until tender. Bake Alaska pollock separately to 145 °F in the thickest part, measured by thermometer; serve with all the vegetables and cooking liquid.
 
 ## Notes
 

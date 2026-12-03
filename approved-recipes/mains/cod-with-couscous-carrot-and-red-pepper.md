@@ -28,7 +28,7 @@
 
 ## Method
 
-1. Scrub and wash whole carrot and pepper, chop and simmer with garlic in some of the measured water until tender. Bring remaining measured water to a boil, add dry couscous, cover and let stand as the package directs. Bake cod separately until 145 F in its thickest part, measured by thermometer. Serve all fish, couscous, vegetables and cooking liquid.
+1. Scrub and wash whole carrot and pepper, chop and simmer with garlic in some of the measured water until tender. Bring remaining measured water to a boil, add dry couscous, cover and let stand as the package directs. Bake cod separately until 145 °F in its thickest part, measured by thermometer. Serve all fish, couscous, vegetables and cooking liquid.
 
 ## Notes
 

@@ -26,7 +26,7 @@
 
 ## Method
 
-1. Simmer diced potato and tomato until tender, add pasteurized egg white and cook until dish reaches 160 F by thermometer.
+1. Simmer diced potato and tomato until tender, add pasteurized egg white and cook until dish reaches 160 °F by thermometer.
 
 ## Label checks (when shopping)
 
@@ -34,7 +34,7 @@
 
 ## Notes
 
-- Proposer's double-check notes: egg product pasteurization, 160 F and actual composition · tomato acidity
+- Proposer's double-check notes: egg product pasteurization, 160 °F and actual composition · tomato acidity
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
