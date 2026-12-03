@@ -1,6 +1,6 @@
 # Cajun Red Beans & Rice with Lean Smoked Ham
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `35025d1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `28c26fd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -42,7 +42,7 @@
 ## Notes
 
 - Proposer's double-check notes: processed meat (deli or cured): sodium and processing; heat until steaming (165 °F)
-- **Lower-saturated-fat option (C36, E-verified):** use 20 g of the same extra-lean ham in place of 40 g. Per serving it then comes to **1.776 g fat, 0.695 g saturated fat and 10 mg cholesterol**. Protein drops by about 4 g.
+- **Lower-saturated-fat option (C36, E-verified):** use 20 g of the same extra-lean ham in place of 40 g. Per serving it then comes to **1.776 g fat, 0.695 g saturated fat and 10 mg cholesterol**. Protein drops by about 4 g (to about 15.5 g) and energy by about 28 kcal (C42), so it is not protein-equivalent.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

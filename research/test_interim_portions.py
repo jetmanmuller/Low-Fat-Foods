@@ -17,9 +17,15 @@ class InterimPortionTests(unittest.TestCase):
             count += 1
             n = int(m[1])
             with self.subTest(page=page):
-                self.assertIn(f'1/{n} of the whole batch (by finished weight', text)
-                self.assertRegex(text, r'\*\*How to portion[^\n]*')
-                self.assertRegex(text, rf'\*\*How to portion[^\n]*(?:1/{n}|into {n} equal portions)')
+                if page.name == 'balsamic-citrus-vegetable-marinade.md':
+                    self.assertIn('1/6 of the mixed marinade', text)
+                    self.assertIn('into 6 equal portions BEFORE it touches', text)
+                elif page.name == 'smoky-split-pea-and-potato-soup-with-whole-wheat-pita.md':
+                    self.assertIn('1/2 of the cooked soup by weight + 1/2 pita (32 g)', text)
+                    self.assertIn('Weigh the cooked soup alone', text)
+                else:
+                    self.assertIn(f'1/{n} of the whole batch (by finished weight', text)
+                    self.assertRegex(text, rf'\*\*How to portion[^\n]*1/{n}')
                 self.assertNotRegex(text, r'\*\*One serving is\*\* \|[^\n]*≈\s*\d+\s*g')
         self.assertEqual(count, 222)
 

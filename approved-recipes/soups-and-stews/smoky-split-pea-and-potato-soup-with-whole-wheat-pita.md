@@ -1,8 +1,6 @@
 # Smoky Split Pea & Potato Soup (no ham) with Whole-Wheat Pita
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `35025d1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
-
-> ⚠️ **Portion clarification:** Weigh and divide the finished soup alone into 2 equal portions. Serve 32 g (half) of the 64 g pita alongside each portion; do not weigh the pita with the soup. See the recipe’s notes.
+> **Interim v2 snapshot:** Pinned to Agent E commit `28c26fd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -13,8 +11,8 @@
 | | |
 |---|---|
 | **Category** | Soups & Stews — counts as a meal (limit ≤ 3 g) |
-| **Servings** | 2 — about 2 cups soup + 1/2 pita |
-| **One serving is** | 1/2 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Servings** | 2 — 1/2 of the cooked soup by weight + 1/2 pita (32 g) on the side |
+| **One serving is** | 1/2 of the cooked soup by weight + 1/2 pita (32 g) on the side; see **How to portion** under the method (the gram total in the audit table is raw/dry input weight, not a portion size) |
 | **Fat budget left** | 1.16 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B27, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/acaa7ca/research/data/agent-B-v2-recipes.json |
@@ -44,7 +42,7 @@
 4. Mash or blend part of the soup for a thick texture. Stir in the lemon juice and salt and bring back to a boil before serving.
 5. Warm the pita and cut it in half; serve half a pita with each bowl. Divide the soup into 2 equal portions by weight.
 
-**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82/A98/A99):** this makes 2 servings. Weigh the cooked soup alone and serve half of it; serve half of the pita (32 g) on the side, and don't weigh the pita in with the soup. Eating two portions doubles the fat.
 
 ## Notes
 

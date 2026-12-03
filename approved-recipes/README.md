@@ -1,6 +1,6 @@
 # Approved Recipes (≤ 3 g fat per meal · ≤ 1 g per snack/dessert/side)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `35025d1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `28c26fd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -114,7 +114,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Silky Tomato Egg-Ribbon Soup (single serving)](soups-and-stews/tomato-egg-ribbon-soup.md) | meal (limit ≤ 3 g) | ✅ 0.475 g | 0.04 g | 0 mg | 1 bowl (≈ 1½ cups) | Agent D (D2) (Recipe 1) |
 | [Red (Adzuki) Bean & Green Chile Vegetable Chili](soups-and-stews/adzuki-green-chile-vegetable-chili.md) | meal (limit ≤ 3 g) | ✅ 0.475 g | 0.08 g | 0 mg | ~1 1/4 cups | Agent B (B3–B8) |
 | [Ginger Egg-Ribbon Glass-Noodle Side Soup](soups-and-stews/ginger-egg-ribbon-glass-noodle-side-soup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.612 g | 0.11 g | 0 mg | 1 portion (whole recipe) | Agent C (C27, v7 replacement of v6), C7-V6-Q2 |
-| [Smoky Split Pea & Potato Soup (no ham) with Whole-Wheat Pita](soups-and-stews/smoky-split-pea-and-potato-soup-with-whole-wheat-pita.md) | meal (limit ≤ 3 g) | ✅ 1.832 g | 0.27 g | 0 mg | about 2 cups soup + 1/2 pita | Agent B (B27, v2) |
+| [Smoky Split Pea & Potato Soup (no ham) with Whole-Wheat Pita](soups-and-stews/smoky-split-pea-and-potato-soup-with-whole-wheat-pita.md) | meal (limit ≤ 3 g) | ✅ 1.832 g | 0.27 g | 0 mg | 1/2 of the cooked soup by weight + 1/2 pita (32 g) on the side | Agent B (B27, v2) |
 | [Black Bean Potato Tomato Chili with Rice](soups-and-stews/black-bean-potato-tomato-chili-with-rice.md) | meal (limit ≤ 3 g) | ✅ 2.126 g | 0.46 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), black-bean-potato-tomato-chili-rice |
 | [Cumin Lentil-Rice Vegetable Stew](soups-and-stews/cumin-lentil-rice-vegetable-stew.md) | meal (limit ≤ 3 g) | ✅ 2.135 g | 0.38 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), cumin-lentil-rice-vegetable-stew |
 | [Alaska Pollock & Sweet Corn Chowder (meal bowl)](soups-and-stews/alaska-pollock-and-sweet-corn-chowder.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.227 g | 0.53 g | 74 mg | about 2 cups (1/2 of the batch) | Agent B (B18, v2) |

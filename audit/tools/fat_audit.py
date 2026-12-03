@@ -559,6 +559,7 @@ def serving_text(r):
 SERVING_OVERRIDES = {
     "adzuki-bean-rice-bowl-pico": "1/4 of the batch: divide the beans, the rice and the pico each into 4 equal parts",
     "egg-white-garden-scramble": "1 plate (the whole recipe)",
+    "smoky-split-pea-and-potato-soup-with-whole-wheat-pita": "1/2 of the cooked soup by weight + 1/2 pita (32 g) on the side",
     "balsamic-citrus-vegetable-marinade": "1/6 of the mixed marinade (about 1 Tbsp, not a measured yield); the vegetables are counted separately",
 }
 
@@ -620,6 +621,9 @@ DISCLAIMER = (
 
 
 PORTION_OVERRIDES = {
+    "smoky-split-pea-and-potato-soup-with-whole-wheat-pita": (
+        "**How to portion (A82/A98/A99):** this makes 2 servings. Weigh the cooked soup alone and serve half of it; "
+        "serve half of the pita (32 g) on the side, and don't weigh the pita in with the soup. Eating two portions doubles the fat."),
     "balsamic-citrus-vegetable-marinade": (
         "**How to portion (A82/D59/A90):** this makes 6 servings of marinade. Divide the mixed marinade into 6 equal "
         "portions BEFORE it touches any vegetables; one portion is one serving, and the fat figures cover the marinade only. "
@@ -649,10 +653,12 @@ def render_recipe(r: Recipe):
         "| | |", "|---|---|",
         f"| **Category** | {CATEGORY_TITLES.get(r.category, r.category)} — counts as a {course_label(r)} |",
         f"| **Servings** | {r.servings} — {serving_text(r)} |",
-        f"| **One serving is** | 1/{g(r.servings, 0) if float(r.servings).is_integer() else r.servings} of the whole batch "
-        f"(by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked "
-        f"portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are "
-        f"approximate |",
+        (f"| **One serving is** | {serving_text(r)}; see **How to portion** under the method (the gram total in the audit "
+         f"table is raw/dry input weight, not a portion size) |" if r.slug in PORTION_OVERRIDES else
+         f"| **One serving is** | 1/{g(r.servings, 0) if float(r.servings).is_integer() else r.servings} of the whole batch "
+         f"(by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked "
+         f"portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are "
+         f"approximate |"),
         f"| **Fat budget left** | {math.floor(max(0.0, r.limit() - sf) * 100) / 100:.2f} g (estimate, rounded down) of this {course_label(r).split(' (')[0]}'s {r.limit():g} g"
         + (" — room for a side or sauce, as long as the whole plate stays ≤ 3 g" if r.course_kind() == "meal" else "") + " |",
         f"| **Proposed by** | {r.origin} |",
