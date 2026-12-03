@@ -773,8 +773,8 @@ def render_recipe(r: Recipe):
         extra = (" The proposer's own cautions (see Notes) still apply." if any(n.startswith("Proposer's double-check")
                                                                               for n in r.notes) else "")
         out += ["✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, "
-                "or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried "
-                "spices and tap water) still apply." + extra, ""]
+                "or canned. The optional produce check in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) still "
+                "applies." + extra, ""]
     out += ["Handling:", ""] + [f"- {x}" for x in nfs.handling_lines(r)] + [f"- {rules_v2.leftovers(r)}"]
     out += ["- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, "
             "nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, "

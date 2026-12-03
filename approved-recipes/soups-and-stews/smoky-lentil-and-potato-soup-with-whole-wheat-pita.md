@@ -54,14 +54,14 @@
 
 ## Notes
 
-- Sodium (B27/D65): the proposer estimates about 874 mg per serving from generic USDA data, not a product label. E does not audit sodium. If the care team gives a sodium limit, check the labels on the broth, canned foods and fish.
+- Sodium (D95): about 868 mg per serving from generic USDA data for this lentil version, not product-specific. E does not audit sodium. If the care team gives a sodium limit, check the labels on the broth and the pita.
 - Fiber (A96/D66): about 15 g per serving (E's rough generic USDA estimate; lower than the old split-pea version). That is still a lot of fiber; during chemotherapy, ask the care team or oncology dietitian whether it suits current symptoms such as diarrhea or cramping. A smaller portion lowers fat and fiber together.
-- Portioning (A98): weigh the cooked soup alone and divide it by 2. Serve half of the 64 g pita (32 g) on the side; don't weigh the pita in with the soup.
+- Portioning (A98/D95): stir the cooked soup thoroughly just before weighing so solids and liquid are evenly spread, then weigh it alone and divide it by 2. Measure half of the 64 g pita (32 g) and serve it on the side; don't weigh the pita in with the soup.
 - Changed under the user's decision of 2026-12-03 21:18Z (dried split peas are not allowed): the 140 g dry split peas are replaced by 140 g dry lentils, and the fat was recounted by E.
 
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z, 20:44Z and 21:18Z ingredient decisions))
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The optional produce check in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) still applies.
 
 Handling:
 

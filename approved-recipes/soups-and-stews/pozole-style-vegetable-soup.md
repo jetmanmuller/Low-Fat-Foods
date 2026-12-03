@@ -53,7 +53,7 @@ Hominy gives the chewy corn character of pozole; cumin and lime carry the flavor
 
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z, 20:44Z and 21:18Z ingredient decisions))
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The optional produce check in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) still applies.
 
 Handling:
 
