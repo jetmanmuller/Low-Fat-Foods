@@ -33,7 +33,7 @@
 
 1. Cook the rice in 150 g of the counted water; spread it out to cool slightly (or use freshly cooked rice).
 2. Scrub the produce under running water with a clean brush. Soften the diced carrot, onion and grated ginger in a nonstick pan with the remaining 30 g of the counted water, 4 min. Add the rice and the drained peas.
-3. Push to the side, scramble the egg whites until fully set (160 °F), then fold in the crab and soy sauce and heat until steaming (165 °F).
+3. In a separate clean nonstick pan (no oil), scramble the egg whites until fully set and 160 °F on a thermometer, so raw white touches no other food (A106), then fold in the crab and soy sauce and heat until steaming (165 °F).
 
 ## Label checks (when shopping)
 

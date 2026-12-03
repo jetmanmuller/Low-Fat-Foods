@@ -35,7 +35,7 @@
 
 1. Scrub the produce under running water with a clean brush. Dice the potato and simmer it 6 min. Drain.
 2. Brown the diced turkey in a dry nonstick pan with 2 Tbsp water until 165 °F. Add the potato, onion, red pepper and paprika and cook 6–8 min, adding a splash of water as needed.
-3. Push to one side, scramble the egg whites until fully set (160 °F), and fold together.
+3. In a separate clean nonstick pan (no oil), scramble the egg whites until fully set and 160 °F on a thermometer, so raw white touches no other food (A106), and fold together.
 
 ## Label checks (when shopping)
 
