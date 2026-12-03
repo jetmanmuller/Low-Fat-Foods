@@ -106,7 +106,7 @@ Chill leftovers within 2 h and follow the care team's time limit.
 | breakfast | [Beans on Whole-Wheat Toast with an Egg-White Scramble & Warm Tomato](#beans-on-whole-wheat-toast-with-an-egg-white-scramble-warm-tomato) | 1 plate | **2.13** | ≤ 3 | 0.38 | 0 | 25 | 332 | 1100 |  |
 | snacks | [Egg-Drop Soup Cup with Creamed Corn](#egg-drop-soup-cup-with-creamed-corn) | 1 large mug (about 1 1/2 cups) | **0.40** | ≤ 1 | 0.05 | 0 | 11 | 118 | 855 |  |
 | snacks | [English-Muffin Mini Pizza (nonfat mozzarella)](#english-muffin-mini-pizza-nonfat-mozzarella) | 1 pizza (half an English muffin) | **0.69** (0.61 as listed) | ≤ 1 | 0.09 | 3 | 7 | 97 | 386 | ⚠️ double-check |
-| snacks | [Ginger Pollock Fish Balls with Tamari-Lime Dip](#ginger-pollock-fish-balls-with-tamari-lime-dip) | 4 fish balls + 1 Tbsp dip | **0.33** | ≤ 1 | 0.09 | 28 | 10 | 80 | 550 | ⚠️ double-check |
+| snacks | [Ginger Pollock Fish Balls with Tamari-Lime Dip](#ginger-pollock-fish-balls-with-tamari-lime-dip) | half the cooked fish balls by weight (about 4) + half the dip | **0.33** | ≤ 1 | 0.09 | 28 | 10 | 80 | 550 | ⚠️ double-check |
 
 ## Baked Pumpkin-Spice Oatmeal Squares
 
@@ -2248,9 +2248,9 @@ _Largest fat source: Bread, whole-wheat, commercially prepared (0.98 g per servi
 
 **Method**
 
-1. Bring the broth, the 120 g soup water, cream-style corn, grated ginger, onion powder and tamari to a boil in a small pan.
+1. Bring the broth, the 120 g soup water, cream-style corn, grated ginger, onion powder, tamari and pepper to a boil in a small pan (the pepper is cooked in, not sprinkled on afterwards).
 2. Stir the cornstarch into the counted 15 g cold water and stir it into the boiling soup; simmer 1 min until lightly thickened.
-3. Beat the egg whites with a fork. With the soup at a steady boil, pour them in a thin stream while stirring slowly, then keep it boiling 1 min more, until the ribbons are fully set and the soup reads 160 °F or higher. Add the pepper and eat hot.
+3. Beat the egg whites with a fork. With the soup at a steady boil, pour them in a thin stream while stirring slowly, then keep it boiling 1 min more, until the ribbons are fully set and the soup reads 160 °F or higher. Eat hot.
 
 _Largest fat source: Corn, sweet, yellow, canned, cream style, regular pack (0.25 g per serving). Every listed gram is used and nothing else is added._
 
@@ -2269,7 +2269,7 @@ _Largest fat source: Corn, sweet, yellow, canned, cream style, regular pack (0.2
 **Method**
 
 1. Heat the oven or toaster oven to 425 °F.
-2. Split the English muffin and use one half (save the other half, sealed, for another day). Toast it lightly.
+2. Split the English muffin and use one half. Save the other half, sealed, for another day: it is not part of this snack, and eating it too would add about 0.5 g (about 1.2 g in total, over the 1 g snack limit). Toast the half lightly.
 3. Spread the tomato sauce on the cut side, sprinkle with the oregano and garlic powder, and top with the mozzarella.
 4. Bake 5–7 min, until the cheese is melted and the sauce is bubbling and steaming (165 °F). Eat hot.
 
@@ -2279,7 +2279,7 @@ _Largest fat source: English muffins, plain, enriched, without calcium propionat
 
 ## Ginger Pollock Fish Balls with Tamari-Lime Dip
 
-**Snack** · serves 2 (4 fish balls + 1 Tbsp dip) · **0.33 g fat per serving** (limit 1 g) · 0.09 g sat fat · 28 mg cholesterol · 10 g protein · 80 kcal · 0.3 g fiber · 550 mg sodium
+**Snack** · serves 2 (half the cooked fish balls by weight (about 4) + half the dip) · **0.33 g fat per serving** (limit 1 g) · 0.09 g sat fat · 28 mg cholesterol · 10 g protein · 80 kcal · 0.3 g fiber · 550 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
@@ -2298,9 +2298,9 @@ _Largest fat source: English muffins, plain, enriched, without calcium propionat
 **Method**
 
 1. Keep the raw fish cold and separate; wash hands, board and tools after handling it.
-2. Finely chop the pollock, or pulse it in a food processor, with the egg white, cornstarch, half the ginger, the garlic, onion and salt to a sticky paste. With wet hands, roll it into 8 balls.
-3. Lower the balls into a pot of gently simmering plain water and poach 5–6 min, until they float, are firm and white all the way through, and the center reads 160 °F on a thermometer (fish plus egg white). Lift them out; the poaching water is discarded and not counted.
-4. For the dip, simmer the tamari, lime juice, sugar, the rest of the ginger and the counted 10 g water for 1 min. Divide the dip into 2 equal portions and serve with 4 balls each.
+2. Finely chop the pollock, or pulse it in a food processor, with the egg white, cornstarch, half the ginger, the garlic, onion and salt to a sticky paste. With wet hands, roll it into 8 balls of equal raw weight.
+3. Lower the balls into a pot of gently simmering plain water and poach 5–6 min, until they float, are firm and white all the way through, and the center of the thickest ball reads 160 °F on a thermometer (fish mixed with egg white: 160 °F, not 145 °F). Clean the thermometer between tests. Lift them out with a clean slotted spoon onto a clean plate; the poaching water is discarded and not counted.
+4. For the dip, using clean tools that have not touched raw fish or egg, simmer the tamari, lime juice, sugar, the rest of the ginger and the counted 10 g water for 1 min. Divide the cooked balls into 2 equal shares by weight (about 4 each) and the dip separately into 2 equal portions.
 
 **Double-check:** fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky.
 
