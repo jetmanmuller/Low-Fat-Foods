@@ -2,7 +2,7 @@
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.871 g total fat** per serving (screened basis: cooked/dry cross-check and the 0.5 g/100 g floor for zero-listed fat-free products; as-listed basis 0.541 g) · saturated fat 0.12 g · cholesterol 0.0 mg
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.871 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 0.541 g) · saturated fat 0.12 g · cholesterol 0.0 mg
 
 **Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
@@ -47,7 +47,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/2 cup fat-free vanilla ice creams, vanilla (66 g) — other ingredient: fat-free ice cream — sealed, commercially packaged hard ice cream only (never soft-serve); fat is screened at 0.5 g/100 g because a 0 g label is rounded
+- 1/2 cup fat-free vanilla ice creams, vanilla (66 g) — other ingredient: fat-free ice cream — sealed, commercially packaged hard ice cream only (never soft-serve); fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption, not a guaranteed maximum; real products vary)
 
 Handling:
 

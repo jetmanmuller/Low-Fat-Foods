@@ -588,7 +588,7 @@ def render_recipe(r: Recipe):
                   f"🟡 allowed, but {len(checks)} item(s) are on the user's double-check list (see below)")
     out = [f"# {r.title}", "", rules_v2.BANNER.format(rel="../../"), "",
            f"**Fat:** {badge(v, r)} — estimated **{sf:.3f} g total fat** per serving"
-           + (f" (screened basis: cooked/dry cross-check and the 0.5 g/100 g floor for zero-listed fat-free products; as-listed basis {t['fat']:.3f} g)" if sf > t["fat"] + 0.0005 else "")
+           + (f" (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis {t['fat']:.3f} g)" if sf > t["fat"] + 0.0005 else "")
            + f" · saturated fat {g(t['sat'], 2)} g · cholesterol "
            f"{(g(t['chol'], 1) + ' mg') if t['chol'] is not None else 'not listed in USDA for every ingredient'}", "",
            f"**Food rules:** {rules_line}.", ""]

@@ -2,7 +2,7 @@
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.097 g total fat** per serving (screened basis: cooked/dry cross-check and the 0.5 g/100 g floor for zero-listed fat-free products; as-listed basis 0.026 g) · saturated fat 0.00 g · cholesterol 1.3 mg
+**Fat:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.097 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 0.026 g) · saturated fat 0.00 g · cholesterol 1.3 mg
 
 **Food rules:** ✅ every ingredient is allowed under the user's rules.
 
