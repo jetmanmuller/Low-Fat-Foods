@@ -1,12 +1,12 @@
 # Horseradish Cream (sour-cream base)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `861e6a8`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.085 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 0.013 g) · saturated fat 0.00 g · cholesterol 1.3 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -21,7 +21,7 @@
 
 ## Ingredients
 
-- 1/2 cup fat-free sour cream (115 g)
+- 1/2 cup fat-free sour cream (115 g) 🟡
 - 1 Tbsp horseradish, prepared (15 g)
 - 1 tsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (5 g)
 
@@ -41,7 +41,9 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 1/2 cup fat-free sour cream (115 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 
@@ -57,7 +59,9 @@ Handling:
 | 1 Tbsp horseradish, prepared (15 g) | 15.0 | Horseradish, prepared (`02055`) | 0.69 | 0.103 |
 | 1 tsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (5 g) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
 | **Whole batch** | **135** | | | **0.107** |
-| **Per serving (÷ 8)** | **≈ 17** | | | **0.013** |
+| **Per serving (÷ 8)** | **≈ 17** raw input | | | **0.013** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 0.085 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

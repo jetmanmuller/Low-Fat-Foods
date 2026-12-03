@@ -1,12 +1,12 @@
 # Cucumber 'Chips' with Skim Ranch
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `861e6a8`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.230 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 0.200 g) · saturated fat 0.03 g · cholesterol 0.9 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -23,7 +23,7 @@
 
 - 1 cup slices cucumber, washed and peeled (104 g)
 - ranch: yogurt share (17 g) 🟡
-- ranch: sour cream share (6 g)
+- ranch: sour cream share (6 g) 🟡
 - ranch: seasoning share onion powder (0.25 g)
 
 ## Method
@@ -45,6 +45,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - ranch: yogurt share (17 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+- ranch: sour cream share (6 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 
@@ -61,7 +62,9 @@ Handling:
 | ranch: sour cream share (6 g) | 6 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
 | ranch: seasoning share onion powder (0.25 g) | 0.25 | Spices, onion powder (`02026`) | 1.04 | 0.003 |
 | **Whole batch** | **127** | | | **0.200** |
-| **Per serving (÷ 1)** | **≈ 127** | | | **0.200** |
+| **Per serving (÷ 1)** | **≈ 127** raw input | | | **0.200** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 0.230 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

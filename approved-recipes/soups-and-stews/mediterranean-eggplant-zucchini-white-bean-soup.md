@@ -1,6 +1,6 @@
 # Eggplant, Zucchini & White Bean Soup (Mediterranean-inspired)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `861e6a8`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -71,7 +71,9 @@ Handling:
 | 6 g (2 cloves) garlic, minced | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 150 g cooked white beans, drained | 150.0 | Beans, white, mature seeds, cooked, boiled, without salt (`16050`) | 0.35 | 0.525 |
 | **Whole batch** | **1376** | | | **1.535** |
-| **Per serving (÷ 4)** | **≈ 344** | | | **0.384** |
+| **Per serving (÷ 4)** | **≈ 344** raw input | | | **0.384** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 0.385 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

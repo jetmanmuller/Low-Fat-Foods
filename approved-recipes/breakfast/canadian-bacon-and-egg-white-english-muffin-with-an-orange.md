@@ -1,12 +1,12 @@
 # Canadian Bacon & Egg-White English Muffin with an Orange
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `861e6a8`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.624 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 2.519 g) · saturated fat 0.50 g · cholesterol 17.2 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
 
 > ⚠️ **Near the limit** (2.624 of 3 g). Measure portions and add nothing extra.
 
@@ -26,7 +26,7 @@
 - 1 whole-wheat English muffin (66 g)
 - 1 slice (1 oz) canadian bacon, unprepared (28 g) 🟡
 - 3 large egg whites (99 g)
-- 1 slice nonfat mozzarella cheese, mozzarella (21 g)
+- 1 slice nonfat mozzarella cheese, mozzarella (21 g) 🟡
 - 1 slice tomatoes, red (30 g)
 - pinch pepper, black (0.1 g)
 - 1 medium orange (140 g)
@@ -50,6 +50,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 1 slice (1 oz) canadian bacon, unprepared (28 g) — other ingredient: cured meat (pork) — cholesterol and sodium; some neutropenic diets restrict deli/cured meats even when heated
+- 1 slice nonfat mozzarella cheese, mozzarella (21 g) — other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:
 
@@ -71,7 +72,9 @@ Handling:
 | pinch pepper, black (0.1 g) | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
 | 1 medium orange (140 g) | 140.0 | Oranges, raw, all commercial varieties (`09200`) | 0.12 | 0.168 |
 | **Whole batch** | **384** | | | **2.519** |
-| **Per serving (÷ 1)** | **≈ 384** | | | **2.519** |
+| **Per serving (÷ 1)** | **≈ 384** raw input | | | **2.519** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 2.624 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

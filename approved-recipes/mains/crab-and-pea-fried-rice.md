@@ -1,8 +1,6 @@
 # Crab & Pea 'Fried' Rice (no oil)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
-
-> ⚠️ **Option clarification pending:** The optional raw-cod substitution introduces fish allergy and raw-fish handling considerations. Keep raw cod separate from ready-to-eat foods; cook it separately to 145 °F using a thermometer.
+> **Interim v2 snapshot:** Pinned to Agent E commit `861e6a8`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -46,7 +44,7 @@
 ## Notes
 
 - Proposer's double-check notes: fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky
-- **Lower-cholesterol option (C36, E-verified):** use 100 g raw Pacific cod (USDA 15019) in place of the canned crab, same weight, cooked separately and flaked in at the end (raw cod and drained crab are not the same yield, so the portion will look a bit smaller), cooked to 145 °F. Per serving it then comes to **1.841 g fat, 0.344 g saturated fat and 47 mg cholesterol**, still within the limit. Cod has less cholesterol than shrimp or crab; whether to use it is your call or your care team's.
+- **Lower-cholesterol option (C36, E-verified):** use 100 g raw Pacific cod (USDA 15019) in place of the canned crab, same weight, cooked separately and flaked in at the end (raw cod and drained crab are not the same yield, so the portion will look a bit smaller), cooked to 145 °F. Per serving it then comes to **1.841 g fat, 0.344 g saturated fat and 47 mg cholesterol**, still within the limit. Cod has less cholesterol than shrimp or crab; whether to use it is your call or your care team's. Cook the cod by thermometer, not by the timing written for the original protein: cod pieces may need longer, so check that the thickest piece reaches 145 °F. Fish allergy and the raw-fish handling rules (cold, separate board, wash hands and tools) apply. (A92)
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -76,7 +74,9 @@ Handling:
 | 1 tsp grated ginger root, raw (5 g) | 5 | Ginger root, raw (`11216`) | 0.75 | 0.037 |
 | 2 tsp soy sauce made from soy and wheat (shoyu) (10 g) | 10.0 | Soy sauce made from soy and wheat (shoyu) (`16123`) | 0.57 | 0.057 |
 | **Whole batch** | **561** | | | **2.063** |
-| **Per serving (÷ 1)** | **≈ 561** | | | **2.063** |
+| **Per serving (÷ 1)** | **≈ 561** raw input | | | **2.063** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 2.171 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

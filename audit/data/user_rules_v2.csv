@@ -69,3 +69,5 @@ ndb,description,rule,reason
 19235,"Puddings, chocolate flavor, low calorie, regular, ready-to-eat",CHECK,"other ingredient: sealed commercial pudding cups (refrigerated or shelf-stable, as labeled); product fat varies, so check the label (D55)"
 19047,"Snacks, pretzels, hard, plain, salted",CHECK,"other ingredient: hard pretzels — crunchy and salty; may be hard to eat with mouth sores or swallowing problems (D55, like popcorn)"
 02054,"Capers, canned",CHECK,"other ingredient: capers in brine are high in sodium; use an intact commercial jar and refrigerate after opening as the label directs; a sodium question for the care team (D55)"
+01180,"Cream, sour, fat free",CHECK,"other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)"
+42304,"Cheese, mozzarella, nonfat",CHECK,"other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)"

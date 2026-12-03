@@ -1,12 +1,12 @@
 # Creamy Potato Salad (no mayo)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `30575c1`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `861e6a8`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.293 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 0.198 g) · saturated fat 0.05 g · cholesterol 1.9 mg
 
-**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 3 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -24,7 +24,7 @@
 - 1 1/2 lb potatoes, white (680 g)
 - 1 cup diced celery, raw (101 g) 🟡
 - 1/4 cup minced onions, raw (40 g)
-- 1/2 cup sour cream, fat free (115 g)
+- 1/2 cup sour cream, fat free (115 g) 🟡
 - 1/4 cup yogurt, plain (61 g) 🟡
 - 1 tsp mustard, prepared (5 g)
 - 1 Tbsp vinegar, cider (15 g)
@@ -54,6 +54,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 1 cup diced celery, raw (101 g) — borderline produce: grooved stalks — scrub with a brush
+- 1/2 cup sour cream, fat free (115 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 - 1/4 cup yogurt, plain (61 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
 
 Handling:
@@ -76,7 +77,9 @@ Handling:
 | 0.4 g (about 0.5 tsp) dried dill | 0.4 | Spices, dill weed, dried (`02017`) | 4.36 | 0.017 |
 | 1/2 tsp salt, table (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **1020** | | | **1.186** |
-| **Per serving (÷ 6)** | **≈ 170** | | | **0.198** |
+| **Per serving (÷ 6)** | **≈ 170** raw input | | | **0.198** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 0.293 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

@@ -582,7 +582,8 @@ def ingredient_table(r: Recipe):
     t = r.totals()
     lines.append(f"| **Whole batch** | **{g(t['batch_g'], 0)}** | | | **{g(t['batch_fat'], 3)}** |")
     lines.append(f"| **Per serving (÷ {g(r.servings, 0) if float(r.servings).is_integer() else r.servings})** "
-                 f"| **≈ {g(t['g'], 0)}** | | | **{g(t['fat'], 3)}** |")
+                 f"| **≈ {g(t['g'], 0)}** raw input | | | **{g(t['fat'], 3)}** |")
+    lines += ["", "*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*"]
     d = r.legume_dry_basis_fat()
     if d is not None:
         lines += ["", f"**Cooked/dry cross-check:** {g(d, 3)} g per serving when every grain or legume is counted on "
