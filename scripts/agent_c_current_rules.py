@@ -63,17 +63,23 @@ def validate_route(ingredient):
     if not isinstance(ndb, str) or len(ndb) != 5 or not ndb.isdigit():
         raise ValueError(f'Invalid NDB identifier {ndb!r}')
     actual = ingredient['produce_route']
+    if ('dried' in ingredient.get('label', '').lower()
+            and 'fresh' in ingredient.get('usda_description', '').lower()):
+        raise ValueError(f'{ndb}: dried ingredient cannot use a fresh-food nutrient proxy')
     expected = PRODUCE_ROUTES.get(ndb)
     if expected is not None:
         if actual != expected:
             raise ValueError(f'{ndb}: required route {expected}, got {actual}')
-    elif ndb[:2] in ('09', '11') or ndb in {'02044', '02045', '02049', '02064', '02065'} or actual != 'other-assumed-allowed':
+    elif ndb[:2] in ('09', '11') or ndb in {'02044', '02045', '02049', '02063', '02064', '02065'} or actual != 'other-assumed-allowed':
         raise ValueError(f'{ndb}: unreviewed produce/form; cooking does not override exclusion')
 
 
 def calculate(recipe):
     if recipe['kind'] not in LIMITS:
         raise ValueError('Unrecognized category')
+    expected_course = 'meal' if recipe['kind'] == 'meal' else 'snack'
+    if recipe.get('course', expected_course) != expected_course:
+        raise ValueError('Course must agree with detailed category; sides do not gain meal budgets')
     servings = number(recipe['servings'], 'servings')
     if servings <= 0 or servings != servings.to_integral_value():
         raise ValueError('Servings must be a positive integer')

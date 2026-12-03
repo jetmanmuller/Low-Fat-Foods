@@ -52,12 +52,29 @@ class CurrentRulesTests(unittest.TestCase):
         self.assertEqual({r['replaces_recipe_id'] for r in replacements},
                          {r['id'] for r in original['recipes']})
         self.assertEqual(len(replacements), 29)
-        banned = {'09316', '02044', '11297', '02045', '02049', '02064', '02065', '11135',
+        banned = {'09316', '02044', '11297', '02045', '02049', '02063', '02064', '02065', '11135',
                   '11090', '11260', '11266', '11457', '11252', '11116'}
         for recipe in replacements:
             self.assertIn(recipe['kind'], ('side', 'snack'))
             self.assertLessEqual(current.calculate(recipe)['fat_g'], Decimal('1'))
             self.assertFalse(banned & {i['ndb_no'] for i in recipe['ingredients']})
+
+    def test_dried_labels_cannot_use_fresh_source_description(self):
+        ingredient = copy.deepcopy(self.data['recipes'][0]['ingredients'][0])
+        ingredient['ndb_no'] = '02066'
+        ingredient['label'] = 'Packaged DRIED spearmint'
+        ingredient['usda_description'] = 'Peppermint, fresh'
+        ingredient['produce_route'] = 'other-assumed-allowed'
+        with self.assertRaises(ValueError):
+            current.validate_route(ingredient)
+
+    def test_course_is_explicit_and_consistent(self):
+        for recipe in self.data['recipes']:
+            self.assertEqual(recipe['course'], 'meal' if recipe['kind'] == 'meal' else 'snack')
+        recipe = copy.deepcopy(self.data['recipes'][-1])
+        recipe['course'] = 'meal'
+        with self.assertRaises(ValueError):
+            current.calculate(recipe)
 
     def test_dried_mint_is_not_fresh_peppermint_proxy(self):
         mint = [i for r in self.data['recipes'] for i in r['ingredients']
@@ -100,7 +117,7 @@ class CurrentRulesTests(unittest.TestCase):
                 current.calculate(recipe)
 
     def test_raw_or_frozen_hard_to_clean_produce_is_not_allowed(self):
-        for ndb in ('09316', '11090', '11135', '11457', '02044', '02049', '02064', '02065', '11260'):
+        for ndb in ('09316', '11090', '11135', '11457', '02044', '02049', '02063', '02064', '02065', '11260'):
             recipe = copy.deepcopy(self.data['recipes'][0])
             ingredient = recipe['ingredients'][0]
             ingredient['ndb_no'] = ndb

@@ -187,7 +187,8 @@
         "packaged-dried-herbs-spices",
         "pasteurized-cooked-egg-whites",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "meal"
     },
     {
       "id": "C7-M2",
@@ -401,7 +402,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "meal"
     },
     {
       "id": "C7-M3",
@@ -589,7 +591,8 @@
         "pasteurized-cooked-egg-whites",
         "pasteurized-dairy-cultures",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "meal"
     },
     {
       "id": "C7-M4",
@@ -815,7 +818,8 @@
         "pasteurized-cooked-egg-whites",
         "peeled-onion-garlic-ginger",
         "soy-wheat-condiment"
-      ]
+      ],
+      "course": "meal"
     },
     {
       "id": "C7-M5",
@@ -988,7 +992,8 @@
         "packaged-dried-herbs-spices",
         "pasteurized-dairy-cultures",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "meal"
     },
     {
       "id": "C7-M6",
@@ -1176,7 +1181,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "meal"
     },
     {
       "id": "C7-M7",
@@ -1304,7 +1310,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "pasteurized-dairy-cultures"
-      ]
+      ],
+      "course": "meal"
     },
     {
       "id": "C7-M8",
@@ -1398,7 +1405,8 @@
       "double_check": [
         "packaged-cornflakes-formulation",
         "pasteurized-dairy-cultures"
-      ]
+      ],
+      "course": "meal"
     },
     {
       "id": "C7-M9",
@@ -1587,7 +1595,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "pasteurized-dairy-cultures"
-      ]
+      ],
+      "course": "meal"
     },
     {
       "id": "C7-M10",
@@ -1755,7 +1764,8 @@
         "pasteurized-cooked-egg-whites",
         "pasteurized-dairy-cultures",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "meal"
     },
     {
       "id": "C7-S1",
@@ -1899,7 +1909,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "pasteurized-dairy-cultures"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-S2",
@@ -2029,7 +2040,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "pasteurized-dairy-cultures"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-S3",
@@ -2122,7 +2134,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "pasteurized-dairy-cultures"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-S4",
@@ -2265,7 +2278,8 @@
       "category": "snack",
       "double_check": [
         "packaged-dried-herbs-spices"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-R1",
@@ -2410,7 +2424,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-R2",
@@ -2538,7 +2553,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "pasteurized-dairy-cultures"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-R3",
@@ -2685,7 +2701,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-R4",
@@ -2810,7 +2827,8 @@
       "category": "snack",
       "double_check": [
         "packaged-dried-herbs-spices"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-R5",
@@ -2961,7 +2979,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "pasteurized-dairy-cultures"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-R6",
@@ -3086,7 +3105,8 @@
       "category": "snack",
       "double_check": [
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-B1r",
@@ -3239,7 +3259,8 @@
         "packaged-dried-herbs-spices",
         "pasteurized-cooked-egg-whites",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-B2r",
@@ -3352,7 +3373,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "pasteurized-dairy-cultures"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-B3r",
@@ -3464,7 +3486,8 @@
       "replaces_recipe_id": "C-B3r-N",
       "double_check": [
         "pasteurized-dairy-cultures"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-D1r",
@@ -3625,7 +3648,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "pasteurized-dairy-cultures"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-D2r",
@@ -3797,7 +3821,8 @@
         "packaged-dried-herbs-spices",
         "pasteurized-dairy-cultures",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-D3r",
@@ -3976,7 +4001,8 @@
       "replaces_recipe_id": "C-D3r-N",
       "double_check": [
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-D4r",
@@ -4144,7 +4170,8 @@
         "packaged-dried-herbs-spices",
         "pasteurized-cooked-egg-whites",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-D5r",
@@ -4265,7 +4292,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-M1",
@@ -4398,7 +4426,8 @@
         "packaged-dried-herbs-spices",
         "pasteurized-cooked-egg-whites",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-M2",
@@ -4585,7 +4614,8 @@
       "double_check": [
         "pasteurized-cooked-egg-whites",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-M3",
@@ -4682,7 +4712,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "pasteurized-dairy-cultures"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-M4",
@@ -4798,7 +4829,8 @@
         "packaged-dried-herbs-spices",
         "pasteurized-cooked-egg-whites",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-M5",
@@ -4952,7 +4984,8 @@
       "replaces_recipe_id": "C-M5-N",
       "double_check": [
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-G1",
@@ -5077,7 +5110,8 @@
         "packaged-dried-herbs-spices",
         "pasteurized-dairy-cultures",
         "whole-pear-orange-handling"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-G2",
@@ -5189,7 +5223,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "pasteurized-dairy-cultures"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-G3",
@@ -5327,7 +5362,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-G4",
@@ -5456,7 +5492,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-G5",
@@ -5568,7 +5605,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "whole-pear-orange-handling"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-G6",
@@ -5725,7 +5763,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-P1",
@@ -5863,7 +5902,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "whole-pear-orange-handling"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-P2",
@@ -6045,7 +6085,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-P3",
@@ -6184,7 +6225,8 @@
       "double_check": [
         "packaged-dried-herbs-spices",
         "pasteurized-dairy-cultures"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-Q1",
@@ -6317,7 +6359,8 @@
         "packaged-dried-herbs-spices",
         "pasteurized-cooked-egg-whites",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-Q2",
@@ -6485,7 +6528,8 @@
       "double_check": [
         "pasteurized-cooked-egg-whites",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-Q3",
@@ -6666,7 +6710,8 @@
         "packaged-dried-herbs-spices",
         "pasteurized-dairy-cultures",
         "peeled-onion-garlic-ginger"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-S1",
@@ -6775,7 +6820,8 @@
       "replaces_recipe_id": "C-S1-N",
       "double_check": [
         "packaged-dried-herbs-spices"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-S2",
@@ -6869,7 +6915,8 @@
       "replaces_recipe_id": "C-S2-N",
       "double_check": [
         "packaged-dried-herbs-spices"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-S3",
@@ -6961,7 +7008,8 @@
       "replaces_recipe_id": "C-S3-N",
       "double_check": [
         "packaged-dried-herbs-spices"
-      ]
+      ],
+      "course": "snack"
     },
     {
       "id": "C7-V6-S4",
@@ -7057,7 +7105,8 @@
       "double_check": [
         "peeled-onion-garlic-ginger",
         "whole-pear-orange-handling"
-      ]
+      ],
+      "course": "snack"
     }
   ],
   "double_check": [
