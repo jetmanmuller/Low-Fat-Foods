@@ -1,0 +1,57 @@
+# Lime Sweet Potato and Red Pepper Side
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.350 g total fat** per serving · saturated fat 0.05 g · cholesterol 0.0 mg
+
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
+
+| | |
+|---|---|
+| **Category** | Sides & Salads — counts as a snack / dessert / side (limit ≤ 1 g) |
+| **Servings** | 1 — entire recipe, no extras |
+| **One serving is** | 1/1 of the whole batch (≈ 385 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.65 g of this snack / dessert / side's 1 g |
+| **Proposed by** | Agent A (A64, v2), lime-sweet-potato-red-pepper |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/253997a/research/data/agent-a-v2-clean-sides.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 80 g red bell pepper (69%), 150 g sweet potato (raw weight) (21%), 15 g bottled pasteurized lime juice (10%) |
+
+## Ingredients
+
+- 150 g sweet potato (raw weight)
+- 80 g red bell pepper
+- 15 g bottled pasteurized lime juice
+- 140 g water
+
+## Method
+
+1. Scrub and rinse sweet potato and red pepper, then dice. Simmer in water until tender, stir in commercially pasteurized bottled lime juice and heat through. Eat the whole portion including liquid.
+
+## Notes
+
+- Proposer's double-check notes: pasteurized lime juice and citrus tolerance
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
+
+Handling:
+
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 150 g sweet potato (raw weight) | 150.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.075 |
+| 80 g red bell pepper | 80.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.240 |
+| 15 g bottled pasteurized lime juice | 15.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.035 |
+| 140 g water | 140.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **385** | | | **0.350** |
+| **Per serving (÷ 1)** | **≈ 385** | | | **0.350** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

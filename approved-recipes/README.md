@@ -11,7 +11,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 - ⚠️ 80 % of the limit or more: measure portions carefully
 - 🟡 contains an item on the user's [double-check list](../audit/USER_DOUBLE_CHECK.md)
 
-**332 recipes passed**: 110 meals and 222 snacks, desserts, sides, sauces and drinks. **117** include an item on the double-check list.
+**337 recipes passed**: 110 meals and 227 snacks, desserts, sides, sauces and drinks. **118** include an item on the double-check list.
 
 ## Breakfast
 
@@ -154,6 +154,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Succotash Potato and Egg-White Bowl](mains/succotash-potato-and-egg-white-bowl.md) | meal (limit ≤ 3 g) | ✅ 1.561 g | 0.27 g | 0 mg | entire recipe, no extras | Agent A (A62, v2), succotash-potato-egg-white-bowl |
 | [Cod, Potatoes and Zucchini](mains/cod-potatoes-and-zucchini.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.625 g | 0.37 g | 64 mg | entire recipe; no extras | Agent A (A51–A53, v2), cod-potato-zucchini |
 | [Loaded Baked Potato Dinner](mains/loaded-baked-potato-dinner.md) | meal (limit ≤ 3 g) | ✅ 1.684 g | 0.34 g | 9 mg | 1 large potato + toppings + green beans | Agent B (B17, v2) |
+| [Tuna Tomato Potato Zucchini Plate](mains/tuna-tomato-potato-zucchini-plate.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.869 g | 0.42 g | 36 mg | entire recipe; no extras | Agent A (A51–A53, v2), tuna-tomato-potato-zucchini |
 | [Cod Kidney-Bean and Potato Bowl](mains/cod-kidney-bean-and-potato-bowl.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.923 g | 0.46 g | 60 mg | entire recipe, no extras | Agent A (A62, v2), cod-kidney-bean-potato-bowl |
 | [Lemon-Dill Baked Cod with Roasted Potatoes & Green Beans](mains/lemon-dill-baked-cod-with-roasted-potatoes-and-green-beans.md) 🟡 | meal (limit ≤ 3 g) | ✅ 1.972 g | 0.43 g | 73 mg | whole plate | Agent B (B17, v2) |
 | [Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce](mains/oven-fish-and-chips-with-peas-and-yogurt-tartar-sauce.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.170 g | 0.45 g | 94 mg | whole plate | Agent B (B17, v2) |
@@ -166,6 +167,8 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Tilapia Sweet Potato Tomato Bowl](mains/tilapia-sweet-potato-tomato-bowl.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.461 g ⚠️ | 0.78 g | 55 mg | entire recipe; no extras | Agent A (A51–A53, v2), tilapia-sweet-potato-tomato |
 | [White Bean Cumin Rice with Tomato](mains/white-bean-cumin-rice-with-tomato.md) | meal (limit ≤ 3 g) | ✅ 2.528 g ⚠️ | 0.48 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), white-bean-cumin-rice |
 | [White Bean Tomato-Zucchini Pasta](mains/white-bean-tomato-zucchini-pasta.md) | meal (limit ≤ 3 g) | ✅ 2.550 g ⚠️ | 0.43 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), white-bean-tomato-zucchini-pasta |
+| [Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing](mains/tuna-pasta-salad-with-lemon-dill-greek-yogurt-dressing.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.553 g ⚠️ | 0.44 g | 35 mg | ~2 cups | Agent B (B17, v2) |
+| [Tuna Tomato Zucchini Pasta](mains/tuna-tomato-zucchini-pasta.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.657 g ⚠️ | 0.45 g | 31 mg | entire recipe; no extras | Agent A (A51–A53, v2), tuna-tomato-zucchini-pasta |
 | [Turkey Breast & Sweet Potato Sheet-Pan Supper](mains/turkey-breast-and-sweet-potato-sheet-pan-supper.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.677 g ⚠️ | 0.47 g | 48 mg | whole plate | Agent B (B17, v2) |
 | [Pork Tenderloin with Cinnamon Apples & Roasted Red Potatoes](mains/pork-tenderloin-with-cinnamon-apples-and-roasted-red-potatoe.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.741 g ⚠️ | 0.82 g | 65 mg | whole plate | Agent B (B17, v2) |
 | [Creamy Canned-Spinach Mushroom Pasta](mains/creamy-canned-spinach-mushroom-pasta.md) | meal (limit ≤ 3 g) | ✅ 2.791 g ⚠️ | 0.44 g | 4 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M5 |
@@ -173,12 +176,9 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Tofu Vegetable Rice Bowl](mains/tofu-vegetable-rice-bowl.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.813 g ⚠️ | 0.47 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), tofu-vegetable-rice-bowl |
 | [Tomato-Zucchini Pasta with Egg-White Ribbons](mains/tomato-zucchini-pasta-with-egg-white-ribbons.md) | meal (limit ≤ 3 g) | ✅ 2.814 g ⚠️ | 0.37 g | 0 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M1 |
 | [Lentil Bolognese Spaghetti](mains/lentil-bolognese-spaghetti.md) | meal (limit ≤ 3 g) | ✅ 2.835 g ⚠️ | 0.38 g | 4 mg | ~2 cups (1/4 of batch) | Agent B (B17, v2) |
-| [Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing](mains/tuna-pasta-salad-with-lemon-dill-greek-yogurt-dressing.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.841 g ⚠️ | 0.51 g | 46 mg | ~2 cups | Agent B (B17, v2) |
 | [Garlic Shrimp Marinara Spaghetti](mains/garlic-shrimp-marinara-spaghetti.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.863 g ⚠️ | 0.52 g | 126 mg | 1 large plate | Agent B (B17, v2) |
 | [Chicken Rice and Vegetables](mains/chicken-rice-and-vegetables.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.868 g ⚠️ | 0.54 g | 45 mg | entire recipe; no extras | Agent A (A51–A53, v2), chicken-rice-vegetables |
-| [Tuna Tomato Potato Zucchini Plate](mains/tuna-tomato-potato-zucchini-plate.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.869 g ⚠️ | 0.55 g | 36 mg | entire recipe; no extras | Agent A (A51–A53, v2), tuna-tomato-potato-zucchini |
 | [Chicken Fajita Rice Bowl](mains/chicken-fajita-rice-bowl.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.913 g ⚠️ | 0.59 g | 55 mg | 1 large bowl | Agent B (B17, v2) |
-| [Tuna Tomato Zucchini Pasta](mains/tuna-tomato-zucchini-pasta.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.917 g ⚠️ | 0.50 g | 36 mg | entire recipe; no extras | Agent A (A51–A53, v2), tuna-tomato-zucchini-pasta |
 
 ## Sides & Salads
 
@@ -221,6 +221,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Sauerkraut, Apple & Potato Skillet](sides-and-salads/sauerkraut-apple-potato-skillet.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.325 g | 0.08 g | 0 mg | ~1 cup (1/4 of batch) | Agent B (B12/B14, batches 5–6) |
 | [Sweet-Potato Cinnamon Mash (meal-size)](sides-and-salads/sweet-potato-cinnamon-mash.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.326 g | 0.16 g | 3 mg | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-M3-N |
 | [Orange-Thyme Beets](sides-and-salads/orange-thyme-beets.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.346 g | 0.05 g | 0 mg | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-G5-N |
+| [Lime Sweet Potato and Red Pepper Side](sides-and-salads/lime-sweet-potato-and-red-pepper-side.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.350 g | 0.05 g | 0 mg | entire recipe, no extras | Agent A (A64, v2), lime-sweet-potato-red-pepper |
 | [Garlic-Paprika Potato Wedges with Counted Tomato Dip](sides-and-salads/garlic-paprika-potato-wedges-with-counted-tomato-dip.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.380 g | 0.08 g | 0 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-S4 |
 | [Cucumber-Tomato Salad with Honey-Vinegar Dressing](sides-and-salads/cucumber-tomato-herb-salad.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.401 g | 0.05 g | 0 mg | ≈ 1 cup | Agent C (C2) (Recipe 6) |
 | [Lemon-Parsley Couscous](sides-and-salads/lemon-parsley-couscous.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.406 g | 0.07 g | 0 mg | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-G3-N |
@@ -230,6 +231,8 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Apple-Carrot Yogurt Slaw without Cabbage](sides-and-salads/apple-carrot-yogurt-slaw-without-cabbage.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.443 g | 0.11 g | 1 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-R2 |
 | [Glass-Noodle Zucchini Bowl, no Lettuce Wrappers](sides-and-salads/glass-noodle-zucchini-bowl.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.494 g | 0.13 g | 0 mg | 1 portion (whole recipe) | Agent C (C27, v7 replacement of v6), C7-V6-P2 |
 | [Stovetop Potato-Zucchini Egg-White Component](sides-and-salads/stovetop-potato-zucchini-egg-white-component.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.514 g | 0.10 g | 0 mg | 1 portion (whole recipe) | Agent C (C27, v7 replacement of v6), C7-V6-Q1 |
+| [Tomato Carrot Oregano Side](sides-and-salads/tomato-carrot-oregano-side.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.561 g | 0.09 g | 0 mg | entire recipe, no extras | Agent A (A64, v2), tomato-carrot-oregano-side |
+| [Ginger Carrot and Zucchini Braise](sides-and-salads/ginger-carrot-and-zucchini-braise.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.598 g | 0.13 g | 0 mg | entire recipe, no extras | Agent A (A64, v2), ginger-carrot-zucchini-braise |
 | [Apple-Balsamic Zucchini](sides-and-salads/apple-balsamic-zucchini.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.621 g | 0.15 g | n/a mg | 1 portion (whole recipe) | Agent C (C27, v7 replacement of v6), C7-V6-G4 |
 | [Zucchini-Cucumber Ribbons with Lemon-Basil Dressing](sides-and-salads/zucchini-cucumber-ribbons-with-lemon-basil-dressing.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.626 g | 0.18 g | 0 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-R3 |
 | [Ginger-Lime Glass Noodles with Zucchini and Egg-White Ribbons](sides-and-salads/ginger-lime-glass-noodles-zucchini-egg-white.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.690 g | 0.14 g | 0 mg | 1 portion (whole recipe) | Agent C (C27, v7 replacement of v6), C7-V6-M2 |
@@ -294,11 +297,13 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Plain Rice Cakes with Warm Canned Pear](snacks/plain-rice-cakes-with-warm-canned-pear.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.611 g | 0.11 g | 0 mg | entire recipe, no extras | Agent A (A62, v2), rice-cakes-warm-pear |
 | [Apple Slices with Maple-Cinnamon Yogurt Dip](snacks/apple-slices-with-maple-cinnamon-yogurt-dip.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.647 g | 0.15 g | 4 mg | 1 apple + 1/3 cup dip | Agent B (B17, v2) |
 | [Cucumber-Tomato Salad with Fat-Free Italian](snacks/cucumber-tomato-salad-with-fat-free-italian.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.695 g | 0.19 g | 1 mg | ~1 1/2 cups | Agent B (B17, v2) |
-| [Smoky Paprika Popcorn](snacks/smoky-paprika-popcorn.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.698 g | 0.10 g | 0 mg | 1 portion (whole recipe) | Agent D (D39, v2), D-v2-S1 |
-| [Warm Paprika Chickpea Bites](snacks/warm-paprika-chickpea-bites.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.710 g | 0.06 g | 0 mg | 1/4 of the recipe | Agent D (D39, v2), D-v2-S2 |
+| [Smoky Paprika Popcorn](snacks/smoky-paprika-popcorn.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.698 g | 0.10 g | 0 mg | 1 portion (whole recipe) | Agent D (D39/D40, v2), D-v2-S1 |
+| [Warm Paprika Chickpea Bites](snacks/warm-paprika-chickpea-bites.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.710 g | 0.06 g | 0 mg | 1/4 of the recipe | Agent D (D39/D40, v2), D-v2-S2 |
 | [Rice Cakes with Fat-Free Cream Cheese & Jam](snacks/rice-cakes-with-fat-free-cream-cheese-and-jam.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.714 g | 0.23 g | 2 mg | 2 rice cakes | Agent B (B17, v2) |
-| [Sweet Pepper and Warm Corn Cups](snacks/sweet-pepper-and-warm-corn-cups.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.775 g | 0.14 g | 0 mg | 1/2 of the recipe | Agent D (D39, v2), D-v2-S3 |
+| [Ginger-Peanut Rice-Noodle Egg-White Snack Bowl](snacks/ginger-peanut-rice-noodle-egg-white-snack-bowl.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.767 g | 0.12 g | 0 mg | 1 portion (whole recipe) | Agent C (C28, v7), C7-N3 |
+| [Sweet Pepper and Warm Corn Cups](snacks/sweet-pepper-and-warm-corn-cups.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.775 g | 0.14 g | 0 mg | 1/2 of the recipe | Agent D (D39/D40, v2), D-v2-S3 |
 | [Cinnamon-Sugar Air-Popped Popcorn](snacks/cinnamon-sugar-air-popped-popcorn.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.821 g ⚠️ | 0.12 g | 0 mg | ~2 1/2 cups popped | Agent B (B17, v2) |
+| [Two-Bean Lemon Hummus with Counted Cucumber Dippers](snacks/two-bean-lemon-hummus-with-counted-cucumber-dippers.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.836 g ⚠️ | 0.13 g | 0 mg | 1 portion (whole recipe) | Agent C (C28, v7), C7-N1 |
 | [Warm Corn-Tomato Cup](snacks/warm-corn-tomato-cup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.846 g ⚠️ | 0.10 g | 0 mg | entire recipe, no extras | Agent A (A62, v2), warm-corn-tomato-cup |
 | [Baked Corn-Tortilla Chips with Salsa](snacks/baked-corn-tortilla-chips-with-salsa.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.850 g ⚠️ | 0.13 g | 0 mg | 8 chips + 1/4 cup salsa | Agent B (B17, v2) |
 | [Pretzels with Honey-Mustard Yogurt Dip](snacks/pretzels-with-honey-mustard-yogurt-dip.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.901 g ⚠️ | 0.14 g | 2 mg | ~3/4 oz pretzels + 3 Tbsp dip | Agent B (B17, v2) |
@@ -346,7 +351,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Peach-Blueberry Crisp with Corn-Flake Topping (no butter)](desserts/peach-blueberry-crisp.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.263 g | 0.02 g | 0 mg | ~2/3 cup | Agent B (B3–B8) |
 | [Crustless Pumpkin Pie (no yolk, no cream)](desserts/crustless-pumpkin-pie.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.277 g | 0.14 g | 2 mg | 1/8 pie | Agent B (B3–B8) |
 | [Cinnamon-Molasses Baked Apples](desserts/cinnamon-molasses-baked-apples.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.317 g | 0.05 g | 0 mg | 1 apple + syrup | Agent B (B12/B14, batches 5–6) |
-| [Warm Pumpkin Couscous Dessert Cups](desserts/warm-pumpkin-couscous-dessert-cups.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.322 g | 0.14 g | 1 mg | 1/2 of the recipe | Agent D (D39, v2), D-v2-S4 |
+| [Warm Pumpkin Couscous Dessert Cups](desserts/warm-pumpkin-couscous-dessert-cups.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.322 g | 0.14 g | 1 mg | 1/2 of the recipe | Agent D (D39/D40, v2), D-v2-S4 |
 | [Warm Apple-Vanilla Skim Pudding](desserts/warm-apple-vanilla-skim-pudding.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.332 g | 0.12 g | 3 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-S1 |
 | [Angel Food Cake with Peaches & Vanilla Yogurt Cream](desserts/angel-food-cake-with-peaches-and-vanilla-yogurt-cream.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.343 g | 0.07 g | 2 mg | 1 slice + topping | Agent B (B17, v2) |
 | [Banana-Strawberry 'Nice Cream'](desserts/banana-berry-nice-cream.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.347 g | 0.11 g | 1 mg | ½ cup (≈ 130 g) | Agent C (C2) (Recipe 8, plain alternative) |

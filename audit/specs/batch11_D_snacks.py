@@ -1,11 +1,11 @@
-"""Auto-imported from Agent D (D39, v2) JSON (https://github.com/jetmanmuller/Low-Fat-Foods/blob/35651ee/research/agent-D-v2-savory-snacks.json) by audit/tools/import_swarm_json.py,
+"""Auto-imported from Agent D (D39/D40, v2) JSON (https://github.com/jetmanmuller/Low-Fat-Foods/blob/50cbd6f/research/agent-D-v2-savory-snacks.json) by audit/tools/import_swarm_json.py,
 then reviewed by Agent E. Fat values are re-derived from USDA by the engine."""
 
 RECIPES = [
     Recipe(
         slug="smoky-paprika-popcorn", title="Smoky Paprika Popcorn",
         category="snacks", servings=1, serving_desc="1 portion (whole recipe)",
-        origin="Agent D (D39, v2), D-v2-S1", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/35651ee/research/agent-D-v2-savory-snacks.json",
+        origin="Agent D (D39/D40, v2), D-v2-S1", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/50cbd6f/research/agent-D-v2-savory-snacks.json",
         ingredients=[
             I("15 g air-popped popcorn, unsalted (weighed popped)", "19806", 15),
             I("0.5 g paprika", "02028", 0.5),
@@ -18,7 +18,7 @@ RECIPES = [
     Recipe(
         slug="warm-paprika-chickpea-bites", title="Warm Paprika Chickpea Bites",
         category="snacks", servings=4, serving_desc="1/4 of the recipe",
-        origin="Agent D (D39, v2), D-v2-S2", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/35651ee/research/agent-D-v2-savory-snacks.json",
+        origin="Agent D (D39/D40, v2), D-v2-S2", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/50cbd6f/research/agent-D-v2-savory-snacks.json",
         ingredients=[
             I("100 g canned chickpeas, drained (weighed after draining)", "16358", 100),
             I("0.5 g paprika", "02028", 0.5),
@@ -32,7 +32,7 @@ RECIPES = [
     Recipe(
         slug="sweet-pepper-and-warm-corn-cups", title="Sweet Pepper and Warm Corn Cups",
         category="snacks", servings=2, serving_desc="1/2 of the recipe",
-        origin="Agent D (D39, v2), D-v2-S3", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/35651ee/research/agent-D-v2-savory-snacks.json",
+        origin="Agent D (D39/D40, v2), D-v2-S3", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/50cbd6f/research/agent-D-v2-savory-snacks.json",
         ingredients=[
             I("100 g canned whole-kernel corn, drained (weighed after draining)", "11172", 100),
             I("80 g red bell pepper", "11821", 80),
@@ -46,7 +46,7 @@ RECIPES = [
     Recipe(
         slug="warm-pumpkin-couscous-dessert-cups", title="Warm Pumpkin Couscous Dessert Cups",
         category="desserts", servings=2, serving_desc="1/2 of the recipe",
-        origin="Agent D (D39, v2), D-v2-S4", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/35651ee/research/agent-D-v2-savory-snacks.json",
+        origin="Agent D (D39/D40, v2), D-v2-S4", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/50cbd6f/research/agent-D-v2-savory-snacks.json",
         ingredients=[
             I("35 g couscous, dry", "20028", 35),
             I("120 g canned pumpkin, no salt", "11424", 120),

@@ -331,7 +331,7 @@ RECIPES = [
         category="mains", servings=1, serving_desc="~2 cups",
         origin="Agent B (B17, v2)", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json",
         ingredients=[
-            I("1 can (5 oz), drained fish, tuna (120 g)", "15121", 120),
+            I("3/4 of a 5-oz can light tuna in water, drained (90 g)", "15121", 90),
             I("1/2 cup dry rotini pasta (45 g)", "20120", 45),
             I("1/4 cup nonfat Greek yogurt (60 g)", "01256", 60),
             I("1/2 small cucumber, with peel (60 g)", "11205", 60),
@@ -343,7 +343,7 @@ RECIPES = [
             I("pinch salt, table (0.5 g)", "02047", 0.5),
             I("pinch pepper, black (0.2 g)", "02030", 0.2),
         ],
-        changes=["Auditor: dry pasta 55 → 45 g. The submitted amount failed the 3 g meal limit once the dry grain was also counted at its SR28 cooked value × yield (rule V2-1a; oats 5.78, pasta 2.5)."],
+        changes=["Auditor (A63): drained tuna 120 → 90 g, leaving margin for brand variation (a rounded '1 g' tuna label can mean up to about 1.3 g per 100 g).", "Auditor: dry pasta 55 → 45 g. The submitted amount failed the 3 g meal limit once the dry grain was also counted at its SR28 cooked value × yield (rule V2-1a; oats 5.78, pasta 2.5)."],
         steps=["Boil the pasta per the package, drain (the cooking water is not counted), and rinse cold.", "Scrub the produce under running water with a clean brush. Dice the cucumber, red pepper and onion.", "Stir the yogurt, lemon juice, mustard, dill, salt and pepper together. Fold in the pasta, drained tuna and vegetables. Keep cold and eat the same day."],
         notes=["Proposer's double-check notes: fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky · nonfat Greek yogurt: live cultures (same question)"],
         course="meal",

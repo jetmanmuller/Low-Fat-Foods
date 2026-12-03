@@ -173,12 +173,12 @@
  },
  "tuna-tomato-zucchini-pasta": {
   "notes": [
-   "Tuna fat varies by brand (A55): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g. The audit uses the SR28 average, 0.96 g/100 g. Choose a can whose label lists ≤ 1 g fat per can and weigh the drained tuna. Labels are rounded, so this keeps a margin rather than proving the total."
+   "Tuna fat varies by brand (A55/A63): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g, and labels are rounded (a '1 g' label can mean up to about 1.3 g in 100 g). The audit uses the SR28 average of 0.96 g/100 g, and the portion was reduced so the plate stays under 3 g even at that worst case. For a strict total, use the brand's unrounded data (ask the maker) and recompute."
   ]
  },
  "tuna-tomato-potato-zucchini-plate": {
   "notes": [
-   "Tuna fat varies by brand (A55): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g. The audit uses the SR28 average, 0.96 g/100 g. Choose a can whose label lists ≤ 1 g fat per can and weigh the drained tuna. Labels are rounded, so this keeps a margin rather than proving the total."
+   "Tuna fat varies by brand (A55/A63): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g, and labels are rounded (a '1 g' label can mean up to about 1.3 g in 100 g). The audit uses the SR28 average of 0.96 g/100 g, and the portion was reduced so the plate stays under 3 g even at that worst case. For a strict total, use the brand's unrounded data (ask the maker) and recompute."
   ]
  },
  "potato-and-pepper-egg-white-frittata-with-whole-wheat-toast": {
@@ -220,6 +220,11 @@
     "the drained canned strawberries",
     "the 80 g canned strawberries and their syrup (D35/A56: the audited NDB 09317 includes the syrup, so don't drain)"
    ]
+  ]
+ },
+ "tuna-pasta-salad-with-lemon-dill-greek-yogurt-dressing": {
+  "notes": [
+   "Tuna fat varies by brand (A55/A63): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g, and labels are rounded (a '1 g' label can mean up to about 1.3 g in 100 g). The audit uses the SR28 average of 0.96 g/100 g, and the portion was reduced so the plate stays under 3 g even at that worst case. For a strict total, use the brand's unrounded data (ask the maker) and recompute."
   ]
  }
 }
