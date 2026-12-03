@@ -231,6 +231,7 @@ HANDLING = [
     (lambda n, c: n == "01124", "**Egg whites:** use whites labelled pasteurized (carton or pasteurized shell eggs) and cook until firm and 160 °F (71 °C), checked with a food thermometer where the food is thick enough. No raw batter or meringue tasting."),
     (lambda n, c: n[:2] == "05" and c == "COOK", "**Raw poultry:** keep it cold and separate from other foods, on its own board; don't rinse it; cook to 165 °F (74 °C) checked with a food thermometer; wash hands, board and knife with hot soapy water afterwards."),
     (lambda n, c: n[:2] == "15" and c == "COOK", "**Raw fish:** keep it cold and separate; cook to 145 °F (63 °C), until opaque and it flakes with a fork (shellfish is not allowed: user decision, 18:14Z). **If the fish is mixed with egg or egg white** (fish cakes, fish balls), cook the mixture to 160 °F (71 °C) in the center instead (D78). Wash hands, tools and the thermometer probe after raw contact."),
+    (lambda n, c: n[:2] in ("13", "23") and c == "COOK", "**Raw beef:** keep it cold and separate, on its own board; cook whole cuts and strips to 145 °F (63 °C) and rest 3 minutes (ground beef to 160 °F), checked with a food thermometer; wash hands, board, knife and probe afterwards."),
     (lambda n, c: n == "10060", "**Raw pork:** keep it cold and separate; cook to 145 °F (63 °C) and rest 3 minutes; wash hands and tools afterwards."),
     (lambda n, c: n[:2] == "07", "**Deli turkey or chicken:** use only low-fat chicken or turkey deli meat (user decision, 18:14Z), from a sealed package within date. Heat it until steaming hot, 165 °F (74 °C), right before eating; many neutropenic diets do not allow cold deli meats."),
     (lambda n, c: n == "15121", "**Canned tuna:** intact, undented can; heat it through in the dish; refrigerate any opened leftovers in a covered container and use within 2 days."),
@@ -259,4 +260,9 @@ def handling_lines(recipe):
     for test, line in HANDLING:
         if any(test(i.ndb, C.get(i.ndb, ("?", ""))[0]) for i in recipe.ingredients):
             out.append(line)
+    ns = {i.ndb for i in recipe.ingredients}
+    if "01124" in ns and any(n[:2] == "05" and C.get(n, ("?", ""))[0] == "COOK" for n in ns):
+        out.append("**Egg white and raw poultry together (D85):** if the egg white is mixed into the poultry (a meatloaf, "
+                   "patty or coating), the higher temperature applies: the whole mixture must reach **165 °F (74 °C)**, "
+                   "not 160 °F.")
     return out

@@ -1,6 +1,6 @@
 # Approved Recipes (≤ 3 g fat per meal · ≤ 1 g per snack/dessert/side)
 
-> **Interim v3 snapshot:** Pinned to Agent E commit `ceb6820`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v3 snapshot:** Pinned to Agent E commit `376e46b`; further audit, user produce decisions, and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -12,11 +12,11 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 - ✅ **PASS**: within the limit (3 g for a meal, 1 g for anything else)
 - ⚠️ 80 % of the limit or more: measure portions carefully
 - 🟡 contains an item on the user's [double-check list](../audit/USER_DOUBLE_CHECK.md)
-- 🔎 attention flag (C36): cholesterol ≥ 100 mg or saturated fat ≥ 1 g per serving. These are adjustable project thresholds, not clinical cut-offs; the page lists an audited lower-cholesterol option. **?** means the USDA entry has no value for that nutrient (unknown, not zero).
+- 🔎 attention flag (C36): cholesterol ≥ 100 mg or saturated fat ≥ 1 g per serving. These are adjustable project thresholds, not clinical cut-offs, and a flag doesn't mean the page offers an alternative. **?** means the USDA entry has no value for that nutrient (unknown, not zero).
 
-> **Planning for cholesterol (C39):** the three 🔎 shrimp meals, the crab fried rice and the tilapia bowl each have an audited **Pacific cod option** on their page that cuts cholesterol to about 42–52 mg per serving. Prefer those options, or the fish, bean and egg-white meals with the lowest **Chol.** values below, and ask the care team about shellfish.
+> **Planning for cholesterol (C39/C55):** under your 18:14Z decisions, shellfish is excluded and the former shrimp, crab and scallop dishes now use cod. Compare the **Chol.** and **Sat.** columns below, and ask the care team for individual portion and frequency advice.
 
-**389 recipes passed**: 138 meals and 251 snacks, desserts, sides, sauces and drinks. **93** include an item on the double-check list.
+**394 recipes passed**: 143 meals and 251 snacks, desserts, sides, sauces and drinks. **92** include an item on the double-check list.
 
 ## Breakfast
 
@@ -177,6 +177,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Ginger-Steamed Pollock with Rice Noodles & Carrot-Zucchini Ribbons](mains/ginger-steamed-pollock-with-rice-noodles-and-carrot-zucchini-ribbons.md) | meal (limit ≤ 3 g) | ✅ 1.617 g | 0.43 g | 74 mg | 1 bowl | Agent B (B27, v2) |
 | [Cod, Potatoes and Zucchini](mains/cod-potatoes-and-zucchini.md) | meal (limit ≤ 3 g) | ✅ 1.625 g | 0.37 g | 64 mg | entire recipe; no extras | Agent A (A51–A53, v2), cod-potato-zucchini |
 | [Cod, Sweet Corn and Tomato Rice](mains/cod-sweet-corn-and-tomato-rice.md) | meal (limit ≤ 3 g) | ✅ 1.742 g | 0.27 g | 42 mg | entire recipe, no extras | Agent A (A62/A68, v2), shrimp-corn-tomato-rice |
+| [Yellowfin Tuna Steak with Pineapple-Ginger Glaze, Rice & Roasted Zucchini](mains/yellowfin-tuna-steak-with-pineapple-ginger-glaze-rice-and-ro.md) | meal (limit ≤ 3 g) | ✅ 1.759 g | 0.49 g | 55 mg | 1 plate | Agent B (B35, v2) |
 | [Cod & Pea 'Fried' Rice (no oil)](mains/cod-and-pea-fried-rice.md) | meal (limit ≤ 3 g) | ✅ 1.841 g | 0.34 g | 47 mg | 1 large bowl | Agent B (B18, v2) |
 | [Tuna Tomato Potato Zucchini Plate](mains/tuna-tomato-potato-zucchini-plate.md) | meal (limit ≤ 3 g) | ✅ 1.869 g | 0.42 g | 36 mg | entire recipe; no extras | Agent A (A51–A53, v2), tuna-tomato-potato-zucchini |
 | [Cod Kidney-Bean and Potato Bowl](mains/cod-kidney-bean-and-potato-bowl.md) | meal (limit ≤ 3 g) | ✅ 1.923 g | 0.46 g | 60 mg | entire recipe, no extras | Agent A (A62/A68, v2), cod-kidney-bean-potato-bowl |
@@ -196,7 +197,10 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Loaded Baked Potato Dinner](mains/loaded-baked-potato-dinner.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.304 g | 0.45 g | 9 mg | 1 large potato + toppings + green beans | Agent B (B17, v2) |
 | [Black Bean & Egg-White Enchilada Bake](mains/black-bean-and-egg-white-enchilada-bake.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.314 g | 0.36 g | 4 mg | 1/4 of the dish | Agent B (B20, v2) |
 | [Sweet-Potato Pinto Rice Bowl](mains/sweet-potato-pinto-rice-bowl.md) | meal (limit ≤ 3 g) | ✅ 2.323 g | ? g | 0 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M6 |
+| [Pork Tenderloin 'Al Pastor' Rice Bowl with Roasted Pineapple & Salsa](mains/pork-tenderloin-al-pastor-rice-bowl-with-roasted-pineapple-a.md) | meal (limit ≤ 3 g) | ✅ 2.345 g | 0.64 g | 46 mg | 1 bowl | Agent B (B35, v2) |
+| [Mini Turkey Meatloaves with Ketchup Glaze, Mashed Potatoes & Green Beans](mains/mini-turkey-meatloaves-with-ketchup-glaze-mashed-potatoes-an.md) | meal (limit ≤ 3 g) | ✅ 2.374 g | 0.60 g | 48 mg | half the cooked meatloaf by weight (about 2 loaves) + half the mash by weight + half the green beans by weight (1/2 of the batch) | Agent B (B35, v2) |
 | [Corn Lentil and Carrot Stew](mains/corn-lentil-and-carrot-stew.md) | meal (limit ≤ 3 g) | ✅ 2.385 g | 0.32 g | 0 mg | entire recipe, no extras | Agent A (A62/A68, v2), corn-lentil-carrot-stew |
+| [Pepper Steak (lean eye of round) with Rice](mains/pepper-steak-with-rice.md) | meal (limit ≤ 3 g) | ✅ 2.388 g | 0.78 g | 33 mg | 1 plate | Agent B (B35, v2) |
 | [White Bean & Carrot Cassoulet-Style Bake (no sausage)](mains/white-bean-and-carrot-cassoulet-style-bake.md) | meal (limit ≤ 3 g) | ✅ 2.421 g ⚠️ | 0.56 g | 0 mg | 1/2 of the dish (about 1 1/2 cups) | Agent B (B27, v2) |
 | [Tilapia Sweet Potato Tomato Bowl](mains/tilapia-sweet-potato-tomato-bowl.md) | meal (limit ≤ 3 g) | ✅ 2.461 g ⚠️ | 0.78 g | 55 mg | entire recipe; no extras | Agent A (A51–A53, v2), tilapia-sweet-potato-tomato |
 | [Baked Cod Tacos with Cucumber-Tomato Salsa](mains/baked-cod-tacos-with-cucumber-tomato-salsa.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.496 g ⚠️ | 0.42 g | 68 mg | 2 tacos | Agent B (B18, v2) |
@@ -204,6 +208,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [White Bean Tomato-Zucchini Pasta](mains/white-bean-tomato-zucchini-pasta.md) | meal (limit ≤ 3 g) | ✅ 2.550 g ⚠️ | 0.43 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), white-bean-tomato-zucchini-pasta |
 | [Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing](mains/tuna-pasta-salad-with-lemon-dill-greek-yogurt-dressing.md) | meal (limit ≤ 3 g) | ✅ 2.553 g ⚠️ | 0.44 g | 35 mg | ~2 cups | Agent B (B17, v2) |
 | [Turkey & Rice Stuffed Green Peppers](mains/turkey-and-rice-stuffed-green-peppers.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.557 g ⚠️ | 0.62 g | 45 mg | 2 pepper halves | Agent B (B18, v2) |
+| [Chicken Souvlaki Pita Half with Tzatziki & Tomato-Cucumber Salad](mains/chicken-souvlaki-pita-half-with-tzatziki-and-tomato-cucumber.md) | meal (limit ≤ 3 g) | ✅ 2.570 g ⚠️ | 0.51 g | 46 mg | 1 filled pita half + salad | Agent B (B35, v2) |
 | [Tuna Tomato Zucchini Pasta](mains/tuna-tomato-zucchini-pasta.md) | meal (limit ≤ 3 g) | ✅ 2.657 g ⚠️ | 0.45 g | 31 mg | entire recipe; no extras | Agent A (A51–A53, v2), tuna-tomato-zucchini-pasta |
 | [Turkey Breast & Sweet Potato Sheet-Pan Supper](mains/turkey-breast-and-sweet-potato-sheet-pan-supper.md) | meal (limit ≤ 3 g) | ✅ 2.677 g ⚠️ | 0.47 g | 48 mg | whole plate | Agent B (B17, v2) |
 | [Pork Tenderloin with Cinnamon Apples & Roasted Red Potatoes](mains/pork-tenderloin-with-cinnamon-apples-and-roasted-red-potatoes.md) | meal (limit ≤ 3 g) | ✅ 2.741 g ⚠️ | 0.82 g | 65 mg | whole plate | Agent B (B17, v2) |
@@ -336,7 +341,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Ginger Pollock Fish Balls with Tamari-Lime Dip](snacks/ginger-pollock-fish-balls-with-tamari-lime-dip.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.330 g | 0.09 g | 28 mg | half the cooked balls by weight (about 4) + half the dip | Agent B (B32, v2) |
 | [Mandarin Cottage-Cheese Cup](snacks/mandarin-cottage-cheese-cup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.355 g | 0.19 g | 8 mg | 1 cup | Agent B (B17, v2) |
 | [Cucumber Sticks with Counted Lemon-Yogurt Dip](snacks/cucumber-sticks-with-counted-lemon-yogurt-dip.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.357 g | 0.18 g | 2 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-S2 |
-| [Egg-Drop Soup Cup with Creamed Corn](snacks/egg-drop-soup-cup-with-creamed-corn.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.399 g | 0.05 g | 0 mg | 1 large mug (about 1 1/2 cups) | Agent B (B32, v2) |
+| [Egg-Drop Soup Cup with Creamed Corn](snacks/egg-drop-soup-cup-with-creamed-corn.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.399 g | 0.05 g | 0 mg | 1 large mug (about 1 1/2 cups) | Agent B (B32, v2) |
 | [Ginger Rice-Noodle Egg-White Snack Bowl (no peanuts)](snacks/ginger-rice-noodle-egg-white-snack-bowl.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.419 g | 0.07 g | 0 mg | 1 portion (whole recipe) | Agent C (C28, v7), C7-N3 |
 | [Peach-Ripple Greek Yogurt Cup](snacks/peach-ripple-yogurt-cup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.424 g | 0.22 g | 9 mg | 1 bowl | Agent D (D2) (Recipe 3) |
 | [Corn Flake, Pretzel & Raisin Crunch Mix](snacks/corn-flake-pretzel-and-raisin-crunch-mix.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.426 g | 0.07 g | 0 mg | about 1 cup | Agent B (B18, v2) |
@@ -437,7 +442,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Skim Masala Chai Latte](drinks/skim-masala-chai-latte.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.122 g | 0.08 g | 2 mg | 1 mug (1/2 of batch) | Agent B (B3–B8) |
 | [Cucumber-Mint-Lime Agua Fresca](drinks/cucumber-mint-lime-agua-fresca.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.126 g | 0.01 g | 0 mg | ~1 cup (1/5 of batch) | Agent B (B3–B8) |
 | [Watermelon Agua Fresca](drinks/watermelon-agua-fresca.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.162 g | 0.02 g | 0 mg | ~1 cup (1/6 of batch) | Agent B (B3–B8) |
-| [Skim 'Latte' Steamer with Cinnamon-Ginger Spice](drinks/skim-latte-steamer.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.181 g | 0.11 g | 4 mg | 1 mug (~300 ml) | Agent B (B3–B8) |
+| [Skim 'Latte' Steamer with Cinnamon](drinks/skim-latte-steamer.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.181 g | 0.11 g | 4 mg | 1 mug (~300 ml) | Agent B (B3–B8) |
 | [Hot Spiced Apple Cider](drinks/hot-spiced-apple-cider.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.216 g | 0.04 g | 0 mg | ~2/3 cup (1/6 of batch) | Agent B (B3–B8) |
 | [Peach-Milk Slush](drinks/peach-milk-slush.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.260 g | 0.14 g | 5 mg | ≈ 1½ cups | Agent D (D2) (Recipe 5) |
 | [Skim 'Eggnog' (yolk-free, cooked)](drinks/skim-eggnog.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.286 g | 0.16 g | 5 mg | 1 cup (1/2 of the batch) | Agent B (B3–B8) |
