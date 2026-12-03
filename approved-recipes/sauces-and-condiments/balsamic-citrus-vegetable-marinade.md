@@ -1,6 +1,6 @@
 # Balsamic-Citrus Vegetable Marinade (fish-free)
 
-> ⚠️ **Portion clarification pending:** The listed 2 Tbsp appears too large for one sixth of this batch. Mix and weigh the finished marinade; use one sixth, and count vegetables separately.
+> ⚠️ **Portion clarification pending:** Mix and weigh the prepared marinade before it touches the vegetables, and use one sixth as a serving. Vegetables are additional foods and must be counted separately. Discard marinade that has touched produce; refrigerate untouched portions promptly according to the care team's guidance.
 
 > **Interim v2 snapshot:** Pinned to Agent E commit `35cc81d`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
