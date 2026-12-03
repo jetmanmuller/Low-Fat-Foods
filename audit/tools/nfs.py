@@ -219,7 +219,7 @@ HANDLING = [
     (lambda n, c: n[:2] == "05" and c == "COOK", "**Raw poultry:** keep it cold and separate from other foods, on its own board; don't rinse it; cook to 165 °F (74 °C) checked with a food thermometer; wash hands, board and knife with hot soapy water afterwards."),
     (lambda n, c: n[:2] == "15" and c == "COOK", "**Raw fish or shellfish:** keep it cold and separate; cook to 145 °F (63 °C) — fish until opaque and it flakes with a fork, shrimp and scallops until opaque and firm; wash hands and tools afterwards."),
     (lambda n, c: n == "10060", "**Raw pork:** keep it cold and separate; cook to 145 °F (63 °C) and rest 3 minutes; wash hands and tools afterwards."),
-    (lambda n, c: n == "10130", "**Canadian bacon (cured meat):** heat until steaming hot, 165 °F (74 °C), right before eating; many neutropenic diets do not allow cold deli or cured meats."),
+    (lambda n, c: n in ("10130", "07977"), "**Canadian bacon or ham (cured meat):** heat until steaming hot, 165 °F (74 °C), right before eating; many neutropenic diets do not allow cold deli or cured meats."),
     (lambda n, c: n == "15121", "**Canned tuna:** intact, undented can; heat it through in the dish; refrigerate any opened leftovers in a covered container and use within 2 days."),
     (lambda n, c: n == "01123", "**Whole egg:** pasteurized eggs are preferred; cook or bake until the dish reaches 160 °F (71 °C) and no runny egg remains."),
     (lambda n, c: n == "16427", "**Tofu:** buy sealed, pasteurized tofu; cook it until steaming hot."),
@@ -230,7 +230,7 @@ HANDLING = [
     (lambda n, c: n in ("09153", "09161", "09209", "09207", "09016", "09130", "09273", "11886", "43382"), "**Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs."),
     (lambda n, c: c == "PRECOOKED", "**Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F."),
     (lambda n, c: n in ("14411", "14429"), "**Water and ice:** some centers require boiled or bottled water; follow the care team."),
-    (lambda n, c: c in ("PEEL", "WASHED-RAW", "NEVER-RAW", "COOK"), "**Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives."),
+    (lambda n, c: c in ("PEEL", "WASHED-RAW", "NEVER-RAW", "COOK") and n[:2] in ("09", "11"), "**Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives."),
 ]
 
 

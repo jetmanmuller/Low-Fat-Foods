@@ -628,8 +628,10 @@ def render_recipe(r: Recipe):
         out += ["🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):", ""]
         out += [f"- {txt} — {why}" for txt, why in checks] + [""]
     else:
-        out += ["✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.", ""]
-    out += ["Handling:", ""] + [f"- {x}" for x in nfs.handling_lines(r)] + [f"- {rules_v2.LEFTOVERS}"]
+        extra = (" The proposer's own cautions (see Notes) still apply." if any(n.startswith("Proposer's double-check")
+                                                                              for n in r.notes) else "")
+        out += ["✅ No item on the user's double-check list. All produce is easy to scrub clean, peeled, or canned." + extra, ""]
+    out += ["Handling:", ""] + [f"- {x}" for x in nfs.handling_lines(r)] + [f"- {rules_v2.leftovers(r)}"]
     out += ["", "## Fat audit (USDA SR28, line by line)", "", ingredient_table(r), "", DISCLAIMER, ""]
     return "\n".join(out)
 
@@ -696,6 +698,9 @@ def render_double_check(approved):
            "canned mushrooms, canned spinach, dried herbs, and zucchini or turnip in their place.",
            "2. **Borderline produce:** cabbage, bok choy, celery, scallions, leeks, grapes, watermelon, honeydew, green beans, "
            "snap peas, asparagus and okra are **assumed allowed** (see the table). Say if any of them is not.",
+           "3. **Packaged dried herbs and spices** (cinnamon, cumin, paprika, dried basil, oregano, dill, mint and others) are used "
+           "in most recipes, always heated in the dish. They are assumed allowed. Some care teams restrict spices that are not "
+           "cooked. Say if they are not allowed.",
            "",
            "## Items in use", "", "| Item | Why it is on the list | Used in |", "|---|---|---|"]
     for why, uses in sorted(by_item.items(), key=lambda kv: (-len(kv[1]), kv[0])):

@@ -1,11 +1,11 @@
-"""Auto-imported from Agent A (A62, v2) JSON (https://github.com/jetmanmuller/Low-Fat-Foods/blob/6454a85/research/data/agent-a-v2-extra-recipes.json) by audit/tools/import_swarm_json.py,
+"""Auto-imported from Agent A (A62/A68, v2) JSON (https://github.com/jetmanmuller/Low-Fat-Foods/blob/e2783f1/research/data/agent-a-v2-extra-recipes.json) by audit/tools/import_swarm_json.py,
 then reviewed by Agent E. Fat values are re-derived from USDA by the engine."""
 
 RECIPES = [
     Recipe(
         slug="shrimp-sweet-corn-and-tomato-rice", title="Shrimp, Sweet Corn and Tomato Rice",
         category="mains", servings=1, serving_desc="entire recipe, no extras",
-        origin="Agent A (A62, v2), shrimp-corn-tomato-rice", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/6454a85/research/data/agent-a-v2-extra-recipes.json",
+        origin="Agent A (A62/A68, v2), shrimp-corn-tomato-rice", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/e2783f1/research/data/agent-a-v2-extra-recipes.json",
         ingredients=[
             I("90 g peeled raw shrimp", "15149", 90),
             I("45 g white long-grain rice (dry)", "20044", 45),
@@ -21,7 +21,7 @@ RECIPES = [
     Recipe(
         slug="succotash-potato-and-egg-white-bowl", title="Succotash Potato and Egg-White Bowl",
         category="mains", servings=1, serving_desc="entire recipe, no extras",
-        origin="Agent A (A62, v2), succotash-potato-egg-white-bowl", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/6454a85/research/data/agent-a-v2-extra-recipes.json",
+        origin="Agent A (A62/A68, v2), succotash-potato-egg-white-bowl", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/e2783f1/research/data/agent-a-v2-extra-recipes.json",
         ingredients=[
             I("200 g canned succotash (corn and limas), weighed WITH its liquid", "11499", 200),
             I("250 g potato with skin (raw weight)", "11352", 250),
@@ -33,11 +33,26 @@ RECIPES = [
         notes=["Proposer's double-check notes: canned succotash product and sodium · pasteurized egg-white product and safe cooking"],
         course="meal",
     ),
-    # SKIPPED "Hominy lentil and carrot stew": held at A62 request: SR28 20030 does not say whether the hominy is drained or with liquid; resubmit with a matched form
+    Recipe(
+        slug="corn-lentil-and-carrot-stew", title="Corn Lentil and Carrot Stew",
+        category="mains", servings=1, serving_desc="entire recipe, no extras",
+        origin="Agent A (A62/A68, v2), corn-lentil-carrot-stew", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/e2783f1/research/data/agent-a-v2-extra-recipes.json",
+        ingredients=[
+            I("130 g canned sweet corn, weighed WITH its liquid", "11170", 130),
+            I("60 g dry lentils", "16069", 60),
+            I("120 g carrot", "11124", 120),
+            I("160 g canned tomatoes in juice, no salt added", "11885", 160, label="no-salt-added canned tomatoes, 0 g fat, no oil"),
+            I("60 g onion, peeled", "11282", 60),
+            I("600 g water", "14411", 600),
+        ],
+        steps=["Sort and rinse lentils; simmer with diced carrot and onion in water until fully tender. Add the measured canned corn and tomatoes with their packing liquids and heat through; eat the whole batch."],
+        notes=["Proposer's double-check notes: canned corn and tomatoes as packed, product fat and sodium · lentil fiber tolerance"],
+        course="meal",
+    ),
     Recipe(
         slug="cod-kidney-bean-and-potato-bowl", title="Cod Kidney-Bean and Potato Bowl",
         category="mains", servings=1, serving_desc="entire recipe, no extras",
-        origin="Agent A (A62, v2), cod-kidney-bean-potato-bowl", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/6454a85/research/data/agent-a-v2-extra-recipes.json",
+        origin="Agent A (A62/A68, v2), cod-kidney-bean-potato-bowl", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/e2783f1/research/data/agent-a-v2-extra-recipes.json",
         ingredients=[
             I("140 g Atlantic cod (raw weight)", "15015", 140),
             I("150 g canned red kidney beans, weighed WITH their liquid", "16034", 150),
@@ -53,7 +68,7 @@ RECIPES = [
     Recipe(
         slug="warm-corn-tomato-cup", title="Warm Corn-Tomato Cup",
         category="snacks", servings=1, serving_desc="entire recipe, no extras",
-        origin="Agent A (A62, v2), warm-corn-tomato-cup", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/6454a85/research/data/agent-a-v2-extra-recipes.json",
+        origin="Agent A (A62/A68, v2), warm-corn-tomato-cup", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/e2783f1/research/data/agent-a-v2-extra-recipes.json",
         ingredients=[
             I("80 g canned sweet corn, weighed WITH its liquid", "11170", 80),
             I("100 g tomato", "11529", 100),
@@ -67,7 +82,7 @@ RECIPES = [
     Recipe(
         slug="plain-rice-cakes-with-warm-canned-pear", title="Plain Rice Cakes with Warm Canned Pear",
         category="snacks", servings=1, serving_desc="entire recipe, no extras",
-        origin="Agent A (A62, v2), rice-cakes-warm-pear", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/6454a85/research/data/agent-a-v2-extra-recipes.json",
+        origin="Agent A (A62/A68, v2), rice-cakes-warm-pear", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/e2783f1/research/data/agent-a-v2-extra-recipes.json",
         ingredients=[
             I("18 g plain unsalted brown-rice cakes", "19816", 18),
             I("150 g canned pears in juice (with juice)", "09254", 150, label="pears packed in 100% juice, 0 g fat"),

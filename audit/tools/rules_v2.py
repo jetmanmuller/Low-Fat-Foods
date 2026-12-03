@@ -246,3 +246,19 @@ BANNER = ("> 🍽️ **Food rules ({upd}).** Limits: **≤ 3 g fat per meal** an
 
 LEFTOVERS = ("**Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, "
              "to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.")
+
+
+DRY_SNACK_NDBS = {"19806", "19034", "19047", "08020", "19816", "18217", "08038", "08148"}
+LEFTOVERS_DRY = ("**Storage:** eat it promptly. Keep the dry ingredients sealed and dry, and follow the care team's rules for "
+                 "packaged snacks. No shelf-life claim is made.")
+
+
+def leftovers(r):
+    """D42: cooked-food reheating rules don't fit dry snacks."""
+    o = overlay().get(r.slug, {})
+    if o.get("leftovers"):
+        return o["leftovers"]
+    wet = [i for i in r.ingredients if i.ndb not in DRY_SNACK_NDBS and i.grams >= 5 and i.ndb[:2] != "02"]
+    if any(i.ndb in DRY_SNACK_NDBS for i in r.ingredients) and not wet:
+        return LEFTOVERS_DRY
+    return LEFTOVERS

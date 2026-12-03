@@ -1,12 +1,12 @@
 # Apple-Raisin Oat Porridge with Greek Yogurt
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `ec213b0`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `5154d94`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.750 g total fat** per serving (cooked/dry cross-check; as-listed basis 2.184 g) · saturated fat 0.41 g · cholesterol 4.2 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
 
 > ⚠️ **Near the limit** (2.750 of 3 g). Measure portions and add nothing extra.
 
@@ -26,7 +26,7 @@
 - scant 1/3 cup dry oats (25 g)
 - 1 cup water, tap (240 g)
 - 1/2 large apple (100 g)
-- 1 Tbsp raisins, seedless (10 g)
+- 1 Tbsp raisins, seedless (10 g) 🟡
 - 1/4 tsp cinnamon, ground (0.5 g)
 - pinch salt, table (0.3 g)
 - 1/3 cup nonfat Greek yogurt (85 g) 🟡
@@ -48,6 +48,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
+- 1 Tbsp raisins, seedless (10 g) — other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
 - 1/3 cup nonfat Greek yogurt (85 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
 
 Handling:
