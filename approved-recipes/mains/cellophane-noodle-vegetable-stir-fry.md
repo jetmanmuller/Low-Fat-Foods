@@ -1,6 +1,6 @@
 # Cellophane-Noodle Vegetable Stir-Fry (soy-free)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -76,12 +76,12 @@ Handling:
 | 1 cup sliced peppers, sweet (92 g) | 92.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.276 |
 | 1 cup strips carrots, raw (122 g) | 122.0 | Carrots, raw (`11124`) | 0.24 | 0.293 |
 | 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) | 50.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.095 |
-| 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
-| 1 Tbsp grated ginger root, raw (6 g) | 6.0 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1 Tbsp grated ginger root, raw (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
 | 1/2 cup pineapple juice, canned or bottled (125 g) | 125.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.150 |
 | 2 Tbsp vinegar, cider (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 2 tsp sugars, brown (9 g) | 9.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
-| 1 Tbsp cornstarch (8 g) | 8.0 | Cornstarch (`20027`) | 0.05 | 0.004 |
+| 2 tsp sugars, brown (9 g) | 9 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1 Tbsp cornstarch (8 g) | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
 | 1/4 tsp salt, table (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/2 cup water (sauce + pan) (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **884** | | | **1.366** |

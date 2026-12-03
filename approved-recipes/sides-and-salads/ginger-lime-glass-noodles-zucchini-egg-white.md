@@ -1,6 +1,6 @@
 # Ginger-Lime Glass Noodles with Zucchini and Egg-White Ribbons
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -69,8 +69,8 @@ Handling:
 | 100 g whole zucchini WITH skin, RAW; replaces cabbage | 100.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.320 |
 | 50 g carrots, raw; weighed RAW after washing/trimming | 50.0 | Carrots, raw (`11124`) | 0.24 | 0.120 |
 | 30 g onions, raw; peeled/rinsed, RAW edible input | 30.0 | Onions, raw (`11282`) | 0.10 | 0.030 |
-| 5 g ginger root, raw; peeled/rinsed, RAW edible input | 5.0 | Ginger root, raw (`11216`) | 0.75 | 0.037 |
-| 3 g garlic, raw; peeled/rinsed, RAW edible input | 3.0 | Garlic, raw (`11215`) | 0.50 | 0.015 |
+| 5 g ginger root, raw; peeled/rinsed, RAW edible input | 5 | Ginger root, raw (`11216`) | 0.75 | 0.037 |
+| 3 g garlic, raw; peeled/rinsed, RAW edible input | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
 | 10 g commercially PASTEURIZED bottled lime juice | 10.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.023 |
 | 60 g verified pasteurized egg whites, weighed BEFORE cooking | 60.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.102 |
 | 400 g potable water retained in dish; see starch preparation water note | 400.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |

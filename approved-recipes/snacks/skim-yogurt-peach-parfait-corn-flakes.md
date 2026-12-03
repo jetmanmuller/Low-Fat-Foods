@@ -1,6 +1,6 @@
 # Skim Yogurt Peach Parfait with Corn Flakes
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -63,7 +63,7 @@ Handling:
 | 1/2 cup plain skim yogurt (122 g) | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
 | 1/2 cup juice-pack peaches WITH their juice (do not drain), canned (124 g) | 124.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.037 |
 | 1/2 cup cereals ready-to-eat, kellogg (14 g) | 14.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.056 |
-| 1 tsp honey (7 g) | 7.0 | Honey (`19296`) | 0.00 | 0.000 |
+| 1 tsp honey (7 g) | 7 | Honey (`19296`) | 0.00 | 0.000 |
 | **Whole batch** | **267** | | | **0.313** |
 | **Per serving (÷ 1)** | **≈ 267** | | | **0.313** |
 

@@ -1,6 +1,6 @@
 # Rosemary-Garlic Roasted Turnips
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -53,7 +53,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 500 g raw turnips, peeled and cut in wedges | 500.0 | Turnips, raw (`11564`) | 0.10 | 0.500 |
 | 0.5 g (a pinch, about ¼ tsp) dried rosemary, crushed | 0.5 | Spices, rosemary, dried (`02036`) | 15.22 | 0.076 |
-| 8 g (2 cloves) garlic, minced | 8.0 | Garlic, raw (`11215`) | 0.50 | 0.040 |
+| 8 g (2 cloves) garlic, minced | 8 | Garlic, raw (`11215`) | 0.50 | 0.040 |
 | 100 g (scant ½ cup) water for steaming | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **608** | | | **0.616** |
 | **Per serving (÷ 4)** | **≈ 152** | | | **0.154** |

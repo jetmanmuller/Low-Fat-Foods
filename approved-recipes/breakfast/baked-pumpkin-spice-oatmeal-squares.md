@@ -1,6 +1,6 @@
 # Baked Pumpkin-Spice Oatmeal Squares
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -69,11 +69,11 @@ Handling:
 | 1 1/2 cups milk, nonfat (360 g) | 360.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.288 |
 | 3 large egg whites (99 g) | 99.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.168 |
 | 2 Tbsp + 2 tsp syrups, maple (40 g) | 40.0 | Syrups, maple (`19353`) | 0.06 | 0.024 |
-| 1 tsp vanilla extract (4 g) | 4.0 | Vanilla extract (`02050`) | 0.06 | 0.002 |
-| 1 tsp leavening agents, baking powder (4 g) | 4.0 | Leavening agents, baking powder, double-acting, straight phosphate (`18370`) | 0.00 | 0.000 |
+| 1 tsp vanilla extract (4 g) | 4 | Vanilla extract (`02050`) | 0.06 | 0.002 |
+| 1 tsp leavening agents, baking powder (4 g) | 4 | Leavening agents, baking powder, double-acting, straight phosphate (`18370`) | 0.00 | 0.000 |
 | 1 tsp cinnamon, ground (2.6 g) | 2.6 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.032 |
 | 1/4 tsp ginger, ground (0.5 g) | 0.5 | Spices, ginger, ground (`02021`) | 4.24 | 0.021 |
-| 1/8 tsp salt, table (1 g) | 1.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **861** | | | **8.380** |
 | **Per serving (÷ 4)** | **≈ 215** | | | **2.095** |
 

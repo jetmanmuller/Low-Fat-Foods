@@ -1,6 +1,6 @@
 # Tomato-Green Chile Rice (Spanish-style, no oil)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -55,7 +55,7 @@ Handling:
 | 3 cups cooked rice, white (474 g) | 474.0 | Rice, white, long-grain, regular, enriched, cooked (`20045`) | 0.28 | 1.327 |
 | 1 can (10 oz) tomatoes, red (283 g) | 283.0 | Tomatoes, red, ripe, canned, with green chilies (`11537`) | 0.08 | 0.226 |
 | 1/2 cup onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1/4 cup water, tap (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **903** | | | **1.664** |
 | **Per serving (÷ 6)** | **≈ 150** | | | **0.277** |

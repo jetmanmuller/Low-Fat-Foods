@@ -1,6 +1,6 @@
 # Cooked Orange-Carrot-Ginger Purée
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -51,7 +51,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 150 g oranges, raw | 150.0 | Oranges, raw, all commercial varieties (`09200`) | 0.12 | 0.180 |
 | 40 g carrots, raw | 40.0 | Carrots, raw (`11124`) | 0.24 | 0.096 |
-| 2 g ginger root, raw | 2.0 | Ginger root, raw (`11216`) | 0.75 | 0.015 |
+| 2 g ginger root, raw | 2 | Ginger root, raw (`11216`) | 0.75 | 0.015 |
 | 150 g water, tap | 150.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **342** | | | **0.291** |
 | **Per serving (÷ 1)** | **≈ 342** | | | **0.291** |

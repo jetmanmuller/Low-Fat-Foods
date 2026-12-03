@@ -1,6 +1,6 @@
 # Chocolate Banana Baked Custard
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -59,7 +59,7 @@ Handling:
 | 300 g skim (fat-free) milk | 300.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.240 |
 | 160 g egg whites (raw weight) | 160.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.272 |
 | 200 g peeled banana | 200.0 | Bananas, raw (`09040`) | 0.33 | 0.660 |
-| 8 g unsweetened cocoa powder | 8.0 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 1.096 |
+| 8 g unsweetened cocoa powder | 8 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 1.096 |
 | 20 g granulated sugar | 20.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | **Whole batch** | **688** | | | **2.268** |
 | **Per serving (÷ 4)** | **≈ 172** | | | **0.567** |

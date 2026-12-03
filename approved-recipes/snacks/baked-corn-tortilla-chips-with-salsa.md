@@ -1,6 +1,6 @@
 # Baked Corn-Tortilla Chips with Salsa
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -55,7 +55,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 corn tortilla (6-inch) (26 g) | 26.0 | Tortillas, ready-to-bake or -fry, corn (`18363`) | 2.85 | 0.741 |
 | 1/4 cup jarred salsa, ready-to-serve (60 g) | 60.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.102 |
-| 1/2 tsp bottled lime juice, canned or bottled (3 g) | 3.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.007 |
+| 1/2 tsp bottled lime juice, canned or bottled (3 g) | 3 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.007 |
 | pinch salt, table (0.2 g) | 0.2 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **89** | | | **0.850** |
 | **Per serving (÷ 1)** | **≈ 89** | | | **0.850** |

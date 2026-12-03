@@ -1,6 +1,6 @@
 # Pumpkin-Pie Farina
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -56,7 +56,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 3 Tbsp dry farina, unenriched (35 g) | 35.0 | Cereals, farina, unenriched, dry (`08172`) | 0.50 | 0.175 |
 | 2 1/2 Tbsp pumpkin, canned (40 g) | 40.0 | Pumpkin, canned, without salt (`11424`) | 0.28 | 0.112 |
-| 2 tsp packed sugars, brown (8 g) | 8.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 2 tsp packed sugars, brown (8 g) | 8 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | 1/8 tsp cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | pinch ginger, ground (0.2 g) | 0.2 | Spices, ginger, ground (`02021`) | 4.24 | 0.008 |
 | pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |

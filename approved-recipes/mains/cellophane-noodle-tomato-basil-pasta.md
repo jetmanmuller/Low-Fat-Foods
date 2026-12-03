@@ -1,6 +1,6 @@
 # Tomato-Basil 'Pasta' with Glass Noodles
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -65,10 +65,10 @@ Handling:
 |---|---:|---|---:|---:|
 | 100 g (3.5 oz) dry cellophane (mung-bean) noodles | 100.0 | Noodles, chinese, cellophane or long rice (mung beans), dehydrated (`16082`) | 0.06 | 0.060 |
 | 2 medium tomatoes, chopped | 246.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.492 |
-| 2 garlic cloves, minced | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2 garlic cloves, minced | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1/4 cup no-salt-added canned tomatoes | 60.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.150 |
 | 1.6 g (about 2.25 tsp) dried basil | 1.6 | Spices, basil, dried (`02003`) | 4.07 | 0.065 |
-| 1/2 tsp salt | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 tsp salt | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1 tsp sugar (balances acidity) | 4.2 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | **Whole batch** | **421** | | | **0.797** |
 | **Per serving (÷ 2)** | **≈ 210** | | | **0.399** |

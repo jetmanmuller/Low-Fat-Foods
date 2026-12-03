@@ -1,6 +1,6 @@
 # Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -73,10 +73,10 @@ Handling:
 | 3/4 cup, crushed cereals ready-to-eat, kellogg (20 g) | 20.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.080 |
 | 1 large russet potatoes, russet (300 g) | 300.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.240 |
 | 1/8 tsp paprika (0.3 g) | 0.3 | Spices, paprika (`02028`) | 12.89 | 0.039 |
-| scant 1/4 tsp salt, table (1 g) | 1.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| scant 1/4 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 2 1/2 Tbsp nonfat Greek yogurt (40 g) | 40.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.156 |
 | 1 Tbsp pickle relish, sweet (15 g) | 15.0 | Pickle relish, sweet (`11945`) | 0.47 | 0.070 |
-| 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g) | 5.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
+| 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
 | 1/2 cup canned, drained peas, green (80 g) | 80.0 | Peas, green, canned, drained solids, rinsed in tap water (`11311`) | 0.95 | 0.760 |
 | **Whole batch** | **664** | | | **2.170** |
 | **Per serving (÷ 1)** | **≈ 664** | | | **2.170** |

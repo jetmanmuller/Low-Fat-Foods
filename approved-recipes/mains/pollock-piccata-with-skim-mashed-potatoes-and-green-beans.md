@@ -1,6 +1,6 @@
 # Pollock Piccata with Skim Mashed Potatoes & Green Beans
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -69,10 +69,10 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 6 oz pollock fillet fish, pollock (170 g) | 170.0 | Fish, pollock, Alaska, raw (may have been previously frozen) (`15066`) | 0.41 | 0.697 |
-| 2 tsp wheat flour, white (6 g) | 6.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.059 |
+| 2 tsp wheat flour, white (6 g) | 6 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.059 |
 | 1/3 cup reduced-sodium broth soup, chicken broth (80 g) | 80.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
 | 1 Tbsp bottled lemon juice from concentrate, canned or bottled (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
-| 1 Tbsp, drained capers, canned (9 g) | 9.0 | Capers, canned (`02054`) | 0.86 | 0.077 |
+| 1 Tbsp, drained capers, canned (9 g) | 9 | Capers, canned (`02054`) | 0.86 | 0.077 |
 | 1 large russet potatoes, russet (250 g) | 250.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.200 |
 | 1/4 cup milk, nonfat (60 g) | 60.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.048 |
 | 2/3 cup canned, drained beans, snap (100 g) | 100.0 | Beans, snap, green, canned, regular pack, drained solids (`11056`) | 0.46 | 0.460 |

@@ -1,6 +1,6 @@
 # Dark Cocoa Vanilla Pudding
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -54,10 +54,10 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 480 g skim (fat-free) milk | 480.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.384 |
-| 8 g unsweetened cocoa powder | 8.0 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 1.096 |
+| 8 g unsweetened cocoa powder | 8 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 1.096 |
 | 20 g cornstarch | 20.0 | Cornstarch (`20027`) | 0.05 | 0.010 |
 | 25 g granulated sugar | 25.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 2 g vanilla extract | 2.0 | Vanilla extract (`02050`) | 0.06 | 0.001 |
+| 2 g vanilla extract | 2 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | **Whole batch** | **535** | | | **1.491** |
 | **Per serving (÷ 4)** | **≈ 134** | | | **0.373** |
 

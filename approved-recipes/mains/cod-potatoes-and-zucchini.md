@@ -1,6 +1,6 @@
 # Cod, Potatoes and Zucchini
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -57,7 +57,7 @@ Handling:
 | 250 g potato with skin (raw weight) | 250.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.225 |
 | 100 g zucchini (raw weight) | 100.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.320 |
 | 50 g onion, peeled | 50.0 | Onions, raw (`11282`) | 0.10 | 0.050 |
-| 5 g garlic, peeled | 5.0 | Garlic, raw (`11215`) | 0.50 | 0.025 |
+| 5 g garlic, peeled | 5 | Garlic, raw (`11215`) | 0.50 | 0.025 |
 | 250 g water | 250.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **805** | | | **1.625** |
 | **Per serving (÷ 1)** | **≈ 805** | | | **1.625** |

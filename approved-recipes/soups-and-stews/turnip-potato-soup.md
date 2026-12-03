@@ -1,6 +1,6 @@
 # Silky Turnip-Potato Soup
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -75,11 +75,11 @@ Handling:
 | 214 g turnip, peeled and cubed (replaces cauliflower) | 214.0 | Turnips, raw (`11564`) | 0.10 | 0.214 |
 | 1 medium russet potato (≈ 7 oz), peeled and diced | 200.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.180 |
 | 1/2 medium onion, chopped | 55.0 | Onions, raw (`11282`) | 0.10 | 0.055 |
-| 2 garlic cloves, minced | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2 garlic cloves, minced | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1 cup (221 g) water | 221.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | 2 cups fat-free (skim) milk | 490.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.392 |
-| 1/2 tsp garlic powder | 1.6 | Spices, garlic powder (`02020`) | 0.73 | 0.011 |
-| 1/2 tsp ground black pepper | 1.1 | Spices, pepper, black (`02030`) | 3.26 | 0.037 |
+| 1/2 tsp garlic powder | 1.55 | Spices, garlic powder (`02020`) | 0.73 | 0.011 |
+| 1/2 tsp ground black pepper | 1.15 | Spices, pepper, black (`02030`) | 3.26 | 0.037 |
 | 1/4 tsp salt | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 0.4 g (about 2 Tbsp) freeze-dried chives | 0.4 | Chives, freeze-dried (`11615`) | 3.50 | 0.014 |
 | **Whole batch** | **1191** | | | **0.934** |

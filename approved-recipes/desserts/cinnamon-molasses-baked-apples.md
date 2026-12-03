@@ -1,6 +1,6 @@
 # Cinnamon-Molasses Baked Apples
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -51,7 +51,7 @@ Handling:
 | 4 medium apples, raw (720 g) | 720.0 | Apples, raw, with skin (`09003`) | 0.17 | 1.224 |
 | 1 Tbsp molasses (20 g) | 20.0 | Molasses (`19304`) | 0.10 | 0.020 |
 | 1 1/2 Tbsp packed sugars, brown (18 g) | 18.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
-| 1/2 tsp cinnamon, ground (1 g) | 1.0 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.012 |
+| 1/2 tsp cinnamon, ground (1 g) | 1 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.012 |
 | 1/8 tsp ginger, ground (0.3 g) | 0.3 | Spices, ginger, ground (`02021`) | 4.24 | 0.013 |
 | 1/2 cup water, tap (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **879** | | | **1.269** |

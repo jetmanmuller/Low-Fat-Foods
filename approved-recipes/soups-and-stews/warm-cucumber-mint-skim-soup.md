@@ -1,6 +1,6 @@
 # Warm Cucumber-Mint Skim Milk Soup
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -66,7 +66,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 400 g pasteurized fat-free (skim) milk | 400.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.320 |
 | 240 g cucumber with peel, diced | 240.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.264 |
-| 4 g garlic | 4.0 | Garlic, raw (`11215`) | 0.50 | 0.020 |
+| 4 g garlic | 4 | Garlic, raw (`11215`) | 0.50 | 0.020 |
 | 0.8 g (about 1.5 tsp) dried mint (spearmint) | 0.8 | Spearmint, dried (`02066`) | 6.03 | 0.048 |
 | 20 g (4 tsp) bottled lemon juice (commercially pasteurized) | 20.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.014 |
 | 150 g water | 150.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |

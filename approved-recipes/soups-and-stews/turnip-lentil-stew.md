@@ -1,6 +1,6 @@
 # Turnip & Lentil Stew
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -69,8 +69,8 @@ Handling:
 | 150 g (≈ 1 cup) chopped carrot | 150.0 | Carrots, raw (`11124`) | 0.24 | 0.360 |
 | 100 g (⅔ cup) chopped onion | 100.0 | Onions, raw (`11282`) | 0.10 | 0.100 |
 | 800 g (about 3.5 cups) water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| 1/2 tsp (3 g) salt | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/8 tsp ground black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
+| 1/2 tsp (3 g) salt | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp ground black pepper | 0.29 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
 | 1 Tbsp cider vinegar, simmered in for the last 2 minutes | 14.9 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | **Whole batch** | **1668** | | | **1.629** |
 | **Per serving (÷ 4)** | **≈ 417** | | | **0.407** |

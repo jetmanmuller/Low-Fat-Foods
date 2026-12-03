@@ -1,6 +1,6 @@
 # Garlic-Paprika Potato Wedges with Counted Tomato Dip
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -60,8 +60,8 @@ Handling:
 | 60 g no-salt canned tomatoes WITH juice | 60.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.150 |
 | 0.5 g paprika | 0.5 | Spices, paprika (`02028`) | 12.89 | 0.064 |
 | 0.5 g garlic powder | 0.5 | Spices, garlic powder (`02020`) | 0.73 | 0.004 |
-| 5 g cider vinegar | 5.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 3 g white sugar | 3.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 5 g cider vinegar | 5 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 3 g white sugar | 3 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 30 g water retained in dip | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **279** | | | **0.380** |
 | **Per serving (÷ 1)** | **≈ 279** | | | **0.380** |

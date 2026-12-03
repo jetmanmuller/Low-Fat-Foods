@@ -1,6 +1,6 @@
 # Lemon Pacific Cod over Soft Polenta with Eggplant-Tomato Stew
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -69,10 +69,10 @@ Handling:
 | 55 g dry degermed yellow cornmeal (not whole-grain; not prepared polenta) | 55.0 | Cornmeal, degermed, enriched, yellow (`20022`) | 1.75 | 0.963 |
 | 150 g eggplant with skin, trimmed (raw weight) | 150.0 | Eggplant, raw (`11209`) | 0.18 | 0.270 |
 | 140 g no-salt-added canned tomatoes with their juice | 140.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.350 |
-| 4 g garlic, peeled | 4.0 | Garlic, raw (`11215`) | 0.50 | 0.020 |
+| 4 g garlic, peeled | 4 | Garlic, raw (`11215`) | 0.50 | 0.020 |
 | 12 g bottled pasteurized lemon juice | 12.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.008 |
 | 0.4 g dried basil | 0.4 | Spices, basil, dried (`02003`) | 4.07 | 0.016 |
-| 0.15 g ground black pepper | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.005 |
+| 0.15 g ground black pepper | 0.15 | Spices, pepper, black (`02030`) | 3.26 | 0.005 |
 | 400 g water (350 g for the polenta + 50 g for the stew) | 400.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **942** | | | **2.370** |
 | **Per serving (÷ 1)** | **≈ 942** | | | **2.370** |

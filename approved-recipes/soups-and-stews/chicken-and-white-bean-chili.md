@@ -1,6 +1,6 @@
 # Chicken & White Bean Chili
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -73,7 +73,7 @@ Handling:
 | 4 cloves garlic, raw (12 g) | 12.0 | Garlic, raw (`11215`) | 0.50 | 0.060 |
 | 1 can (4 oz) green chiles peppers, hot chili (115 g) | 115.0 | Peppers, hot chili, green, canned, pods, excluding seeds, solids and liquids (`11329`) | 0.10 | 0.115 |
 | 1 cup canned, with liquid corn, sweet (200 g) | 200.0 | Corn, sweet, yellow, canned, no salt added, solids and liquids (`11771`) | 0.77 | 1.540 |
-| 1 tsp ground cumin (2 g) | 2.0 | Spices, cumin seed (`02014`) | 22.27 | 0.445 |
+| 1 tsp ground cumin (2 g) | 2 | Spices, cumin seed (`02014`) | 22.27 | 0.445 |
 | 1/2 tsp oregano, dried (0.5 g) | 0.5 | Spices, oregano, dried (`02027`) | 4.28 | 0.021 |
 | 3 cups reduced-sodium chicken broth soup, chicken broth (720 g) | 720.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
 | 1 Tbsp bottled lime juice, canned or bottled (15 g) | 15.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.035 |

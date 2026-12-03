@@ -1,6 +1,6 @@
 # Cucumber Sticks with Counted Lemon-Yogurt Dip
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -62,7 +62,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 150 g whole cucumber WITH peel, RAW | 150.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.165 |
 | 100 g pasteurized plain SKIM yogurt | 100.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.180 |
-| 8 g pasteurized bottled lemon juice | 8.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.006 |
+| 8 g pasteurized bottled lemon juice | 8 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.006 |
 | 0.4 g garlic powder | 0.4 | Spices, garlic powder (`02020`) | 0.73 | 0.003 |
 | 0.1 g black pepper | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.003 |
 | 15 g water for seasoning | 15.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |

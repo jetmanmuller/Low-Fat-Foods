@@ -1,6 +1,6 @@
 # Spinach-Tomato Egg-White Skillet
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -69,7 +69,7 @@ Handling:
 | 50 g tomatoes, red | 50.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.100 |
 | 60 g potatoes, flesh and skin | 60.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.054 |
 | 10 g onions, raw | 10.0 | Onions, raw (`11282`) | 0.10 | 0.010 |
-| 5 g bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) | 5.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
+| 5 g bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
 | 0.3 g pepper, black | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
 | 40 g water, tap | 40.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **257** | | | **0.373** |

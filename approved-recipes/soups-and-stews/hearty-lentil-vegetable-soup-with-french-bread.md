@@ -1,6 +1,6 @@
 # Hearty Lentil-Vegetable Soup with French Bread
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -66,9 +66,9 @@ Handling:
 | 4 cloves garlic, raw (12 g) | 12.0 | Garlic, raw (`11215`) | 0.50 | 0.060 |
 | 1 can (14.5 oz) tomatoes, red (411 g) | 411.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 1.028 |
 | 1 can (13.5 oz), drained spinach, canned (150 g) | 150.0 | Spinach, canned, regular pack, drained solids (`11461`) | 0.50 | 0.750 |
-| 1/2 tsp ground cumin (1 g) | 1.0 | Spices, cumin seed (`02014`) | 22.27 | 0.223 |
+| 1/2 tsp ground cumin (1 g) | 1 | Spices, cumin seed (`02014`) | 22.27 | 0.223 |
 | 1/2 tsp thyme, dried (0.5 g) | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |
-| 1/3 tsp salt, table (2 g) | 2.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/3 tsp salt, table (2 g) | 2 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 4 cups reduced-sodium chicken broth soup, chicken broth (1000 g) | 1000.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
 | 4 slices (50 g each) bread, french or vienna (includes sourdough) (200 g) | 200.0 | Bread, french or vienna (includes sourdough) (`18029`) | 2.42 | 4.840 |
 | **Whole batch** | **2576** | | | **9.807** |

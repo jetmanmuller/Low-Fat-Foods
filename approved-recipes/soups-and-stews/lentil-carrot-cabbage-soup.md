@@ -1,6 +1,6 @@
 # Lentil, Carrot & Cabbage Soup
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -77,10 +77,10 @@ Handling:
 | 200 g (≈ 1½ cups) chopped carrot | 200.0 | Carrots, raw (`11124`) | 0.24 | 0.480 |
 | 200 g (≈ 2¼ cups) chopped green cabbage | 200.0 | Cabbage, raw (`11109`) | 0.10 | 0.200 |
 | 120 g (≈ ¾ cup) chopped onion | 120.0 | Onions, raw (`11282`) | 0.10 | 0.120 |
-| 8 g (≈ 3 cloves) garlic | 8.0 | Garlic, raw (`11215`) | 0.50 | 0.040 |
+| 8 g (≈ 3 cloves) garlic | 8 | Garlic, raw (`11215`) | 0.50 | 0.040 |
 | 800 g (about 3.5 cups) water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| 1/2 tsp (3 g) salt | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/8 tsp ground black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
+| 1/2 tsp (3 g) salt | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp ground black pepper | 0.29 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
 | 1 Tbsp cider vinegar, simmered in for the last 2 minutes | 14.9 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | **Whole batch** | **1546** | | | **1.609** |
 | **Per serving (÷ 4)** | **≈ 387** | | | **0.402** |

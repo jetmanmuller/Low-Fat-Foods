@@ -1,6 +1,6 @@
 # Garlic Potato-Turnip Mash (no butter)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -62,10 +62,10 @@ Handling:
 |---|---:|---|---:|---:|
 | 4 medium, peeled potatoes, white (600 g) | 600.0 | Potatoes, white, flesh and skin, raw (`11354`) | 0.10 | 0.600 |
 | 300 g turnip, peeled and cubed (replaces cauliflower) | 300.0 | Turnips, raw (`11564`) | 0.10 | 0.300 |
-| 3 cloves garlic, raw (9 g) | 9.0 | Garlic, raw (`11215`) | 0.50 | 0.045 |
+| 3 cloves garlic, raw (9 g) | 9 | Garlic, raw (`11215`) | 0.50 | 0.045 |
 | 1/2 cup milk, nonfat (122 g) | 122.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.098 |
 | 1/4 cup sour cream, fat free (60 g) | 60.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
-| 1/2 tsp salt, table (3 g) | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 tsp salt, table (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 0.4 g (about 2 Tbsp) freeze-dried chives | 0.4 | Chives, freeze-dried (`11615`) | 3.50 | 0.014 |
 | **Whole batch** | **1094** | | | **1.057** |
 | **Per serving (÷ 6)** | **≈ 182** | | | **0.176** |

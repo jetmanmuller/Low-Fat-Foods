@@ -1,6 +1,6 @@
 # Ginger-Turmeric Sweet Potato & Lentil Soup
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -74,10 +74,10 @@ Handling:
 | 180 g (≈ 1 cup) cooked lentils, drained | 180.0 | Lentils, mature seeds, cooked, boiled, without salt (`16070`) | 0.38 | 0.684 |
 | 100 g (⅔ cup) chopped onion | 100.0 | Onions, raw (`11282`) | 0.10 | 0.100 |
 | 16 g (≈ 2 Tbsp) grated fresh ginger | 16.0 | Ginger root, raw (`11216`) | 0.75 | 0.120 |
-| 2 g (≈ ⅔ tsp) ground turmeric | 2.0 | Spices, turmeric, ground (`02043`) | 3.25 | 0.065 |
+| 2 g (≈ ⅔ tsp) ground turmeric | 2 | Spices, turmeric, ground (`02043`) | 3.25 | 0.065 |
 | 800 g (about 3.5 cups) water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| 1/2 tsp (3 g) salt | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
-| 1/8 tsp ground black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
+| 1/2 tsp (3 g) salt | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp ground black pepper | 0.29 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
 | 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed), simmered in for the last 2 minutes | 15.4 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.035 |
 | **Whole batch** | **1617** | | | **1.264** |
 | **Per serving (÷ 4)** | **≈ 404** | | | **0.316** |

@@ -1,6 +1,6 @@
 # Skim Masala Chai Latte
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -60,7 +60,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 cup brewed tea (2 bags) (237 g) | 237.0 | Beverages, tea, black, brewed, prepared with tap water (`14355`) | 0.00 | 0.000 |
 | 1 cup milk, nonfat (245 g) | 245.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.196 |
-| 1 tsp grated ginger root, raw (3 g) | 3.0 | Ginger root, raw (`11216`) | 0.75 | 0.022 |
+| 1 tsp grated ginger root, raw (3 g) | 3 | Ginger root, raw (`11216`) | 0.75 | 0.022 |
 | scant 1/4 tsp cinnamon, ground (0.5 g) | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
 | pinch cardamom (0.3 g) | 0.3 | Spices, cardamom (`02006`) | 6.70 | 0.020 |
 | 2 tsp honey (14 g) | 14.0 | Honey (`19296`) | 0.00 | 0.000 |

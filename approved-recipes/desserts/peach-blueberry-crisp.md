@@ -1,6 +1,6 @@
 # Peach-Blueberry Crisp with Corn-Flake Topping (no butter)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -64,7 +64,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 2 cups, drained (keep 1/4 cup juice) peaches, canned (500 g) | 500.0 | Peaches, canned, heavy syrup, drained (`09370`) | 0.18 | 0.900 |
 | 148 g canned blueberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 148.0 | Blueberries, canned, heavy syrup, solids and liquids (`09052`) | 0.33 | 0.488 |
-| 1 Tbsp cornstarch (8 g) | 8.0 | Cornstarch (`20027`) | 0.05 | 0.004 |
+| 1 Tbsp cornstarch (8 g) | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
 | 2 Tbsp sugars, granulated (25 g) | 25.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 1 cup flakes, crushed cereals ready-to-eat, kellogg (28 g) | 28.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.112 |
 | 2 Tbsp sugars, brown (27 g) | 27.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |

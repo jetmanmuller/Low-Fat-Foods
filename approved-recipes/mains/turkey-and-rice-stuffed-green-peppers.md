@@ -1,6 +1,6 @@
 # Turkey & Rice Stuffed Green Peppers
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -70,7 +70,7 @@ Handling:
 | 2 medium green peppers (240 g) | 240.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.408 |
 | 1/2 cup canned tomatoes (120 g) | 120.0 | Tomatoes, red, ripe, canned, packed in tomato juice (`11531`) | 0.25 | 0.300 |
 | 1/4 cup onions, raw (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
-| 1 clove garlic, raw (3 g) | 3.0 | Garlic, raw (`11215`) | 0.50 | 0.015 |
+| 1 clove garlic, raw (3 g) | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
 | 1/2 tsp oregano, dried (0.5 g) | 0.5 | Spices, oregano, dried (`02027`) | 4.28 | 0.021 |
 | 3 Tbsp nonfat mozzarella cheese, mozzarella (20 g) | 20.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
 | pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |

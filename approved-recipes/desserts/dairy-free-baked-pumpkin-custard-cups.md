@@ -1,6 +1,6 @@
 # Dairy-Free Baked Pumpkin Custard Cups
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -59,11 +59,11 @@ Handling:
 | 4 large egg whites (132 g) | 132.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.224 |
 | 1/4 cup syrups, maple (80 g) | 80.0 | Syrups, maple (`19353`) | 0.06 | 0.048 |
 | 1/2 cup pineapple juice, canned or bottled (120 g) | 120.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.144 |
-| 1 Tbsp cornstarch (8 g) | 8.0 | Cornstarch (`20027`) | 0.05 | 0.004 |
-| 3/4 tsp cinnamon, ground (2 g) | 2.0 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.025 |
+| 1 Tbsp cornstarch (8 g) | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
+| 3/4 tsp cinnamon, ground (2 g) | 2 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.025 |
 | 1/4 tsp ginger, ground (0.5 g) | 0.5 | Spices, ginger, ground (`02021`) | 4.24 | 0.021 |
-| 1 tsp vanilla extract (4 g) | 4.0 | Vanilla extract (`02050`) | 0.06 | 0.002 |
-| 1/8 tsp salt, table (1 g) | 1.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 tsp vanilla extract (4 g) | 4 | Vanilla extract (`02050`) | 0.06 | 0.002 |
+| 1/8 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **772** | | | **1.659** |
 | **Per serving (÷ 4)** | **≈ 193** | | | **0.415** |
 

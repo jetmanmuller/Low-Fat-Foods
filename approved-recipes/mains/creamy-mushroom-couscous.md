@@ -1,6 +1,6 @@
 # Creamy Mushroom Couscous
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -66,7 +66,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 40 g couscous, dry | 40.0 | Couscous, dry (`20028`) | 0.64 | 0.256 |
 | 40 g canned sliced mushrooms, drained (weighed after draining) | 40.0 | Mushrooms, canned, drained solids (`11264`) | 0.29 | 0.116 |
-| 3 g garlic, raw | 3.0 | Garlic, raw (`11215`) | 0.50 | 0.015 |
+| 3 g garlic, raw | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
 | 0.4 g (about 0.75 tsp) dried parsley | 0.4 | Spices, parsley, dried (`02029`) | 5.48 | 0.022 |
 | 30 g onions, raw | 30.0 | Onions, raw (`11282`) | 0.10 | 0.030 |
 | 100 g milk, nonfat | 100.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.080 |

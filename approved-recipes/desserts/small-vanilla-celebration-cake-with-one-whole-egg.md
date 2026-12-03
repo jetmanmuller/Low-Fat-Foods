@@ -1,6 +1,6 @@
 # Small Vanilla Celebration Cake with One Whole Egg
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -60,8 +60,8 @@ Handling:
 | 70 g all-purpose flour | 70.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.686 |
 | 120 g skim (fat-free) milk | 120.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.096 |
 | 60 g granulated sugar | 60.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 3 g low-sodium baking powder | 3.0 | Leavening agents, baking powder, low-sodium (`18371`) | 0.40 | 0.012 |
-| 3 g vanilla extract | 3.0 | Vanilla extract (`02050`) | 0.06 | 0.002 |
+| 3 g low-sodium baking powder | 3 | Leavening agents, baking powder, low-sodium (`18371`) | 0.40 | 0.012 |
+| 3 g vanilla extract | 3 | Vanilla extract (`02050`) | 0.06 | 0.002 |
 | **Whole batch** | **306** | | | **5.551** |
 | **Per serving (÷ 8)** | **≈ 38** | | | **0.694** |
 

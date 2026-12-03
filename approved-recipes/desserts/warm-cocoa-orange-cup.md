@@ -1,6 +1,6 @@
 # Warm Cocoa-Orange Cup
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -53,8 +53,8 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 180 g peeled orange segments (from a scrubbed whole orange) | 180.0 | Oranges, raw, all commercial varieties (`09200`) | 0.12 | 0.216 |
-| 3 g unsweetened cocoa powder | 3.0 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 0.411 |
-| 6 g granulated sugar | 6.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 3 g unsweetened cocoa powder | 3 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 0.411 |
+| 6 g granulated sugar | 6 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 50 g water | 50.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **239** | | | **0.627** |
 | **Per serving (÷ 1)** | **≈ 239** | | | **0.627** |

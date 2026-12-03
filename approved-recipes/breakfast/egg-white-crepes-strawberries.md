@@ -1,6 +1,6 @@
 # Egg-White Crêpes with Strawberries
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -68,10 +68,10 @@ Handling:
 | 1/2 cup wheat flour, white (62 g) | 62.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.608 |
 | 3/4 cup milk, nonfat (183 g) | 183.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.146 |
 | 2 large egg whites (66 g) | 66.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.112 |
-| 1 tsp sugars, granulated (4 g) | 4.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1/8 tsp salt, table (0.75 g) | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1 tsp sugars, granulated (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/8 tsp salt, table (0.75 g) | 0.75 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 152 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 152.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.395 |
-| 1 Tbsp sugars, powdered (8 g) | 8.0 | Sugars, powdered (`19336`) | 0.00 | 0.000 |
+| 1 Tbsp sugars, powdered (8 g) | 8 | Sugars, powdered (`19336`) | 0.00 | 0.000 |
 | 2 Tbsp (30 g) water for cooking the strawberries | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **506** | | | **1.261** |
 | **Per serving (÷ 3)** | **≈ 169** | | | **0.420** |

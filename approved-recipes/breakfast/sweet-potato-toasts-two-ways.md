@@ -1,6 +1,6 @@
 # Sweet Potato Toasts Two Ways (cottage cheese & cinnamon; egg white & salsa)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -63,7 +63,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 medium-large sweet potato (200 g) | 200.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.100 |
 | 1/3 cup nonfat cottage cheese (85 g) | 85.0 | Cheese, cottage, nonfat, uncreamed, dry, large or small curd (`01014`) | 0.29 | 0.246 |
-| 1 tsp syrups, maple (5 g) | 5.0 | Syrups, maple (`19353`) | 0.06 | 0.003 |
+| 1 tsp syrups, maple (5 g) | 5 | Syrups, maple (`19353`) | 0.06 | 0.003 |
 | pinch cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | 3 large egg whites (99 g) | 99.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.168 |
 | 2 Tbsp jarred salsa, ready-to-serve (30 g) | 30.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.051 |

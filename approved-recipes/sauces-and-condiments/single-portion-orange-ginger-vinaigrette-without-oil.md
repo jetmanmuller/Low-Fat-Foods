@@ -1,6 +1,6 @@
 # Single-Portion Orange-Ginger Vinaigrette without Oil
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -55,9 +55,9 @@ Handling:
 |---|---:|---|---:|---:|
 | 20 g commercially PASTEURIZED carton orange juice | 20.0 | Orange juice, chilled, includes from concentrate (`09209`) | 0.12 | 0.024 |
 | 10 g cider vinegar | 10.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 3 g white sugar | 3.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1 g cornstarch | 1.0 | Cornstarch (`20027`) | 0.05 | 0.001 |
-| 1 g scrubbed/peeled fresh ginger, RAW | 1.0 | Ginger root, raw (`11216`) | 0.75 | 0.007 |
+| 3 g white sugar | 3 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 g cornstarch | 1 | Cornstarch (`20027`) | 0.05 | 0.001 |
+| 1 g scrubbed/peeled fresh ginger, RAW | 1 | Ginger root, raw (`11216`) | 0.75 | 0.007 |
 | 15 g water | 15.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **50** | | | **0.032** |
 | **Per serving (÷ 1)** | **≈ 50** | | | **0.032** |

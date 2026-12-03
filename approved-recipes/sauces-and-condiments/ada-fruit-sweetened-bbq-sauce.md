@@ -1,6 +1,6 @@
 # ADA Fruit-Sweetened BBQ Sauce (recalculated)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -55,9 +55,9 @@ Handling:
 |---|---:|---|---:|---:|
 | 1/4 cup catsup (60 g) | 60.0 | Catsup (`11935`) | 0.10 | 0.060 |
 | 3 Tbsp applesauce, canned (46 g) | 46.0 | Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity) (`09019`) | 0.10 | 0.046 |
-| 1 tsp vinegar, cider (5 g) | 5.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
-| 1/2 tsp pepper, black (1.15 g) | 1.1 | Spices, pepper, black (`02030`) | 3.26 | 0.037 |
-| 1/2 tsp smoked paprika (1.15 g) | 1.1 | Spices, paprika (`02028`) | 12.89 | 0.148 |
+| 1 tsp vinegar, cider (5 g) | 5 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 1/2 tsp pepper, black (1.15 g) | 1.15 | Spices, pepper, black (`02030`) | 3.26 | 0.037 |
+| 1/2 tsp smoked paprika (1.15 g) | 1.15 | Spices, paprika (`02028`) | 12.89 | 0.148 |
 | **Whole batch** | **113** | | | **0.292** |
 | **Per serving (÷ 4)** | **≈ 28** | | | **0.073** |
 

@@ -1,6 +1,6 @@
 # Crab & Pea 'Fried' Rice (no oil)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -70,7 +70,7 @@ Handling:
 | scant 1/2 cup peas, green (60 g) | 60.0 | Peas, green, canned, drained solids, rinsed in tap water (`11311`) | 0.95 | 0.570 |
 | 1 small carrot (50 g) | 50.0 | Carrots, raw (`11124`) | 0.24 | 0.120 |
 | 3 Tbsp onions, raw (30 g) | 30.0 | Onions, raw (`11282`) | 0.10 | 0.030 |
-| 1 tsp grated ginger root, raw (5 g) | 5.0 | Ginger root, raw (`11216`) | 0.75 | 0.037 |
+| 1 tsp grated ginger root, raw (5 g) | 5 | Ginger root, raw (`11216`) | 0.75 | 0.037 |
 | 2 tsp soy sauce made from soy and wheat (shoyu) (10 g) | 10.0 | Soy sauce made from soy and wheat (shoyu) (`16123`) | 0.57 | 0.057 |
 | **Whole batch** | **561** | | | **2.063** |
 | **Per serving (÷ 1)** | **≈ 561** | | | **2.063** |

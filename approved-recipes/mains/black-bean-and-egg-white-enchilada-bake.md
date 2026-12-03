@@ -1,6 +1,6 @@
 # Black Bean & Egg-White Enchilada Bake
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -68,8 +68,8 @@ Handling:
 | 8 large egg whites (264 g) | 264.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.449 |
 | 1 can (15 oz) tomato sauce canned, sauce (425 g) | 425.0 | Tomato products, canned, sauce (`11549`) | 0.30 | 1.275 |
 | 1 can (4 oz), with liquid peppers, hot chili (113 g) | 113.0 | Peppers, hot chili, green, canned, pods, excluding seeds, solids and liquids (`11329`) | 0.10 | 0.113 |
-| 1 tsp chili powder (2 g) | 2.0 | Spices, chili powder (`02009`) | 14.28 | 0.286 |
-| 1/2 tsp garlic powder (1 g) | 1.0 | Spices, garlic powder (`02020`) | 0.73 | 0.007 |
+| 1 tsp chili powder (2 g) | 2 | Spices, chili powder (`02009`) | 14.28 | 0.286 |
+| 1/2 tsp garlic powder (1 g) | 1 | Spices, garlic powder (`02020`) | 0.73 | 0.007 |
 | 1/4 cup water, tap (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 3/4 cup shredded nonfat mozzarella cheese, mozzarella (80 g) | 80.0 | Cheese, mozzarella, nonfat (`42304`) | 0.00 | 0.000 |
 | **Whole batch** | **1387** | | | **8.721** |

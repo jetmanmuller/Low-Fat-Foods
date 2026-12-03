@@ -1,6 +1,6 @@
 # Warm Almond-Ginger Pears
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -53,9 +53,9 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 400 g pear | 400.0 | Pears, raw (`09252`) | 0.14 | 0.560 |
-| 4 g fresh ginger, peeled | 4.0 | Ginger root, raw (`11216`) | 0.75 | 0.030 |
-| 4 g dry-roasted unsalted almonds | 4.0 | Nuts, almonds, dry roasted, without salt added (`12063`) | 52.54 | 2.102 |
-| 8 g granulated sugar | 8.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 4 g fresh ginger, peeled | 4 | Ginger root, raw (`11216`) | 0.75 | 0.030 |
+| 4 g dry-roasted unsalted almonds | 4 | Nuts, almonds, dry roasted, without salt added (`12063`) | 52.54 | 2.102 |
+| 8 g granulated sugar | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 150 g water | 150.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **566** | | | **2.692** |
 | **Per serving (÷ 4)** | **≈ 142** | | | **0.673** |

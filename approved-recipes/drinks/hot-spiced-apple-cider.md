@@ -1,6 +1,6 @@
 # Hot Spiced Apple Cider
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -49,9 +49,9 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 4 cups apple juice, canned or bottled (948 g) | 948.0 | Apple juice, canned or bottled, unsweetened, without added ascorbic acid (`09016`) | 0.13 | 1.232 |
-| 1/4 tsp cinnamon, ground (0.65 g) | 0.7 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
-| 4 thin slices ginger root, raw (6 g) | 6.0 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
-| 2 strips zest orange peel, raw (4 g) | 4.0 | Orange peel, raw (`09216`) | 0.20 | 0.008 |
+| 1/4 tsp cinnamon, ground (0.65 g) | 0.65 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
+| 4 thin slices ginger root, raw (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 2 strips zest orange peel, raw (4 g) | 4 | Orange peel, raw (`09216`) | 0.20 | 0.008 |
 | **Whole batch** | **959** | | | **1.293** |
 | **Per serving (÷ 6)** | **≈ 160** | | | **0.216** |
 

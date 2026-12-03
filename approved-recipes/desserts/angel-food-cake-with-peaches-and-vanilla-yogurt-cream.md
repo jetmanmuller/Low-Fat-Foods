@@ -1,6 +1,6 @@
 # Angel Food Cake with Peaches & Vanilla Yogurt Cream
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -58,8 +58,8 @@ Handling:
 | 1/12 of a cake (50 g) | 50.0 | Cake, angelfood, dry mix, prepared (`18088`) | 0.30 | 0.150 |
 | 1/2 cup canned peaches, canned (120 g) | 120.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.036 |
 | 2 1/2 Tbsp nonfat Greek yogurt (40 g) | 40.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.156 |
-| 1 tsp sugars, granulated (4 g) | 4.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1/4 tsp vanilla extract (1 g) | 1.0 | Vanilla extract (`02050`) | 0.06 | 0.001 |
+| 1 tsp sugars, granulated (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/4 tsp vanilla extract (1 g) | 1 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | **Whole batch** | **215** | | | **0.343** |
 | **Per serving (÷ 1)** | **≈ 215** | | | **0.343** |
 

@@ -1,6 +1,6 @@
 # Cinnamon-Roasted Butternut Squash
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -46,7 +46,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 1 small butternut squash, peeled (600 g) | 600.0 | Squash, winter, butternut, raw (`11485`) | 0.10 | 0.600 |
 | 1 Tbsp + 1 tsp syrups, maple (20 g) | 20.0 | Syrups, maple (`19353`) | 0.06 | 0.012 |
-| 1/2 tsp cinnamon, ground (1 g) | 1.0 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.012 |
+| 1/2 tsp cinnamon, ground (1 g) | 1 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.012 |
 | pinch salt, table (0.8 g) | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **622** | | | **0.624** |
 | **Per serving (÷ 4)** | **≈ 155** | | | **0.156** |

@@ -1,6 +1,6 @@
 # Cod Kidney-Bean and Potato Bowl
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -57,7 +57,7 @@ Handling:
 | 150 g canned red kidney beans, weighed WITH their liquid | 150.0 | Beans, kidney, red, mature seeds, canned, solids and liquids (`16034`) | 0.36 | 0.540 |
 | 200 g potato with skin (raw weight) | 200.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.180 |
 | 120 g tomato | 120.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.240 |
-| 5 g garlic, peeled | 5.0 | Garlic, raw (`11215`) | 0.50 | 0.025 |
+| 5 g garlic, peeled | 5 | Garlic, raw (`11215`) | 0.50 | 0.025 |
 | 220 g water | 220.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **835** | | | **1.923** |
 | **Per serving (÷ 1)** | **≈ 835** | | | **1.923** |

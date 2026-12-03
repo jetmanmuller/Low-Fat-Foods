@@ -1,6 +1,6 @@
 # Butternut Squash & Apple Soup
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -62,9 +62,9 @@ Handling:
 | 1 medium apples, raw (182 g) | 182.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.309 |
 | 1 cup onions, raw (160 g) | 160.0 | Onions, raw (`11282`) | 0.10 | 0.160 |
 | 4 cups water (950 g) | 950.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1/2 tsp ginger, ground (1 g) | 1.0 | Spices, ginger, ground (`02021`) | 4.24 | 0.042 |
-| 1/4 tsp cinnamon, ground (0.65 g) | 0.7 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
-| 1/2 tsp salt, table (3 g) | 3.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 tsp ginger, ground (1 g) | 1 | Spices, ginger, ground (`02021`) | 4.24 | 0.042 |
+| 1/4 tsp cinnamon, ground (0.65 g) | 0.65 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
+| 1/2 tsp salt, table (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1 Tbsp per bowl sour cream, fat free (72 g) | 72.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
 | **Whole batch** | **2369** | | | **1.520** |
 | **Per serving (÷ 6)** | **≈ 395** | | | **0.253** |

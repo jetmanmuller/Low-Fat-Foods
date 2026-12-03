@@ -1,6 +1,6 @@
 # Egg-White Dutch Baby with Warm Peaches & a Glass of Skim Milk
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -59,11 +59,11 @@ Handling:
 | 1/4 cup flour wheat flour, white (30 g) | 30.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.294 |
 | 3 large egg whites (99 g) | 99.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.168 |
 | 1 1/2 cups (1/2 cup in the batter, 1 cup to drink) milk, nonfat (365 g) | 365.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.292 |
-| 1 tsp sugars, granulated (4 g) | 4.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1/2 tsp vanilla extract (2 g) | 2.0 | Vanilla extract (`02050`) | 0.06 | 0.001 |
+| 1 tsp sugars, granulated (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1/2 tsp vanilla extract (2 g) | 2 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/2 cup canned, with juice peaches, canned (124 g) | 124.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.037 |
-| 2 tsp sugars, powdered (5 g) | 5.0 | Sugars, powdered (`19336`) | 0.00 | 0.000 |
+| 2 tsp sugars, powdered (5 g) | 5 | Sugars, powdered (`19336`) | 0.00 | 0.000 |
 | **Whole batch** | **629** | | | **0.793** |
 | **Per serving (÷ 1)** | **≈ 629** | | | **0.793** |
 

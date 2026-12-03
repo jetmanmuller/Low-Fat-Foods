@@ -1,6 +1,6 @@
 # Pretzels with Honey-Mustard Yogurt Dip
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -59,8 +59,8 @@ Handling:
 |---|---:|---|---:|---:|
 | ~3/4 oz (about 10 small twists) snacks, pretzels (22 g) | 22.0 | Snacks, pretzels, hard, plain, salted (`19047`) | 2.93 | 0.645 |
 | 2 1/2 Tbsp nonfat Greek yogurt (40 g) | 40.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.156 |
-| 1/2 tsp mustard, prepared (3 g) | 3.0 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.100 |
-| 1 tsp pasteurized honey (7 g) | 7.0 | Honey (`19296`) | 0.00 | 0.000 |
+| 1/2 tsp mustard, prepared (3 g) | 3 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.100 |
+| 1 tsp pasteurized honey (7 g) | 7 | Honey (`19296`) | 0.00 | 0.000 |
 | **Whole batch** | **72** | | | **0.901** |
 | **Per serving (÷ 1)** | **≈ 72** | | | **0.901** |
 

@@ -1,6 +1,6 @@
 # Pineapple-Strawberry Yogurt Cup
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -70,9 +70,9 @@ Handling:
 | 1/2 cup (122 g) plain nonfat yogurt | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
 | 1/2 cup fresh pineapple chunks | 82.0 | Pineapple, raw, all varieties (`09266`) | 0.12 | 0.098 |
 | 55 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) (replaces frozen strawberries) | 55.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.143 |
-| 1 tsp honey | 7.0 | Honey (`19296`) | 0.00 | 0.000 |
-| pinch ground cinnamon (1/8 tsp) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
-| 1/4 tsp vanilla extract | 1.0 | Vanilla extract (`02050`) | 0.06 | 0.001 |
+| 1 tsp honey | 7 | Honey (`19296`) | 0.00 | 0.000 |
+| pinch ground cinnamon (1/8 tsp) | 0.33 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
+| 1/4 tsp vanilla extract | 1 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | **Whole batch** | **267** | | | **0.466** |
 | **Per serving (÷ 1)** | **≈ 267** | | | **0.466** |
 

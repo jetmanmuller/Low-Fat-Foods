@@ -1,6 +1,6 @@
 # Warm Apple-Vanilla Skim Pudding
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -59,9 +59,9 @@ Handling:
 |---|---:|---|---:|---:|
 | 120 g whole apple WITH skin, RAW edible weight | 120.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.204 |
 | 150 g pasteurized ordinary skim milk | 150.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.120 |
-| 8 g cornstarch | 8.0 | Cornstarch (`20027`) | 0.05 | 0.004 |
-| 6 g white sugar | 6.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
-| 1 g vanilla extract | 1.0 | Vanilla extract (`02050`) | 0.06 | 0.001 |
+| 8 g cornstarch | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
+| 6 g white sugar | 6 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 1 g vanilla extract | 1 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | 0.3 g ground cinnamon | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | 30 g water | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **315** | | | **0.332** |

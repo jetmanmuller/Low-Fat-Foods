@@ -1,6 +1,6 @@
 # Breakfast 'Fried' Rice with Egg Whites & Lean Ham (no oil)
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `1c8da2c`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -70,7 +70,7 @@ Handling:
 | 1/4 cup canned green peas, drained and rinsed (40 g weighed after rinsing) | 40.0 | Peas, green, canned, drained solids, rinsed in tap water (`11311`) | 0.95 | 0.380 |
 | 1/2 carrot (40 g) | 40.0 | Carrots, raw (`11124`) | 0.24 | 0.096 |
 | 3 Tbsp onions, raw (30 g) | 30.0 | Onions, raw (`11282`) | 0.10 | 0.030 |
-| 1 tsp soy sauce made from soy and wheat (shoyu) (5 g) | 5.0 | Soy sauce made from soy and wheat (shoyu) (`16123`) | 0.57 | 0.028 |
+| 1 tsp soy sauce made from soy and wheat (shoyu) (5 g) | 5 | Soy sauce made from soy and wheat (shoyu) (`16123`) | 0.57 | 0.028 |
 | **Whole batch** | **472** | | | **1.869** |
 | **Per serving (÷ 1)** | **≈ 472** | | | **1.869** |
 

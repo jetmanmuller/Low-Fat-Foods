@@ -51,9 +51,9 @@ Servings as submitted: 6 (1 cup as labelled (batch actually ≈ 300 g/serving))
 |---|---:|---|---:|---:|
 | 3 cans (14.5 oz) no-salt-added diced tomatoes | 1233.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 3.083 |
 | 2 cups fat-free milk | 490.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.392 |
-| 1/2 tsp garlic powder | 1.6 | Spices, garlic powder (`02020`) | 0.73 | 0.011 |
-| 1/2 tsp black pepper | 1.1 | Spices, pepper, black (`02030`) | 3.26 | 0.037 |
-| 1/8 tsp salt | 0.8 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 tsp garlic powder | 1.55 | Spices, garlic powder (`02020`) | 0.73 | 0.011 |
+| 1/2 tsp black pepper | 1.15 | Spices, pepper, black (`02030`) | 3.26 | 0.037 |
+| 1/8 tsp salt | 0.75 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1 1/2 cups chopped fresh basil + 2 Tbsp minced | 68.9 | Basil, fresh (`02044`) | 0.64 | 0.441 |
 | 1/2 tsp baking soda | 2.3 | Leavening agents, baking soda (`18372`) | 0.00 | 0.000 |
 | **Whole batch** | **1798** | | | **3.964** |
@@ -69,7 +69,7 @@ Servings as submitted: 4 (½ cup tomatoes + ¾ cup rice)
 | 2 cups diced tomatoes (2 medium, 'about 2 cups') | 360.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.720 |
 | 1 tsp chopped garlic | 2.8 | Garlic, raw (`11215`) | 0.50 | 0.014 |
 | 1 tsp dried basil | 0.7 | Spices, basil, dried (`02003`) | 4.07 | 0.028 |
-| 1/8 tsp black pepper | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
+| 1/8 tsp black pepper | 0.29 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
 | 3 cups cooked long-grain white rice | 474.0 | Rice, white, long-grain, regular, enriched, cooked (`20045`) | 0.28 | 1.327 |
 | **Whole batch** | **838** | | | **2.099** |
 | **Per serving (÷ 4)** | **≈ 209** | | | **0.525** |
@@ -85,9 +85,9 @@ Servings as submitted: 2 (half the pan)
 | 2 cups tightly packed spinach | 120.0 | Spinach, raw (`11457`) | 0.39 | 0.468 |
 | 1 cup diced canned tomatoes | 240.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.600 |
 | 1/2 small onion | 35.0 | Onions, raw (`11282`) | 0.10 | 0.035 |
-| 1 garlic clove | 3.0 | Garlic, raw (`11215`) | 0.50 | 0.015 |
-| 1/4 tsp ground cumin | 0.5 | Spices, cumin seed (`02014`) | 22.27 | 0.118 |
-| 1/4 tsp black pepper | 0.6 | Spices, pepper, black (`02030`) | 3.26 | 0.019 |
+| 1 garlic clove | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
+| 1/4 tsp ground cumin | 0.53 | Spices, cumin seed (`02014`) | 22.27 | 0.118 |
+| 1/4 tsp black pepper | 0.58 | Spices, pepper, black (`02030`) | 3.26 | 0.019 |
 | 3 Tbsp fat-free broth | 45.0 | Soup, vegetable broth, ready to serve (`06700`) | 0.07 | 0.032 |
 | lemon wedges | 12.0 | Lemon juice, raw (`09152`) | 0.24 | 0.029 |
 | hot sauce, 1 tsp | 4.7 | Sauce, ready-to-serve, pepper, TABASCO (`06169`) | 0.76 | 0.036 |
@@ -105,13 +105,13 @@ Servings as submitted: 2 (half the batch)
 | 2 cups broccoli florets | 182.0 | Broccoli, raw (`11090`) | 0.37 | 0.673 |
 | 2 cups sliced mushrooms | 140.0 | Mushrooms, white, raw (`11260`) | 0.34 | 0.476 |
 | 1 cup sliced bell pepper | 92.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.276 |
-| 1 Tbsp grated ginger | 6.0 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
-| 2 garlic cloves | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1 Tbsp grated ginger | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 2 garlic cloves | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 2 Tbsp low-sodium soy sauce | 28.4 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.085 |
 | 1 Tbsp lime juice | 15.4 | Lime juice, raw (`09160`) | 0.07 | 0.011 |
-| 1 tsp honey | 7.0 | Honey (`19296`) | 0.00 | 0.000 |
-| 1/4 tsp black pepper | 0.6 | Spices, pepper, black (`02030`) | 3.26 | 0.019 |
-| 1/4 tsp red-pepper flakes | 0.5 | Spices, pepper, red or cayenne (`02031`) | 17.27 | 0.078 |
+| 1 tsp honey | 7 | Honey (`19296`) | 0.00 | 0.000 |
+| 1/4 tsp black pepper | 0.58 | Spices, pepper, black (`02030`) | 3.26 | 0.019 |
+| 1/4 tsp red-pepper flakes | 0.45 | Spices, pepper, red or cayenne (`02031`) | 17.27 | 0.078 |
 | 1/4 cup fat-free broth | 55.0 | Soup, vegetable broth, ready to serve (`06700`) | 0.07 | 0.039 |
 | **Whole batch** | **770** | | | **2.395** |
 | **Per serving (÷ 2)** | **≈ 385** | | | **1.198** |
@@ -127,8 +127,8 @@ Servings as submitted: 1 (1 glass)
 | 1/4 cup strawberries | 41.0 | Strawberries, raw (`09316`) | 0.30 | 0.123 |
 | 1/4 cup blueberries | 37.0 | Blueberries, raw (`09050`) | 0.33 | 0.122 |
 | 1/4 cup raspberries | 31.0 | Raspberries, raw (`09302`) | 0.65 | 0.202 |
-| 1 tsp honey | 7.0 | Honey (`19296`) | 0.00 | 0.000 |
-| 1/4 tsp cinnamon | 0.7 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
+| 1 tsp honey | 7 | Honey (`19296`) | 0.00 | 0.000 |
+| 1/4 tsp cinnamon | 0.65 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
 | 1/2 tsp vanilla extract | 2.1 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | **Whole batch** | **289** | | | **1.119** |
 | **Per serving (÷ 1)** | **≈ 289** | | | **1.119** |
@@ -159,8 +159,8 @@ Servings as submitted: 4 (1 bowl)
 | 160 g canned no-salt tomatoes | 160.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.400 |
 | 80 g onion | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
 | 40 g green chili pepper | 40.0 | Peppers, hot chili, green, raw (`11670`) | 0.20 | 0.080 |
-| 8 g garlic | 8.0 | Garlic, raw (`11215`) | 0.50 | 0.040 |
-| 1 g ground cumin | 1.0 | Spices, cumin seed (`02014`) | 22.27 | 0.223 |
+| 8 g garlic | 8 | Garlic, raw (`11215`) | 0.50 | 0.040 |
+| 1 g ground cumin | 1 | Spices, cumin seed (`02014`) | 22.27 | 0.223 |
 | 800 g water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **1649** | | | **2.023** |
 | **Per serving (÷ 4)** | **≈ 412** | | | **0.506** |
@@ -178,10 +178,10 @@ Servings as submitted: 1 (1 bowl)
 | 40 g broccoli | 40.0 | Broccoli, raw (`11090`) | 0.37 | 0.148 |
 | 30 g mushrooms | 30.0 | Mushrooms, white, raw (`11260`) | 0.34 | 0.102 |
 | 30 g carrot | 30.0 | Carrots, raw (`11124`) | 0.24 | 0.072 |
-| 8 g low-sodium soy sauce | 8.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.024 |
-| 3 g ginger | 3.0 | Ginger root, raw (`11216`) | 0.75 | 0.022 |
-| 5 g lime juice | 5.0 | Lime juice, raw (`09160`) | 0.07 | 0.004 |
-| 5 g honey | 5.0 | Honey (`19296`) | 0.00 | 0.000 |
+| 8 g low-sodium soy sauce | 8 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.024 |
+| 3 g ginger | 3 | Ginger root, raw (`11216`) | 0.75 | 0.022 |
+| 5 g lime juice | 5 | Lime juice, raw (`09160`) | 0.07 | 0.004 |
+| 5 g honey | 5 | Honey (`19296`) | 0.00 | 0.000 |
 | 20 g water | 20.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **261** | | | **0.528** |
 | **Per serving (÷ 1)** | **≈ 261** | | | **0.528** |
@@ -195,8 +195,8 @@ Servings as submitted: 1 (small bowl)
 |---|---:|---|---:|---:|
 | 50 g cooked egg-free spaghetti | 50.0 | Pasta, cooked, enriched, without added salt (`20121`) | 0.93 | 0.465 |
 | 50 g tomato | 50.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.100 |
-| 3 g fresh basil | 3.0 | Basil, fresh (`02044`) | 0.64 | 0.019 |
-| 2 g garlic | 2.0 | Garlic, raw (`11215`) | 0.50 | 0.010 |
+| 3 g fresh basil | 3 | Basil, fresh (`02044`) | 0.64 | 0.019 |
+| 2 g garlic | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
 | 30 g water | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **135** | | | **0.594** |
 | **Per serving (÷ 1)** | **≈ 135** | | | **0.594** |
@@ -212,7 +212,7 @@ Servings as submitted: 6 (≈ 1 cup)
 | 1 large cucumber | 301.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.331 |
 | 1 cup chopped red bell pepper | 149.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.447 |
 | 1/2 cup onion | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
-| 2 garlic cloves | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2 garlic cloves | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1 cup no-salt tomato juice | 243.0 | Tomato juice, canned, without salt added (`11886`) | 0.29 | 0.705 |
 | 2 Tbsp red wine vinegar | 30.0 | Vinegar, red wine (`02068`) | 0.00 | 0.000 |
 | 1/4 tsp black pepper | 0.6 | Spices, pepper, black (`02030`) | 3.26 | 0.020 |
@@ -232,8 +232,8 @@ Servings as submitted: 4 (¼ batch)
 | 1 cup red bell pepper | 92.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.276 |
 | 1 cup carrot strips | 122.0 | Carrots, raw (`11124`) | 0.24 | 0.293 |
 | 1/2 cup scallions | 50.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.095 |
-| 3 garlic cloves | 9.0 | Garlic, raw (`11215`) | 0.50 | 0.045 |
-| 1 Tbsp ginger | 6.0 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
+| 3 garlic cloves | 9 | Garlic, raw (`11215`) | 0.50 | 0.045 |
+| 1 Tbsp ginger | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
 | 3 Tbsp tamari | 54.0 | Soy sauce made from soy (tamari) (`16124`) | 0.10 | 0.054 |
 | 1 Tbsp vinegar | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 1 tsp cornstarch | 2.7 | Cornstarch (`20027`) | 0.05 | 0.001 |
@@ -269,7 +269,7 @@ Servings as submitted: 1 (1 bowl)
 | 1/2 cup blueberries | 74.0 | Blueberries, raw (`09050`) | 0.33 | 0.244 |
 | 1/2 banana | 59.0 | Bananas, raw (`09040`) | 0.33 | 0.195 |
 | 1/4 cup skim milk | 61.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.049 |
-| 1/4 tsp cinnamon | 0.7 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
+| 1/4 tsp cinnamon | 0.65 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
 | **Whole batch** | **446** | | | **1.023** |
 | **Per serving (÷ 1)** | **≈ 446** | | | **1.023** |
 
@@ -284,7 +284,7 @@ Servings as submitted: 1 (entire recipe; no extras)
 | 75 g dry pasta | 75.0 | Pasta, dry, enriched (`20120`) | 1.51 | 1.133 |
 | 180 g canned tomatoes in juice, no salt added | 180.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.450 |
 | 100 g zucchini (raw weight) | 100.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.320 |
-| 5 g garlic, peeled | 5.0 | Garlic, raw (`11215`) | 0.50 | 0.025 |
+| 5 g garlic, peeled | 5 | Garlic, raw (`11215`) | 0.50 | 0.025 |
 | 100 g water | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **560** | | | **2.888** |
 | **Per serving (÷ 1)** | **≈ 560** | | | **2.888** |
@@ -307,7 +307,7 @@ Servings as submitted: 1 (~2 cups)
 | 1/4 pepper peppers, sweet (40 g) | 40.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.120 |
 | 2 Tbsp onions, raw (20 g) | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
 | 2 tsp bottled lemon juice from concentrate, canned or bottled (10 g) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
-| 1 tsp mustard, prepared (5 g) | 5.0 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.167 |
+| 1 tsp mustard, prepared (5 g) | 5 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.167 |
 | 1/2 tsp dill weed, dried (0.5 g) | 0.5 | Spices, dill weed, dried (`02017`) | 4.36 | 0.022 |
 | pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | pinch pepper, black (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
@@ -329,7 +329,7 @@ Servings as submitted: 1 (1 large plate)
 | 2.5 oz dry spaghetti pasta, dry (70 g) | 70.0 | Pasta, dry, enriched (`20120`) | 1.51 | 1.057 |
 | 3/4 cup tomatoes, crushed (200 g) | 200.0 | Tomatoes, crushed, canned (`11693`) | 0.28 | 0.560 |
 | 1/3 cup chopped onions, raw (50 g) | 50.0 | Onions, raw (`11282`) | 0.10 | 0.050 |
-| 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 2 cloves garlic, raw (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1/2 tsp basil, dried (0.5 g) | 0.5 | Spices, basil, dried (`02003`) | 4.07 | 0.020 |
 | 1/4 tsp oregano, dried (0.3 g) | 0.3 | Spices, oregano, dried (`02027`) | 4.28 | 0.013 |
 | pinch pepper, red or cayenne (0.1 g) | 0.1 | Spices, pepper, red or cayenne (`02031`) | 17.27 | 0.017 |
@@ -375,7 +375,7 @@ Servings as submitted: 1 (1 bowl)
 | 1/4 cup water, tap (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 1 small banana (100 g) | 100.0 | Bananas, raw (`09040`) | 0.33 | 0.330 |
 | 1/4 tsp cinnamon, ground (0.5 g) | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
-| 1 1/2 tsp sugars, brown (6 g) | 6.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
+| 1 1/2 tsp sugars, brown (6 g) | 6 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **442** | | | **2.810** |
 | **Per serving (÷ 1)** | **≈ 442** | | | **2.810** |
@@ -394,11 +394,11 @@ Servings as submitted: 4 (1/4 of an 8-inch pan)
 | 1 1/2 cups milk, nonfat (360 g) | 360.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.288 |
 | 3 large egg whites (99 g) | 99.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.168 |
 | 2 Tbsp + 2 tsp syrups, maple (40 g) | 40.0 | Syrups, maple (`19353`) | 0.06 | 0.024 |
-| 1 tsp vanilla extract (4 g) | 4.0 | Vanilla extract (`02050`) | 0.06 | 0.002 |
-| 1 tsp leavening agents, baking powder (4 g) | 4.0 | Leavening agents, baking powder, double-acting, straight phosphate (`18370`) | 0.00 | 0.000 |
+| 1 tsp vanilla extract (4 g) | 4 | Vanilla extract (`02050`) | 0.06 | 0.002 |
+| 1 tsp leavening agents, baking powder (4 g) | 4 | Leavening agents, baking powder, double-acting, straight phosphate (`18370`) | 0.00 | 0.000 |
 | 1 tsp cinnamon, ground (2.6 g) | 2.6 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.032 |
 | 1/4 tsp ginger, ground (0.5 g) | 0.5 | Spices, ginger, ground (`02021`) | 4.24 | 0.021 |
-| 1/8 tsp salt, table (1 g) | 1.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/8 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **891** | | | **10.336** |
 | **Per serving (÷ 4)** | **≈ 223** | | | **2.584** |
 
