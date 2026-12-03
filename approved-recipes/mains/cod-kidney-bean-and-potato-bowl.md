@@ -1,10 +1,10 @@
 # Cod Kidney-Bean and Potato Bowl
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.923 g total fat** per serving · saturated fat 0.46 g · cholesterol 60.2 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
@@ -19,7 +19,7 @@
 
 ## Ingredients
 
-- 140 g Atlantic cod (raw weight) 🟡
+- 140 g Atlantic cod (raw weight)
 - 150 g canned red kidney beans, weighed WITH their liquid
 - 200 g potato with skin (raw weight)
 - 120 g tomato
@@ -34,15 +34,13 @@
 
 - Proposer's double-check notes: cod product and fish handling · canned kidney beans and liquid, product fat and sodium
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 140 g Atlantic cod (raw weight) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
 
 Handling:
 
-- **Raw fish or shellfish:** keep it cold and separate; cook to 145 °F (63 °C) — fish until opaque and it flakes with a fork, shrimp and scallops until opaque and firm. **If the fish is mixed with egg or egg white** (fish cakes, fish balls), cook the mixture to 160 °F (71 °C) in the center instead (D78). Wash hands, tools and the thermometer probe after raw contact.
+- **Raw fish:** keep it cold and separate; cook to 145 °F (63 °C), until opaque and it flakes with a fork (shellfish is not allowed: user decision, 18:14Z). **If the fish is mixed with egg or egg white** (fish cakes, fish balls), cook the mixture to 160 °F (71 °C) in the center instead (D78). Wash hands, tools and the thermometer probe after raw contact.
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.

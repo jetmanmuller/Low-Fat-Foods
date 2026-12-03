@@ -1,6 +1,6 @@
 # Pineapple 'Teriyaki-Style' Glaze (soy-free)
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.038 g total fat** per serving · saturated fat 0.00 g · cholesterol not listed in USDA for every ingredient
 
@@ -15,11 +15,11 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3/4 cup pinebottled apple juice (186 g) (74%), 1 Tbsp grated fresh ginger (6 g) (15%), 2 cloves garlic (6 g) (10%) |
+| **Biggest fat contributors** | 3/4 cup canned pineapple juice (186 g) (74%), 1 Tbsp grated fresh ginger (6 g) (15%), 2 cloves garlic (6 g) (10%) |
 
 ## Ingredients
 
-- 3/4 cup pinebottled apple juice (186 g)
+- 3/4 cup canned pineapple juice (186 g)
 - 2 Tbsp packed brown sugar (27 g)
 - 2 Tbsp cider vinegar (30 g)
 - 1 Tbsp balsamic vinegar (16 g)
@@ -39,7 +39,7 @@
 
 **Serving it with something (D74):** the fat figure covers only this sauce or seasoning. Anything you put it on or dip into it is extra; add that food's own fat to the plate.
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
@@ -53,7 +53,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 3/4 cup pinebottled apple juice (186 g) | 186.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.223 |
+| 3/4 cup canned pineapple juice (186 g) | 186.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.223 |
 | 2 Tbsp packed brown sugar (27 g) | 27.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | 2 Tbsp cider vinegar (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 1 Tbsp balsamic vinegar (16 g) | 16.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |

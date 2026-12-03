@@ -1,10 +1,10 @@
 # Peach-Ripple Greek Yogurt Cup
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.424 g total fat** per serving · saturated fat 0.22 g · cholesterol 9.0 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
@@ -19,7 +19,7 @@
 
 ## Ingredients
 
-- one 5.3 oz (150 g) single-serve container Chobani Nonfat Plain Greek yogurt (a container, not a measuring cup) 🟡
+- one 5.3 oz (150 g) single-serve container Chobani Nonfat Plain Greek yogurt (a container, not a measuring cup)
 - one 106 g single-serve cup Del Monte no-sugar-added diced peaches, including liquid
 
 ## Method
@@ -36,11 +36,9 @@
 
 - None — passed as submitted, **brand-locked to Chobani**.
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- one 5.3 oz (150 g) single-serve container Chobani Nonfat Plain Greek yogurt (a container, not a measuring cup) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 

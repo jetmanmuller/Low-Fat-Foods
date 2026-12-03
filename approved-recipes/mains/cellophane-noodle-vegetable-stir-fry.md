@@ -1,6 +1,6 @@
 # Cellophane-Noodle Vegetable Stir-Fry (soy-free)
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.341 g total fat** per serving · saturated fat 0.05 g · cholesterol 0.0 mg
 
@@ -27,7 +27,7 @@
 - 1/2 cup scallions (includes tops and bulb) (50 g) 🟡
 - 2 cloves garlic (6 g)
 - 1 Tbsp grated fresh ginger (6 g)
-- 1/2 cup pinebottled apple juice (125 g)
+- 1/2 cup canned pineapple juice (125 g)
 - 2 Tbsp cider vinegar (30 g)
 - 2 tsp brown sugar (9 g)
 - 1 Tbsp cornstarch (8 g)
@@ -51,7 +51,7 @@
 
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
@@ -79,7 +79,7 @@ Handling:
 | 1/2 cup scallions (includes tops and bulb) (50 g) | 50.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.095 |
 | 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 1 Tbsp grated fresh ginger (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
-| 1/2 cup pinebottled apple juice (125 g) | 125.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.150 |
+| 1/2 cup canned pineapple juice (125 g) | 125.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.150 |
 | 2 Tbsp cider vinegar (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 2 tsp brown sugar (9 g) | 9 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | 1 Tbsp cornstarch (8 g) | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |

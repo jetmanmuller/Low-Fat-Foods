@@ -246,9 +246,7 @@
   ]
  },
  "garlic-shrimp-marinara-spaghetti": {
-  "notes": [
-   "**Lower-cholesterol option (C36, E-verified):** use 100 g raw Pacific cod (USDA 15019) in place of the shrimp, same weight, cooked to 145 °F. Per serving it then comes to **2.263 g fat, 0.349 g saturated fat and 47 mg cholesterol**, still within the limit. Cod has less cholesterol than shrimp or crab; whether to use it is your call or your care team's. Cook the cod by thermometer, not by the timing written for the original protein: cod pieces may need longer, so check that the thickest piece reaches 145 °F. Fish allergy and the raw-fish handling rules (cold, separate board, wash hands and tools) apply. (A92)"
-  ],
+  "notes": [],
   "step_edits": [
    [
     "Boil the spaghetti in plenty of salted water per the package;",
@@ -258,22 +256,69 @@
     "Add the crushed tomatoes, basil, oregano and cayenne and simmer 10 min.",
     "Add the crushed tomatoes, basil, oregano, cayenne and the 0.5 g salt and simmer 10 min (C48)."
    ]
+  ],
+  "swap": {
+   "15149": [
+    "15019",
+    "3.5 oz raw Pacific cod fillet (100 g)",
+    100
+   ]
+  },
+  "title": "Garlic Cod Marinara Spaghetti",
+  "new_slug": "garlic-cod-marinara-spaghetti",
+  "replace_steps": [
+   "Boil the spaghetti in plenty of unsalted water per the package; drain (the cooking water is poured off and not counted).",
+   "Water-sauté the onion and garlic in 2 Tbsp of the water 3 min. Add the crushed tomatoes, basil, oregano, cayenne and the 0.5 g salt and simmer 10 min.",
+   "On a separate board, cut the cod into 1-inch chunks. Lay them in the simmering sauce, cover and cook 5–6 min without stirring hard, until opaque, flaking with a fork and 145 °F in the thickest piece. Toss gently with the spaghetti."
+  ],
+  "replace_notes": [
+   "Changed under the user's decisions of 2026-12-03 18:14Z (seafood other than fish is not allowed): the 100 g shrimp is replaced by the same weight of Pacific cod (USDA 15019). This was the E-verified C36 option (fat 2.863 → 2.263 g).",
+   "Raw fish: keep it cold and on its own board, away from other food; wash hands, board, knife and the thermometer probe after touching it. Fish is approved by the user; it still carries some cholesterol (shown in the headline)."
   ]
  },
  "sheet-pan-lemon-garlic-shrimp-with-red-potatoes-and-zucchini": {
-  "notes": [
-   "**Lower-cholesterol option (C36, E-verified):** use 100 g raw Pacific cod (USDA 15019) in place of the shrimp, same weight on its own separate pan as written, cooked to 145 °F. Per serving it then comes to **1.348 g fat, 0.320 g saturated fat and 47 mg cholesterol**, still within the limit. Cod has less cholesterol than shrimp or crab; whether to use it is your call or your care team's. Cook the cod by thermometer, not by the timing written for the original protein: cod pieces may need longer, so check that the thickest piece reaches 145 °F. Fish allergy and the raw-fish handling rules (cold, separate board, wash hands and tools) apply. (A92)"
+  "notes": [],
+  "swap": {
+   "15149": [
+    "15019",
+    "3.5 oz raw Pacific cod fillet (100 g)",
+    100
+   ]
+  },
+  "title": "Sheet-Pan Lemon-Garlic Cod with Red Potatoes & Zucchini",
+  "new_slug": "sheet-pan-lemon-garlic-cod-with-red-potatoes-and-zucchini",
+  "replace_steps": [
+   "Scrub the produce under running water with a clean brush. Heat the oven to 425 °F and line a sheet pan with parchment (no oil or spray). Cut the potatoes into 3/4-inch pieces, toss with half the paprika and salt, and roast 20 min.",
+   "Add the zucchini half-moons to the pan and roast 8 min.",
+   "On a separate board, toss the cod with the garlic, lemon juice, the rest of the paprika and salt, and the pepper. Lay it on a second parchment-lined pan, kept apart from the vegetables, and roast 10–12 min, until opaque, flaking with a fork and 145 °F in the thickest part. Then serve it with the hot vegetables (raw fish never touches the cooked vegetables)."
+  ],
+  "replace_notes": [
+   "Changed under the user's decisions of 2026-12-03 18:14Z (seafood other than fish is not allowed): the 100 g shrimp is replaced by the same weight of Pacific cod (USDA 15019), on its own pan as before. This was the E-verified C36 option (fat 1.948 → 1.348 g).",
+   "Raw fish: keep it cold and on its own board, away from other food; wash hands, board, knife and the thermometer probe after touching it. Fish is approved by the user; it still carries some cholesterol (shown in the headline)."
   ]
  },
  "shrimp-sweet-corn-and-tomato-rice": {
-  "notes": [
-   "**Lower-cholesterol option (C36, E-verified):** use 90 g raw Pacific cod (USDA 15019) in place of the shrimp, same weight, cooked to 145 °F. Per serving it then comes to **1.742 g fat, 0.267 g saturated fat and 42 mg cholesterol**, still within the limit. Cod has less cholesterol than shrimp or crab; whether to use it is your call or your care team's. Cook the cod by thermometer, not by the timing written for the original protein: cod pieces may need longer, so check that the thickest piece reaches 145 °F. Fish allergy and the raw-fish handling rules (cold, separate board, wash hands and tools) apply. (A92)"
+  "notes": [],
+  "swap": {
+   "15149": [
+    "15019",
+    "90 g raw Pacific cod fillet",
+    90
+   ]
+  },
+  "title": "Cod, Sweet Corn and Tomato Rice",
+  "new_slug": "cod-sweet-corn-and-tomato-rice",
+  "replace_steps": [
+   "Cook the rice completely in the water. Simmer the corn, tomato and garlic until hot. Separately, poach the cod in a covered pan with a little extra water (poured off and not counted) for 6–8 min, until opaque, flaking with a fork and 145 °F on a food thermometer. Flake it into the rice and vegetables, and eat the entire recipe."
+  ],
+  "replace_notes": [
+   "Proposer's double-check notes: canned corn and sodium.",
+   "Changed under the user's decisions of 2026-12-03 18:14Z (seafood other than fish is not allowed): the 90 g shrimp is replaced by the same weight of Pacific cod (USDA 15019). This was the E-verified C36 option (fat 2.282 → 1.742 g).",
+   "Raw fish: keep it cold and on its own board, away from other food; wash hands, board, knife and the thermometer probe after touching it. Fish is approved by the user; it still carries some cholesterol (shown in the headline)."
   ]
  },
  "crab-and-pea-fried-rice": {
-  "notes": [
-   "**Lower-cholesterol option (C36, E-verified):** use 100 g raw Pacific cod (USDA 15019) in place of the canned crab, same weight, cooked separately and flaked in at the end (raw cod and drained crab are not the same yield, so the portion will look a bit smaller), cooked to 145 °F. Per serving it then comes to **1.841 g fat, 0.344 g saturated fat and 47 mg cholesterol**, still within the limit. Protein drops by about 2.6 g and energy by about 14 kcal (C42). Cod has less cholesterol than shrimp or crab; whether to use it is your call or your care team's. Cook the cod by thermometer, not by the timing written for the original protein: cod pieces may need longer, so check that the thickest piece reaches 145 °F. Fish allergy and the raw-fish handling rules (cold, separate board, wash hands and tools) apply. (A92)"
-  ],
+  "notes": [],
   "step_edits": [
    [
     "Push to the side, scramble the egg whites until fully set (160 °F)",
@@ -283,7 +328,29 @@
     "so raw white touches no other food (A106), then fold in the crab and soy sauce and heat until steaming (165 °F).",
     "so raw white touches no other food (A106). Fold the cooked whites into the rice, add the crab and soy sauce, and heat the whole mixture until steaming (165 °F) (D73)."
    ]
-  ]
+  ],
+  "swap": {
+   "15141": [
+    "15019",
+    "3.5 oz raw Pacific cod fillet (100 g)",
+    100
+   ]
+  },
+  "title": "Cod & Pea 'Fried' Rice (no oil)",
+  "new_slug": "cod-and-pea-fried-rice",
+  "replace_steps": [
+   "Cook the rice in 150 g of the counted water; spread it out to cool slightly (or use freshly cooked rice).",
+   "Poach the cod in a covered pan with a little extra water (poured off and not counted) for 6–8 min, until opaque, flaking with a fork and 145 °F in the thickest part. Lift it onto a clean plate and flake it.",
+   "Scrub the produce under running water with a clean brush. Soften the diced carrot, onion and grated ginger in a nonstick pan with the remaining 30 g of the counted water, 4 min. Add the rice and the drained peas.",
+   "In a separate clean nonstick pan (no oil), scramble the egg whites until fully set and 160 °F on a thermometer, so raw white touches no other food (A106). Fold the cooked whites and the flaked cod into the rice with the soy sauce, and heat the whole mixture until steaming (165 °F)."
+  ],
+  "replace_notes": [
+   "Changed under the user's decisions of 2026-12-03 18:14Z (seafood other than fish is not allowed): the 100 g canned crab is replaced by 100 g raw Pacific cod (USDA 15019), cooked separately and flaked in. This was the E-verified C36 option (fat 2.171 → 1.841 g). Raw cod and drained crab don't have the same yield, so the bowl looks a little smaller.",
+   "Raw fish: keep it cold and on its own board, away from other food; wash hands, board, knife and the thermometer probe after touching it. Fish is approved by the user; it still carries some cholesterol (shown in the headline)."
+  ],
+  "relabel": {
+   "11311": "scant 1/2 cup canned green peas, drained and rinsed (60 g, weighed after rinsing)"
+  }
  },
  "tilapia-sweet-potato-tomato-bowl": {
   "notes": [
@@ -291,14 +358,32 @@
   ]
  },
  "cajun-red-beans-and-rice-with-lean-smoked-ham": {
-  "notes": [
-   "**Lower-saturated-fat option (C36, E-verified):** use 20 g of the same extra-lean ham in place of 40 g. Per serving it then comes to **1.776 g fat, 0.695 g saturated fat and 10 mg cholesterol**. Protein drops by about 4 g (to about 15.5 g) and energy by about 28 kcal (C42), so it is not protein-equivalent."
-  ]
+  "notes": [],
+  "swap": {
+   "07977": [
+    "07046",
+    "1.4 oz low-fat, low-salt deli turkey breast (40 g)",
+    40
+   ]
+  },
+  "title": "Cajun Red Beans & Rice with Deli Turkey",
+  "new_slug": "cajun-red-beans-and-rice-with-deli-turkey",
+  "step_edits": [
+   [
+    "Soften the diced ham,",
+    "Soften the diced deli turkey,"
+   ]
+  ],
+  "replace_notes": [
+   "Changed under the user's decisions of 2026-12-03 18:14Z (deli meat must be low-fat chicken or turkey): the 40 g extra-lean ham is replaced by the same weight of low-fat, low-salt deli turkey breast (USDA 07046). This is a new count by E. The paprika and cayenne carry the smoky flavor. Heat until steaming (165 °F)."
+  ],
+  "relabel": {
+   "16034": "1/2 cup canned red kidney beans, with their liquid (130 g)",
+   "11531": "1/4 cup canned tomatoes, with their juice (60 g)"
+  }
  },
  "breakfast-fried-rice-with-egg-whites-and-lean-ham": {
-  "notes": [
-   "**Lower-saturated-fat option (C36, E-verified):** use 15 g of the same lean ham in place of 30 g. Per serving it then comes to **1.543 g fat, 0.448 g saturated fat and 7.5 mg cholesterol**. Protein drops by about 3 g."
-  ],
+  "notes": [],
   "step_edits": [
    [
     "Push to one side, scramble the egg whites until fully set (160 °F)",
@@ -307,7 +392,27 @@
    [
     "so raw white touches no other food (A106), then fold together with the soy sauce.",
     "so raw white touches no other food (A106). Fold the cooked whites into the rice with the soy sauce and heat until steaming (165 °F) (B31)."
+   ],
+   [
+    "Cook the diced ham,",
+    "Cook the diced deli turkey,"
+   ],
+   [
+    "until the ham is steaming",
+    "until the turkey is steaming"
    ]
+  ],
+  "swap": {
+   "07977": [
+    "07046",
+    "1 oz low-fat, low-salt deli turkey breast (30 g)",
+    30
+   ]
+  },
+  "title": "Breakfast 'Fried' Rice with Egg Whites & Deli Turkey (no oil)",
+  "new_slug": "breakfast-fried-rice-with-egg-whites-and-deli-turkey",
+  "replace_notes": [
+   "Changed under the user's decisions of 2026-12-03 18:14Z (deli meat must be low-fat chicken or turkey): the 30 g extra-lean ham is replaced by the same weight of low-fat, low-salt deli turkey breast (USDA 07046, 0.83 g fat/100 g). This is a new count by E. Heat it until steaming (165 °F)."
   ]
  },
  "pork-tenderloin-with-cinnamon-apples-and-roasted-red-potatoes": {
@@ -699,6 +804,187 @@
    [
     "cook until the canned spinach wilts and the tomato is hot through",
     "heat until the drained canned spinach and the tomato are hot through (C48)"
+   ]
+  ]
+ },
+ "ginger-scallop-and-vegetable-rice": {
+  "swap": {
+   "15172": [
+    "15019",
+    "5 oz raw Pacific cod fillet (150 g)",
+    150
+   ]
+  },
+  "title": "Ginger Cod & Vegetable Rice (no oil)",
+  "new_slug": "ginger-cod-and-vegetable-rice",
+  "replace_steps": [
+   "Simmer the rice in 3/4 cup of the water, covered, 18 min.",
+   "Scrub the produce under running water with a clean brush. Slice the bell pepper, carrot and summer squash. Water-sauté them with the ginger, garlic and drained bamboo shoots in 2 Tbsp of the water, 4 min.",
+   "On a separate board, cut the cod into 1-inch pieces. Lay them on the vegetables, cover and cook 4–5 min, turning once gently, until opaque, flaking with a fork and 145 °F. Stir the shoyu, sugar, cornstarch and the last 2 Tbsp of water together, pour it in, and boil 1 min until glossy. Serve over the rice."
+  ],
+  "replace_notes": [
+   "Changed under the user's decisions of 2026-12-03 18:14Z (seafood other than fish is not allowed): the 150 g sea scallops are replaced by the same weight of Pacific cod (USDA 15019). This is a new count by E.",
+   "Raw fish: keep it cold and on its own board, away from other food; wash hands, board, knife and the thermometer probe after touching it. Fish is approved by the user; it still carries some cholesterol (shown in the headline)."
+  ]
+ },
+ "small-vanilla-celebration-cake-with-one-whole-egg": {
+  "swap": {
+   "01123": [
+    "01124",
+    "2 large egg whites, pasteurized (66 g)",
+    66
+   ]
+  },
+  "title": "Small Vanilla Celebration Cake (egg whites)",
+  "new_slug": "small-vanilla-celebration-cake-with-egg-whites",
+  "step_edits": [
+   [
+    "Use 50 g liquid whole egg excluding shell, preferably from a pasteurized product; whisk thoroughly",
+    "Use 66 g pasteurized egg whites (2 large whites, or carton whites); whisk them thoroughly"
+   ]
+  ],
+  "replace_notes": [
+   "Changed under the user's decisions of 2026-12-03 18:14Z (eggs must be egg whites or egg substitute): the 50 g whole egg is replaced by 66 g pasteurized egg whites, the usual 2 whites per egg. That removes the yolk's fat and cholesterol. The crumb will be a little lighter and drier. It is still baked until the center reads 160 °F.",
+   "Pasteurized egg whites and raw flour: don't taste the raw batter."
+  ]
+ },
+ "sauerkraut-apple-potato-skillet": {
+  "swap": {
+   "11439": [
+    "11109",
+    "about 3 cups shredded green cabbage (240 g)",
+    240
+   ]
+  },
+  "add_ingredients": [
+   [
+    "2 Tbsp cider vinegar (30 g)",
+    "02048",
+    30
+   ],
+   [
+    "1/4 tsp table salt (1.5 g)",
+    "02047",
+    1.5
+   ]
+  ],
+  "title": "Tangy Cabbage, Apple & Potato Skillet",
+  "new_slug": "tangy-cabbage-apple-and-potato-skillet",
+  "replace_steps": [
+   "Boil the diced red potatoes 10 min until just tender; drain. The cooking water is poured off and not counted (A45).",
+   "Remove the outer cabbage leaves. Separate the inner leaves, rinse and rub each one under running water, then shred 240 g.",
+   "Water-sauté the onion and the diced apple with the pepper in 1/4 cup of the water 5 min. Add the cabbage, vinegar, salt and the rest of the water. Cover and simmer 12 min, until the cabbage is tender. Add the potatoes and heat, stirring once, until everything is steaming hot."
+  ],
+  "replace_notes": [
+   "Changed under the user's decisions of 2026-12-03 18:14Z (sauerkraut is not allowed): the 240 g canned sauerkraut is replaced by 240 g fresh green cabbage, braised with 2 Tbsp cider vinegar and 1/4 tsp salt for the tang. This is a new count by E. Cabbage is on the borderline produce list, pending your produce decisions."
+  ]
+ },
+ "apple-oat-and-almond-crisp": {
+  "remove": [
+   "12063"
+  ],
+  "title": "Apple-Oat Crisp (no nuts)",
+  "new_slug": "apple-oat-crisp-no-nuts",
+  "step_edits": [
+   [
+    "Sprinkle the precisely weighed oats and finely chopped dry-roasted almonds evenly over the fruit;",
+    "Sprinkle the precisely weighed oats evenly over the fruit;"
+   ]
+  ],
+  "replace_notes": [
+   "Changed under the user's decisions of 2026-12-03 18:14Z (nuts are not allowed): the 1.5 g almonds are removed. This is a new count by E. Oats vary in fat by product, so use the type listed."
+  ]
+ },
+ "warm-almond-ginger-pears": {
+  "remove": [
+   "12063"
+  ],
+  "title": "Warm Ginger Pears",
+  "new_slug": "warm-ginger-pears",
+  "step_edits": [
+   [
+    "Add finely chopped dry-roasted almonds and simmer for a few minutes;",
+    "Simmer a few minutes more;"
+   ]
+  ],
+  "replace_notes": [
+   "Changed under the user's decisions of 2026-12-03 18:14Z (nuts are not allowed): the 4 g almonds are removed. This is a new count by E."
+  ]
+ },
+ "ginger-peanut-rice-noodle-egg-white-snack-bowl": {
+  "remove": [
+   "16390"
+  ],
+  "title": "Ginger Rice-Noodle Egg-White Snack Bowl (no peanuts)",
+  "new_slug": "ginger-rice-noodle-egg-white-snack-bowl",
+  "replace_steps": [
+   "Scrub and peel the ginger, and scrub the carrot, before grating both.",
+   "Cook ALL 25 g DRY rice noodles fully per package in EXTRA potable preparation water, then drain that water, keeping all the noodles. No oil or seasoning packet.",
+   "Simmer ALL the measured carrot, ginger, shoyu, vinegar, sugar and the listed 60 g water until the carrot is tender. Stir in all the measured pasteurized egg whites and cook until the egg is set throughout and at least 160 °F (71 °C), checked with a thermometer.",
+   "Fold in ALL the prepared noodles and heat through. Eat the whole bowl, including all the sauce, as ONE snack. Don't add oil, nuts or herbs."
+  ],
+  "replace_notes": [
+   "Proposer's double-check notes: pasteurized egg whites · scrubbed and peeled fresh ginger · low-sodium shoyu without sesame oil.",
+   "Changed under the user's decisions of 2026-12-03 18:14Z (nuts are not allowed; peanuts treated as nuts): the 0.7 g peanuts and the peanut steps are removed. This matches C's no-peanut version (C50, 0.419 g); E recounted it."
+  ]
+ },
+ "canadian-bacon-and-egg-white-english-muffin-with-an-orange": {
+  "swap": {
+   "10130": [
+    "07046",
+    "1 oz low-fat, low-salt deli turkey breast (28 g)",
+    28
+   ]
+  },
+  "title": "Deli Turkey & Egg-White English Muffin with an Orange",
+  "new_slug": "deli-turkey-and-egg-white-english-muffin-with-an-orange",
+  "step_edits": [
+   [
+    "Brown the Canadian bacon in a dry nonstick pan until hot (165 °F).",
+    "Heat the deli turkey in a dry nonstick pan until steaming hot (165 °F)."
+   ],
+   [
+    "Move the bacon to a clean plate.",
+    "Move the turkey to a clean plate."
+   ],
+   [
+    "without touching the cooked bacon",
+    "without touching the cooked turkey"
+   ],
+   [
+    "build the sandwich with the bacon,",
+    "build the sandwich with the turkey,"
+   ]
+  ],
+  "replace_notes": [
+   "Proposer's double-check notes: nonfat mozzarella is a fresh, soft-style cheese and must be pasteurized.",
+   "Changed under the user's decisions of 2026-12-03 18:14Z (deli meat must be low-fat chicken or turkey): the 28 g Canadian bacon is replaced by the same weight of low-fat, low-salt deli turkey breast (USDA 07046). This is a new count by E."
+  ]
+ },
+ "creamy-tomato-basil-rice": {
+  "relabel": {
+   "20445": "70 g cooked white rice (weighed after cooking)",
+   "11885": "80 g canned no-salt-added tomatoes, with their juice"
+  }
+ },
+ "chicken-tortilla-soup-with-baked-tortilla-strips": {
+  "relabel": {
+   "11771": "1/4 cup canned no-salt-added sweet corn, with its liquid (60 g)"
+  }
+ },
+ "cranberry-glazed-baked-pears": {
+  "relabel": {
+   "09525": "1/2 cup canned whole-berry cranberry sauce (140 g)"
+  }
+ },
+ "holiday-mashed-sweet-potatoes-marshmallows": {
+  "relabel": {
+   "11510": "800 g boiled, peeled sweet potato flesh, weighed after cooking and draining (about 4 medium)"
+  },
+  "step_edits": [
+   [
+    "Boil the peeled sweet potatoes 20 min, then mash",
+    "Scrub and peel the sweet potatoes, boil them 20 min and drain. Weigh 800 g of the cooked flesh (any extra is not part of this recipe; C52), then mash it"
    ]
   ]
  }

@@ -1,10 +1,10 @@
 # Pollock Piccata with Skim Mashed Potatoes & Green Beans
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.555 g total fat** per serving · saturated fat 0.45 g · cholesterol 79.4 mg
 
-**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -19,8 +19,8 @@
 
 ## Ingredients
 
-- 6 oz pollock fillet (170 g) 🟡
-- 2 tsp white wheat flour (6 g)
+- 6 oz pollock fillet (170 g)
+- 2 tsp all-purpose white flour (6 g)
 - 1/3 cup reduced-sodium chicken broth (80 g)
 - 1 Tbsp bottled lemon juice from concentrate (15 g)
 - 1 Tbsp, drained canned capers (9 g) 🟡
@@ -48,16 +48,15 @@
 
 - Proposer's double-check notes: fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 6 oz pollock fillet (170 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
 - 1 Tbsp, drained canned capers (9 g) — other ingredient: capers in brine are high in sodium; use an intact commercial jar and refrigerate after opening as the label directs; a sodium question for the care team (D55)
 
 Handling:
 
-- **Raw fish or shellfish:** keep it cold and separate; cook to 145 °F (63 °C) — fish until opaque and it flakes with a fork, shrimp and scallops until opaque and firm. **If the fish is mixed with egg or egg white** (fish cakes, fish balls), cook the mixture to 160 °F (71 °C) in the center instead (D78). Wash hands, tools and the thermometer probe after raw contact.
+- **Raw fish:** keep it cold and separate; cook to 145 °F (63 °C), until opaque and it flakes with a fork (shellfish is not allowed: user decision, 18:14Z). **If the fish is mixed with egg or egg white** (fish cakes, fish balls), cook the mixture to 160 °F (71 °C) in the center instead (D78). Wash hands, tools and the thermometer probe after raw contact.
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
@@ -68,7 +67,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 6 oz pollock fillet (170 g) | 170.0 | Fish, pollock, Alaska, raw (may have been previously frozen) (`15066`) | 0.41 | 0.697 |
-| 2 tsp white wheat flour (6 g) | 6 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.059 |
+| 2 tsp all-purpose white flour (6 g) | 6 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.059 |
 | 1/3 cup reduced-sodium chicken broth (80 g) | 80.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
 | 1 Tbsp bottled lemon juice from concentrate (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
 | 1 Tbsp, drained canned capers (9 g) | 9 | Capers, canned (`02054`) | 0.86 | 0.077 |

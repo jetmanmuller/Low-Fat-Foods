@@ -1,10 +1,10 @@
 # Creamy Skim-Yogurt Slaw (steamed cabbage)
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.122 g total fat** per serving · saturated fat 0.05 g · cholesterol 0.4 mg
 
-**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -21,7 +21,7 @@
 
 - 4 cups shredded cabbage (356 g) 🟡
 - 1/2 cup shredded carrots (64 g)
-- 1/2 cup plain yogurt (122 g) 🟡
+- 1/2 cup plain yogurt (122 g)
 - 1 Tbsp cider vinegar (15 g)
 - 2 tsp granulated sugar (8 g)
 - 1/4 tsp table salt (1.5 g)
@@ -42,12 +42,11 @@
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - Neutropenia: retitled from “Creamy Skim-Yogurt Coleslaw”.
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 4 cups shredded cabbage (356 g) — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
-- 1/2 cup plain yogurt (122 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
 
 Handling:
 

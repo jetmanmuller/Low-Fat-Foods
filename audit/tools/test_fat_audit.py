@@ -144,10 +144,22 @@ class UserRulesV2(unittest.TestCase):
                      I("apple", "09003", 100)])
         self._v2.apply(r, I)
         reasons = " ".join(w for _, w in self._v2.check_items(r, fa.usda()))
-        self.assertIn("honey", reasons)
+        # v3 (18:14Z): honey and cooked meat are user-approved, so only the borderline cabbage stays flagged.
+        self.assertNotIn("honey", reasons)
         self.assertIn("borderline", reasons)
-        self.assertIn("cholesterol", reasons)
-        self.assertEqual(len(self._v2.check_items(r, fa.usda())), 3)      # the apple is easy to scrub: not flagged
+        self.assertNotIn("cholesterol", reasons)
+        self.assertEqual(len(self._v2.check_items(r, fa.usda())), 1)      # the apple is easy to scrub: not flagged
+
+    def test_v3_user_decisions(self):
+        """#User 2026-12-03 18:14Z: seafood other than fish, nuts, sauerkraut, whole egg, non-poultry deli meat are NO."""
+        for ndb in ("15149", "15141", "15172", "12063", "16390", "11439", "01123", "01125", "07977", "10130",
+                    "15151", "12061", "16098", "07024", "07254"):
+            self.assertEqual(self._v2.rule(ndb)[0], "NO", ndb)
+        for ndb in ("15019", "15121", "01124", "07046", "07933", "10060", "05062", "19296", "01014", "01186",
+                    "01256", "06164"):
+            self.assertNotEqual(self._v2.rule(ndb)[0], "NO", ndb)
+        for ndb in ("19296", "01014", "01186", "01118", "01256", "06164", "15121"):
+            self.assertEqual(self._v2.rule(ndb)[0], "OK", ndb)
 
     def test_no_published_recipe_contains_not_allowed_produce(self):
         approved, _ = fa.load_specs()

@@ -1,6 +1,6 @@
 # Egg-White Crêpes with Strawberries
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.420 g total fat** per serving · saturated fat 0.07 g · cholesterol 1.2 mg
 
@@ -15,11 +15,11 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/2 cup white wheat flour (62 g) (48%), 152 g canned strawberries (31%), 3/4 cup nonfat (skim) milk (183 g) (12%) |
+| **Biggest fat contributors** | 1/2 cup all-purpose white flour (62 g) (48%), 152 g canned strawberries (31%), 3/4 cup nonfat (skim) milk (183 g) (12%) |
 
 ## Ingredients
 
-- 1/2 cup white wheat flour (62 g)
+- 1/2 cup all-purpose white flour (62 g)
 - 3/4 cup nonfat (skim) milk (183 g)
 - 2 large egg whites (66 g)
 - 1 tsp granulated sugar (4 g)
@@ -48,7 +48,7 @@
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - User rules v2: “1 cup sliced strawberries, raw (152 g)” → “152 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)” (USDA `09317`); fresh strawberries is not easy to scrub clean. Fat recomputed.
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
@@ -65,7 +65,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1/2 cup white wheat flour (62 g) | 62.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.608 |
+| 1/2 cup all-purpose white flour (62 g) | 62.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.608 |
 | 3/4 cup nonfat (skim) milk (183 g) | 183.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.146 |
 | 2 large egg whites (66 g) | 66.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.112 |
 | 1 tsp granulated sugar (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |

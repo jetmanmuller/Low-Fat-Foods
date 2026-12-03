@@ -1,10 +1,10 @@
 # Chicken Fajita Rice Bowl
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.913 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 2.814 g) · saturated fat 0.59 g · cholesterol 54.8 mg
 
-**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 > ⚠️ **Near the limit** (2.913 of 3 g). Measure portions and add nothing extra.
 
@@ -21,11 +21,11 @@
 
 ## Ingredients
 
-- 2.6 oz raw chicken breast (75 g) 🟡
+- 2.6 oz raw chicken breast (75 g)
 - 1/4 cup raw white rice (55 g)
 - 1/2 large red pepper (80 g)
 - 1/2 small onion (60 g)
-- 1/4 cup jarred salsa (60 g) 🟡
+- 1/4 cup jarred salsa (60 g)
 - 2 tsp bottled lime juice (10 g)
 - scant 1/4 tsp chili powder (0.4 g)
 - scant 1/4 tsp garlic powder (0.5 g)
@@ -47,12 +47,9 @@
 
 - Proposer's double-check notes: poultry: cholesterol; cook to 165 °F · jarred salsa: shelf-stable only, not refrigerated fresh salsa
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 2.6 oz raw chicken breast (75 g) — cholesterol: poultry — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
-- 1/4 cup jarred salsa (60 g) — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
 
 Handling:
 

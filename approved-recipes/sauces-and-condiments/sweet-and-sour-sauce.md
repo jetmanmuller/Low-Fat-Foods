@@ -1,6 +1,6 @@
 # Sweet-and-Sour Sauce (oil-free)
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.024 g total fat** per serving · saturated fat 0.00 g · cholesterol 0.0 mg
 
@@ -15,11 +15,11 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1/2 cup pinebottled apple juice (125 g) (80%), 2 Tbsp catsup (34 g) (18%), 1 Tbsp cornstarch (8 g) (2%) |
+| **Biggest fat contributors** | 1/2 cup canned pineapple juice (125 g) (80%), 2 Tbsp catsup (34 g) (18%), 1 Tbsp cornstarch (8 g) (2%) |
 
 ## Ingredients
 
-- 1/2 cup pinebottled apple juice (125 g)
+- 1/2 cup canned pineapple juice (125 g)
 - 1/4 cup cider vinegar (60 g)
 - 3 Tbsp packed brown sugar (37 g)
 - 2 Tbsp catsup (34 g)
@@ -38,7 +38,7 @@
 
 - **2 Tbsp catsup (34 g)** — ketchup, 0 g fat
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
@@ -52,7 +52,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1/2 cup pinebottled apple juice (125 g) | 125.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.150 |
+| 1/2 cup canned pineapple juice (125 g) | 125.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.150 |
 | 1/4 cup cider vinegar (60 g) | 60.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 3 Tbsp packed brown sugar (37 g) | 37.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | 2 Tbsp catsup (34 g) | 34.0 | Catsup (`11935`) | 0.10 | 0.034 |

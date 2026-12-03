@@ -1,6 +1,6 @@
 # Frozen Banana-Pineapple Pops (dairy-free)
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.279 g total fat** per serving · saturated fat 0.07 g · cholesterol 0.0 mg
 
@@ -15,13 +15,13 @@
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 medium bananas (236 g) (70%), 1 cup canned pineapple in juice (240 g) (17%), 1/2 cup pinebottled apple juice (120 g) (13%) |
+| **Biggest fat contributors** | 2 medium bananas (236 g) (70%), 1 cup canned pineapple in juice (240 g) (17%), 1/2 cup canned pineapple juice (120 g) (13%) |
 
 ## Ingredients
 
 - 2 medium bananas (236 g)
 - 1 cup canned pineapple in juice (240 g)
-- 1/2 cup pinebottled apple juice (120 g)
+- 1/2 cup canned pineapple juice (120 g)
 
 ## Method
 
@@ -33,7 +33,7 @@
 
 - **1 cup canned pineapple in juice (240 g)** — pineapple packed in 100% juice, 0 g fat
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
@@ -49,7 +49,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 2 medium bananas (236 g) | 236.0 | Bananas, raw (`09040`) | 0.33 | 0.779 |
 | 1 cup canned pineapple in juice (240 g) | 240.0 | Pineapple, canned, juice pack, solids and liquids (`09268`) | 0.08 | 0.192 |
-| 1/2 cup pinebottled apple juice (120 g) | 120.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.144 |
+| 1/2 cup canned pineapple juice (120 g) | 120.0 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (`09273`) | 0.12 | 0.144 |
 | **Whole batch** | **596** | | | **1.115** |
 | **Per serving (÷ 4)** | **≈ 149** raw input | | | **0.279** |
 

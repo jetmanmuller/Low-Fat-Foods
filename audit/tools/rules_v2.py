@@ -27,7 +27,7 @@ import re
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 RULES_CSV = os.path.join(ROOT, "audit", "data", "user_rules_v2.csv")
 OVERLAY_DIR = os.path.join(ROOT, "audit", "specs", "user_rules_v2")
-UPDATE = "#User update, issue #1, 2026-12-03"
+UPDATE = "#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)"
 
 _RULES = None
 _OVERLAY = None
@@ -67,11 +67,52 @@ def _desc(ndb):
     return _DESC.get(ndb, "")
 
 
+# Standard v3 (#User, issue #1, 2026-12-03 18:14Z): explicit ingredient decisions. These guards catch any SR28 entry
+# not already listed in user_rules_v2.csv, so a new import can't slip a disallowed food through.
+V3_UPDATE = "#User decisions, issue #1, 2026-12-03 18:14Z"
+_V3_NO = "not allowed by the user (" + V3_UPDATE + ")"
+
+
+def _fat100(ndb):
+    try:
+        with open(os.path.join(os.path.dirname(RULES_CSV), "usda_sr28_fat.csv"), newline="", encoding="utf-8") as fh:
+            for row in csv.reader(fh):
+                if row and row[0] == ndb:
+                    return float(row[2])
+    except (OSError, ValueError, IndexError):
+        pass
+    return None
+
+
+def v3_rule(ndb, d):
+    """NO rule from the user's 18:14Z decisions, or None."""
+    low = d.lower()
+    if low.startswith(("crustaceans", "mollusks")):
+        return ("NO", f"{_V3_NO}: seafood other than fish")
+    if low.startswith(("nuts,", "peanut", "peanuts")) or "peanut butter" in low:
+        return ("NO", f"{_V3_NO}: nuts (peanuts treated as nuts)")
+    if low.startswith("sauerkraut"):
+        return ("NO", f"{_V3_NO}: sauerkraut")
+    if low.startswith("egg,") and not low.startswith("egg, white"):
+        return ("NO", f"{_V3_NO}: eggs must be egg whites or egg substitute")
+    if ndb[:2] == "07":
+        fat = _fat100(ndb)
+        poultry_only = re.search(r"chicken|turkey", low) and not re.search(r"pork|beef|ham\b|bacon|veal|lamb", low)
+        if not poultry_only or fat is None or fat > 3.0:
+            return ("NO", f"{_V3_NO}: deli or processed meat must be low-fat chicken or turkey")
+    if ndb[:2] == "10" and re.search(r"cured|bacon|\bham\b|sausage", low):
+        return ("NO", f"{_V3_NO}: deli or cured meat must be low-fat chicken or turkey")
+    return None
+
+
 def rule(ndb):
     r = rules().get(ndb)
     if r is not None:
         return r
     d = _desc(ndb)
+    v3 = v3_rule(ndb, d) if d else None
+    if v3:
+        return v3
     if d and HARD_TO_SCRUB.search(d) and "canned" not in d.lower():
         if re.search(r"dried|dehydrated", d, re.I):
             return ("CHECK", "commercially dried form of hard-to-scrub produce (auto-flagged, A75)")
@@ -227,6 +268,8 @@ def apply(r, I):
             raise ValueError(f"{r.slug}: v2 step edit {old!r} not found")
         for k in idx:
             r.steps[k] = r.steps[k].replace(old, new)
+    if o.get("replace_steps") is not None:
+        r.steps = list(o["replace_steps"])
     for k in sorted(o.get("drop_steps", []), reverse=True):
         del r.steps[k]
     r.steps += o.get("add_steps", [])
@@ -240,10 +283,12 @@ def apply(r, I):
         r.slug = o["new_slug"]
     if isinstance(r.notes, str):
         r.notes = [r.notes]
-    r.notes = list(r.notes) + o.get("notes", [])
+    if o.get("replace_notes") is not None:
+        r.notes = []
+    r.notes = list(r.notes) + list(o.get("replace_notes") or []) + o.get("notes", [])
     left = [i.text for i in r.ingredients if rule(i.ndb)[0] == "NO"]
     if left:
-        raise ValueError(f"{r.slug}: still contains not-allowed produce {left}")
+        raise ValueError(f"{r.slug}: still contains a not-allowed item {left}")
     return None
 
 
@@ -265,10 +310,11 @@ def check_items(r, usda):
             out.append((i.text, why))
             continue
         desc = usda[i.ndb]["desc"]
+        # v3: the user approved fish, cooked meat and low-fat chicken/turkey deli meat (18:14Z), so the old
+        # cholesterol 🟡 for these groups is retired. Cholesterol is still shown in every page headline.
         if i.ndb[:2] in CHOL_GROUPS:
-            out.append((i.text, f"cholesterol: {CHOL_GROUPS[i.ndb[:2]]} — fine within the fat budget, but it adds "
-                                "dietary cholesterol for a person with ultra-high cholesterol"))
-        elif _SAT_PAT.search(desc) and not any(k in desc.lower() for k in _SAT_SKIP):
+            continue
+        if _SAT_PAT.search(desc) and not any(k in desc.lower() for k in _SAT_SKIP):
             out.append((i.text, "saturated fat / cholesterol source (USDA: " + desc + ")"))
     for c in getattr(r, "v2_checks", []):
         out.append(("(recipe)", c))
@@ -277,7 +323,7 @@ def check_items(r, usda):
 
 BANNER = ("> 🍽️ **Food rules ({upd}).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, "
           "sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice "
-          "are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and "
+          "are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and "
           "collected in [`audit/USER_DOUBLE_CHECK.md`]({rel}audit/USER_DOUBLE_CHECK.md) for the user to confirm. "
           "Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the "
           "final say.").replace("{upd}", UPDATE)

@@ -499,9 +499,16 @@ def load_specs():
         for r in getattr(mod, "RECIPES", []):
             r._batch = name
             apply_neutropenic_overlay(r)
+            _orig_slug = r.slug
             why = rules_v2.apply(r, I)
             for _ing in r.ingredients:
                 _ing.text = labels.tidy(_ing.text, _ing.ndb)
+            for _ndb, _txt in rules_v2.overlay().get(_orig_slug, {}).get("relabel", {}).items():
+                _hit = [i for i in r.ingredients if i.ndb == _ndb]
+                if not _hit:
+                    raise ValueError(f"{r.slug}: relabel {_ndb} not found")
+                for _ing in _hit:
+                    _ing.text = _txt
             if any(c.startswith(("Neutropenia", "User rules")) for c in r.changes):
                 r.changes = [_re.sub(r"^None — passed as (\w+)", r"Fat audit: no fat changes needed (passed as \1). "
                                      r"The later food-rule changes are listed below", c) for c in r.changes]
@@ -808,22 +815,16 @@ def _cq_groups(approved):
         ("Is our local tap water acceptable for these recipes, including any use without a final boil? "
          "(Counts only recipes that list water as an ingredient; washing and discarded cooking water are not counted.)",
          lambda r: has(r, lambda i: i.ndb == "14429")),
-        ("May sealed, pasteurized live-culture yogurt and cultured fat-free sour cream be used?",
-         lambda r: has(r, lambda i: i.ndb in ("01118", "01256", "01180"))),
-        ("Do these fish and shellfish portions fit the cholesterol plan? (Lower-cholesterol cod options are offered where noted.)",
-         lambda r: has(r, lambda i: i.ndb[:2] == "15")),
+        ("May sealed, pasteurized cultured fat-free sour cream be used? (You have approved fat-free yogurt.)",
+         lambda r: has(r, lambda i: i.ndb == "01180")),
         ("Do the listed borderline produce items, in the forms used, meet your 'easy to scrub' rule? (Please name any exceptions.)",
          lambda r: any(w.startswith("borderline produce") for _, w in rules_v2.check_items(r, U))),
-        ("May commercially pasteurized honey be used during this treatment?",
-         lambda r: has(r, lambda i: i.ndb == "19296")),
-        ("May sealed cheeses made with pasteurized milk be used (nonfat cottage cheese, fat-free cream cheese, nonfat mozzarella)?",
-         lambda r: has(r, lambda i: i.ndb in ("01014", "01186", "42304"))),
+        ("May sealed nonfat mozzarella made with pasteurized milk be used? (You have approved fat-free cottage cheese and cream cheese.)",
+         lambda r: has(r, lambda i: i.ndb == "42304")),
         ("May paper-filtered coffee, including decaf, be used in the listed amounts?",
          lambda r: has(r, lambda i: i.ndb == "14209")),
         ("May sealed, commercial hard fat-free ice cream be used (not soft-serve)?",
          lambda r: has(r, lambda i: i.ndb == "19867")),
-        ("May the listed cured ham and Canadian bacon be used when heated to 165 °F?",
-         lambda r: has(r, lambda i: i.ndb in ("07977", "10130"))),
     ]
     rows = [(q, sum(1 for r in approved if f(r))) for q, f in sel]
     return sorted(rows, key=lambda x: -x[1])
@@ -834,8 +835,14 @@ def care_team_questions(approved):
            "These are ranked by how many recipe pages use each item, **not by medical urgency**. Counts overlap and include "
            "pages without a 🟡. Answer yes or no; for grouped foods, name any exceptions. A \u201cyes\u201d settles only that "
            "question. It doesn't replace pasteurization, safe storage, thermometer checks, ingredient weights or the per-meal fat "
-           "limit, and these ten questions are not the whole list: the detailed rows below (thin egg-white coating, "
-           "home-squeezed lime, nuts, pretzels and mouth sores, salsa, sauerkraut, capers and others) still apply.", "",
+           "limit, and these questions are not the whole list: the detailed rows below (thin egg-white coating, "
+           "home-squeezed lime, pretzels and mouth sores, capers and others) still apply.", "",
+           "**Already answered by you (#User, 2026-12-03 18:14Z):** approved: fat-free cottage cheese, cream cheese and "
+           "yogurt; honey; fish; jarred salsa; tuna canned in water; cooked meat (beef, chicken, pork and others). Not allowed: "
+           "seafood other than fish, nuts, sauerkraut, whole eggs (egg whites or egg substitute only), and deli meat other than "
+           "low-fat chicken or turkey. The 13 pages that conflicted were changed (shellfish → cod, nuts removed, whole egg → "
+           "egg whites, sauerkraut → braised cabbage, ham and Canadian bacon → low-fat deli turkey) and recounted. Produce "
+           "decisions are still to come.", "",
            "| # | Yes/no question | Pages |", "|---:|---|---:|"]
     for k, (q, n) in enumerate(_cq_groups(approved), 1):
         out.append(f"| {k} | {q} | {n} |")
@@ -843,7 +850,8 @@ def care_team_questions(approved):
             "- **Produce:** this covers only the uncertain borderline items listed below. Produce that is known to be hard to "
             "scrub stays excluded, and cooking or freezing doesn't change that. Washing doesn't sterilize produce.",
             "- **Coffee:** the recipes specify paper-filtered coffee. Decaf alone isn't the same as filtering.",
-            "- **Fish and shellfish:** none of these foods is cholesterol-free; portion and frequency advice matters.", ""]
+            "- **Fish and meat:** you approved them; none is cholesterol-free, so the care team's portion and frequency "
+            "advice still matters. Every page shows its cholesterol.", ""]
     return out
 
 

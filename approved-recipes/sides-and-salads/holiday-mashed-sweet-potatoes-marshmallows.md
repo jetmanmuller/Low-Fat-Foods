@@ -1,6 +1,6 @@
 # Holiday Mashed Sweet Potatoes with Marshmallows (no butter)
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.164 g total fat** per serving · saturated fat 0.04 g · cholesterol 0.0 mg
 
@@ -15,11 +15,11 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | ~3 1/2 cups mashed (4 medium) sweet potato (85%), 1 cup mini marshmallows (50 g) (8%), 1/4 cup pasteurized carton orange juice (not fresh-squeezed) (62 g) (6%) |
+| **Biggest fat contributors** | 800 g boiled (85%), 1 cup mini marshmallows (50 g) (8%), 1/4 cup pasteurized carton orange juice (not fresh-squeezed) (62 g) (6%) |
 
 ## Ingredients
 
-- ~3 1/2 cups mashed (4 medium) sweet potato, cooked (800 g)
+- 800 g boiled, peeled sweet potato flesh, weighed after cooking and draining (about 4 medium)
 - 1/4 cup pasteurized carton orange juice (not fresh-squeezed) (62 g)
 - 2 Tbsp brown sugar (27 g)
 - 1/2 tsp ground cinnamon (1.3 g)
@@ -28,7 +28,7 @@
 
 ## Method
 
-1. Boil the peeled sweet potatoes 20 min, then mash with the orange juice, brown sugar, cinnamon and salt.
+1. Scrub and peel the sweet potatoes, boil them 20 min and drain. Weigh 800 g of the cooked flesh (any extra is not part of this recipe; C52), then mash it with the orange juice, brown sugar, cinnamon and salt.
 2. Spread in a dish, top with the marshmallows, and bake at 375 °F for 10 min until golden.
 
 **How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 8 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
@@ -41,7 +41,7 @@
 
 - Neutropenia: “1/4 cup orange juice, raw (62 g)” → pasteurized carton orange juice (not fresh-squeezed) (USDA `09209`); fat recomputed.
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
@@ -55,7 +55,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| ~3 1/2 cups mashed (4 medium) sweet potato, cooked (800 g) | 800.0 | Sweet potato, cooked, boiled, without skin (`11510`) | 0.14 | 1.120 |
+| 800 g boiled, peeled sweet potato flesh, weighed after cooking and draining (about 4 medium) | 800.0 | Sweet potato, cooked, boiled, without skin (`11510`) | 0.14 | 1.120 |
 | 1/4 cup pasteurized carton orange juice (not fresh-squeezed) (62 g) | 62.0 | Orange juice, chilled, includes from concentrate (`09209`) | 0.12 | 0.074 |
 | 2 Tbsp brown sugar (27 g) | 27.0 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | 1/2 tsp ground cinnamon (1.3 g) | 1.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.016 |

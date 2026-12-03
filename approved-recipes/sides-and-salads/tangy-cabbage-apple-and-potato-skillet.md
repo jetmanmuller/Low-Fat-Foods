@@ -1,8 +1,8 @@
-# Sauerkraut, Apple & Potato Skillet
+# Tangy Cabbage, Apple & Potato Skillet
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.325 g total fat** per serving · saturated fat 0.08 g · cholesterol 0.0 mg
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.301 g total fat** per serving · saturated fat 0.08 g · cholesterol 0.0 mg
 
 **Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
@@ -11,37 +11,52 @@
 | **Category** | Sides & Salads — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — ~1 cup (1/4 of batch) |
 | **One serving is** | 1/4 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
-| **Fat budget left** | 0.67 g (estimate, rounded down) of this snack / dessert / side's 1 g |
+| **Fat budget left** | 0.69 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 3 medium (48%), 1 cup canned sauerkraut (240 g) (26%), 1 small (16%) |
+| **Biggest fat contributors** | 3 medium (52%), about 3 cups shredded green cabbage (240 g) (20%), 1 small (17%) |
 
 ## Ingredients
 
 - 3 medium, diced red potatoes (450 g)
-- 1 cup canned sauerkraut (240 g) 🟡
+- about 3 cups shredded green cabbage (240 g) 🟡
 - 1 small, sliced onions (120 g)
 - 1 small, diced apples (120 g)
 - 1/8 tsp black pepper (0.3 g)
 - 1/2 cup, divided tap water (120 g)
+- 2 Tbsp cider vinegar (30 g)
+- 1/4 tsp table salt (1.5 g)
 
 ## Method
 
 1. Boil the diced red potatoes 10 min until just tender; drain. The cooking water is poured off and not counted (A45).
-2. Water-sauté the onion and the diced apple with the pepper in 1/4 cup of the water 5 min. Add the sauerkraut with its liquid, the potatoes and the rest of the water. Cover and simmer 10 min, stirring once, until everything is steaming hot.
+2. Remove the outer cabbage leaves. Separate the inner leaves, rinse and rub each one under running water, then shred 240 g.
+3. Water-sauté the onion and the diced apple with the pepper in 1/4 cup of the water 5 min. Add the cabbage, vinegar, salt and the rest of the water. Cover and simmer 12 min, until the cabbage is tender. Add the potatoes and heat, stirring once, until everything is steaming hot.
 
 **How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Auditor changes vs. the submitted version
+
+- User rules v2: “1 cup sauerkraut, canned (240 g)” → “about 3 cups shredded green cabbage (240 g)” (USDA `11109`).
+- User rules v2: added “2 Tbsp cider vinegar (30 g)” (USDA `02048`).
+- User rules v2: added “1/4 tsp table salt (1.5 g)” (USDA `02047`).
+- User rules v2: retitled from “Sauerkraut, Apple & Potato Skillet”.
+- User rules v2: page renamed from `sauerkraut-apple-potato-skillet`.
+
+## Notes
+
+- Changed under the user's decisions of 2026-12-03 18:14Z (sauerkraut is not allowed): the 240 g canned sauerkraut is replaced by 240 g fresh green cabbage, braised with 2 Tbsp cider vinegar and 1/4 tsp salt for the tang. This is a new count by E. Cabbage is on the borderline produce list, pending your produce decisions.
+
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1 cup canned sauerkraut (240 g) — other ingredient: canned (heat-processed) sauerkraut only; refrigerated live-culture sauerkraut is a different product; high in sodium (D55)
+- about 3 cups shredded green cabbage (240 g) — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
 
 Handling:
 
-- **Sauerkraut:** audited as canned (heat-processed) sauerkraut. Refrigerated raw or live-culture sauerkraut is a different product; ask the care team before using it (it is on the double-check list).
+- **Cabbage (A103):** throw away the outer leaves, separate the leaves (or quarter the head and fan the layers apart), and rinse each leaf under running water, rubbing it with clean hands, before cutting. Whether this counts as 'easy to scrub' is a question on the double-check list. Rinsing lowers germs but doesn't remove them all, and the cabbage is cooked in every recipe.
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
@@ -51,13 +66,15 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 3 medium, diced red potatoes (450 g) | 450.0 | Potatoes, red, flesh and skin, raw (`11355`) | 0.14 | 0.630 |
-| 1 cup canned sauerkraut (240 g) | 240.0 | Sauerkraut, canned, solids and liquids (`11439`) | 0.14 | 0.336 |
+| about 3 cups shredded green cabbage (240 g) | 240.0 | Cabbage, raw (`11109`) | 0.10 | 0.240 |
 | 1 small, sliced onions (120 g) | 120.0 | Onions, raw (`11282`) | 0.10 | 0.120 |
 | 1 small, diced apples (120 g) | 120.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.204 |
 | 1/8 tsp black pepper (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
 | 1/2 cup, divided tap water (120 g) | 120.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| **Whole batch** | **1050** | | | **1.300** |
-| **Per serving (÷ 4)** | **≈ 263** raw input | | | **0.325** |
+| 2 Tbsp cider vinegar (30 g) | 30.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |
+| **Whole batch** | **1082** | | | **1.204** |
+| **Per serving (÷ 4)** | **≈ 270** raw input | | | **0.301** |
 
 *Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 

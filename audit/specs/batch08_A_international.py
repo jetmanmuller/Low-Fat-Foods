@@ -68,7 +68,7 @@ RECIPES = [
           I("160 g no-salt-added canned tomatoes with juice", "11885", 160, label=L_TOM),
           I("80 g onion, chopped", "11282", 80), I("8 g fresh ginger, grated", "11216", 8)],
          finish=[I("80 g fresh spinach, chopped", "11457", 80)],
-         flavor="Ginger and tomato with sweet potato echo West African stews; peanuts are not included in this audited version (adding them would need a new fat count).",
+         flavor="Ginger and tomato with sweet potato echo West African stews; peanuts are left out because the user does not allow nuts (18:14Z decisions).",
          extra_notes=["The spinach simmers 2 minutes until fully wilted. It is never served raw."]),
     soup("mediterranean-eggplant-zucchini-white-bean-soup", "Eggplant, Zucchini & White Bean Soup (Mediterranean-inspired)",
          [I("200 g eggplant, diced", "11209", 200), I("100 g zucchini, diced", "11477", 100),

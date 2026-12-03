@@ -1,10 +1,10 @@
 # Ginger-Soy Vegetable Rice Bowl
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.412 g total fat** per serving · saturated fat 0.09 g · cholesterol 0.0 mg
 
-**Food rules:** 🟡 allowed, but 4 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 3 item(s) are on the user's double-check list (see below).
 
 Stir-'fried' in water: sweet-salty-tangy ginger-soy glaze over crisp-tender vegetables.
 
@@ -30,7 +30,7 @@ Stir-'fried' in water: sweet-salty-tangy ginger-soy glaze over crisp-tender vege
 - 2 garlic cloves, minced
 - 2 Tbsp low-sodium soy sauce
 - 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed)
-- 1 tsp honey 🟡
+- 1 tsp honey
 - 1/4 cup water
 
 ## Method
@@ -59,14 +59,13 @@ Soy + honey + lime is the classic sweet-salty-sour triangle; ginger and scallion
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - User rules v2: “1 cup sliced white mushrooms” → “70 g canned sliced mushrooms, drained (weighed after draining)” (USDA `11264`); fresh mushrooms is not easy to scrub clean. Fat recomputed.
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 2 cups shredded green cabbage — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
 - 1 cup snow peas — borderline produce: rinse and rub each pod
 - 2 scallions, sliced — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
-- 1 tsp honey — other ingredient: raw/unpasteurized honey is a common neutropenia exclusion — buy pasteurized
 
 Handling:
 

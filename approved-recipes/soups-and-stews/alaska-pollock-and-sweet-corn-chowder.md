@@ -1,10 +1,10 @@
 # Alaska Pollock & Sweet Corn Chowder (meal bowl)
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.227 g total fat** per serving · saturated fat 0.53 g · cholesterol 73.8 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
@@ -19,13 +19,13 @@
 
 ## Ingredients
 
-- 10.5 oz pollock fillets fish, pollock (300 g) 🟡
+- 10.5 oz pollock fillets fish, pollock (300 g)
 - 2 medium russet potatoes (400 g)
 - 2 cups nonfat (skim) milk (480 g)
 - 1 cup canned with liquid sweet corn (250 g)
 - 1 small onion (100 g)
 - 2 small carrots (120 g)
-- 2 Tbsp white wheat flour (16 g)
+- 2 Tbsp all-purpose white flour (16 g)
 - 2 cups reduced-sodium chicken broth (480 g)
 - 1/2 tsp dried thyme (0.6 g)
 - 1/8 tsp table salt (1 g)
@@ -47,15 +47,13 @@
 
 - Proposer's double-check notes: fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 10.5 oz pollock fillets fish, pollock (300 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
 
 Handling:
 
-- **Raw fish or shellfish:** keep it cold and separate; cook to 145 °F (63 °C) — fish until opaque and it flakes with a fork, shrimp and scallops until opaque and firm. **If the fish is mixed with egg or egg white** (fish cakes, fish balls), cook the mixture to 160 °F (71 °C) in the center instead (D78). Wash hands, tools and the thermometer probe after raw contact.
+- **Raw fish:** keep it cold and separate; cook to 145 °F (63 °C), until opaque and it flakes with a fork (shellfish is not allowed: user decision, 18:14Z). **If the fish is mixed with egg or egg white** (fish cakes, fish balls), cook the mixture to 160 °F (71 °C) in the center instead (D78). Wash hands, tools and the thermometer probe after raw contact.
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
@@ -70,7 +68,7 @@ Handling:
 | 1 cup canned with liquid sweet corn (250 g) | 250.0 | Corn, sweet, yellow, canned, no salt added, solids and liquids (`11771`) | 0.77 | 1.925 |
 | 1 small onion (100 g) | 100.0 | Onions, raw (`11282`) | 0.10 | 0.100 |
 | 2 small carrots (120 g) | 120.0 | Carrots, raw (`11124`) | 0.24 | 0.288 |
-| 2 Tbsp white wheat flour (16 g) | 16.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.157 |
+| 2 Tbsp all-purpose white flour (16 g) | 16.0 | Wheat flour, white, all-purpose, enriched, bleached (`20081`) | 0.98 | 0.157 |
 | 2 cups reduced-sodium chicken broth (480 g) | 480.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
 | 1/2 tsp dried thyme (0.6 g) | 0.6 | Spices, thyme, dried (`02042`) | 7.43 | 0.045 |
 | 1/8 tsp table salt (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |

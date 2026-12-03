@@ -40,35 +40,38 @@ ndb,description,rule,reason
 09148,"Kiwifruit, raw",CHECK,borderline produce: fuzzy skin — peel
 09070,"Cherries, sweet, raw",CHECK,borderline produce: small fruit — rinse well
 09079,"Cranberries, dried, sweetened",CHECK,dried berry product — berries themselves are not scrubbable; commercially dried
-19296,"Honey",CHECK,other ingredient: raw/unpasteurized honey is a common neutropenia exclusion — buy pasteurized
-01118,"Yogurt, plain, skim milk",CHECK,other ingredient: live-culture yogurt is restricted by some neutropenia diets
-01314,"Yogurt, Greek, nonfat (Chobani)",CHECK,other ingredient: live-culture yogurt is restricted by some neutropenia diets
+19296,Honey,OK,"approved by the user (#User, issue #1, 2026-12-03 18:14Z): honey; buy pasteurized"
+01118,"Yogurt, plain, skim milk",OK,"approved by the user (#User, issue #1, 2026-12-03 18:14Z): fat-free yogurt"
+01314,"Yogurt, Greek, nonfat (Chobani)",OK,"approved by the user (#User, issue #1, 2026-12-03 18:14Z): fat-free yogurt"
 11092,"Broccoli, frozen, chopped, unprepared",NO,florets cannot be scrubbed clean; frozen does not change that
 11280,"Okra, frozen, unprepared",CHECK,borderline produce: frozen okra was not scrubbed at home (fuzzy pods)
 09072,"Cherries, sweet, canned, juice pack",OK,canned fruit
-12063,"Nuts, almonds, dry roasted, without salt added",CHECK,other ingredient: some neutropenic diets restrict nuts — choose roasted shelled packaged nuts and bake them in
+12063,"Nuts, almonds, dry roasted, without salt added",NO,"not allowed by the user (#User, issue #1, 2026-12-03 18:14Z): nuts"
 16427,"Tofu, raw, regular, prepared with calcium sulfate",CHECK,other ingredient: some centers require pasteurized tofu and cooking it through
-15121,"Fish, tuna, light, canned in water",CHECK,other ingredient: fish adds cholesterol; canned light tuna — ask the care team about mercury and sodium
-01256,"Yogurt, Greek, plain, nonfat",CHECK,other ingredient: live-culture yogurt is restricted by some neutropenia diets
-10130,"Canadian bacon, unprepared",CHECK,other ingredient: cured meat (pork) — cholesterol and sodium; some neutropenic diets restrict deli/cured meats even when heated
-15149,"Crustaceans, shrimp, raw",CHECK,other ingredient: shrimp is high in dietary cholesterol (≈ 190 mg/100 g raw) even though it is low in fat
-16390,"Peanuts, all types, dry-roasted, without salt",CHECK,other ingredient: peanuts — some neutropenic diets restrict nuts and peanuts; roasted shelled packaged; peanut allergy
-07977,"Ham, smoked, extra lean, low sodium",CHECK,other ingredient: cured/deli-style ham — cholesterol and sodium; some neutropenic diets restrict deli or cured meats even when heated
-15141,"Crustaceans, crab, blue, canned",CHECK,other ingredient: canned crab — cholesterol (about 90 mg per 100 g) and high sodium
+15121,"Fish, tuna, light, canned in water",OK,"approved by the user (#User, issue #1, 2026-12-03 18:14Z): canned tuna, packed in water only"
+01256,"Yogurt, Greek, plain, nonfat",OK,"approved by the user (#User, issue #1, 2026-12-03 18:14Z): fat-free yogurt"
+10130,"Canadian bacon, unprepared",NO,"not allowed by the user (#User, issue #1, 2026-12-03 18:14Z): deli/cured meat must be low-fat chicken or turkey (Canadian bacon)"
+15149,"Crustaceans, shrimp, raw",NO,"not allowed by the user (#User, issue #1, 2026-12-03 18:14Z): seafood other than fish (shrimp)"
+16390,"Peanuts, all types, dry-roasted, without salt",NO,"not allowed by the user (#User, issue #1, 2026-12-03 18:14Z): nuts (peanuts treated as nuts)"
+07977,"Ham, smoked, extra lean, low sodium",NO,"not allowed by the user (#User, issue #1, 2026-12-03 18:14Z): deli/cured meat must be low-fat chicken or turkey (ham)"
+15141,"Crustaceans, crab, blue, canned",NO,"not allowed by the user (#User, issue #1, 2026-12-03 18:14Z): seafood other than fish (crab)"
 19806,"Snacks, popcorn, air-popped (Unsalted)",CHECK,"other ingredient: popcorn — some care teams restrict it during treatment (hulls, mouth sores, swallowing)"
 19034,"Snacks, popcorn, air-popped",CHECK,"other ingredient: popcorn — some care teams restrict it during treatment (hulls, mouth sores, swallowing)"
-09298,"Raisins, seedless",CHECK,"other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish"
-09291,"Plums, dried (prunes), uncooked",CHECK,"other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish"
-09032,"Apricots, dried, sulfured, uncooked",CHECK,"other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish"
+09298,"Raisins, seedless",CHECK,other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
+09291,"Plums, dried (prunes), uncooked",CHECK,other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
+09032,"Apricots, dried, sulfured, uncooked",CHECK,other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
 19867,"Ice creams, vanilla, fat free",CHECK,"other ingredient: fat-free ice cream — sealed, commercially packaged hard ice cream only (never soft-serve); fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption, not a guaranteed maximum; real products vary)"
-01014,"Cheese, cottage, nonfat, uncreamed, dry, large or small curd",CHECK,"other ingredient: nonfat cottage cheese — a soft cheese; pasteurized, sealed, refrigerated tubs only (some neutropenic diets limit soft cheeses)"
-01186,"Cheese, cream, fat free",CHECK,"other ingredient: fat-free cream cheese — a soft cheese; pasteurized, sealed, refrigerated packages only (some neutropenic diets limit soft cheeses)"
-06164,"Sauce, salsa, ready-to-serve",CHECK,"other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)"
-11439,"Sauerkraut, canned, solids and liquids",CHECK,"other ingredient: canned (heat-processed) sauerkraut only; refrigerated live-culture sauerkraut is a different product; high in sodium (D55)"
+01014,"Cheese, cottage, nonfat, uncreamed, dry, large or small curd",OK,"approved by the user (#User, issue #1, 2026-12-03 18:14Z): fat-free cottage cheese; pasteurized, sealed"
+01186,"Cheese, cream, fat free",OK,"approved by the user (#User, issue #1, 2026-12-03 18:14Z): fat-free cream cheese; pasteurized, sealed"
+06164,"Sauce, salsa, ready-to-serve",OK,"approved by the user (#User, issue #1, 2026-12-03 18:14Z): jarred salsa; shelf-stable heat-processed jars, refrigerate after opening"
+11439,"Sauerkraut, canned, solids and liquids",NO,"not allowed by the user (#User, issue #1, 2026-12-03 18:14Z): sauerkraut"
 09160,"Lime juice, raw",CHECK,"other ingredient: juice squeezed at home from a scrubbed lime, then simmered in the dish; the user's rule names pasteurized juice, and bottled pasteurized lime juice is the swap (D55)"
 19235,"Puddings, chocolate flavor, low calorie, regular, ready-to-eat",CHECK,"other ingredient: sealed commercial pudding cups (refrigerated or shelf-stable, as labeled); product fat varies, so check the label (D55)"
 19047,"Snacks, pretzels, hard, plain, salted",CHECK,"other ingredient: hard pretzels — crunchy and salty; may be hard to eat with mouth sores or swallowing problems (D55, like popcorn)"
-02054,"Capers, canned",CHECK,"other ingredient: capers in brine are high in sodium; use an intact commercial jar and refrigerate after opening as the label directs; a sodium question for the care team (D55)"
+02054,"Capers, canned",CHECK,other ingredient: capers in brine are high in sodium; use an intact commercial jar and refrigerate after opening as the label directs; a sodium question for the care team (D55)
 01180,"Cream, sour, fat free",CHECK,"other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)"
 42304,"Cheese, mozzarella, nonfat",CHECK,"other ingredient: nonfat mozzarella — a fresh-style cheese; pasteurized, sealed, refrigerated, cooked into the dish; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)"
 14209,"Beverages, coffee, brewed, prepared with tap water",CHECK,"cholesterol: unfiltered coffee (French press, boiled, Turkish, espresso-style) keeps coffee oils (cafestol) that can raise LDL cholesterol, decaf included; these recipes specify paper-filtered coffee and use 14209 (method not stated) as a generic fat stand-in; ask the care team about coffee and caffeine (D62)"
+15172,"Mollusks, scallop, mixed species, raw",NO,"not allowed by the user (#User, issue #1, 2026-12-03 18:14Z): seafood other than fish (scallops)"
+01123,"Egg, whole, raw, fresh",NO,"not allowed by the user (#User, issue #1, 2026-12-03 18:14Z): eggs must be egg whites or egg substitute"
+01125,"Egg, yolk, raw, fresh",NO,"not allowed by the user (#User, issue #1, 2026-12-03 18:14Z): eggs must be egg whites or egg substitute"

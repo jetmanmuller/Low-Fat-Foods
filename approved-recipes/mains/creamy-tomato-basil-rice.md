@@ -1,6 +1,6 @@
 # Tomato-Basil Rice (single serving)
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.463 g total fat** per serving · saturated fat 0.12 g · cholesterol 0.8 mg
 
@@ -15,12 +15,12 @@
 | **Proposed by** | Agent C (C16, v6 cooked), C-D1r-N |
 | **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 80 g tomatoes (43%), 70 g white rice (42%), 40 g nonfat (skim) milk (7%) |
+| **Biggest fat contributors** | 80 g canned no-salt-added tomatoes (43%), 70 g cooked white rice (weighed after cooking) (42%), 40 g nonfat (skim) milk (7%) |
 
 ## Ingredients
 
-- 70 g white rice
-- 80 g tomatoes
+- 70 g cooked white rice (weighed after cooking)
+- 80 g canned no-salt-added tomatoes, with their juice
 - 40 g nonfat (skim) milk
 - 0.6 g (about 0.75 tsp) dried basil
 - 0.5 g garlic powder
@@ -33,7 +33,7 @@
 
 ## Label checks (when shopping)
 
-- **80 g tomatoes** — no-salt-added canned tomatoes, 0 g fat, no oil
+- **80 g canned no-salt-added tomatoes** — no-salt-added canned tomatoes, 0 g fat, no oil
 - **40 g nonfat (skim) milk** — fat free / skim, 0 g total fat
 
 ## Auditor changes vs. the submitted version
@@ -45,7 +45,7 @@
 - Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.
 - One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
@@ -61,8 +61,8 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 70 g white rice | 70.0 | Rice, white, long-grain, regular, unenriched, cooked without salt (`20445`) | 0.28 | 0.196 |
-| 80 g tomatoes | 80.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.200 |
+| 70 g cooked white rice (weighed after cooking) | 70.0 | Rice, white, long-grain, regular, unenriched, cooked without salt (`20445`) | 0.28 | 0.196 |
+| 80 g canned no-salt-added tomatoes, with their juice | 80.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.200 |
 | 40 g nonfat (skim) milk | 40.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.032 |
 | 0.6 g (about 0.75 tsp) dried basil | 0.6 | Spices, basil, dried (`02003`) | 4.07 | 0.024 |
 | 0.5 g garlic powder | 0.5 | Spices, garlic powder (`02020`) | 0.73 | 0.004 |

@@ -1,10 +1,10 @@
 # Chicken Tortilla Soup with Baked Tortilla Strips (meal bowl)
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.338 g total fat** per serving · saturated fat 0.40 g · cholesterol 29.2 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
@@ -19,11 +19,11 @@
 
 ## Ingredients
 
-- about 3 oz raw chicken breast (80 g) 🟡
+- about 3 oz raw chicken breast (80 g)
 - 3 cups reduced-sodium chicken broth (720 g)
 - 1 1/4 cups canned tomatoes in juice (300 g)
 - 1/4 cup canned hot chili peppers with their liquid (60 g)
-- 1/4 cup, with liquid sweet corn (60 g)
+- 1/4 cup canned no-salt-added sweet corn, with its liquid (60 g)
 - 1/2 onion (80 g)
 - 2/3 bell pepper (80 g)
 - 2 cloves garlic (6 g)
@@ -44,11 +44,9 @@
 
 - Proposer's double-check notes: poultry: cholesterol; cook to 165 °F
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- about 3 oz raw chicken breast (80 g) — cholesterol: poultry — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
 
 Handling:
 
@@ -65,7 +63,7 @@ Handling:
 | 3 cups reduced-sodium chicken broth (720 g) | 720.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
 | 1 1/4 cups canned tomatoes in juice (300 g) | 300.0 | Tomatoes, red, ripe, canned, packed in tomato juice (`11531`) | 0.25 | 0.750 |
 | 1/4 cup canned hot chili peppers with their liquid (60 g) | 60.0 | Peppers, hot chili, green, canned, pods, excluding seeds, solids and liquids (`11329`) | 0.10 | 0.060 |
-| 1/4 cup, with liquid sweet corn (60 g) | 60.0 | Corn, sweet, yellow, canned, no salt added, solids and liquids (`11771`) | 0.77 | 0.462 |
+| 1/4 cup canned no-salt-added sweet corn, with its liquid (60 g) | 60.0 | Corn, sweet, yellow, canned, no salt added, solids and liquids (`11771`) | 0.77 | 0.462 |
 | 1/2 onion (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
 | 2/3 bell pepper (80 g) | 80.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.240 |
 | 2 cloves garlic (6 g) | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |

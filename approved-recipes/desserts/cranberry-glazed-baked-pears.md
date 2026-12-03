@@ -1,6 +1,6 @@
 # Cranberry-Glazed Baked Pears
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.145 g total fat** per serving · saturated fat 0.02 g · cholesterol 0.0 mg
 
@@ -15,12 +15,12 @@
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 medium pears (360 g) (87%), 1/2 cup whole-berry cranberry sauce (140 g) (12%), 1/4 tsp ground cinnamon (0.5 g) (1%) |
+| **Biggest fat contributors** | 2 medium pears (360 g) (87%), 1/2 cup canned whole-berry cranberry sauce (140 g) (12%), 1/4 tsp ground cinnamon (0.5 g) (1%) |
 
 ## Ingredients
 
 - 2 medium pears (360 g)
-- 1/2 cup whole-berry cranberry sauce (140 g)
+- 1/2 cup canned whole-berry cranberry sauce (140 g)
 - 1/4 tsp ground cinnamon (0.5 g)
 - 2 Tbsp tap water (30 g)
 
@@ -32,7 +32,7 @@
 
 **How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
@@ -47,7 +47,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 2 medium pears (360 g) | 360.0 | Pears, raw (`09252`) | 0.14 | 0.504 |
-| 1/2 cup whole-berry cranberry sauce (140 g) | 140.0 | Cranberry sauce, whole, canned, OCEAN SPRAY (`09525`) | 0.05 | 0.070 |
+| 1/2 cup canned whole-berry cranberry sauce (140 g) | 140.0 | Cranberry sauce, whole, canned, OCEAN SPRAY (`09525`) | 0.05 | 0.070 |
 | 1/4 tsp ground cinnamon (0.5 g) | 0.5 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.006 |
 | 2 Tbsp tap water (30 g) | 30.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **530** | | | **0.580** |

@@ -1,49 +1,51 @@
-# Warm Almond-Ginger Pears
+# Warm Ginger Pears
 
-> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK. **Approved by the user (18:14Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, and cooked meat. **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), and deli meat other than low-fat chicken or turkey. All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.673 g total fat** per serving · saturated fat 0.06 g · cholesterol 0.0 mg
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.148 g total fat** per serving · saturated fat 0.02 g · cholesterol 0.0 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — 1/4 of the recipe |
 | **One serving is** | 1/4 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Divide the finished batch equally: stir mixed dishes first, but keep layered or separate items (parfaits, pops, toast and topping) as they are and share each part equally (A116); cup sizes are approximate |
-| **Fat budget left** | 0.32 g (estimate, rounded down) of this snack / dessert / side's 1 g |
+| **Fat budget left** | 0.85 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent D (D33, v2), D-v2-07 |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/0df6a083-low-fat-foods/research/agent-D-v2-desserts.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 4 g dry-roasted unsalted almonds (78%), 400 g pear (21%), 4 g fresh ginger (1%) |
+| **Biggest fat contributors** | 400 g pear (95%), 4 g fresh ginger (5%) |
 
 ## Ingredients
 
 - 400 g pear
 - 4 g fresh ginger, peeled
-- 4 g dry-roasted unsalted almonds 🟡
 - 8 g granulated sugar
 - 150 g water
 
 ## Method
 
-1. Scrub whole pears and ginger under running water; peel ginger, core and slice pears. Simmer pears, ginger, sugar and water until tender. Add finely chopped dry-roasted almonds and simmer for a few minutes; divide solids and liquid equally.
+1. Scrub whole pears and ginger under running water; peel ginger, core and slice pears. Simmer pears, ginger, sugar and water until tender. Simmer a few minutes more; divide solids and liquid equally.
 
 **How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
+## Auditor changes vs. the submitted version
+
+- User rules v2: removed 4 g dry-roasted unsalted almonds.
+- User rules v2: retitled from “Warm Almond-Ginger Pears”.
+- User rules v2: page renamed from `warm-almond-ginger-pears`.
+
 ## Notes
 
-- Proposer's double-check notes: Dry-roasted almonds and their safe storage/handling; nut allergy.
+- Changed under the user's decisions of 2026-12-03 18:14Z (nuts are not allowed): the 4 g almonds are removed. This is a new count by E.
 
-## Food rules check (#User update, issue #1, 2026-12-03)
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 4 g dry-roasted unsalted almonds — other ingredient: some neutropenic diets restrict nuts — choose roasted shelled packaged nuts and bake them in
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 
-- **Nuts:** use roasted, shelled nuts from a sealed package and cook or bake them into the dish, not sprinkled on raw afterwards.
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
@@ -54,11 +56,10 @@ Handling:
 |---|---:|---|---:|---:|
 | 400 g pear | 400.0 | Pears, raw (`09252`) | 0.14 | 0.560 |
 | 4 g fresh ginger, peeled | 4 | Ginger root, raw (`11216`) | 0.75 | 0.030 |
-| 4 g dry-roasted unsalted almonds | 4 | Nuts, almonds, dry roasted, without salt added (`12063`) | 52.54 | 2.102 |
 | 8 g granulated sugar | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 150 g water | 150.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| **Whole batch** | **566** | | | **2.692** |
-| **Per serving (÷ 4)** | **≈ 142** raw input | | | **0.673** |
+| **Whole batch** | **562** | | | **0.590** |
+| **Per serving (÷ 4)** | **≈ 140** raw input | | | **0.148** |
 
 *Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 

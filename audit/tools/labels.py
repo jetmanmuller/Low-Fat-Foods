@@ -15,7 +15,7 @@ PAIRS = [
     ("broth soup, chicken broth", "chicken broth"),
     ("all-purpose flour wheat flour, white", "all-purpose flour"),
     ("flour wheat flour, white", "flour"),
-    ("wheat flour, white", "white wheat flour"),
+    ("wheat flour, white", "all-purpose white flour"),
     ("tomato paste canned, paste", "tomato paste"),
     ("canned, paste", "canned tomato paste"),
     ("tomato sauce canned, sauce", "canned tomato sauce"),
@@ -168,6 +168,7 @@ def tidy(text: str, ndb: str = "") -> str:
                                                           "08038": "Grape-Nuts cereal"}.get(ndb, "cereal"))
     for old, new in PAIRS + POST:
         if old in out:
-            out = out.replace(old, new)
+            # A121: match whole words only, so "apple juice" never fires inside "pineapple juice".
+            out = re.sub(r"(?<![A-Za-z])" + re.escape(old), lambda _m, n=new: n, out)
     out = re.sub(r"\s{2,}", " ", out).replace(" ,", ",").replace(" )", ")").strip()
     return out
