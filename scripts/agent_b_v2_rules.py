@@ -122,7 +122,7 @@ DOUBLE_CHECK = {
     "15136": "king crab: shellfish; buy cooked or cook to 145 °F",
     "01123": "whole egg: 372 mg cholesterol per 100 g (about 186 mg per large egg); cook to 160 °F",
     "06164": "jarred salsa: shelf-stable only, not refrigerated fresh salsa",
-    "19867": "fat-free ice cream: must be a sealed commercial carton, not soft-serve",
+    "19867": "fat-free ice cream: must be a sealed commercial carton, not soft-serve; SR28 lists 0 g, but it is screened at 0.5 g/100 g for product variation",
     "10130": "Canadian bacon: processed (cured) pork; high sodium; heat until steaming (165 °F)",
     "01125": "egg yolk: about 4.5 g fat and 184 mg cholesterol per large yolk",
     "19165": "cocoa powder: 13.7 % fat, so it is portioned carefully; its fat is mostly stearic acid, but it counts in full",
@@ -175,3 +175,7 @@ COOKED_TO_DRY = {
     "16015": ("16014", LEGUME_YIELD), "16033": ("16032", LEGUME_YIELD), "16028": ("16027", LEGUME_YIELD),
     "20029": ("20028", 3.03), "20115": ("20114", 2.0), "20134": ("20133", 2.4),
 }
+
+# Product-variation floors in the screen. E4/D44: a "fat free" label means < 0.5 g per serving, so fat-free ice
+# cream (SR28 0.00) is also screened at 0.5 g per 100 g.
+SENSITIVITY_FLOOR = {"19867": 0.5}

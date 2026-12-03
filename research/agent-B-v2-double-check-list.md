@@ -11,7 +11,7 @@ These are B's candidates. Every recipe that uses one still meets the fat limits.
 | celery (11143) | grooved stalks are harder to scrub | Chicken Noodle Soup |
 | cocoa powder (19165) | 13.7 % fat, so it is portioned carefully; its fat is mostly stearic acid, but it counts in full | Frozen Banana-Cocoa 'Nice Cream', Skim Hot Cocoa |
 | fat-free cream cheese (01186) | soft cheese; must be pasteurized | Egg-White & Tomato Breakfast Bagel with a Pear, Rice Cakes with Fat-Free Cream Cheese & Jam |
-| fat-free ice cream (19867) | must be a sealed commercial carton, not soft-serve | Fat-Free Banana Split, Warm Cinnamon Baked Pear with Fat-Free Ice Cream |
+| fat-free ice cream (19867) | must be a sealed commercial carton, not soft-serve; SR28 lists 0 g, but it is screened at 0.5 g/100 g for product variation | Banana Split with Fat-Free Ice Cream, Warm Cinnamon Baked Pear with Fat-Free Ice Cream |
 | fat-free sour cream (01180) | pasteurized cultured dairy | Black Bean & Sweet Potato Corn-Tortilla Tacos, Chicken & White Bean Chili, Loaded Baked Potato Dinner, Baked Cod Tacos with Cucumber-Tomato Salsa |
 | fish or shellfish (15015) | cholesterol; cook to 145 °F, opaque and flaky | Lemon-Dill Baked Cod with Roasted Potatoes & Green Beans |
 | fish or shellfish (15121) | cholesterol; cook to 145 °F, opaque and flaky | Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing |

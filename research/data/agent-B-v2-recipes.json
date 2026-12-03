@@ -117,7 +117,7 @@
    "protein": 23.95,
    "kcal": 323.58,
    "fiber": 5.42,
-   "sodium": 658.85,
+   "sodium": 659.18,
    "screened": 2.79
   },
   "double_check": [
@@ -159,6 +159,13 @@
     "grams": 110,
     "household": "1 medium onion",
     "fat_g": 0.11
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 45,
+    "household": "3 Tbsp water for the sauté",
+    "fat_g": 0.0
    },
    {
     "ndb": "01085",
@@ -211,8 +218,8 @@
    }
   ],
   "method": [
-   "Scrub the produce under running water with a clean brush. Dice the potatoes and simmer them in water for 8 min, until just tender. Drain.",
-   "In a nonstick ovenproof skillet, soften the onion and red pepper in 3 Tbsp water (no oil), 5 min. Add the potatoes.",
+   "Scrub the produce under running water with a clean brush. Dice the potatoes and simmer them in a separate pot of plain water for 8 min, until just tender. Drain (that water is discarded and not counted).",
+   "In a nonstick ovenproof skillet, soften the onion and red pepper in the 3 Tbsp listed water (no oil), 5 min. Add the potatoes.",
    "Whisk the whole egg, egg whites, skim milk, oregano, salt and pepper. Pour over the vegetables, sprinkle with the mozzarella, and cook on low 5 min.",
    "Bake at 375 °F for 15–18 min, until fully set and 160 °F in the center. Cut into 4 and serve each piece with a slice of toast and 1 Tbsp jam."
   ]
@@ -306,7 +313,7 @@
    "protein": 30.76,
    "kcal": 373.6,
    "fiber": 11.06,
-   "sodium": 1170.99,
+   "sodium": 1172.34,
    "screened": 2.18
   },
   "double_check": [
@@ -346,8 +353,15 @@
     "ndb": "16018",
     "sr28_description": "Beans, black turtle, mature seeds, canned",
     "grams": 60,
-    "household": "1/4 cup canned, drained",
+    "household": "1/4 cup canned, with liquid",
     "fat_g": 0.174
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 45,
+    "household": "3 Tbsp water",
+    "fat_g": 0.0
    },
    {
     "ndb": "42304",
@@ -372,8 +386,8 @@
    }
   ],
   "method": [
-   "Scrub the produce under running water with a clean brush. Dice the potato and red pepper. Cook them covered in a nonstick pan with 3 Tbsp water for 8–10 min, until the potato is tender.",
-   "Add the drained beans, then pour in the egg whites and scramble until fully set (160 °F).",
+   "Scrub the produce under running water with a clean brush. Dice the potato and red pepper. Cook them covered in a nonstick pan with the 3 Tbsp listed water for 8–10 min, until the potato is tender.",
+   "Add the beans with their canning liquid and cook 2 min until the liquid is absorbed, then pour in the egg whites and scramble until fully set (160 °F).",
    "Warm the tortillas in a dry pan. Fill with the eggs, mozzarella and salsa."
   ]
  },
@@ -586,7 +600,7 @@
     "ndb": "16018",
     "sr28_description": "Beans, black turtle, mature seeds, canned",
     "grams": 60,
-    "household": "1/4 cup, drained",
+    "household": "1/4 cup, with liquid",
     "fat_g": 0.174
    },
    {
@@ -606,7 +620,7 @@
   ],
   "method": [
    "Bring the water, skim milk and salt to a boil. Whisk in the grits, cover and simmer on low 5–7 min (quick grits), stirring often.",
-   "Meanwhile scramble the egg whites in a nonstick pan until fully set (160 °F). Warm the drained beans and chiles.",
+   "Meanwhile scramble the egg whites in a nonstick pan until fully set (160 °F). Warm the beans and chiles with their canning liquid (counted with liquid).",
    "Scrub the produce under running water with a clean brush. Spoon the grits into a bowl and top with the eggs, beans, chiles, diced tomato and mozzarella."
   ]
  },
@@ -894,18 +908,18 @@
   "name": "Cottage Cheese & Pineapple Whole-Wheat Toast with Skim Milk",
   "serves": 1,
   "serving": "1 toast + 1 cup milk",
-  "fat_g_per_serving": 1.742,
-  "fat_g_screened": 1.742,
+  "fat_g_per_serving": 1.745,
+  "fat_g_screened": 1.745,
   "limit_g": 3.0,
   "per_serving": {
-   "fat": 1.74,
+   "fat": 1.75,
    "sat": 0.57,
    "chol": 12.81,
-   "protein": 24.44,
-   "kcal": 317.79,
-   "fiber": 2.99,
-   "sodium": 670.08,
-   "screened": 1.74
+   "protein": 24.39,
+   "kcal": 299.79,
+   "fiber": 3.2,
+   "sodium": 669.78,
+   "screened": 1.75
   },
   "double_check": [
    "nonfat cottage cheese: soft cheese; must be pasteurized"
@@ -926,11 +940,11 @@
     "fat_g": 0.328
    },
    {
-    "ndb": "09268",
-    "sr28_description": "Pineapple, canned, juice pack, solids and liquids",
-    "grams": 120,
-    "household": "1/2 cup canned in juice",
-    "fat_g": 0.096
+    "ndb": "09354",
+    "sr28_description": "Pineapple, canned, juice pack, drained",
+    "grams": 90,
+    "household": "1/2 cup canned, drained (juice discarded)",
+    "fat_g": 0.099
    },
    {
     "ndb": "02010",
@@ -1058,7 +1072,7 @@
    "protein": 32.04,
    "kcal": 311.48,
    "fiber": 5.71,
-   "sodium": 407.01,
+   "sodium": 408.81,
    "screened": 2.67
   },
   "double_check": [
@@ -1108,6 +1122,13 @@
     "fat_g": 0.112
    },
    {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 60,
+    "household": "1/4 cup water",
+    "fat_g": 0.0
+   },
+   {
     "ndb": "02047",
     "sr28_description": "Salt, table",
     "grams": 0.5,
@@ -1123,8 +1144,8 @@
    }
   ],
   "method": [
-   "Scrub the produce under running water with a clean brush. Dice the potato and simmer it 6 min. Drain.",
-   "Brown the diced turkey in a dry nonstick pan with 2 Tbsp water until 165 °F. Add the potato, onion, red pepper and paprika and cook 6–8 min, adding a splash of water as needed.",
+   "Scrub the produce under running water with a clean brush. Dice the potato and simmer it 6 min in a separate pot of plain water. Drain (that water is discarded and not counted).",
+   "Brown the diced turkey in a nonstick pan with 2 Tbsp of the listed water until 165 °F. Add the potato, onion, red pepper and paprika and cook 6–8 min, adding the rest of the water in splashes as needed.",
    "Push to one side, scramble the egg whites until fully set (160 °F), and fold together."
   ]
  },
@@ -1165,7 +1186,7 @@
     "ndb": "09219",
     "sr28_description": "Tangerines, (mandarin oranges), canned, juice pack",
     "grams": 124,
-    "household": "1/2 cup canned",
+    "household": "1/2 cup canned, with juice",
     "fat_g": 0.037
    },
    {
@@ -1184,7 +1205,7 @@
    }
   ],
   "method": [
-   "Layer the yogurt, drained mandarins and cereal in a glass and drizzle with the honey. Eat right away so the cereal stays crunchy."
+   "Layer the yogurt, the mandarins with their juice, and the cereal in a glass and drizzle with the honey. Eat right away so the cereal stays crunchy."
   ]
  },
  {
@@ -2245,7 +2266,7 @@
    }
   ],
   "method": [
-   "Scrub the produce under running water with a clean brush. Dice the carrots, potatoes and onion. Water-sauté the onion and garlic in 1/4 cup of the broth for 4 min.",
+   "Scrub the produce under running water with a clean brush. Dice the carrots, potatoes and onion. Soften the onion and garlic in 1/4 cup of the listed broth for 4 min (no oil).",
    "Add the rinsed dry lentils, carrots, potatoes, canned tomatoes with juice, cumin, thyme, salt and the rest of the broth. Simmer, covered, 30–35 min until the lentils are soft.",
    "Stir in the drained canned spinach and heat 3 min. Serve each bowl with one 50 g slice of the bread."
   ]
@@ -2355,7 +2376,7 @@
    }
   ],
   "method": [
-   "Water-sauté the onion and garlic in 1/4 cup of the broth for 4 min.",
+   "Soften the onion and garlic in 1/4 cup of the listed broth for 4 min (no oil).",
    "Add the diced chicken, cumin and oregano and stir 2 min. Add the beans with their liquid, the green chiles, corn and the rest of the broth. Simmer, covered, 20 min, until the chicken reaches 165 °F.",
    "Stir in the lime juice. Top each bowl with 2 Tbsp of the sour cream."
   ]
@@ -2802,7 +2823,7 @@
     "ndb": "11771",
     "sr28_description": "Corn, sweet, yellow, canned, no salt added, solids and liquids",
     "grams": 60,
-    "household": "1/4 cup canned",
+    "household": "1/4 cup canned, with its liquid",
     "fat_g": 0.462
    },
    {
@@ -2843,7 +2864,7 @@
   ],
   "method": [
    "Scrub the produce under running water with a clean brush. Pierce the potato and bake at 425 °F for 50–60 min until soft.",
-   "Heat the black beans with their liquid, the drained corn and the chili powder for 4 min. Heat the green beans separately.",
+   "Heat the black beans and the corn, each with its canning liquid (both are counted with liquid), and the chili powder for 4–5 min, until most of the liquid cooks off. Heat the green beans separately.",
    "Split the potato and top it with the beans, salsa, mozzarella and sour cream. Serve the green beans on the side."
   ]
  },
@@ -3557,7 +3578,7 @@
    }
   ],
   "method": [
-   "Layer the pudding cup with the drained canned strawberries."
+   "Layer the pudding with the canned strawberries, weighed and eaten WITH their syrup (fruit and syrup are counted together; do not drain)."
   ]
  },
  {
@@ -3565,11 +3586,11 @@
   "category": "desserts",
   "batch": "B17",
   "kind": "dessert",
-  "name": "Fat-Free Banana Split",
+  "name": "Banana Split with Fat-Free Ice Cream",
   "serves": 1,
   "serving": "1 banana split",
   "fat_g_per_serving": 0.523,
-  "fat_g_screened": 0.523,
+  "fat_g_screened": 0.854,
   "limit_g": 1.0,
   "per_serving": {
    "fat": 0.52,
@@ -3579,10 +3600,10 @@
    "kcal": 239.03,
    "fiber": 3.74,
    "sodium": 80.62,
-   "screened": 0.52
+   "screened": 0.85
   },
   "double_check": [
-   "fat-free ice cream: must be a sealed commercial carton, not soft-serve"
+   "fat-free ice cream: must be a sealed commercial carton, not soft-serve; SR28 lists 0 g, but it is screened at 0.5 g/100 g for product variation"
   ],
   "ingredients": [
    {
@@ -3603,7 +3624,7 @@
     "ndb": "09268",
     "sr28_description": "Pineapple, canned, juice pack, solids and liquids",
     "grams": 60,
-    "household": "1/4 cup crushed",
+    "household": "1/4 cup crushed, with juice",
     "fat_g": 0.048
    },
    {
@@ -3615,7 +3636,7 @@
    }
   ],
   "method": [
-   "Split the peeled banana lengthwise. Top with the ice cream and drained pineapple, and drizzle with the syrup."
+   "Split the peeled banana lengthwise. Top with the ice cream (a sealed commercial carton, not soft-serve) and the crushed pineapple with its juice, and drizzle with the syrup."
   ]
  },
  {
@@ -3750,7 +3771,7 @@
   "serves": 1,
   "serving": "1 pear + 1/2 cup ice cream",
   "fat_g_per_serving": 0.244,
-  "fat_g_screened": 0.244,
+  "fat_g_screened": 0.574,
   "limit_g": 1.0,
   "per_serving": {
    "fat": 0.24,
@@ -3760,10 +3781,10 @@
    "kcal": 208.22,
    "fiber": 6.2,
    "sodium": 67.17,
-   "screened": 0.24
+   "screened": 0.57
   },
   "double_check": [
-   "fat-free ice cream: must be a sealed commercial carton, not soft-serve"
+   "fat-free ice cream: must be a sealed commercial carton, not soft-serve; SR28 lists 0 g, but it is screened at 0.5 g/100 g for product variation"
   ],
   "ingredients": [
    {
@@ -4358,7 +4379,7 @@
    "protein": 33.65,
    "kcal": 420.72,
    "fiber": 2.87,
-   "sodium": 1404.31,
+   "sodium": 1405.21,
    "screened": 2.17
   },
   "double_check": [
@@ -4382,8 +4403,8 @@
    {
     "ndb": "14429",
     "sr28_description": "Beverages, water, tap, municipal",
-    "grams": 150,
-    "household": "2/3 cup",
+    "grams": 180,
+    "household": "3/4 cup (2/3 cup for the rice, 2 Tbsp for the vegetables)",
     "fat_g": 0.0
    },
    {
@@ -4430,8 +4451,8 @@
    }
   ],
   "method": [
-   "Cook the rice in the water; spread it out to cool slightly (or use freshly cooked rice).",
-   "Scrub the produce under running water with a clean brush. Water-sauté the diced carrot, onion and grated ginger in a nonstick pan, 4 min. Add the rice and the drained peas.",
+   "Cook the rice in 2/3 cup of the water; spread it out to cool slightly (or use freshly cooked rice).",
+   "Scrub the produce under running water with a clean brush. Cook the diced carrot, onion and grated ginger in a nonstick pan with 2 Tbsp of the listed water, 4 min. Add the rice and the drained peas.",
    "Push to the side, scramble the egg whites until fully set (160 °F), then fold in the crab and soy sauce and heat until steaming (165 °F)."
   ]
  },
@@ -4453,7 +4474,7 @@
    "protein": 30.27,
    "kcal": 336.93,
    "fiber": 11.25,
-   "sodium": 1063.23,
+   "sodium": 1064.58,
    "screened": 2.13
   },
   "double_check": [],
@@ -4515,6 +4536,13 @@
     "fat_g": 0.0
    },
    {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 45,
+    "household": "3 Tbsp water",
+    "fat_g": 0.0
+   },
+   {
     "ndb": "28318",
     "sr28_description": "Bread, french or vienna, whole wheat",
     "grams": 50,
@@ -4523,7 +4551,7 @@
    }
   ],
   "method": [
-   "Scrub the produce under running water with a clean brush. Water-sauté the onion, red pepper and garlic in a small nonstick skillet, 5 min. Add the paprika, cumin and canned tomatoes and simmer 10 min until thick.",
+   "Scrub the produce under running water with a clean brush. Soften the onion, red pepper and garlic in a small nonstick skillet with the 3 Tbsp listed water, 5 min. Add the paprika, cumin and canned tomatoes and simmer 10 min until thick.",
    "Make 3 wells and pour in the egg whites. Cover and cook on low 6–8 min, until the whites are fully set (160 °F).",
    "Serve with the bread for dipping."
   ]
@@ -4546,7 +4574,7 @@
    "protein": 19.21,
    "kcal": 373.74,
    "fiber": 9.45,
-   "sodium": 836.8,
+   "sodium": 837.7,
    "screened": 2.32
   },
   "double_check": [
@@ -4570,8 +4598,8 @@
    {
     "ndb": "14429",
     "sr28_description": "Beverages, water, tap, municipal",
-    "grams": 110,
-    "household": "1/2 cup",
+    "grams": 140,
+    "household": "1/2 cup + 2 Tbsp",
     "fat_g": 0.0
    },
    {
@@ -4632,8 +4660,8 @@
    }
   ],
   "method": [
-   "Cook the rice in the water, covered, 18 min.",
-   "Scrub the produce under running water with a clean brush. Water-sauté the diced ham, green pepper, onion and garlic 5 min. Add the beans with their liquid, the canned tomatoes and the spices.",
+   "Cook the rice in 1/2 cup of the water, covered, 18 min.",
+   "Scrub the produce under running water with a clean brush. Cook the diced ham, green pepper, onion and garlic with the remaining 2 Tbsp water in a nonstick pan, 5 min. Add the beans with their liquid, the canned tomatoes and the spices.",
    "Simmer 12 min, mashing a few beans to thicken, until steaming hot (165 °F). Serve over the rice."
   ]
  },
@@ -4655,7 +4683,7 @@
    "protein": 35.54,
    "kcal": 400.03,
    "fiber": 8.59,
-   "sodium": 1259.99,
+   "sodium": 1261.34,
    "screened": 1.79
   },
   "double_check": [
@@ -4689,6 +4717,13 @@
     "grams": 150,
     "household": "2 medium carrots",
     "fat_g": 0.36
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 45,
+    "household": "3 Tbsp water",
+    "fat_g": 0.0
    },
    {
     "ndb": "19353",
@@ -4734,7 +4769,7 @@
    }
   ],
   "method": [
-   "Scrub the produce under running water with a clean brush. Slice the carrots and simmer in a covered pan with 3 Tbsp water and the maple syrup for 8–10 min, uncovering at the end to glaze.",
+   "Scrub the produce under running water with a clean brush. Slice the carrots and simmer in a covered pan with the 3 Tbsp listed water and the maple syrup for 8–10 min, uncovering at the end to glaze.",
    "Bring the broth to a boil, stir in the couscous, cover, and let stand 5 min off the heat. Fluff with the parsley.",
    "Bake the cod on parchment at 425 °F with the lemon juice and pepper for 12 min, until it flakes and reaches 145 °F. Heat the green beans and plate everything."
   ]
@@ -4768,7 +4803,7 @@
     "ndb": "16018",
     "sr28_description": "Beans, black turtle, mature seeds, canned",
     "grams": 90,
-    "household": "1/3 cup, drained",
+    "household": "1/3 cup, with liquid",
     "fat_g": 0.261
    },
    {
@@ -4822,7 +4857,7 @@
    }
   ],
   "method": [
-   "Mash the drained beans with the salsa, lime juice, garlic powder and cumin. Warm it if you like.",
+   "Mash the beans with their canning liquid (counted) with the salsa, lime juice, garlic powder and cumin. Warm it if you like.",
    "Scrub the produce under running water with a clean brush. Cut the carrot, cucumber and red pepper into sticks for dipping."
   ]
  },
@@ -4831,30 +4866,30 @@
   "category": "snacks",
   "batch": "B18",
   "kind": "snack",
-  "name": "Chili-Lime Pineapple Spears",
+  "name": "Warm Chili-Lime Pineapple Spears",
   "serves": 1,
   "serving": "about 1 cup",
-  "fat_g_per_serving": 0.182,
-  "fat_g_screened": 0.182,
+  "fat_g_per_serving": 0.208,
+  "fat_g_screened": 0.208,
   "limit_g": 1.0,
   "per_serving": {
-   "fat": 0.18,
+   "fat": 0.21,
    "sat": 0.02,
    "chol": 0.0,
-   "protein": 0.72,
-   "kcal": 97.9,
-   "fiber": 1.4,
-   "sodium": 88.52,
-   "screened": 0.18
+   "protein": 0.77,
+   "kcal": 85.9,
+   "fiber": 1.94,
+   "sodium": 88.32,
+   "screened": 0.21
   },
   "double_check": [],
   "ingredients": [
    {
-    "ndb": "09268",
-    "sr28_description": "Pineapple, canned, juice pack, solids and liquids",
-    "grams": 160,
-    "household": "2/3 cup canned spears with juice",
-    "fat_g": 0.128
+    "ndb": "09354",
+    "sr28_description": "Pineapple, canned, juice pack, drained",
+    "grams": 140,
+    "household": "about 6 canned spears, drained",
+    "fat_g": 0.154
    },
    {
     "ndb": "09161",
@@ -4879,7 +4914,8 @@
    }
   ],
   "method": [
-   "Drain the canned pineapple spears (keep the juice to drink; it is counted). Sprinkle with the lime juice, chili powder and a pinch of salt."
+   "Weigh the drained spears (the juice is discarded and not counted). Sprinkle with the chili powder and salt.",
+   "Warm them in a dry nonstick skillet 2–3 min per side so the spice is heated, then squeeze over the lime juice."
   ]
  },
  {
@@ -5509,7 +5545,7 @@
    }
   ],
   "method": [
-   "Scrub the produce under running water with a clean brush. Simmer the whole potatoes and garlic cloves in salted water until tender, 15–18 min. Drain.",
+   "Scrub the produce under running water with a clean brush. Simmer the whole potatoes and garlic cloves in a pot of plain water until tender, 15–18 min. Drain (the water is discarded and not counted).",
    "Smash with the hot broth, parsley and pepper."
   ]
  },

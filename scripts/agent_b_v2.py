@@ -31,7 +31,7 @@ from agent_b_v2_recipes import V2 as _V2  # noqa: E402
 from agent_b_v2_breakfasts import BREAKFASTS  # noqa: E402
 from agent_b_v2_batch2 import BATCH2  # noqa: E402
 from agent_b_v2_rules import (BORDERLINE, DOUBLE_CHECK, MEAL_MAX_G, NOT, SCRUB, SNACK_MAX_G, SWAPS,  # noqa: E402
-                              COOKED_TO_DRY, DRY_TO_COOKED, double_check_note, produce_class)
+                              COOKED_TO_DRY, DRY_TO_COOKED, SENSITIVITY_FLOOR, double_check_note, produce_class)
 
 REPO = Path(__file__).resolve().parent.parent
 RES = REPO / "research"
@@ -72,7 +72,10 @@ def per_serving(ings, serves, by_desc, nut):
 
 
 def screened_line(n, g, f, nut):
-    """E's V2-1a: max of the as-listed basis and the other USDA basis (cooked × yield, or dry ÷ yield)."""
+    """E's V2-1a: max of the as-listed basis and the other USDA basis (cooked × yield, or dry ÷ yield).
+    Also applies the product-variation floor for fat-free items whose SR28 value is 0."""
+    if n in SENSITIVITY_FLOOR:
+        return max(f, g * SENSITIVITY_FLOOR[n] / 100)
     if n in DRY_TO_COOKED:
         ck, y = DRY_TO_COOKED[n]
         return max(f, g * y * nut[ck]["fat"] / 100)

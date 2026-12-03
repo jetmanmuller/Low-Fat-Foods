@@ -84,7 +84,7 @@ The fat-after-swap number already includes the higher fat of dried herbs.
 | batch3 | Crustless Pumpkin Pie (no yolk, no cream) | 0.277 | 0.277 | OK as written | — | — |
 | batch3 | Peach-Blueberry Crisp with Corn-Flake Topping (no butter) | 0.138 | 0.155 | NEEDS SWAP | blueberries (1 cup) → canned blueberries | — |
 | batch3 | Lemon Yogurt Chiffon (sugar-free gelatin) | 0.121 | 0.121 | OK, double-check | — | fresh-squeezed lemon juice, plain skim yogurt |
-| batch3 | Fat-Free Vanilla 'Sundae' with Warm Pineapple-Ginger Sauce | 0.056 | 0.056 | OK, double-check | — | fat-free ice cream |
+| batch3 | Fat-Free Vanilla 'Sundae' with Warm Pineapple-Ginger Sauce | 0.411 | 0.411 | OK, double-check | — | fat-free ice cream |
 | batch4 | Cilantro-Lime White Rice | 0.232 | 0.246 | NEEDS SWAP | cilantro (1/2 cup chopped) → dried cilantro, 1/3 the weight | fresh-squeezed lime juice |
 | batch4 | Lemon-Mint Couscous with Peas | 0.235 | 0.244 | NEEDS SWAP | fresh spearmint (2 Tbsp chopped) → dried mint, 1/3 the weight | frozen peas, fresh-squeezed lemon juice |
 | batch4 | Tomato-Green Chile Rice (Spanish-style, no oil) | 0.277 | 0.277 | OK as written | — | — |

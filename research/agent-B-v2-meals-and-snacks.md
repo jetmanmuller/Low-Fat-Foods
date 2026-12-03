@@ -17,16 +17,16 @@ Chill leftovers within 2 h and follow the care team's time limit.
 | breakfast | [Baked Pumpkin-Spice Oatmeal Squares](#baked-pumpkin-spice-oatmeal-squares) | 1/4 of an 8-inch pan | **2.50** (1.93 as listed) | ≤ 3 | 0.42 | 2 | 10 | 190 | 261 |  |
 | breakfast | [Potato & Pepper Egg-White Frittata (one whole egg) with Whole-Wheat Toast](#potato-pepper-egg-white-frittata-one-whole-egg-with-whole-wheat-toast) | 1/4 frittata + 1 slice toast with jam | **2.79** | ≤ 3 | 0.69 | 49 | 24 | 324 | 659 | ⚠️ double-check |
 | breakfast | [Cream of Wheat with Maple Peaches](#cream-of-wheat-with-maple-peaches) | 1 large bowl | **0.92** | ≤ 3 | 0.28 | 6 | 16 | 346 | 304 |  |
-| breakfast | [Egg-White, Potato & Black Bean Breakfast Tacos](#egg-white-potato-black-bean-breakfast-tacos) | 2 corn-tortilla tacos | **2.18** | ≤ 3 | 0.33 | 4 | 31 | 374 | 1171 | ⚠️ double-check |
+| breakfast | [Egg-White, Potato & Black Bean Breakfast Tacos](#egg-white-potato-black-bean-breakfast-tacos) | 2 corn-tortilla tacos | **2.18** | ≤ 3 | 0.33 | 4 | 31 | 374 | 1172 | ⚠️ double-check |
 | breakfast | [Canadian Bacon & Egg-White English Muffin with an Orange](#canadian-bacon-egg-white-english-muffin-with-an-orange) | 1 sandwich + 1 orange | **2.52** | ≤ 3 | 0.50 | 17 | 31 | 317 | 772 | ⚠️ double-check |
 | breakfast | [Shredded Wheat with Skim Milk & Banana](#shredded-wheat-with-skim-milk-banana) | 1 bowl | **1.64** | ≤ 3 | 0.47 | 5 | 15 | 365 | 105 |  |
 | breakfast | [Savory Grits Bowl with Egg Whites, Tomato & Green Chiles](#savory-grits-bowl-with-egg-whites-tomato-green-chiles) | 1 bowl | **1.41** | ≤ 3 | 0.28 | 6 | 29 | 351 | 1151 | ⚠️ double-check |
 | breakfast | [Apple-Raisin Oat Porridge with Greek Yogurt](#apple-raisin-oat-porridge-with-greek-yogurt) | 1 bowl | **2.75** (2.18 as listed) | ≤ 3 | 0.41 | 4 | 13 | 228 | 158 | ⚠️ double-check |
 | breakfast | [Whole-Wheat French Toast with Warm Peach Compote](#whole-wheat-french-toast-with-warm-peach-compote) | 2 slices + compote | **2.46** | ≤ 3 | 0.50 | 1 | 18 | 330 | 434 |  |
 | breakfast | [Whole-Wheat Egg-White Pancakes with Greek Yogurt & Pears](#whole-wheat-egg-white-pancakes-with-greek-yogurt-pears) | 3 pancakes + yogurt + pears | **1.46** | ≤ 3 | 0.31 | 6 | 20 | 386 | 461 | ⚠️ double-check |
-| breakfast | [Cottage Cheese & Pineapple Whole-Wheat Toast with Skim Milk](#cottage-cheese-pineapple-whole-wheat-toast-with-skim-milk) | 1 toast + 1 cup milk | **1.74** | ≤ 3 | 0.57 | 13 | 24 | 318 | 670 | ⚠️ double-check |
+| breakfast | [Cottage Cheese & Pineapple Whole-Wheat Toast with Skim Milk](#cottage-cheese-pineapple-whole-wheat-toast-with-skim-milk) | 1 toast + 1 cup milk | **1.75** | ≤ 3 | 0.57 | 13 | 24 | 300 | 670 | ⚠️ double-check |
 | breakfast | [Ginger Chicken Rice Congee](#ginger-chicken-rice-congee) | about 2 cups | **2.05** (1.96 as listed) | ≤ 3 | 0.44 | 44 | 22 | 273 | 1145 | ⚠️ double-check |
-| breakfast | [Turkey & Red Potato Breakfast Hash with Egg Whites](#turkey-red-potato-breakfast-hash-with-egg-whites) | 1 plate | **2.67** | ≤ 3 | 0.41 | 45 | 32 | 311 | 407 | ⚠️ double-check |
+| breakfast | [Turkey & Red Potato Breakfast Hash with Egg Whites](#turkey-red-potato-breakfast-hash-with-egg-whites) | 1 plate | **2.67** | ≤ 3 | 0.41 | 45 | 32 | 311 | 409 | ⚠️ double-check |
 | breakfast | [Greek Yogurt Parfait with Mandarins & Grape-Nuts](#greek-yogurt-parfait-with-mandarins-grape-nuts) | 1 parfait | **1.24** | ≤ 3 | 0.30 | 8 | 21 | 276 | 207 | ⚠️ double-check |
 | mains | [Lemon-Dill Baked Cod with Roasted Potatoes & Green Beans](#lemon-dill-baked-cod-with-roasted-potatoes-green-beans) | whole plate | **1.91** | ≤ 3 | 0.41 | 73 | 37 | 369 | 820 | ⚠️ double-check |
 | mains | [Chicken Fajita Rice Bowl](#chicken-fajita-rice-bowl) | 1 large bowl | **2.91** (2.81 as listed) | ≤ 3 | 0.59 | 55 | 23 | 362 | 799 | ⚠️ double-check |
@@ -55,22 +55,22 @@ Chill leftovers within 2 h and follow the care team's time limit.
 | snacks | [Mandarin Cottage-Cheese Cup](#mandarin-cottage-cheese-cup) | 1 cup | **0.35** | ≤ 1 | 0.19 | 8 | 12 | 115 | 425 | ⚠️ double-check |
 | snacks | [Cucumber-Tomato Salad with Fat-Free Italian](#cucumber-tomato-salad-with-fat-free-italian) | ~1 1/2 cups | **0.69** | ≤ 1 | 0.19 | 1 | 3 | 67 | 349 |  |
 | desserts | [Chocolate Pudding Parfait with Strawberries](#chocolate-pudding-parfait-with-strawberries) | 1 parfait | **0.55** | ≤ 1 | 0.01 | 1 | 3 | 179 | 177 |  |
-| desserts | [Fat-Free Banana Split](#fat-free-banana-split) | 1 banana split | **0.52** | ≤ 1 | 0.12 | 0 | 5 | 239 | 81 | ⚠️ double-check |
+| desserts | [Banana Split with Fat-Free Ice Cream](#banana-split-with-fat-free-ice-cream) | 1 banana split | **0.85** (0.52 as listed) | ≤ 1 | 0.12 | 0 | 5 | 239 | 81 | ⚠️ double-check |
 | desserts | [Angel Food Cake with Peaches & Vanilla Yogurt Cream](#angel-food-cake-with-peaches-vanilla-yogurt-cream) | 1 slice + topping | **0.34** | ≤ 1 | 0.07 | 2 | 8 | 223 | 275 | ⚠️ double-check |
 | desserts | [Frozen Banana-Cocoa 'Nice Cream'](#frozen-banana-cocoa-nice-cream) | ~3/4 cup | **0.84** | ≤ 1 | 0.39 | 1 | 3 | 150 | 16 | ⚠️ double-check |
-| desserts | [Warm Cinnamon Baked Pear with Fat-Free Ice Cream](#warm-cinnamon-baked-pear-with-fat-free-ice-cream) | 1 pear + 1/2 cup ice cream | **0.24** | ≤ 1 | 0.04 | 0 | 4 | 208 | 67 | ⚠️ double-check |
+| desserts | [Warm Cinnamon Baked Pear with Fat-Free Ice Cream](#warm-cinnamon-baked-pear-with-fat-free-ice-cream) | 1 pear + 1/2 cup ice cream | **0.57** (0.24 as listed) | ≤ 1 | 0.04 | 0 | 4 | 208 | 67 | ⚠️ double-check |
 | drinks | [Skim Hot Cocoa](#skim-hot-cocoa) | 1 mug (1 cup) | **0.88** | ≤ 1 | 0.54 | 5 | 9 | 142 | 102 | ⚠️ double-check |
 | drinks | [Peach-Banana Yogurt Smoothie](#peach-banana-yogurt-smoothie) | ~1 1/2 cups | **0.56** | ≤ 1 | 0.21 | 5 | 12 | 182 | 79 | ⚠️ double-check |
 | mains | [Mediterranean Haddock with Tomatoes, Capers & Red Potatoes](#mediterranean-haddock-with-tomatoes-capers-red-potatoes) | whole plate | **2.23** | ≤ 3 | 0.47 | 92 | 37 | 373 | 1058 | ⚠️ double-check |
 | mains | [Baked Cod Tacos with Cucumber-Tomato Salsa](#baked-cod-tacos-with-cucumber-tomato-salsa) | 2 tacos | **2.40** | ≤ 3 | 0.42 | 68 | 26 | 258 | 647 | ⚠️ double-check |
 | mains | [Turkey & Rice Stuffed Green Peppers](#turkey-rice-stuffed-green-peppers) | 2 pepper halves | **2.46** (2.41 as listed) | ≤ 3 | 0.62 | 45 | 29 | 292 | 532 | ⚠️ double-check |
 | soups-and-stews | [Alaska Pollock & Sweet Corn Chowder (meal bowl)](#alaska-pollock-sweet-corn-chowder-meal-bowl) | about 2 cups | **2.23** | ≤ 3 | 0.53 | 74 | 38 | 491 | 1417 | ⚠️ double-check |
-| mains | [Crab & Pea 'Fried' Rice (no oil)](#crab-pea-fried-rice-no-oil) | 1 large bowl | **2.17** (2.06 as listed) | ≤ 3 | 0.46 | 97 | 34 | 421 | 1404 | ⚠️ double-check |
-| mains | [Egg-White Shakshuka with Whole-Wheat French Bread](#egg-white-shakshuka-with-whole-wheat-french-bread) | 1 skillet + bread | **2.13** | ≤ 3 | 0.17 | 0 | 30 | 337 | 1063 |  |
-| mains | [Cajun Red Beans & Rice with Lean Smoked Ham](#cajun-red-beans-rice-with-lean-smoked-ham) | 1 bowl | **2.32** (2.24 as listed) | ≤ 3 | 1.05 | 20 | 19 | 374 | 837 | ⚠️ double-check |
-| mains | [Lemon-Pepper Pacific Cod with Couscous & Maple Carrots](#lemon-pepper-pacific-cod-with-couscous-maple-carrots) | whole plate | **1.79** | ≤ 3 | 0.36 | 80 | 36 | 400 | 1260 | ⚠️ double-check |
+| mains | [Crab & Pea 'Fried' Rice (no oil)](#crab-pea-fried-rice-no-oil) | 1 large bowl | **2.17** (2.06 as listed) | ≤ 3 | 0.46 | 97 | 34 | 421 | 1405 | ⚠️ double-check |
+| mains | [Egg-White Shakshuka with Whole-Wheat French Bread](#egg-white-shakshuka-with-whole-wheat-french-bread) | 1 skillet + bread | **2.13** | ≤ 3 | 0.17 | 0 | 30 | 337 | 1065 |  |
+| mains | [Cajun Red Beans & Rice with Lean Smoked Ham](#cajun-red-beans-rice-with-lean-smoked-ham) | 1 bowl | **2.32** (2.24 as listed) | ≤ 3 | 1.05 | 20 | 19 | 374 | 838 | ⚠️ double-check |
+| mains | [Lemon-Pepper Pacific Cod with Couscous & Maple Carrots](#lemon-pepper-pacific-cod-with-couscous-maple-carrots) | whole plate | **1.79** | ≤ 3 | 0.36 | 80 | 36 | 400 | 1261 | ⚠️ double-check |
 | snacks | [Black Bean Dip with Carrot, Cucumber & Pepper Sticks](#black-bean-dip-with-carrot-cucumber-pepper-sticks) | 1/3 cup dip + 1 1/2 cups vegetables | **0.77** | ≤ 1 | 0.15 | 0 | 8 | 148 | 606 | ⚠️ double-check |
-| snacks | [Chili-Lime Pineapple Spears](#chili-lime-pineapple-spears) | about 1 cup | **0.18** | ≤ 1 | 0.02 | 0 | 1 | 98 | 89 |  |
+| snacks | [Warm Chili-Lime Pineapple Spears](#warm-chili-lime-pineapple-spears) | about 1 cup | **0.21** | ≤ 1 | 0.02 | 0 | 1 | 86 | 88 |  |
 | snacks | [Quick-Pickled Cucumber & Carrot Ribbons](#quick-pickled-cucumber-carrot-ribbons) | about 3/4 cup | **0.21** | ≤ 1 | 0.05 | 0 | 1 | 54 | 226 |  |
 | desserts | [Frozen Banana-Pineapple Pops (dairy-free)](#frozen-banana-pineapple-pops-dairy-free) | 1 pop | **0.28** | ≤ 1 | 0.07 | 0 | 1 | 104 | 2 |  |
 | snacks | [Garlic-Tomato Matzo](#garlic-tomato-matzo) | 1 board | **0.58** | ≤ 1 | 0.09 | 0 | 4 | 134 | 83 |  |
@@ -120,6 +120,7 @@ _Largest fat source: Cereals, oats, regular and quick, not fortified, dry (1.63 
 | 3 medium red potatoes | 400 g | Potatoes, red, flesh and skin, raw (11355) | 0.560 |
 | 1 large red pepper | 150 g | Peppers, sweet, red, raw (11821) | 0.450 |
 | 1 medium onion | 110 g | Onions, raw (11282) | 0.110 |
+| 3 Tbsp water for the sauté | 45 g | Beverages, water, tap, municipal (14429) | 0.000 |
 | 1/4 cup | 60 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.048 |
 | 1/2 cup shredded nonfat mozzarella ⚠️ | 56 g | Cheese, mozzarella, nonfat (42304) | 0.000 |
 | 1/2 tsp | 0.5 g | Spices, oregano, dried (02027) | 0.021 |
@@ -130,8 +131,8 @@ _Largest fat source: Cereals, oats, regular and quick, not fortified, dry (1.63 
 
 **Method**
 
-1. Scrub the produce under running water with a clean brush. Dice the potatoes and simmer them in water for 8 min, until just tender. Drain.
-2. In a nonstick ovenproof skillet, soften the onion and red pepper in 3 Tbsp water (no oil), 5 min. Add the potatoes.
+1. Scrub the produce under running water with a clean brush. Dice the potatoes and simmer them in a separate pot of plain water for 8 min, until just tender. Drain (that water is discarded and not counted).
+2. In a nonstick ovenproof skillet, soften the onion and red pepper in the 3 Tbsp listed water (no oil), 5 min. Add the potatoes.
 3. Whisk the whole egg, egg whites, skim milk, oregano, salt and pepper. Pour over the vegetables, sprinkle with the mozzarella, and cook on low 5 min.
 4. Bake at 375 °F for 15–18 min, until fully set and 160 °F in the center. Cut into 4 and serve each piece with a slice of toast and 1 Tbsp jam.
 
@@ -161,7 +162,7 @@ _Largest fat source: Cereals, farina, enriched, assorted brands including CREAM 
 
 ## Egg-White, Potato & Black Bean Breakfast Tacos
 
-**Meal** · serves 1 (2 corn-tortilla tacos) · **2.18 g fat per serving** (limit 3 g) · 0.33 g sat fat · 4 mg cholesterol · 31 g protein · 374 kcal · 11.1 g fiber · 1171 mg sodium
+**Meal** · serves 1 (2 corn-tortilla tacos) · **2.18 g fat per serving** (limit 3 g) · 0.33 g sat fat · 4 mg cholesterol · 31 g protein · 374 kcal · 11.1 g fiber · 1172 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
@@ -169,15 +170,16 @@ _Largest fat source: Cereals, farina, enriched, assorted brands including CREAM 
 | 4 large egg whites | 132 g | Egg, white, raw, fresh (01124) | 0.224 |
 | 1 small potato | 100 g | Potatoes, russet, flesh and skin, raw (11353) | 0.080 |
 | 1/3 pepper | 40 g | Peppers, sweet, red, raw (11821) | 0.120 |
-| 1/4 cup canned, drained | 60 g | Beans, black turtle, mature seeds, canned (16018) | 0.174 |
+| 1/4 cup canned, with liquid | 60 g | Beans, black turtle, mature seeds, canned (16018) | 0.174 |
+| 3 Tbsp water | 45 g | Beverages, water, tap, municipal (14429) | 0.000 |
 | 3 Tbsp shredded nonfat mozzarella ⚠️ | 20 g | Cheese, mozzarella, nonfat (42304) | 0.000 |
 | 1/4 cup jarred ⚠️ | 60 g | Sauce, salsa, ready-to-serve (06164) | 0.102 |
 | pinch | 0.3 g | Salt, table (02047) | 0.000 |
 
 **Method**
 
-1. Scrub the produce under running water with a clean brush. Dice the potato and red pepper. Cook them covered in a nonstick pan with 3 Tbsp water for 8–10 min, until the potato is tender.
-2. Add the drained beans, then pour in the egg whites and scramble until fully set (160 °F).
+1. Scrub the produce under running water with a clean brush. Dice the potato and red pepper. Cook them covered in a nonstick pan with the 3 Tbsp listed water for 8–10 min, until the potato is tender.
+2. Add the beans with their canning liquid and cook 2 min until the liquid is absorbed, then pour in the egg whites and scramble until fully set (160 °F).
 3. Warm the tortillas in a dry pan. Fill with the eggs, mozzarella and salsa.
 
 **Double-check:** nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized; jarred salsa: shelf-stable only, not refrigerated fresh salsa.
@@ -237,14 +239,14 @@ _Largest fat source: Cereals ready-to-eat, POST, Shredded Wheat, original spoon-
 | 3 large egg whites | 99 g | Egg, white, raw, fresh (01124) | 0.168 |
 | 1 medium, diced | 120 g | Tomatoes, red, ripe, raw, year round average (11529) | 0.240 |
 | 2 Tbsp canned chiles | 30 g | Peppers, hot chili, green, canned, pods, excluding seeds, solids and liquids (11329) | 0.030 |
-| 1/4 cup, drained | 60 g | Beans, black turtle, mature seeds, canned (16018) | 0.174 |
+| 1/4 cup, with liquid | 60 g | Beans, black turtle, mature seeds, canned (16018) | 0.174 |
 | 3 Tbsp shredded nonfat mozzarella ⚠️ | 20 g | Cheese, mozzarella, nonfat (42304) | 0.000 |
 | pinch | 0.5 g | Salt, table (02047) | 0.000 |
 
 **Method**
 
 1. Bring the water, skim milk and salt to a boil. Whisk in the grits, cover and simmer on low 5–7 min (quick grits), stirring often.
-2. Meanwhile scramble the egg whites in a nonstick pan until fully set (160 °F). Warm the drained beans and chiles.
+2. Meanwhile scramble the egg whites in a nonstick pan until fully set (160 °F). Warm the beans and chiles with their canning liquid (counted with liquid).
 3. Scrub the produce under running water with a clean brush. Spoon the grits into a bowl and top with the eggs, beans, chiles, diced tomato and mozzarella.
 
 **Double-check:** nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized.
@@ -327,13 +329,13 @@ _Largest fat source: Wheat flour, whole-grain (0.75 g per serving). Every listed
 
 ## Cottage Cheese & Pineapple Whole-Wheat Toast with Skim Milk
 
-**Meal** · serves 1 (1 toast + 1 cup milk) · **1.74 g fat per serving** (limit 3 g) · 0.57 g sat fat · 13 mg cholesterol · 24 g protein · 318 kcal · 3.0 g fiber · 670 mg sodium
+**Meal** · serves 1 (1 toast + 1 cup milk) · **1.75 g fat per serving** (limit 3 g) · 0.57 g sat fat · 13 mg cholesterol · 24 g protein · 300 kcal · 3.2 g fiber · 670 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
 | 1 slice whole-wheat bread | 32 g | Bread, whole-wheat, commercially prepared (18075) | 1.120 |
 | 1/2 cup nonfat cottage cheese ⚠️ | 113 g | Cheese, cottage, nonfat, uncreamed, dry, large or small curd (01014) | 0.328 |
-| 1/2 cup canned in juice | 120 g | Pineapple, canned, juice pack, solids and liquids (09268) | 0.096 |
+| 1/2 cup canned, drained (juice discarded) | 90 g | Pineapple, canned, juice pack, drained (09354) | 0.099 |
 | pinch | 0.2 g | Spices, cinnamon, ground (02010) | 0.002 |
 | 1 cup | 245 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.196 |
 
@@ -372,7 +374,7 @@ _Largest fat source: Chicken, broiler or fryers, breast, skinless, boneless, mea
 
 ## Turkey & Red Potato Breakfast Hash with Egg Whites
 
-**Meal** · serves 1 (1 plate) · **2.67 g fat per serving** (limit 3 g) · 0.41 g sat fat · 45 mg cholesterol · 32 g protein · 311 kcal · 5.7 g fiber · 407 mg sodium
+**Meal** · serves 1 (1 plate) · **2.67 g fat per serving** (limit 3 g) · 0.41 g sat fat · 45 mg cholesterol · 32 g protein · 311 kcal · 5.7 g fiber · 409 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
@@ -382,13 +384,14 @@ _Largest fat source: Chicken, broiler or fryers, breast, skinless, boneless, mea
 | 1/2 small onion | 50 g | Onions, raw (11282) | 0.050 |
 | 1/4 tsp | 0.5 g | Spices, paprika (02028) | 0.064 |
 | 2 large egg whites | 66 g | Egg, white, raw, fresh (01124) | 0.112 |
+| 1/4 cup water | 60 g | Beverages, water, tap, municipal (14429) | 0.000 |
 | pinch | 0.5 g | Salt, table (02047) | 0.000 |
 | pinch | 0.1 g | Spices, pepper, black (02030) | 0.003 |
 
 **Method**
 
-1. Scrub the produce under running water with a clean brush. Dice the potato and simmer it 6 min. Drain.
-2. Brown the diced turkey in a dry nonstick pan with 2 Tbsp water until 165 °F. Add the potato, onion, red pepper and paprika and cook 6–8 min, adding a splash of water as needed.
+1. Scrub the produce under running water with a clean brush. Dice the potato and simmer it 6 min in a separate pot of plain water. Drain (that water is discarded and not counted).
+2. Brown the diced turkey in a nonstick pan with 2 Tbsp of the listed water until 165 °F. Add the potato, onion, red pepper and paprika and cook 6–8 min, adding the rest of the water in splashes as needed.
 3. Push to one side, scramble the egg whites until fully set (160 °F), and fold together.
 
 **Double-check:** poultry: cholesterol; cook to 165 °F.
@@ -402,13 +405,13 @@ _Largest fat source: Turkey, retail parts, breast, meat only, raw (1.98 g per se
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
 | 6 oz nonfat Greek yogurt ⚠️ | 170 g | Yogurt, Greek, plain, nonfat (01256) | 0.663 |
-| 1/2 cup canned | 124 g | Tangerines, (mandarin oranges), canned, juice pack (09219) | 0.037 |
+| 1/2 cup canned, with juice | 124 g | Tangerines, (mandarin oranges), canned, juice pack (09219) | 0.037 |
 | 1/4 cup | 30 g | Cereals ready-to-eat, POST, GRAPE-NUTS Cereal (08038) | 0.543 |
 | 1 tsp ⚠️ | 7 g | Honey (19296) | 0.000 |
 
 **Method**
 
-1. Layer the yogurt, drained mandarins and cereal in a glass and drizzle with the honey. Eat right away so the cereal stays crunchy.
+1. Layer the yogurt, the mandarins with their juice, and the cereal in a glass and drizzle with the honey. Eat right away so the cereal stays crunchy.
 
 **Double-check:** nonfat Greek yogurt: live cultures (same question); honey: raw or unpasteurized honey is often restricted with low white-cell counts; buy commercial pasteurized.
 
@@ -681,7 +684,7 @@ _Largest fat source: Corn, sweet, yellow, canned, no salt added, solids and liqu
 
 **Method**
 
-1. Scrub the produce under running water with a clean brush. Dice the carrots, potatoes and onion. Water-sauté the onion and garlic in 1/4 cup of the broth for 4 min.
+1. Scrub the produce under running water with a clean brush. Dice the carrots, potatoes and onion. Soften the onion and garlic in 1/4 cup of the listed broth for 4 min (no oil).
 2. Add the rinsed dry lentils, carrots, potatoes, canned tomatoes with juice, cumin, thyme, salt and the rest of the broth. Simmer, covered, 30–35 min until the lentils are soft.
 3. Stir in the drained canned spinach and heat 3 min. Serve each bowl with one 50 g slice of the bread.
 
@@ -707,7 +710,7 @@ _Largest fat source: Bread, french or vienna (includes sourdough) (1.21 g per se
 
 **Method**
 
-1. Water-sauté the onion and garlic in 1/4 cup of the broth for 4 min.
+1. Soften the onion and garlic in 1/4 cup of the listed broth for 4 min (no oil).
 2. Add the diced chicken, cumin and oregano and stir 2 min. Add the beans with their liquid, the green chiles, corn and the rest of the broth. Simmer, covered, 20 min, until the chicken reaches 165 °F.
 3. Stir in the lime juice. Top each bowl with 2 Tbsp of the sour cream.
 
@@ -826,7 +829,7 @@ _Largest fat source: Bagels, plain, enriched, with calcium propionate (includes 
 |---|---:|---|---:|
 | 1 large russet | 300 g | Potatoes, russet, flesh and skin, raw (11353) | 0.240 |
 | 1/2 cup canned, with liquid | 130 g | Beans, black turtle, mature seeds, canned (16018) | 0.377 |
-| 1/4 cup canned | 60 g | Corn, sweet, yellow, canned, no salt added, solids and liquids (11771) | 0.462 |
+| 1/4 cup canned, with its liquid | 60 g | Corn, sweet, yellow, canned, no salt added, solids and liquids (11771) | 0.462 |
 | 1/4 cup jarred ⚠️ | 60 g | Sauce, salsa, ready-to-serve (06164) | 0.102 |
 | 1/4 cup shredded nonfat mozzarella ⚠️ | 30 g | Cheese, mozzarella, nonfat (42304) | 0.000 |
 | 2 1/2 Tbsp fat-free sour cream ⚠️ | 40 g | Sour cream, fat free (01180) | 0.000 |
@@ -836,7 +839,7 @@ _Largest fat source: Bagels, plain, enriched, with calcium propionate (includes 
 **Method**
 
 1. Scrub the produce under running water with a clean brush. Pierce the potato and bake at 425 °F for 50–60 min until soft.
-2. Heat the black beans with their liquid, the drained corn and the chili powder for 4 min. Heat the green beans separately.
+2. Heat the black beans and the corn, each with its canning liquid (both are counted with liquid), and the chili powder for 4–5 min, until most of the liquid cooks off. Heat the green beans separately.
 3. Split the potato and top it with the beans, salsa, mozzarella and sour cream. Serve the green beans on the side.
 
 **Double-check:** jarred salsa: shelf-stable only, not refrigerated fresh salsa; nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized; fat-free sour cream: pasteurized cultured dairy.
@@ -1054,26 +1057,26 @@ _Largest fat source: Salad dressing, italian dressing, fat-free (0.26 g per serv
 
 **Method**
 
-1. Layer the pudding cup with the drained canned strawberries.
+1. Layer the pudding with the canned strawberries, weighed and eaten WITH their syrup (fruit and syrup are counted together; do not drain).
 
 _Largest fat source: Puddings, chocolate, ready-to-eat, fat free (0.34 g per serving). Every listed gram is used and nothing else is added._
 
-## Fat-Free Banana Split
+## Banana Split with Fat-Free Ice Cream
 
-**Dessert** · serves 1 (1 banana split) · **0.52 g fat per serving** (limit 1 g) · 0.12 g sat fat · 0 mg cholesterol · 5 g protein · 239 kcal · 3.7 g fiber · 81 mg sodium
+**Dessert** · serves 1 (1 banana split) · **0.85 g fat per serving** (cooked/dry screen; 0.52 g as listed) (limit 1 g) · 0.12 g sat fat · 0 mg cholesterol · 5 g protein · 239 kcal · 3.7 g fiber · 81 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
 | 1/2 cup fat-free vanilla ⚠️ | 66 g | Ice creams, vanilla, fat free (19867) | 0.000 |
 | 1 small banana | 100 g | Bananas, raw (09040) | 0.330 |
-| 1/4 cup crushed | 60 g | Pineapple, canned, juice pack, solids and liquids (09268) | 0.048 |
+| 1/4 cup crushed, with juice | 60 g | Pineapple, canned, juice pack, solids and liquids (09268) | 0.048 |
 | 1 Tbsp lite chocolate syrup | 15 g | Syrups, chocolate, HERSHEY'S Genuine Chocolate Flavored Lite Syrup (19345) | 0.145 |
 
 **Method**
 
-1. Split the peeled banana lengthwise. Top with the ice cream and drained pineapple, and drizzle with the syrup.
+1. Split the peeled banana lengthwise. Top with the ice cream (a sealed commercial carton, not soft-serve) and the crushed pineapple with its juice, and drizzle with the syrup.
 
-**Double-check:** fat-free ice cream: must be a sealed commercial carton, not soft-serve.
+**Double-check:** fat-free ice cream: must be a sealed commercial carton, not soft-serve; SR28 lists 0 g, but it is screened at 0.5 g/100 g for product variation.
 
 _Largest fat source: Bananas, raw (0.33 g per serving). Every listed gram is used and nothing else is added._
 
@@ -1118,7 +1121,7 @@ _Largest fat source: Cocoa, dry powder, unsweetened (0.41 g per serving). Every 
 
 ## Warm Cinnamon Baked Pear with Fat-Free Ice Cream
 
-**Dessert** · serves 1 (1 pear + 1/2 cup ice cream) · **0.24 g fat per serving** (limit 1 g) · 0.04 g sat fat · 0 mg cholesterol · 4 g protein · 208 kcal · 6.2 g fiber · 67 mg sodium
+**Dessert** · serves 1 (1 pear + 1/2 cup ice cream) · **0.57 g fat per serving** (cooked/dry screen; 0.24 g as listed) (limit 1 g) · 0.04 g sat fat · 0 mg cholesterol · 4 g protein · 208 kcal · 6.2 g fiber · 67 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
@@ -1131,7 +1134,7 @@ _Largest fat source: Cocoa, dry powder, unsweetened (0.41 g per serving). Every 
 
 1. Scrub the produce under running water with a clean brush. Halve and core the pear, sprinkle it with the brown sugar and cinnamon, and bake covered at 375 °F for 25–30 min. Serve warm with the ice cream.
 
-**Double-check:** fat-free ice cream: must be a sealed commercial carton, not soft-serve.
+**Double-check:** fat-free ice cream: must be a sealed commercial carton, not soft-serve; SR28 lists 0 g, but it is screened at 0.5 g/100 g for product variation.
 
 _Largest fat source: Pears, raw (0.24 g per serving). Every listed gram is used and nothing else is added._
 
@@ -1286,13 +1289,13 @@ _Largest fat source: Corn, sweet, yellow, canned, no salt added, solids and liqu
 
 ## Crab & Pea 'Fried' Rice (no oil)
 
-**Meal** · serves 1 (1 large bowl) · **2.17 g fat per serving** (cooked/dry screen; 2.06 g as listed) (limit 3 g) · 0.46 g sat fat · 97 mg cholesterol · 34 g protein · 421 kcal · 2.9 g fiber · 1404 mg sodium
+**Meal** · serves 1 (1 large bowl) · **2.17 g fat per serving** (cooked/dry screen; 2.06 g as listed) (limit 3 g) · 0.46 g sat fat · 97 mg cholesterol · 34 g protein · 421 kcal · 2.9 g fiber · 1405 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
 | 1 can (about 3.5 oz), drained ⚠️ | 100 g | Crustaceans, crab, blue, canned (15141) | 0.740 |
 | 1/3 cup dry rice | 60 g | Rice, white, long-grain, regular, raw, enriched (20044) | 0.396 |
-| 2/3 cup | 150 g | Beverages, water, tap, municipal (14429) | 0.000 |
+| 3/4 cup (2/3 cup for the rice, 2 Tbsp for the vegetables) | 180 g | Beverages, water, tap, municipal (14429) | 0.000 |
 | 2 large egg whites | 66 g | Egg, white, raw, fresh (01124) | 0.112 |
 | scant 1/2 cup | 60 g | Peas, green, canned, drained solids, rinsed in tap water (11311) | 0.570 |
 | 1 small carrot | 50 g | Carrots, raw (11124) | 0.120 |
@@ -1302,8 +1305,8 @@ _Largest fat source: Corn, sweet, yellow, canned, no salt added, solids and liqu
 
 **Method**
 
-1. Cook the rice in the water; spread it out to cool slightly (or use freshly cooked rice).
-2. Scrub the produce under running water with a clean brush. Water-sauté the diced carrot, onion and grated ginger in a nonstick pan, 4 min. Add the rice and the drained peas.
+1. Cook the rice in 2/3 cup of the water; spread it out to cool slightly (or use freshly cooked rice).
+2. Scrub the produce under running water with a clean brush. Cook the diced carrot, onion and grated ginger in a nonstick pan with 2 Tbsp of the listed water, 4 min. Add the rice and the drained peas.
 3. Push to the side, scramble the egg whites until fully set (160 °F), then fold in the crab and soy sauce and heat until steaming (165 °F).
 
 **Double-check:** fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky.
@@ -1312,7 +1315,7 @@ _Largest fat source: Crustaceans, crab, blue, canned (0.74 g per serving). Every
 
 ## Egg-White Shakshuka with Whole-Wheat French Bread
 
-**Meal** · serves 1 (1 skillet + bread) · **2.13 g fat per serving** (limit 3 g) · 0.17 g sat fat · 0 mg cholesterol · 30 g protein · 337 kcal · 11.3 g fiber · 1063 mg sodium
+**Meal** · serves 1 (1 skillet + bread) · **2.13 g fat per serving** (limit 3 g) · 0.17 g sat fat · 0 mg cholesterol · 30 g protein · 337 kcal · 11.3 g fiber · 1065 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
@@ -1324,11 +1327,12 @@ _Largest fat source: Crustaceans, crab, blue, canned (0.74 g per serving). Every
 | 1/4 tsp | 0.5 g | Spices, paprika (02028) | 0.064 |
 | 1/8 tsp ground | 0.3 g | Spices, cumin seed (02014) | 0.067 |
 | pinch | 0.5 g | Salt, table (02047) | 0.000 |
+| 3 Tbsp water | 45 g | Beverages, water, tap, municipal (14429) | 0.000 |
 | 2-inch piece whole-wheat baguette | 50 g | Bread, french or vienna, whole wheat (28318) | 0.520 |
 
 **Method**
 
-1. Scrub the produce under running water with a clean brush. Water-sauté the onion, red pepper and garlic in a small nonstick skillet, 5 min. Add the paprika, cumin and canned tomatoes and simmer 10 min until thick.
+1. Scrub the produce under running water with a clean brush. Soften the onion, red pepper and garlic in a small nonstick skillet with the 3 Tbsp listed water, 5 min. Add the paprika, cumin and canned tomatoes and simmer 10 min until thick.
 2. Make 3 wells and pour in the egg whites. Cover and cook on low 6–8 min, until the whites are fully set (160 °F).
 3. Serve with the bread for dipping.
 
@@ -1336,13 +1340,13 @@ _Largest fat source: Tomatoes, red, ripe, canned, packed in tomato juice (0.75 g
 
 ## Cajun Red Beans & Rice with Lean Smoked Ham
 
-**Meal** · serves 1 (1 bowl) · **2.32 g fat per serving** (cooked/dry screen; 2.24 g as listed) (limit 3 g) · 1.05 g sat fat · 20 mg cholesterol · 19 g protein · 374 kcal · 9.5 g fiber · 837 mg sodium
+**Meal** · serves 1 (1 bowl) · **2.32 g fat per serving** (cooked/dry screen; 2.24 g as listed) (limit 3 g) · 1.05 g sat fat · 20 mg cholesterol · 19 g protein · 374 kcal · 9.5 g fiber · 838 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
 | 1/2 cup with liquid | 130 g | Beans, kidney, red, mature seeds, canned, solids and liquids (16034) | 0.468 |
 | 1/4 cup dry rice | 45 g | Rice, white, long-grain, regular, raw, enriched (20044) | 0.297 |
-| 1/2 cup | 110 g | Beverages, water, tap, municipal (14429) | 0.000 |
+| 1/2 cup + 2 Tbsp | 140 g | Beverages, water, tap, municipal (14429) | 0.000 |
 | 1.4 oz extra-lean ham ⚠️ | 40 g | Ham, smoked, extra lean, low sodium (07977) | 1.084 |
 | 1/2 pepper | 60 g | Peppers, sweet, green, raw (11333) | 0.102 |
 | 1/3 cup | 50 g | Onions, raw (11282) | 0.050 |
@@ -1354,8 +1358,8 @@ _Largest fat source: Tomatoes, red, ripe, canned, packed in tomato juice (0.75 g
 
 **Method**
 
-1. Cook the rice in the water, covered, 18 min.
-2. Scrub the produce under running water with a clean brush. Water-sauté the diced ham, green pepper, onion and garlic 5 min. Add the beans with their liquid, the canned tomatoes and the spices.
+1. Cook the rice in 1/2 cup of the water, covered, 18 min.
+2. Scrub the produce under running water with a clean brush. Cook the diced ham, green pepper, onion and garlic with the remaining 2 Tbsp water in a nonstick pan, 5 min. Add the beans with their liquid, the canned tomatoes and the spices.
 3. Simmer 12 min, mashing a few beans to thicken, until steaming hot (165 °F). Serve over the rice.
 
 **Double-check:** processed meat (deli or cured): sodium and processing; heat until steaming (165 °F).
@@ -1364,7 +1368,7 @@ _Largest fat source: Ham, smoked, extra lean, low sodium (1.08 g per serving). E
 
 ## Lemon-Pepper Pacific Cod with Couscous & Maple Carrots
 
-**Meal** · serves 1 (whole plate) · **1.79 g fat per serving** (limit 3 g) · 0.36 g sat fat · 80 mg cholesterol · 36 g protein · 400 kcal · 8.6 g fiber · 1260 mg sodium
+**Meal** · serves 1 (whole plate) · **1.79 g fat per serving** (limit 3 g) · 0.36 g sat fat · 80 mg cholesterol · 36 g protein · 400 kcal · 8.6 g fiber · 1261 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
@@ -1372,6 +1376,7 @@ _Largest fat source: Ham, smoked, extra lean, low sodium (1.08 g per serving). E
 | 1/4 cup dry | 45 g | Couscous, dry (20028) | 0.288 |
 | 6 Tbsp reduced-sodium broth | 90 g | Soup, chicken broth, less/reduced sodium, ready to serve (06183) | 0.000 |
 | 2 medium carrots | 150 g | Carrots, raw (11124) | 0.360 |
+| 3 Tbsp water | 45 g | Beverages, water, tap, municipal (14429) | 0.000 |
 | 1 1/2 tsp | 8 g | Syrups, maple (19353) | 0.005 |
 | 1 Tbsp bottled | 15 g | Lemon juice from concentrate, canned or bottled (09153) | 0.011 |
 | 1/8 tsp | 0.2 g | Spices, pepper, black (02030) | 0.007 |
@@ -1381,7 +1386,7 @@ _Largest fat source: Ham, smoked, extra lean, low sodium (1.08 g per serving). E
 
 **Method**
 
-1. Scrub the produce under running water with a clean brush. Slice the carrots and simmer in a covered pan with 3 Tbsp water and the maple syrup for 8–10 min, uncovering at the end to glaze.
+1. Scrub the produce under running water with a clean brush. Slice the carrots and simmer in a covered pan with the 3 Tbsp listed water and the maple syrup for 8–10 min, uncovering at the end to glaze.
 2. Bring the broth to a boil, stir in the couscous, cover, and let stand 5 min off the heat. Fluff with the parsley.
 3. Bake the cod on parchment at 425 °F with the lemon juice and pepper for 12 min, until it flakes and reaches 145 °F. Heat the green beans and plate everything.
 
@@ -1395,7 +1400,7 @@ _Largest fat source: Fish, cod, Pacific, raw (may have been previously frozen) (
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
-| 1/3 cup, drained | 90 g | Beans, black turtle, mature seeds, canned (16018) | 0.261 |
+| 1/3 cup, with liquid | 90 g | Beans, black turtle, mature seeds, canned (16018) | 0.261 |
 | 2 Tbsp jarred ⚠️ | 30 g | Sauce, salsa, ready-to-serve (06164) | 0.051 |
 | 1 tsp bottled | 5 g | Lime juice, canned or bottled, unsweetened (09161) | 0.012 |
 | 1/8 tsp | 0.3 g | Spices, garlic powder (02020) | 0.002 |
@@ -1406,29 +1411,30 @@ _Largest fat source: Fish, cod, Pacific, raw (may have been previously frozen) (
 
 **Method**
 
-1. Mash the drained beans with the salsa, lime juice, garlic powder and cumin. Warm it if you like.
+1. Mash the beans with their canning liquid (counted) with the salsa, lime juice, garlic powder and cumin. Warm it if you like.
 2. Scrub the produce under running water with a clean brush. Cut the carrot, cucumber and red pepper into sticks for dipping.
 
 **Double-check:** jarred salsa: shelf-stable only, not refrigerated fresh salsa.
 
 _Largest fat source: Beans, black turtle, mature seeds, canned (0.26 g per serving). Every listed gram is used and nothing else is added._
 
-## Chili-Lime Pineapple Spears
+## Warm Chili-Lime Pineapple Spears
 
-**Snack** · serves 1 (about 1 cup) · **0.18 g fat per serving** (limit 1 g) · 0.02 g sat fat · 0 mg cholesterol · 1 g protein · 98 kcal · 1.4 g fiber · 89 mg sodium
+**Snack** · serves 1 (about 1 cup) · **0.21 g fat per serving** (limit 1 g) · 0.02 g sat fat · 0 mg cholesterol · 1 g protein · 86 kcal · 1.9 g fiber · 88 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
-| 2/3 cup canned spears with juice | 160 g | Pineapple, canned, juice pack, solids and liquids (09268) | 0.128 |
+| about 6 canned spears, drained | 140 g | Pineapple, canned, juice pack, drained (09354) | 0.154 |
 | 1 tsp bottled | 5 g | Lime juice, canned or bottled, unsweetened (09161) | 0.012 |
 | 1/8 tsp | 0.3 g | Spices, chili powder (02009) | 0.043 |
 | pinch | 0.2 g | Salt, table (02047) | 0.000 |
 
 **Method**
 
-1. Drain the canned pineapple spears (keep the juice to drink; it is counted). Sprinkle with the lime juice, chili powder and a pinch of salt.
+1. Weigh the drained spears (the juice is discarded and not counted). Sprinkle with the chili powder and salt.
+2. Warm them in a dry nonstick skillet 2–3 min per side so the spice is heated, then squeeze over the lime juice.
 
-_Largest fat source: Pineapple, canned, juice pack, solids and liquids (0.13 g per serving). Every listed gram is used and nothing else is added._
+_Largest fat source: Pineapple, canned, juice pack, drained (0.15 g per serving). Every listed gram is used and nothing else is added._
 
 ## Quick-Pickled Cucumber & Carrot Ribbons
 
@@ -1612,7 +1618,7 @@ _Largest fat source: Cucumber, with peel, raw (0.11 g per serving). Every listed
 
 **Method**
 
-1. Scrub the produce under running water with a clean brush. Simmer the whole potatoes and garlic cloves in salted water until tender, 15–18 min. Drain.
+1. Scrub the produce under running water with a clean brush. Simmer the whole potatoes and garlic cloves in a pot of plain water until tender, 15–18 min. Drain (the water is discarded and not counted).
 2. Smash with the hot broth, parsley and pepper.
 
 _Largest fat source: Potatoes, red, flesh and skin, raw (0.28 g per serving). Every listed gram is used and nothing else is added._
