@@ -44,7 +44,7 @@
 
 Handling:
 
-- **Honey:** commercially pasteurized honey only (check the label). Raw or unpasteurized honey is out.
+- **Honey:** these recipes specify commercially pasteurized honey (check the label). Raw or unpasteurized honey is provisionally allowed under the user’s rule but is a care-team question during neutropenia; do not assume it is safe.
 - **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 

@@ -52,7 +52,7 @@
 
 Handling:
 
-- **Honey:** commercially pasteurized honey only (check the label). Raw or unpasteurized honey is out.
+- **Honey:** these recipes specify commercially pasteurized honey (check the label). Raw or unpasteurized honey is provisionally allowed under the user’s rule but is a care-team question during neutropenia; do not assume it is safe.
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **No-cook dish:** assemble it right before eating and eat it right away. Don't leave it out more than 2 hours (1 hour above 90 °F). Refrigerate any leftovers at once and eat them within 1 day; frozen treats stay frozen.
 
