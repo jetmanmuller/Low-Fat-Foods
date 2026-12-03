@@ -177,7 +177,6 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Savory Egg-White Semolina with White-Bean Tomato-Carrot Ragout](mains/savory-egg-white-semolina-with-white-bean-tomato-carrot-ragout.md) | meal (limit ≤ 3 g) | ✅ 2.028 g | 0.32 g | 0 mg | 1 portion (whole recipe) | Agent C (C29/C30, v7), C7-E2 |
 | [Mild Pacific Cod & Zucchini Curry with Rice](mains/mild-pacific-cod-and-zucchini-curry-with-rice.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.119 g | 0.47 g | 73 mg | 1 plate | Agent B (B27, v2) |
 | [Egg-White Shakshuka with Whole-Wheat French Bread](mains/egg-white-shakshuka-with-whole-wheat-french-bread.md) | meal (limit ≤ 3 g) | ✅ 2.128 g | 0.17 g | 0 mg | 1 skillet + bread | Agent B (B18, v2) |
-| [White Bean & Carrot Cassoulet-Style Bake (no sausage)](mains/white-bean-and-carrot-cassoulet-style-bake.md) | meal (limit ≤ 3 g) | ✅ 2.166 g | 0.56 g | 0 mg | 1/2 of the dish (about 1 1/2 cups) | Agent B (B27, v2) |
 | [Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce](mains/oven-fish-and-chips-with-peas-and-yogurt-tartar-sauce.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.170 g | 0.45 g | 94 mg | whole plate | Agent B (B17, v2) |
 | [Crab & Pea 'Fried' Rice (no oil)](mains/crab-and-pea-fried-rice.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.171 g | 0.46 g | 97 mg | 1 large bowl | Agent B (B18, v2) |
 | [Tomato-Lentil Rice Supper](mains/tomato-lentil-rice-supper.md) | meal (limit ≤ 3 g) | ✅ 2.210 g | 0.37 g | 0 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M2 |
@@ -191,6 +190,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Sweet-Potato Pinto Rice Bowl](mains/sweet-potato-pinto-rice-bowl.md) | meal (limit ≤ 3 g) | ✅ 2.323 g | ? g | 0 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-M6 |
 | [Ginger Scallop & Vegetable Rice (no oil)](mains/ginger-scallop-and-vegetable-rice.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.329 g | 0.51 g | 36 mg | 1 large bowl | Agent B (B17, v2) |
 | [Corn Lentil and Carrot Stew](mains/corn-lentil-and-carrot-stew.md) | meal (limit ≤ 3 g) | ✅ 2.385 g | 0.32 g | 0 mg | entire recipe, no extras | Agent A (A62/A68, v2), corn-lentil-carrot-stew |
+| [White Bean & Carrot Cassoulet-Style Bake (no sausage)](mains/white-bean-and-carrot-cassoulet-style-bake.md) | meal (limit ≤ 3 g) | ✅ 2.421 g ⚠️ | 0.56 g | 0 mg | 1/2 of the dish (about 1 1/2 cups) | Agent B (B27, v2) |
 | [Tilapia Sweet Potato Tomato Bowl](mains/tilapia-sweet-potato-tomato-bowl.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.461 g ⚠️ | 0.78 g | 55 mg | entire recipe; no extras | Agent A (A51–A53, v2), tilapia-sweet-potato-tomato |
 | [Baked Cod Tacos with Cucumber-Tomato Salsa](mains/baked-cod-tacos-with-cucumber-tomato-salsa.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.496 g ⚠️ | 0.42 g | 68 mg | 2 tacos | Agent B (B18, v2) |
 | [Black Bean & Sweet Potato Corn-Tortilla Tacos](mains/black-bean-and-sweet-potato-corn-tortilla-tacos.md) 🟡 | meal (limit ≤ 3 g) | ✅ 2.520 g ⚠️ | 0.41 g | 6 mg | 2 tacos | Agent B (B17, v2) |

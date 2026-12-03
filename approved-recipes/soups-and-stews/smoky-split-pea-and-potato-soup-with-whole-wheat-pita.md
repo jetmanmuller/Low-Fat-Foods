@@ -46,6 +46,7 @@
 
 - Sodium (B27/D65): the proposer estimates about 874 mg per serving from generic USDA data, not a product label. E does not audit sodium. If the care team gives a sodium limit, check the labels on the broth, canned foods and fish.
 - Fiber (A96/D66): about 25 g per serving (generic USDA estimate). That is a lot of fiber; during chemotherapy, ask the care team or oncology dietitian whether it suits current symptoms such as diarrhea or cramping. A smaller portion lowers fat and fiber together.
+- Portioning (A98): weigh the cooked soup alone and divide it by 2. Serve half of the 64 g pita (32 g) on the side; don't weigh the pita in with the soup.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -78,5 +79,7 @@ Handling:
 | **Per serving (÷ 2)** | **≈ 887** raw input | | | **1.832** |
 
 *Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
+
+**Cooked/dry cross-check:** 1.832 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

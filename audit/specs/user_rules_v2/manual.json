@@ -326,7 +326,8 @@
  "smoky-split-pea-and-potato-soup-with-whole-wheat-pita": {
   "notes": [
    "Sodium (B27/D65): the proposer estimates about 874 mg per serving from generic USDA data, not a product label. E does not audit sodium. If the care team gives a sodium limit, check the labels on the broth, canned foods and fish.",
-   "Fiber (A96/D66): about 25 g per serving (generic USDA estimate). That is a lot of fiber; during chemotherapy, ask the care team or oncology dietitian whether it suits current symptoms such as diarrhea or cramping. A smaller portion lowers fat and fiber together."
+   "Fiber (A96/D66): about 25 g per serving (generic USDA estimate). That is a lot of fiber; during chemotherapy, ask the care team or oncology dietitian whether it suits current symptoms such as diarrhea or cramping. A smaller portion lowers fat and fiber together.",
+   "Portioning (A98): weigh the cooked soup alone and divide it by 2. Serve half of the 64 g pita (32 g) on the side; don't weigh the pita in with the soup."
   ]
  },
  "mild-pacific-cod-and-zucchini-curry-with-rice": {
@@ -336,13 +337,19 @@
  },
  "ginger-steamed-pollock-with-rice-noodles-and-carrot-zucchini": {
   "notes": [
-   "Sodium (B27/D65): the proposer estimates about 1265 mg per serving from generic USDA data, not a product label. Most of it is from the previously frozen pollock (USDA 15066); fresh or untreated pollock is usually lower. E does not audit sodium. If the care team gives a sodium limit, check the labels on the broth, canned foods and fish."
+   "Sodium (B27/D65/D67): the proposer estimates about 1265 mg per serving from generic USDA data, not a product label. The pollock (USDA 15066) is the largest single source, about 530 mg (42 %). Sodium varies by product, so check the labels on the fish, tamari and broth if the care team sets a limit. E does not audit sodium."
+  ],
+  "step_edits": [
+   [
+    "Peel the carrot and zucchini into ribbons with a vegetable peeler.",
+    "Peel the carrot. Then shave the carrot and the unpeeled zucchini into ribbons with a vegetable peeler (keep the zucchini skin, which matches the USDA item; D67)."
+   ]
   ]
  },
  "white-bean-and-carrot-cassoulet-style-bake": {
   "notes": [
    "Sodium (B27/D65): the proposer estimates about 902 mg per serving from generic USDA data, not a product label. E does not audit sodium. If the care team gives a sodium limit, check the labels on the broth, canned foods and fish.",
-   "Bean-form check (B27/A96): USDA 16326 (canned low-sodium great northern beans) does not say whether it covers solids and liquid or drained beans, but this recipe uses the beans with their liquid. As a worst case, counting the beans as dry great northern beans (16024) ÷ 2.4 gives about **2.42 g** per serving, still under 3 g. The headline uses 16326 as a generic stand-in.",
+   "Bean-form check (B27/A96/D67): USDA 16326 (canned low-sodium great northern beans) does not say whether it covers solids and liquid or drained beans, but this recipe uses the beans with their liquid. To be conservative, the headline uses a **sensitivity scenario** that also counts the beans as dry great northern beans (16024) ÷ 2.4 and keeps the higher result: about 2.42 g per serving, against 2.17 g on 16326. This is a second generic model, not a proven upper bound. A real can's fat and solids-to-liquid split may differ, so check the label.",
    "Fiber (A96/D66): about 21 g per serving (generic USDA estimate). That is a lot of fiber; during chemotherapy, ask the care team or oncology dietitian whether it suits current symptoms such as diarrhea or cramping. A smaller portion lowers fat and fiber together."
   ]
  }

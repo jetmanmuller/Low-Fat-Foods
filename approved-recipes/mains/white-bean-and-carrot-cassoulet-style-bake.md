@@ -2,16 +2,18 @@
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.166 g total fat** per serving · saturated fat 0.56 g · cholesterol 0.0 mg
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.421 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 2.166 g) · saturated fat 0.56 g · cholesterol 0.0 mg
 
 **Food rules:** ✅ every ingredient is allowed under the user's rules.
+
+> ⚠️ **Near the limit** (2.421 of 3 g). Measure portions and add nothing extra.
 
 | | |
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 2 — 1/2 of the dish (about 1 1/2 cups) |
 | **One serving is** | 1/2 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 0.83 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Fat budget left** | 0.57 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B27, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/acaa7ca/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
@@ -44,7 +46,7 @@
 ## Notes
 
 - Sodium (B27/D65): the proposer estimates about 902 mg per serving from generic USDA data, not a product label. E does not audit sodium. If the care team gives a sodium limit, check the labels on the broth, canned foods and fish.
-- Bean-form check (B27/A96): USDA 16326 (canned low-sodium great northern beans) does not say whether it covers solids and liquid or drained beans, but this recipe uses the beans with their liquid. As a worst case, counting the beans as dry great northern beans (16024) ÷ 2.4 gives about **2.42 g** per serving, still under 3 g. The headline uses 16326 as a generic stand-in.
+- Bean-form check (B27/A96/D67): USDA 16326 (canned low-sodium great northern beans) does not say whether it covers solids and liquid or drained beans, but this recipe uses the beans with their liquid. To be conservative, the headline uses a **sensitivity scenario** that also counts the beans as dry great northern beans (16024) ÷ 2.4 and keeps the higher result: about 2.42 g per serving, against 2.17 g on 16326. This is a second generic model, not a proven upper bound. A real can's fat and solids-to-liquid split may differ, so check the label.
 - Fiber (A96/D66): about 21 g per serving (generic USDA estimate). That is a lot of fiber; during chemotherapy, ask the care team or oncology dietitian whether it suits current symptoms such as diarrhea or cramping. A smaller portion lowers fat and fiber together.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
@@ -74,5 +76,7 @@ Handling:
 | **Per serving (÷ 2)** | **≈ 647** raw input | | | **2.166** |
 
 *Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
+
+**Cooked/dry cross-check:** 2.421 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

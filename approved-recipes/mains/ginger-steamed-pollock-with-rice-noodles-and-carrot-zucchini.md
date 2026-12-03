@@ -34,7 +34,7 @@
 ## Method
 
 1. Soak or boil the rice noodles in plain water as the package directs; drain (the water is discarded and not counted).
-2. Scrub the produce under running water with a clean brush. Peel the carrot and zucchini into ribbons with a vegetable peeler. Grate the ginger and mince the garlic.
+2. Scrub the produce under running water with a clean brush. Peel the carrot. Then shave the carrot and the unpeeled zucchini into ribbons with a vegetable peeler (keep the zucchini skin, which matches the USDA item; D67). Grate the ginger and mince the garlic.
 3. Lay the pollock on a heatproof plate, scatter half the ginger over it, and steam over boiling water in a covered pot 8–10 min, until it flakes and reaches 145 °F on a thermometer (the steaming water is poured off and not counted).
 4. Meanwhile simmer the broth with the rest of the ginger, the garlic, tamari, sugar and vinegar for 2 min. Add the ribbons and simmer 2–3 min until tender.
 5. Put the noodles in a bowl, top with the vegetables and broth, lay the fish on top, and finish with the lime juice.
@@ -42,7 +42,7 @@
 ## Notes
 
 - Proposer's double-check notes: fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky
-- Sodium (B27/D65): the proposer estimates about 1265 mg per serving from generic USDA data, not a product label. Most of it is from the previously frozen pollock (USDA 15066); fresh or untreated pollock is usually lower. E does not audit sodium. If the care team gives a sodium limit, check the labels on the broth, canned foods and fish.
+- Sodium (B27/D65/D67): the proposer estimates about 1265 mg per serving from generic USDA data, not a product label. The pollock (USDA 15066) is the largest single source, about 530 mg (42 %). Sodium varies by product, so check the labels on the fish, tamari and broth if the care team sets a limit. E does not audit sodium.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
