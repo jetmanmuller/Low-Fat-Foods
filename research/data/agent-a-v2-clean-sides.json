@@ -1,0 +1,143 @@
+[
+  {
+    "id": "ginger-carrot-zucchini-braise",
+    "name": "Ginger carrot and zucchini braise",
+    "group": "updated_v2_A62",
+    "category": "sides-and-salads",
+    "course": "snack",
+    "serves": 1,
+    "serving": "entire recipe, no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "11124",
+        "sr28_description": "Carrots, raw",
+        "grams": 100,
+        "fat_g_per_100g": 0.24
+      },
+      {
+        "ndb": "11477",
+        "sr28_description": "Squash, summer, zucchini, includes skin, raw",
+        "grams": 100,
+        "fat_g_per_100g": 0.32
+      },
+      {
+        "ndb": "11216",
+        "sr28_description": "Ginger root, raw",
+        "grams": 5,
+        "fat_g_per_100g": 0.75
+      },
+      {
+        "ndb": "14411",
+        "sr28_description": "Beverages, water, tap, drinking",
+        "grams": 100,
+        "fat_g_per_100g": 0.0
+      }
+    ],
+    "method": [
+      "Scrub and rinse whole carrot, zucchini and ginger. Dice and simmer with water until tender; serve the entire portion and cooking liquid."
+    ],
+    "double_check": [
+      "fresh ginger handling and product suitability"
+    ],
+    "source": "USDA SR28 generic estimate; not a product assay",
+    "estimated_total_fat_g_per_serving": 0.5975,
+    "estimated_saturated_fat_g_per_serving": 0.1311,
+    "estimated_cholesterol_mg_per_serving": 0.0,
+    "estimated_conservative_fat_g_per_serving": 0.5975
+  },
+  {
+    "id": "lime-sweet-potato-red-pepper",
+    "name": "Lime sweet potato and red pepper side",
+    "group": "updated_v2_A62",
+    "category": "sides-and-salads",
+    "course": "snack",
+    "serves": 1,
+    "serving": "entire recipe, no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "11507",
+        "sr28_description": "Sweet potato, raw, unprepared",
+        "grams": 150,
+        "fat_g_per_100g": 0.05
+      },
+      {
+        "ndb": "11821",
+        "sr28_description": "Peppers, sweet, red, raw",
+        "grams": 80,
+        "fat_g_per_100g": 0.3
+      },
+      {
+        "ndb": "09161",
+        "sr28_description": "Lime juice, canned or bottled, unsweetened",
+        "grams": 15,
+        "fat_g_per_100g": 0.23
+      },
+      {
+        "ndb": "14411",
+        "sr28_description": "Beverages, water, tap, drinking",
+        "grams": 140,
+        "fat_g_per_100g": 0.0
+      }
+    ],
+    "method": [
+      "Scrub and rinse sweet potato and red pepper, then dice. Simmer in water until tender, stir in commercially pasteurized bottled lime juice and heat through. Eat the whole portion including liquid."
+    ],
+    "double_check": [
+      "pasteurized lime juice and citrus tolerance"
+    ],
+    "source": "USDA SR28 generic estimate; not a product assay",
+    "estimated_total_fat_g_per_serving": 0.3495,
+    "estimated_saturated_fat_g_per_serving": 0.0525,
+    "estimated_cholesterol_mg_per_serving": 0.0,
+    "estimated_conservative_fat_g_per_serving": 0.3495
+  },
+  {
+    "id": "tomato-carrot-oregano-side",
+    "name": "Tomato carrot oregano side",
+    "group": "updated_v2_A62",
+    "category": "sides-and-salads",
+    "course": "snack",
+    "serves": 1,
+    "serving": "entire recipe, no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "11529",
+        "sr28_description": "Tomatoes, red, ripe, raw, year round average",
+        "grams": 150,
+        "fat_g_per_100g": 0.2
+      },
+      {
+        "ndb": "11124",
+        "sr28_description": "Carrots, raw",
+        "grams": 100,
+        "fat_g_per_100g": 0.24
+      },
+      {
+        "ndb": "02027",
+        "sr28_description": "Spices, oregano, dried",
+        "grams": 0.5,
+        "fat_g_per_100g": 4.28
+      },
+      {
+        "ndb": "14411",
+        "sr28_description": "Beverages, water, tap, drinking",
+        "grams": 100,
+        "fat_g_per_100g": 0.0
+      }
+    ],
+    "method": [
+      "Wash whole tomato and scrub carrot. Chop and simmer with oregano and water until tender; serve the entire portion including liquid."
+    ],
+    "double_check": [
+      "dried oregano handling and freshness"
+    ],
+    "source": "USDA SR28 generic estimate; not a product assay",
+    "estimated_total_fat_g_per_serving": 0.5614,
+    "estimated_saturated_fat_g_per_serving": 0.0868,
+    "estimated_cholesterol_mg_per_serving": 0.0,
+    "estimated_conservative_fat_g_per_serving": 0.5614
+  }
+]

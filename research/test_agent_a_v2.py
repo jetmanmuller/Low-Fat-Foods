@@ -17,6 +17,8 @@ class CandidateDataTests(unittest.TestCase):
             cls.recipes = json.load(f)
         with (ROOT / 'research/data/agent-a-v2-extra-recipes.json').open() as f:
             cls.recipes += json.load(f)
+        with (ROOT / 'research/data/agent-a-v2-clean-sides.json').open() as f:
+            cls.recipes += json.load(f)
         with (ROOT / 'audit/data/usda_sr28_fat.csv').open(newline='') as f:
             cls.foods = {r['ndb']: r for r in csv.DictReader(f)}
 
@@ -25,7 +27,7 @@ class CandidateDataTests(unittest.TestCase):
         for r in self.recipes:
             with self.subTest(recipe=r['id']):
                 self.assertIn(r['course'], {'meal', 'snack'})
-                self.assertIn(r['category'], {'mains', 'breakfast', 'snacks'})
+                self.assertIn(r['category'], {'mains', 'breakfast', 'snacks', 'sides-and-salads'})
                 self.assertGreater(r['serves'], 0)
                 self.assertTrue(r['double_check'])
                 self.assertTrue(r['method'])
