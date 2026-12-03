@@ -185,7 +185,7 @@ RECIPES = [
         course="meal",
     ),
     Recipe(
-        slug="cottage-cheese-and-pineapple-whole-wheat-toast-with-skim-mil", title="Cottage Cheese & Pineapple Whole-Wheat Toast with Skim Milk",
+        slug="cottage-cheese-and-pineapple-whole-wheat-toast-with-skim-milk", title="Cottage Cheese & Pineapple Whole-Wheat Toast with Skim Milk",
         category="breakfast", servings=1, serving_desc="1 toast + 1 cup milk",
         origin="Agent B (B17, v2)", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json",
         ingredients=[
@@ -352,7 +352,7 @@ RECIPES = [
         course="meal",
     ),
     Recipe(
-        slug="veggie-egg-white-omelet-with-english-muffin-jam-and-an-orang", title="Veggie Egg-White Omelet with English Muffin, Jam & an Orange",
+        slug="veggie-egg-white-omelet-with-english-muffin-jam-and-an-orange", title="Veggie Egg-White Omelet with English Muffin, Jam & an Orange",
         category="breakfast", servings=1, serving_desc="whole plate",
         origin="Agent B (B17, v2)", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json",
         ingredients=[
@@ -396,7 +396,7 @@ RECIPES = [
         course="meal",
     ),
     Recipe(
-        slug="pork-tenderloin-with-cinnamon-apples-and-roasted-red-potatoe", title="Pork Tenderloin with Cinnamon Apples & Roasted Red Potatoes",
+        slug="pork-tenderloin-with-cinnamon-apples-and-roasted-red-potatoes", title="Pork Tenderloin with Cinnamon Apples & Roasted Red Potatoes",
         category="mains", servings=1, serving_desc="whole plate",
         origin="Agent B (B17, v2)", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json",
         ingredients=[

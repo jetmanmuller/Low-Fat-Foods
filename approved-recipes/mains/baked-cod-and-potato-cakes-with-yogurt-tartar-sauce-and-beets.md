@@ -1,0 +1,87 @@
+# Baked Cod & Potato Cakes with Yogurt Tartar Sauce and Beets
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.352 g total fat** per serving · saturated fat 0.30 g · cholesterol 68.8 mg
+
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
+| **Servings** | 2 — 2 cakes + sauce + beets |
+| **One serving is** | 1/2 of the whole batch (≈ 559 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 1.64 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Proposed by** | Agent B (B20, v2) |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/9a3487b/research/data/agent-B-v2-recipes.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 10 oz Pacific cod fish (42%), 1/2 cup nonfat Greek yogurt (120 g) (17%), 1 1/2 cups canned (12%) |
+
+## Ingredients
+
+- 10 oz Pacific cod fish, cod (280 g) 🟡
+- 2 small russets potatoes, russet (300 g)
+- 2 large egg whites (66 g)
+- 1 1/4 cups (crushed) cereals ready-to-eat, kellogg (30 g)
+- 1/4 cup, minced onions, raw (40 g)
+- 2 tsp bottled lemon juice from concentrate, canned or bottled (10 g)
+- 1 tsp parsley, dried (0.5 g)
+- 1/4 tsp paprika (0.5 g)
+- 1/8 tsp salt, table (1 g)
+- 1/2 cup nonfat Greek yogurt (120 g) 🟡
+- 2 Tbsp sweet relish pickle relish, sweet (30 g)
+- 1 1/2 cups canned, drained beets, canned (240 g)
+
+## Method
+
+1. Scrub the produce under running water with a clean brush. Peel and cube the potatoes and boil them in a separate pot of plain water until tender. Drain (discarded) and mash.
+2. Poach the cod in barely simmering water (a separate pan, discarded) for 6–8 min, until it flakes and reaches 145 °F. Flake it into the potatoes.
+3. Mix in the egg whites, half the corn flakes (crushed), the onion, lemon juice, parsley, paprika and salt. Shape into 4 cakes, press into the rest of the crushed corn flakes, and bake on parchment at 425 °F for 18–20 min, turning once, until 160 °F inside.
+4. Stir the yogurt with the relish for the tartar sauce. Serve with the drained canned beets.
+
+## Label checks (when shopping)
+
+- **2 large egg whites (66 g)** — 100% egg whites — never whole eggs or yolk
+- **1 1/4 cups (crushed) cereals ready-to-eat** — plain corn flakes (not frosted/with nuts)
+- **2 Tbsp sweet relish pickle relish** — sweet pickle relish, 0 g fat, no oil
+
+## Notes
+
+- Proposer's double-check notes: fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky · nonfat Greek yogurt: live cultures (same question)
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 10 oz Pacific cod fish, cod (280 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+- 1/2 cup nonfat Greek yogurt (120 g) — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+
+Handling:
+
+- **Egg whites:** use whites labelled pasteurized (carton or pasteurized shell eggs) and cook until firm and 160 °F (71 °C), checked with a food thermometer where the food is thick enough. No raw batter or meringue tasting.
+- **Raw fish or shellfish:** keep it cold and separate; cook to 145 °F (63 °C) — fish until opaque and it flakes with a fork, shrimp and scallops until opaque and firm; wash hands and tools afterwards.
+- **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 10 oz Pacific cod fish, cod (280 g) | 280.0 | Fish, cod, Pacific, raw (may have been previously frozen) (`15019`) | 0.41 | 1.148 |
+| 2 small russets potatoes, russet (300 g) | 300.0 | Potatoes, russet, flesh and skin, raw (`11353`) | 0.08 | 0.240 |
+| 2 large egg whites (66 g) | 66.0 | Egg, white, raw, fresh (`01124`) | 0.17 | 0.112 |
+| 1 1/4 cups (crushed) cereals ready-to-eat, kellogg (30 g) | 30.0 | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (`08020`) | 0.40 | 0.120 |
+| 1/4 cup, minced onions, raw (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
+| 2 tsp bottled lemon juice from concentrate, canned or bottled (10 g) | 10.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.007 |
+| 1 tsp parsley, dried (0.5 g) | 0.5 | Spices, parsley, dried (`02029`) | 5.48 | 0.027 |
+| 1/4 tsp paprika (0.5 g) | 0.5 | Spices, paprika (`02028`) | 12.89 | 0.064 |
+| 1/8 tsp salt, table (1 g) | 1.0 | Salt, table (`02047`) | 0.00 | 0.000 |
+| 1/2 cup nonfat Greek yogurt (120 g) | 120.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.468 |
+| 2 Tbsp sweet relish pickle relish, sweet (30 g) | 30.0 | Pickle relish, sweet (`11945`) | 0.47 | 0.141 |
+| 1 1/2 cups canned, drained beets, canned (240 g) | 240.0 | Beets, canned, drained solids (`11084`) | 0.14 | 0.336 |
+| **Whole batch** | **1118** | | | **2.704** |
+| **Per serving (÷ 2)** | **≈ 559** | | | **1.352** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.
