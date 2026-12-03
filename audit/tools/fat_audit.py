@@ -561,9 +561,9 @@ SERVING_OVERRIDES = {
     "adzuki-bean-rice-bowl-pico": "1/4 of the batch: divide the beans, the rice and the pico each into 4 equal parts",
     "egg-white-garden-scramble": "1 plate (the whole recipe)",
     "smoky-split-pea-and-potato-soup-with-whole-wheat-pita": "1/2 of the cooked soup by weight + 1/2 pita (32 g) on the side",
-    "cucumber-chips-with-ranch": "1 cup cucumber + the quick yogurt-onion dip (about 1½ Tbsp)",
+    "cucumber-chips-with-ranch": "1 cup cucumber + all of the quick yogurt-onion dip",
     "no-oil-oven-fries-ketchup": "1/2 of the fries + 1/2 of the quick ketchup",
-    "fat-free-layered-bean-dip": "1/8 of the dip (about ⅓ cup) + 60 g carrot sticks",
+    "fat-free-layered-bean-dip": "1/8 of the layered dip + 1/8 of the steamed carrots (from 480 g raw)",
     "balsamic-citrus-vegetable-marinade": "1/6 of the mixed marinade (about 1 Tbsp, not a measured yield); the vegetables are counted separately",
 }
 

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | **Category** | Snacks — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 1 — 1 cup cucumber + the quick yogurt-onion dip (about 1½ Tbsp) |
+| **Servings** | 1 — 1 cup cucumber + all of the quick yogurt-onion dip |
 | **One serving is** | 1/1 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 0.77 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
@@ -23,10 +23,11 @@
 - 1 Tbsp plain nonfat yogurt (17 g) 🟡
 - 1 tsp fat-free sour cream (6 g) 🟡
 - pinch onion powder (0.25 g)
+- 1 tsp water for heating the onion powder (5 g)
 
 ## Method
 
-1. Wash the whole cucumber under running water, peel it, and slice into rounds . Stir the yogurt, sour cream and onion powder together into a quick dip (about 1½ Tbsp) and serve it with the cucumber. This is its own three-ingredient dip, not the full Skim-Yogurt Ranch recipe (A107/D74).
+1. Wash the whole cucumber under running water, peel it, and slice into rounds . Stir the onion powder into the 1 tsp water, microwave until bubbling (about 10 seconds) and cool. Then stir in the yogurt and sour cream to make a quick dip, and eat all of it with the cucumber. This is its own three-ingredient dip, not the full Skim-Yogurt Ranch recipe (A107/D74/D76).
 
 ## Label checks (when shopping)
 
@@ -37,6 +38,7 @@
 
 - Neutropenia: “1 cup slices cucumber, with peel (104 g)” → “1 cup slices cucumber, with peel (104 g)” (USDA `11206`).
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
+- User rules v2: added “1 tsp water for heating the onion powder (5 g)” (USDA `14411`).
 - User rules v2: retitled from “Cucumber 'Chips' with Skim Ranch”.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
@@ -49,8 +51,9 @@
 Handling:
 
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
-- **No-cook dish:** assemble it right before eating and eat it right away. Don't leave it out more than 2 hours (1 hour above 90 °F). Refrigerate any leftovers at once and eat them within 1 day; frozen treats stay frozen.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -60,8 +63,9 @@ Handling:
 | 1 Tbsp plain nonfat yogurt (17 g) | 17.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.031 |
 | 1 tsp fat-free sour cream (6 g) | 6 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
 | pinch onion powder (0.25 g) | 0.25 | Spices, onion powder (`02026`) | 1.04 | 0.003 |
-| **Whole batch** | **127** | | | **0.200** |
-| **Per serving (÷ 1)** | **≈ 127** raw input | | | **0.200** |
+| 1 tsp water for heating the onion powder (5 g) | 5 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **132** | | | **0.200** |
+| **Per serving (÷ 1)** | **≈ 132** raw input | | | **0.200** |
 
 *Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 

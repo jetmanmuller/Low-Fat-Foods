@@ -326,7 +326,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Warm Chili-Lime Pineapple Spears](snacks/chili-lime-pineapple-spears.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.182 g | 0.02 g | 0 mg | about 1 cup | Agent B (B18, v2) |
 | [Cooked Apple-Spearmint Lime Cup](snacks/cooked-apple-spearmint-lime-cup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.205 g | 0.03 g | 0 mg | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-S3-N |
 | [Quick-Pickled Cucumber & Carrot Ribbons](snacks/quick-pickled-cucumber-and-carrot-ribbons.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.213 g | 0.05 g | 0 mg | about 3/4 cup (1/2 of the batch) | Agent B (B18, v2) |
-| [Cucumber 'Chips' with Quick Yogurt-Onion Dip](snacks/cucumber-chips-with-ranch.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.230 g | 0.03 g | 1 mg | 1 cup cucumber + the quick yogurt-onion dip (about 1½ Tbsp) | Agent B (B3–B8) |
+| [Cucumber 'Chips' with Quick Yogurt-Onion Dip](snacks/cucumber-chips-with-ranch.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.230 g | 0.03 g | 1 mg | 1 cup cucumber + all of the quick yogurt-onion dip | Agent B (B3–B8) |
 | [Sweet-and-Sour Beet & Orange Cup](snacks/sweet-and-sour-beet-and-orange-cup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.252 g | 0.04 g | 0 mg | about 1 cup | Agent B (B18, v2) |
 | [Cooked Orange-Carrot-Ginger Purée](snacks/cooked-orange-carrot-ginger-puree.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.291 g | 0.04 g | 0 mg | 1 portion (whole recipe) | Agent C (C16, v6 cooked), C-S4-N |
 | [Skim Yogurt Peach Parfait with Corn Flakes](snacks/skim-yogurt-peach-parfait-corn-flakes.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.313 g | 0.16 g | 2 mg | 1 parfait | Agent B (B3–B8) |
@@ -335,7 +335,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Cucumber Sticks with Counted Lemon-Yogurt Dip](snacks/cucumber-sticks-with-counted-lemon-yogurt-dip.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.357 g | 0.18 g | 2 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-S2 |
 | [Peach-Ripple Greek Yogurt Cup](snacks/peach-ripple-yogurt-cup.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.424 g | 0.22 g | 9 mg | 1 bowl | Agent D (D2) (Recipe 3) |
 | [Corn Flake, Pretzel & Raisin Crunch Mix](snacks/corn-flake-pretzel-and-raisin-crunch-mix.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.426 g | 0.07 g | 0 mg | about 1 cup | Agent B (B18, v2) |
-| [Layered Bean Dip](snacks/fat-free-layered-bean-dip.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.484 g | 0.09 g | 1 mg | 1/8 of the dip (about ⅓ cup) + 60 g carrot sticks | Agent B (B2) |
+| [Layered Bean Dip](snacks/fat-free-layered-bean-dip.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.484 g | 0.09 g | 1 mg | 1/8 of the layered dip + 1/8 of the steamed carrots (from 480 g raw) | Agent B (B2) |
 | [Frozen Grapes & Mango Cup](snacks/frozen-grapes-and-mango-cup.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.570 g | 0.16 g | 0 mg | 1 1/2 cups | Agent B (B3–B8) |
 | [Garlic-Tomato Matzo](snacks/garlic-tomato-matzo.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.576 g | 0.09 g | ? mg | 1 board | Agent B (B18, v2) |
 | [Egg-White Potato Tomato Bowl](snacks/egg-white-potato-tomato-bowl.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.590 g | 0.07 g | 0 mg | entire recipe; no extras | Agent A (A51–A53, v2), egg-white-potato-tomato-bowl |

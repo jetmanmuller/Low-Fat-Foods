@@ -416,7 +416,7 @@
   "notes": [],
   "add_ingredients": [
    [
-    "480 g carrot sticks for dipping (60 g per serving)",
+    "480 g raw carrots, weighed peeled before steaming (1/8 per serving)",
     "11124",
     480
    ]
@@ -424,7 +424,7 @@
   "step_edits": [
    [
     "Serve with steamed, chilled carrot and green-bean sticks. Raw dippers only if the care team allows washed raw produce; never raw bell pepper.",
-    "Serve each portion with 60 g carrot sticks (counted in the audit). Scrub and peel the carrots, steam them over boiling water for 4–5 min (the water is poured off and not counted), then chill. Any other dipper is extra and needs its own count (A107)."
+    "For the dippers, scrub and peel the carrots, weigh 480 g raw, cut into sticks and steam them all over boiling water for 4–5 min (the water is poured off and not counted), then chill. Divide the cooked carrots into 8 equal portions by weight (the cooked weight need not be 60 g). Serve 1/8 of the layered dip, keeping the layers even, with 1/8 of the carrots. Any other dipper is extra and needs its own count (A107/A111/D76)."
    ]
   ]
  },
@@ -452,10 +452,17 @@
   "step_edits": [
    [
     "and serve with 2 Tbsp of the Skim-Yogurt Ranch above. That is the yogurt and sour-cream portion of one serving.",
-    ". Stir the yogurt, sour cream and onion powder together into a quick dip (about 1½ Tbsp) and serve it with the cucumber. This is its own three-ingredient dip, not the full Skim-Yogurt Ranch recipe (A107/D74)."
+    ". Stir the onion powder into the 1 tsp water, microwave until bubbling (about 10 seconds) and cool. Then stir in the yogurt and sour cream to make a quick dip, and eat all of it with the cucumber. This is its own three-ingredient dip, not the full Skim-Yogurt Ranch recipe (A107/D74/D76)."
    ]
   ],
-  "title": "Cucumber 'Chips' with Quick Yogurt-Onion Dip"
+  "title": "Cucumber 'Chips' with Quick Yogurt-Onion Dip",
+  "add_ingredients": [
+   [
+    "1 tsp water for heating the onion powder (5 g)",
+    "14411",
+    5
+   ]
+  ]
  },
  "no-oil-oven-fries-ketchup": {
   "text": [

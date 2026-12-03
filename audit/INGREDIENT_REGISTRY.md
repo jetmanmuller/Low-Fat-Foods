@@ -13,7 +13,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.00 | 0.000 | Soup, chicken broth, less/reduced sodium, ready to serve | `06183` | 12 |
 | 0.00 | 0.002 | Beverages, tea, black, brewed, prepared with tap water | `14355` | 2 |
 | 0.00 | 0.000 | Beverages, water, bottled, PERRIER | `14384` | 2 |
-| 0.00 | 0.000 | Beverages, water, tap, drinking | `14411` | 159 |
+| 0.00 | 0.000 | Beverages, water, tap, drinking | `14411` | 160 |
 | 0.00 | 0.000 | Beverages, water, tap, municipal | `14429` | 82 |
 | 0.00 | 0.000 | Leavening agents, baking powder, double-acting, straight phosphate | `18370` | 3 |
 | 0.00 | 0.000 | Leavening agents, baking soda | `18372` | 1 |
