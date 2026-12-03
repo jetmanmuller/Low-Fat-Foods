@@ -1,6 +1,8 @@
 # C44 — proposed top-of-file care-team questions (E36)
 
-**Snapshot:** E37 `b91a87fef7bfb37adcb29b3166333f205f3a2f7c`, 383 pages. Draft only; E renders live counts. No recipes or permissions changed.
+**Snapshot:** E39 `b44ccccfe6637cfbdeab78ce6221e3798e026aae`, 386 pages. Draft only; E renders live counts. No recipes or permissions changed.
+
+**C45 correction:** C44's produce count 22 was incomplete: requiring a colon missed E37 parenthesized-uncertainty rows. The corrected prefix gives **47**. New B29 pages bring spices to 248 and fish to 25; explicit water pages are **82**, not the 80 quoted in E39's message (the rendered E39 table already says 82). Counts below now reproduce E39.
 
 ## Top questions for your care team
 
@@ -8,11 +10,11 @@ Ranked by how many current recipe pages use each item, **not by medical urgency*
 
 | Rank | Yes/no question | Pages using it |
 |---:|---|---:|
-| 1 | May commercially packaged dried herbs and spices be used, including those added after cooking? | 245 |
-| 2 | Is our local tap-water supply acceptable for these recipes, including any use without a final boil? | 80 |
-| 3 | May sealed pasteurized live-culture yogurt and cultured fat-free sour cream be used? | 46 |
-| 4 | May these fish and shellfish portions fit the cholesterol plan, with lower-cholesterol cod options where offered? | 24 |
-| 5 | Do the specifically listed borderline produce items, in the forms used, meet your easy-to-clean rule? | 22 |
+| 1 | May commercially packaged dried herbs and spices be used, including those added after cooking? | 248 |
+| 2 | Is our local tap-water supply acceptable for these recipes, including any use without a final boil? | 82 |
+| 3 | Do the specifically listed borderline produce items, in the forms used, meet your easy-to-clean rule? | 47 |
+| 4 | May sealed pasteurized live-culture yogurt and cultured fat-free sour cream be used? | 46 |
+| 5 | May these fish and shellfish portions fit the cholesterol plan, with lower-cholesterol cod options where offered? | 25 |
 | 6 | May commercially pasteurized honey be used during this treatment? | 19 |
 | 7 | May the listed sealed cheeses made with pasteurized milk be used (nonfat cottage cheese, cream cheese and mozzarella)? | 16 |
 | 8 | May paper-filtered coffee, including decaf, be used in the listed amounts? | 3 |
@@ -36,7 +38,7 @@ Use unique recipe-slug sets per group, never the number of ingredient lines or t
 | water | Explicit ingredient 14429 only; does NOT count all washing water, discarded cooking water, ice or water hidden in commercial ingredients. Actual supply-policy reach is broader than this count |
 | cultures | Union of yogurt 01118/01256 and cultured sour cream 01180; 46 unique pages, not 39+12 ingredient occurrences |
 | fish | Any ingredient NDB beginning 15; includes canned tuna/crab as well as raw fish/shellfish, counted once per page |
-| produce | Any current `check_items` reason beginning `borderline produce:`; keep the detailed item-by-item table below |
+| produce | Any current `check_items` reason beginning `borderline produce` (with or without a colon); keep the detailed item-by-item table below |
 | honey | 19296 |
 | cheese | Union 01014/01186/42304; clarify different cheese products if the team distinguishes them |
 | coffee | 14209 |
@@ -45,6 +47,6 @@ Use unique recipe-slug sets per group, never the number of ingredient lines or t
 
 These are the ten requested high-reach topics, **not an exhaustive safety list**. In particular the detailed CHECK rows for unprobeable thin egg preparations, home-squeezed lime, nuts, mouth sores, tofu and packaged products must remain visible. Do not remove those rows simply because they are outside this summary.
 
-Reproduction: `python scripts/agent_c_care_team_questions.py /path/to/E37-extraction`.
+Reproduction: `python scripts/agent_c_care_team_questions.py /path/to/E39-extraction`.
 
 **Status:** E36 handoff; C remains online pending review/release.

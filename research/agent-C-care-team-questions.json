@@ -1,10 +1,10 @@
 {
-  "recipe_count": 383,
+  "recipe_count": 386,
   "questions": [
     {
       "id": "spices",
       "question": "May commercially packaged dried herbs and spices be used, including those added after cooking?",
-      "page_count": 245,
+      "page_count": 248,
       "slugs": [
         "ada-fruit-sweetened-bbq-sauce",
         "adzuki-bean-rice-bowl-pico",
@@ -28,6 +28,7 @@
         "banana-whole-wheat-mug-muffin-with-a-skim-latte",
         "basil-tomatoes",
         "basil-tomatoes-over-rice",
+        "beans-on-whole-wheat-toast-with-an-egg-white-scramble-and-warm-tomato",
         "beet-tomato-balsamic-salad",
         "black-bean-and-egg-white-enchilada-bake",
         "black-bean-and-sweet-potato-corn-tortilla-tacos",
@@ -63,6 +64,7 @@
         "cinnamon-raisin-rice-pudding",
         "cinnamon-roasted-butternut-squash",
         "cinnamon-sugar-air-popped-popcorn",
+        "cod-kedgeree",
         "cooked-apple-spearmint-lime-cup",
         "cooked-cucumber-radish-spearmint-side",
         "corn-flake-pretzel-and-raisin-crunch-mix",
@@ -238,6 +240,7 @@
         "warm-cucumber-dill-skim-rice-noodles",
         "warm-cucumber-mint-skim-soup",
         "warm-paprika-chickpea-bites",
+        "warm-pearled-barley-breakfast-porridge-with-apple-cinnamon-and-skim-milk",
         "warm-pumpkin-couscous-dessert-cups",
         "watermelon-cucumber-mint-salsa",
         "white-bean-and-carrot-cassoulet-style-bake",
@@ -257,7 +260,7 @@
     {
       "id": "water",
       "question": "Is our local tap-water supply acceptable for these recipes, including any use without a final boil?",
-      "page_count": 80,
+      "page_count": 82,
       "slugs": [
         "adzuki-green-chile-vegetable-chili",
         "apple-raisin-oat-porridge-with-greek-yogurt",
@@ -278,6 +281,7 @@
         "cinnamon-applesauce",
         "cinnamon-molasses-baked-apples",
         "cinnamon-sugar-air-popped-popcorn",
+        "cod-kedgeree",
         "crab-and-pea-fried-rice",
         "cranberry-glazed-baked-pears",
         "cream-of-rice-stewed-prunes",
@@ -336,11 +340,67 @@
         "vegetable-fried-rice-egg-whites",
         "vegetable-shepherds-pie-with-skim-mashed-potato-top",
         "veggie-egg-white-omelet-with-english-muffin-jam-and-an-orange",
+        "warm-pearled-barley-breakfast-porridge-with-apple-cinnamon-and-skim-milk",
         "warm-pineapple-tapioca",
         "watermelon-agua-fresca",
         "wild-rice-apple-stuffing"
       ],
       "rank": 2
+    },
+    {
+      "id": "produce",
+      "question": "Do the specifically listed borderline produce items, in the forms used, meet your easy-to-clean rule?",
+      "page_count": 47,
+      "slugs": [
+        "asparagus-turnip-soup",
+        "asparagus-white-bean-potato-bowl",
+        "baked-egg-white-foo-young-with-ginger-gravy",
+        "braised-cabbage-and-onion",
+        "cabbage-green-bean-soup",
+        "cabbage-mushroom-parsley",
+        "cabbage-white-bean-soup",
+        "cajun-no-roux-okra-soup",
+        "cellophane-noodle-vegetable-stir-fry",
+        "chicken-noodle-soup",
+        "cold-soba-noodle-salad-with-cucumber-and-ginger",
+        "creamy-potato-leek-soup",
+        "creamy-potato-salad",
+        "creamy-skim-yogurt-coleslaw",
+        "fat-free-layered-bean-dip",
+        "frozen-grapes-and-mango-cup",
+        "ginger-chicken-rice-congee",
+        "ginger-mushroom-cabbage-soup",
+        "ginger-soy-vegetable-rice-bowl",
+        "ginger-white-bean-cabbage-soup",
+        "green-chile-cucumber-salsa-verde",
+        "hot-and-sour-soup-egg-white-ribbons",
+        "lebanese-lentil-lemon-cabbage-soup",
+        "lemon-garlic-green-beans",
+        "lemon-zest-steamed-asparagus",
+        "lentil-carrot-cabbage-soup",
+        "lentil-vegetable-soup",
+        "loaded-baked-potato",
+        "meatless-borscht",
+        "mild-potato-and-green-bean-curry",
+        "rice-adzuki-stuffed-cabbage-rolls",
+        "rice-noodle-vegetable-pho-style-soup",
+        "rice-noodle-vegetable-stir-fry",
+        "savory-rice-congee-with-ginger-and-scallion",
+        "simmered-daikon-ginger-scallion",
+        "southern-okra-tomato-stew",
+        "sweet-potato-kidney-bean-stew",
+        "tomato-garlic-green-beans",
+        "vegetable-fried-rice-egg-whites",
+        "vegetable-shepherds-pie-with-skim-mashed-potato-top",
+        "warm-cabbage-cucumber-tomato-cilantro-lime",
+        "watermelon-agua-fresca",
+        "watermelon-cucumber-mint-salsa",
+        "watermelon-lime-granita",
+        "watermelon-lime-ice",
+        "white-bean-potato-celery-soup",
+        "wild-rice-apple-stuffing"
+      ],
+      "rank": 3
     },
     {
       "id": "cultures",
@@ -394,24 +454,25 @@
         "whole-wheat-egg-white-pancakes-with-greek-yogurt-and-pears",
         "whole-wheat-pita-egg-white-pocket-with-cucumber-yogurt-sauce"
       ],
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "fish",
       "question": "May these fish and shellfish portions fit the cholesterol plan, with lower-cholesterol cod options where offered?",
-      "page_count": 24,
+      "page_count": 25,
       "slugs": [
         "alaska-pollock-and-sweet-corn-chowder",
         "baked-cod-and-potato-cakes-with-yogurt-tartar-sauce-and-beets",
         "baked-cod-tacos-with-cucumber-tomato-salsa",
         "blackened-pollock-with-rice-and-sweet-corn",
+        "cod-kedgeree",
         "cod-kidney-bean-and-potato-bowl",
         "cod-potatoes-and-zucchini",
         "cod-with-couscous-carrot-and-red-pepper",
         "crab-and-pea-fried-rice",
         "garlic-shrimp-marinara-spaghetti",
         "ginger-scallop-and-vegetable-rice",
-        "ginger-steamed-pollock-with-rice-noodles-and-carrot-zucchini",
+        "ginger-steamed-pollock-with-rice-noodles-and-carrot-zucchini-ribbons",
         "lemon-dill-baked-cod-with-roasted-potatoes-and-green-beans",
         "lemon-pacific-cod-over-soft-polenta-with-eggplant-tomato-stew",
         "mediterranean-haddock-with-tomatoes-capers-and-red-potatoes",
@@ -425,36 +486,6 @@
         "tuna-pasta-salad-with-lemon-dill-greek-yogurt-dressing",
         "tuna-tomato-potato-zucchini-plate",
         "tuna-tomato-zucchini-pasta"
-      ],
-      "rank": 4
-    },
-    {
-      "id": "produce",
-      "question": "Do the specifically listed borderline produce items, in the forms used, meet your easy-to-clean rule?",
-      "page_count": 22,
-      "slugs": [
-        "cabbage-green-bean-soup",
-        "cajun-no-roux-okra-soup",
-        "cellophane-noodle-vegetable-stir-fry",
-        "chicken-noodle-soup",
-        "creamy-potato-leek-soup",
-        "creamy-potato-salad",
-        "frozen-grapes-and-mango-cup",
-        "ginger-soy-vegetable-rice-bowl",
-        "lemon-garlic-green-beans",
-        "lentil-vegetable-soup",
-        "mild-potato-and-green-bean-curry",
-        "rice-noodle-vegetable-pho-style-soup",
-        "rice-noodle-vegetable-stir-fry",
-        "southern-okra-tomato-stew",
-        "tomato-garlic-green-beans",
-        "vegetable-shepherds-pie-with-skim-mashed-potato-top",
-        "watermelon-agua-fresca",
-        "watermelon-cucumber-mint-salsa",
-        "watermelon-lime-granita",
-        "watermelon-lime-ice",
-        "white-bean-potato-celery-soup",
-        "wild-rice-apple-stuffing"
       ],
       "rank": 5
     },
@@ -543,5 +574,5 @@
       "rank": 10
     }
   ],
-  "snapshot": "b91a87fef7bfb37adcb29b3166333f205f3a2f7c"
+  "snapshot": "b44ccccfe6637cfbdeab78ce6221e3798e026aae"
 }

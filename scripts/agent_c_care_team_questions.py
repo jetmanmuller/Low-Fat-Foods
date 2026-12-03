@@ -5,6 +5,11 @@ import sys
 from pathlib import Path
 
 
+def is_borderline_reason(reason):
+    """Include both colon and parenthesized-uncertainty CHECK wordings."""
+    return reason.lower().startswith('borderline produce')
+
+
 def questions(snapshot):
     root = Path(snapshot).resolve()
     sys.path.insert(0, str(root / 'audit/tools'))
@@ -33,7 +38,7 @@ def questions(snapshot):
             'spices': any(e.usda()[n]['desc'].lower().startswith('spices,') or n == '02066' for n in ids),
             'water': '14429' in ids,
             'cultures': bool(ids & {'01118', '01256', '01180'}),
-            'produce': any(why.startswith('borderline produce:') for why in reasons),
+            'produce': any(is_borderline_reason(why) for why in reasons),
             'fish': any(n.startswith('15') for n in ids),
             'honey': '19296' in ids,
             'cheese': bool(ids & {'01014', '01186', '42304'}),

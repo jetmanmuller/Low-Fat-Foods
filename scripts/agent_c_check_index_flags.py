@@ -28,7 +28,9 @@ def check(snapshot):
         slug = re.search(r'\]\([^/]+/([^/]+)\.md\)', cols[0]).group(1)
         assert slug not in rows, slug
         rows[slug] = cols
-    assert len(approved) == len(rows) == reference['recipe_count'] == 379
+    # Later E snapshots can add pages; compare every live row, not the old count.
+    assert len(approved) == len(rows)
+    assert len(rows) >= reference['recipe_count']
     result = {'rows_checked': len(rows), 'cholesterol_flags': [], 'saturated_fat_flags': [],
               'unknown_cholesterol': 0, 'unknown_saturated_fat': 0}
     for recipe in approved:
