@@ -52,7 +52,7 @@
 Handling:
 
 - **Egg whites:** use whites labelled pasteurized (carton or pasteurized shell eggs) and cook until firm and 160 °F (71 °C), checked with a food thermometer where the food is thick enough. No raw batter or meringue tasting.
-- **Canadian bacon (cured meat):** heat until steaming hot, 165 °F (74 °C), right before eating; many neutropenic diets do not allow cold deli or cured meats.
+- **Canadian bacon or ham (cured meat):** heat until steaming hot, 165 °F (74 °C), right before eating; many neutropenic diets do not allow cold deli or cured meats.
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.

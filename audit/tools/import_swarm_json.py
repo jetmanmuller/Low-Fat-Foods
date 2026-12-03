@@ -162,7 +162,7 @@ V2_NAMES = {
     "09254": "canned pears in juice (with juice)", "19806": "air-popped popcorn, unsalted (weighed popped)",
     "16358": "canned chickpeas, drained (weighed after draining)", "11172": "canned whole-kernel corn, drained (weighed after draining)",
     "11821": "red bell pepper", "02028": "paprika", "02020": "garlic powder", "09161": "bottled pasteurized lime juice",
-    "02027": "dried oregano",
+    "02027": "dried oregano", "15066": "Alaska pollock (raw weight)",
 }
 
 

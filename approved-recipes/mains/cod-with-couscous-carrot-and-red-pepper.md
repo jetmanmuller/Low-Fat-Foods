@@ -1,0 +1,65 @@
+# Cod with Couscous, Carrot and Red Pepper
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.021 g total fat** per serving · saturated fat 0.35 g · cholesterol 68.8 mg
+
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
+| **Servings** | 1 — entire recipe, no extras |
+| **One serving is** | 1/1 of the whole batch (≈ 725 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.98 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Proposed by** | Agent A (A66/A67, v2), cod-couscous-carrot-pepper |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/dbe6fa1/research/data/agent-a-v2-fish-meals.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 160 g Atlantic cod (raw weight) (53%), 60 g couscous (19%), 100 g red bell pepper (15%) |
+
+## Ingredients
+
+- 160 g Atlantic cod (raw weight) 🟡
+- 60 g couscous, dry
+- 100 g carrot
+- 100 g red bell pepper
+- 5 g garlic, peeled
+- 300 g water
+
+## Method
+
+1. Scrub and wash whole carrot and pepper, chop and simmer with garlic in some of the measured water until tender. Bring remaining measured water to a boil, add dry couscous, cover and let stand as the package directs. Bake cod separately until 145 F in its thickest part, measured by thermometer. Serve all fish, couscous, vegetables and cooking liquid.
+
+## Notes
+
+- Proposer's double-check notes: fish handling and specific product fat · wheat allergy and couscous product
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 160 g Atlantic cod (raw weight) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+
+Handling:
+
+- **Raw fish or shellfish:** keep it cold and separate; cook to 145 °F (63 °C) — fish until opaque and it flakes with a fork, shrimp and scallops until opaque and firm; wash hands and tools afterwards.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 160 g Atlantic cod (raw weight) | 160.0 | Fish, cod, Atlantic, raw (`15015`) | 0.67 | 1.072 |
+| 60 g couscous, dry | 60.0 | Couscous, dry (`20028`) | 0.64 | 0.384 |
+| 100 g carrot | 100.0 | Carrots, raw (`11124`) | 0.24 | 0.240 |
+| 100 g red bell pepper | 100.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.300 |
+| 5 g garlic, peeled | 5.0 | Garlic, raw (`11215`) | 0.50 | 0.025 |
+| 300 g water | 300.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **725** | | | **2.021** |
+| **Per serving (÷ 1)** | **≈ 725** | | | **2.021** |
+
+**Cooked/dry cross-check:** 2.021 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

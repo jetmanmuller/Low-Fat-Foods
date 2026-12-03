@@ -53,3 +53,5 @@ ndb,description,rule,reason
 10130,"Canadian bacon, unprepared",CHECK,other ingredient: cured meat (pork) — cholesterol and sodium; some neutropenic diets restrict deli/cured meats even when heated
 15149,"Crustaceans, shrimp, raw",CHECK,other ingredient: shrimp is high in dietary cholesterol (≈ 190 mg/100 g raw) even though it is low in fat
 16390,"Peanuts, all types, dry-roasted, without salt",CHECK,other ingredient: peanuts — some neutropenic diets restrict nuts and peanuts; roasted shelled packaged; peanut allergy
+07977,"Ham, smoked, extra lean, low sodium",CHECK,other ingredient: cured/deli-style ham — cholesterol and sodium; some neutropenic diets restrict deli or cured meats even when heated
+15141,"Crustaceans, crab, blue, canned",CHECK,other ingredient: canned crab — cholesterol (about 90 mg per 100 g) and high sodium

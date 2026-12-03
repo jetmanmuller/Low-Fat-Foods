@@ -1,0 +1,61 @@
+# Pollock, Sweet Potato and Tomato Plate
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.167 g total fat** per serving · saturated fat 0.32 g · cholesterol 78.2 mg
+
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
+| **Servings** | 1 — entire recipe, no extras |
+| **One serving is** | 1/1 of the whole batch (≈ 810 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 1.83 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Proposed by** | Agent A (A66/A67, v2), pollock-sweet-potato-tomato-plate |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/dbe6fa1/research/data/agent-a-v2-fish-meals.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 170 g Alaska pollock (raw weight) (60%), 150 g tomato (26%), 240 g sweet potato (raw weight) (10%) |
+
+## Ingredients
+
+- 170 g Alaska pollock (raw weight) 🟡
+- 240 g sweet potato (raw weight)
+- 150 g tomato
+- 50 g onion, peeled
+- 200 g water
+
+## Method
+
+1. Scrub and rinse whole sweet potato and tomato, dice and simmer with chopped onion until tender. Bake Alaska pollock separately to 145 F in the thickest part, measured by thermometer; serve with all the vegetables and cooking liquid.
+
+## Notes
+
+- Proposer's double-check notes: fish handling, species and product fat · onion tolerance
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 170 g Alaska pollock (raw weight) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+
+Handling:
+
+- **Raw fish or shellfish:** keep it cold and separate; cook to 145 °F (63 °C) — fish until opaque and it flakes with a fork, shrimp and scallops until opaque and firm; wash hands and tools afterwards.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 170 g Alaska pollock (raw weight) | 170.0 | Fish, pollock, Alaska, raw (may have been previously frozen) (`15066`) | 0.41 | 0.697 |
+| 240 g sweet potato (raw weight) | 240.0 | Sweet potato, raw, unprepared (`11507`) | 0.05 | 0.120 |
+| 150 g tomato | 150.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.300 |
+| 50 g onion, peeled | 50.0 | Onions, raw (`11282`) | 0.10 | 0.050 |
+| 200 g water | 200.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **810** | | | **1.167** |
+| **Per serving (÷ 1)** | **≈ 810** | | | **1.167** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.
