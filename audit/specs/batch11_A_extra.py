@@ -1,0 +1,80 @@
+"""Auto-imported from Agent A (A62, v2) JSON (https://github.com/jetmanmuller/Low-Fat-Foods/blob/6454a85/research/data/agent-a-v2-extra-recipes.json) by audit/tools/import_swarm_json.py,
+then reviewed by Agent E. Fat values are re-derived from USDA by the engine."""
+
+RECIPES = [
+    Recipe(
+        slug="shrimp-sweet-corn-and-tomato-rice", title="Shrimp, Sweet Corn and Tomato Rice",
+        category="mains", servings=1, serving_desc="entire recipe, no extras",
+        origin="Agent A (A62, v2), shrimp-corn-tomato-rice", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/6454a85/research/data/agent-a-v2-extra-recipes.json",
+        ingredients=[
+            I("90 g peeled raw shrimp", "15149", 90),
+            I("45 g white long-grain rice (dry)", "20044", 45),
+            I("100 g canned sweet corn, weighed WITH its liquid", "11170", 100),
+            I("100 g tomato", "11529", 100),
+            I("5 g garlic, peeled", "11215", 5),
+            I("350 g water", "14411", 350),
+        ],
+        steps=["Cook rice completely in water; simmer corn, tomatoes and garlic until hot. Cook shrimp separately until flesh is pearly and opaque, then stir in; eat the entire recipe."],
+        notes=["Proposer's double-check notes: shellfish allergy and cholesterol · raw shrimp handling and specific product fat · canned corn and sodium"],
+        course="meal",
+    ),
+    Recipe(
+        slug="succotash-potato-and-egg-white-bowl", title="Succotash Potato and Egg-White Bowl",
+        category="mains", servings=1, serving_desc="entire recipe, no extras",
+        origin="Agent A (A62, v2), succotash-potato-egg-white-bowl", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/6454a85/research/data/agent-a-v2-extra-recipes.json",
+        ingredients=[
+            I("200 g canned succotash (corn and limas), weighed WITH its liquid", "11499", 200),
+            I("250 g potato with skin (raw weight)", "11352", 250),
+            I("180 g egg whites (raw weight)", "01124", 180, label="100% egg whites — never whole eggs or yolk"),
+            I("50 g onion, peeled", "11282", 50),
+            I("250 g water", "14411", 250),
+        ],
+        steps=["Simmer diced potato and onion in water until tender. Add the entire measured canned succotash including its liquid; heat through. Stir in pasteurized liquid egg whites and cook until the dish reaches 160 F throughout, using a food thermometer."],
+        notes=["Proposer's double-check notes: canned succotash product and sodium · pasteurized egg-white product and safe cooking"],
+        course="meal",
+    ),
+    # SKIPPED "Hominy lentil and carrot stew": held at A62 request: SR28 20030 does not say whether the hominy is drained or with liquid; resubmit with a matched form
+    Recipe(
+        slug="cod-kidney-bean-and-potato-bowl", title="Cod Kidney-Bean and Potato Bowl",
+        category="mains", servings=1, serving_desc="entire recipe, no extras",
+        origin="Agent A (A62, v2), cod-kidney-bean-potato-bowl", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/6454a85/research/data/agent-a-v2-extra-recipes.json",
+        ingredients=[
+            I("140 g Atlantic cod (raw weight)", "15015", 140),
+            I("150 g canned red kidney beans, weighed WITH their liquid", "16034", 150),
+            I("200 g potato with skin (raw weight)", "11352", 200),
+            I("120 g tomato", "11529", 120),
+            I("5 g garlic, peeled", "11215", 5),
+            I("220 g water", "14411", 220),
+        ],
+        steps=["Simmer diced potato, tomato and garlic until tender; add the measured canned kidney beans and liquid and heat through. Bake raw cod separately until its thickest part reaches 145 F; add all fish to the vegetables."],
+        notes=["Proposer's double-check notes: cod product and fish handling · canned kidney beans and liquid, product fat and sodium"],
+        course="meal",
+    ),
+    Recipe(
+        slug="warm-corn-tomato-cup", title="Warm Corn-Tomato Cup",
+        category="snacks", servings=1, serving_desc="entire recipe, no extras",
+        origin="Agent A (A62, v2), warm-corn-tomato-cup", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/6454a85/research/data/agent-a-v2-extra-recipes.json",
+        ingredients=[
+            I("80 g canned sweet corn, weighed WITH its liquid", "11170", 80),
+            I("100 g tomato", "11529", 100),
+            I("30 g onion, peeled", "11282", 30),
+            I("100 g water", "14411", 100),
+        ],
+        steps=["Simmer diced tomato and onion with water until tender; add the measured canned corn including liquid and bring to a simmer. Eat the entire cup."],
+        notes=["Proposer's double-check notes: canned corn with liquid, product fat and sodium"],
+        course="snack",
+    ),
+    Recipe(
+        slug="plain-rice-cakes-with-warm-canned-pear", title="Plain Rice Cakes with Warm Canned Pear",
+        category="snacks", servings=1, serving_desc="entire recipe, no extras",
+        origin="Agent A (A62, v2), rice-cakes-warm-pear", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/6454a85/research/data/agent-a-v2-extra-recipes.json",
+        ingredients=[
+            I("18 g plain unsalted brown-rice cakes", "19816", 18),
+            I("150 g canned pears in juice (with juice)", "09254", 150, label="pears packed in 100% juice, 0 g fat"),
+            I("0.2 g ground cinnamon", "02010", 0.2),
+        ],
+        steps=["Warm the measured canned pears including all measured juice with cinnamon. Spoon the fruit and juice over the plain unsalted rice cakes and eat the entire amount immediately."],
+        notes=["Proposer's double-check notes: rice cake formulation and product fat · canned pears with juice, sugar content"],
+        course="snack",
+    ),
+]

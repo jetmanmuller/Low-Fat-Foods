@@ -1,25 +1,23 @@
 # Tuna Tomato Potato Zucchini Plate
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `a3929f9`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `ec213b0`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.869 g total fat** per serving · saturated fat 0.55 g · cholesterol 36.0 mg
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.869 g total fat** per serving · saturated fat 0.42 g · cholesterol 36.0 mg
 
 **Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
-
-> ⚠️ **Near the limit** (2.869 of 3 g). Measure portions and add nothing extra.
 
 | | |
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 1 — entire recipe; no extras |
-| **One serving is** | 1/1 of the whole batch (≈ 771 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 0.13 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **One serving is** | 1/1 of the whole batch (≈ 770 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 1.13 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent A (A51–A53, v2), tuna-tomato-potato-zucchini |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/68a9e45e-low-fat-foods/research/data/agent-a-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 g olive oil (35%), 100 g canned light tuna in water (33%), 120 g zucchini (raw weight) (13%) |
+| **Biggest fat contributors** | 100 g canned light tuna in water (51%), 120 g zucchini (raw weight) (21%), 150 g tomato (16%) |
 
 ## Ingredients
 
@@ -27,17 +25,20 @@
 - 250 g potato with skin (raw weight)
 - 150 g tomato
 - 120 g zucchini (raw weight)
-- 1 g olive oil, weighed
 - 150 g water
 
 ## Method
 
-1. Simmer diced potato and zucchini in measured water until tender; gently warm drained canned tuna and tomato with exactly 1 g olive oil, and combine. Eat the full dish.
+1. Simmer diced potato and zucchini in measured water until tender; gently warm the drained canned tuna and tomato in a nonstick pan (no oil), and combine. Eat the full dish.
+
+## Auditor changes vs. the submitted version
+
+- Auditor (A63): dropped the 1 g olive oil to leave margin for brand variation in tuna fat. A rounded '1 g' label can mean up to 1.33 g in 100 g of drained tuna.
 
 ## Notes
 
 - Proposer's double-check notes: canned tuna mercury and sodium; product actual fat · 1 g oil must be accurately weighed; raw tuna is not implied
-- Tuna fat varies by brand (A55): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g. The audit uses the SR28 average, 0.96 g/100 g. Choose a can whose label lists ≤ 1 g fat per can and weigh the drained tuna. Labels are rounded, so this keeps a margin rather than proving the total.
+- Tuna fat varies by brand (A55/A63): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g, and labels are rounded (a '1 g' label can mean up to about 1.3 g in 100 g). The audit uses the SR28 average of 0.96 g/100 g, and the portion was reduced so the plate stays under 3 g even at that worst case. For a strict total, use the brand's unrounded data (ask the maker) and recompute.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -60,9 +61,8 @@ Handling:
 | 250 g potato with skin (raw weight) | 250.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.225 |
 | 150 g tomato | 150.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.300 |
 | 120 g zucchini (raw weight) | 120.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.384 |
-| 1 g olive oil, weighed | 1.0 | Oil, olive, salad or cooking (`04053`) | 100.00 | 1.000 |
 | 150 g water | 150.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| **Whole batch** | **771** | | | **2.869** |
-| **Per serving (÷ 1)** | **≈ 771** | | | **2.869** |
+| **Whole batch** | **770** | | | **1.869** |
+| **Per serving (÷ 1)** | **≈ 770** | | | **1.869** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

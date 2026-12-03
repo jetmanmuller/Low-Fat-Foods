@@ -156,6 +156,13 @@ V2_NAMES = {
     "18371": "low-sodium baking powder", "19165": "unsweetened cocoa powder", "19335": "granulated sugar",
     "20027": "cornstarch", "20044": "white long-grain rice (dry)", "20081": "all-purpose flour",
     "20120": "dry pasta",
+    "15149": "peeled raw shrimp", "11170": "canned sweet corn, weighed WITH its liquid",
+    "11499": "canned succotash (corn and limas), weighed WITH its liquid",
+    "16034": "canned red kidney beans, weighed WITH their liquid", "19816": "plain unsalted brown-rice cakes",
+    "09254": "canned pears in juice (with juice)", "19806": "air-popped popcorn, unsalted (weighed popped)",
+    "16358": "canned chickpeas, drained (weighed after draining)", "11172": "canned whole-kernel corn, drained (weighed after draining)",
+    "11821": "red bell pepper", "02028": "paprika", "02020": "garlic powder", "09161": "bottled pasteurized lime juice",
+    "02027": "dried oregano",
 }
 
 
@@ -173,6 +180,10 @@ def guess_category(name, course):
     return "mains" if course == "meal" else "snacks"
 
 
+FOLDERS = ("breakfast", "mains", "soups-and-stews", "sides-and-salads", "snacks", "desserts", "drinks",
+           "sauces-and-condiments")
+
+
 def v2_records(data):
     """Agent A list / Agent D {recipes} / Agent C v7 {recipes} formats (E9 request)."""
     regs = {}
@@ -182,8 +193,9 @@ def v2_records(data):
     else:
         rs = data
     for r in rs:
-        kind = (r.get("category") or r.get("kind") or "").lower()
-        course = "meal" if kind == "meal" else "snack"
+        kind = (r.get("kind") or r.get("category") or "").lower()
+        course = (r.get("course") or ("meal" if kind == "meal" else "snack")).lower()
+        folder = r.get("category") if r.get("category") in FOLDERS else ""
         method = r.get("steps") or r.get("method") or []
         if isinstance(method, str):
             method = [method]
@@ -202,7 +214,7 @@ def v2_records(data):
                    serving=r.get("serving") or ("1 portion (whole recipe)" if (r.get("servings") or r.get("serves") or 1) == 1
                                                 else f"1/{r.get('servings') or r.get('serves')} of the recipe"),
                    method=method, ings=ings, course=course, kind=r.get("kind", kind), checks=checks,
-                   replaces=r.get("replaces_recipe_id", ""))
+                   replaces=r.get("replaces_recipe_id", ""), category=folder)
 
 
 def main():

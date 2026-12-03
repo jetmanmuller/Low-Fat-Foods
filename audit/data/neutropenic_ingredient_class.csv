@@ -268,3 +268,11 @@ ndb,usda_description,nfs_class,note
 19816,"Rice cakes, plain",SHELF,
 20080,"Wheat flour, whole-grain",COOK,
 42304,"Cheese, mozzarella, nonfat",SHELF,
+11170,"Corn, sweet, canned, solids and liquids",SHELF,
+11172,"Corn, sweet, canned, drained solids",SHELF,
+11499,"Succotash, canned, solids and liquids",SHELF,
+16034,"Beans, kidney, red, canned, solids and liquids",SHELF,
+16358,"Chickpeas, canned, drained solids",SHELF,
+19806,"Popcorn, air-popped, unsalted",SHELF,
+16359,"Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained, rinsed in tap water",SHELF,
+16390,"Peanuts, all types, dry-roasted, without salt",SHELF-COND,"peanuts: roasted, shelled, sealed package; cooked into the dish"

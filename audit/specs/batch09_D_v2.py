@@ -20,11 +20,11 @@ RECIPES = [
     Recipe(
         slug="apple-oat-and-almond-crisp", title="Apple, Oat and Almond Crisp",
         category="desserts", servings=4, serving_desc="1/4 of the recipe",
-        origin="Agent D (D33, v2), D-v2-02", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/0df6a083-low-fat-foods/research/agent-D-v2-desserts.json",
+        origin="Agent D (D33, v2; revised D37), D-v2-02", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/0df6a083-low-fat-foods/research/agent-D-v2-desserts.json",
         ingredients=[
             I("400 g apple with skin", "09003", 400),
-            I("24 g rolled or quick oats (dry)", "08120", 24),
-            I("2 g dry-roasted unsalted almonds", "12063", 2),
+            I("18 g rolled or quick oats (dry)", "08120", 18),
+            I("1.5 g dry-roasted unsalted almonds", "12063", 1.5),
             I("0.5 g ground cinnamon", "02010", 0.5),
             I("10 g granulated sugar", "19335", 10),
             I("80 g water", "14411", 80),

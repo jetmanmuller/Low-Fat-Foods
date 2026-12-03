@@ -1,0 +1,65 @@
+# Cod Kidney-Bean and Potato Bowl
+
+> **Interim v2 snapshot:** Pinned to Agent E commit `ec213b0`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.923 g total fat** per serving · saturated fat 0.46 g · cholesterol 60.2 mg
+
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
+| **Servings** | 1 — entire recipe, no extras |
+| **One serving is** | 1/1 of the whole batch (≈ 835 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 1.08 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Proposed by** | Agent A (A62, v2), cod-kidney-bean-potato-bowl |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/6454a85/research/data/agent-a-v2-extra-recipes.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 140 g Atlantic cod (raw weight) (49%), 150 g canned red kidney beans (28%), 120 g tomato (12%) |
+
+## Ingredients
+
+- 140 g Atlantic cod (raw weight) 🟡
+- 150 g canned red kidney beans, weighed WITH their liquid
+- 200 g potato with skin (raw weight)
+- 120 g tomato
+- 5 g garlic, peeled
+- 220 g water
+
+## Method
+
+1. Simmer diced potato, tomato and garlic until tender; add the measured canned kidney beans and liquid and heat through. Bake raw cod separately until its thickest part reaches 145 F; add all fish to the vegetables.
+
+## Notes
+
+- Proposer's double-check notes: cod product and fish handling · canned kidney beans and liquid, product fat and sodium
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 140 g Atlantic cod (raw weight) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+
+Handling:
+
+- **Raw fish or shellfish:** keep it cold and separate; cook to 145 °F (63 °C) — fish until opaque and it flakes with a fork, shrimp and scallops until opaque and firm; wash hands and tools afterwards.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 140 g Atlantic cod (raw weight) | 140.0 | Fish, cod, Atlantic, raw (`15015`) | 0.67 | 0.938 |
+| 150 g canned red kidney beans, weighed WITH their liquid | 150.0 | Beans, kidney, red, mature seeds, canned, solids and liquids (`16034`) | 0.36 | 0.540 |
+| 200 g potato with skin (raw weight) | 200.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.180 |
+| 120 g tomato | 120.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.240 |
+| 5 g garlic, peeled | 5.0 | Garlic, raw (`11215`) | 0.50 | 0.025 |
+| 220 g water | 220.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **835** | | | **1.923** |
+| **Per serving (÷ 1)** | **≈ 835** | | | **1.923** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

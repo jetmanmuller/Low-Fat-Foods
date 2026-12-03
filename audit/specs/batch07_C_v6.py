@@ -5,6 +5,7 @@ RECIPES = [
     Recipe(
         slug="potato-tomato-egg-white-hash", title="Potato-Tomato Egg-White Hash",
         category="breakfast", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-B1r-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("120 g potatoes, baked", "11674", 120),
@@ -21,6 +22,7 @@ RECIPES = [
     Recipe(
         slug="warm-cinnamon-apple-milk-bowl", title="Warm Apple & Skim-Milk Bowl",
         category="breakfast", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-B2r-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("100 g apples, raw", "09003", 100),
@@ -36,6 +38,7 @@ RECIPES = [
     Recipe(
         slug="creamy-tomato-basil-rice", title="Tomato-Basil Rice (single serving)",
         category="mains", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-D1r-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("70 g rice, white", "20445", 70),
@@ -52,6 +55,7 @@ RECIPES = [
     Recipe(
         slug="single-serve-potato-cauliflower-soup", title="Single-Serve Potato-Cauliflower Soup",
         category="soups-and-stews", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-D2r-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("100 g potatoes, flesh and skin", "11352", 100),
@@ -69,6 +73,7 @@ RECIPES = [
     Recipe(
         slug="ginger-lime-mushroom-potato-bowl", title="Ginger-Lime Mushroom Potato Bowl",
         category="mains", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-D3r-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("100 g potatoes, baked", "11674", 100),
@@ -87,6 +92,7 @@ RECIPES = [
     Recipe(
         slug="spinach-potato-egg-white-skillet", title="Spinach-Tomato Egg-White Skillet",
         category="mains", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-D4r-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("80 g egg, white", "01124", 80, label="100% egg whites — never whole eggs or yolk"),
@@ -104,6 +110,7 @@ RECIPES = [
     Recipe(
         slug="tomato-basil-rice-noodles", title="Tomato-Basil Rice Noodles",
         category="mains", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-D5r-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("100 g rice noodles, cooked", "20134", 100),
@@ -118,6 +125,7 @@ RECIPES = [
     Recipe(
         slug="sweet-potato-egg-white-hash", title="Sweet-Potato Egg-White Hash",
         category="mains", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-M1-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("300 g sweet potato, raw", "11507", 300),
@@ -130,27 +138,11 @@ RECIPES = [
         steps=["Weigh sweet potato and vegetables RAW. Dice sweet potato and simmer covered in water until tender. Add onion, tomato and measured pepper and cook all produce thoroughly. Add pasteurized whites and stir until all egg reaches at least 160°F (71°C). Nothing is sprinkled on afterward."],
         notes=["Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.", "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet."],
     ),
-    Recipe(
-        slug="ginger-lime-glass-noodles-egg-white-ribbons", title="Ginger-Lime Glass Noodles with Egg-White Ribbons",
-        category="mains", servings=1, serving_desc="1 portion (whole recipe)",
-        origin="Agent C (C16, v6 cooked), C-M2-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
-        ingredients=[
-            I("70 g noodles, chinese", "16082", 70, label="pure mung-bean (cellophane) noodles; no oil"),
-            I("100 g cabbage, raw", "11109", 100),
-            I("50 g carrots, raw", "11124", 50),
-            I("30 g onions, raw", "11282", 30),
-            I("5 g ginger root, raw", "11216", 5),
-            I("3 g garlic, raw", "11215", 3),
-            I("10 g lime juice, raw", "09160", 10),
-            I("60 g egg, white", "01124", 60, label="100% egg whites — never whole eggs or yolk"),
-            I("400 g water, tap", "14411", 400),
-        ],
-        steps=["Weigh plain mung-bean/cellophane noodles DRY; cook in potable water per package and drain using clean equipment. Weigh vegetables RAW. Simmer cabbage, carrot, onion, ginger, garlic and measured raw lime juice in sufficient cooking water until thoroughly tender. Add pasteurized whites and cook to at least 160°F (71°C) throughout. Fold in all prepared noodles and heat the whole dish thoroughly. No raw lime/herb finish."],
-        notes=["Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.", "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet."],
-    ),
+    # REPLACED "ginger-lime-glass-noodles-egg-white-ribbons" (C-M2-N) by C7-V6-M2 in batch09_C_v7_v6r.py (C27: C's own v7 formulation, scrub-clean produce, complete new method)
     Recipe(
         slug="sweet-potato-cinnamon-mash", title="Sweet-Potato Cinnamon Mash (meal-size)",
         category="sides-and-salads", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-M3-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("400 g sweet potato, raw", "11507", 400),
@@ -164,6 +156,7 @@ RECIPES = [
     Recipe(
         slug="potato-egg-white-skillet", title="Potato Egg-White Skillet",
         category="mains", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-M4-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("300 g potatoes, flesh and skin", "11352", 300),
@@ -175,25 +168,11 @@ RECIPES = [
         steps=["Weigh potato/onion RAW. Dice potato small and simmer covered with onion, water and measured pepper until thoroughly tender. Add pasteurized whites, stir and cook until all egg reaches at least 160°F (71°C). No finishing pepper or raw garnish."],
         notes=["Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.", "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet."],
     ),
-    Recipe(
-        slug="ginger-lime-rice-noodle-vegetable-bowl", title="Ginger-Lime Rice-Noodle Vegetable Bowl",
-        category="mains", servings=1, serving_desc="1 portion (whole recipe)",
-        origin="Agent C (C16, v6 cooked), C-M5-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
-        ingredients=[
-            I("130 g rice noodles, cooked", "20134", 130),
-            I("100 g cabbage, raw", "11109", 100),
-            I("20 g carrots, raw", "11124", 20),
-            I("2 g ginger root, raw", "11216", 2),
-            I("2 g garlic, raw", "11215", 2),
-            I("10 g lime juice, raw", "09160", 10),
-            I("50 g water, tap", "14411", 50),
-        ],
-        steps=["Weigh rice noodles AFTER cooking in water; apply the dry-basis cross-check, not just the lower cooked value. Weigh vegetables RAW. Simmer cabbage, carrot, garlic, ginger and measured raw lime juice in water until fully tender. Add the measured freshly prepared noodles and heat the entire dish thoroughly. No raw lime finish."],
-        notes=["Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.", "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet."],
-    ),
+    # REPLACED "ginger-lime-rice-noodle-vegetable-bowl" (C-M5-N) by C7-V6-M5 in batch09_C_v7_v6r.py (C27: C's own v7 formulation, scrub-clean produce, complete new method)
     Recipe(
         slug="pear-cinnamon-breakfast-couscous", title="Pear-Cinnamon Breakfast Couscous",
         category="breakfast", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-G1-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("40 g couscous, dry", "20028", 40),
@@ -208,6 +187,7 @@ RECIPES = [
     Recipe(
         slug="apple-skim-semolina-porridge", title="Apple Skim-Milk Semolina Porridge",
         category="breakfast", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-G2-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("30 g semolina, enriched", "20066", 30, label="plain enriched (refined) semolina; weigh DRY"),
@@ -222,6 +202,7 @@ RECIPES = [
     Recipe(
         slug="lemon-parsley-couscous", title="Lemon-Parsley Couscous",
         category="sides-and-salads", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-G3-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("40 g couscous, dry", "20028", 40),
@@ -234,24 +215,11 @@ RECIPES = [
         steps=["Weigh plain refined couscous DRY (40 g). Simmer chopped tomato, garlic, parsley and measured raw lemon juice with the water until all produce/herbs are fully cooked. Add couscous and continue the package cooking process until the grain and whole dish are thoroughly cooked. No raw garnish; no cold salad assembly."],
         notes=["Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.", "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet."],
     ),
-    Recipe(
-        slug="apple-balsamic-red-cabbage", title="Apple-Balsamic Red Cabbage",
-        category="sides-and-salads", servings=1, serving_desc="1 portion (whole recipe)",
-        origin="Agent C (C16, v6 cooked), C-G4-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
-        ingredients=[
-            I("150 g cabbage, red", "11112", 150),
-            I("70 g apples, raw", "09003", 70),
-            I("20 g onions, raw", "11282", 20),
-            I("10 g vinegar, balsamic", "02069", 10),
-            I("0.2 g cinnamon, ground", "02010", 0.2),
-            I("60 g water, tap", "14411", 60),
-        ],
-        steps=["Weigh cabbage, apple and onion RAW. Shred/slice and simmer covered with balsamic vinegar, cinnamon and water until every vegetable and fruit piece is thoroughly tender (about 20–30 minutes). Nothing is added after completed cooking."],
-        notes=["Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.", "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet."],
-    ),
+    # REPLACED "apple-balsamic-red-cabbage" (C-G4-N) by C7-V6-G4 in batch09_C_v7_v6r.py (C27: C's own v7 formulation, scrub-clean produce, complete new method)
     Recipe(
         slug="orange-thyme-beets", title="Orange-Thyme Beets",
         category="sides-and-salads", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-G5-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("150 g beets, raw", "11080", 150),
@@ -263,59 +231,13 @@ RECIPES = [
         steps=["Weigh peeled beet RAW and peeled orange flesh separately. Dice beet and simmer covered in water until tender. Add orange flesh, measured dried thyme and cider vinegar; continue simmering until orange and all seasonings are thoroughly cooked. No raw orange/thyme tossed in afterward."],
         notes=["Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.", "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet."],
     ),
-    Recipe(
-        slug="couscous-cabbage-parcels", title="Couscous Cabbage Parcels (light main)",
-        category="mains", servings=1, serving_desc="1 portion (whole recipe)",
-        origin="Agent C (C16, v6 cooked), C-G6-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
-        ingredients=[
-            I("25 g couscous, dry", "20028", 25),
-            I("150 g cabbage, raw", "11109", 150),
-            I("60 g tomatoes, red", "11529", 60),
-            I("20 g onions, raw", "11282", 20),
-            I("2 g basil, fresh", "02044", 2),
-            I("2 g garlic, raw", "11215", 2),
-            I("100 g water, tap", "14411", 100),
-        ],
-        steps=["Weigh plain refined couscous DRY (25 g) and vegetables RAW. Cook the measured couscous fully in water. Steam cabbage leaves until tender. Simmer onion, garlic, tomato, basil and any torn cabbage pieces until thoroughly cooked. Mix all prepared couscous into the cooked filling, divide among the measured leaves, roll and simmer covered until filling and leaves are hot/tender throughout. No raw herbs in assembled parcels."],
-        notes=["Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.", "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet."],
-    ),
-    Recipe(
-        slug="hot-citrus-rice-celery-bowl", title="Hot Citrus-Rice Celery Bowl",
-        category="sides-and-salads", servings=1, serving_desc="1 portion (whole recipe)",
-        origin="Agent C (C16, v6 cooked), C-P1-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
-        ingredients=[
-            I("90 g rice, white", "20445", 90),
-            I("100 g oranges, raw", "09200", 100),
-            I("30 g celery, raw", "11143", 30),
-            I("1 g spearmint, fresh", "02065", 1),
-            I("10 g vinegar, cider", "02048", 10),
-            I("50 g water, tap", "14411", 50),
-        ],
-        steps=["This replaces the cold lunchbox, not a no-cook or transport clearance. Weigh rice AFTER water-cooking, orange flesh peeled, celery and spearmint RAW. Simmer orange, finely chopped celery, spearmint and cider vinegar with 50 g water until all produce/herbs are fully cooked. Stir in measured freshly cooked rice and heat the entire dish thoroughly. Serve hot; no raw salad or cold mint."],
-        notes=["Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.", "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet."],
-    ),
-    Recipe(
-        slug="cooked-lettuce-glass-noodle-parcels", title="Cooked Lettuce Glass-Noodle Parcels",
-        category="mains", servings=1, serving_desc="1 portion (whole recipe)",
-        origin="Agent C (C16, v6 cooked), C-P2-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
-        ingredients=[
-            I("45 g noodles, chinese", "16082", 45, label="pure mung-bean (cellophane) noodles; no oil"),
-            I("60 g lettuce, iceberg (includes crisphead types)", "11252", 60),
-            I("40 g cabbage, raw", "11109", 40),
-            I("20 g carrots, raw", "11124", 20),
-            I("50 g cucumber, with peel", "11205", 50),
-            I("2 g spearmint, fresh", "02065", 2),
-            I("10 g lime juice, raw", "09160", 10),
-            I("5 g sugars, granulated", "19335", 5),
-            I("2 g ginger root, raw", "11216", 2),
-            I("250 g water, tap", "14411", 250),
-        ],
-        steps=["This replaces raw lettuce cups. Weigh pure cellophane noodles DRY and all vegetables/herbs RAW. Cook noodles per package; steam the measured lettuce leaves until tender and pliable. Simmer cabbage, carrot, cucumber, spearmint, ginger, measured raw lime juice and sugar (replacing honey) with cooking water until all are thoroughly cooked. Fold in all prepared noodles, fill the cooked leaves and simmer the entire parcel batch until hot throughout. All parcels/filling form ONE portion. No raw leaf wrapper; no cold packing plan."],
-        notes=["Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.", "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet."],
-    ),
+    # REPLACED "couscous-cabbage-parcels" (C-G6-N) by C7-V6-G6 in batch09_C_v7_v6r.py (C27: C's own v7 formulation, scrub-clean produce, complete new method)
+    # REPLACED "hot-citrus-rice-celery-bowl" (C-P1-N) by C7-V6-P1 in batch09_C_v7_v6r.py (C27: C's own v7 formulation, scrub-clean produce, complete new method)
+    # REPLACED "cooked-lettuce-glass-noodle-parcels" (C-P2-N) by C7-V6-P2 in batch09_C_v7_v6r.py (C27: C's own v7 formulation, scrub-clean produce, complete new method)
     Recipe(
         slug="warm-cucumber-dill-skim-rice-noodles", title="Warm Cucumber-Dill Skim-Milk Rice Noodles",
         category="mains", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-P3-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("40 g rice noodles, dry", "20133", 40),
@@ -328,41 +250,12 @@ RECIPES = [
         steps=["This replaces the cold yogurt salad; yogurt is replaced by the measured pasteurized skim milk. Weigh rice noodles DRY and cucumber/dill RAW. Cook/drain noodles according to package. Simmer cucumber, dill and measured raw lemon juice in a little measured water until fully cooked. Add pasteurized skim milk and all prepared noodles; heat the whole portion thoroughly. No raw cucumber/dill, live-culture dairy decision or cold dressing."],
         notes=["Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.", "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet."],
     ),
-    Recipe(
-        slug="stovetop-potato-egg-white-bowl", title="Stovetop Potato & Egg-White Bowl",
-        category="breakfast", servings=1, serving_desc="1 portion (whole recipe)",
-        origin="Agent C (C16, v6 cooked), C-Q1-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
-        ingredients=[
-            I("250 g potatoes, flesh and skin", "11352", 250),
-            I("100 g egg, white", "01124", 100, label="100% egg whites — never whole eggs or yolk"),
-            I("30 g cabbage, raw", "11109", 30),
-            I("20 g onions, raw", "11282", 20),
-            I("0.1 g pepper, black", "02030", 0.1),
-            I("100 g water, tap", "14411", 100),
-        ],
-        steps=["The old ten-minute microwave claim is withdrawn. Use a saucepan/nonstick skillet instead of relying on microwave timing. Weigh potato, cabbage and onion RAW; dice finely and simmer covered with 100 g water and measured pepper until all vegetables are fully tender. Add pasteurized whites and stir until every part of the egg reaches at least 160°F (71°C). Nothing raw is added afterward. Actual cooking may exceed ten minutes."],
-        notes=["Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.", "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet."],
-    ),
-    Recipe(
-        slug="ginger-egg-ribbon-glass-noodle-soup", title="Ginger Egg-Ribbon Glass-Noodle Soup",
-        category="soups-and-stews", servings=1, serving_desc="1 portion (whole recipe)",
-        origin="Agent C (C16, v6 cooked), C-Q2-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
-        ingredients=[
-            I("60 g noodles, chinese", "16082", 60, label="pure mung-bean (cellophane) noodles; no oil"),
-            I("100 g cabbage, chinese (pak-choi)", "11116", 100),
-            I("30 g carrots, raw", "11124", 30),
-            I("80 g egg, white", "01124", 80, label="100% egg whites — never whole eggs or yolk"),
-            I("2 g ginger root, raw", "11216", 2),
-            I("2 g garlic, raw", "11215", 2),
-            I("10 g lime juice, raw", "09160", 10),
-            I("400 g water, tap", "14411", 400),
-        ],
-        steps=["Weigh plain mung-bean/cellophane noodles DRY and vegetables RAW. Bring water, carrot, ginger, garlic and measured raw lime juice to a boil, then simmer until carrot is tender. Add sliced pak-choi and noodles; cook per package until noodles and all vegetables are thoroughly cooked. Pour in pasteurized whites, stir and continue cooking until all egg reaches at least 160°F (71°C). No lime after cooking; time target does not override temperature."],
-        notes=["Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.", "One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet."],
-    ),
+    # REPLACED "stovetop-potato-egg-white-bowl" (C-Q1-N) by C7-V6-Q1 in batch09_C_v7_v6r.py (C27: C's own v7 formulation, scrub-clean produce, complete new method)
+    # REPLACED "ginger-egg-ribbon-glass-noodle-soup" (C-Q2-N) by C7-V6-Q2 in batch09_C_v7_v6r.py (C27: C's own v7 formulation, scrub-clean produce, complete new method)
     Recipe(
         slug="creamy-crimini-couscous", title="Creamy Crimini Couscous",
         category="mains", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-Q3-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("40 g couscous, dry", "20028", 40),
@@ -380,6 +273,7 @@ RECIPES = [
     Recipe(
         slug="cooked-cucumber-radish-spearmint-side", title="Cooked Cucumber-Radish Spearmint Side",
         category="sides-and-salads", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-S1-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("100 g cucumber, with peel", "11205", 100),
@@ -394,6 +288,7 @@ RECIPES = [
     Recipe(
         slug="rosemary-paprika-sweet-potato-wedges", title="Rosemary-Paprika Sweet-Potato Wedges",
         category="snacks", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-S2-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("200 g sweet potato, raw", "11507", 200),
@@ -407,6 +302,7 @@ RECIPES = [
     Recipe(
         slug="cooked-apple-spearmint-lime-cup", title="Cooked Apple-Spearmint Lime Cup",
         category="snacks", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-S3-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("100 g apples, raw", "09003", 100),
@@ -420,6 +316,7 @@ RECIPES = [
     Recipe(
         slug="cooked-orange-carrot-ginger-puree", title="Cooked Orange-Carrot-Ginger Purée",
         category="snacks", servings=1, serving_desc="1 portion (whole recipe)",
+        course="snack",
         origin="Agent C (C16, v6 cooked), C-S4-N", source_url="recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods",
         ingredients=[
             I("150 g oranges, raw", "09200", 150),
