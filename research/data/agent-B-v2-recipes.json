@@ -7683,5 +7683,283 @@
    "In a separate clean nonstick pan (no oil), scramble the egg whites with the pepper and salt until fully set and 160 °F, so raw white never touches the tomato.",
    "Toast the bread and spoon the beans over it; serve with the eggs and tomato."
   ]
+ },
+ {
+  "course": "snack",
+  "category": "snacks",
+  "batch": "B32",
+  "kind": "snack",
+  "name": "Egg-Drop Soup Cup with Creamed Corn",
+  "serves": 1,
+  "serving": "1 large mug (about 1 1/2 cups)",
+  "fat_g_per_serving": 0.399,
+  "fat_g_screened": 0.399,
+  "limit_g": 1.0,
+  "per_serving": {
+   "fat": 0.4,
+   "sat": 0.05,
+   "chol": 0.0,
+   "protein": 11.11,
+   "kcal": 118.45,
+   "fiber": 0.93,
+   "sodium": 854.76,
+   "screened": 0.4
+  },
+  "double_check": [],
+  "ingredients": [
+   {
+    "ndb": "06183",
+    "sr28_description": "Soup, chicken broth, less/reduced sodium, ready to serve",
+    "grams": 180,
+    "household": "3/4 cup reduced-sodium chicken broth",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 120,
+    "household": "1/2 cup water (part of the soup)",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "11174",
+    "sr28_description": "Corn, sweet, yellow, canned, cream style, regular pack",
+    "grams": 60,
+    "household": "1/4 cup canned cream-style corn",
+    "fat_g": 0.252
+   },
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 66,
+    "household": "2 large egg whites (pasteurized)",
+    "fat_g": 0.112
+   },
+   {
+    "ndb": "20027",
+    "sr28_description": "Cornstarch",
+    "grams": 6,
+    "household": "2 tsp",
+    "fat_g": 0.003
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 15,
+    "household": "1 Tbsp cold water",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 3,
+    "household": "1/2 tsp grated (scrubbed and peeled)",
+    "fat_g": 0.022
+   },
+   {
+    "ndb": "02026",
+    "sr28_description": "Spices, onion powder",
+    "grams": 0.3,
+    "household": "pinch",
+    "fat_g": 0.003
+   },
+   {
+    "ndb": "16124",
+    "sr28_description": "Soy sauce made from soy (tamari)",
+    "grams": 3,
+    "household": "1/2 tsp tamari",
+    "fat_g": 0.003
+   },
+   {
+    "ndb": "02030",
+    "sr28_description": "Spices, pepper, black",
+    "grams": 0.1,
+    "household": "pinch",
+    "fat_g": 0.003
+   }
+  ],
+  "method": [
+   "Bring the broth, the 120 g soup water, cream-style corn, grated ginger, onion powder and tamari to a boil in a small pan.",
+   "Stir the cornstarch into the counted 15 g cold water and stir it into the boiling soup; simmer 1 min until lightly thickened.",
+   "Beat the egg whites with a fork. With the soup at a steady boil, pour them in a thin stream while stirring slowly, then keep it boiling 1 min more, until the ribbons are fully set and the soup reads 160 °F or higher. Add the pepper and eat hot."
+  ]
+ },
+ {
+  "course": "snack",
+  "category": "snacks",
+  "batch": "B32",
+  "kind": "snack",
+  "name": "English-Muffin Mini Pizza (nonfat mozzarella)",
+  "serves": 1,
+  "serving": "1 pizza (half an English muffin)",
+  "fat_g_per_serving": 0.613,
+  "fat_g_screened": 0.688,
+  "limit_g": 1.0,
+  "per_serving": {
+   "fat": 0.61,
+   "sat": 0.09,
+   "chol": 2.7,
+   "protein": 7.36,
+   "kcal": 96.52,
+   "fiber": 1.59,
+   "sodium": 386.06,
+   "screened": 0.69
+  },
+  "double_check": [
+   "nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"
+  ],
+  "ingredients": [
+   {
+    "ndb": "18437",
+    "sr28_description": "English muffins, plain, enriched, without calcium propionate(includes sourdough)",
+    "grams": 28.5,
+    "household": "1/2 plain English muffin (half of a 57 g muffin)",
+    "fat_g": 0.513
+   },
+   {
+    "ndb": "11549",
+    "sr28_description": "Tomato products, canned, sauce",
+    "grams": 30,
+    "household": "2 Tbsp canned tomato sauce",
+    "fat_g": 0.09
+   },
+   {
+    "ndb": "42304",
+    "sr28_description": "Cheese, mozzarella, nonfat",
+    "grams": 15,
+    "household": "2 Tbsp shredded nonfat mozzarella (pasteurized, sealed)",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "02027",
+    "sr28_description": "Spices, oregano, dried",
+    "grams": 0.2,
+    "household": "pinch",
+    "fat_g": 0.009
+   },
+   {
+    "ndb": "02020",
+    "sr28_description": "Spices, garlic powder",
+    "grams": 0.2,
+    "household": "pinch",
+    "fat_g": 0.001
+   }
+  ],
+  "method": [
+   "Heat the oven or toaster oven to 425 °F.",
+   "Split the English muffin and use one half (save the other half, sealed, for another day). Toast it lightly.",
+   "Spread the tomato sauce on the cut side, sprinkle with the oregano and garlic powder, and top with the mozzarella.",
+   "Bake 5–7 min, until the cheese is melted and the sauce is bubbling and steaming (165 °F). Eat hot."
+  ]
+ },
+ {
+  "course": "snack",
+  "category": "snacks",
+  "batch": "B32",
+  "kind": "snack",
+  "name": "Ginger Pollock Fish Balls with Tamari-Lime Dip",
+  "serves": 2,
+  "serving": "4 fish balls + 1 Tbsp dip",
+  "fat_g_per_serving": 0.33,
+  "fat_g_screened": 0.33,
+  "limit_g": 1.0,
+  "per_serving": {
+   "fat": 0.33,
+   "sat": 0.09,
+   "chol": 27.6,
+   "protein": 9.79,
+   "kcal": 80.06,
+   "fiber": 0.32,
+   "sodium": 549.89,
+   "screened": 0.33
+  },
+  "double_check": [
+   "fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky"
+  ],
+  "ingredients": [
+   {
+    "ndb": "15066",
+    "sr28_description": "Fish, pollock, Alaska, raw (may have been previously frozen)",
+    "grams": 120,
+    "household": "about 4 oz Alaska pollock fillet",
+    "fat_g": 0.492
+   },
+   {
+    "ndb": "01124",
+    "sr28_description": "Egg, white, raw, fresh",
+    "grams": 33,
+    "household": "1 large egg white (pasteurized)",
+    "fat_g": 0.056
+   },
+   {
+    "ndb": "20027",
+    "sr28_description": "Cornstarch",
+    "grams": 10,
+    "household": "1 Tbsp",
+    "fat_g": 0.005
+   },
+   {
+    "ndb": "11216",
+    "sr28_description": "Ginger root, raw",
+    "grams": 6,
+    "household": "1 tsp grated, divided",
+    "fat_g": 0.045
+   },
+   {
+    "ndb": "11215",
+    "sr28_description": "Garlic, raw",
+    "grams": 3,
+    "household": "1 small clove",
+    "fat_g": 0.015
+   },
+   {
+    "ndb": "11282",
+    "sr28_description": "Onions, raw",
+    "grams": 15,
+    "household": "1 Tbsp very finely minced",
+    "fat_g": 0.015
+   },
+   {
+    "ndb": "02047",
+    "sr28_description": "Salt, table",
+    "grams": 0.5,
+    "household": "pinch",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "16124",
+    "sr28_description": "Soy sauce made from soy (tamari)",
+    "grams": 8,
+    "household": "1 1/2 tsp tamari",
+    "fat_g": 0.008
+   },
+   {
+    "ndb": "09161",
+    "sr28_description": "Lime juice, canned or bottled, unsweetened",
+    "grams": 10,
+    "household": "2 tsp bottled",
+    "fat_g": 0.023
+   },
+   {
+    "ndb": "19335",
+    "sr28_description": "Sugars, granulated",
+    "grams": 4,
+    "household": "1 tsp",
+    "fat_g": 0.0
+   },
+   {
+    "ndb": "14429",
+    "sr28_description": "Beverages, water, tap, municipal",
+    "grams": 10,
+    "household": "2 tsp water for the dip",
+    "fat_g": 0.0
+   }
+  ],
+  "method": [
+   "Keep the raw fish cold and separate; wash hands, board and tools after handling it.",
+   "Finely chop the pollock, or pulse it in a food processor, with the egg white, cornstarch, half the ginger, the garlic, onion and salt to a sticky paste. With wet hands, roll it into 8 balls.",
+   "Lower the balls into a pot of gently simmering plain water and poach 5–6 min, until they float, are firm and white all the way through, and the center reads 160 °F on a thermometer (fish plus egg white). Lift them out; the poaching water is discarded and not counted.",
+   "For the dip, simmer the tamari, lime juice, sugar, the rest of the ginger and the counted 10 g water for 1 min. Divide the dip into 2 equal portions and serve with 4 balls each."
+  ]
  }
 ]

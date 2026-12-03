@@ -33,6 +33,7 @@ from agent_b_v2_batch2 import BATCH2  # noqa: E402
 from agent_b_v2_batch3 import BATCH3  # noqa: E402
 from agent_b_v2_batch4 import BATCH4  # noqa: E402
 from agent_b_v2_batch5 import BATCH5  # noqa: E402
+from agent_b_v2_batch6 import BATCH6  # noqa: E402
 from agent_b_v2_rules import (BORDERLINE, DOUBLE_CHECK, MEAL_MAX_G, NOT, SCRUB, SNACK_MAX_G, SWAPS,  # noqa: E402
                               COOKED_TO_DRY, DRY_TO_COOKED, SENSITIVITY_FLOOR, double_check_note, produce_class)
 
@@ -57,7 +58,8 @@ V2 = ([dict(r, category=_category(r), batch="B17") for r in BREAKFASTS + _V2]
       + [dict(r, category=_category(r), batch="B18") for r in BATCH2]
       + [dict(r, category=_category(r), batch="B20") for r in BATCH3]
       + [dict(r, category=_category(r), batch="B27") for r in BATCH4]
-      + [dict(r, category=_category(r), batch="B29") for r in BATCH5])
+      + [dict(r, category=_category(r), batch="B29") for r in BATCH5]
+      + [dict(r, category=_category(r), batch="B32") for r in BATCH6])
 UPDATE = "#User UPDATE, issue #1, 2026-12-03T14:02:39Z"
 
 

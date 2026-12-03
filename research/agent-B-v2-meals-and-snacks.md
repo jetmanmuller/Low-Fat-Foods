@@ -104,6 +104,9 @@ Chill leftovers within 2 h and follow the care team's time limit.
 | breakfast | [Cod Kedgeree (curried rice with flaked cod, egg whites & peas)](#cod-kedgeree-curried-rice-with-flaked-cod-egg-whites-peas) | 1 bowl | **1.54** (1.44 as listed) | ≤ 3 | 0.28 | 52 | 36 | 402 | 983 | ⚠️ double-check |
 | breakfast | [Warm Pearled-Barley Breakfast Porridge with Apple, Cinnamon & Skim Milk](#warm-pearled-barley-breakfast-porridge-with-apple-cinnamon-skim-milk) | 1 large bowl | **1.08** (1.04 as listed) | ≤ 3 | 0.35 | 8 | 18 | 395 | 202 |  |
 | breakfast | [Beans on Whole-Wheat Toast with an Egg-White Scramble & Warm Tomato](#beans-on-whole-wheat-toast-with-an-egg-white-scramble-warm-tomato) | 1 plate | **2.13** | ≤ 3 | 0.38 | 0 | 25 | 332 | 1100 |  |
+| snacks | [Egg-Drop Soup Cup with Creamed Corn](#egg-drop-soup-cup-with-creamed-corn) | 1 large mug (about 1 1/2 cups) | **0.40** | ≤ 1 | 0.05 | 0 | 11 | 118 | 855 |  |
+| snacks | [English-Muffin Mini Pizza (nonfat mozzarella)](#english-muffin-mini-pizza-nonfat-mozzarella) | 1 pizza (half an English muffin) | **0.69** (0.61 as listed) | ≤ 1 | 0.09 | 3 | 7 | 97 | 386 | ⚠️ double-check |
+| snacks | [Ginger Pollock Fish Balls with Tamari-Lime Dip](#ginger-pollock-fish-balls-with-tamari-lime-dip) | 4 fish balls + 1 Tbsp dip | **0.33** | ≤ 1 | 0.09 | 28 | 10 | 80 | 550 | ⚠️ double-check |
 
 ## Baked Pumpkin-Spice Oatmeal Squares
 
@@ -2225,3 +2228,80 @@ _Largest fat source: Barley, pearled, raw (0.52 g per serving). Every listed gra
 4. Toast the bread and spoon the beans over it; serve with the eggs and tomato.
 
 _Largest fat source: Bread, whole-wheat, commercially prepared (0.98 g per serving). Every listed gram is used and nothing else is added._
+
+## Egg-Drop Soup Cup with Creamed Corn
+
+**Snack** · serves 1 (1 large mug (about 1 1/2 cups)) · **0.40 g fat per serving** (limit 1 g) · 0.05 g sat fat · 0 mg cholesterol · 11 g protein · 118 kcal · 0.9 g fiber · 855 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 3/4 cup reduced-sodium chicken broth | 180 g | Soup, chicken broth, less/reduced sodium, ready to serve (06183) | 0.000 |
+| 1/2 cup water (part of the soup) | 120 g | Beverages, water, tap, municipal (14429) | 0.000 |
+| 1/4 cup canned cream-style corn | 60 g | Corn, sweet, yellow, canned, cream style, regular pack (11174) | 0.252 |
+| 2 large egg whites (pasteurized) | 66 g | Egg, white, raw, fresh (01124) | 0.112 |
+| 2 tsp | 6 g | Cornstarch (20027) | 0.003 |
+| 1 Tbsp cold water | 15 g | Beverages, water, tap, municipal (14429) | 0.000 |
+| 1/2 tsp grated (scrubbed and peeled) | 3 g | Ginger root, raw (11216) | 0.022 |
+| pinch | 0.3 g | Spices, onion powder (02026) | 0.003 |
+| 1/2 tsp tamari | 3 g | Soy sauce made from soy (tamari) (16124) | 0.003 |
+| pinch | 0.1 g | Spices, pepper, black (02030) | 0.003 |
+
+**Method**
+
+1. Bring the broth, the 120 g soup water, cream-style corn, grated ginger, onion powder and tamari to a boil in a small pan.
+2. Stir the cornstarch into the counted 15 g cold water and stir it into the boiling soup; simmer 1 min until lightly thickened.
+3. Beat the egg whites with a fork. With the soup at a steady boil, pour them in a thin stream while stirring slowly, then keep it boiling 1 min more, until the ribbons are fully set and the soup reads 160 °F or higher. Add the pepper and eat hot.
+
+_Largest fat source: Corn, sweet, yellow, canned, cream style, regular pack (0.25 g per serving). Every listed gram is used and nothing else is added._
+
+## English-Muffin Mini Pizza (nonfat mozzarella)
+
+**Snack** · serves 1 (1 pizza (half an English muffin)) · **0.69 g fat per serving** (cooked/dry screen; 0.61 g as listed) (limit 1 g) · 0.09 g sat fat · 3 mg cholesterol · 7 g protein · 97 kcal · 1.6 g fiber · 386 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 1/2 plain English muffin (half of a 57 g muffin) | 28.5 g | English muffins, plain, enriched, without calcium propionate(includes sourdough) (18437) | 0.513 |
+| 2 Tbsp canned tomato sauce | 30 g | Tomato products, canned, sauce (11549) | 0.090 |
+| 2 Tbsp shredded nonfat mozzarella (pasteurized, sealed) ⚠️ | 15 g | Cheese, mozzarella, nonfat (42304) | 0.000 |
+| pinch | 0.2 g | Spices, oregano, dried (02027) | 0.009 |
+| pinch | 0.2 g | Spices, garlic powder (02020) | 0.001 |
+
+**Method**
+
+1. Heat the oven or toaster oven to 425 °F.
+2. Split the English muffin and use one half (save the other half, sealed, for another day). Toast it lightly.
+3. Spread the tomato sauce on the cut side, sprinkle with the oregano and garlic powder, and top with the mozzarella.
+4. Bake 5–7 min, until the cheese is melted and the sauce is bubbling and steaming (165 °F). Eat hot.
+
+**Double-check:** nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized.
+
+_Largest fat source: English muffins, plain, enriched, without calcium propionate(includes sourdough) (0.51 g per serving). Every listed gram is used and nothing else is added._
+
+## Ginger Pollock Fish Balls with Tamari-Lime Dip
+
+**Snack** · serves 2 (4 fish balls + 1 Tbsp dip) · **0.33 g fat per serving** (limit 1 g) · 0.09 g sat fat · 28 mg cholesterol · 10 g protein · 80 kcal · 0.3 g fiber · 550 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| about 4 oz Alaska pollock fillet ⚠️ | 120 g | Fish, pollock, Alaska, raw (may have been previously frozen) (15066) | 0.492 |
+| 1 large egg white (pasteurized) | 33 g | Egg, white, raw, fresh (01124) | 0.056 |
+| 1 Tbsp | 10 g | Cornstarch (20027) | 0.005 |
+| 1 tsp grated, divided | 6 g | Ginger root, raw (11216) | 0.045 |
+| 1 small clove | 3 g | Garlic, raw (11215) | 0.015 |
+| 1 Tbsp very finely minced | 15 g | Onions, raw (11282) | 0.015 |
+| pinch | 0.5 g | Salt, table (02047) | 0.000 |
+| 1 1/2 tsp tamari | 8 g | Soy sauce made from soy (tamari) (16124) | 0.008 |
+| 2 tsp bottled | 10 g | Lime juice, canned or bottled, unsweetened (09161) | 0.023 |
+| 1 tsp | 4 g | Sugars, granulated (19335) | 0.000 |
+| 2 tsp water for the dip | 10 g | Beverages, water, tap, municipal (14429) | 0.000 |
+
+**Method**
+
+1. Keep the raw fish cold and separate; wash hands, board and tools after handling it.
+2. Finely chop the pollock, or pulse it in a food processor, with the egg white, cornstarch, half the ginger, the garlic, onion and salt to a sticky paste. With wet hands, roll it into 8 balls.
+3. Lower the balls into a pot of gently simmering plain water and poach 5–6 min, until they float, are firm and white all the way through, and the center reads 160 °F on a thermometer (fish plus egg white). Lift them out; the poaching water is discarded and not counted.
+4. For the dip, simmer the tamari, lime juice, sugar, the rest of the ginger and the counted 10 g water for 1 min. Divide the dip into 2 equal portions and serve with 4 balls each.
+
+**Double-check:** fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky.
+
+_Largest fat source: Fish, pollock, Alaska, raw (may have been previously frozen) (0.25 g per serving). Every listed gram is used and nothing else is added._
