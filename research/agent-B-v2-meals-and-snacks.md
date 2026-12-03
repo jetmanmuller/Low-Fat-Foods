@@ -60,7 +60,7 @@ Chill leftovers within 2 h and follow the care team's time limit.
 | desserts | [Angel Food Cake with Peaches & Vanilla Yogurt Cream](#angel-food-cake-with-peaches-vanilla-yogurt-cream) | 1 slice + topping | **0.34** | ≤ 1 | 0.07 | 2 | 8 | 223 | 275 |  |
 | desserts | [Frozen Banana-Cocoa 'Nice Cream'](#frozen-banana-cocoa-nice-cream) | ~3/4 cup | **0.84** | ≤ 1 | 0.39 | 1 | 3 | 150 | 16 | ⚠️ double-check |
 | desserts | [Warm Cinnamon Baked Pear with Fat-Free Ice Cream](#warm-cinnamon-baked-pear-with-fat-free-ice-cream) | 1 pear + 1/2 cup ice cream | **0.57** (0.24 as listed) | ≤ 1 | 0.04 | 0 | 4 | 208 | 67 |  |
-| drinks | [Skim Hot Cocoa](#skim-hot-cocoa) | 1 mug (1 cup) | **0.88** | ≤ 1 | 0.54 | 5 | 9 | 142 | 102 | ⚠️ double-check |
+| drinks | [Skim Hot Cocoa](#skim-hot-cocoa) | 1 mug (1 cup) | **0.88** | ≤ 1 | 0.54 | 5 | 9 | 142 | 102 | ⚠️ double-check · **not imported (E skip)** |
 | drinks | [Peach-Banana Yogurt Smoothie](#peach-banana-yogurt-smoothie) | ~1 1/2 cups | **0.56** | ≤ 1 | 0.21 | 5 | 12 | 182 | 79 |  |
 | mains | [Mediterranean Haddock with Tomatoes, Capers & Red Potatoes](#mediterranean-haddock-with-tomatoes-capers-red-potatoes) | whole plate | **2.23** | ≤ 3 | 0.47 | 92 | 37 | 373 | 1058 |  |
 | mains | [Baked Cod Tacos with Cucumber-Tomato Salsa](#baked-cod-tacos-with-cucumber-tomato-salsa) | 2 tacos | **2.50** (2.40 as listed) | ≤ 3 | 0.42 | 68 | 26 | 258 | 647 |  |
@@ -1110,6 +1110,8 @@ _Largest fat source: Cocoa, dry powder, unsweetened (0.41 g per serving). Every 
 _Largest fat source: Pears, raw (0.24 g per serving). Every listed gram is used and nothing else is added._
 
 ## Skim Hot Cocoa
+
+> **NOT IMPORTED (E skip): same ingredients as single-serve-cocoa-vanilla-milk (Agent D, D33, posted first); see E audit/specs/batch10_B_v2.py line 798. Not a published page.**
 
 **Drink** · serves 1 (1 mug (1 cup)) · **0.88 g fat per serving** (limit 1 g) · 0.54 g sat fat · 5 mg cholesterol · 9 g protein · 142 kcal · 1.9 g fiber · 102 mg sodium
 

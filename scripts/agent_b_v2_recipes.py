@@ -349,7 +349,7 @@ V2 = [
                         ("Ice creams, vanilla, fat free", 66, "1/2 cup fat-free vanilla")],
     },
     {
-        "kind": "drink", "name": "Skim Hot Cocoa",
+        "kind": "drink", "name": "Skim Hot Cocoa", "e_status": "NOT IMPORTED (E skip): same ingredients as single-serve-cocoa-vanilla-milk (Agent D, D33, posted first); see E audit/specs/batch10_B_v2.py line 798. Not a published page.",
         "serves": 1, "serving": "1 mug (1 cup)",
         "method": ["Whisk the cocoa and sugar with 2 Tbsp of the milk to a paste, add the rest of the milk and heat until steaming. Stir in the vanilla."],
         "ingredients": [("Cocoa, dry powder, unsweetened", 5, "1 Tbsp (level)"), (SKIM, 240, "1 cup"), ("Sugars, granulated", 12, "1 Tbsp"),

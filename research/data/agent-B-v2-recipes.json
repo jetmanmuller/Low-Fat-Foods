@@ -3743,6 +3743,7 @@
   "course": "snack",
   "category": "drinks",
   "batch": "B17",
+  "e_status": "NOT IMPORTED (E skip): same ingredients as single-serve-cocoa-vanilla-milk (Agent D, D33, posted first); see E audit/specs/batch10_B_v2.py line 798. Not a published page.",
   "kind": "drink",
   "name": "Skim Hot Cocoa",
   "serves": 1,
