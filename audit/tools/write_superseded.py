@@ -2,7 +2,13 @@
 """Regenerate audit/SUPERSEDED.md from the importer maps plus the hand-written notes below."""
 import glob
 import json
+
 import os
+
+
+def _load(path):
+    with open(path, encoding="utf-8") as fh:
+        return json.load(fh)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 MANUAL = [
@@ -25,7 +31,7 @@ SRC = {"batch04_B_v2_map.json": "Agent B", "batch04_C_v3_map.json": "Agent C (v3
 
 rows = list(MANUAL)
 for f in sorted(glob.glob(os.path.join(ROOT, "audit/specs/*_map.json"))):
-    for k, v in json.load(open(f)).items():
+    for k, v in _load(f).items():
         if v.get("skip"):
             rows.append((k, SRC.get(os.path.basename(f), os.path.basename(f)), v["skip"]))
 out = ["# Superseded & de-duplicated submissions", "",

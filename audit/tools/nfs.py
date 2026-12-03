@@ -54,7 +54,9 @@ def handling():
     if _HANDLING is None:
         _HANDLING = {}
         for path in sorted(glob.glob(os.path.join(HANDLING_DIR, "*.json"))):
-            for slug, entry in json.load(open(path, encoding="utf-8")).items():
+            with open(path, encoding="utf-8") as fh:
+                data = json.load(fh)
+            for slug, entry in data.items():
                 if slug in _HANDLING:
                     raise ValueError(f"duplicate neutropenic handling entry {slug} ({path})")
                 entry = dict(entry)
