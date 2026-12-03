@@ -36,7 +36,7 @@
 
 1. Simmer the rice in 3/4 cup of the water, covered, 18 min.
 2. Scrub the produce under running water with a clean brush. Slice the bell pepper, carrot and summer squash. Water-sauté them with the ginger, garlic and drained bamboo shoots in 2 Tbsp of the water, 4 min.
-3. On a separate board, cut the cod into 1-inch pieces. Lay them on the vegetables, cover and cook 4–5 min, turning once gently, until opaque, flaking with a fork and 145 °F. Stir the shoyu, sugar, cornstarch and the last 2 Tbsp of water together, pour it in, and boil 1 min until glossy. Serve over the rice.
+3. On a separate board, cut the cod into 1-inch pieces. Cook it in a separate covered pan with a little extra water (poured off and not counted) for 4–5 min, until opaque, flaking with a fork and 145 °F, then lift it onto a clean plate (A123: raw fish never touches the cooked vegetables). Stir the shoyu, sugar, cornstarch and the last 2 Tbsp of water together, pour it over the vegetables and boil 1 min until glossy. Fold in the cod and serve over the rice.
 
 ## Label checks (when shopping)
 
