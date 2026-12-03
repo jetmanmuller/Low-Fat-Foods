@@ -1,0 +1,327 @@
+[
+  {
+    "id": "shrimp-corn-tomato-rice",
+    "name": "Shrimp, sweet corn and tomato rice",
+    "group": "updated_v2_A62",
+    "category": "mains",
+    "course": "meal",
+    "serves": 1,
+    "serving": "entire recipe, no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "15149",
+        "sr28_description": "Crustaceans, shrimp, mixed species, raw (may have been previously frozen)",
+        "grams": 90,
+        "fat_g_per_100g": 1.01
+      },
+      {
+        "ndb": "20044",
+        "sr28_description": "Rice, white, long-grain, regular, raw, enriched",
+        "grams": 45,
+        "fat_g_per_100g": 0.66
+      },
+      {
+        "ndb": "11170",
+        "sr28_description": "Corn, sweet, yellow, canned, brine pack, regular pack, solids and liquids",
+        "grams": 100,
+        "fat_g_per_100g": 0.77
+      },
+      {
+        "ndb": "11529",
+        "sr28_description": "Tomatoes, red, ripe, raw, year round average",
+        "grams": 100,
+        "fat_g_per_100g": 0.2
+      },
+      {
+        "ndb": "11215",
+        "sr28_description": "Garlic, raw",
+        "grams": 5,
+        "fat_g_per_100g": 0.5
+      },
+      {
+        "ndb": "14411",
+        "sr28_description": "Beverages, water, tap, drinking",
+        "grams": 350,
+        "fat_g_per_100g": 0.0
+      }
+    ],
+    "method": [
+      "Cook rice completely in water; simmer corn, tomatoes and garlic until hot. Cook shrimp separately until flesh is pearly and opaque, then stir in; eat the entire recipe."
+    ],
+    "double_check": [
+      "shellfish allergy and cholesterol",
+      "raw shrimp handling and specific product fat",
+      "canned corn and sodium"
+    ],
+    "source": "USDA SR28 generic estimate; not a product assay",
+    "estimated_total_fat_g_per_serving": 2.201,
+    "estimated_saturated_fat_g_per_serving": 0.4254,
+    "estimated_cholesterol_mg_per_serving": 113.4,
+    "estimated_conservative_fat_g_per_serving": 2.282
+  },
+  {
+    "id": "succotash-potato-egg-white-bowl",
+    "name": "Succotash potato and egg-white bowl",
+    "group": "updated_v2_A62",
+    "category": "mains",
+    "course": "meal",
+    "serves": 1,
+    "serving": "entire recipe, no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "11499",
+        "sr28_description": "Succotash, (corn and limas), canned, with whole kernel corn, solids and liquids",
+        "grams": 200,
+        "fat_g_per_100g": 0.49
+      },
+      {
+        "ndb": "11352",
+        "sr28_description": "Potatoes, flesh and skin, raw",
+        "grams": 250,
+        "fat_g_per_100g": 0.09
+      },
+      {
+        "ndb": "01124",
+        "sr28_description": "Egg, white, raw, fresh",
+        "grams": 180,
+        "fat_g_per_100g": 0.17
+      },
+      {
+        "ndb": "11282",
+        "sr28_description": "Onions, raw",
+        "grams": 50,
+        "fat_g_per_100g": 0.1
+      },
+      {
+        "ndb": "14411",
+        "sr28_description": "Beverages, water, tap, drinking",
+        "grams": 250,
+        "fat_g_per_100g": 0.0
+      }
+    ],
+    "method": [
+      "Simmer diced potato and onion in water until tender. Add the entire measured canned succotash including its liquid; heat through. Stir in pasteurized liquid egg whites and cook until the dish reaches 160 F throughout, using a food thermometer."
+    ],
+    "double_check": [
+      "canned succotash product and sodium",
+      "pasteurized egg-white product and safe cooking"
+    ],
+    "source": "USDA SR28 generic estimate; not a product assay",
+    "estimated_total_fat_g_per_serving": 1.561,
+    "estimated_saturated_fat_g_per_serving": 0.2675,
+    "estimated_cholesterol_mg_per_serving": 0.0,
+    "estimated_conservative_fat_g_per_serving": 1.561
+  },
+  {
+    "id": "hominy-lentil-carrot-stew",
+    "name": "Hominy lentil and carrot stew",
+    "group": "updated_v2_A62",
+    "category": "mains",
+    "course": "meal",
+    "serves": 1,
+    "serving": "entire recipe, no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "20030",
+        "sr28_description": "Hominy, canned, white",
+        "grams": 130,
+        "fat_g_per_100g": 0.88
+      },
+      {
+        "ndb": "16069",
+        "sr28_description": "Lentils, raw",
+        "grams": 60,
+        "fat_g_per_100g": 1.06
+      },
+      {
+        "ndb": "11124",
+        "sr28_description": "Carrots, raw",
+        "grams": 120,
+        "fat_g_per_100g": 0.24
+      },
+      {
+        "ndb": "11885",
+        "sr28_description": "Tomatoes, red, ripe, canned, packed in tomato juice, no salt added",
+        "grams": 160,
+        "fat_g_per_100g": 0.25
+      },
+      {
+        "ndb": "11282",
+        "sr28_description": "Onions, raw",
+        "grams": 60,
+        "fat_g_per_100g": 0.1
+      },
+      {
+        "ndb": "14411",
+        "sr28_description": "Beverages, water, tap, drinking",
+        "grams": 600,
+        "fat_g_per_100g": 0.0
+      }
+    ],
+    "method": [
+      "Sort and rinse dry lentils, then simmer with diced carrot and onion until fully tender. Add the measured canned hominy and tomatoes, including their liquid, and heat through; eat the whole batch. The SR28 hominy entry does not specify whether the canning liquid is included: verify the product form or recalculate."
+    ],
+    "double_check": [
+      "canned hominy form and product fat; the generic proxy has an unspecified liquid state; sodium",
+      "canned tomatoes with liquid",
+      "lentil fiber tolerance"
+    ],
+    "source": "USDA SR28 generic estimate; not a product assay",
+    "estimated_total_fat_g_per_serving": 2.528,
+    "estimated_saturated_fat_g_per_serving": 0.3763,
+    "estimated_cholesterol_mg_per_serving": 0.0,
+    "estimated_conservative_fat_g_per_serving": 2.528
+  },
+  {
+    "id": "cod-kidney-bean-potato-bowl",
+    "name": "Cod kidney-bean and potato bowl",
+    "group": "updated_v2_A62",
+    "category": "mains",
+    "course": "meal",
+    "serves": 1,
+    "serving": "entire recipe, no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "15015",
+        "sr28_description": "Fish, cod, Atlantic, raw",
+        "grams": 140,
+        "fat_g_per_100g": 0.67
+      },
+      {
+        "ndb": "16034",
+        "sr28_description": "Beans, kidney, red, mature seeds, canned, solids and liquids",
+        "grams": 150,
+        "fat_g_per_100g": 0.36
+      },
+      {
+        "ndb": "11352",
+        "sr28_description": "Potatoes, flesh and skin, raw",
+        "grams": 200,
+        "fat_g_per_100g": 0.09
+      },
+      {
+        "ndb": "11529",
+        "sr28_description": "Tomatoes, red, ripe, raw, year round average",
+        "grams": 120,
+        "fat_g_per_100g": 0.2
+      },
+      {
+        "ndb": "11215",
+        "sr28_description": "Garlic, raw",
+        "grams": 5,
+        "fat_g_per_100g": 0.5
+      },
+      {
+        "ndb": "14411",
+        "sr28_description": "Beverages, water, tap, drinking",
+        "grams": 220,
+        "fat_g_per_100g": 0.0
+      }
+    ],
+    "method": [
+      "Simmer diced potato, tomato and garlic until tender; add the measured canned kidney beans and liquid and heat through. Bake raw cod separately until its thickest part reaches 145 F; add all fish to the vegetables."
+    ],
+    "double_check": [
+      "cod product and fish handling",
+      "canned kidney beans and liquid, product fat and sodium"
+    ],
+    "source": "USDA SR28 generic estimate; not a product assay",
+    "estimated_total_fat_g_per_serving": 1.923,
+    "estimated_saturated_fat_g_per_serving": 0.459,
+    "estimated_cholesterol_mg_per_serving": 60.2,
+    "estimated_conservative_fat_g_per_serving": 1.923
+  },
+  {
+    "id": "warm-corn-tomato-cup",
+    "name": "Warm corn-tomato cup",
+    "group": "updated_v2_A62",
+    "category": "snacks",
+    "course": "snack",
+    "serves": 1,
+    "serving": "entire recipe, no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "11170",
+        "sr28_description": "Corn, sweet, yellow, canned, brine pack, regular pack, solids and liquids",
+        "grams": 80,
+        "fat_g_per_100g": 0.77
+      },
+      {
+        "ndb": "11529",
+        "sr28_description": "Tomatoes, red, ripe, raw, year round average",
+        "grams": 100,
+        "fat_g_per_100g": 0.2
+      },
+      {
+        "ndb": "11282",
+        "sr28_description": "Onions, raw",
+        "grams": 30,
+        "fat_g_per_100g": 0.1
+      },
+      {
+        "ndb": "14411",
+        "sr28_description": "Beverages, water, tap, drinking",
+        "grams": 100,
+        "fat_g_per_100g": 0.0
+      }
+    ],
+    "method": [
+      "Simmer diced tomato and onion with water until tender; add the measured canned corn including liquid and bring to a simmer. Eat the entire cup."
+    ],
+    "double_check": [
+      "canned corn with liquid, product fat and sodium"
+    ],
+    "source": "USDA SR28 generic estimate; not a product assay",
+    "estimated_total_fat_g_per_serving": 0.846,
+    "estimated_saturated_fat_g_per_serving": 0.1022,
+    "estimated_cholesterol_mg_per_serving": 0.0,
+    "estimated_conservative_fat_g_per_serving": 0.846
+  },
+  {
+    "id": "rice-cakes-warm-pear",
+    "name": "Plain rice cakes with warm canned pear",
+    "group": "updated_v2_A62",
+    "category": "snacks",
+    "course": "snack",
+    "serves": 1,
+    "serving": "entire recipe, no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "19816",
+        "sr28_description": "Snacks, rice cakes, brown rice, plain, unsalted",
+        "grams": 18,
+        "fat_g_per_100g": 2.8
+      },
+      {
+        "ndb": "09254",
+        "sr28_description": "Pears, canned, juice pack, solids and liquids",
+        "grams": 150,
+        "fat_g_per_100g": 0.07
+      },
+      {
+        "ndb": "02010",
+        "sr28_description": "Spices, cinnamon, ground",
+        "grams": 0.2,
+        "fat_g_per_100g": 1.24
+      }
+    ],
+    "method": [
+      "Warm the measured canned pears including all measured juice with cinnamon. Spoon the fruit and juice over the plain unsalted rice cakes and eat the entire amount immediately."
+    ],
+    "double_check": [
+      "rice cake formulation and product fat",
+      "canned pears with juice, sugar content"
+    ],
+    "source": "USDA SR28 generic estimate; not a product assay",
+    "estimated_total_fat_g_per_serving": 0.6115,
+    "estimated_saturated_fat_g_per_serving": 0.1093,
+    "estimated_cholesterol_mg_per_serving": 0.0,
+    "estimated_conservative_fat_g_per_serving": 0.61148
+  }
+]

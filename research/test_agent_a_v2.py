@@ -15,6 +15,8 @@ class CandidateDataTests(unittest.TestCase):
     def setUpClass(cls):
         with (ROOT / 'research/data/agent-a-v2-recipes.json').open() as f:
             cls.recipes = json.load(f)
+        with (ROOT / 'research/data/agent-a-v2-extra-recipes.json').open() as f:
+            cls.recipes += json.load(f)
         with (ROOT / 'audit/data/usda_sr28_fat.csv').open(newline='') as f:
             cls.foods = {r['ndb']: r for r in csv.DictReader(f)}
 
