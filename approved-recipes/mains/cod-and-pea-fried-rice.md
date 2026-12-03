@@ -1,14 +1,12 @@
 # Cod & Pea 'Fried' Rice (no oil)
 
-> **Interim v4 snapshot:** Pinned to Agent E commit `3729ef86`; further audit and corrections may be pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v5 snapshot:** Pinned to Agent E commit `f75f082c`; further audit and corrections may be pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> ⛔ **Confirmation required before use:** This recipe uses canned peas, green beans or cherries, or dry split peas. Prior permission for canned produce and the newer restriction on many-part produce need clarification for these specific forms. Confirm with the user and oncology team before preparing; do not infer approval from the fat screen.
-
-> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are generally OK, but **canned peas, canned green beans and canned cherries are 🟡, pending your confirmation** after 20:44Z. **Approved by the user (18:14Z, 20:44Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, cooked meat, commercially packaged herbs and spices (even added after cooking), local tap water, sealed pasteurized cultured fat-free sour cream, sealed nonfat mozzarella made with pasteurized milk, paper-filtered coffee (including decaf) in the listed amounts, sealed commercial hard fat-free ice cream, and watermelon (honeydew is included by E as the same kind of few-part, easily cleaned fruit). **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), deli meat other than low-fat chicken or turkey, and fresh or frozen many-part produce such as cabbage, celery, scallions, leeks, grapes, asparagus, green beans, peas and okra. E has also removed raisins and dried cranberries for now (an interim choice, not your ban). All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z, 20:44Z and 21:18Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, including canned peas, canned green beans and canned cherries (21:18Z). **Approved by the user (18:14Z, 20:44Z, 21:18Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, cooked meat, commercially packaged herbs and spices (even added after cooking), local tap water, sealed pasteurized cultured fat-free sour cream, sealed nonfat mozzarella made with pasteurized milk, paper-filtered coffee (including decaf) in the listed amounts, sealed commercial hard fat-free ice cream, and watermelon (honeydew is included by E as the same kind of few-part, easily cleaned fruit). **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), deli meat other than low-fat chicken or turkey, and fresh or frozen many-part produce such as cabbage, celery, scallions, leeks, grapes, asparagus, green beans, peas and okra; dried split peas, raisins and dried cranberries (21:18Z). All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.841 g total fat** per serving (screened basis: cooked/dry cross-check and a 0.5 g/100 g sensitivity allowance for fat-free products that USDA lists at 0 g (an assumption, not a maximum); as-listed basis 1.733 g) · saturated fat 0.34 g · cholesterol 47.0 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
@@ -27,7 +25,7 @@
 - 1/3 cup dry rice (60 g)
 - 2/3 cup + 2 Tbsp water (180 g: 150 g for the rice, 30 g for the vegetables)
 - 2 large egg whites (66 g)
-- scant 1/2 cup canned green peas, drained and rinsed (60 g, weighed after rinsing) 🟡
+- scant 1/2 cup canned green peas, drained and rinsed (60 g, weighed after rinsing)
 - 1 small carrot (50 g)
 - 3 Tbsp onions (30 g)
 - 1 tsp grated fresh ginger (5 g)
@@ -55,11 +53,9 @@
 - Changed under the user's decisions of 2026-12-03 18:14Z (seafood other than fish is not allowed): the 100 g canned crab is replaced by 100 g raw Pacific cod (USDA 15019), cooked separately and flaked in. This was the E-verified C36 option (fat 2.171 → 1.841 g). Raw cod and drained crab don't have the same yield, so the bowl looks a little smaller.
 - Raw fish: keep it cold and on its own board, away from other food; wash hands, board, knife and the thermometer probe after touching it. Fish is approved by the user; it still carries some cholesterol (shown in the headline).
 
-## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z, 20:44Z and 21:18Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- scant 1/2 cup canned green peas, drained and rinsed (60 g, weighed after rinsing) — canned form of many-part produce (pending your confirmation): your 14:02Z rule says canned fruit and vegetables are OK, and your 20:44Z answer excluded many-part produce such as peas without mentioning canned forms. E kept the canned form (commercially cooked and sealed); please confirm, or E will swap it out (D89/C59/A136)
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 

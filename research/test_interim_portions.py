@@ -20,7 +20,7 @@ class InterimPortionTests(unittest.TestCase):
                 if page.name == 'balsamic-citrus-vegetable-marinade.md':
                     self.assertIn('1/6 of the mixed marinade', text)
                     self.assertIn('into 6 equal portions BEFORE it touches', text)
-                elif page.name == 'smoky-split-pea-and-potato-soup-with-whole-wheat-pita.md':
+                elif page.name == 'smoky-lentil-and-potato-soup-with-whole-wheat-pita.md':
                     self.assertIn('1/2 of the cooked soup by weight + 1/2 pita (32 g)', text)
                     self.assertIn('Weigh the cooked soup alone', text)
                 elif page.name == 'ginger-pollock-fish-balls-with-tamari-lime-dip.md':

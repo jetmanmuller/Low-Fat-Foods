@@ -164,11 +164,12 @@ class UserRulesV2(unittest.TestCase):
     def test_v4_user_decisions(self):
         """#User 2026-12-03 20:44Z: many-part produce is NO (canned exempt); the answered items are OK."""
         for ndb in ("11109", "11112", "11116", "11143", "11291", "11246", "09132", "09070", "11011", "11052", "11300",
-                    "11278", "11280", "11313", "11312", "11304", "09298", "09079", "11098", "11061", "09078"):
+                    "11278", "11280", "11313", "11312", "11304", "09298", "09079", "11098", "11061", "09078", "16085"):
             self.assertEqual(self._v2.rule(ndb)[0], "NO", ndb)
-        for ndb in ("11056", "11813", "11311", "09525", "16085", "09326", "09184", "01180", "42304", "14209", "19867"):
+        for ndb in ("11056", "11813", "11311", "09525", "09326", "09184", "01180", "42304", "14209", "19867"):
             self.assertNotEqual(self._v2.rule(ndb)[0], "NO", ndb)
-        for ndb in ("09326", "09184", "01180", "42304", "14209", "19867"):
+        # v5 (21:18Z): canned peas, green beans and cherries are approved
+        for ndb in ("09326", "09184", "01180", "42304", "14209", "19867", "11311", "11813", "11056", "11729", "09072"):
             self.assertEqual(self._v2.rule(ndb)[0], "OK", ndb)
         r = self._r([I("2 cups shredded cabbage (140 g)", "11109", 140)])
         r.steps = ["Simmer the shredded cabbage 10 min."]

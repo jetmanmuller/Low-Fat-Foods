@@ -193,8 +193,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 1.04 | 0.219 | Spices, onion powder | `02026` | 13 |
 | 1.04 | 0.000 | Bread, french or vienna, whole wheat | `28318` | 1 |
 | 1.05 | 0.150 | Semolina, enriched | `20066` | 2 |
-| 1.06 | 0.154 | Lentils, raw | `16069` | 6 |
-| 1.16 | 0.161 | Peas, green, split, mature seeds, raw | `16085` | 1 |
+| 1.06 | 0.154 | Lentils, raw | `16069` | 7 |
 | 1.16 | 0.244 | Barley, pearled, raw | `20005` | 1 |
 | 1.22 | 0.245 | Corn, sweet, yellow, canned, whole kernel, drained solids | `11172` | 2 |
 | 1.24 | 0.345 | Spices, cinnamon, ground | `02010` | 65 |

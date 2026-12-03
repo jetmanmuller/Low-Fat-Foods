@@ -555,8 +555,32 @@
  "smoky-split-pea-and-potato-soup-with-whole-wheat-pita": {
   "notes": [
    "Sodium (B27/D65): the proposer estimates about 874 mg per serving from generic USDA data, not a product label. E does not audit sodium. If the care team gives a sodium limit, check the labels on the broth, canned foods and fish.",
-   "Fiber (A96/D66): about 25 g per serving (generic USDA estimate). That is a lot of fiber; during chemotherapy, ask the care team or oncology dietitian whether it suits current symptoms such as diarrhea or cramping. A smaller portion lowers fat and fiber together.",
-   "Portioning (A98): weigh the cooked soup alone and divide it by 2. Serve half of the 64 g pita (32 g) on the side; don't weigh the pita in with the soup."
+   "Fiber (A96/D66): about 15 g per serving (E's rough generic USDA estimate; lower than the old split-pea version). That is still a lot of fiber; during chemotherapy, ask the care team or oncology dietitian whether it suits current symptoms such as diarrhea or cramping. A smaller portion lowers fat and fiber together.",
+   "Portioning (A98): weigh the cooked soup alone and divide it by 2. Serve half of the 64 g pita (32 g) on the side; don't weigh the pita in with the soup.",
+   "Changed under the user's decision of 2026-12-03 21:18Z (dried split peas are not allowed): the 140 g dry split peas are replaced by 140 g dry lentils, and the fat was recounted by E."
+  ],
+  "swap": {
+   "16085": [
+    "16069",
+    "2/3 cup dry lentils, brown or green (140 g)",
+    140
+   ]
+  },
+  "title": "Smoky Lentil & Potato Soup (no ham) with Whole-Wheat Pita",
+  "new_slug": "smoky-lentil-and-potato-soup-with-whole-wheat-pita",
+  "step_edits": [
+   [
+    "Rinse the dry split peas in a strainer",
+    "Rinse the dry lentils in a strainer"
+   ],
+   [
+    "Put the peas, vegetables,",
+    "Put the lentils, vegetables,"
+   ],
+   [
+    "cover and simmer 50–60 min, stirring now and then, until the peas fall apart.",
+    "cover and simmer 35–45 min, stirring now and then, until the lentils are very soft and starting to fall apart."
+   ]
   ]
  },
  "mild-pacific-cod-and-zucchini-curry-with-rice": {

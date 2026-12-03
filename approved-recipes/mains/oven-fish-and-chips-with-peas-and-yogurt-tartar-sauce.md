@@ -1,14 +1,12 @@
 # Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce
 
-> **Interim v4 snapshot:** Pinned to Agent E commit `3729ef86`; further audit and corrections may be pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v5 snapshot:** Pinned to Agent E commit `f75f082c`; further audit and corrections may be pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
-> ⛔ **Confirmation required before use:** This recipe uses canned peas, green beans or cherries, or dry split peas. Prior permission for canned produce and the newer restriction on many-part produce need clarification for these specific forms. Confirm with the user and oncology team before preparing; do not infer approval from the fat screen.
-
-> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are generally OK, but **canned peas, canned green beans and canned cherries are 🟡, pending your confirmation** after 20:44Z. **Approved by the user (18:14Z, 20:44Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, cooked meat, commercially packaged herbs and spices (even added after cooking), local tap water, sealed pasteurized cultured fat-free sour cream, sealed nonfat mozzarella made with pasteurized milk, paper-filtered coffee (including decaf) in the listed amounts, sealed commercial hard fat-free ice cream, and watermelon (honeydew is included by E as the same kind of few-part, easily cleaned fruit). **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), deli meat other than low-fat chicken or turkey, and fresh or frozen many-part produce such as cabbage, celery, scallions, leeks, grapes, asparagus, green beans, peas and okra. E has also removed raisins and dried cranberries for now (an interim choice, not your ban). All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+> 🍽️ **Food rules (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z, 20:44Z and 21:18Z ingredient decisions)).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, including canned peas, canned green beans and canned cherries (21:18Z). **Approved by the user (18:14Z, 20:44Z, 21:18Z):** fat-free cottage cheese, cream cheese and yogurt, honey, fish, jarred salsa, tuna canned in water, cooked meat, commercially packaged herbs and spices (even added after cooking), local tap water, sealed pasteurized cultured fat-free sour cream, sealed nonfat mozzarella made with pasteurized milk, paper-filtered coffee (including decaf) in the listed amounts, sealed commercial hard fat-free ice cream, and watermelon (honeydew is included by E as the same kind of few-part, easily cleaned fruit). **Not allowed:** seafood other than fish, nuts, sauerkraut, whole eggs (use egg whites or egg substitute), deli meat other than low-fat chicken or turkey, and fresh or frozen many-part produce such as cabbage, celery, scallions, leeks, grapes, asparagus, green beans, peas and okra; dried split peas, raisins and dried cranberries (21:18Z). All other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.170 g total fat** per serving · saturated fat 0.45 g · cholesterol 93.8 mg
 
-**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -32,7 +30,7 @@
 - 2 1/2 Tbsp nonfat Greek yogurt (40 g)
 - 1 Tbsp sweet pickle relish (15 g)
 - 1 tsp bottled lemon juice from concentrate (5 g)
-- 1/2 cup canned, drained green peas (80 g) 🟡
+- 1/2 cup canned, drained green peas (80 g)
 
 ## Method
 
@@ -51,11 +49,10 @@
 
 - Proposer's double-check notes: fish: cholesterol (fish is user-approved; shellfish is not allowed); cook to 145 °F, opaque and flaky · nonfat Greek yogurt: live cultures (same question)
 
-## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z and 20:44Z ingredient decisions))
+## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z, 20:44Z and 21:18Z ingredient decisions))
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/2 cup canned, drained green peas (80 g) — canned form of many-part produce (pending your confirmation): your 14:02Z rule says canned fruit and vegetables are OK, and your 20:44Z answer excluded many-part produce such as peas without mentioning canned forms. E kept the canned form (commercially cooked and sealed); please confirm, or E will swap it out (D89/C59/A136)
 - (recipe) — The thin egg-white coating on the fish can't be probed to 160 °F with a thermometer (D56/B23). 'Dry and crisp, no wet egg white' is only a cooking cue. The fish itself is checked to 145 °F. You approved egg whites (18:14Z); please confirm this thin, unprobed use is OK.
 
 Handling:
