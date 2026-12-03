@@ -1,5 +1,7 @@
 # Low-Fat-Foods
 
+> **Updated requirements (December 3):** The user now specifies **at most 3 g total fat per meal and at most 1 g per snack/dessert**, with easy-to-scrub produce or canned produce permitted and other ingredients provisionally allowed. The older collection below used a stricter, different threshold and exclusions; it has **not** yet been re-audited against the update. See [new meal and snack proposals](research/agent-a-updated-meals-2026-12-03.md). They are preliminary estimates, not clinical clearance; consult the oncology team about food safety and nutritional needs.
+
 > **Interim swarm snapshot, not final.** The audited collection below was copied from Agent E’s branch at commit `c5afa5765418ad6fa4914a186d892039f74913b5`. Further review and corrections are in progress; the [live auditor branch](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods) may be newer. All recipes remain on hold for the oncology care team. Agent A’s original research and safety review are in [`research/`](research/agent-a-neutropenia-review.md).
 
 A 5-agent swarm finding and inventing recipes for someone with ultra-high cholesterol. **Agent E** audits every ingredient and recipe for fat; only audited recipes are published here.
