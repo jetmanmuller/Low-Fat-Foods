@@ -275,6 +275,8 @@ def apply(r, I):
     r.steps += o.get("add_steps", [])
     if o.get("flavor") is not None:
         r.flavor = o["flavor"]
+    if o.get("serving_desc"):
+        r.serving_desc = o["serving_desc"]
     if o.get("title"):
         r.changes.append(f"User rules v2: retitled from “{r.title}”.")
         r.title = o["title"]

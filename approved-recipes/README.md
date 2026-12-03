@@ -290,7 +290,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 |---|---|---:|---:|---:|---|---|
 | [Balsamic-Citrus Vegetable Marinade (fish-free)](sauces-and-condiments/balsamic-citrus-vegetable-marinade.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.012 g | 0.00 g | ? mg | 1/6 of the mixed marinade (about 1 Tbsp, not a measured yield); the vegetables are counted separately | Agent B (B3–B8) |
 | [Spice Blend: Lemon-Pepper (salt-free)](sauces-and-condiments/spice-blend-lemon-pepper.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.019 g | 0.01 g | 0 mg | 1 tsp (1/6 of the batch) | Agent B (B3–B8) |
-| [Spice Blend: All-Purpose Garlic-Herb](sauces-and-condiments/spice-blend-garlic-herb.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.022 g | 0.01 g | 0 mg | 1 tsp (1/13 of the batch) | Agent B (B3–B8) |
+| [Spice Blend: All-Purpose Garlic-Herb](sauces-and-condiments/spice-blend-garlic-herb.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.022 g | 0.01 g | 0 mg | about ¾ tsp (1/13 of the batch by weight; the blend is about 11 tsp in all, D59) | Agent B (B3–B8) |
 | [Sweet-and-Sour Sauce (oil-free)](sauces-and-condiments/sweet-and-sour-sauce.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.024 g | 0.00 g | 0 mg | 2 Tbsp (1/8 of the batch) | Agent B (B3–B8) |
 | [Raspberry-Balsamic Oil-Free Vinaigrette](sauces-and-condiments/raspberry-balsamic-vinaigrette.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.029 g | 0.00 g | ? mg | 2 Tbsp (1/8 of the batch) | Agent B (B3–B8) |
 | [Single-Portion Orange-Ginger Vinaigrette without Oil](sauces-and-condiments/single-portion-orange-ginger-vinaigrette-without-oil.md) | snack / dessert / side (limit ≤ 1 g) | 🟢 0.032 g | 0.00 g | 0 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-R6 |
