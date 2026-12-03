@@ -58,7 +58,7 @@ RECIPES = [
             I("3 Tbsp nonfat mozzarella cheese, mozzarella (20 g)", "42304", 20),
             I("pinch salt, table (0.5 g)", "02047", 0.5),
         ],
-        steps=["Simmer the rice in the water, covered, 18 min.", "Brown the ground turkey with the onion and garlic in a dry nonstick pan until no pink remains (165 °F). Stir in the rice, half the tomatoes and the oregano.", "Scrub the produce under running water with a clean brush. Halve the peppers, remove the seeds, fill with the turkey mixture and top with the remaining tomatoes and the mozzarella.", "Cover with foil and bake at 375 °F for 30 min, then uncovered for 10 min, until the peppers are tender."],
+        steps=["Simmer the rice in the water, covered, 18 min.", "Brown the ground turkey with the onion and garlic in a dry nonstick pan until a food thermometer reads 165 °F (color alone is not reliable; D80). Stir in the rice, half the tomatoes and the oregano.", "Scrub the produce under running water with a clean brush. Halve the peppers, remove the seeds, fill with the turkey mixture and top with the remaining tomatoes and the mozzarella.", "Cover with foil and bake at 375 °F for 30 min, then uncovered for 10 min, until the peppers are tender."],
         notes=["Proposer's double-check notes: poultry: cholesterol; cook to 165 °F · nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"],
         course="meal",
     ),

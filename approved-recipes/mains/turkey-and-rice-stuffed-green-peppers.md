@@ -35,7 +35,7 @@
 ## Method
 
 1. Simmer the rice in the water, covered, 18 min.
-2. Brown the ground turkey with the onion and garlic in a dry nonstick pan until no pink remains (165 °F). Stir in the rice, half the tomatoes and the oregano.
+2. Brown the ground turkey with the onion and garlic in a dry nonstick pan until a food thermometer reads 165 °F (color alone is not reliable; D80). Stir in the rice, half the tomatoes and the oregano.
 3. Scrub the produce under running water with a clean brush. Halve the peppers, remove the seeds, fill with the turkey mixture and top with the remaining tomatoes and the mozzarella.
 4. Cover with foil and bake at 375 °F for 30 min, then uncovered for 10 min, until the peppers are tender.
 
