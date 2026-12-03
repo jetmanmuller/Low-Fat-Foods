@@ -38,7 +38,7 @@
 
 ## Notes
 
-- Coffee and tea (D55): not a neutropenia or cholesterol concern in themselves, but caffeine, very hot drinks and acidity can bother mouth sores or an upset stomach, and some care plans limit caffeine. Decaf works with the same fat count. Brew fresh with safe tap or bottled water.
+- Tea (D55/D62): caffeine, very hot drinks and acidity can bother mouth sores or an upset stomach, and some care plans limit caffeine; decaf tea works with the same fat count. Use commercially packaged tea and brew it fresh with boiling safe tap or bottled water.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
