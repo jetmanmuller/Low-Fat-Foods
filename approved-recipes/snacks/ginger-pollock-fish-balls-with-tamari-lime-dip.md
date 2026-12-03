@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | **Category** | Snacks — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 2 — 4 fish balls + 1 Tbsp dip (1/2 of the batch) |
-| **One serving is** | 4 fish balls + 1 Tbsp dip (1/2 of the batch); see **How to portion** under the method (the gram total in the audit table is raw/dry input weight, not a portion size) |
+| **Servings** | 2 — half the cooked balls by weight (about 4) + half the dip |
+| **One serving is** | half the cooked balls by weight (about 4) + half the dip; see **How to portion** under the method (the gram total in the audit table is raw/dry input weight, not a portion size) |
 | **Fat budget left** | 0.67 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B32, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/a2e828c/research/data/agent-B-v2-recipes.json |

@@ -558,6 +558,7 @@ def serving_text(r):
 
 
 SERVING_OVERRIDES = {
+    "ginger-pollock-fish-balls-with-tamari-lime-dip": "half the cooked balls by weight (about 4) + half the dip",
     "adzuki-bean-rice-bowl-pico": "1/4 of the batch: divide the beans, the rice and the pico each into 4 equal parts",
     "egg-white-garden-scramble": "1 plate (the whole recipe)",
     "smoky-split-pea-and-potato-soup-with-whole-wheat-pita": "1/2 of the cooked soup by weight + 1/2 pita (32 g) on the side",
