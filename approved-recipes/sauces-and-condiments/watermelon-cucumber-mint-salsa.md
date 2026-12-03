@@ -1,5 +1,7 @@
 # Watermelon-Cucumber-Mint Salsa
 
+> ⚠️ **New user restrictions pending collection-wide recheck (2026-12-03):** Seafood other than fish, sauerkraut and nuts are not approved. Use egg whites or egg substitute only; deli meat must be low-fat chicken or turkey; canned tuna must be in water. Fish, honey, jarred salsa, fat-free cottage cheese, cream cheese and yogurt are approved. Cook meat thoroughly to its safe temperature. Approved produce details are forthcoming. Existing recipes and check flags may not yet reflect these updates; do not use a conflicting recipe as written.
+
 > **Interim v2 snapshot:** Pinned to Agent E commit `dd9fadd`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > ⚠️ **Produce confirmation pending:** This page contains produce whose ease of scrubbing is uncertain. Confirm the specific produce and form with the user and oncology team before use; produce that is not easy to scrub is not allowed under the user’s rule. Washing does not sterilize it.

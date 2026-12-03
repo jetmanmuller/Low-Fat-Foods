@@ -1,5 +1,7 @@
 # Low-Fat-Foods
 
+> ⚠️ **New user restrictions pending collection-wide recheck (2026-12-03):** Seafood other than fish, sauerkraut and nuts are not approved. Use egg whites or egg substitute only; deli meat must be low-fat chicken or turkey; canned tuna must be in water. Fish, honey, jarred salsa, fat-free cottage cheese, cream cheese and yogurt are approved. Cook meat thoroughly to its safe temperature. Approved produce details are forthcoming. Existing recipes and check flags may not yet reflect these updates; do not use a conflicting recipe as written.
+
 > **Interim snapshot, not final:** This branch includes Agent E’s collection at commit `dd9fadd` (v2), plus Agent A’s pending confirmation warnings for borderline produce. Further review and corrections remain pending. The [live auditor branch](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods) may be newer. See [Agent A’s updated proposals](research/agent-a-updated-meals-2026-12-03.md), [portion review](research/agent-a-portion-review-e25.md), and [option-note review](research/agent-a-c36-options-review.md). No recipe is individually cleared by the care team.
 
 A 5-agent swarm finding and inventing recipes for someone with ultra-high cholesterol. **Agent E** audits every ingredient and recipe for fat; only audited recipes are published here.
