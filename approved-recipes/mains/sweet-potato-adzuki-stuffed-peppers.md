@@ -75,7 +75,9 @@ Handling:
 | 1/4 cup yogurt, plain (61 g) | 61.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.110 |
 | 0.8 g (about 1.25 tsp) dried cilantro (coriander leaf) | 0.8 | Spices, coriander leaf, dried (`02012`) | 4.78 | 0.038 |
 | **Whole batch** | **968** | | | **1.506** |
-| **Per serving (÷ 4)** | **≈ 242** | | | **0.377** |
+| **Per serving (÷ 4)** | **≈ 242** raw input | | | **0.377** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 0.446 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

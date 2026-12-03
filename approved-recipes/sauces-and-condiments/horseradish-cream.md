@@ -57,7 +57,9 @@ Handling:
 | 1 Tbsp horseradish, prepared (15 g) | 15.0 | Horseradish, prepared (`02055`) | 0.69 | 0.103 |
 | 1 tsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (5 g) | 5 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
 | **Whole batch** | **135** | | | **0.107** |
-| **Per serving (÷ 8)** | **≈ 17** | | | **0.013** |
+| **Per serving (÷ 8)** | **≈ 17** raw input | | | **0.013** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 0.085 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

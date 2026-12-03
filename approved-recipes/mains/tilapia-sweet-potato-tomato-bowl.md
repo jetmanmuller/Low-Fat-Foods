@@ -35,7 +35,7 @@
 ## Notes
 
 - Proposer's double-check notes: fish and safety temperature · actual product fat
-- **Lower-cholesterol option (C36, E-verified):** use 110 g raw Pacific cod (USDA 15019) in place of the tilapia, same weight, cooked to 145 °F. Per serving it then comes to **1.042 g fat, 0.233 g saturated fat and 52 mg cholesterol**, still within the limit. Cod also cuts the fat by more than half; whether to use it is your call or your care team's.
+- **Lower-cholesterol option (C36, E-verified):** use 110 g raw Pacific cod (USDA 15019) in place of the tilapia, same weight, cooked to 145 °F. Per serving it then comes to **1.042 g fat, 0.233 g saturated fat and 52 mg cholesterol**, still within the limit. Cod also cuts the fat by more than half; whether to use it is your call or your care team's. Cook the cod by thermometer, not by the timing written for the original protein: cod pieces may need longer, so check that the thickest piece reaches 145 °F. Fish allergy and the raw-fish handling rules (cold, separate board, wash hands and tools) apply. (A92)
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -61,6 +61,8 @@ Handling:
 | 5 g garlic, peeled | 5 | Garlic, raw (`11215`) | 0.50 | 0.025 |
 | 200 g water | 200.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **715** | | | **2.461** |
-| **Per serving (÷ 1)** | **≈ 715** | | | **2.461** |
+| **Per serving (÷ 1)** | **≈ 715** raw input | | | **2.461** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

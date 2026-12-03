@@ -45,7 +45,7 @@
 
 Handling:
 
-- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Storage:** keep the blend in a clean, dry, airtight jar made only from sealed commercial spices, and use a clean dry spoon. Add it before cooking where you can. Follow the care team's rules for dried spices. No shelf-life claim is made.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -59,6 +59,8 @@ Handling:
 | 1/2 tsp salt, table (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/4 tsp sugars, brown (1 g) | 1 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | **Whole batch** | **21** | | | **0.820** |
-| **Per serving (÷ 9)** | **≈ 2** | | | **0.091** |
+| **Per serving (÷ 9)** | **≈ 2** raw input | | | **0.091** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

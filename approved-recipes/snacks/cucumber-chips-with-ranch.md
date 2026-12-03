@@ -60,7 +60,9 @@ Handling:
 | ranch: sour cream share (6 g) | 6 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
 | ranch: seasoning share onion powder (0.25 g) | 0.25 | Spices, onion powder (`02026`) | 1.04 | 0.003 |
 | **Whole batch** | **127** | | | **0.200** |
-| **Per serving (÷ 1)** | **≈ 127** | | | **0.200** |
+| **Per serving (÷ 1)** | **≈ 127** raw input | | | **0.200** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 0.230 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

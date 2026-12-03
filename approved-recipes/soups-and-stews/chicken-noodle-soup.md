@@ -71,7 +71,9 @@ Handling:
 | 1/8 tsp pepper, black (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
 | 6 cups reduced-sodium chicken broth soup, chicken broth (1440 g) | 1440.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
 | **Whole batch** | **2290** | | | **10.574** |
-| **Per serving (÷ 4)** | **≈ 572** | | | **2.643** |
+| **Per serving (÷ 4)** | **≈ 572** raw input | | | **2.643** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 2.969 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

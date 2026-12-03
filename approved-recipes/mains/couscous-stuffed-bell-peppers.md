@@ -65,7 +65,9 @@ Handling:
 | 1/2 tsp oregano, dried (0.5 g) | 0.5 | Spices, oregano, dried (`02027`) | 4.28 | 0.021 |
 | 237 g (1 cup) water for the couscous (absorbed) | 237.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **954** | | | **1.633** |
-| **Per serving (÷ 4)** | **≈ 238** | | | **0.408** |
+| **Per serving (÷ 4)** | **≈ 238** raw input | | | **0.408** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 0.408 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

@@ -60,7 +60,9 @@ Handling:
 | 0.5 g olive oil, weighed | 0.5 | Oil, olive, salad or cooking (`04053`) | 100.00 | 0.500 |
 | 200 g water | 200.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **611** | | | **2.420** |
-| **Per serving (÷ 1)** | **≈ 611** | | | **2.420** |
+| **Per serving (÷ 1)** | **≈ 611** raw input | | | **2.420** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 2.528 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

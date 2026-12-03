@@ -70,6 +70,8 @@ Handling:
 | 1 tsp grated ginger root, raw (3 g) | 3 | Ginger root, raw (`11216`) | 0.75 | 0.022 |
 | 1 Tbsp cornstarch (8 g) | 8 | Cornstarch (`20027`) | 0.05 | 0.004 |
 | **Whole batch** | **525** | | | **0.660** |
-| **Per serving (÷ 3)** | **≈ 175** | | | **0.220** |
+| **Per serving (÷ 3)** | **≈ 175** raw input | | | **0.220** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

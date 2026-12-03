@@ -76,7 +76,9 @@ Handling:
 | 4 tsp fat-free sour cream (20 g) | 20.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
 | pinch salt, table (0.4 g) | 0.4 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **373** | | | **2.396** |
-| **Per serving (÷ 1)** | **≈ 373** | | | **2.396** |
+| **Per serving (÷ 1)** | **≈ 373** raw input | | | **2.396** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 2.496 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

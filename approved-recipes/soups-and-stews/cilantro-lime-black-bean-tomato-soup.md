@@ -80,7 +80,9 @@ Handling:
 | 1/8 tsp ground black pepper | 0.29 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
 | 1/2 tsp (2.4 g) plain hot sauce (e.g. Tabasco) | 2.4 | Sauce, ready-to-serve, pepper, TABASCO (`06169`) | 0.76 | 0.018 |
 | **Whole batch** | **1287** | | | **1.640** |
-| **Per serving (÷ 4)** | **≈ 322** | | | **0.410** |
+| **Per serving (÷ 4)** | **≈ 322** raw input | | | **0.410** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 0.431 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

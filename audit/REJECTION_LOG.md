@@ -57,7 +57,9 @@ Servings as submitted: 6 (1 cup as labelled (batch actually ≈ 300 g/serving))
 | 1 1/2 cups chopped fresh basil + 2 Tbsp minced | 68.9 | Basil, fresh (`02044`) | 0.64 | 0.441 |
 | 1/2 tsp baking soda | 2.3 | Leavening agents, baking soda (`18372`) | 0.00 | 0.000 |
 | **Whole batch** | **1798** | | | **3.964** |
-| **Per serving (÷ 6)** | **≈ 300** | | | **0.661** |
+| **Per serving (÷ 6)** | **≈ 300** raw input | | | **0.661** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 ### Basil Tomatoes over White Rice (C Recipe 3, ¾ cup rice)
 
@@ -72,7 +74,9 @@ Servings as submitted: 4 (½ cup tomatoes + ¾ cup rice)
 | 1/8 tsp black pepper | 0.29 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
 | 3 cups cooked long-grain white rice | 474.0 | Rice, white, long-grain, regular, enriched, cooked (`20045`) | 0.28 | 1.327 |
 | **Whole batch** | **838** | | | **2.099** |
-| **Per serving (÷ 4)** | **≈ 209** | | | **0.525** |
+| **Per serving (÷ 4)** | **≈ 209** raw input | | | **0.525** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 ### Spinach-Tomato Egg White Scramble (C Recipe 4 as submitted)
 
@@ -92,7 +96,9 @@ Servings as submitted: 2 (half the pan)
 | lemon wedges | 12.0 | Lemon juice, raw (`09152`) | 0.24 | 0.029 |
 | hot sauce, 1 tsp | 4.7 | Sauce, ready-to-serve, pepper, TABASCO (`06169`) | 0.76 | 0.036 |
 | **Whole batch** | **704** | | | **1.764** |
-| **Per serving (÷ 2)** | **≈ 352** | | | **0.882** |
+| **Per serving (÷ 2)** | **≈ 352** raw input | | | **0.882** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 ### Mushroom-Broccoli Rice Bowl (C Recipe 5 as submitted)
 
@@ -114,7 +120,9 @@ Servings as submitted: 2 (half the batch)
 | 1/4 tsp red-pepper flakes | 0.45 | Spices, pepper, red or cayenne (`02031`) | 17.27 | 0.078 |
 | 1/4 cup fat-free broth | 55.0 | Soup, vegetable broth, ready to serve (`06700`) | 0.07 | 0.039 |
 | **Whole batch** | **770** | | | **2.395** |
-| **Per serving (÷ 2)** | **≈ 385** | | | **1.198** |
+| **Per serving (÷ 2)** | **≈ 385** raw input | | | **1.198** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 ### Berry-Yogurt Parfait with ¾ cup Fage 0% (C Recipe 7)
 
@@ -131,7 +139,9 @@ Servings as submitted: 1 (1 glass)
 | 1/4 tsp cinnamon | 0.65 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
 | 1/2 tsp vanilla extract | 2.1 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | **Whole batch** | **289** | | | **1.119** |
-| **Per serving (÷ 1)** | **≈ 289** | | | **1.119** |
+| **Per serving (÷ 1)** | **≈ 289** raw input | | | **1.119** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 ### ADA Banana-Chocolate 'Ice Cream' (as published)
 
@@ -145,7 +155,9 @@ Servings as submitted: 5 (½ cup)
 | 2 Tbsp unsweetened cocoa powder ⛔ | 10.8 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 1.480 |
 | 1 cup fat-free whipped topping (USDA proxy: Reddi-wip Fat Free) ⛔ | 60.0 | Reddi Wip Fat Free Whipped Topping (`01200`) | 5.00 | 3.000 |
 | **Whole batch** | **389** | | | **5.324** |
-| **Per serving (÷ 5)** | **≈ 78** | | | **1.065** |
+| **Per serving (÷ 5)** | **≈ 78** raw input | | | **1.065** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 ### Mild Kidney Bean Chili (A #21 as submitted)
 
@@ -163,7 +175,9 @@ Servings as submitted: 4 (1 bowl)
 | 1 g ground cumin | 1 | Spices, cumin seed (`02014`) | 22.27 | 0.223 |
 | 800 g water | 800.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **1649** | | | **2.023** |
-| **Per serving (÷ 4)** | **≈ 412** | | | **0.506** |
+| **Per serving (÷ 4)** | **≈ 412** raw input | | | **0.506** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 0.506 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 
@@ -184,7 +198,9 @@ Servings as submitted: 1 (1 bowl)
 | 5 g honey | 5 | Honey (`19296`) | 0.00 | 0.000 |
 | 20 g water | 20.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **261** | | | **0.528** |
-| **Per serving (÷ 1)** | **≈ 261** | | | **0.528** |
+| **Per serving (÷ 1)** | **≈ 261** raw input | | | **0.528** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 ### Tomato-Basil Pasta (C-D5, 50 g pasta)
 
@@ -199,7 +215,9 @@ Servings as submitted: 1 (small bowl)
 | 2 g garlic | 2 | Garlic, raw (`11215`) | 0.50 | 0.010 |
 | 30 g water | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **135** | | | **0.594** |
-| **Per serving (÷ 1)** | **≈ 135** | | | **0.594** |
+| **Per serving (÷ 1)** | **≈ 135** raw input | | | **0.594** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 ### No-Oil Gazpacho (B, 6 servings)
 
@@ -217,7 +235,9 @@ Servings as submitted: 6 (≈ 1 cup)
 | 2 Tbsp red wine vinegar | 30.0 | Vinegar, red wine (`02068`) | 0.00 | 0.000 |
 | 1/4 tsp black pepper | 0.6 | Spices, pepper, black (`02030`) | 3.26 | 0.020 |
 | **Whole batch** | **1717** | | | **3.426** |
-| **Per serving (÷ 6)** | **≈ 286** | | | **0.571** |
+| **Per serving (÷ 6)** | **≈ 286** raw input | | | **0.571** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 ### Rice-Noodle Vegetable Stir-Fry (B, 4 cups noodles)
 
@@ -239,7 +259,9 @@ Servings as submitted: 4 (¼ batch)
 | 1 tsp cornstarch | 2.7 | Cornstarch (`20027`) | 0.05 | 0.001 |
 | 1/4 cup vegetable broth | 55.0 | Soup, vegetable broth, ready to serve (`06700`) | 0.07 | 0.039 |
 | **Whole batch** | **1313** | | | **2.662** |
-| **Per serving (÷ 4)** | **≈ 328** | | | **0.665** |
+| **Per serving (÷ 4)** | **≈ 328** raw input | | | **0.665** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 0.724 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 
@@ -256,7 +278,9 @@ Servings as submitted: 1 (1 potato)
 | 1/4 cup salsa | 65.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.111 |
 | 2 Tbsp scallions | 12.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.023 |
 | **Whole batch** | **352** | | | **0.747** |
-| **Per serving (÷ 1)** | **≈ 352** | | | **0.747** |
+| **Per serving (÷ 1)** | **≈ 352** raw input | | | **0.747** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 ### Cream of Wheat Berry Bowl (B)
 
@@ -271,7 +295,9 @@ Servings as submitted: 1 (1 bowl)
 | 1/4 cup skim milk | 61.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.049 |
 | 1/4 tsp cinnamon | 0.65 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
 | **Whole batch** | **446** | | | **1.023** |
-| **Per serving (÷ 1)** | **≈ 446** | | | **1.023** |
+| **Per serving (÷ 1)** | **≈ 446** raw input | | | **1.023** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 ### Tuna Tomato Zucchini Pasta
 
@@ -287,7 +313,9 @@ Servings as submitted: 1 (entire recipe; no extras)
 | 5 g garlic, peeled | 5 | Garlic, raw (`11215`) | 0.50 | 0.025 |
 | 100 g water | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **560** | | | **2.888** |
-| **Per serving (÷ 1)** | **≈ 560** | | | **2.888** |
+| **Per serving (÷ 1)** | **≈ 560** raw input | | | **2.888** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 3.499 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 
@@ -312,7 +340,9 @@ Servings as submitted: 1 (~2 cups)
 | pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | pinch pepper, black (0.2 g) | 0.2 | Spices, pepper, black (`02030`) | 3.26 | 0.007 |
 | **Whole batch** | **371** | | | **2.625** |
-| **Per serving (÷ 1)** | **≈ 371** | | | **2.625** |
+| **Per serving (÷ 1)** | **≈ 371** raw input | | | **2.625** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 3.073 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 
@@ -336,7 +366,9 @@ Servings as submitted: 1 (1 large plate)
 | pinch salt, table (0.5 g) | 0.5 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 2 Tbsp water, tap (30 g) | 30.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **457** | | | **2.757** |
-| **Per serving (÷ 1)** | **≈ 457** | | | **2.757** |
+| **Per serving (÷ 1)** | **≈ 457** raw input | | | **2.757** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 3.328 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 
@@ -357,7 +389,9 @@ Servings as submitted: 1 (1 bowl)
 | pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 1/3 cup nonfat Greek yogurt (85 g) | 85.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.331 |
 | **Whole batch** | **466** | | | **2.510** |
-| **Per serving (÷ 1)** | **≈ 466** | | | **2.510** |
+| **Per serving (÷ 1)** | **≈ 466** raw input | | | **2.510** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 3.189 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 
@@ -378,7 +412,9 @@ Servings as submitted: 1 (1 bowl)
 | 1 1/2 tsp sugars, brown (6 g) | 6 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **442** | | | **2.810** |
-| **Per serving (÷ 1)** | **≈ 442** | | | **2.810** |
+| **Per serving (÷ 1)** | **≈ 442** raw input | | | **2.810** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 3.603 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 
@@ -400,6 +436,8 @@ Servings as submitted: 4 (1/4 of an 8-inch pan)
 | 1/4 tsp ginger, ground (0.5 g) | 0.5 | Spices, ginger, ground (`02021`) | 4.24 | 0.021 |
 | 1/8 tsp salt, table (1 g) | 1 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **891** | | | **10.336** |
-| **Per serving (÷ 4)** | **≈ 223** | | | **2.584** |
+| **Per serving (÷ 4)** | **≈ 223** raw input | | | **2.584** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 3.377 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.

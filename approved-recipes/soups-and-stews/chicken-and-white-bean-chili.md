@@ -80,7 +80,9 @@ Handling:
 | 1 Tbsp bottled lime juice, canned or bottled (15 g) | 15.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.035 |
 | 1/2 cup fat-free sour cream (120 g) | 120.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
 | **Whole batch** | **2040** | | | **10.935** |
-| **Per serving (÷ 4)** | **≈ 510** | | | **2.734** |
+| **Per serving (÷ 4)** | **≈ 510** raw input | | | **2.734** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 2.884 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

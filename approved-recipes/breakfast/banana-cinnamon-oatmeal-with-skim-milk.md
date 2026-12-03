@@ -65,7 +65,9 @@ Handling:
 | 1 1/2 tsp sugars, brown (6 g) | 6 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | pinch salt, table (0.3 g) | 0.3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **432** | | | **2.158** |
-| **Per serving (÷ 1)** | **≈ 432** | | | **2.158** |
+| **Per serving (÷ 1)** | **≈ 432** raw input | | | **2.158** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 2.725 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

@@ -74,7 +74,9 @@ Handling:
 | 1/8 tsp chili powder (0.3 g) | 0.3 | Spices, chili powder (`02009`) | 14.28 | 0.043 |
 | 2/3 cup canned, drained beans, snap (100 g) | 100.0 | Beans, snap, green, canned, regular pack, drained solids (`11056`) | 0.46 | 0.460 |
 | **Whole batch** | **720** | | | **1.954** |
-| **Per serving (÷ 1)** | **≈ 720** | | | **1.954** |
+| **Per serving (÷ 1)** | **≈ 720** raw input | | | **1.954** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 2.304 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

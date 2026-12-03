@@ -68,7 +68,9 @@ Handling:
 | 1 tsp (5 g) cider vinegar | 5 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 2 Tbsp (30 g) water | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **697** | | | **0.919** |
-| **Per serving (÷ 2)** | **≈ 348** | | | **0.460** |
+| **Per serving (÷ 2)** | **≈ 348** raw input | | | **0.460** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 0.462 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

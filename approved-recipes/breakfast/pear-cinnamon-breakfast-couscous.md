@@ -59,7 +59,9 @@ Handling:
 | 0.3 g cinnamon, ground | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |
 | 100 g water, tap | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **340** | | | **0.480** |
-| **Per serving (÷ 1)** | **≈ 340** | | | **0.480** |
+| **Per serving (÷ 1)** | **≈ 340** raw input | | | **0.480** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 0.480 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

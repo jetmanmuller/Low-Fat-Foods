@@ -73,7 +73,9 @@ Handling:
 | 1/2 cucumber (100 g) | 100.0 | Cucumber, with peel, raw (`11205`) | 0.11 | 0.110 |
 | 1/3 pepper peppers, sweet (50 g) | 50.0 | Peppers, sweet, red, raw (`11821`) | 0.30 | 0.150 |
 | **Whole batch** | **306** | | | **0.837** |
-| **Per serving (÷ 1)** | **≈ 306** | | | **0.837** |
+| **Per serving (÷ 1)** | **≈ 306** raw input | | | **0.837** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 0.868 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

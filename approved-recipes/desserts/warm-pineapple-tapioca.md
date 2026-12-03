@@ -54,6 +54,8 @@ Handling:
 | 1 can (8 oz) crushed, with juice pineapple, canned (225 g) | 225.0 | Pineapple, canned, juice pack, solids and liquids (`09268`) | 0.08 | 0.180 |
 | 2 1/2 Tbsp sugars, granulated (30 g) | 30.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | **Whole batch** | **655** | | | **0.188** |
-| **Per serving (÷ 4)** | **≈ 164** | | | **0.047** |
+| **Per serving (÷ 4)** | **≈ 164** raw input | | | **0.047** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

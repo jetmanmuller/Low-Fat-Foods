@@ -33,7 +33,7 @@
 ## Notes
 
 - Proposer's double-check notes: shellfish allergy and cholesterol · raw shrimp handling and specific product fat · canned corn and sodium
-- **Lower-cholesterol option (C36, E-verified):** use 90 g raw Pacific cod (USDA 15019) in place of the shrimp, same weight, cooked to 145 °F. Per serving it then comes to **1.742 g fat, 0.267 g saturated fat and 42 mg cholesterol**, still within the limit. Cod has less cholesterol than shrimp or crab; whether to use it is your call or your care team's.
+- **Lower-cholesterol option (C36, E-verified):** use 90 g raw Pacific cod (USDA 15019) in place of the shrimp, same weight, cooked to 145 °F. Per serving it then comes to **1.742 g fat, 0.267 g saturated fat and 42 mg cholesterol**, still within the limit. Cod has less cholesterol than shrimp or crab; whether to use it is your call or your care team's. Cook the cod by thermometer, not by the timing written for the original protein: cod pieces may need longer, so check that the thickest piece reaches 145 °F. Fish allergy and the raw-fish handling rules (cold, separate board, wash hands and tools) apply. (A92)
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -60,7 +60,9 @@ Handling:
 | 5 g garlic, peeled | 5 | Garlic, raw (`11215`) | 0.50 | 0.025 |
 | 350 g water | 350.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
 | **Whole batch** | **690** | | | **2.201** |
-| **Per serving (÷ 1)** | **≈ 690** | | | **2.201** |
+| **Per serving (÷ 1)** | **≈ 690** raw input | | | **2.201** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 2.282 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

@@ -69,7 +69,9 @@ Handling:
 | 6 g (2 cloves) garlic, minced | 6 | Garlic, raw (`11215`) | 0.50 | 0.030 |
 | 150 g cooked white beans, drained | 150.0 | Beans, white, mature seeds, cooked, boiled, without salt (`16050`) | 0.35 | 0.525 |
 | **Whole batch** | **1376** | | | **1.535** |
-| **Per serving (÷ 4)** | **≈ 344** | | | **0.384** |
+| **Per serving (÷ 4)** | **≈ 344** raw input | | | **0.384** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 0.385 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

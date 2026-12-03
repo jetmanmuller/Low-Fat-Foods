@@ -89,7 +89,9 @@ Handling:
 | 4 Tbsp jam jams and preserves (80 g) | 80.0 | Jams and preserves (`19297`) | 0.07 | 0.056 |
 | 3 Tbsp water for softening the vegetables (45 g) | 45.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **1478** | | | **6.493** |
-| **Per serving (÷ 4)** | **≈ 369** | | | **1.623** |
+| **Per serving (÷ 4)** | **≈ 369** raw input | | | **1.623** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 1.693 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

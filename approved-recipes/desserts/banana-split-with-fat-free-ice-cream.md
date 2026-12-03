@@ -64,7 +64,9 @@ Handling:
 | 1/4 cup crushed pineapple canned in juice, drained (60 g weighed after draining) | 60.0 | Pineapple, canned, juice pack, drained (`09354`) | 0.11 | 0.066 |
 | 1 Tbsp lite chocolate syrup (15 g) | 15.0 | Syrups, chocolate, HERSHEY'S Genuine Chocolate Flavored Lite Syrup (`19345`) | 0.97 | 0.145 |
 | **Whole batch** | **241** | | | **0.541** |
-| **Per serving (÷ 1)** | **≈ 241** | | | **0.541** |
+| **Per serving (÷ 1)** | **≈ 241** raw input | | | **0.541** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 0.871 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

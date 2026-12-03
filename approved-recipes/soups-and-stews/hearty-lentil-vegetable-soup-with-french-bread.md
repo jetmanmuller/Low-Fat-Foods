@@ -72,7 +72,9 @@ Handling:
 | 4 cups reduced-sodium chicken broth soup, chicken broth (1000 g) | 1000.0 | Soup, chicken broth, less/reduced sodium, ready to serve (`06183`) | 0.00 | 0.000 |
 | 4 slices (50 g each) bread, french or vienna (includes sourdough) (200 g) | 200.0 | Bread, french or vienna (includes sourdough) (`18029`) | 2.42 | 4.840 |
 | **Whole batch** | **2576** | | | **9.807** |
-| **Per serving (÷ 4)** | **≈ 644** | | | **2.452** |
+| **Per serving (÷ 4)** | **≈ 644** raw input | | | **2.452** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 2.452 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

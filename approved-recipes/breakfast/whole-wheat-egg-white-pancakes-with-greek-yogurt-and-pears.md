@@ -79,6 +79,8 @@ Handling:
 | 2 cups canned in juice pears, canned (496 g) | 496.0 | Pears, canned, juice pack, solids and liquids (`09254`) | 0.07 | 0.347 |
 | 1/4 cup syrups, maple (80 g) | 80.0 | Syrups, maple (`19353`) | 0.06 | 0.048 |
 | **Whole batch** | **1642** | | | **5.828** |
-| **Per serving (÷ 4)** | **≈ 411** | | | **1.457** |
+| **Per serving (÷ 4)** | **≈ 411** raw input | | | **1.457** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

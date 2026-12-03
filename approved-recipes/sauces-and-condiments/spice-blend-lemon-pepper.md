@@ -43,7 +43,7 @@ Handling:
 
 - **Citrus zest:** the zest is the fruit's outer skin, so scrub the whole lemon or orange under running water with a clean brush and dry it before zesting (B26). Use an unbruised fruit.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
-- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Storage (D61):** home-oven-dried zest is not a tested shelf-stable product. Make a small batch, keep it in a clean, dry, airtight jar in the fridge, and use it within 2 days, or ask the care team about longer storage. Add the blend to food before cooking where you can. No shelf-life claim is made.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -53,6 +53,8 @@ Handling:
 | 1 tsp pepper, black (2.3 g) | 2.3 | Spices, pepper, black (`02030`) | 3.26 | 0.075 |
 | 1 tsp garlic powder (3.1 g) | 3.1 | Spices, garlic powder (`02020`) | 0.73 | 0.023 |
 | **Whole batch** | **11** | | | **0.116** |
-| **Per serving (÷ 6)** | **≈ 2** | | | **0.019** |
+| **Per serving (÷ 6)** | **≈ 2** raw input | | | **0.019** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

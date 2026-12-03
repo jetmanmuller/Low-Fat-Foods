@@ -77,7 +77,9 @@ Handling:
 | 2 tsp cornstarch (6 g) | 6 | Cornstarch (`20027`) | 0.05 | 0.003 |
 | 3/4 cup + 4 Tbsp water, tap (240 g) | 240.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **778** | | | **2.203** |
-| **Per serving (÷ 1)** | **≈ 778** | | | **2.203** |
+| **Per serving (÷ 1)** | **≈ 778** raw input | | | **2.203** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 2.329 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

@@ -71,7 +71,9 @@ Handling:
 | 3 Tbsp onions, raw (30 g) | 30.0 | Onions, raw (`11282`) | 0.10 | 0.030 |
 | 1 tsp soy sauce made from soy and wheat (shoyu) (5 g) | 5 | Soy sauce made from soy and wheat (shoyu) (`16123`) | 0.57 | 0.028 |
 | **Whole batch** | **472** | | | **1.869** |
-| **Per serving (÷ 1)** | **≈ 472** | | | **1.869** |
+| **Per serving (÷ 1)** | **≈ 472** raw input | | | **1.869** |
+
+*Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 
 **Cooked/dry cross-check:** 1.950 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 
