@@ -70,9 +70,9 @@ RECIPES = [
     Recipe(
         slug="apple-cinnamon-oats-with-skim-milk", title="Apple-Cinnamon Oats with Skim Milk",
         category="breakfast", servings=1, serving_desc="entire recipe; no extras",
-        origin="Agent A (A51–A53, v2), apple-cinnamon-oats-skim-milk", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/68a9e45e-low-fat-foods/research/data/agent-a-v2-recipes.json",
+        origin="Agent A (A51–A53, v2; oats 30→25 g in A61), apple-cinnamon-oats-skim-milk", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/68a9e45e-low-fat-foods/research/data/agent-a-v2-recipes.json",
         ingredients=[
-            I("30 g rolled or quick oats (dry)", "08120", 30),
+            I("25 g rolled or quick oats (dry)", "08120", 25),
             I("200 g skim (fat-free) milk", "01085", 200, label="fat free / skim, 0 g total fat"),
             I("100 g apple with skin", "09003", 100),
             I("0.3 g ground cinnamon", "02010", 0.3),

@@ -26,3 +26,4 @@ The collection keeps **one approved version per dish** (rule 10 in [AUDIT_STANDA
 | Ginger-Scallion Congee (plain rice porridge) | batch09_B_b5b6_map.json | duplicate of savory-rice-congee-with-ginger-and-scallion (B, already published) |
 | Maple-Cinnamon Baked Sweet Potato Breakfast Bowl | batch09_B_b5b6_map.json | duplicate of maple-cinnamon-breakfast-sweet-potato (B, already published) |
 | Warm Skim-Milk Rice Pudding with Raisins | batch09_B_b5b6_map.json | duplicate of cinnamon-raisin skim-milk rice pudding (already published) |
+| Hominy lentil and carrot stew | batch11_A_extra_map.json | held at A62 request: SR28 20030 does not say whether the hominy is drained or with liquid; resubmit with a matched form |

@@ -1,45 +1,42 @@
-# Apple-Balsamic Red Cabbage
+# Warm Corn-Tomato Cup
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.381 g total fat** per serving · saturated fat 0.06 g · cholesterol not listed in USDA for every ingredient
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.846 g total fat** per serving · saturated fat 0.10 g · cholesterol 0.0 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
+
+> ⚠️ **Near the limit** (0.846 of 1 g). Measure portions and add nothing extra.
 
 | | |
 |---|---|
-| **Category** | Sides & Salads — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 1 — 1 portion (whole recipe) |
+| **Category** | Snacks — counts as a snack / dessert / side (limit ≤ 1 g) |
+| **Servings** | 1 — entire recipe, no extras |
 | **One serving is** | 1/1 of the whole batch (≈ 310 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 0.62 g of this snack / dessert / side's 1 g |
-| **Proposed by** | Agent C (C16, v6 cooked), C-G4-N |
-| **Original source** | recipes/agent-C-v6-cooked-review.json @ bbf11aa, branch arena/73aab475-low-fat-foods |
+| **Fat budget left** | 0.15 g of this snack / dessert / side's 1 g |
+| **Proposed by** | Agent A (A62, v2), warm-corn-tomato-cup |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/6454a85/research/data/agent-a-v2-extra-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 150 g cabbage (63%), 70 g apples (31%), 20 g onions (5%) |
+| **Biggest fat contributors** | 80 g canned sweet corn (73%), 100 g tomato (24%), 30 g onion (4%) |
 
 ## Ingredients
 
-- 150 g cabbage, red 🟡
-- 70 g apples, raw
-- 20 g onions, raw
-- 10 g vinegar, balsamic
-- 0.2 g cinnamon, ground
-- 60 g water, tap
+- 80 g canned sweet corn, weighed WITH its liquid
+- 100 g tomato
+- 30 g onion, peeled
+- 100 g water
 
 ## Method
 
-1. Weigh cabbage, apple and onion RAW. Shred/slice and simmer covered with balsamic vinegar, cinnamon and water until every vegetable and fruit piece is thoroughly tender (about 20–30 minutes). Nothing is added after completed cooking.
+1. Simmer diced tomato and onion with water until tender; add the measured canned corn including liquid and bring to a simmer. Eat the entire cup.
 
 ## Notes
 
-- Clinical status from C (v6): HOLD — joint B/E fat+NFS review and treating oncology team guidance required. C's proposed N-OK is a process-review request, not clearance.
-- One whole portion; all listed ingredients are heated in this proposed revision. No raw garnish, cold assembly, transport or shelf-stability clearance. This may be only a small meal component; not a complete daily diet.
+- Proposer's double-check notes: canned corn with liquid, product fat and sodium
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 150 g cabbage, red — borderline produce: remove outer leaves and rinse; tight head is hard to scrub
+✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
 
 Handling:
 
@@ -51,13 +48,11 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 150 g cabbage, red | 150.0 | Cabbage, red, raw (`11112`) | 0.16 | 0.240 |
-| 70 g apples, raw | 70.0 | Apples, raw, with skin (`09003`) | 0.17 | 0.119 |
-| 20 g onions, raw | 20.0 | Onions, raw (`11282`) | 0.10 | 0.020 |
-| 10 g vinegar, balsamic | 10.0 | Vinegar, balsamic (`02069`) | 0.00 | 0.000 |
-| 0.2 g cinnamon, ground | 0.2 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.002 |
-| 60 g water, tap | 60.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
-| **Whole batch** | **310** | | | **0.381** |
-| **Per serving (÷ 1)** | **≈ 310** | | | **0.381** |
+| 80 g canned sweet corn, weighed WITH its liquid | 80.0 | Corn, sweet, yellow, canned, brine pack, regular pack, solids and liquids (`11170`) | 0.77 | 0.616 |
+| 100 g tomato | 100.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.200 |
+| 30 g onion, peeled | 30.0 | Onions, raw (`11282`) | 0.10 | 0.030 |
+| 100 g water | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **310** | | | **0.846** |
+| **Per serving (÷ 1)** | **≈ 310** | | | **0.846** |
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.
