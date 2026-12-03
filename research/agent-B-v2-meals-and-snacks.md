@@ -110,7 +110,7 @@ Chill leftovers within 2 h and follow the care team's time limit.
 | mains | [Pepper Steak (lean eye of round) with Rice](#pepper-steak-lean-eye-of-round-with-rice) | 1 plate | **2.39** (2.30 as listed) | ≤ 3 | 0.78 | 33 | 21 | 334 | 722 |  |
 | mains | [Pork Tenderloin 'Al Pastor' Rice Bowl with Roasted Pineapple & Salsa](#pork-tenderloin-al-pastor-rice-bowl-with-roasted-pineapple-salsa) | 1 bowl | **2.35** (2.26 as listed) | ≤ 3 | 0.64 | 46 | 20 | 346 | 512 |  |
 | mains | [Chicken Souvlaki Pita Half with Tzatziki & Tomato-Cucumber Salad](#chicken-souvlaki-pita-half-with-tzatziki-tomato-cucumber-salad) | 1 filled pita half + salad | **2.57** | ≤ 3 | 0.51 | 46 | 23 | 220 | 377 |  |
-| mains | [Mini Turkey Meatloaves with Ketchup Glaze, Mashed Potatoes & Green Beans](#mini-turkey-meatloaves-with-ketchup-glaze-mashed-potatoes-green-beans) | 2 mini meatloaves + half the mash + half the green beans | **2.33** | ≤ 3 | 0.60 | 48 | 30 | 355 | 712 |  |
+| mains | [Mini Turkey Meatloaves with Ketchup Glaze, Mashed Potatoes & Green Beans](#mini-turkey-meatloaves-with-ketchup-glaze-mashed-potatoes-green-beans) | half the cooked meatloaf by weight (about 2 loaves) + half the mash by weight + half the green beans by weight | **2.33** | ≤ 3 | 0.60 | 48 | 30 | 355 | 712 |  |
 | mains | [Yellowfin Tuna Steak with Pineapple-Ginger Glaze, Rice & Roasted Zucchini](#yellowfin-tuna-steak-with-pineapple-ginger-glaze-rice-roasted-zucchini) | 1 plate | **1.76** (1.66 as listed) | ≤ 3 | 0.49 | 55 | 41 | 440 | 422 |  |
 
 ## Baked Pumpkin-Spice Oatmeal Squares
@@ -2257,12 +2257,12 @@ _Largest fat source: Fish, pollock, Alaska, raw (may have been previously frozen
 
 **Method**
 
-1. Cook the rice in the counted 150 g water until tender and absorbed (fresh, eat hot).
-2. Keep the raw meat cold and on its own board; wash hands, board, knife and the thermometer probe after touching it. Trim every bit of visible fat from the beef, weigh 55 g, and slice it across the grain into thin strips.
-3. Scrub the produce under running water with a clean brush. Slice the green pepper and onion; grate the ginger and mince the garlic.
-4. Simmer the pepper, onion, ginger and garlic in the broth in a nonstick pan, covered, 5 min.
-5. Add the beef strips in one layer and simmer, turning, 3–4 min, until no longer red and a thermometer pushed into a stack of strips reads 145 °F. Take the pan off the heat and let it stand 3 min.
-6. Stir the cornstarch into the counted 15 g cold water with the tamari and pepper, stir it in, and bring back to a boil until glossy. Serve over the rice.
+1. Heat the oven to 400 °F and line a small pan with parchment (no oil or spray). Cook the rice in the counted 150 g water until tender and absorbed (fresh, eat hot).
+2. Scrub the produce under running water with a clean brush. Peel and slice the onion, slice the green pepper, and peel and grate the ginger and garlic. Set them aside before touching the raw meat.
+3. Keep the raw meat cold and on its own board. Trim every bit of visible fat from the beef and weigh 55 g as one compact block about 1½ inches across (thick enough to probe; don't cut it into strips raw). Lay it on the lined pan, then wash hands, board, knife and the thermometer probe with hot soapy water.
+4. Roast the beef about 15–20 min, until a thermometer in the center of the block reads 145 °F (A126/D85). Let it rest 3 min, then slice it thinly with a clean knife on a clean board.
+5. Meanwhile simmer the pepper, onion, ginger and garlic in the broth in a nonstick pan, covered, 5 min.
+6. Stir the cornstarch into the counted 15 g cold water with the tamari and pepper, stir it into the vegetables, and bring back to a boil until glossy. Add the sliced cooked beef, toss to warm through, and serve over the rice.
 
 _Largest fat source: Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0" fat, all grades, raw (1.67 g per serving). Every listed gram is used and nothing else is added._
 
@@ -2288,9 +2288,9 @@ _Largest fat source: Beef, round, eye of round roast, boneless, separable lean o
 **Method**
 
 1. Heat the oven to 425 °F and line two small pans with parchment (no oil or spray). Cook the rice in the counted 150 g water (fresh, eat hot).
-2. Keep the raw meat cold and on its own board; wash hands, board, knife and the thermometer probe after touching it. Trim the pork of visible fat and silver skin, weigh 70 g, and rub it with the chili powder, cumin, oregano, garlic and salt.
-3. Roast the pork on one pan 14–18 min, until a thermometer in the center reads 145 °F; rest it 3 min, then slice.
-4. Scrub the produce under running water with a clean brush. Drain the pineapple (juice discarded, not counted) and slice the onion. Roast them on the second pan, apart from the raw pork, 12–15 min until browned at the edges.
+2. Scrub the produce under running water with a clean brush. Peel and slice the onion, and peel and grate the garlic. Drain the pineapple (juice discarded, not counted). Set the onion and pineapple on the second pan before touching the raw meat.
+3. Keep the raw meat cold and on its own board. Trim the pork of visible fat and silver skin, weigh 70 g as one piece, and rub it with the chili powder, cumin, oregano, garlic and salt. Lay it on the first pan, then wash hands, board, knife and the thermometer probe with hot soapy water.
+4. Roast both pans, keeping them apart: the pork 14–18 min, until a thermometer in the center reads 145 °F, and the pineapple and onion 12–15 min, until browned at the edges. Rest the pork 3 min, then slice it with a clean knife on a clean board.
 5. Fill the bowl with the rice, sliced pork, pineapple and onion, then add the jarred salsa and the lime juice.
 
 _Largest fat source: Pork, fresh, loin, tenderloin, separable lean only, raw (1.52 g per serving). Every listed gram is used and nothing else is added._
@@ -2316,16 +2316,16 @@ _Largest fat source: Pork, fresh, loin, tenderloin, separable lean only, raw (1.
 **Method**
 
 1. Heat the oven to 425 °F and line a pan with parchment (no oil or spray).
-2. Keep the raw meat cold and on its own board; wash hands, board, knife and the thermometer probe after touching it. Cut the chicken into 1-inch cubes, toss with half the lemon juice, the oregano, salt and pepper, and thread onto a skewer (or spread on the pan).
-3. Bake 12–15 min, turning once, until a thermometer in the thickest cube reads 165 °F.
-4. Scrub the produce under running water with a clean brush. For the tzatziki, weigh 30 g of the cucumber (peel on) before grating, squeeze it, and stir ALL of the squeezed pulp into the yogurt with the grated garlic and the rest of the lemon juice. Dice the remaining cucumber, the tomato and the onion for the salad.
+2. Scrub the produce under running water with a clean brush. Peel the garlic and onion. For the tzatziki, weigh 30 g of the cucumber (peel on), grate and squeeze it. Simmer the grated garlic with half the lemon juice for 1 min, let it cool, and stir it and ALL of the squeezed cucumber pulp into the yogurt (D85: the garlic is heated, not raw). Refrigerate it. Dice the remaining cucumber, the tomato and the onion for the salad, and refrigerate.
+3. Keep the raw meat cold and on its own board. Toss the chicken, as one piece at least 1 inch thick, with the rest of the lemon juice, the oregano, salt and pepper, and lay it on the pan. Then wash hands, board, knife and the thermometer probe with hot soapy water.
+4. Bake 18–22 min, until a thermometer in the thickest part reads 165 °F (D85: one thick piece can be probed; small cubes can't be). Slice it with a clean knife on a clean board.
 5. Warm the pita half, fill it with the chicken and tzatziki, and serve the salad alongside. Assemble just before eating.
 
 _Largest fat source: Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw (1.57 g per serving). Every listed gram is used and nothing else is added._
 
 ## Mini Turkey Meatloaves with Ketchup Glaze, Mashed Potatoes & Green Beans
 
-**Meal** · serves 2 (2 mini meatloaves + half the mash + half the green beans) · **2.33 g fat per serving** (limit 3 g) · 0.60 g sat fat · 48 mg cholesterol · 30 g protein · 355 kcal · 5.5 g fiber · 712 mg sodium
+**Meal** · serves 2 (half the cooked meatloaf by weight (about 2 loaves) + half the mash by weight + half the green beans by weight) · **2.33 g fat per serving** (limit 3 g) · 0.60 g sat fat · 48 mg cholesterol · 30 g protein · 355 kcal · 5.5 g fiber · 712 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
@@ -2345,11 +2345,12 @@ _Largest fat source: Chicken, broiler or fryers, breast, skinless, boneless, mea
 **Method**
 
 1. Heat the oven to 375 °F and line a pan with parchment (no oil or spray).
-2. Keep the raw meat cold and on its own board; wash hands, board, knife and the thermometer probe after touching it. Mix the fat-free ground turkey with the egg white, crushed corn flakes, finely chopped onion, grated carrot, garlic powder, pepper and half the salt. Shape into 4 equal mini loaves and brush the tops with the ketchup.
-3. Bake 25–30 min, until a thermometer in the center of the thickest loaf reads 165 °F (ground poultry with egg white).
-4. Scrub the produce under running water with a clean brush. Meanwhile cube the potatoes, skin on (weighed raw with skin, matching the USDA item), and boil them in a separate pot of plain water until tender. Drain (water discarded) and mash with the skim milk and the rest of the salt.
-5. Heat the drained canned green beans (canning liquid discarded) until steaming.
-6. Serve 2 loaves each, and divide the mash and the green beans into 2 equal portions by weight.
+2. Scrub the produce under running water with a clean brush. Peel and finely chop the onion, peel and grate the carrot, and set them aside. Cube the potatoes, skin on (weighed raw with skin, matching the USDA item), and keep them apart from the raw meat (A126: all produce is prepared before the raw turkey comes out).
+3. Keep the raw meat cold and on its own board, with its own bowl and tools. Mix the fat-free ground turkey with the egg white, crushed corn flakes, onion, carrot, garlic powder, pepper and half the salt. Weigh the mixture and shape it into 4 loaves of equal weight, then brush the tops with the ketchup. Then wash hands, board, knife and the thermometer probe with hot soapy water, and wash the bowl and tools too.
+4. Bake 25–30 min, until a thermometer in the center of the thickest loaf reads 165 °F. Turkey mixed with egg white follows the poultry temperature, 165 °F, not the egg 160 °F (D85). Lift the loaves with a clean spatula.
+5. Meanwhile boil the potatoes in a separate pot of plain water until tender. Drain (water discarded) and mash with the skim milk and the rest of the salt.
+6. Heat the drained canned green beans (canning liquid discarded) until steaming.
+7. Weigh the 4 cooked loaves together and give each person half of that weight (about 2 loaves; cut a slice from one if needed). Divide the mash and the green beans separately, each into 2 equal portions by weight (A128). **How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 2 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 _Largest fat source: Ground turkey, fat free, raw (1.66 g per serving). Every listed gram is used and nothing else is added._
 
@@ -2373,9 +2374,9 @@ _Largest fat source: Ground turkey, fat free, raw (1.66 g per serving). Every li
 **Method**
 
 1. Heat the oven to 425 °F and line two pans with parchment (no oil or spray). Cook the rice in the counted 165 g water (fresh, eat hot).
-2. Scrub the produce under running water with a clean brush. Cut the zucchini into half-moons and roast on one pan 15 min.
-3. Keep the raw fish cold and on its own board. Lay the tuna on the second pan and bake 10–14 min, until opaque all the way through and 145 °F in the center (cooked through, never rare or seared-pink).
-4. Meanwhile simmer the pineapple with its juice, the grated ginger, garlic and tamari 3 min. Stir the cornstarch into the counted 10 g cold water, stir it in, and boil until glossy.
-5. Spoon the glaze over the cooked tuna, add the lime juice, and serve with the rice and zucchini.
+2. Scrub the produce under running water with a clean brush. Cut the zucchini into half-moons, and peel and grate the ginger and garlic. Roast the zucchini on one pan 15 min.
+3. Keep the raw fish cold and on its own board. Lay the tuna on the second pan, then wash hands, board, knife and the thermometer probe with hot soapy water. Bake 10–14 min, until opaque all the way through and 145 °F in the center (cooked through, never rare or seared-pink).
+4. Meanwhile simmer the pineapple with its juice (all 60 g used), the ginger, garlic and tamari 3 min. Stir the cornstarch into the counted 10 g cold water, stir it in, and boil until glossy.
+5. Lift the tuna with a clean spatula, spoon the glaze over it, add the bottled lime juice, and serve with the rice and zucchini.
 
 _Largest fat source: Fish, tuna, fresh, yellowfin, raw (0.69 g per serving). Every listed gram is used and nothing else is added._
