@@ -300,7 +300,7 @@
  },
  "Fat-Free Vanilla 'Sundae' with Warm Pineapple-Ginger Sauce": {
   "category": "desserts",
-  "slug": "fat-free-vanilla-sundae-pineapple-ginger",
+  "slug": "vanilla-sundae-with-fat-free-ice-cream-and-pineapple-ginger-sauce",
   "changes": [
    "Fat-free ice cream is conditional (E4): label 0 g fat, skim/nonfat milk first, no cream, oil or mono- and diglycerides. Stress test: counting the ice cream at 0.5 g/100 g instead of USDA 0.00 gives 0.41 g per serving — still passes."
   ]

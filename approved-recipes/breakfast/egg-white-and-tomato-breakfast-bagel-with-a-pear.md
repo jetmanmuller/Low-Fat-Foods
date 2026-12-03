@@ -1,12 +1,12 @@
 # Egg-White & Tomato Breakfast Bagel with a Pear
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `a952e08`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `35cc81d`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.080 g total fat** per serving · saturated fat 0.59 g · cholesterol 3.6 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -22,7 +22,7 @@
 ## Ingredients
 
 - 1 medium plain bagel (95 g)
-- 2 Tbsp fat-free cream cheese (30 g)
+- 2 Tbsp fat-free cream cheese (30 g) 🟡
 - 3 large egg whites (100 g)
 - 2 slices tomatoes, red (50 g)
 - 1 Tbsp onions, raw (15 g)
@@ -45,7 +45,9 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply. The proposer's own cautions (see Notes) still apply.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 2 Tbsp fat-free cream cheese (30 g) — other ingredient: fat-free cream cheese — a soft cheese; pasteurized, sealed, refrigerated packages only (some neutropenic diets limit soft cheeses)
 
 Handling:
 

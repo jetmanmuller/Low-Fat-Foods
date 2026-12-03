@@ -738,7 +738,7 @@ RECIPES = [
         course="snack",
     ),
     Recipe(
-        slug="fat-free-banana-split", title="Banana Split with Fat-Free Ice Cream",
+        slug="banana-split-with-fat-free-ice-cream", title="Banana Split with Fat-Free Ice Cream",
         category="desserts", servings=1, serving_desc="1 banana split",
         origin="Agent B (B17, v2)", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json",
         ingredients=[

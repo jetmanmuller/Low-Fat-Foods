@@ -3,7 +3,7 @@ then reviewed by Agent E. Fat values are re-derived from USDA by the engine."""
 
 RECIPES = [
     Recipe(
-        slug="mushroom-gravy-canned", title="Mushroom Gravy (canned mushrooms, fat-free, no broth)",
+        slug="mushroom-gravy-canned", title="Mushroom Gravy (canned mushrooms, no broth)",
         category="sauces-and-condiments", servings=8, serving_desc="1/4 cup (1/8 of batch)",
         origin="Agent B (B12/B14, batches 5–6)", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json",
         ingredients=[

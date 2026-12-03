@@ -938,7 +938,7 @@ RECIPES = [
         steps=["Dissolve the gelatin mix in the boiling water and add the lemon juice and zest. Chill until it is syrupy but not set, about 45 min.", "Whisk in the skim yogurt until frothy. Spoon into cups and chill 2 h."],
     ),
     Recipe(
-        slug="fat-free-vanilla-sundae-pineapple-ginger", title="Fat-Free Vanilla 'Sundae' with Warm Pineapple-Ginger Sauce",
+        slug="vanilla-sundae-with-fat-free-ice-cream-and-pineapple-ginger-sauce", title="Vanilla 'Sundae' with Fat-Free Ice Cream and Warm Pineapple-Ginger Sauce",
         category="desserts", servings=4, serving_desc="1/2 cup ice cream + 1/4 cup sauce",
         origin="Agent B (B3–B8)", source_url="research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods",
         ingredients=[
