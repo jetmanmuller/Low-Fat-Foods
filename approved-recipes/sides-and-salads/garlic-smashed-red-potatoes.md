@@ -31,7 +31,7 @@
 1. Scrub the produce under running water with a clean brush. Simmer the whole potatoes and garlic cloves in salted water until tender, 15–18 min. Drain.
 2. Smash with the hot broth, parsley and pepper.
 
-**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 2 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

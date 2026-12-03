@@ -39,7 +39,7 @@ Fluffy egg whites with wilted canned spinach, tomato, lime and hot sauce — coo
 3. Pour in the egg whites, lower the heat to medium and stir gently until just set (3–4 minutes; 160 °F).
 4. Stir in the cilantro, lime juice, pepper, salt and hot sauce and keep stirring over the heat for 1 more minute so the herbs and spices are cooked too. Split between two plates.
 
-**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 2 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Why it tastes good with so little fat
 

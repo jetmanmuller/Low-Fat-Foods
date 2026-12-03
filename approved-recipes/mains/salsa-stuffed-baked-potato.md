@@ -39,7 +39,7 @@ Hot fluffy potato under cool, spicy, lime-bright salsa.
 2. Meanwhile simmer the remaining ingredients with the 30 g (2 Tbsp) water in a covered nonstick pan for 6–8 minutes, until the zucchini and tomato are soft and the salsa bubbles all over (a warm cooked salsa).
 3. Split each potato, fluff the inside with a fork and spoon ½ cup salsa over it.
 
-**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Why it tastes good with so little fat
 

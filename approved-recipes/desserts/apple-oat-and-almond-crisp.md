@@ -30,7 +30,7 @@
 
 1. Scrub whole unblemished apples under running water before coring and cutting. Combine apple, water, sugar and cinnamon in a covered baking dish; bake at 350°F until tender. Sprinkle the precisely weighed oats and finely chopped dry-roasted almonds evenly over the fruit; bake uncovered until cooked and lightly golden, about 10 minutes, checking often. Divide fruit and topping equally.
 
-**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Notes
 

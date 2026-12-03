@@ -30,7 +30,7 @@
 
 1. Simmer the dill, garlic powder and lemon juice with the 30 g (2 Tbsp) water in a small pan for 1 minute; cool in the fridge. Whisk it into the remaining ingredients; thin with more skim milk as needed. Keep refrigerated and use within 2 days.
 
-**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 8 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 

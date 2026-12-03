@@ -31,7 +31,7 @@
 
 1. Simmer the strawberries in a small covered pan with the 15 g (1 Tbsp) water for 5 minutes; chill quickly. Blend with the remaining ingredients until smooth.
 
-**How to portion (A82):** this makes 3 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/3 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 3 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/3 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 3 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Auditor changes vs. the submitted version
 

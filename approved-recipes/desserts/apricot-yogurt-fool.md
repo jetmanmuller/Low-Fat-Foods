@@ -30,7 +30,7 @@
 1. Simmer the canned apricots with their juice and the sugar 5 min. Whisk the cornstarch into the cold water, stir it in and boil 1 min until thick. Mash smooth.
 2. Chill the cooked apricot in a shallow covered container (within 2 h), then fold in the cold pasteurized skim yogurt. Eat within 2 days.
 
-**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 

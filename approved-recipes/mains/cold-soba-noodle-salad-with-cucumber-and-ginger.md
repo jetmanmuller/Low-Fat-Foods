@@ -34,7 +34,7 @@
 2. Simmer the shoyu, vinegar, sugar and ginger for 1 minute and cool. Wash and peel the cucumber, then toss everything together, then divide each component evenly.
 3. Fat is counted on the DRY weight using SR28 dry soba 20114 (0.71 g/100 g). This is more conservative than the cooked proxy 0.10 (per A27/D17). Choose a standard wheat-buckwheat soba and check its label: some brands are higher, and E rules on whole-grain buckwheat.
 
-**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 
@@ -49,7 +49,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) — borderline produce: remove the outer layer and rinse; leafy tops are hard to scrub
+- 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
 
 Handling:
 

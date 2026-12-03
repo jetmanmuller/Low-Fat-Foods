@@ -38,7 +38,7 @@
 2. In a very hot nonstick wok, stir-fry carrots, cabbage and snow peas with splashes of water, 3–4 minutes.
 3. Add the noodles, sauce and scallions; toss 1–2 minutes until glossy and steaming.
 
-**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 
@@ -53,9 +53,9 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 2 cups shredded green cabbage — borderline produce: remove outer leaves and rinse; tight head is hard to scrub
+- 2 cups shredded green cabbage — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
 - 1 cup snow peas — borderline produce: rinse and rub each pod
-- 1/4 cup sliced scallions — borderline produce: remove the outer layer and rinse; leafy tops are hard to scrub
+- 1/4 cup sliced scallions — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
 
 Handling:
 

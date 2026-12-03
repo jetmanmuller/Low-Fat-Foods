@@ -38,7 +38,7 @@ Sweet carrots, soft cabbage and earthy lentils.
 3. Stir in 1/2 tsp (3 g) salt; 1/8 tsp ground black pepper; 1 Tbsp cider vinegar, simmered in for the last 2 minutes and keep the soup at a steady simmer for 2 more minutes so everything added is cooked (neutropenia rule: no raw herbs, juice or spices added after the heat is off). Nothing else is added. Leave chunky, or blend part or all of it for a creamier soup (vent the blender lid).
 4. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid (A24). Cup volumes are approximate; the gram weights are what was audited.
 
-**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Why it tastes good with so little fat
 
@@ -60,7 +60,7 @@ Cider vinegar at the end brightens the sweetness of carrot and cabbage.
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 200 g (≈ 2¼ cups) chopped green cabbage — borderline produce: remove outer leaves and rinse; tight head is hard to scrub
+- 200 g (≈ 2¼ cups) chopped green cabbage — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
 
 Handling:
 

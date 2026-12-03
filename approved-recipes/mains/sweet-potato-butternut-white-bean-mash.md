@@ -33,7 +33,7 @@
 2. Cook the onion in a nonstick pan with the 15 g (1 Tbsp) water until golden-soft; add the beans and the cinnamon and cook 2–3 minutes until steaming hot.
 3. Top the mash with the beans and onions. Divide into 2 equal portions by weight.
 
-**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 2 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 

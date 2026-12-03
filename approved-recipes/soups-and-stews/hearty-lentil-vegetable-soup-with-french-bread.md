@@ -40,7 +40,7 @@
 2. Add the rinsed dry lentils, carrots, potatoes, canned tomatoes with juice, cumin, thyme, salt and the rest of the broth. Simmer, covered, 30–35 min until the lentils are soft.
 3. Stir in the drained canned spinach and heat 3 min. Serve each bowl with one 50 g slice of the bread.
 
-**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 

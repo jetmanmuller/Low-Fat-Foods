@@ -47,7 +47,7 @@
 
 - 3 Tbsp plain nonfat yogurt — other ingredient: live-culture yogurt is restricted by some neutropenia diets
 - 1/4 cup salsa — other ingredient: jarred salsa — shelf-stable, heat-processed jars only (refrigerate after opening); refrigerated fresh salsa is a common neutropenia exclusion (D55)
-- 2 Tbsp sliced scallions — borderline produce: remove the outer layer and rinse; leafy tops are hard to scrub
+- 2 Tbsp sliced scallions — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
 
 Handling:
 

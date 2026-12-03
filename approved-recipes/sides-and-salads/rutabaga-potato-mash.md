@@ -30,7 +30,7 @@
 1. Peel and cube the rutabaga. Cube the scrubbed potatoes with their skins on (the audited entry is russet flesh and skin). Boil the rutabaga 10 min, add the potatoes and boil 15 min more, until both are very tender; drain. The cooking water is poured off and not counted (A45).
 2. Heat the skim milk with the pepper and salt until steaming. Mash it into the vegetables.
 
-**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 

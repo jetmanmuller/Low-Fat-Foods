@@ -683,7 +683,9 @@ def render_recipe(r: Recipe):
     elif r.servings > 1:
         out += ["", f"**How to portion (A82):** this makes {r.servings} servings, and the fat figures are per serving. Divide the "
                     f"finished dish evenly: weigh it and serve 1/{r.servings} of the weight, splitting sauces, toppings and liquid "
-                    "evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat."]
+                    "evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by "
+                    f"{r.servings} on its own rather than weighing them together (A102). Cup and count amounts are approximate. "
+                    "Eating two portions doubles the fat."]
     if r.flavor:
         out += ["", "## Why it tastes good with so little fat", "", r.flavor]
     label_lines = [f"- **{ing.text.split(',')[0]}** — {ing.label or DEFAULT_LABELS[ing.ndb]}" for ing in r.ingredients
@@ -788,7 +790,11 @@ def render_double_check(approved):
            "into a compote, or steamed frozen broccoli. E currently treats them as **not allowed** and uses canned berries, "
            "canned mushrooms, canned spinach, dried herbs, and zucchini or turnip in their place.",
            "2. **Borderline produce:** cabbage, bok choy, celery, scallions, leeks, grapes, watermelon, honeydew, green beans, "
-           "snap peas, asparagus and okra are **assumed allowed** (see the table). Say if any of them is not.",
+           "snap peas, asparagus and okra are uncertain cases, not known failures. E judged that each can be cleaned in the form "
+           "the recipe uses (separated cabbage leaves, peeled outer layers, rinsed and rubbed pods, rinsed spears), so under your "
+           "rule \u201cassume it is allowed… but include it in a list\u201d they are **assumed allowed and listed** (see the table). "
+           "Anything you consider **not easy to scrub** is not allowed under your rule. Tell E which ones, and E will swap them for "
+           "canned or other scrubbable produce and recount the fat (A102). Washing reduces but does not sterilize produce.",
            "3. **Packaged dried herbs and spices** (cinnamon, cumin, paprika, dried basil, oregano, dill, mint and others) are used "
            "in most recipes. Most recipes cook them into the dish, but some sprinkle them on at the end (for example, cinnamon on "
            "fruit or yogurt, or pepper on a finished plate). They are assumed allowed. Some care teams restrict spices that are "

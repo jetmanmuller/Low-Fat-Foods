@@ -33,7 +33,7 @@
 2. Fat per tsp is far below plain chili powder (14 %) because half the blend is garlic and onion powder.
 3. Store-bought dry taco mix is listed at 0.00 in SR28, but check your brand's label.
 
-**How to portion (A82):** this makes 9 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/9 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 9 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/9 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 9 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Auditor changes vs. the submitted version
 

@@ -31,7 +31,7 @@
 1. Simmer the 237 g water (counted as the brewed tea listed) with the ginger, cinnamon and cardamom 5 min. Steep the tea bags in it 4 min, then remove them.
 2. Add the skim milk and honey and heat to steaming. Cardamom is 6.7 % fat, so it is capped at 0.3 g.
 
-**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 2 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 

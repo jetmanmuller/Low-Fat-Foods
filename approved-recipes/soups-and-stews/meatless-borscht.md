@@ -37,7 +37,7 @@
 1. Simmer the beets, carrots, potato and onion in the water 20 min. Add the cabbage, tomato paste, sugar, vinegar, salt and dill and simmer 15 min more.
 2. Top with the fat-free sour cream.
 
-**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 6 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 
@@ -57,7 +57,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 4 cups shredded cabbage, raw (280 g) — borderline produce: remove outer leaves and rinse; tight head is hard to scrub
+- 4 cups shredded cabbage, raw (280 g) — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
 - 2 Tbsp per bowl sour cream, fat free (180 g) — other ingredient: fat-free sour cream — pasteurized, sealed, refrigerated; fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption; real products vary)
 
 Handling:

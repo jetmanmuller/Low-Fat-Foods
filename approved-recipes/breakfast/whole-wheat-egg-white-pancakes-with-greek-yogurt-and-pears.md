@@ -38,7 +38,7 @@
 2. Cook 1/4-cup pours on a hot nonstick griddle (no oil) for 2–3 min per side, until no wet batter remains and the center of a test pancake reads 160 °F on a food thermometer. Makes 12.
 3. Serve 3 pancakes with 1/3 cup Greek yogurt, 1/2 cup canned pears and 1 Tbsp maple syrup each.
 
-**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 

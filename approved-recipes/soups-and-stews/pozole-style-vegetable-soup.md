@@ -34,7 +34,7 @@
 3. Stir in 20 g (4 tsp) bottled lime juice (commercially pasteurized) and keep the soup at a steady simmer for 2 more minutes, so everything added is cooked (neutropenia rule: nothing raw is stirred in off the heat).
 4. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid. These are small side portions, not a complete meal.
 
-**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Why it tastes good with so little fat
 

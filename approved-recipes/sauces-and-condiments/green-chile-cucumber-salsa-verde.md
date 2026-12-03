@@ -30,7 +30,7 @@
 
 1. Simmer the green chiles, cucumber, scallions, cilantro, lime and salt in a covered pan for 6–8 minutes, until soft. Cool, then blend to a coarse sauce. No oil. Use within 2 days.
 
-**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 6 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Auditor changes vs. the submitted version
 
@@ -42,7 +42,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) — borderline produce: remove the outer layer and rinse; leafy tops are hard to scrub
+- 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
 
 Handling:
 

@@ -37,7 +37,7 @@
 1. Scrub the produce under running water with a clean brush. Dice the carrots, celery and onion. Simmer them with the garlic, thyme and pepper in the broth, covered, 10 min.
 2. Add the diced chicken and simmer 10 min, until it reaches 165 °F. Add the dry pasta and simmer 8–10 min until tender. Stir in the parsley.
 
-**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Notes
 

@@ -34,7 +34,7 @@
 2. Dice the chicken small and stir it in for the last 10 min, until it reaches 165 °F.
 3. Season with the soy sauce and white pepper and top with the thinly sliced scallions (simmer them 1 min if you prefer them cooked).
 
-**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 2 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Notes
 
@@ -45,7 +45,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 4 oz chicken breast (120 g) — cholesterol: poultry — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
-- 2 scallions onions, spring or scallions (includes tops and bulb) (20 g) — borderline produce: remove the outer layer and rinse; leafy tops are hard to scrub
+- 2 scallions onions, spring or scallions (includes tops and bulb) (20 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
 
 Handling:
 

@@ -28,7 +28,7 @@
 1. Halve and seed 2 acorn squash. Spoon the maple syrup and cinnamon into the cavities.
 2. Bake cut-side up on parchment at 400 °F for 45 min. There is no butter.
 
-**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

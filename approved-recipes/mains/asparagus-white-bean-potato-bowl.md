@@ -33,7 +33,7 @@
 2. Cook onion with the 15 g (1 Tbsp) water in a nonstick pan; add the beans, salt and lemon juice and simmer 2–3 minutes until steaming hot.
 3. Combine everything. Divide into 2 equal portions by weight.
 
-**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 2 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 
@@ -50,7 +50,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 80 g (≈ 5 spears) asparagus, cut in pieces — borderline produce: tips are hard to scrub
+- 80 g (≈ 5 spears) asparagus, cut in pieces — borderline produce (uncertain, A102): the stalks scrub easily but the scaly tips are harder to clean; rinse well; confirm
 
 Handling:
 

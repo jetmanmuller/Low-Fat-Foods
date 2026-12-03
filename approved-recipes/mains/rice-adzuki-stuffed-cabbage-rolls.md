@@ -37,7 +37,7 @@
 2. Roll about 1/4 cup of filling in each leaf and pack the rolls seam-down in a dish.
 3. Pour over the tomato sauce thinned with water and the vinegar, plus the brown sugar. Cover and bake at 350 °F for 45 min, until the filling is 165 °F.
 
-**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 6 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 
@@ -51,7 +51,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 12 large leaves cabbage, raw (240 g) — borderline produce: remove outer leaves and rinse; tight head is hard to scrub
+- 12 large leaves cabbage, raw (240 g) — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
 
 Handling:
 

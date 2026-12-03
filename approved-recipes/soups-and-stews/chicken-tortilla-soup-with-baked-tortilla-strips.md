@@ -38,7 +38,7 @@
 2. Scrub the produce under running water with a clean brush. Soften the onion, red pepper and garlic in 1/4 cup of the broth, 5 min. Add the rest of the broth, the tomatoes with their juice, the chiles with their liquid, the corn with its liquid, the cumin and the chili powder.
 3. Add the chicken in small pieces and simmer 12 min, until it reaches 165 °F. Stir in the lime juice and top each bowl with the strips.
 
-**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 2 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Notes
 

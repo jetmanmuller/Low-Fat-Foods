@@ -29,7 +29,7 @@
 
 1. Simmer the mint with the sugar and 1 cup of the water for 2 minutes; cool and strain. Wash and peel the cucumbers, then blend them with the mint syrup, lime juice and remaining water, and strain. Serve over ice.
 
-**How to portion (A82):** this makes 5 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/5 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 5 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/5 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 5 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Auditor changes vs. the submitted version
 

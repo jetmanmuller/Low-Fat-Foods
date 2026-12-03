@@ -33,7 +33,7 @@
 2. In a hot nonstick skillet, cook the onion with the 30 g (2 Tbsp) water until soft. Add potatoes and press them flat; cook without stirring 4–5 minutes so they brown slightly (dry pan, no oil). Turn and repeat.
 3. Add the beans, salt, pepper and cider vinegar and cook, stirring, 2–3 minutes until steaming hot. Divide into 2 equal portions by weight.
 
-**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 2 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 

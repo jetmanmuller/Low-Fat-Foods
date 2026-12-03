@@ -33,7 +33,7 @@
 2. Simmer onion, tomatoes and lentils with the 60 g (¼ cup) water until the onion is soft, 8–10 minutes. Stir in the salt and lime juice and simmer 2 more minutes.
 3. Split the potatoes, scoop out and weigh all the flesh with the skins, and divide potato and lentil topping into two equal halves by weight (A20) — one large potato may be more or less than half.
 
-**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 2 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Why it tastes good with so little fat
 

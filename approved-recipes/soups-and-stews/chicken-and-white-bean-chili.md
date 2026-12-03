@@ -39,7 +39,7 @@
 2. Add the diced chicken, cumin and oregano and stir 2 min. Add the beans with their liquid, the green chiles, corn and the rest of the broth. Simmer, covered, 20 min, until the chicken reaches 165 °F.
 3. Stir in the lime juice. Top each bowl with 2 Tbsp of the sour cream.
 
-**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 

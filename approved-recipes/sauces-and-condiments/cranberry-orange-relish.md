@@ -28,7 +28,7 @@
 1. Scrub the orange under running water. Pulse it (peel included, seeds removed) in a food processor until coarsely chopped. Simmer it with the canned cranberry sauce in a covered pan for 5 minutes, until it bubbles all over. No sugar is needed, because the canned sauce is already sweetened.
 2. Cool, then chill. Then refrigerate within 2 hours and use within 2 days ; reheat only once.
 
-**How to portion (A82):** this makes 10 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/10 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 10 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/10 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 10 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Auditor changes vs. the submitted version
 

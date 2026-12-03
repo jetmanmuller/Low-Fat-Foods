@@ -41,7 +41,7 @@
 3. In a hot nonstick wok, stir-fry vegetables in splashes of water 4–5 min.
 4. Add the noodles, sauce and scallions; toss 1–2 min until glossy and steaming. (No tamari/soy sauce, per auditor E.)
 
-**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 
@@ -57,7 +57,7 @@
 
 - 2 cups shredded bok choy cabbage, chinese (pak-choi) (140 g) — borderline produce: leafy stalks with soil at the base
 - 1 cup snow peas (63 g) — borderline produce: rinse and rub each pod
-- 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) — borderline produce: remove the outer layer and rinse; leafy tops are hard to scrub
+- 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
 
 Handling:
 

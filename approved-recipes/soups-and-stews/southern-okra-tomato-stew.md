@@ -33,7 +33,7 @@
 1. Water-sauté the onion and garlic with the thyme and pepper in 1/4 cup of the water, 4 min.
 2. Add the frozen okra, tomatoes with their juice, the rest of the water and the salt. Simmer covered 20 min, until the okra is tender.
 
-**How to portion (A82):** this makes 5 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/5 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 5 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/5 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 5 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 

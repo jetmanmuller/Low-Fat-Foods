@@ -28,7 +28,7 @@
 
 1. Steam the asparagus in a basket over boiling water (the steaming water is poured off and not counted; B26) 4–5 min, scattering the lemon zest over it for the last 2 minutes. Toss with the bottled lemon juice and salt.
 
-**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Auditor changes vs. the submitted version
 
@@ -39,7 +39,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1 lb asparagus, raw (454 g) — borderline produce: tips are hard to scrub
+- 1 lb asparagus, raw (454 g) — borderline produce (uncertain, A102): the stalks scrub easily but the scaly tips are harder to clean; rinse well; confirm
 
 Handling:
 

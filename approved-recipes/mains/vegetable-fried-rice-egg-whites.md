@@ -36,7 +36,7 @@
 3. Add the egg and scallions and toss over the heat 1–2 minutes more, until everything is steaming.
 4. Low-sodium shoyu is counted at 0.30 g/100 g (allowed per E3).
 
-**How to portion (A82):** this makes 5 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/5 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 5 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/5 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 5 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 
@@ -51,7 +51,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) — borderline produce: remove the outer layer and rinse; leafy tops are hard to scrub
+- 1/2 cup onions, spring or scallions (includes tops and bulb) (50 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
 
 Handling:
 

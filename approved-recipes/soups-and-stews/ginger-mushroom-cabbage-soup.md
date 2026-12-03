@@ -32,7 +32,7 @@
 1. Put the 800 g water in a pot with: 300 g green cabbage, shredded; 100 g canned sliced mushrooms, drained (weighed after draining); 100 g carrot, sliced; 10 g fresh ginger, sliced; 8 g (3 cloves) garlic, minced; 12 g (2 tsp) low-sodium soy sauce. Cover, bring to a boil and simmer 20–30 minutes until every vegetable is tender (no oil).
 2. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid. These are small side portions, not a complete meal.
 
-**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Why it tastes good with so little fat
 
@@ -51,7 +51,7 @@ Ginger, garlic and a little soy sauce make a savory broth; mushrooms add umami w
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 300 g green cabbage, shredded — borderline produce: remove outer leaves and rinse; tight head is hard to scrub
+- 300 g green cabbage, shredded — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
 
 Handling:
 

@@ -31,7 +31,7 @@
 1. Peel the daikon and cut it into 3/4-inch half-moons. Simmer covered in the water with the ginger, shoyu and sugar 25–30 min, until a knife slides through.
 2. Add the sliced scallions and simmer 2 min more. Serve hot with the cooking liquid.
 
-**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 
@@ -41,7 +41,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/4 cup sliced onions, spring or scallions (includes tops and bulb) (25 g) — borderline produce: remove the outer layer and rinse; leafy tops are hard to scrub
+- 1/4 cup sliced onions, spring or scallions (includes tops and bulb) (25 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
 
 Handling:
 

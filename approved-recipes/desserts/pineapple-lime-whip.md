@@ -28,7 +28,7 @@
 
 1. Simmer the frozen pineapple with the sugar in a covered pan for 5 minutes, until hot through. Cool, then freeze flat in a covered container for 3 hours. Blend with the skim milk and lime juice in a food processor until it looks like soft-serve. Serve immediately.
 
-**How to portion (A82):** this makes 3 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/3 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 3 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/3 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 3 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 

@@ -34,7 +34,7 @@ Glass noodles (cellophane / mung-bean thread) are 0.06 g fat/100 g dry versus 0.
 2. Simmer the fresh and canned tomatoes with garlic, salt and sugar in a nonstick pan 8–10 minutes until saucy.
 3. Stir the basil into the sauce, then toss the noodles in it over the heat for 1–2 minutes until steaming.
 
-**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 2 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/2 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 2 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Why it tastes good with so little fat
 

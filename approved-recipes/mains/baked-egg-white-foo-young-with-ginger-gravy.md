@@ -32,7 +32,7 @@
 1. Whisk the whites and fold in the cabbage and scallions. Spoon 6 patties onto parchment and bake at 375 °F for 15–20 min, until firm and 160 °F in the center.
 2. Gravy: simmer the water, shoyu, ginger and cornstarch 1 min until thick, then spoon over the patties.
 
-**How to portion (A82):** this makes 3 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/3 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 3 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/3 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 3 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 
@@ -48,8 +48,8 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1 cup shredded cabbage, raw (89 g) — borderline produce: remove outer leaves and rinse; tight head is hard to scrub
-- 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) — borderline produce: remove the outer layer and rinse; leafy tops are hard to scrub
+- 1 cup shredded cabbage, raw (89 g) — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
+- 1/4 cup onions, spring or scallions (includes tops and bulb) (25 g) — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
 
 Handling:
 

@@ -40,7 +40,7 @@ Stir-'fried' in water: sweet-salty-tangy ginger-soy glaze over crisp-tender vege
 3. Add the ginger, garlic and scallions for 1 minute, then pour in the sauce and toss until glossy.
 4. Divide the rice into 4 bowls (½ cup each), top with the vegetables.
 
-**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Why it tastes good with so little fat
 
@@ -63,9 +63,9 @@ Soy + honey + lime is the classic sweet-salty-sour triangle; ginger and scallion
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 2 cups shredded green cabbage — borderline produce: remove outer leaves and rinse; tight head is hard to scrub
+- 2 cups shredded green cabbage — borderline produce (uncertain, A102): a whole tight head can't be scrubbed, but the recipe uses separated leaves with the outer leaves removed, each rinsed and rubbed; confirm this counts as easy to clean
 - 1 cup snow peas — borderline produce: rinse and rub each pod
-- 2 scallions, sliced — borderline produce: remove the outer layer and rinse; leafy tops are hard to scrub
+- 2 scallions, sliced — borderline produce (uncertain, A102): remove the outer layer and rinse; the hollow green tops are harder to clean than the bulb; confirm
 - 1 tsp honey — other ingredient: raw/unpasteurized honey is a common neutropenia exclusion — buy pasteurized
 
 Handling:

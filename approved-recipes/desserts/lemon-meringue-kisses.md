@@ -32,7 +32,7 @@
 4. Pipe about 36 small kisses. Bake 1½ hours, then leave in the switched-off oven 1 hour to dry completely.
 5. Store airtight. Serving = 3 kisses.
 
-**How to portion (A82):** this makes 12 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/12 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 12 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/12 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 12 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Why it tastes good with so little fat
 

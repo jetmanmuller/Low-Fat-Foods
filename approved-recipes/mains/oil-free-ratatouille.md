@@ -36,7 +36,7 @@
 2. Add the zucchini, tomatoes and thyme. Simmer uncovered 20 min until thick, then stir in the basil and salt and simmer 2 more minutes.
 3. Classic ratatouille uses 1/3 to 1/2 cup olive oil, so this version cuts at least 70 g of fat.
 
-**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 6 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/6 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 6 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 

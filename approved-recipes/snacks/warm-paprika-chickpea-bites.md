@@ -28,7 +28,7 @@
 
 1. Drain intact commercially canned chickpeas and weigh 100 g drained solids. Toss with measured water, paprika and garlic powder. Spread on parchment and bake at 400°F until heated throughout and the coating has dried, turning once; this is not a guarantee of a crunchy texture. Divide chickpeas and coating evenly into four small portions.
 
-**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 4 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/4 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 4 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Notes
 

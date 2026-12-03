@@ -30,7 +30,7 @@
 
 1. Use 50 g liquid whole egg excluding shell, preferably from a pasteurized product; whisk thoroughly with sugar, milk and vanilla. Fold in flour and low-sodium baking powder, transfer to a parchment-lined small baking dish. Bake at 350°F until the center reaches at least 160°F and a clean thermometer confirms it; cool, cut into eight equal pieces. Do not sample raw batter. This is an untested recipe; size and time vary.
 
-**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 8 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 

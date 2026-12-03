@@ -35,7 +35,7 @@
 3. Simmer the sliced strawberries with the 30 g (2 Tbsp) water in a small covered pan for 5 minutes, until soft and bubbling. Fill the crêpes with the warm strawberries and dust with powdered sugar.
 4. White flour is 0.98 g/100 g. That is why bread and pancakes are hard: one slice of white bread is about 0.9 g.
 
-**How to portion (A82):** this makes 3 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/3 of the weight, splitting sauces, toppings and liquid evenly too. Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A82):** this makes 3 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/3 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 3 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 
