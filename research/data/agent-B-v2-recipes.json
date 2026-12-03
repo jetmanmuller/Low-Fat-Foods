@@ -5958,7 +5958,7 @@
   ],
   "method": [
    "Heat the oven to 425 °F with a 6–8-inch ovenproof nonstick skillet inside for 10 min.",
-   "Whisk the flour, egg whites, 1/2 cup of the skim milk, sugar, vanilla and salt until smooth. Pour into the hot pan (no butter or oil) and bake 15–18 min, until puffed, golden and set (160 °F).",
+   "Whisk the flour, egg whites, 1/2 cup of the skim milk, sugar, vanilla and salt until smooth. Pour into the hot pan (no butter or oil) and bake 15–18 min, until puffed and golden; check the thickest part with a thermometer for 160 °F (do not judge by color).",
    "Warm the peaches with their juice and spoon them into the center; dust with the powdered sugar. Drink the rest of the milk alongside."
   ]
  },
@@ -6019,7 +6019,7 @@
     "ndb": "11311",
     "sr28_description": "Peas, green, canned, drained solids, rinsed in tap water",
     "grams": 40,
-    "household": "1/4 cup, drained",
+    "household": "1/4 cup, drained and rinsed (weigh after rinsing)",
     "fat_g": 0.38
    },
    {
@@ -6046,7 +6046,7 @@
   ],
   "method": [
    "Cook the rice in 1/2 cup of the water, covered, 18 min (or use freshly cooked rice).",
-   "Scrub the produce under running water with a clean brush. Cook the diced ham, carrot and onion in a nonstick pan with the remaining 2 Tbsp water, 4 min, until the ham is steaming (165 °F). Add the rice and the drained peas.",
+   "Scrub the produce under running water with a clean brush. Cook the diced ham, carrot and onion in a nonstick pan with the remaining 2 Tbsp water, 4 min, until the ham is steaming (165 °F). Add the rice and the peas (drained and rinsed with tap water, weighed after rinsing).",
    "Push to one side, scramble the egg whites until fully set (160 °F), then fold together with the soy sauce."
   ]
  },
@@ -6146,7 +6146,7 @@
   ],
   "method": [
    "Mash the banana in a large microwave-safe mug. Whisk in the egg white, 2 Tbsp of the milk, the maple syrup and vanilla, then stir in the flour, baking powder, cinnamon and salt.",
-   "Microwave on high 90 seconds to 2 min, until risen and set in the center (160 °F).",
+   "Microwave on high 90 seconds to 2 min, let it stand 1 min, then check the center with a thermometer: it must read 160 °F. If not, microwave in 15-second bursts and check again.",
    "Heat the rest of the milk until steaming, froth it, and pour it over the coffee."
   ]
  },
@@ -6235,7 +6235,7 @@
   "method": [
    "Scrub the produce under running water with a clean brush. Heat the oven to 425 °F and line a sheet pan with parchment (no oil or spray). Cut the potatoes into 3/4-inch pieces, toss with half the paprika and salt, and roast 20 min.",
    "Add the zucchini half-moons to the pan and roast 8 min.",
-   "Toss the shrimp with the garlic, lemon juice, the rest of the paprika and salt, and the pepper. Add to the pan and roast 6–8 min, until pink, opaque and 145 °F."
+   "Toss the shrimp with the garlic, lemon juice, the rest of the paprika and salt, and the pepper. Roast them on a SECOND parchment-lined pan, kept apart from the vegetables, 6–8 min, until pink, opaque and 145 °F. Combine only after the shrimp are cooked."
   ]
  },
  {
@@ -6335,7 +6335,7 @@
    }
   ],
   "method": [
-   "Scrub the produce under running water with a clean brush. Peel and cube the potato and boil it in a separate pot of plain water until tender, 12–15 min. Drain (that water is discarded), then mash with the hot skim milk and half the salt.",
+   "Scrub the produce under running water with a clean brush. Cube the scrubbed potato, skin on (it is weighed raw with skin, matching the USDA item), and boil it in a separate pot of plain water until tender, 12–15 min. Drain (that water is discarded), then mash with the hot skim milk and half the salt.",
    "Dust the pollock with the flour and cook in a hot nonstick skillet (no oil) 3 min per side. Add the broth, lemon juice and capers, cover, and simmer 3–4 min, until the fish flakes and reaches 145 °F and the sauce thickens.",
    "Heat the drained green beans and plate everything, spooning the sauce over the fish."
   ]
@@ -6540,7 +6540,7 @@
    }
   ],
   "method": [
-   "Scrub the produce under running water with a clean brush. Peel and cube the potatoes and boil them in a separate pot of plain water until tender. Drain (discarded) and mash.",
+   "Scrub the produce under running water with a clean brush. Cube the scrubbed potatoes, skin on (weighed raw with skin, matching the USDA item), and boil them in a separate pot of plain water until tender. Drain (discarded) and mash.",
    "Poach the cod in barely simmering water (a separate pan, discarded) for 6–8 min, until it flakes and reaches 145 °F. Flake it into the potatoes.",
    "Mix in the egg whites, half the corn flakes (crushed), the onion, lemon juice, parsley, paprika and salt. Shape into 4 cakes, press into the rest of the crushed corn flakes, and bake on parchment at 425 °F for 18–20 min, turning once, until 160 °F inside.",
    "Stir the yogurt with the relish for the tartar sauce. Serve with the drained canned beets."
@@ -6830,18 +6830,18 @@
   "name": "Frozen Cocoa-Glazed Banana Coins",
   "serves": 1,
   "serving": "about 12 coins",
-  "fat_g_per_serving": 0.878,
-  "fat_g_screened": 0.878,
+  "fat_g_per_serving": 0.604,
+  "fat_g_screened": 0.604,
   "limit_g": 1.0,
   "per_serving": {
-   "fat": 0.88,
-   "sat": 0.43,
+   "fat": 0.6,
+   "sat": 0.27,
    "chol": 0.0,
-   "protein": 1.87,
-   "kcal": 129.08,
-   "fiber": 4.08,
-   "sodium": 2.37,
-   "screened": 0.88
+   "protein": 1.48,
+   "kcal": 124.52,
+   "fiber": 3.34,
+   "sodium": 1.8,
+   "screened": 0.6
   },
   "double_check": [
    "cocoa powder: 13.7 % fat, so it is portioned carefully; its fat is mostly stearic acid, but it counts in full"
@@ -6857,9 +6857,9 @@
    {
     "ndb": "19165",
     "sr28_description": "Cocoa, dry powder, unsweetened",
-    "grams": 4,
-    "household": "2 tsp",
-    "fat_g": 0.548
+    "grams": 2,
+    "household": "1 tsp (regular cocoa, ≤ 0.5 g fat per Tbsp on the label)",
+    "fat_g": 0.274
    },
    {
     "ndb": "19335",
@@ -6871,8 +6871,8 @@
    {
     "ndb": "14429",
     "sr28_description": "Beverages, water, tap, municipal",
-    "grams": 15,
-    "household": "1 Tbsp",
+    "grams": 10,
+    "household": "2 tsp",
     "fat_g": 0.0
    }
   ],
@@ -6970,7 +6970,7 @@
   ],
   "method": [
    "Whisk the pumpkin, egg whites, maple syrup, pineapple juice, cornstarch, cinnamon, ginger, vanilla and salt until smooth.",
-   "Divide among 4 ramekins, set them in a pan of hot water, and bake at 350 °F for 35–40 min, until set and 160 °F in the center. Serve warm or chilled."
+   "Divide among 4 ramekins, set them in a pan of hot water, and bake at 350 °F for 35–40 min, until set; the center of each cup must read 160 °F on a thermometer. (The water bath is preparation water, not food, and is not counted.) Serve warm or chilled."
   ]
  }
 ]

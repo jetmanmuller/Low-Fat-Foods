@@ -95,7 +95,7 @@ Chill leftovers within 2 h and follow the care team's time limit.
 | soups-and-stews | [Chicken Tortilla Soup with Baked Tortilla Strips (meal bowl)](#chicken-tortilla-soup-with-baked-tortilla-strips-meal-bowl) | about 2 cups + strips | **2.34** | ≤ 3 | 0.40 | 29 | 18 | 186 | 1396 | ⚠️ double-check |
 | mains | [Black Bean & Egg-White Enchilada Bake](#black-bean-egg-white-enchilada-bake) | 1/4 of the dish | **2.31** (2.18 as listed) | ≤ 3 | 0.36 | 4 | 24 | 281 | 1129 | ⚠️ double-check |
 | desserts | [Butter-Free Bananas Foster](#butter-free-bananas-foster) | 1 banana with sauce | **0.39** | ≤ 1 | 0.13 | 0 | 1 | 157 | 5 |  |
-| desserts | [Frozen Cocoa-Glazed Banana Coins](#frozen-cocoa-glazed-banana-coins) | about 12 coins | **0.88** | ≤ 1 | 0.43 | 0 | 2 | 129 | 2 | ⚠️ double-check |
+| desserts | [Frozen Cocoa-Glazed Banana Coins](#frozen-cocoa-glazed-banana-coins) | about 12 coins | **0.60** | ≤ 1 | 0.27 | 0 | 1 | 125 | 2 | ⚠️ double-check |
 | desserts | [Dairy-Free Baked Pumpkin Custard Cups](#dairy-free-baked-pumpkin-custard-cups) | 1 ramekin | **0.41** | ≤ 1 | 0.16 | 0 | 5 | 133 | 160 |  |
 
 ## Baked Pumpkin-Spice Oatmeal Squares
@@ -1747,7 +1747,7 @@ _Largest fat source: Bread, pita, whole-wheat (1.09 g per serving). Every listed
 **Method**
 
 1. Heat the oven to 425 °F with a 6–8-inch ovenproof nonstick skillet inside for 10 min.
-2. Whisk the flour, egg whites, 1/2 cup of the skim milk, sugar, vanilla and salt until smooth. Pour into the hot pan (no butter or oil) and bake 15–18 min, until puffed, golden and set (160 °F).
+2. Whisk the flour, egg whites, 1/2 cup of the skim milk, sugar, vanilla and salt until smooth. Pour into the hot pan (no butter or oil) and bake 15–18 min, until puffed and golden; check the thickest part with a thermometer for 160 °F (do not judge by color).
 3. Warm the peaches with their juice and spoon them into the center; dust with the powdered sugar. Drink the rest of the milk alongside.
 
 _Largest fat source: Wheat flour, white, all-purpose, enriched, bleached (0.29 g per serving). Every listed gram is used and nothing else is added._
@@ -1762,7 +1762,7 @@ _Largest fat source: Wheat flour, white, all-purpose, enriched, bleached (0.29 g
 | 1/2 cup + 2 Tbsp | 150 g | Beverages, water, tap, municipal (14429) | 0.000 |
 | 1 oz extra-lean ham ⚠️ | 30 g | Ham, smoked, extra lean, low sodium (07977) | 0.813 |
 | 4 large egg whites | 132 g | Egg, white, raw, fresh (01124) | 0.224 |
-| 1/4 cup, drained | 40 g | Peas, green, canned, drained solids, rinsed in tap water (11311) | 0.380 |
+| 1/4 cup, drained and rinsed (weigh after rinsing) | 40 g | Peas, green, canned, drained solids, rinsed in tap water (11311) | 0.380 |
 | 1/2 carrot | 40 g | Carrots, raw (11124) | 0.096 |
 | 3 Tbsp | 30 g | Onions, raw (11282) | 0.030 |
 | 1 tsp | 5 g | Soy sauce made from soy and wheat (shoyu) (16123) | 0.028 |
@@ -1770,7 +1770,7 @@ _Largest fat source: Wheat flour, white, all-purpose, enriched, bleached (0.29 g
 **Method**
 
 1. Cook the rice in 1/2 cup of the water, covered, 18 min (or use freshly cooked rice).
-2. Scrub the produce under running water with a clean brush. Cook the diced ham, carrot and onion in a nonstick pan with the remaining 2 Tbsp water, 4 min, until the ham is steaming (165 °F). Add the rice and the drained peas.
+2. Scrub the produce under running water with a clean brush. Cook the diced ham, carrot and onion in a nonstick pan with the remaining 2 Tbsp water, 4 min, until the ham is steaming (165 °F). Add the rice and the peas (drained and rinsed with tap water, weighed after rinsing).
 3. Push to one side, scramble the egg whites until fully set (160 °F), then fold together with the soy sauce.
 
 **Double-check:** processed meat (deli or cured): sodium and processing; heat until steaming (165 °F).
@@ -1797,7 +1797,7 @@ _Largest fat source: Ham, smoked, extra lean, low sodium (0.81 g per serving). E
 **Method**
 
 1. Mash the banana in a large microwave-safe mug. Whisk in the egg white, 2 Tbsp of the milk, the maple syrup and vanilla, then stir in the flour, baking powder, cinnamon and salt.
-2. Microwave on high 90 seconds to 2 min, until risen and set in the center (160 °F).
+2. Microwave on high 90 seconds to 2 min, let it stand 1 min, then check the center with a thermometer: it must read 160 °F. If not, microwave in 15-second bursts and check again.
 3. Heat the rest of the milk until steaming, froth it, and pour it over the coffee.
 
 _Largest fat source: Wheat flour, whole-grain (0.75 g per serving). Every listed gram is used and nothing else is added._
@@ -1821,7 +1821,7 @@ _Largest fat source: Wheat flour, whole-grain (0.75 g per serving). Every listed
 
 1. Scrub the produce under running water with a clean brush. Heat the oven to 425 °F and line a sheet pan with parchment (no oil or spray). Cut the potatoes into 3/4-inch pieces, toss with half the paprika and salt, and roast 20 min.
 2. Add the zucchini half-moons to the pan and roast 8 min.
-3. Toss the shrimp with the garlic, lemon juice, the rest of the paprika and salt, and the pepper. Add to the pan and roast 6–8 min, until pink, opaque and 145 °F.
+3. Toss the shrimp with the garlic, lemon juice, the rest of the paprika and salt, and the pepper. Roast them on a SECOND parchment-lined pan, kept apart from the vegetables, 6–8 min, until pink, opaque and 145 °F. Combine only after the shrimp are cooked.
 
 **Double-check:** shrimp: about 126 mg cholesterol per 100 g raw (high for very high cholesterol); cook to 145 °F, opaque.
 
@@ -1846,7 +1846,7 @@ _Largest fat source: Crustaceans, shrimp, mixed species, raw (may have been prev
 
 **Method**
 
-1. Scrub the produce under running water with a clean brush. Peel and cube the potato and boil it in a separate pot of plain water until tender, 12–15 min. Drain (that water is discarded), then mash with the hot skim milk and half the salt.
+1. Scrub the produce under running water with a clean brush. Cube the scrubbed potato, skin on (it is weighed raw with skin, matching the USDA item), and boil it in a separate pot of plain water until tender, 12–15 min. Drain (that water is discarded), then mash with the hot skim milk and half the salt.
 2. Dust the pollock with the flour and cook in a hot nonstick skillet (no oil) 3 min per side. Add the broth, lemon juice and capers, cover, and simmer 3–4 min, until the fish flakes and reaches 145 °F and the sauce thickens.
 3. Heat the drained green beans and plate everything, spooning the sauce over the fish.
 
@@ -1900,7 +1900,7 @@ _Largest fat source: Chicken, broiler or fryers, breast, skinless, boneless, mea
 
 **Method**
 
-1. Scrub the produce under running water with a clean brush. Peel and cube the potatoes and boil them in a separate pot of plain water until tender. Drain (discarded) and mash.
+1. Scrub the produce under running water with a clean brush. Cube the scrubbed potatoes, skin on (weighed raw with skin, matching the USDA item), and boil them in a separate pot of plain water until tender. Drain (discarded) and mash.
 2. Poach the cod in barely simmering water (a separate pan, discarded) for 6–8 min, until it flakes and reaches 145 °F. Flake it into the potatoes.
 3. Mix in the egg whites, half the corn flakes (crushed), the onion, lemon juice, parsley, paprika and salt. Shape into 4 cakes, press into the rest of the crushed corn flakes, and bake on parchment at 425 °F for 18–20 min, turning once, until 160 °F inside.
 4. Stir the yogurt with the relish for the tartar sauce. Serve with the drained canned beets.
@@ -1986,14 +1986,14 @@ _Largest fat source: Bananas, raw (0.39 g per serving). Every listed gram is use
 
 ## Frozen Cocoa-Glazed Banana Coins
 
-**Dessert** · serves 1 (about 12 coins) · **0.88 g fat per serving** (limit 1 g) · 0.43 g sat fat · 0 mg cholesterol · 2 g protein · 129 kcal · 4.1 g fiber · 2 mg sodium
+**Dessert** · serves 1 (about 12 coins) · **0.60 g fat per serving** (limit 1 g) · 0.27 g sat fat · 0 mg cholesterol · 1 g protein · 125 kcal · 3.3 g fiber · 2 mg sodium
 
 | Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
 |---|---:|---|---:|
 | 1 small banana | 100 g | Bananas, raw (09040) | 0.330 |
-| 2 tsp ⚠️ | 4 g | Cocoa, dry powder, unsweetened (19165) | 0.548 |
+| 1 tsp (regular cocoa, ≤ 0.5 g fat per Tbsp on the label) ⚠️ | 2 g | Cocoa, dry powder, unsweetened (19165) | 0.274 |
 | 2 tsp | 8 g | Sugars, granulated (19335) | 0.000 |
-| 1 Tbsp | 15 g | Beverages, water, tap, municipal (14429) | 0.000 |
+| 2 tsp | 10 g | Beverages, water, tap, municipal (14429) | 0.000 |
 
 **Method**
 
@@ -2002,7 +2002,7 @@ _Largest fat source: Bananas, raw (0.39 g per serving). Every listed gram is use
 
 **Double-check:** cocoa powder: 13.7 % fat, so it is portioned carefully; its fat is mostly stearic acid, but it counts in full.
 
-_Largest fat source: Cocoa, dry powder, unsweetened (0.55 g per serving). Every listed gram is used and nothing else is added._
+_Largest fat source: Bananas, raw (0.33 g per serving). Every listed gram is used and nothing else is added._
 
 ## Dairy-Free Baked Pumpkin Custard Cups
 
@@ -2023,6 +2023,6 @@ _Largest fat source: Cocoa, dry powder, unsweetened (0.55 g per serving). Every 
 **Method**
 
 1. Whisk the pumpkin, egg whites, maple syrup, pineapple juice, cornstarch, cinnamon, ginger, vanilla and salt until smooth.
-2. Divide among 4 ramekins, set them in a pan of hot water, and bake at 350 °F for 35–40 min, until set and 160 °F in the center. Serve warm or chilled.
+2. Divide among 4 ramekins, set them in a pan of hot water, and bake at 350 °F for 35–40 min, until set; the center of each cup must read 160 °F on a thermometer. (The water bath is preparation water, not food, and is not counted.) Serve warm or chilled.
 
 _Largest fat source: Pumpkin, canned, without salt (0.30 g per serving). Every listed gram is used and nothing else is added._
