@@ -41,8 +41,42 @@ def rules():
     return _RULES
 
 
+# A75: fail closed. An SR28 entry that is not listed in user_rules_v2.csv but names hard-to-scrub produce is NO
+# (CHECK if commercially dried), unless it is canned. This catches frozen or cooked variants such as frozen
+# raspberries 09306 or frozen broccoli 11094 before they can be imported.
+HARD_TO_SCRUB = re.compile(
+    r"\b(blackberr|raspberr|strawberr|blueberr|boysenberr|loganberr|mulberr|elderberr|gooseberr|huckleberr|cloudberr|"
+    r"broccoli|cauliflower|spinach|kale|chard|collards?|mustard greens|turnip greens|beet greens|dandelion greens|"
+    r"mushrooms?|sprouts?|sprouted|cantaloupe|lettuce|arugula|watercress|endive|radicchio|"
+    r"basil, fresh|dill weed, fresh|parsley, fresh|coriander \(cilantro\) leaves|thyme, fresh|spearmint, fresh|"
+    r"peppermint, fresh|rosemary, fresh|chives, raw)", re.I)
+_DESC = None
+
+
+def _desc(ndb):
+    global _DESC
+    if _DESC is None:
+        _DESC = {}
+        for path in (os.path.join(os.path.dirname(RULES_CSV), "usda_sr28_fat.csv"),
+                     os.path.join(os.path.dirname(RULES_CSV), "supplemental_fdc.csv")):
+            if os.path.exists(path):
+                with open(path, newline="", encoding="utf-8") as fh:
+                    for row in csv.reader(fh):
+                        if row and row[0] not in _DESC:
+                            _DESC[row[0]] = row[1] if len(row) > 1 else ""
+    return _DESC.get(ndb, "")
+
+
 def rule(ndb):
-    return rules().get(ndb, ("OK", ""))
+    r = rules().get(ndb)
+    if r is not None:
+        return r
+    d = _desc(ndb)
+    if d and HARD_TO_SCRUB.search(d) and "canned" not in d.lower():
+        if re.search(r"dried|dehydrated", d, re.I):
+            return ("CHECK", "commercially dried form of hard-to-scrub produce (auto-flagged, A75)")
+        return ("NO", "hard-to-scrub produce, any frozen or cooked form (auto-guard, A75; user rule 2026-12-03)")
+    return ("OK", "")
 
 
 def overlay():

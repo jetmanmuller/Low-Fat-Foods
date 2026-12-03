@@ -9,6 +9,8 @@ import unittest
 
 sys.path.insert(0, os.path.dirname(__file__))
 import fat_audit as fa  # noqa: E402
+import re  # noqa: E402
+import rules_v2  # noqa: E402
 from fat_audit import I, Recipe  # noqa: E402
 
 
@@ -236,6 +238,27 @@ class Neutropenic(unittest.TestCase):
                       origin="t", source_url="t", ingredients=[fa.I("1 g salt", "02047", 1)],
                       steps=["Simmer with 2 Tbsp water."])
         self.assertTrue(fa.water_mismatches(r))
+
+class FailClosedProduce(unittest.TestCase):
+    """A75: unlisted frozen/cooked forms of hard-to-scrub produce are NO; canned forms stay allowed."""
+
+    def test_unlisted_hard_to_scrub_variants_are_no(self):
+        for ndb in ("09048", "09306", "09518", "11094", "11093", "11095", "11137", "11138", "11463", "11464",
+                    "11091", "11136"):
+            self.assertEqual(rules_v2.rule(ndb)[0], "NO", ndb)
+
+    def test_canned_and_scrubbable_stay_allowed(self):
+        for ndb in ("11264", "11461", "09317", "11205", "11529", "02003"):
+            self.assertNotEqual(rules_v2.rule(ndb)[0], "NO", ndb)
+
+    def test_budget_left_never_exceeds_limit(self):
+        approved, _ = fa.load_specs()
+        for r in approved:
+            page = fa.render_recipe(r)
+            m = re.search(r"\*\*Fat budget left\*\* \| ([0-9.]+) g", page)
+            if m:
+                self.assertLessEqual(float(m.group(1)) + r.screened_fat(), r.limit() + 1e-9, r.slug)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=1)

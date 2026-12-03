@@ -132,7 +132,7 @@ RECIPES = [
             I("1/2 tsp salt", "02047", 3),
             I("1 tsp sugar (balances acidity)", "19335", 4.2),
         ],
-        steps=["Soak the noodles in very hot water 10–12 minutes until soft and clear; drain and snip into shorter lengths.",
+        steps=["Soak the noodles in a separate bowl of very hot water 10–12 minutes until soft and clear; drain and discard the soaking water (not counted), then snip into shorter lengths.",
                "Simmer the fresh and canned tomatoes with garlic, salt and sugar in a nonstick pan 8–10 minutes until saucy.",
                "Toss the noodles in the sauce for 1 minute; add basil."],
         flavor="Glass noodles soak up the garlicky tomato sauce like angel-hair pasta.",

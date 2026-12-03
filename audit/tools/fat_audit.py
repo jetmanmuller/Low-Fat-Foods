@@ -27,6 +27,7 @@ saturated-fat sources are flagged on the user's double-check list instead.
 from __future__ import annotations
 
 import csv
+import math
 import json
 import glob
 import importlib.util
@@ -603,7 +604,7 @@ def render_recipe(r: Recipe):
         f"(≈ {g(t['g'], 0)} g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb "
         f"water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; "
         f"cup sizes are approximate |",
-        f"| **Fat budget left** | {max(0.0, r.limit() - sf):.2f} g of this {course_label(r).split(' (')[0]}'s {r.limit():g} g"
+        f"| **Fat budget left** | {math.floor(max(0.0, r.limit() - sf) * 100) / 100:.2f} g (estimate, rounded down) of this {course_label(r).split(' (')[0]}'s {r.limit():g} g"
         + (" — room for a side or sauce, as long as the whole plate stays ≤ 3 g" if r.course_kind() == "meal" else "") + " |",
         f"| **Proposed by** | {r.origin} |",
     ]
@@ -639,7 +640,9 @@ def render_recipe(r: Recipe):
     else:
         extra = (" The proposer's own cautions (see Notes) still apply." if any(n.startswith("Proposer's double-check")
                                                                               for n in r.notes) else "")
-        out += ["✅ No item on the user's double-check list. All produce is easy to scrub clean, peeled, or canned." + extra, ""]
+        out += ["✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, "
+                "or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried "
+                "spices and tap water) still apply." + extra, ""]
     out += ["Handling:", ""] + [f"- {x}" for x in nfs.handling_lines(r)] + [f"- {rules_v2.leftovers(r)}"]
     out += ["", "## Fat audit (USDA SR28, line by line)", "", ingredient_table(r), "", DISCLAIMER, ""]
     return "\n".join(out)
@@ -708,8 +711,9 @@ def render_double_check(approved):
            "2. **Borderline produce:** cabbage, bok choy, celery, scallions, leeks, grapes, watermelon, honeydew, green beans, "
            "snap peas, asparagus and okra are **assumed allowed** (see the table). Say if any of them is not.",
            "3. **Packaged dried herbs and spices** (cinnamon, cumin, paprika, dried basil, oregano, dill, mint and others) are used "
-           "in most recipes, always heated in the dish. They are assumed allowed. Some care teams restrict spices that are not "
-           "cooked. Say if they are not allowed.",
+           "in most recipes. Most recipes cook them into the dish, but some sprinkle them on at the end (for example, cinnamon on "
+           "fruit or yogurt, or pepper on a finished plate). They are assumed allowed. Some care teams restrict spices that are "
+           "not cooked. Say if they are not allowed, or allowed only when cooked.",
            "",
            "## Items in use", "", "| Item | Why it is on the list | Used in |", "|---|---|---|"]
     for why, uses in sorted(by_item.items(), key=lambda kv: (-len(kv[1]), kv[0])):

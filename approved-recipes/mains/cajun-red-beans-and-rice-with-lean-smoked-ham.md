@@ -1,6 +1,6 @@
 # Cajun Red Beans & Rice with Lean Smoked Ham
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `22931ef`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `bdc3672`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -12,8 +12,8 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 1 — 1 bowl |
-| **One serving is** | 1/1 of the whole batch (≈ 499 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 0.68 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **One serving is** | 1/1 of the whole batch (≈ 529 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.68 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
@@ -23,7 +23,7 @@
 
 - 1/2 cup with liquid beans, kidney (130 g)
 - 1/4 cup dry rice (45 g)
-- 1/2 cup water, tap (110 g)
+- 1/2 cup + 2 Tbsp water (140 g: 110 g for the rice, 30 g for the sauté)
 - 1.4 oz extra-lean ham (40 g) 🟡
 - 1/2 pepper peppers, sweet (60 g)
 - 1/3 cup onions, raw (50 g)
@@ -35,8 +35,8 @@
 
 ## Method
 
-1. Cook the rice in the water, covered, 18 min.
-2. Scrub the produce under running water with a clean brush. Water-sauté the diced ham, green pepper, onion and garlic 5 min. Add the beans with their liquid, the canned tomatoes and the spices.
+1. Cook the rice in 110 g of the counted water, covered, 18 min.
+2. Scrub the produce under running water with a clean brush. Soften the diced ham, green pepper, onion and garlic in the remaining 30 g of the counted water, 5 min. Add the beans with their liquid, the canned tomatoes and the spices.
 3. Simmer 12 min, mashing a few beans to thicken, until steaming hot (165 °F). Serve over the rice.
 
 ## Notes
@@ -62,7 +62,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 1/2 cup with liquid beans, kidney (130 g) | 130.0 | Beans, kidney, red, mature seeds, canned, solids and liquids (`16034`) | 0.36 | 0.468 |
 | 1/4 cup dry rice (45 g) | 45.0 | Rice, white, long-grain, regular, raw, enriched (`20044`) | 0.66 | 0.297 |
-| 1/2 cup water, tap (110 g) | 110.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1/2 cup + 2 Tbsp water (140 g: 110 g for the rice, 30 g for the sauté) | 140.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | 1.4 oz extra-lean ham (40 g) | 40.0 | Ham, smoked, extra lean, low sodium (`07977`) | 2.71 | 1.084 |
 | 1/2 pepper peppers, sweet (60 g) | 60.0 | Peppers, sweet, green, raw (`11333`) | 0.17 | 0.102 |
 | 1/3 cup onions, raw (50 g) | 50.0 | Onions, raw (`11282`) | 0.10 | 0.050 |
@@ -71,8 +71,8 @@ Handling:
 | 1/8 tsp paprika (0.3 g) | 0.3 | Spices, paprika (`02028`) | 12.89 | 0.039 |
 | pinch pepper, red or cayenne (0.1 g) | 0.1 | Spices, pepper, red or cayenne (`02031`) | 17.27 | 0.017 |
 | pinch thyme, dried (0.2 g) | 0.2 | Spices, thyme, dried (`02042`) | 7.43 | 0.015 |
-| **Whole batch** | **499** | | | **2.237** |
-| **Per serving (÷ 1)** | **≈ 499** | | | **2.237** |
+| **Whole batch** | **529** | | | **2.237** |
+| **Per serving (÷ 1)** | **≈ 529** | | | **2.237** |
 
 **Cooked/dry cross-check:** 2.318 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 

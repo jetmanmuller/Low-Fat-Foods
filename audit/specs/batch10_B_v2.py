@@ -242,11 +242,11 @@ RECIPES = [
         origin="Agent B (B17, v2)", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json",
         ingredients=[
             I("6 oz nonfat Greek yogurt (170 g)", "01256", 170),
-            I("1/2 cup canned tangerines, (mandarin oranges) (124 g)", "09219", 124),
+            I("1/2 cup canned mandarin oranges in juice, WITH their juice (124 g)", "09219", 124),
             I("1/4 cup cereals ready-to-eat, post (30 g)", "08038", 30),
             I("1 tsp honey (7 g)", "19296", 7),
         ],
-        steps=["Layer the yogurt, drained mandarins and cereal in a glass and drizzle with the honey. Eat right away so the cereal stays crunchy."],
+        steps=["Layer the yogurt, the mandarins with all of their juice, and the cereal in a glass and drizzle with the honey. Eat right away so the cereal stays crunchy."],
         notes=["Proposer's double-check notes: nonfat Greek yogurt: live cultures (same question) · honey: raw or unpasteurized honey is often restricted with low white-cell counts; buy commercial pasteurized"],
         course="meal",
     ),

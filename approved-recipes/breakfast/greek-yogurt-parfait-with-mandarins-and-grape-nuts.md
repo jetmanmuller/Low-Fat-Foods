@@ -1,6 +1,6 @@
 # Greek Yogurt Parfait with Mandarins & Grape-Nuts
 
-> **Interim v2 snapshot:** Pinned to Agent E commit `22931ef`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
+> **Interim v2 snapshot:** Pinned to Agent E commit `bdc3672`; further audit and corrections are pending. [Live auditor collection](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods/approved-recipes). This is not individualized oncology clearance.
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
@@ -13,22 +13,22 @@
 | **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 1 — 1 parfait |
 | **One serving is** | 1/1 of the whole batch (≈ 331 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 1.76 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Fat budget left** | 1.75 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 6 oz nonfat Greek yogurt (170 g) (53%), 1/4 cup cereals ready-to-eat (44%), 1/2 cup canned tangerines (3%) |
+| **Biggest fat contributors** | 6 oz nonfat Greek yogurt (170 g) (53%), 1/4 cup cereals ready-to-eat (44%), 1/2 cup canned mandarin oranges in juice (3%) |
 
 ## Ingredients
 
 - 6 oz nonfat Greek yogurt (170 g) 🟡
-- 1/2 cup canned tangerines, (mandarin oranges) (124 g)
+- 1/2 cup canned mandarin oranges in juice, WITH their juice (124 g)
 - 1/4 cup cereals ready-to-eat, post (30 g)
 - 1 tsp honey (7 g) 🟡
 
 ## Method
 
-1. Layer the yogurt, drained mandarins and cereal in a glass and drizzle with the honey. Eat right away so the cereal stays crunchy.
+1. Layer the yogurt, the mandarins with all of their juice, and the cereal in a glass and drizzle with the honey. Eat right away so the cereal stays crunchy.
 
 ## Notes
 
@@ -52,7 +52,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 6 oz nonfat Greek yogurt (170 g) | 170.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.663 |
-| 1/2 cup canned tangerines, (mandarin oranges) (124 g) | 124.0 | Tangerines, (mandarin oranges), canned, juice pack (`09219`) | 0.03 | 0.037 |
+| 1/2 cup canned mandarin oranges in juice, WITH their juice (124 g) | 124.0 | Tangerines, (mandarin oranges), canned, juice pack (`09219`) | 0.03 | 0.037 |
 | 1/4 cup cereals ready-to-eat, post (30 g) | 30.0 | Cereals ready-to-eat, POST, GRAPE-NUTS Cereal (`08038`) | 1.81 | 0.543 |
 | 1 tsp honey (7 g) | 7.0 | Honey (`19296`) | 0.00 | 0.000 |
 | **Whole batch** | **331** | | | **1.243** |
