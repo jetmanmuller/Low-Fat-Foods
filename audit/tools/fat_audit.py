@@ -460,7 +460,7 @@ def water_mismatches(r):
     ok = set(round(g, 1) for g in have) | {round(sum(have), 1)}
     bad, ms = [], []
     for st in r.steps:
-        if "counted" in st:
+        if _re.search(r"\bcounted\b", st, _re.I):   # C31: "uncounted" must not exempt a step
             continue
         ms += list(_WATER_RE.finditer(st))
         if not have and _re.search(r"(tsp|Tbsp|cups?|splash|spoonful|as needed)\b[^.]{0,15}\bwater\b", st, _re.I):
