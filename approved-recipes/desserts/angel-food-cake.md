@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 8 — 1 slice (⅛ cake) |
-| **One serving is** | 1/8 of the whole batch (≈ 58 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/8 of the finished batch. Weigh the finished batch and divide its weight by 8; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.85 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent D (D6) |
 | **Original source** | `research/agent-D-dessert-proposals.md` (branch `arena/0df6a083-low-fat-foods`) |
@@ -35,6 +35,8 @@
 3. Sift the flour with the remaining sugar; fold it in gently in three additions with the vanilla.
 4. Bake 25–35 minutes until springy and the center reaches 160 °F. Cool upside-down, then cut into 8.
 
+
+> **Interim portion instruction:** Divide the finished batch into 8 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 8; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Why it tastes good with so little fat
 
 Toppings (compote, berries, ice) are extra and not counted here — add their own per-serving fat.

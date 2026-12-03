@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 4 — 1 stuffed pepper half |
-| **One serving is** | 1/4 of the whole batch (≈ 242 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the finished batch. Weigh the finished batch and divide its weight by 4; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 2.55 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -36,6 +36,8 @@
 2. Mash baked sweet potato with the beans, salsa, lime, garlic powder and cilantro; fill the peppers.
 3. Bake covered 30–35 min, until the peppers are tender and the filling is steaming (165 °F). Top with plain skim yogurt.
 
+
+> **Interim portion instruction:** Divide the finished batch into 4 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 4; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **1/2 cup salsa** — jarred salsa, 0 g fat, no oil in ingredient list

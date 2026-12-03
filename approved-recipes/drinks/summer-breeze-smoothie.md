@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Drinks — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 3 — ≈ 1 cup |
-| **One serving is** | 1/3 of the whole batch (≈ 268 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/3 of the finished batch. Weigh the finished batch and divide its weight by 3; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.59 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B2) — NHLBI Keep the Beat |
 | **Original source** | `research/agent-B-recipes-computed.md` (branch `arena/481f69e4-low-fat-foods`) |
@@ -33,6 +33,8 @@
 
 1. Simmer the strawberries in a small covered pan with the 15 g (1 Tbsp) water for 5 minutes; chill quickly. Blend with the remaining ingredients until smooth.
 
+
+> **Interim portion instruction:** Divide the finished batch into 3 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 3; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Auditor changes vs. the submitted version
 
 - Fat audit: no fat changes needed (passed as submitted). The later food-rule changes are listed below.

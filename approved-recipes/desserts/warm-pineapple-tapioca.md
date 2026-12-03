@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — ~1/2 cup (1/4 of batch) |
-| **One serving is** | 1/4 of the whole batch (≈ 164 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the finished batch. Weigh the finished batch and divide its weight by 4; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.95 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
@@ -32,6 +32,8 @@
 2. Bring it to a boil, then simmer, stirring often, 12–15 min until the pearls are clear.
 3. Stir in the crushed canned pineapple with its juice and the sugar and simmer 3 min more. Eat warm, or chill within 2 h and eat within 2 days.
 
+
+> **Interim portion instruction:** Divide the finished batch into 4 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 4; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **1 can (8 oz) crushed** — pineapple packed in 100% juice, 0 g fat

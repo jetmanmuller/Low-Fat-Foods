@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 6 — ~1 cup (1/6 of batch) |
-| **One serving is** | 1/6 of the whole batch (≈ 270 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/6 of the finished batch. Weigh the finished batch and divide its weight by 6; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 2.66 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -38,6 +38,8 @@
 2. Add the potatoes, green beans, tomatoes with green chilies, measured water and salt. Simmer covered 20 min.
 3. Off the heat, stir in the skim yogurt. Curry powder is 14 % fat, so it is capped at 2 g.
 
+
+> **Interim portion instruction:** Divide the finished batch into 6 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 6; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **1 can (10 oz) tomatoes** — canned tomatoes with green chilies, 0 g fat, no oil

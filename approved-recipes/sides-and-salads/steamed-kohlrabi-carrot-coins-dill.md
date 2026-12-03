@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Sides & Salads — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — ~3/4 cup (1/4 of batch) |
-| **One serving is** | 1/4 of the whole batch (≈ 154 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the finished batch. Weigh the finished batch and divide its weight by 4; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.76 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
@@ -32,6 +32,8 @@
 1. Peel the kohlrabi and cut it and the carrots into 1/4-inch coins. Steam over boiling water 8–10 min until tender. The steaming water is poured off and not counted (A45).
 2. Move to a skillet with the bottled lemon juice, dried dill and salt and toss over medium heat 1–2 min until the liquid is absorbed.
 
+
+> **Interim portion instruction:** Divide the finished batch into 4 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 4; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.

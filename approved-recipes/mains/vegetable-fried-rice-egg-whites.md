@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 5 — ~1 cup |
-| **One serving is** | 1/5 of the whole batch (≈ 201 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/5 of the finished batch. Weigh the finished batch and divide its weight by 5; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 2.58 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -38,6 +38,8 @@
 3. Add the egg and scallions and toss over the heat 1–2 minutes more, until everything is steaming.
 4. Low-sodium shoyu is counted at 0.30 g/100 g (allowed per E3).
 
+
+> **Interim portion instruction:** Divide the finished batch into 5 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 5; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **4 large egg whites (132 g)** — 100% egg whites — never whole eggs or yolk

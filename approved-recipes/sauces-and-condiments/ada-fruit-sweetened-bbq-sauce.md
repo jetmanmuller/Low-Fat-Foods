@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Sauces, Dressings & Condiments — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — 2 Tbsp |
-| **One serving is** | 1/4 of the whole batch (≈ 28 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the finished batch. Weigh the finished batch and divide its weight by 4; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.92 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -33,6 +33,8 @@
 2. Smoked paprika (12.9 %) and black pepper (3.3 %) carry nearly all the fat. They are measured exactly as ADA states, 1/2 tsp each.
 3. Source: https://diabetesfoodhub.org/recipes/fruit-sweetened-bbq-sauce (labeled 0 g fat).
 
+
+> **Interim portion instruction:** Divide the finished batch into 4 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 4; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **1/4 cup catsup (60 g)** — ketchup, 0 g fat

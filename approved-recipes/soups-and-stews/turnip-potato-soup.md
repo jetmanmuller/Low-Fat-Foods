@@ -14,7 +14,7 @@ A 'cream' soup with no cream: potato starch and blended turnip do the work.
 |---|---|
 | **Category** | Soups & Stews — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 4 — about 1 cup (≈ 250 g) |
-| **One serving is** | 1/4 of the whole batch (≈ 298 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the finished batch. Weigh the finished batch and divide its weight by 4; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 2.76 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent C (C2) (Recipe 10) |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
@@ -40,6 +40,8 @@ A 'cream' soup with no cream: potato starch and blended turnip do the work.
 3. Blend until completely smooth (plain water may be added to thin it; water has no fat).
 4. Stir well and divide evenly into 4 bowls. Nothing else is added.
 
+
+> **Interim portion instruction:** Divide the finished batch into 4 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 4; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Why it tastes good with so little fat
 
 Potato starch gives body; garlic two ways (fresh + powder) and chives give it a 'loaded baked potato' taste.

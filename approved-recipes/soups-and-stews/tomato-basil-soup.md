@@ -14,7 +14,7 @@ Bright, creamy tomato soup thickened only by puréed tomatoes and skim milk.
 |---|---|
 | **Category** | Soups & Stews — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 10 — 1/10 of the finished batch (about ¾ cup; volume varies with simmering) |
-| **One serving is** | 1/10 of the whole batch (≈ 173 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/10 of the finished batch. Weigh the finished batch and divide its weight by 10; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.62 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent A (A5) + Agent C (C2) — adapted from AHA |
 | **Original source** | https://recipes.heart.org/en/recipes/tomato-basil-soup |
@@ -39,6 +39,8 @@ Bright, creamy tomato soup thickened only by puréed tomatoes and skim milk.
 4. Purée with an immersion blender (or in a vented blender, in batches) until smooth.
 5. Divide the batch into 10 equal portions (about ¾ cup each). All of the basil goes in at step 2; no raw basil garnish.
 
+
+> **Interim portion instruction:** Divide the finished batch into 10 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 10; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Why it tastes good with so little fat
 
 Baking soda rounds off acidity so the soup tastes creamy rather than sharp; basil added at the end stays fresh and perfumed.

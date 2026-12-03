@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Soups & Stews — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 2 — about 2 cups |
-| **One serving is** | 1/2 of the whole batch (≈ 1074 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/2 of the finished batch. Weigh the finished batch and divide its weight by 2; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.77 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
@@ -39,6 +39,8 @@
 2. Whisk the flour into the cold skim milk, stir it into the pot with the corn and its liquid, and simmer 3 min until thickened.
 3. Add the pollock in 1-inch pieces and simmer gently 5–6 min, until opaque and 145 °F. Season with the salt and pepper.
 
+
+> **Interim portion instruction:** Divide the finished batch into 2 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 2; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **2 cups milk** — fat free / skim, 0 g total fat

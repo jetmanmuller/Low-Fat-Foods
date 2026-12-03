@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Soups & Stews — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 8 — ~1 1/4 cups (~300 g) |
-| **One serving is** | 1/8 of the whole batch (≈ 246 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/8 of the finished batch. Weigh the finished batch and divide its weight by 8; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 2.52 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -41,6 +41,8 @@
 4. Bean amount is sized to pass on cooked weight (0.10) AND on the dry-bean basis (0.53 g/100 g dry; ~171 g dry gives 460 g cooked) (per B8/A27).
 5. One can is tomatoes-with-green-chilies (Ro-Tel style, 0.08 g/100 g), and the only seed spice is 1 tsp chili powder (14 % fat); cumin (22 %) is left out.
 
+
+> **Interim portion instruction:** Divide the finished batch into 8 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 8; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **1 can (14.5 oz)** — no-salt-added canned tomatoes, 0 g fat, no oil

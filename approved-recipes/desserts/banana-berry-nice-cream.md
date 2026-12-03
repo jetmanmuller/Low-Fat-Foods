@@ -14,7 +14,7 @@ Soft-serve texture from frozen fruit alone — no cocoa, no whipped topping.
 |---|---|
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 3 — ½ cup (≈ 130 g) |
-| **One serving is** | 1/3 of the whole batch (≈ 132 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/3 of the finished batch. Weigh the finished batch and divide its weight by 3; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.65 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent C (C2) (Recipe 8, plain alternative) — auditor-revised |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
@@ -33,6 +33,8 @@ Soft-serve texture from frozen fruit alone — no cocoa, no whipped topping.
 2. Simmer the canned strawberries in a small covered pan for 5 minutes, until they collapse and bubble; chill. Blend the bananas, cooked strawberries, milk and vanilla, scraping down often, until it looks like soft-serve.
 3. Eat immediately, or freeze 30 minutes for a firmer scoop. Divide into 3 portions.
 
+
+> **Interim portion instruction:** Divide the finished batch into 3 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 3; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Why it tastes good with so little fat
 
 Frozen banana's pectin whips into a creamy texture; strawberries add tartness and color.

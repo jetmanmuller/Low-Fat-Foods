@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Sauces, Dressings & Condiments — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — ¼ of the batch (≈ 85 g, about ½ cup) |
-| **One serving is** | 1/4 of the whole batch (≈ 91 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the finished batch. Weigh the finished batch and divide its weight by 4; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.78 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent A (A5) (A5 #3) — ADA |
 | **Original source** | https://diabetesfoodhub.org/recipes/tomato-and-zucchini-salsa |
@@ -36,6 +36,8 @@
 
 1. Simmer everything with the 30 g (2 Tbsp) water in a covered nonstick pan for 6–8 minutes, until the zucchini is soft and the salsa bubbles all over. Cool quickly in a shallow covered container in the fridge; use within 2 days.
 
+
+> **Interim portion instruction:** Divide the finished batch into 4 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 4; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Auditor changes vs. the submitted version
 
 - Fat audit: no fat changes needed (passed as published). The later food-rule changes are listed below.

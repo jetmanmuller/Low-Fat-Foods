@@ -14,7 +14,7 @@ Thick, orange, gently smoky.
 |---|---|
 | **Category** | Soups & Stews — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — 1 bowl (≈ 1½ cups) |
-| **One serving is** | 1/4 of the whole batch (≈ 405 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the finished batch. Weigh the finished batch and divide its weight by 4; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.54 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent A (A7) |
 | **Original source** | `research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
@@ -40,6 +40,8 @@ Thick, orange, gently smoky.
 3. Stir in 1/2 tsp (3 g) salt; 1/8 tsp ground black pepper; 1 Tbsp cider vinegar, simmered in for the last 2 minutes and keep the soup at a steady simmer for 2 more minutes so everything added is cooked (neutropenia rule: no raw herbs, juice or spices added after the heat is off). Nothing else is added. Leave chunky, or blend part or all of it for a creamier soup (vent the blender lid).
 4. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid (A24). Cup volumes are approximate; the gram weights are what was audited.
 
+
+> **Interim portion instruction:** Divide the finished batch into 4 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 4; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Why it tastes good with so little fat
 
 Paprika gives a smoky note (it is 13 g fat/100 g, so it is limited to ½ tsp).

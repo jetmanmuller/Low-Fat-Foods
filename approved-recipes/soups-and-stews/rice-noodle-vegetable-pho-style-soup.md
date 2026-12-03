@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Soups & Stews — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 4 — ~2 cups (1/4 of batch) |
-| **One serving is** | 1/4 of the whole batch (≈ 484 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the finished batch. Weigh the finished batch and divide its weight by 4; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 2.63 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -39,6 +39,8 @@
 2. Soak or boil the dry rice noodles per the package and drain. Divide them among 4 bowls, then ladle the boiling broth and vegetables over them.
 3. Serve at once; no raw garnish.
 
+
+> **Interim portion instruction:** Divide the finished batch into 4 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 4; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **2 Tbsp low-sodium soy sauce (32 g)** — low-sodium soy sauce, 0 g fat, no sesame oil

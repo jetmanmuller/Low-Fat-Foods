@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Snacks — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 2 — ~1/2 cup chips (from 1 apple) |
-| **One serving is** | 1/2 of the whole batch (≈ 183 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/2 of the finished batch. Weigh the finished batch and divide its weight by 2; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.68 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -29,6 +29,8 @@
 1. Slice the apples 1/8 inch thick on a mandoline and lay them on parchment (no spray).
 2. Dust with cinnamon. Bake at 225 °F for 1.5–2 h, flipping once, then cool until crisp.
 
+
+> **Interim portion instruction:** Divide the finished batch into 2 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 2; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.

@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Sides & Salads — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 3 — 1/3 of the dish |
-| **One serving is** | 1/3 of the whole batch (≈ 212 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/3 of the finished batch. Weigh the finished batch and divide its weight by 3; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.46 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
@@ -35,6 +35,8 @@
 2. Shingle the zucchini and tomato slices upright on top and sprinkle with the basil, salt and pepper.
 3. Cover and bake at 375 °F for 30 min, then uncovered for 15 min, until tender.
 
+
+> **Interim portion instruction:** Divide the finished batch into 3 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 3; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.

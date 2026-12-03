@@ -14,7 +14,7 @@
 |---|---|
 | **Category** | Breakfast — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 6 — 2 cups (1/6 of batch) |
-| **One serving is** | 1/6 of the whole batch (≈ 102 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/6 of the finished batch. Weigh the finished batch and divide its weight by 6; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.80 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -36,6 +36,8 @@
 2. Divide the canned spinach, red pepper, onion and tomato among the cups. Whisk the whites with the salt and pour over.
 3. Bake at 350 °F for 20–25 min, until firm and 160 °F in the center.
 
+
+> **Interim portion instruction:** Divide the finished batch into 6 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 6; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **12 large egg whites (396 g)** — 100% egg whites — never whole eggs or yolk

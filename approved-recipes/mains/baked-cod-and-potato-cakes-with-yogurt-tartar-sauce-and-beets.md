@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 2 — 2 cakes + sauce + beets |
-| **One serving is** | 1/2 of the whole batch (≈ 559 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/2 of the finished batch. Weigh the finished batch and divide its weight by 2; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 1.64 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B20, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/9a3487b/research/data/agent-B-v2-recipes.json |
@@ -41,6 +41,8 @@
 3. Mix in the egg whites, half the corn flakes (crushed), the onion, lemon juice, parsley, paprika and salt. Shape into 4 cakes, press into the rest of the crushed corn flakes, and bake on parchment at 425 °F for 18–20 min, turning once, until 160 °F inside.
 4. Stir the yogurt with the relish for the tartar sauce. Serve with the drained canned beets.
 
+
+> **Interim portion instruction:** Divide the finished batch into 2 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 2; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **2 large egg whites (66 g)** — 100% egg whites — never whole eggs or yolk

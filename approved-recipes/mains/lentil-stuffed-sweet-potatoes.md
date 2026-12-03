@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 2 — ½ the batch by weight (≈ 1 potato's worth — potatoes vary) |
-| **One serving is** | 1/2 of the whole batch (≈ 398 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/2 of the finished batch. Weigh the finished batch and divide its weight by 2; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 2.53 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent A (A9) |
 | **Original source** | `research/agent-a-soup-and-legume-proposals.md` (branch `arena/68a9e45e-low-fat-foods`) |
@@ -35,6 +35,8 @@
 2. Simmer onion, tomatoes and lentils with the 60 g (¼ cup) water until the onion is soft, 8–10 minutes. Stir in the salt and lime juice and simmer 2 more minutes.
 3. Split the potatoes, scoop out and weigh all the flesh with the skins, and divide potato and lentil topping into two equal halves by weight (A20) — one large potato may be more or less than half.
 
+
+> **Interim portion instruction:** Divide the finished batch into 2 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 2; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Why it tastes good with so little fat
 
 Caramelized baked sweet potato against savory, tangy lentils.

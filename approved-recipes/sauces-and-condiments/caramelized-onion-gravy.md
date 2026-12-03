@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Sauces, Dressings & Condiments — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 8 — 1/4 cup (1/8 of batch) |
-| **One serving is** | 1/8 of the whole batch (≈ 116 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/8 of the finished batch. Weigh the finished batch and divide its weight by 8; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.94 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
@@ -34,6 +34,8 @@
 2. Add the balsamic, shoyu and all but 1/4 cup of the water; simmer 5 min.
 3. Whisk the cornstarch into the last 1/4 cup of cold water, stir it in and boil 1 min until thick. Use within 2 days; reheat to a boil.
 
+
+> **Interim portion instruction:** Divide the finished batch into 8 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 8; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **1 Tbsp low-sodium soy sauce (16 g)** — low-sodium soy sauce, 0 g fat, no sesame oil

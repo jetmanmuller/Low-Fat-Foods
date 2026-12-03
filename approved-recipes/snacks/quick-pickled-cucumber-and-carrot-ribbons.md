@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Snacks — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 2 — about 3/4 cup |
-| **One serving is** | 1/2 of the whole batch (≈ 205 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/2 of the finished batch. Weigh the finished batch and divide its weight by 2; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.78 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B18, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/0fd7181/research/data/agent-B-v2-recipes.json |
@@ -34,6 +34,8 @@
 1. Scrub the produce under running water with a clean brush. Shave the cucumber and carrot into ribbons with a vegetable peeler.
 2. Stir the vinegar, water, sugar, salt and dill until the sugar dissolves. Pour over the ribbons and chill 30 min. Eat the same day.
 
+
+> **Interim portion instruction:** Divide the finished batch into 2 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 2; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.

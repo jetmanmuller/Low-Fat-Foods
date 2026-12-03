@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Sauces, Dressings & Condiments — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 10 — 1/4 cup (~50 g) |
-| **One serving is** | 1/10 of the whole batch (≈ 49 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/10 of the finished batch. Weigh the finished batch and divide its weight by 10; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.96 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -30,6 +30,8 @@
 1. Scrub the orange under running water. Pulse it (peel included, seeds removed) in a food processor until coarsely chopped. Simmer it with the canned cranberry sauce in a covered pan for 5 minutes, until it bubbles all over. No sugar is needed, because the canned sauce is already sweetened.
 2. Cool, then chill. Then refrigerate within 2 hours and use within 2 days ; reheat only once.
 
+
+> **Interim portion instruction:** Divide the finished batch into 10 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 10; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).

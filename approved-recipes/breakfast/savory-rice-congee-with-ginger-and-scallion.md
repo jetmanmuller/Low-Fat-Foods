@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 3 — ~1 1/2 cups (1/3 of batch) |
-| **One serving is** | 1/3 of the whole batch (≈ 459 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/3 of the finished batch. Weigh the finished batch and divide its weight by 3; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 2.70 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -33,6 +33,8 @@
 1. Simmer the cooked rice in the water with the ginger 40 min, stirring, until creamy.
 2. Stir in the shoyu, salt and scallions and simmer 2 more minutes. Stir well and divide evenly.
 
+
+> **Interim portion instruction:** Divide the finished batch into 3 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 3; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **1 Tbsp low-sodium soy sauce (16 g)** — low-sodium soy sauce, 0 g fat, no sesame oil

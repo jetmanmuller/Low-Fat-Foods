@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 6 — 2 small rolls with sauce |
-| **One serving is** | 1/6 of the whole batch (≈ 191 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/6 of the finished batch. Weigh the finished batch and divide its weight by 6; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 2.60 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -39,6 +39,8 @@
 2. Roll about 1/4 cup of filling in each leaf and pack the rolls seam-down in a dish.
 3. Pour over the tomato sauce thinned with water and the vinegar, plus the brown sugar. Cover and bake at 350 °F for 45 min, until the filling is 165 °F.
 
+
+> **Interim portion instruction:** Divide the finished batch into 6 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 6; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **1 cup canned** — canned tomato sauce, 0 g fat, no oil

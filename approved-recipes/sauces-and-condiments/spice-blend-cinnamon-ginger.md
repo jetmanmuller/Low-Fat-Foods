@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Sauces, Dressings & Condiments — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 8 — 1 tsp (~2.4 g) |
-| **One serving is** | 1/8 of the whole batch (≈ 2 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/8 of the finished batch. Weigh the finished batch and divide its weight by 8; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.95 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -30,6 +30,8 @@
 1. Mix. Store-bought pumpkin pie spice is 12.6 % fat because of nutmeg and cloves. Cinnamon is 1.24 %, so this blend leans on it.
 2. Cook it in only: stir it into Cream of Rice, applesauce, pears or sweet potatoes before or while they cook, and keep cooking at least 2 minutes after adding. Never sprinkle it on finished or uncooked food.
 
+
+> **Interim portion instruction:** Divide the finished batch into 8 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 8; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).

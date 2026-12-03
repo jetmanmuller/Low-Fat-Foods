@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Sides & Salads — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — 1/4 of the batch (a small side portion) |
-| **One serving is** | 1/4 of the whole batch (≈ 155 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the finished batch. Weigh the finished batch and divide its weight by 4; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.81 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent A (A28 #9 → A37 #2) |
 | **Original source** | `research/agent-a-international-soup-proposals.md` (A28–A31) and `research/agent-a-cooked-vegetable-variants.md` (A37–A42), branch `arena/68a9e45e-low-fat-foods` |
@@ -35,6 +35,8 @@
 3. Add the cilantro and lime juice and simmer 2 minutes more.
 4. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid. These are small side portions, not a complete meal.
 
+
+> **Interim portion instruction:** Divide the finished batch into 4 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 4; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Auditor changes vs. the submitted version
 
 - User rules v2: “4 g fresh cilantro, chopped” → “0.8 g (about 1.25 tsp) dried cilantro (coriander leaf)” (USDA `02012`); fresh cilantro is not easy to scrub clean. Fat recomputed.

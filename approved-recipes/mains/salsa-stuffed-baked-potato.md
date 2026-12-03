@@ -14,7 +14,7 @@ Hot fluffy potato under cool, spicy, lime-bright salsa.
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 4 — 1 small baked potato + ½ cup salsa |
-| **One serving is** | 1/4 of the whole batch (≈ 229 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the finished batch. Weigh the finished batch and divide its weight by 4; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 2.60 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent C (C2) (Recipe 2) — salsa from ADA |
 | **Original source** | https://diabetesfoodhub.org/recipes/tomato-and-zucchini-salsa |
@@ -41,6 +41,8 @@ Hot fluffy potato under cool, spicy, lime-bright salsa.
 2. Meanwhile simmer the remaining ingredients with the 30 g (2 Tbsp) water in a covered nonstick pan for 6–8 minutes, until the zucchini and tomato are soft and the salsa bubbles all over (a warm cooked salsa).
 3. Split each potato, fluff the inside with a fork and spoon ½ cup salsa over it.
 
+
+> **Interim portion instruction:** Divide the finished batch into 4 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 4; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Why it tastes good with so little fat
 
 Hot/cold contrast and lime-jalapeño brightness make butter and sour cream unnecessary.

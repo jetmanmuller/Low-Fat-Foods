@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Breakfast — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 2 — ~3/4 cup (1/2 of batch) |
-| **One serving is** | 1/2 of the whole batch (≈ 221 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/2 of the finished batch. Weigh the finished batch and divide its weight by 2; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.81 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -31,6 +31,8 @@
 1. Grate the russets and squeeze them very dry in a towel. Toss with the onion, salt and garlic powder.
 2. Press thin onto parchment and bake at 450 °F for 25 min. Flip in sections and bake 10 min more until crisp.
 
+
+> **Interim portion instruction:** Divide the finished batch into 2 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 2; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Auditor changes vs. the submitted version
 
 - Auditor (A72): counted as a side dish (≤ 1 g), not a complete meal; add it to a meal and count both.

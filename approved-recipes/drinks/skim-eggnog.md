@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Drinks — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 2 — 1 cup |
-| **One serving is** | 1/2 of the whole batch (≈ 289 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/2 of the finished batch. Weigh the finished batch and divide its weight by 2; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.71 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -33,6 +33,8 @@
 1. Whisk the skim milk, pasteurized fat-free egg substitute, sugar, cinnamon and nutmeg in a saucepan. Heat gently, stirring, to 160 °F (do not boil).
 2. Chill, then stir in the vanilla. Nutmeg is 36 % fat, so 0.2 g is the cap.
 
+
+> **Interim portion instruction:** Divide the finished batch into 2 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 2; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **2 cups milk** — fat free / skim, 0 g total fat

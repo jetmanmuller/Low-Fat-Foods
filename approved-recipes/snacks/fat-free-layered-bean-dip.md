@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Snacks — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 8 — ≈ ⅓ cup dip |
-| **One serving is** | 1/8 of the whole batch (≈ 89 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/8 of the finished batch. Weigh the finished batch and divide its weight by 8; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.65 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B2) |
 | **Original source** | `research/agent-B-recipes-computed.md` (branch `arena/481f69e4-low-fat-foods`) |
@@ -32,6 +32,8 @@
 1. Warm the beans and scallions in a covered pan (or microwave) for 2–3 minutes, until steaming, then spread in a small dish. Stir lime into the yogurt and spread on top.
 2. Top with the salsa (jarred, shelf-stable only). Serve with steamed, chilled carrot and green-bean sticks. Raw dippers only if the care team allows washed raw produce; never raw bell pepper.
 
+
+> **Interim portion instruction:** Divide the finished batch into 8 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 8; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **1 can (16 oz / 445 g) fat-free refried beans** — must say FAT FREE and list no lard/oil (e.g. Old El Paso Fat Free, B checked FDC 2778417)

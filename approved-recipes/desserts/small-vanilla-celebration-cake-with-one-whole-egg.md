@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 8 — 1/8 of the recipe |
-| **One serving is** | 1/8 of the whole batch (≈ 38 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/8 of the finished batch. Weigh the finished batch and divide its weight by 8; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.30 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent D (D33, v2), D-v2-03 |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/0df6a083-low-fat-foods/research/agent-D-v2-desserts.json |
@@ -32,6 +32,8 @@
 
 1. Use 50 g liquid whole egg excluding shell, preferably from a pasteurized product; whisk thoroughly with sugar, milk and vanilla. Fold in flour and low-sodium baking powder, transfer to a parchment-lined small baking dish. Bake at 350°F until the center reaches at least 160°F and a clean thermometer confirms it; cool, cut into eight equal pieces. Do not sample raw batter. This is an untested recipe; size and time vary.
 
+
+> **Interim portion instruction:** Divide the finished batch into 8 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 8; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **120 g skim (fat-free) milk** — fat free / skim, 0 g total fat

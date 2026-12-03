@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — 1/4 of the dish |
-| **One serving is** | 1/4 of the whole batch (≈ 120 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the finished batch. Weigh the finished batch and divide its weight by 4; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.82 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent D (D19) |
 | **Original source** | `research/agent-D-additional-dessert-proposals.md` (D19), branch `arena/0df6a083-low-fat-foods` |
@@ -34,6 +34,8 @@
 3. Bake covered in an ungreased dish at 350 °F for 25–35 minutes, until the apple is tender and the filling bubbles all over.
 4. Divide evenly into 4 cups.
 
+
+> **Interim portion instruction:** Divide the finished batch into 4 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 4; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Why it tastes good with so little fat
 
 All the apple-pie flavor (cinnamon, lemon and a glossy thickened filling) with no crust, which is where the fat in pie lives.

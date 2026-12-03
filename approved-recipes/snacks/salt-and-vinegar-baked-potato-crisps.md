@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Snacks — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 3 — ~1 cup crisps (1/3 of batch) |
-| **One serving is** | 1/3 of the whole batch (≈ 110 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/3 of the finished batch. Weigh the finished batch and divide its weight by 3; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.92 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
@@ -30,6 +30,8 @@
 1. Scrub the russets and slice them 1/16 inch thick on a mandoline. Toss with the vinegar and salt and let stand 10 min.
 2. Lay the slices in one layer on parchment-lined sheets (no spray) and bake at 400 °F for 15–25 min, rotating the pans, until golden and crisp. Pull out any thin slices that brown early. Cool on the pan.
 
+
+> **Interim portion instruction:** Divide the finished batch into 3 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 3; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.

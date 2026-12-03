@@ -14,7 +14,7 @@ Glass noodles (cellophane / mung-bean thread) are 0.06 g fat/100 g dry versus 0.
 |---|---|
 | **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 2 — ½ the batch (≈ 1½ cups) |
-| **One serving is** | 1/2 of the whole batch (≈ 210 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/2 of the finished batch. Weigh the finished batch and divide its weight by 2; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 2.60 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent E (auditor) — replacement for C-D5 |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
@@ -36,6 +36,8 @@ Glass noodles (cellophane / mung-bean thread) are 0.06 g fat/100 g dry versus 0.
 2. Simmer the fresh and canned tomatoes with garlic, salt and sugar in a nonstick pan 8–10 minutes until saucy.
 3. Stir the basil into the sauce, then toss the noodles in it over the heat for 1–2 minutes until steaming.
 
+
+> **Interim portion instruction:** Divide the finished batch into 2 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 2; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Why it tastes good with so little fat
 
 Glass noodles soak up the garlicky tomato sauce like angel-hair pasta.

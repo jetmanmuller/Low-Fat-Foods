@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Sides & Salads — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — ~3/4 cup (1/4 of batch) |
-| **One serving is** | 1/4 of the whole batch (≈ 180 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the finished batch. Weigh the finished batch and divide its weight by 4; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.79 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
@@ -32,6 +32,8 @@
 1. Peel and cube the rutabaga. Cube the scrubbed potatoes with their skins on (the audited entry is russet flesh and skin). Boil the rutabaga 10 min, add the potatoes and boil 15 min more, until both are very tender; drain. The cooking water is poured off and not counted (A45).
 2. Heat the skim milk with the pepper and salt until steaming. Mash it into the vegetables.
 
+
+> **Interim portion instruction:** Divide the finished batch into 4 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 4; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **1/2 cup milk** — fat free / skim, 0 g total fat

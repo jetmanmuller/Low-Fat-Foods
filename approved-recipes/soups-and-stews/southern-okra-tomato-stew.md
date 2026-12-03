@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Soups & Stews — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 5 — ~3/4 cup (1/5 of pot) |
-| **One serving is** | 1/5 of the whole batch (≈ 192 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/5 of the finished batch. Weigh the finished batch and divide its weight by 5; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 2.60 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B12/B14, batches 5–6) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
@@ -35,6 +35,8 @@
 1. Water-sauté the onion and garlic with the thyme and pepper in 1/4 cup of the water, 4 min.
 2. Add the frozen okra, tomatoes with their juice, the rest of the water and the salt. Simmer covered 20 min, until the okra is tender.
 
+
+> **Interim portion instruction:** Divide the finished batch into 5 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 5; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **1 can (14.5 oz) tomatoes** — no-salt-added canned tomatoes, 0 g fat, no oil

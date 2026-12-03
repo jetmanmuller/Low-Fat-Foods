@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 3 — 2 crêpes + 1/3 cup berries |
-| **One serving is** | 1/3 of the whole batch (≈ 169 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/3 of the finished batch. Weigh the finished batch and divide its weight by 3; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 2.57 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -37,6 +37,8 @@
 3. Simmer the sliced strawberries with the 30 g (2 Tbsp) water in a small covered pan for 5 minutes, until soft and bubbling. Fill the crêpes with the warm strawberries and dust with powdered sugar.
 4. White flour is 0.98 g/100 g. That is why bread and pancakes are hard: one slice of white bread is about 0.9 g.
 
+
+> **Interim portion instruction:** Divide the finished batch into 3 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 3; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **3/4 cup milk** — fat free / skim, 0 g total fat

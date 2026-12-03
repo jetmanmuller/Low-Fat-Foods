@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 2 — 1 pop |
-| **One serving is** | 1/2 of the whole batch (≈ 128 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/2 of the finished batch. Weigh the finished batch and divide its weight by 2; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.78 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent D (D2) (Recipe 4) |
 | **Original source** | `research/agent-D-original-recipes.md` on branch `arena/0df6a083-low-fat-foods` |
@@ -29,6 +29,8 @@
 1. Mash or blend the peaches with their liquid; fold into the yogurt, leaving streaks.
 2. Divide between 2 ice-pop molds and freeze 4–6 hours. Run molds under warm water to release.
 
+
+> **Interim portion instruction:** Divide the finished batch into 2 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 2; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **one 5.3 oz (150 g) single-serve container Chobani Nonfat Plain Greek yogurt (a container** — Chobani nonfat plain (USDA-analysed 0.24 g/100 g); the container must say it is made with pasteurized milk (check every time; D26). Live-culture yogurt needs the care team's OK

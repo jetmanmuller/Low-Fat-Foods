@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 2 — 1/2 of the recipe |
-| **One serving is** | 1/2 of the whole batch (≈ 232 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/2 of the finished batch. Weigh the finished batch and divide its weight by 2; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.50 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent D (D39/D40/D43/D49, v2), D-v2-S6 |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c8e8ee3/research/agent-D-v2-savory-snacks.json |
@@ -30,6 +30,8 @@
 
 1. Scrub whole unblemished pears under running water, then halve and core; weigh 300 g edible pear. Place pear halves cut-side down in a covered dish and bake at 350°F until tender. Separately simmer commercially packaged pitted dried prunes in the measured water until soft, then mash them; whisk in cocoa and bring the sauce to a simmer. Divide the pear and all sauce evenly into two portions; serve warm.
 
+
+> **Interim portion instruction:** Divide the finished batch into 2 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 2; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **3 g unsweetened cocoa powder** — regular unsweetened cocoa, label 0.5 g fat or less per 1 Tbsp (5 g). Not "high-fat" (22–24 %) cocoa. The audit uses USDA's 13.7 % average; a 0.5 g label allows up to about 15 %.

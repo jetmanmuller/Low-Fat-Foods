@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 12 — 3 kisses |
-| **One serving is** | 1/12 of the whole batch (≈ 28 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/12 of the finished batch. Weigh the finished batch and divide its weight by 12; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.98 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B2) + Agent D (D5) |
 | **Original source** | `research/agent-B-recipes-computed.md` (branch `arena/481f69e4-low-fat-foods`); `research/agent-D-dessert-proposals.md` (branch `arena/0df6a083-low-fat-foods`) |
@@ -34,6 +34,8 @@
 4. Pipe about 36 small kisses. Bake 1½ hours, then leave in the switched-off oven 1 hour to dry completely.
 5. Store airtight. Serving = 3 kisses.
 
+
+> **Interim portion instruction:** Divide the finished batch into 12 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 12; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Why it tastes good with so little fat
 
 Dry and crisp all the way through — bake until fully dry, not chewy inside (food safety, see note).

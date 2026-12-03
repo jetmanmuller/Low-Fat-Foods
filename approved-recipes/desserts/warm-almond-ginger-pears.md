@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — 1/4 of the recipe |
-| **One serving is** | 1/4 of the whole batch (≈ 142 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the finished batch. Weigh the finished batch and divide its weight by 4; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.32 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent D (D33, v2), D-v2-07 |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/0df6a083-low-fat-foods/research/agent-D-v2-desserts.json |
@@ -31,6 +31,8 @@
 
 1. Scrub whole pears and ginger under running water; peel ginger, core and slice pears. Simmer pears, ginger, sugar and water until tender. Add finely chopped dry-roasted almonds and simmer for a few minutes; divide solids and liquid equally.
 
+
+> **Interim portion instruction:** Divide the finished batch into 4 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 4; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Notes
 
 - Proposer's double-check notes: Dry-roasted almonds and their safe storage/handling; nut allergy.

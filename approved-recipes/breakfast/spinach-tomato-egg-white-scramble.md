@@ -14,7 +14,7 @@ Fluffy egg whites with wilted canned spinach, tomato, lime and hot sauce — coo
 |---|---|
 | **Category** | Breakfast — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 2 — ½ of the pan (≈ 1 cup) |
-| **One serving is** | 1/2 of the whole batch (≈ 224 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/2 of the finished batch. Weigh the finished batch and divide its weight by 2; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 2.59 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent C (C2) (Recipe 4) — auditor-revised |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
@@ -41,6 +41,8 @@ Fluffy egg whites with wilted canned spinach, tomato, lime and hot sauce — coo
 3. Pour in the egg whites, lower the heat to medium and stir gently until just set (3–4 minutes; 160 °F).
 4. Stir in the cilantro, lime juice, pepper, salt and hot sauce and keep stirring over the heat for 1 more minute so the herbs and spices are cooked too. Split between two plates.
 
+
+> **Interim portion instruction:** Divide the finished batch into 2 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 2; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Why it tastes good with so little fat
 
 Acid (lime), heat (hot sauce) and herbs make egg whites taste savory instead of bland.

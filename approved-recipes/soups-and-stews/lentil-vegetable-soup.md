@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Soups & Stews — counts as a meal (limit ≤ 3 g) |
 | **Servings** | 7 — ~1 1/4 cups (~280 g) |
-| **One serving is** | 1/7 of the whole batch (≈ 265 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/7 of the finished batch. Weigh the finished batch and divide its weight by 7; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 2.54 g (estimate, rounded down) of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -38,6 +38,8 @@
 2. Add cooked lentils (1/2 cup dry ≈ 1 1/2 cups cooked), tomatoes, water and thyme.
 3. Simmer 20 min; stir in the canned spinach, lemon juice and salt and simmer 3 more minutes, until the canned spinach is fully wilted.
 
+
+> **Interim portion instruction:** Divide the finished batch into 7 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 7; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **1 can (14.5 oz)** — no-salt-added canned tomatoes, 0 g fat, no oil

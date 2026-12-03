@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — 1 pop (¼ of the batch) |
-| **One serving is** | 1/4 of the whole batch (≈ 82 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the finished batch. Weigh the finished batch and divide its weight by 4; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.94 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent D (D16) |
 | **Original source** | Agent D, issue #1 comment D16 |
@@ -30,6 +30,8 @@
 1. Mix the lemon juice with the water. Pour half of it equally into 4 molds and freeze until partly firm.
 2. Stir the rest of the lemon water into the grape juice, divide equally over the 4 molds and freeze solid.
 
+
+> **Interim portion instruction:** Divide the finished batch into 4 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 4; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **160 g (⅔ cup) 100% grape juice** — 100% juice, labelled pasteurized (or shelf-stable bottled), sealed; 0 g fat

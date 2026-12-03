@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Sides & Salads — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 6 — ~3/4 cup (1/6 of batch) |
-| **One serving is** | 1/6 of the whole batch (≈ 170 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/6 of the finished batch. Weigh the finished batch and divide its weight by 6; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.70 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
@@ -36,6 +36,8 @@
 1. Boil the cubed potatoes, adding the celery and onion for the last 3 minutes; drain, spread out and chill quickly.
 2. Simmer the dill in the vinegar for 1 minute and cool. Whisk it with the sour cream, yogurt, mustard and salt, fold in the cooled vegetables, and chill. Eat within 2 days.
 
+
+> **Interim portion instruction:** Divide the finished batch into 6 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 6; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Label checks (when shopping)
 
 - **1/2 cup sour cream** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)

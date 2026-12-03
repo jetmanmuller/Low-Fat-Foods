@@ -12,7 +12,7 @@
 |---|---|
 | **Category** | Soups & Stews — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 4 — 1/4 of the batch (a small side portion) |
-| **One serving is** | 1/4 of the whole batch (≈ 372 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/4 of the finished batch. Weigh the finished batch and divide its weight by 4; divide each separately served component by the same number, and distribute any solids and liquid evenly. Cup sizes and counts are approximate, not measured cooked weights. |
 | **Fat budget left** | 0.63 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent A (A28–A31) |
 | **Original source** | `research/agent-a-international-soup-proposals.md` (A28–A31) and `research/agent-a-cooked-vegetable-variants.md` (A37–A42), branch `arena/68a9e45e-low-fat-foods` |
@@ -36,6 +36,8 @@
 1. Put the 800 g water in a pot with: 200 g raw okra, sliced; 200 g no-salt-added canned tomatoes with juice; 100 g green bell pepper, chopped; 80 g onion, chopped; 100 g celery, chopped; 8 g (3 cloves) garlic, minced; 0.5 g (¼ tsp) dried thyme; 0.5 g (¼ tsp) paprika. Cover, bring to a boil and simmer 20–30 minutes until every vegetable is tender (no oil).
 2. Stir well and divide the whole pot evenly into 4 bowls, giving each an equal share of solids and liquid. These are small side portions, not a complete meal.
 
+
+> **Interim portion instruction:** Divide the finished batch into 4 equal servings. For weight-based portions, weigh the finished batch and serve its weight divided by 4; weigh and divide any separately served components separately. Mix or distribute solids and liquid evenly.
 ## Why it tastes good with so little fat
 
 Okra thickens the broth the way a roux would, without the flour-and-fat base; the holy trinity of onion, celery and pepper does the rest.
