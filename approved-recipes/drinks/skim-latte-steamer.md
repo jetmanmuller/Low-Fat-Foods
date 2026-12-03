@@ -39,13 +39,13 @@
 
 ## Notes
 
-- Coffee (D62): use **paper-filtered drip or pour-over coffee**, which is what the USDA value assumes. Unfiltered coffee (French press, boiled, Turkish, and espresso-style) keeps coffee oils (cafestol) that can raise LDL cholesterol with regular use, and decaf is not exempt. Caffeine, heat and acidity can also bother mouth sores; ask the care team about coffee and caffeine.
+- Coffee (D62): this recipe specifies **paper-filtered drip or pour-over coffee**. The fat figure uses USDA 14209 (brewed coffee, brewing method not stated) as a generic stand-in (A95). Unfiltered coffee (French press, boiled, Turkish, and espresso-style) keeps coffee oils (cafestol) that can raise LDL cholesterol with regular use, and decaf is not exempt. Caffeine, heat and acidity can also bother mouth sores; ask the care team about coffee and caffeine.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 1/2 cup brewed coffee (120 g) — cholesterol: unfiltered coffee (French press, boiled, Turkish, espresso-style) keeps coffee oils (cafestol) that can raise LDL cholesterol, decaf included; the audit assumes paper-filtered drip coffee; ask the care team about coffee and caffeine (D62)
+- 1/2 cup brewed coffee (120 g) — cholesterol: unfiltered coffee (French press, boiled, Turkish, espresso-style) keeps coffee oils (cafestol) that can raise LDL cholesterol, decaf included; these recipes specify paper-filtered coffee and use 14209 (method not stated) as a generic fat stand-in; ask the care team about coffee and caffeine (D62)
 
 Handling:
 
