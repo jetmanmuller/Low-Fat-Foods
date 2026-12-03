@@ -3,7 +3,7 @@
     "id": "cumin-lentil-rice-vegetable-stew",
     "name": "Cumin lentil-rice vegetable stew",
     "group": "updated_v2",
-    "category": "meal",
+    "category": "mains",
     "serves": 1,
     "serving": "entire recipe; no extras",
     "clinical_status": "PRELIMINARY-review-with-oncology-team",
@@ -68,13 +68,14 @@
     "estimated_total_fat_g_per_serving": 2.0454,
     "estimated_saturated_fat_g_per_serving": 0.3821,
     "estimated_cholesterol_mg_per_serving": 0.0,
-    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
+    "course": "meal"
   },
   {
     "id": "white-bean-tomato-zucchini-pasta",
     "name": "White bean tomato-zucchini pasta",
     "group": "updated_v2",
-    "category": "meal",
+    "category": "mains",
     "serves": 1,
     "serving": "entire recipe; no extras",
     "clinical_status": "PRELIMINARY-review-with-oncology-team",
@@ -126,13 +127,14 @@
     "estimated_total_fat_g_per_serving": 2.061,
     "estimated_saturated_fat_g_per_serving": 0.4281,
     "estimated_cholesterol_mg_per_serving": 0.0,
-    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
+    "course": "meal"
   },
   {
     "id": "chicken-rice-vegetables",
     "name": "Chicken rice and vegetables",
     "group": "updated_v2",
-    "category": "meal",
+    "category": "mains",
     "serves": 1,
     "serving": "entire recipe; no extras",
     "clinical_status": "PRELIMINARY-review-with-oncology-team",
@@ -178,13 +180,14 @@
     "estimated_total_fat_g_per_serving": 2.796,
     "estimated_saturated_fat_g_per_serving": 0.5409,
     "estimated_cholesterol_mg_per_serving": 44.8,
-    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
+    "course": "meal"
   },
   {
     "id": "cod-potato-zucchini",
     "name": "Cod, potatoes and zucchini",
     "group": "updated_v2",
-    "category": "meal",
+    "category": "mains",
     "serves": 1,
     "serving": "entire recipe; no extras",
     "clinical_status": "PRELIMINARY-review-with-oncology-team",
@@ -236,13 +239,14 @@
     "estimated_total_fat_g_per_serving": 1.625,
     "estimated_saturated_fat_g_per_serving": 0.3685,
     "estimated_cholesterol_mg_per_serving": 64.5,
-    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
+    "course": "meal"
   },
   {
     "id": "apple-cinnamon-oats-skim-milk",
     "name": "Apple-cinnamon oats with skim milk",
     "group": "updated_v2",
-    "category": "meal",
+    "category": "breakfast",
     "serves": 1,
     "serving": "entire recipe; no extras",
     "clinical_status": "PRELIMINARY-review-with-oncology-team",
@@ -288,13 +292,14 @@
     "estimated_total_fat_g_per_serving": 2.2897,
     "estimated_saturated_fat_g_per_serving": 0.474,
     "estimated_cholesterol_mg_per_serving": 4.0,
-    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
+    "course": "meal"
   },
   {
     "id": "black-bean-potato-tomato-chili-rice",
     "name": "Black bean potato tomato chili with rice",
     "group": "updated_v2",
-    "category": "meal",
+    "category": "mains",
     "serves": 1,
     "serving": "entire recipe; no extras",
     "clinical_status": "PRELIMINARY-review-with-oncology-team",
@@ -353,13 +358,14 @@
     "estimated_total_fat_g_per_serving": 2.0543,
     "estimated_saturated_fat_g_per_serving": 0.4624,
     "estimated_cholesterol_mg_per_serving": 0.0,
-    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
+    "course": "meal"
   },
   {
     "id": "peach-cinnamon-yogurt",
     "name": "Peach-cinnamon yogurt cup",
     "group": "updated_v2",
-    "category": "snack",
+    "category": "snacks",
     "serves": 1,
     "serving": "entire recipe; no extras",
     "clinical_status": "PRELIMINARY-review-with-oncology-team",
@@ -393,13 +399,14 @@
     "estimated_total_fat_g_per_serving": 0.3535,
     "estimated_saturated_fat_g_per_serving": 0.2039,
     "estimated_cholesterol_mg_per_serving": 3.4,
-    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
+    "course": "snack"
   },
   {
     "id": "warm-apple-and-milk",
     "name": "Warm apple and milk",
     "group": "updated_v2",
-    "category": "snack",
+    "category": "snacks",
     "serves": 1,
     "serving": "entire recipe; no extras",
     "clinical_status": "PRELIMINARY-review-with-oncology-team",
@@ -438,13 +445,14 @@
     "estimated_total_fat_g_per_serving": 0.4057,
     "estimated_saturated_fat_g_per_serving": 0.1186,
     "estimated_cholesterol_mg_per_serving": 2.4,
-    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
+    "course": "snack"
   },
   {
     "id": "egg-white-potato-tomato-bowl",
     "name": "Egg-white potato tomato bowl",
     "group": "updated_v2",
-    "category": "snack",
+    "category": "snacks",
     "serves": 1,
     "serving": "entire recipe; no extras",
     "clinical_status": "PRELIMINARY-review-with-oncology-team",
@@ -484,13 +492,14 @@
     "estimated_total_fat_g_per_serving": 0.59,
     "estimated_saturated_fat_g_per_serving": 0.0655,
     "estimated_cholesterol_mg_per_serving": 0.0,
-    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
+    "course": "snack"
   },
   {
     "id": "tuna-tomato-potato-zucchini",
     "name": "Tuna tomato potato zucchini plate",
     "group": "updated_v2",
-    "category": "meal",
+    "category": "mains",
     "serves": 1,
     "serving": "entire recipe; no extras",
     "clinical_status": "PRELIMINARY-review-with-oncology-team",
@@ -542,13 +551,14 @@
     "estimated_total_fat_g_per_serving": 2.869,
     "estimated_saturated_fat_g_per_serving": 0.5544,
     "estimated_cholesterol_mg_per_serving": 36.0,
-    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
+    "course": "meal"
   },
   {
     "id": "tilapia-sweet-potato-tomato",
     "name": "Tilapia sweet potato tomato bowl",
     "group": "updated_v2",
-    "category": "meal",
+    "category": "mains",
     "serves": 1,
     "serving": "entire recipe; no extras",
     "clinical_status": "PRELIMINARY-review-with-oncology-team",
@@ -600,13 +610,14 @@
     "estimated_total_fat_g_per_serving": 2.461,
     "estimated_saturated_fat_g_per_serving": 0.7827,
     "estimated_cholesterol_mg_per_serving": 55.0,
-    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
+    "course": "meal"
   },
   {
     "id": "tuna-tomato-zucchini-pasta",
     "name": "Tuna tomato zucchini pasta",
     "group": "updated_v2",
-    "category": "meal",
+    "category": "mains",
     "serves": 1,
     "serving": "entire recipe; no extras",
     "clinical_status": "PRELIMINARY-review-with-oncology-team",
@@ -658,13 +669,14 @@
     "estimated_total_fat_g_per_serving": 2.8875,
     "estimated_saturated_fat_g_per_serving": 0.5684,
     "estimated_cholesterol_mg_per_serving": 36.0,
-    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
+    "course": "meal"
   },
   {
     "id": "white-bean-cumin-rice",
     "name": "White bean cumin rice with tomato",
     "group": "updated_v2",
-    "category": "meal",
+    "category": "mains",
     "serves": 1,
     "serving": "entire recipe; no extras",
     "clinical_status": "PRELIMINARY-review-with-oncology-team",
@@ -722,13 +734,14 @@
     "estimated_total_fat_g_per_serving": 2.4196,
     "estimated_saturated_fat_g_per_serving": 0.4842,
     "estimated_cholesterol_mg_per_serving": 0.0,
-    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
+    "course": "meal"
   },
   {
     "id": "chicken-lentil-tomato-soup",
     "name": "Chicken lentil tomato soup",
     "group": "updated_v2",
-    "category": "meal",
+    "category": "mains",
     "serves": 1,
     "serving": "entire recipe; no extras",
     "clinical_status": "PRELIMINARY-review-with-oncology-team",
@@ -787,13 +800,14 @@
     "estimated_total_fat_g_per_serving": 2.685,
     "estimated_saturated_fat_g_per_serving": 0.4703,
     "estimated_cholesterol_mg_per_serving": 38.4,
-    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
+    "course": "meal"
   },
   {
     "id": "tofu-vegetable-rice-bowl",
     "name": "Tofu vegetable rice bowl",
     "group": "updated_v2",
-    "category": "meal",
+    "category": "mains",
     "serves": 1,
     "serving": "entire recipe; no extras",
     "clinical_status": "PRELIMINARY-review-with-oncology-team",
@@ -845,6 +859,7 @@
     "estimated_total_fat_g_per_serving": 2.723,
     "estimated_saturated_fat_g_per_serving": 0.4661,
     "estimated_cholesterol_mg_per_serving": 0.0,
-    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions"
+    "source": "USDA SR28 generic proxy; not product assay; dry/raw input basis, no substitutions",
+    "course": "meal"
   }
 ]

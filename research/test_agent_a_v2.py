@@ -22,7 +22,8 @@ class CandidateDataTests(unittest.TestCase):
         self.assertEqual(len(self.recipes), len({r['id'] for r in self.recipes}))
         for r in self.recipes:
             with self.subTest(recipe=r['id']):
-                self.assertIn(r['category'], {'meal', 'snack'})
+                self.assertIn(r['course'], {'meal', 'snack'})
+                self.assertIn(r['category'], {'mains', 'breakfast', 'snacks'})
                 self.assertGreater(r['serves'], 0)
                 self.assertTrue(r['double_check'])
                 self.assertTrue(r['method'])
@@ -48,7 +49,7 @@ class CandidateDataTests(unittest.TestCase):
                     else:
                         self.assertAlmostEqual(r[output], expected, delta=0.000051)
                 self.assertLessEqual(r['estimated_total_fat_g_per_serving'],
-                                     3.0 if r['category'] == 'meal' else 1.0)
+                                     3.0 if r['course'] == 'meal' else 1.0)
 
 
 if __name__ == '__main__':
