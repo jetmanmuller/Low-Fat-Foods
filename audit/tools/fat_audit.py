@@ -744,20 +744,29 @@ def v2_status(r):
     return f"✖ still over: {f:.2f} > {r.limit():g} g"
 
 
+def _is_v2_batch(r):
+    m = _re.match(r"batch(\d+)", getattr(r, "_batch", "") or "")
+    return bool(m) and int(m.group(1)) >= 9
+
+
 def render_rejections(rejected, approved):
     by_slug = {r.slug: r for r in approved}
     out = [
         "# Rejection Log",
         "",
-        "Recipes submitted by the swarm that **failed** Agent E's audit *as submitted* under **Standard v1** "
+        "The first table lists recipes that **failed** Agent E's audit *as submitted* under **Standard v1** "
         "(< 0.5 g fat per serving and no fat-containing ingredient types). Where possible the auditor produced a corrected "
         "version that passes. Follow the link. The last column re-checks each submission against the user's **v2** limits "
-        "(2026-12-03: at most 3 g per meal, at most 1 g per snack/dessert/side).",
+        "(2026-12-03: at most 3 g per meal, at most 1 g per snack/dessert/side). Recipes rejected under v2 are in their own "
+        "table below.",
         "",
         "| Submitted recipe | From | Computed fat / serving | Reason(s) under v1 | Fixed version | Under v2 |",
         "|---|---|---:|---|---|---|",
     ]
+    v2_rej = [r for r in rejected if _is_v2_batch(r)]
     for r in rejected:
+        if r in v2_rej:
+            continue
         t = r.totals()
         reasons = list(r.reject_reasons)
         for i in r.ingredients:
@@ -777,6 +786,20 @@ def render_rejections(rejected, approved):
         elif r.fixed_by:
             fix = r.fixed_by
         out.append(f"| {r.title} | {r.origin} | {g(t['fat'])} g | {'<br>'.join(reasons)} | {fix or '—'} | {v2_status(r)} |")
+    if v2_rej:
+        out += ["", "## Rejected under Standard v2 (≤ 3 g per meal, ≤ 1 g per snack/side; screened basis)", "",
+                "| Submitted recipe | From | Screened fat / serving (as listed) | Reason | Fixed version |",
+                "|---|---|---:|---|---|"]
+        for r in v2_rej:
+            fix = ""
+            if r.fixed_by and r.fixed_by in by_slug:
+                fx = by_slug[r.fixed_by]
+                fix = f"[{fx.title}](../approved-recipes/{fx.category}/{fx.slug}.md) — {fx.screened_fat():.2f} g"
+            elif r.fixed_by:
+                fix = r.fixed_by
+            why = list(r.reject_reasons) or [f"{r.screened_fat():.3f} g > {r.limit():g} g"]
+            out.append(f"| {r.title} | {r.origin} | {r.screened_fat():.3f} g ({r.totals()['fat']:.3f} g) | "
+                       f"{'<br>'.join(why)} | {fix or '—'} |")
     if EXTERNAL:
         out += ["", "### Also rejected — computed by the submitting agent with the same SR28 data and confirmed by E", "",
                 "| Submitted recipe | From | Reported fat / serving | Reason | Fixed version / alternative |",
