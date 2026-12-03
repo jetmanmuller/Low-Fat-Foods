@@ -1,0 +1,75 @@
+# Tuna Tomato Zucchini Pasta
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.917 g total fat** per serving (cooked/dry cross-check; as-listed basis 2.510 g) · saturated fat 0.50 g · cholesterol 36.0 mg
+
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+
+> ⚠️ **Near the limit** (2.917 of 3 g). Measure portions and add nothing extra.
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
+| **Servings** | 1 — entire recipe; no extras |
+| **One serving is** | 1/1 of the whole batch (≈ 535 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.08 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Proposed by** | Agent A (A51–A53, v2), tuna-tomato-zucchini-pasta |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/68a9e45e-low-fat-foods/research/data/agent-a-v2-recipes.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 100 g canned light tuna in water (38%), 50 g dry pasta (30%), 180 g canned tomatoes in juice (18%) |
+
+## Ingredients
+
+- 100 g canned light tuna in water, drained 🟡
+- 50 g dry pasta
+- 180 g canned tomatoes in juice, no salt added
+- 100 g zucchini (raw weight)
+- 5 g garlic, peeled
+- 100 g water
+
+## Method
+
+1. Cook pasta in separate preparation water and drain. Simmer canned tomato, diced zucchini and garlic with 100 g measured sauce water until tender. Add drained tuna, heat through, and toss all with pasta.
+
+## Label checks (when shopping)
+
+- **180 g canned tomatoes in juice** — no-salt-added canned tomatoes, 0 g fat, no oil
+
+## Auditor changes vs. the submitted version
+
+- Dry pasta cut from 75 g to 50 g. At 75 g the recipe is 3.499 g when the pasta is also counted at the SR28 cooked value (75 g dry ≈ 187 g cooked × 0.93 g/100 g). 50 g gives 2.918 g on that stricter basis.
+
+## Notes
+
+- Proposer's double-check notes: canned tuna mercury, sodium and actual fat · near 3 g; use unrounded product data
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 100 g canned light tuna in water, drained — other ingredient: fish adds cholesterol; canned light tuna — ask the care team about mercury and sodium
+
+Handling:
+
+- **Canned tuna:** intact, undented can; heat it through in the dish; refrigerate any opened leftovers in a covered container and use within 2 days.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 100 g canned light tuna in water, drained | 100.0 | Fish, tuna, light, canned in water, drained solids (`15121`) | 0.96 | 0.960 |
+| 50 g dry pasta | 50.0 | Pasta, dry, enriched (`20120`) | 1.51 | 0.755 |
+| 180 g canned tomatoes in juice, no salt added | 180.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.450 |
+| 100 g zucchini (raw weight) | 100.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.320 |
+| 5 g garlic, peeled | 5.0 | Garlic, raw (`11215`) | 0.50 | 0.025 |
+| 100 g water | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **535** | | | **2.510** |
+| **Per serving (÷ 1)** | **≈ 535** | | | **2.510** |
+
+**Cooked/dry cross-check:** 2.917 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

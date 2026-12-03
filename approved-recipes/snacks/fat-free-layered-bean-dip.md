@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.340 g total fat** per serving · saturated fat 0.07 g · cholesterol 0.7 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -21,7 +21,7 @@
 
 - 1 can (16 oz / 445 g) fat-free refried beans
 - 1/2 cup salsa
-- 1/2 cup plain nonfat Greek yogurt
+- 1/2 cup plain nonfat Greek yogurt 🟡
 - 2 Tbsp sliced scallions 🟡
 - 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed)
 
@@ -49,6 +49,7 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
+- 1/2 cup plain nonfat Greek yogurt — other ingredient: live-culture yogurt is restricted by some neutropenia diets
 - 2 Tbsp sliced scallions — borderline produce: remove the outer layer and rinse; leafy tops are hard to scrub
 
 Handling:

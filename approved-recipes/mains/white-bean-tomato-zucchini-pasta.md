@@ -1,0 +1,64 @@
+# White Bean Tomato-Zucchini Pasta
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.550 g total fat** per serving (cooked/dry cross-check; as-listed basis 2.061 g) · saturated fat 0.43 g · cholesterol 0.0 mg
+
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
+
+> ⚠️ **Near the limit** (2.550 of 3 g). Measure portions and add nothing extra.
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
+| **Servings** | 1 — entire recipe; no extras |
+| **One serving is** | 1/1 of the whole batch (≈ 575 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.45 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Proposed by** | Agent A (A51–A53, v2), white-bean-tomato-zucchini-pasta |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/68a9e45e-low-fat-foods/research/data/agent-a-v2-recipes.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 60 g dry pasta (44%), 60 g dry white beans (25%), 100 g zucchini (raw weight) (16%) |
+
+## Ingredients
+
+- 60 g dry white beans
+- 60 g dry pasta
+- 150 g tomato
+- 100 g zucchini (raw weight)
+- 5 g garlic, peeled
+- 200 g water
+
+## Method
+
+1. Soak beans, discard water and boil in fresh preparation water until tender; cook and drain pasta separately. Simmer chopped vegetables and garlic in 200 g measured sauce water until tender, add all beans and pasta, heat through.
+
+## Notes
+
+- Proposer's double-check notes: dry beans and their fiber · garlic
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
+
+Handling:
+
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 60 g dry white beans | 60.0 | Beans, white, mature seeds, raw (`16049`) | 0.85 | 0.510 |
+| 60 g dry pasta | 60.0 | Pasta, dry, enriched (`20120`) | 1.51 | 0.906 |
+| 150 g tomato | 150.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.300 |
+| 100 g zucchini (raw weight) | 100.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.320 |
+| 5 g garlic, peeled | 5.0 | Garlic, raw (`11215`) | 0.50 | 0.025 |
+| 200 g water | 200.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **575** | | | **2.061** |
+| **Per serving (÷ 1)** | **≈ 575** | | | **2.061** |
+
+**Cooked/dry cross-check:** 2.550 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

@@ -2,7 +2,7 @@
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.419 g total fat** per serving (dry-basis cross-check; cooked basis 0.394 g) · saturated fat 0.08 g · cholesterol 0.0 mg
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **0.419 g total fat** per serving (cooked/dry cross-check; as-listed basis 0.394 g) · saturated fat 0.08 g · cholesterol 0.0 mg
 
 **Food rules:** ✅ every ingredient is allowed under the user's rules.
 
@@ -71,6 +71,6 @@ Handling:
 | **Whole batch** | **1698** | | | **1.577** |
 | **Per serving (÷ 4)** | **≈ 425** | | | **0.394** |
 
-**Dry-basis cross-check:** 0.419 g per serving when each cooked legume, couscous, soba or rice noodle is counted at the higher of its cooked USDA value or its dry USDA value ÷ cooking yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). USDA's cooked and dry entries don't always agree, so a recipe must pass on both bases.
+**Cooked/dry cross-check:** 0.419 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 
 > **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

@@ -1,0 +1,67 @@
+# Garlic-Paprika Potato Wedges with Counted Tomato Dip
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.380 g total fat** per serving · saturated fat 0.08 g · cholesterol 0.0 mg
+
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
+
+| | |
+|---|---|
+| **Category** | Sides & Salads — counts as a snack / dessert / side (limit ≤ 1 g) |
+| **Servings** | 1 — 1 portion (whole recipe) |
+| **One serving is** | 1/1 of the whole batch (≈ 279 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.62 g of this snack / dessert / side's 1 g |
+| **Proposed by** | Agent C (C23, v7), C7-S4 |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/73aab475-low-fat-foods/recipes/agent-C-v7-current-rules.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 180 g whole potato with skin (43%), 60 g no-salt canned tomatoes WITH juice (39%), 0.5 g paprika (17%) |
+
+## Ingredients
+
+- 180 g whole potato with skin, RAW edible weight
+- 60 g no-salt canned tomatoes WITH juice
+- 0.5 g paprika
+- 0.5 g garlic powder
+- 5 g cider vinegar
+- 3 g white sugar
+- 30 g water retained in dip
+
+## Method
+
+1. Scrub whole potato before weighing/cutting 180 g RAW wedges. Steam in extra potable preparation water until just tender; discard steaming water. Place on parchment with measured paprika and garlic powder and bake at 400°F (205°C) until fully tender and edges dry, about 15–25 minutes; no oil/spray or seasoning afterward.
+2. Simmer canned tomatoes INCLUDING juice with listed water, vinegar and sugar until thick enough to dip. Eat ALL wedges with ALL dip as one snack; no extra ketchup. Untested texture will differ from fried chips.
+
+## Label checks (when shopping)
+
+- **60 g no-salt canned tomatoes WITH juice** — no-salt-added canned tomatoes, 0 g fat, no oil
+
+## Notes
+
+- Proposer's double-check notes: Packaged DRIED basil, parsley, dill, mint, thyme, rosemary, cumin, paprika, cinnamon, garlic/onion powders and black pepper
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
+
+Handling:
+
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 180 g whole potato with skin, RAW edible weight | 180.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.162 |
+| 60 g no-salt canned tomatoes WITH juice | 60.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.150 |
+| 0.5 g paprika | 0.5 | Spices, paprika (`02028`) | 12.89 | 0.064 |
+| 0.5 g garlic powder | 0.5 | Spices, garlic powder (`02020`) | 0.73 | 0.004 |
+| 5 g cider vinegar | 5.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
+| 3 g white sugar | 3.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 30 g water retained in dip | 30.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **279** | | | **0.380** |
+| **Per serving (÷ 1)** | **≈ 279** | | | **0.380** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

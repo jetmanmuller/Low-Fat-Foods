@@ -17,6 +17,7 @@ Recipes submitted by the swarm that **failed** Agent E's audit *as submitted* un
 | Rice-Noodle Vegetable Stir-Fry (B, 4 cups noodles) | Agent B (B2) | 0.67 g | Noodle portion (1 cup each) + 5 vegetables.<br>⛔ 1/4 cup vegetable broth: hard-banned ingredient type: broth / stock (use water) (USDA: Soup, vegetable broth, ready to serve)<br>Computed 0.67 g/serving ≥ 0.50 g (top: 4 cups cooked rice noodles (53%), 1 cup carrot strips (11%), 2 cups bok choy (11%)) | [Rice-Noodle Vegetable Stir-Fry](../approved-recipes/mains/rice-noodle-vegetable-stir-fry.md) — 0.46 g | ✔ would pass v2 (0.72 ≤ 3 g as a meal); the approved fixed version is kept |
 | Loaded Baked Potato (B, with broccoli + generic Greek yogurt) | Agent B (B2) | 0.75 g | 0.75 g as submitted.<br>⛔ 1/4 cup salsa: some jarred salsas contain oil; allowed only with label condition containing one of ('no oil', '0 g fat')<br>Computed 0.75 g/serving ≥ 0.50 g (top: 1 medium baked potato (30%), 1/4 cup nonfat Greek yogurt (30%), 1/2 cup broccoli (22%)) | [Loaded Baked Potato (no butter, no cheese)](../approved-recipes/mains/loaded-baked-potato.md) — 0.45 g | ✖ still fails: not-easy-to-scrub produce (1/2 cup broccoli) |
 | Cream of Wheat Berry Bowl (B) | Agent B (B2) | 1.02 g | Cream of Wheat itself is 0.21 g/100 g; 1 cup = 0.53 g before toppings.<br>Computed 1.02 g/serving ≥ 0.50 g (top: 1 cup cooked Cream of Wheat (52%), 1/2 cup blueberries (24%), 1/2 banana (19%)) | [Cream of Rice with Peaches & Cinnamon](../approved-recipes/breakfast/cream-of-rice-peach-bowl.md) — 0.37 g | ✖ still fails: not-easy-to-scrub produce (1/2 cup blueberries) |
+| Tuna Tomato Zucchini Pasta | Agent A (A51–A53, v2), tuna-tomato-zucchini-pasta | 2.89 g | 3.499 g > 3 g on the cooked-pasta basis: 75 g dry pasta counts as 1.744 g using the SR28 cooked entry × 2.5 yield, versus 1.133 g on the dry entry. As submitted (dry basis only) it was 2.888 g.<br>⛔ 100 g canned light tuna in water: USDA food group 15 (fish / shellfish) is hard-banned<br>Computed 2.89 g/serving ≥ 0.50 g (top: 75 g dry pasta (39%), 100 g canned light tuna in water (33%), 180 g canned tomatoes in juice (16%)) | [Tuna Tomato Zucchini Pasta](../approved-recipes/mains/tuna-tomato-zucchini-pasta.md) — 2.92 g | ✖ still over: 3.50 > 3 g |
 
 ### Also rejected — computed by the submitting agent with the same SR28 data and confirmed by E
 
@@ -154,7 +155,7 @@ Servings as submitted: 4 (1 bowl)
 | **Whole batch** | **1649** | | | **2.023** |
 | **Per serving (÷ 4)** | **≈ 412** | | | **0.506** |
 
-**Dry-basis cross-check:** 0.506 g per serving when each cooked legume, couscous, soba or rice noodle is counted at the higher of its cooked USDA value or its dry USDA value ÷ cooking yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). USDA's cooked and dry entries don't always agree, so a recipe must pass on both bases.
+**Cooked/dry cross-check:** 0.506 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 
 ### Mushroom-Broccoli Potato Bowl (C-D3 as submitted)
 
@@ -230,7 +231,7 @@ Servings as submitted: 4 (¼ batch)
 | **Whole batch** | **1313** | | | **2.662** |
 | **Per serving (÷ 4)** | **≈ 328** | | | **0.665** |
 
-**Dry-basis cross-check:** 0.724 g per serving when each cooked legume, couscous, soba or rice noodle is counted at the higher of its cooked USDA value or its dry USDA value ÷ cooking yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). USDA's cooked and dry entries don't always agree, so a recipe must pass on both bases.
+**Cooked/dry cross-check:** 0.724 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
 
 ### Loaded Baked Potato (B, with broccoli + generic Greek yogurt)
 
@@ -261,3 +262,23 @@ Servings as submitted: 1 (1 bowl)
 | 1/4 tsp cinnamon | 0.7 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.008 |
 | **Whole batch** | **446** | | | **1.023** |
 | **Per serving (÷ 1)** | **≈ 446** | | | **1.023** |
+
+### Tuna Tomato Zucchini Pasta
+
+From: Agent A (A51–A53, v2), tuna-tomato-zucchini-pasta · Source: https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/68a9e45e-low-fat-foods/research/data/agent-a-v2-recipes.json
+Servings as submitted: 1 (entire recipe; no extras)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 100 g canned light tuna in water, drained | 100.0 | Fish, tuna, light, canned in water, drained solids (`15121`) | 0.96 | 0.960 |
+| 75 g dry pasta | 75.0 | Pasta, dry, enriched (`20120`) | 1.51 | 1.133 |
+| 180 g canned tomatoes in juice, no salt added | 180.0 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added (`11885`) | 0.25 | 0.450 |
+| 100 g zucchini (raw weight) | 100.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.320 |
+| 5 g garlic, peeled | 5.0 | Garlic, raw (`11215`) | 0.50 | 0.025 |
+| 100 g water | 100.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **560** | | | **2.888** |
+| **Per serving (÷ 1)** | **≈ 560** | | | **2.888** |
+
+**Cooked/dry cross-check:** 3.499 g per serving when every grain or legume is counted on both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield (beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases.
+
+- Proposer's double-check notes: canned tuna mercury, sodium and actual fat · near 3 g; use unrounded product data

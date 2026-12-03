@@ -140,6 +140,17 @@ LEGUME_DRY = {
     "20134": ("20133", 2.4),    # rice noodles — no SR28 yield; 2.4 assumed (lower yield = more conservative)
 }
 
+# Forward direction (v2, C23): a DRY input is also counted at its SR28 cooked value x yield, because for some
+# grains the separate cooked analysis implies more fat than the dry one (pasta 1.51 dry vs 0.93 x 2.5 = 2.33).
+DRY_TO_COOKED = {
+    "20120": ("20121", 2.5),    # dry pasta: 2 oz dry -> ~1 cup (140 g) cooked (C23 assumption)
+    "20044": ("20045", 3.0),    # long-grain rice: 1 cup dry -> ~3 cups cooked (package convention)
+    "08120": ("08121", 5.78),   # oats: 1/2 cup dry (40.5 g) -> 1 cup cooked (234 g), SR28 household weights
+    "20028": ("20029", 3.03),   # couscous, from the SR28 household weights (see above)
+    "16069": ("16070", DRY_YIELD), "16049": ("16050", DRY_YIELD), "16014": ("16015", DRY_YIELD),
+    "16001": ("16002", DRY_YIELD), "16032": ("16033", DRY_YIELD), "16027": ("16028", DRY_YIELD),
+}
+
 CONDITIONAL_NDB = {
     "06971": ("standard Worcestershire sauce contains anchovies (fish)", ("fish-free", "vegan")),
     "06164": ("some jarred salsas contain oil", ("no oil", "0 g fat")),
@@ -292,7 +303,7 @@ class Recipe:
         """Per-serving fat if every cooked legume is counted at max(cooked value, dry value / DRY_YIELD).
         USDA's cooked and dry legume entries are separate analyses that don't always agree (adzuki: cooked 0.10,
         dry 0.53 ≈ 0.22 per 100 g cooked) — E5/E6 ruling: a recipe must pass on BOTH bases. None if no legumes."""
-        if not any(i.ndb in LEGUME_DRY for i in self.ingredients):
+        if not any(i.ndb in LEGUME_DRY or i.ndb in DRY_TO_COOKED for i in self.ingredients):
             return None
         fat = 0.0
         for i in self.ingredients:
@@ -301,6 +312,9 @@ class Recipe:
             if i.ndb in LEGUME_DRY:
                 dry_ndb, yld = LEGUME_DRY[i.ndb]
                 f = max(f, i.grams * usda()[dry_ndb]["fat"] / 100.0 / yld)
+            elif i.ndb in DRY_TO_COOKED:
+                ck_ndb, yld = DRY_TO_COOKED[i.ndb]
+                f = max(f, i.grams * yld * usda()[ck_ndb]["fat"] / 100.0)
             fat += f
         return fat / float(self.servings)
 
@@ -524,10 +538,11 @@ def ingredient_table(r: Recipe):
                  f"| **≈ {g(t['g'], 0)}** | | | **{g(t['fat'], 3)}** |")
     d = r.legume_dry_basis_fat()
     if d is not None:
-        lines += ["", f"**Dry-basis cross-check:** {g(d, 3)} g per serving when each cooked legume, couscous, soba or "
-                      f"rice noodle is counted at the higher of its cooked USDA value or its dry USDA value ÷ cooking yield "
-                      f"(beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). USDA's cooked and dry entries "
-                      f"don't always agree, so a recipe must pass on both bases."]
+        lines += ["", f"**Cooked/dry cross-check:** {g(d, 3)} g per serving when every grain or legume is counted on "
+                      f"both USDA bases and the higher one is kept. A cooked item is also counted at its dry value ÷ yield "
+                      f"(beans/lentils 2.4, couscous 3.03, soba 2.0, rice noodles 2.4). A dry item is also counted at its "
+                      f"cooked value × yield (pasta 2.5, rice 3.0, oats 5.78, couscous 3.03, beans/lentils 2.4). USDA's cooked "
+                      f"and dry entries are separate analyses that don't always agree, so a recipe must pass on both bases."]
     return "\n".join(lines)
 
 
@@ -563,7 +578,7 @@ def render_recipe(r: Recipe):
                   f"🟡 allowed, but {len(checks)} item(s) are on the user's double-check list (see below)")
     out = [f"# {r.title}", "", rules_v2.BANNER.format(rel="../../"), "",
            f"**Fat:** {badge(v, r)} — estimated **{sf:.3f} g total fat** per serving"
-           + (f" (dry-basis cross-check; cooked basis {t['fat']:.3f} g)" if sf > t["fat"] + 0.0005 else "")
+           + (f" (cooked/dry cross-check; as-listed basis {t['fat']:.3f} g)" if sf > t["fat"] + 0.0005 else "")
            + f" · saturated fat {g(t['sat'], 2)} g · cholesterol "
            f"{(g(t['chol'], 1) + ' mg') if t['chol'] is not None else 'not listed in USDA for every ingredient'}", "",
            f"**Food rules:** {rules_line}.", ""]

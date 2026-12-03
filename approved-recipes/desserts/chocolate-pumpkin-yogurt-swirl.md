@@ -1,0 +1,65 @@
+# Chocolate Pumpkin Yogurt Swirl
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.522 g total fat** per serving · saturated fat 0.30 g · cholesterol 1.2 mg
+
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+
+| | |
+|---|---|
+| **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
+| **Servings** | 4 — 1/4 of the recipe |
+| **One serving is** | 1/4 of the whole batch (≈ 126 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.48 g of this snack / dessert / side's 1 g |
+| **Proposed by** | Agent D (D33, v2), D-v2-04 |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/0df6a083-low-fat-foods/research/agent-D-v2-desserts.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 8 g unsweetened cocoa powder (52%), 200 g canned pumpkin (27%), 240 g plain skim yogurt (21%) |
+
+## Ingredients
+
+- 200 g canned pumpkin, no salt
+- 240 g plain skim yogurt 🟡
+- 8 g unsweetened cocoa powder
+- 16 g granulated sugar
+- 40 g water
+
+## Method
+
+1. Whisk cocoa, sugar and measured water into canned plain pumpkin; heat to a simmer while stirring and simmer 2 minutes. Cool promptly in a shallow container under refrigeration; fold in commercial plain skim-milk yogurt made from pasteurized milk and divide equally. Do not add toppings.
+
+## Label checks (when shopping)
+
+- **240 g plain skim yogurt** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+
+## Notes
+
+- Proposer's double-check notes: Live-culture yogurt, despite pasteurized milk: confirm with oncology team; use a refrigerated, intact labeled product.
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 240 g plain skim yogurt — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+
+Handling:
+
+- **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 200 g canned pumpkin, no salt | 200.0 | Pumpkin, canned, without salt (`11424`) | 0.28 | 0.560 |
+| 240 g plain skim yogurt | 240.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.432 |
+| 8 g unsweetened cocoa powder | 8.0 | Cocoa, dry powder, unsweetened (`19165`) | 13.70 | 1.096 |
+| 16 g granulated sugar | 16.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 40 g water | 40.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **504** | | | **2.088** |
+| **Per serving (÷ 4)** | **≈ 126** | | | **0.522** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

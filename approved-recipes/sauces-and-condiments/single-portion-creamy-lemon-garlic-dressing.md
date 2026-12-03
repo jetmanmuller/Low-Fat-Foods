@@ -1,0 +1,73 @@
+# Single-Portion Creamy Lemon-Garlic Dressing
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.067 g total fat** per serving · saturated fat 0.04 g · cholesterol 0.7 mg
+
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+
+| | |
+|---|---|
+| **Category** | Sauces, Dressings & Condiments — counts as a snack / dessert / side (limit ≤ 1 g) |
+| **Servings** | 1 — 1 portion (whole recipe) |
+| **One serving is** | 1/1 of the whole batch (≈ 45 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.93 g of this snack / dessert / side's 1 g |
+| **Proposed by** | Agent C (C23, v7), C7-R5 |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/73aab475-low-fat-foods/recipes/agent-C-v7-current-rules.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 30 g pasteurized plain SKIM yogurt (81%), 5 g pasteurized ordinary skim milk (6%), 5 g pasteurized bottled lemon juice (5%) |
+
+## Ingredients
+
+- 30 g pasteurized plain SKIM yogurt 🟡
+- 5 g pasteurized ordinary skim milk
+- 5 g pasteurized bottled lemon juice
+- 0.2 g garlic powder
+- 0.2 g onion powder
+- 0.05 g black pepper
+- 5 g water for seasoning
+
+## Method
+
+1. Simmer listed water, garlic powder, onion powder and pepper together in a small microwave-safe cup or pan; if microwaving, cover/vent and take care with hot liquid. Cool promptly.
+2. Whisk all cooled seasoning with measured pasteurized skim yogurt, skim milk and bottled lemon. The WHOLE batch, about 45 g before losses, is one dressing portion.
+3. No salad, potato, crackers or dippers are included in this condiment’s figure. Weigh/add their fat separately for the entire plate; keep dressing cold at or below 40°F (4°C).
+
+## Label checks (when shopping)
+
+- **30 g pasteurized plain SKIM yogurt** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **5 g pasteurized ordinary skim milk** — fat free / skim, 0 g total fat
+
+## Notes
+
+- Proposer's double-check notes: Packaged DRIED basil, parsley, dill, mint, thyme, rosemary, cumin, paprika, cinnamon, garlic/onion powders and black pepper · Pasteurized skim milk, plain skim yogurt and nonfat Greek yogurt
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 30 g pasteurized plain SKIM yogurt — other ingredient: live-culture yogurt is restricted by some neutropenia diets
+
+Handling:
+
+- **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 30 g pasteurized plain SKIM yogurt | 30.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.054 |
+| 5 g pasteurized ordinary skim milk | 5.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.004 |
+| 5 g pasteurized bottled lemon juice | 5.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
+| 0.2 g garlic powder | 0.2 | Spices, garlic powder (`02020`) | 0.73 | 0.001 |
+| 0.2 g onion powder | 0.2 | Spices, onion powder (`02026`) | 1.04 | 0.002 |
+| 0.05 g black pepper | 0.1 | Spices, pepper, black (`02030`) | 3.26 | 0.002 |
+| 5 g water for seasoning | 5.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **45** | | | **0.067** |
+| **Per serving (÷ 1)** | **≈ 45** | | | **0.067** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

@@ -1,0 +1,56 @@
+# Sweet Cherry Kissel (cornstarch fruit pudding)
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** 🟢 **TRACE** (< 0.10 g fat/serving) — estimated **0.025 g total fat** per serving · saturated fat 0.01 g · cholesterol 0.0 mg
+
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
+
+| | |
+|---|---|
+| **Category** | Desserts — counts as a snack / dessert / side (limit ≤ 1 g) |
+| **Servings** | 4 — ~1/2 cup (1/4 of batch) |
+| **One serving is** | 1/4 of the whole batch (≈ 165 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.97 g of this snack / dessert / side's 1 g |
+| **Proposed by** | Agent B (B12/B14, batches 5–6) |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 1 can (15 oz) (85%), 3 Tbsp cornstarch (24 g) (12%), 1 tsp bottled lemon juice from concentrate (3%) |
+
+## Ingredients
+
+- 1 can (15 oz), pitted, with juice cherries, sweet (425 g)
+- 2 Tbsp sugars, granulated (25 g)
+- 3 Tbsp cornstarch (24 g)
+- 3/4 cup, divided water, tap (180 g)
+- 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g)
+
+## Method
+
+1. Bring the canned cherries with their juice, the sugar and 1/2 cup of the water to a boil.
+2. Whisk the cornstarch into the remaining 1/4 cup of cold water and stir it in. Boil 1 min, stirring, until thick and glossy, then stir in the bottled lemon juice.
+3. Pour into 4 cups. Eat warm, or chill within 2 h and eat within 2 days.
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
+
+Handling:
+
+- **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 1 can (15 oz), pitted, with juice cherries, sweet (425 g) | 425.0 | Cherries, sweet, canned, juice pack, solids and liquids (`09072`) | 0.02 | 0.085 |
+| 2 Tbsp sugars, granulated (25 g) | 25.0 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
+| 3 Tbsp cornstarch (24 g) | 24.0 | Cornstarch (`20027`) | 0.05 | 0.012 |
+| 3/4 cup, divided water, tap (180 g) | 180.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 1 tsp bottled lemon juice from concentrate, canned or bottled (5 g) | 5.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.004 |
+| **Whole batch** | **659** | | | **0.101** |
+| **Per serving (÷ 4)** | **≈ 165** | | | **0.025** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

@@ -1,0 +1,63 @@
+# Cod, Potatoes and Zucchini
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.625 g total fat** per serving · saturated fat 0.37 g · cholesterol 64.5 mg
+
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+
+| | |
+|---|---|
+| **Category** | Mains (Lunch & Dinner) — counts as a meal (limit ≤ 3 g) |
+| **Servings** | 1 — entire recipe; no extras |
+| **One serving is** | 1/1 of the whole batch (≈ 805 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 1.38 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
+| **Proposed by** | Agent A (A51–A53, v2), cod-potato-zucchini |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/arena/68a9e45e-low-fat-foods/research/data/agent-a-v2-recipes.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 150 g Atlantic cod (raw weight) (62%), 100 g zucchini (raw weight) (20%), 250 g potato with skin (raw weight) (14%) |
+
+## Ingredients
+
+- 150 g Atlantic cod (raw weight) 🟡
+- 250 g potato with skin (raw weight)
+- 100 g zucchini (raw weight)
+- 50 g onion, peeled
+- 5 g garlic, peeled
+- 250 g water
+
+## Method
+
+1. Simmer diced potato, zucchini, onion and garlic in measured water until tender. Separately bake cod without oil until 145 F by thermometer. Serve with all vegetables and liquid.
+
+## Notes
+
+- Proposer's double-check notes: fish type, safe preparation and product fat · onion and garlic
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 150 g Atlantic cod (raw weight) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+
+Handling:
+
+- **Raw fish:** keep it cold and separate; cook to 145 °F (63 °C), until it is opaque and flakes with a fork; wash hands and tools afterwards.
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 150 g Atlantic cod (raw weight) | 150.0 | Fish, cod, Atlantic, raw (`15015`) | 0.67 | 1.005 |
+| 250 g potato with skin (raw weight) | 250.0 | Potatoes, flesh and skin, raw (`11352`) | 0.09 | 0.225 |
+| 100 g zucchini (raw weight) | 100.0 | Squash, summer, zucchini, includes skin, raw (`11477`) | 0.32 | 0.320 |
+| 50 g onion, peeled | 50.0 | Onions, raw (`11282`) | 0.10 | 0.050 |
+| 5 g garlic, peeled | 5.0 | Garlic, raw (`11215`) | 0.50 | 0.025 |
+| 250 g water | 250.0 | Beverages, water, tap, drinking (`14411`) | 0.00 | 0.000 |
+| **Whole batch** | **805** | | | **1.625** |
+| **Per serving (÷ 1)** | **≈ 805** | | | **1.625** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.

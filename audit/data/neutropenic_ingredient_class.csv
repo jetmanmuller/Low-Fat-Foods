@@ -193,3 +193,39 @@ ndb,usda_description,nfs_class,note
 09304,"Raspberries, canned, red, heavy syrup pack",SHELF,
 09525,"Cranberry sauce, whole, canned",SHELF,
 09079,"Cranberries, dried, sweetened",SHELF,
+01123,"Egg, whole, raw, fresh",COOK,whole egg: pasteurized eggs preferred; cook until yolk and white are firm / dish reaches 160 °F
+04053,"Oil, olive, salad or cooking",SHELF,
+05314,"Chicken breast, skinless, boneless, raw",COOK,raw poultry: separate board; cook to 165 °F
+08100,"Cereals, CREAM OF RICE, dry",COOK,
+08102,"Cereals, CREAM OF WHEAT, dry",COOK,
+08120,"Cereals, oats, dry",COOK,
+08172,"Cereals, farina, dry",COOK,
+08489,"Cereals, MALT-O-MEAL Maple & Brown Sugar, dry",COOK,
+09024,"Apricots, canned, juice pack",SHELF,
+09032,"Apricots, dried, sulfured",SHELF,dried fruit: sealed package; here it is cooked
+09072,"Cherries, sweet, canned, juice pack",SHELF,
+09291,"Plums, dried (prunes)",SHELF,dried fruit: sealed package; here it is cooked
+11028,"Bamboo shoots, canned",SHELF,
+11241,"Kohlrabi, raw",COOK,
+11280,"Okra, frozen",COOK,
+11430,"Radishes, oriental (daikon), raw",COOK,
+11435,"Rutabagas, raw",COOK,
+11439,"Sauerkraut, canned",SHELF,canned sauerkraut only (heat-processed); refrigerated raw/live sauerkraut is OUT
+11487,"Squash, butternut, frozen",COOK,
+11547,"Tomato puree, canned, no salt",SHELF,
+11603,"Jicama, raw",COOK,
+11729,"Beans, snap, green, canned, no salt, drained",SHELF,
+12063,"Nuts, almonds, dry roasted, no salt",SHELF-COND,"nuts: roasted, shelled, sealed package; baked or cooked into the dish"
+15015,"Fish, cod, Atlantic, raw",COOK,"raw fish: separate board; cook to 145 °F, flakes with a fork"
+15121,"Fish, tuna, light, canned in water",SHELF,intact can; heat through
+15261,"Fish, tilapia, raw",COOK,"raw fish: separate board; cook to 145 °F, flakes with a fork"
+16014,"Beans, black, raw (dry)",COOK,
+16049,"Beans, white, raw (dry)",COOK,
+16069,"Lentils, raw (dry)",COOK,
+16345,"Beans, pinto, canned, drained, rinsed",SHELF,
+16427,"Tofu, regular, calcium sulfate",COOK,"tofu: pasteurized, sealed; cook until steaming"
+18371,"Baking powder, low-sodium",SHELF,
+19165,"Cocoa, dry powder, unsweetened",SHELF,
+20044,"Rice, white, long-grain, raw",COOK,
+20050,"Rice, white, medium-grain, raw",COOK,
+20120,"Pasta, dry, enriched",COOK,

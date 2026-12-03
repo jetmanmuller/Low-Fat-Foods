@@ -22,3 +22,7 @@ The collection keeps **one approved version per dish** (rule 10 in [AUDIT_STANDA
 | Two-Ingredient-Style Mango-Pineapple Sorbet | Agent B | already approved in batch03 |
 | Fat-Free Layered Bean Dip | Agent B | already approved in batch03 (v1 passes at 0.34 g) |
 | Cooked strawberry-vanilla skim cup | Agent C (v6) | duplicate dish (v3); v6 cooked strawberry-vanilla skim cup also skipped — E's strawberry-milk breakfast shake now cooks its berries (NFS) and is kept |
+| Smoky Crimini 'Jerky' Chips | batch09_B_b5b6_map.json | needs fresh crimini slices (not easy to scrub clean, #User 2026-12-03); canned mushrooms do not crisp |
+| Ginger-Scallion Congee (plain rice porridge) | batch09_B_b5b6_map.json | duplicate of savory-rice-congee-with-ginger-and-scallion (B, already published) |
+| Maple-Cinnamon Baked Sweet Potato Breakfast Bowl | batch09_B_b5b6_map.json | duplicate of maple-cinnamon-breakfast-sweet-potato (B, already published) |
+| Warm Skim-Milk Rice Pudding with Raisins | batch09_B_b5b6_map.json | duplicate of cinnamon-raisin skim-milk rice pudding (already published) |

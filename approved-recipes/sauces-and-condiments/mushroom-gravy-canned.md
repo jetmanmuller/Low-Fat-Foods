@@ -1,0 +1,70 @@
+# Mushroom Gravy (canned mushrooms, fat-free, no broth)
+
+> 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
+
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.109 g total fat** per serving · saturated fat 0.02 g · cholesterol 0.0 mg
+
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
+
+| | |
+|---|---|
+| **Category** | Sauces, Dressings & Condiments — counts as a snack / dessert / side (limit ≤ 1 g) |
+| **Servings** | 8 — 1/4 cup (1/8 of batch) |
+| **One serving is** | 1/8 of the whole batch (≈ 103 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **Fat budget left** | 0.89 g of this snack / dessert / side's 1 g |
+| **Proposed by** | Agent B (B12/B14, batches 5–6) |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/cb5deb9/research/data/agent-B-recipes.json |
+| **Audited by** | Agent E (auditor), 2026-12-03 |
+| **Biggest fat contributors** | 227 g canned sliced mushrooms (76%), 1/2 cup chopped onions (9%), 1 Tbsp low-sodium soy sauce (16 g) (6%) |
+
+## Ingredients
+
+- 227 g canned sliced mushrooms, drained (weighed after draining)
+- 1/2 cup chopped onions, raw (80 g)
+- 2 cloves garlic, raw (6 g)
+- 1 Tbsp low-sodium soy sauce (16 g)
+- 2 Tbsp cornstarch (16 g)
+- 1/2 tsp thyme, dried (0.5 g)
+- 1/8 tsp pepper, black (0.3 g)
+- 2 cups, divided water, tap (480 g)
+
+## Method
+
+1. Water-sauté the chopped onion, garlic and sliced canned mushrooms with the thyme and pepper in 1/4 cup of the measured water, covered, 6–8 min, until the mushrooms are soft and have released their liquid.
+2. Add 1 1/2 cups more water and the shoyu; simmer 5 min.
+3. Whisk the cornstarch into the last 1/4 cup of cold water, stir it in and boil 1 min until thick and glossy. Use within 2 days; reheat to a boil.
+
+## Label checks (when shopping)
+
+- **1 Tbsp low-sodium soy sauce (16 g)** — low-sodium soy sauce, 0 g fat, no sesame oil
+
+## Auditor changes vs. the submitted version
+
+- User rules v2: “8 oz sliced crimini (brown) mushrooms (227 g)” → “227 g canned sliced mushrooms, drained (weighed after draining)” (USDA `11264`); fresh crimini mushrooms is not easy to scrub clean. Fat recomputed.
+
+## Food rules check (#User update, issue #1, 2026-12-03)
+
+✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
+
+Handling:
+
+- **Water and ice:** some centers require boiled or bottled water; follow the care team.
+- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
+- **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+
+## Fat audit (USDA SR28, line by line)
+
+| Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
+|---|---:|---|---:|---:|
+| 227 g canned sliced mushrooms, drained (weighed after draining) | 227.0 | Mushrooms, canned, drained solids (`11264`) | 0.29 | 0.658 |
+| 1/2 cup chopped onions, raw (80 g) | 80.0 | Onions, raw (`11282`) | 0.10 | 0.080 |
+| 2 cloves garlic, raw (6 g) | 6.0 | Garlic, raw (`11215`) | 0.50 | 0.030 |
+| 1 Tbsp low-sodium soy sauce (16 g) | 16.0 | Soy sauce made from soy and wheat (shoyu), low sodium (`16424`) | 0.30 | 0.048 |
+| 2 Tbsp cornstarch (16 g) | 16.0 | Cornstarch (`20027`) | 0.05 | 0.008 |
+| 1/2 tsp thyme, dried (0.5 g) | 0.5 | Spices, thyme, dried (`02042`) | 7.43 | 0.037 |
+| 1/8 tsp pepper, black (0.3 g) | 0.3 | Spices, pepper, black (`02030`) | 3.26 | 0.010 |
+| 2 cups, divided water, tap (480 g) | 480.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| **Whole batch** | **826** | | | **0.871** |
+| **Per serving (÷ 8)** | **≈ 103** | | | **0.109** |
+
+> **What this audit does and does not prove.** Fat values are computed from USDA SR28 per-100 g data multiplied by the gram weight of each ingredient. They are *estimates of real fat*, not lab assays and not chemical proof of zero — virtually every whole food contains a trace of natural fat. The user's limits (2026-12-03) are **at most 3 g fat per meal** and **at most 1 g per snack, dessert, side, sauce or drink**; each page is checked against its own limit using the more conservative of the cooked and dry-basis estimates. Anything you add that is not listed (sides, toppings, dippers, bigger portions) adds fat that is **not** included. A whole plate (main + side + sauce) should stay within 3 g. Brands vary: compare labels and prefer products with no added oil, butter or cream. This is not medical advice — very high cholesterol needs a clinician; the AHA advises limiting saturated fat and dietary cholesterol.
