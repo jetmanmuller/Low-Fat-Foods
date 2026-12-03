@@ -12,6 +12,8 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 - 🟡 contains an item on the user's [double-check list](../audit/USER_DOUBLE_CHECK.md)
 - 🔎 attention flag (C36): cholesterol ≥ 100 mg or saturated fat ≥ 1 g per serving. These are adjustable project thresholds, not clinical cut-offs; the page lists an audited lower-cholesterol option. **?** means the USDA entry has no value for that nutrient (unknown, not zero).
 
+> **Planning for cholesterol (C39):** the three 🔎 shrimp meals, the crab fried rice and the tilapia bowl each have an audited **Pacific cod option** on their page that cuts cholesterol to about 42–52 mg per serving. Prefer those options, or the fish, bean and egg-white meals with the lowest **Chol.** values below, and ask the care team about shellfish.
+
 **379 recipes passed**: 131 meals and 248 snacks, desserts, sides, sauces and drinks. **170** include an item on the double-check list.
 
 ## Breakfast

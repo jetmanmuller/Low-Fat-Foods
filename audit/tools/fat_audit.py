@@ -736,6 +736,10 @@ def render_index(approved):
         "These are adjustable project thresholds, not clinical cut-offs; the page lists an audited lower-cholesterol "
         "option. **?** means the USDA entry has no value for that nutrient (unknown, not zero).",
         "",
+        "> **Planning for cholesterol (C39):** the three 🔎 shrimp meals, the crab fried rice and the tilapia bowl each have an "
+        "audited **Pacific cod option** on their page that cuts cholesterol to about 42–52 mg per serving. Prefer those options, "
+        "or the fish, bean and egg-white meals with the lowest **Chol.** values below, and ask the care team about shellfish.",
+        "",
         f"**{len(approved)} recipes passed**: {len(meals)} meals and {len(approved) - len(meals)} snacks, desserts, sides, "
         f"sauces and drinks. **{len(with_checks)}** include an item on the double-check list.",
         "",
