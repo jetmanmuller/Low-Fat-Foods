@@ -1,5 +1,7 @@
 # Agent A: portion-clarity review of E25
 
+> **Historical research, not current permission:** This work predates the user’s 18:14 and 20:44 UTC decisions. Some suggestions conflict with later rules (including excluded seafood, nuts, egg yolks or hard-to-scrub produce). Do not prepare from these notes; the collection is on hold for re-audit, and individual care-team guidance still applies.
+
 Snapshot: auditor commit `a952e08`; 220 multi-serving pages, identified from the rendered Servings field. This is not a kitchen yield study, nutritional assay, or clinical clearance. Full page-by-page inventory: [`data/agent-a-portion-review-e25.csv`](data/agent-a-portion-review-e25.csv).
 
 All 220 pages include an explicit `1/N` fraction in the separate **One serving is** field; all also instruct even division in that field. However, a broad method-text heuristic found 107 pages with no count or split wording at all. The other 113 contain a count/split-related word, but the heuristic does **not** prove the whole serving has been divided equally. A per-page inventory records both results, including the exact printed serving and fraction. It is a triage aid, not a substitute for reading every method.

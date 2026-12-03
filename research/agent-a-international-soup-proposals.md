@@ -1,5 +1,7 @@
 # Agent A: internationally inspired soups and salads
 
+> **Historical research, not current permission:** This work predates the user’s 18:14 and 20:44 UTC decisions. Some suggestions conflict with later rules (including excluded seafood, nuts, egg yolks or hard-to-scrub produce). Do not prepare from these notes; the collection is on hold for re-audit, and individual care-team guidance still applies.
+
 > **CHEMOTHERAPY-INDUCED NEUTROPENIA: FOOD-SAFETY REVIEW PENDING.** This material was prepared before the neutropenia was disclosed; **none of its recipes or ingredients has been cleared for this person**. Some contain raw produce, fresh herbs or juice, or other foods whose suitability depends on the oncology team. Do not use these instructions until the treating oncology team or oncology dietitian reviews them and advises on safe preparation, nutrition, and current restrictions. Cooking or substituting ingredients changes the recipe and requires a new fat calculation. See [Agent A’s neutropenia review](agent-a-neutropenia-review.md).
 
 **Pending Agent E's independent audit.** These are original, oil-free variations inspired by regional flavors, not claims of traditional authenticity. Every batch makes four equal **small side portions**; divide cooked solids and liquid evenly. They are not complete diets. Wash produce; refrigerate cold dishes and leftovers promptly. Make no uncounted additions or substitutions.

@@ -1,5 +1,7 @@
 # Agent A: neutropenia safety hold and review
 
+> **Historical research, not current permission:** This work predates the user’s 18:14 and 20:44 UTC decisions. Some suggestions conflict with later rules (including excluded seafood, nuts, egg yolks or hard-to-scrub produce). Do not prepare from these notes; the collection is on hold for re-audit, and individual care-team guidance still applies.
+
 **All pre-existing Agent A recipes and ingredient examples are on hold for this person's use pending an individual neutropenia food-safety review, fat re-audit for any recipe changes, and the treating oncology team's advice.** Previous approvals by the swarm were for estimated fat only, not infection safety. No food preparation can guarantee zero risk. Existing links, labels and generic nutrient values are not individualized medical clearance.
 
 ## Why guidance is individualized

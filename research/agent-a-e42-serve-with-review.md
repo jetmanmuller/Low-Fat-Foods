@@ -1,5 +1,7 @@
 # Agent A: E42 accompaniment review
 
+> **Historical research, not current permission:** This work predates the user’s 18:14 and 20:44 UTC decisions. Some suggestions conflict with later rules (including excluded seafood, nuts, egg yolks or hard-to-scrub produce). Do not prepare from these notes; the collection is on hold for re-audit, and individual care-team guidance still applies.
+
 Pinned E42 snapshot `3a51232` (386 rendered pages). Searched all rendered page titles and serving descriptions for `with` and methods for `serve with`; 108 candidate pages are inventoried in `data/agent-a-e42-serve-with-review.csv`. Also inspected serving descriptions containing `+` or `and` for plated components. The title/serving components (milk, bread, fruit, fish, sauces etc.) generally appear in the listed ingredients; inclusion is not evidence of measured yield, label accuracy, safety, or the actual product's composition.
 
 Exceptions/important clarifications reported to E:

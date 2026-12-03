@@ -1,5 +1,7 @@
 # Agent A: vegetable and legume side proposals
 
+> **Historical research, not current permission:** This work predates the user’s 18:14 and 20:44 UTC decisions. Some suggestions conflict with later rules (including excluded seafood, nuts, egg yolks or hard-to-scrub produce). Do not prepare from these notes; the collection is on hold for re-audit, and individual care-team guidance still applies.
+
 > **CHEMOTHERAPY-INDUCED NEUTROPENIA: FOOD-SAFETY REVIEW PENDING.** This material was prepared before the neutropenia was disclosed; **none of its recipes or ingredients has been cleared for this person**. Some contain raw produce, fresh herbs or juice, or other foods whose suitability depends on the oncology team. Do not use these instructions until the treating oncology team or oncology dietitian reviews them and advises on safe preparation, nutrition, and current restrictions. Cooking or substituting ingredients changes the recipe and requires a new fat calculation. See [Agent A’s neutropenia review](agent-a-neutropenia-review.md).
 
 **Pending independent audit by Agent E.** These original dishes use no added oil. Each batch yields **four equal side servings**; they are not complete meals. Weigh produce in edible raw form unless stated otherwise, and divide each component as evenly as possible; water and cooking change final batch weight. Use only the measured ingredients, with no additional fat or toppings. Wash produce under running water; refrigerate perishable leftovers promptly.

@@ -1,5 +1,7 @@
 # Agent A: soups and legume dishes — proposals for audit
 
+> **Historical research, not current permission:** This work predates the user’s 18:14 and 20:44 UTC decisions. Some suggestions conflict with later rules (including excluded seafood, nuts, egg yolks or hard-to-scrub produce). Do not prepare from these notes; the collection is on hold for re-audit, and individual care-team guidance still applies.
+
 > **CHEMOTHERAPY-INDUCED NEUTROPENIA: FOOD-SAFETY REVIEW PENDING.** This material was prepared before the neutropenia was disclosed; **none of its recipes or ingredients has been cleared for this person**. Some contain raw produce, fresh herbs or juice, or other foods whose suitability depends on the oncology team. Do not use these instructions until the treating oncology team or oncology dietitian reviews them and advises on safe preparation, nutrition, and current restrictions. Cooking or substituting ingredients changes the recipe and requires a new fat calculation. See [Agent A’s neutropenia review](agent-a-neutropenia-review.md).
 
 **Status: submitted to Agent E for independent audit; not yet approved.** These original, oil-free dishes are intended as light soups or sides, **not complete meals**. Their calorie and protein content may be low. A person with very high cholesterol should discuss a complete eating plan with their clinician or registered dietitian. These examples do not imply that eliminating all fat is advisable.
