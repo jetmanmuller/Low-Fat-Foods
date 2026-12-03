@@ -1,0 +1,59 @@
+{
+  "snapshot": "9371ec0be6eafc89afb0ee75b7fa4aba31eb1bb1",
+  "seed": 52,
+  "sample": [
+    "drinks/peach-banana-yogurt-smoothie.md",
+    "breakfast/egg-white-crepes-strawberries.md",
+    "snacks/apple-slices-with-maple-cinnamon-yogurt-dip.md",
+    "sauces-and-condiments/mushroom-gravy-canned.md",
+    "sauces-and-condiments/citrus-ginger-vinaigrette.md",
+    "soups-and-stews/meatless-borscht.md",
+    "mains/lentil-bolognese-spaghetti.md",
+    "mains/rice-adzuki-stuffed-cabbage-rolls.md",
+    "breakfast/cottage-cheese-and-pineapple-whole-wheat-toast-with-skim-milk.md",
+    "breakfast/warm-cinnamon-apple-milk-bowl.md",
+    "desserts/apricot-yogurt-fool.md",
+    "snacks/sugar-free-gelatin-fruit-cup.md",
+    "mains/sheet-pan-lemon-garlic-shrimp-with-red-potatoes-and-zucchini.md",
+    "soups-and-stews/chicken-tortilla-soup-with-baked-tortilla-strips.md",
+    "desserts/cranberry-glazed-baked-pears.md",
+    "mains/creamy-tomato-basil-rice.md",
+    "mains/tuna-pasta-salad-with-lemon-dill-greek-yogurt-dressing.md",
+    "sides-and-salads/holiday-mashed-sweet-potatoes-marshmallows.md",
+    "breakfast/apple-raisin-oat-porridge-with-greek-yogurt.md",
+    "sauces-and-condiments/spice-blend-lemon-pepper.md"
+  ],
+  "findings": [
+    {
+      "page": "breakfast/egg-white-crepes-strawberries.md",
+      "line": 22,
+      "phrase": "- 1/2 cup white wheat flour (62 g)",
+      "review": "New ambiguity: \u201cwhite wheat flour\u201d can be read as white whole-wheat flour. USDA 20081 is refined white ALL-PURPOSE flour. Render \u201call-purpose white flour (not whole-wheat), 62 g\u201d."
+    },
+    {
+      "page": "mains/creamy-tomato-basil-rice.md",
+      "line": 22,
+      "phrase": "- 70 g white rice",
+      "review": "Pre-existing incomplete form, made no clearer by tidy: say 70 g COOKED white rice, weighed after water cooking, and 80 g CANNED tomatoes WITH juice. Method already states these correctly; ingredient list should too."
+    },
+    {
+      "page": "soups-and-stews/chicken-tortilla-soup-with-baked-tortilla-strips.md",
+      "line": 26,
+      "phrase": "- 1/4 cup, with liquid sweet corn (60 g)",
+      "review": "Pre-existing list omission: say canned no-salt-added corn WITH liquid, 60 g (11771), not unspecified corn."
+    },
+    {
+      "page": "desserts/cranberry-glazed-baked-pears.md",
+      "line": 23,
+      "phrase": "- 1/2 cup whole-berry cranberry sauce (140 g)",
+      "review": "Pre-existing form omission: explicitly say commercial CANNED whole-berry cranberry sauce, 140 g, rather than potentially homemade fresh-berry sauce; 09525 is the canned source."
+    },
+    {
+      "page": "sides-and-salads/holiday-mashed-sweet-potatoes-marshmallows.md",
+      "line": 22,
+      "phrase": "- ~3 1/2 cups mashed (4 medium) sweet potato, cooked (800 g)",
+      "review": "Additional pre-existing cooked-weight sequence ambiguity: 800 g source 11510 is boiled, skinless cooked flesh, not 800 g raw or unspecified four potatoes. Boil/drain first, weigh 800 g cooked flesh BEFORE adding milk/juice/etc (only listed juice here), then use all."
+    }
+  ],
+  "scope": "20 changed-ingredient pages selected from sorted paths with random.Random(52); read entire ingredient and audit tables, and methods for flagged forms; read-only"
+}
