@@ -2171,11 +2171,11 @@ _Largest fat source: Beans, great northern, mature seeds, canned, low sodium (1.
 
 **Method**
 
-1. Rinse the rice, then cook it in the counted 165 g water until tender and the water is absorbed (fresh, eat hot).
+1. Rinse the rice (rinse water discarded, not counted), then cook it in the counted 165 g water until tender and the water is absorbed (fresh, eat hot).
 2. Meanwhile bring the broth to a simmer in a small covered pan, add the cod and poach gently 6–8 min, until it flakes and reaches 145 °F on a thermometer. Lift out the fish and keep the broth.
 3. Scrub the produce under running water with a clean brush. Dice the onion and soften it in a nonstick pan with 2 Tbsp of the poaching broth, 4 min. Stir in the curry powder for 30 seconds.
 4. Add the rice, the drained peas (canning liquid discarded) and the rest of the poaching broth; stir until hot and the broth is absorbed.
-5. Push the rice aside and scramble the egg whites in the pan until fully set and 160 °F. Flake in the cod, add the lemon juice, salt and pepper, and fold together.
+5. In a separate clean nonstick pan (no oil), scramble the egg whites until fully set and 160 °F. Fold them into the hot rice, flake in the cod, add the lemon juice, salt and pepper, and fold together.
 
 **Double-check:** fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky.
 
@@ -2220,8 +2220,8 @@ _Largest fat source: Barley, pearled, raw (0.52 g per serving). Every listed gra
 **Method**
 
 1. Heat the vegetarian baked beans in a small pan until bubbling all the way through (165 °F).
-2. Scrub the produce under running water with a clean brush. Halve the tomato and warm it cut-side down in a nonstick pan (no oil), 3–4 min.
-3. Scramble the egg whites with the pepper and salt in the same pan until fully set and 160 °F.
+2. Scrub the produce under running water with a clean brush. Halve the tomato and warm it cut-side down in a nonstick pan (no oil), 3–4 min; lift it onto the plate.
+3. In a separate clean nonstick pan (no oil), scramble the egg whites with the pepper and salt until fully set and 160 °F, so raw white never touches the tomato.
 4. Toast the bread and spoon the beans over it; serve with the eggs and tomato.
 
 _Largest fat source: Bread, whole-wheat, commercially prepared (0.98 g per serving). Every listed gram is used and nothing else is added._
