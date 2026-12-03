@@ -33,6 +33,7 @@
 ## Notes
 
 - Proposer's double-check notes: shellfish allergy and cholesterol · raw shrimp handling and specific product fat · canned corn and sodium
+- **Lower-cholesterol option (C36, E-verified):** use 90 g raw Pacific cod (USDA 15019) in place of the shrimp, same weight, cooked to 145 °F. Per serving it then comes to **1.742 g fat, 0.267 g saturated fat and 42 mg cholesterol**, still within the limit. Cod has less cholesterol than shrimp or crab; whether to use it is your call or your care team's.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

@@ -40,6 +40,7 @@
 ## Notes
 
 - Proposer's double-check notes: fat-free cream cheese: soft cheese; must be pasteurized
+- **Lower-saturated-fat option (C36, E-verified):** use 30 g pasteurized plain nonfat (skim) yogurt as a spread or dip in place of the fat-free cream cheese, without straining it. Per serving it then comes to **1.834 g fat, 0.436 g saturated fat and 0.6 mg cholesterol**, and it removes the cream cheese from the double-check list.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

@@ -689,6 +689,16 @@ def render_recipe(r: Recipe):
     return "\n".join(out)
 
 
+CHOL_FLAG = 100.0   # mg per serving (C36 attention flag, adjustable)
+SAT_FLAG = 1.0      # g per serving
+
+
+def _flag_cell(v, thr, unit, nd):
+    if v is None:
+        return f"? {unit}"
+    return f"{g(v, nd)} {unit}" + (" 🔎" if v >= thr else "")
+
+
 def render_index(approved):
     meals = [r for r in approved if r.course_kind() == "meal"]
     with_checks = [r for r in approved if rules_v2.check_items(r, usda())]
@@ -709,6 +719,9 @@ def render_index(approved):
         "- ✅ **PASS**: within the limit (3 g for a meal, 1 g for anything else)",
         "- ⚠️ 80 % of the limit or more: measure portions carefully",
         "- 🟡 contains an item on the user's [double-check list](../audit/USER_DOUBLE_CHECK.md)",
+        f"- 🔎 attention flag (C36): cholesterol ≥ {CHOL_FLAG:g} mg or saturated fat ≥ {SAT_FLAG:g} g per serving. "
+        "These are adjustable project thresholds, not clinical cut-offs; the page lists an audited lower-cholesterol "
+        "option. **?** means the USDA entry has no value for that nutrient (unknown, not zero).",
         "",
         f"**{len(approved)} recipes passed**: {len(meals)} meals and {len(approved) - len(meals)} snacks, desserts, sides, "
         f"sauces and drinks. **{len(with_checks)}** include an item on the double-check list.",
@@ -727,7 +740,7 @@ def render_index(approved):
             warn = " ⚠️" if r.near_limit() else ""
             chk = " 🟡" if rules_v2.check_items(r, usda()) else ""
             out.append(f"| [{r.title}]({cat}/{r.slug}.md){chk} | {course_label(r)} | {tier} {r.screened_fat():.3f} g{warn} | "
-                       f"{g(t['sat'])} g | {g(t['chol'], 0)} mg | {serving_text(r)} | {r.origin.split(' — ')[0]} |")
+                       f"{_flag_cell(t['sat'], SAT_FLAG, 'g', 2)} | {_flag_cell(t['chol'], CHOL_FLAG, 'mg', 0)} | {serving_text(r)} | {r.origin.split(' — ')[0]} |")
         out.append("")
     out += [DISCLAIMER, ""]
     return "\n".join(out)

@@ -49,6 +49,10 @@
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 - User rules v2: “2 Tbsp dill weed, fresh (4 g)” → “0.8 g (about 0.75 tsp) dried dill” (USDA `02017`); fresh dill is not easy to scrub clean. Fat recomputed.
 
+## Notes
+
+- Vinegar (D55): use ordinary shelf-stable commercial vinegar. Raw or unpasteurized vinegar 'with the mother' is a different product; ask the care team before using it.
+
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):

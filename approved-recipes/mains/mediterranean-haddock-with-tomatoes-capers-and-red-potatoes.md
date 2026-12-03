@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **2.234 g total fat** per serving · saturated fat 0.47 g · cholesterol 91.8 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -22,7 +22,7 @@
 - 6 oz haddock fillet fish, haddock (170 g) 🟡
 - 2 medium red potatoes (250 g)
 - 3/4 cup canned tomatoes in juice (200 g)
-- 1 Tbsp, drained capers, canned (9 g)
+- 1 Tbsp, drained capers, canned (9 g) 🟡
 - 2 cloves garlic, raw (6 g)
 - 1/2 tsp oregano, dried (0.5 g)
 - 1 small zucchini squash, summer (150 g)
@@ -45,6 +45,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 6 oz haddock fillet fish, haddock (170 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+- 1 Tbsp, drained capers, canned (9 g) — other ingredient: capers in brine are high in sodium; use an intact commercial jar and refrigerate after opening as the label directs; a sodium question for the care team (D55)
 
 Handling:
 

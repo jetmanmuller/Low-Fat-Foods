@@ -23,11 +23,11 @@ RECIPES = [
         course="meal",
     ),
     Recipe(
-        slug="potato-and-pepper-egg-white-frittata-with-whole-wheat-toast", title="Potato & Pepper Egg-White Frittata (one whole egg) with Whole-Wheat Toast",
+        slug="potato-and-pepper-egg-white-frittata-with-whole-wheat-toast", title="Potato & Pepper Egg-White Frittata with Whole-Wheat Toast",
         category="breakfast", servings=4, serving_desc="1/4 frittata + 1 slice toast with jam",
         origin="Agent B (B17, v2)", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json",
         ingredients=[
-            I("1 large egg (50 g)", "01123", 50),
+            I("about 1/4 cup more pasteurized carton egg whites, in place of the original whole egg per C36 (50 g)", "01124", 50, label="100% egg whites — never whole eggs or yolk"),
             I("12 large egg whites (or 1 2/3 cups carton whites) (396 g)", "01124", 396, label="100% egg whites — never whole eggs or yolk"),
             I("3 medium red potatoes (400 g)", "11355", 400),
             I("1 large red pepper (150 g)", "11821", 150),
@@ -40,8 +40,9 @@ RECIPES = [
             I("4 slices whole-wheat bread (128 g)", "18075", 128),
             I("4 Tbsp jam jams and preserves (80 g)", "19297", 80),
         ],
-        steps=["Scrub the produce under running water with a clean brush. Dice the potatoes and simmer them in water for 8 min, until just tender. Drain.", "In a nonstick ovenproof skillet, soften the onion and red pepper in 3 Tbsp water (no oil), 5 min. Add the potatoes.", "Whisk the whole egg, egg whites, skim milk, oregano, salt and pepper. Pour over the vegetables, sprinkle with the mozzarella, and cook on low 5 min.", "Bake at 375 °F for 15–18 min, until fully set and 160 °F in the center. Cut into 4 and serve each piece with a slice of toast and 1 Tbsp jam."],
-        notes=["Proposer's double-check notes: whole egg: 372 mg cholesterol per 100 g (about 186 mg per large egg); cook to 160 °F · nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"],
+        steps=["Scrub the produce under running water with a clean brush. Dice the potatoes and simmer them in water for 8 min, until just tender. Drain.", "In a nonstick ovenproof skillet, soften the onion and red pepper in 3 Tbsp water (no oil), 5 min. Add the potatoes.", "Whisk all the egg whites, skim milk, oregano, salt and pepper. Pour over the vegetables, sprinkle with the mozzarella, and cook on low 5 min.", "Bake at 375 °F for 15–18 min, until fully set and 160 °F in the center. Cut into 4 and serve each piece with a slice of toast and 1 Tbsp jam."],
+        changes=["C36 (E-verified): the one whole egg (50 g) was replaced with 50 g more pasteurized egg whites. Per serving, fat 2.861 → 1.693 g, saturated fat 0.692 → 0.301 g, cholesterol 49.3 → 2.8 mg. Do not add a yolk back; it would not be counted."],
+        notes=["Proposer's double-check notes (whole egg since removed by C36): cook to 160 °F · nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized"],
         course="meal",
     ),
     Recipe(

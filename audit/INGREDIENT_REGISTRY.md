@@ -257,7 +257,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 7.43 | 2.730 | Spices, thyme, dried | `02042` | 18 |
 | 7.53 | 3.290 | Spices, poultry seasoning | `02034` | 1 |
 | 8.69 | 2.550 | Spices, allspice, ground | `02001` | 2 |
-| 9.51 | 3.126 | Egg, whole, raw, fresh | `01123` | 2 |
+| 9.51 | 3.126 | Egg, whole, raw, fresh | `01123` | 1 |
 | 12.89 | 2.140 | Spices, paprika | `02028` | 25 |
 | 13.00 | 3.952 | Spices, cloves, ground | `02011` | 1 |
 | 13.70 | 8.070 | Cocoa, dry powder, unsweetened | `19165` | 8 |

@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 3 g fat per meal serving) — estimated **1.555 g total fat** per serving · saturated fat 0.45 g · cholesterol 79.4 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -23,7 +23,7 @@
 - 2 tsp wheat flour, white (6 g)
 - 1/3 cup reduced-sodium broth soup, chicken broth (80 g)
 - 1 Tbsp bottled lemon juice from concentrate, canned or bottled (15 g)
-- 1 Tbsp, drained capers, canned (9 g)
+- 1 Tbsp, drained capers, canned (9 g) 🟡
 - 1 large russet potatoes, russet (250 g)
 - 1/4 cup milk, nonfat (60 g)
 - 2/3 cup canned, drained beans, snap (100 g)
@@ -53,6 +53,7 @@
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
 - 6 oz pollock fillet fish, pollock (170 g) — cholesterol: fish / shellfish — fine within the fat budget, but it adds dietary cholesterol for a person with ultra-high cholesterol
+- 1 Tbsp, drained capers, canned (9 g) — other ingredient: capers in brine are high in sodium; use an intact commercial jar and refrigerate after opening as the label directs; a sodium question for the care team (D55)
 
 Handling:
 

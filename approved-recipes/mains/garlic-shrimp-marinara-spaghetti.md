@@ -49,6 +49,7 @@
 ## Notes
 
 - Proposer's double-check notes: shrimp: about 126 mg cholesterol per 100 g raw (high for very high cholesterol); cook to 145 °F, opaque
+- **Lower-cholesterol option (C36, E-verified):** use 100 g raw Pacific cod (USDA 15019) in place of the shrimp, same weight, cooked to 145 °F. Per serving it then comes to **2.263 g fat, 0.349 g saturated fat and 47 mg cholesterol**, still within the limit. Cod has less cholesterol than shrimp or crab; whether to use it is your call or your care team's.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

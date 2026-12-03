@@ -35,6 +35,7 @@
 ## Notes
 
 - Proposer's double-check notes: fish and safety temperature · actual product fat
+- **Lower-cholesterol option (C36, E-verified):** use 110 g raw Pacific cod (USDA 15019) in place of the tilapia, same weight, cooked to 145 °F. Per serving it then comes to **1.042 g fat, 0.233 g saturated fat and 52 mg cholesterol**, still within the limit. Cod also cuts the fat by more than half; whether to use it is your call or your care team's.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

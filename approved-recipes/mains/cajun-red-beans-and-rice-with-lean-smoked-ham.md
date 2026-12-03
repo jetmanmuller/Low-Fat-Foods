@@ -40,6 +40,7 @@
 ## Notes
 
 - Proposer's double-check notes: processed meat (deli or cured): sodium and processing; heat until steaming (165 °F)
+- **Lower-saturated-fat option (C36, E-verified):** use 20 g of the same extra-lean ham in place of 40 g. Per serving it then comes to **1.776 g fat, 0.695 g saturated fat and 10 mg cholesterol**. Protein drops by about 4 g.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 

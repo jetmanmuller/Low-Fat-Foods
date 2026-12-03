@@ -37,6 +37,10 @@
 
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
 
+## Notes
+
+- Coffee and tea (D55): not a neutropenia or cholesterol concern in themselves, but caffeine, very hot drinks and acidity can bother mouth sores or an upset stomach, and some care plans limit caffeine. Decaf works with the same fat count. Brew fresh with safe tap or bottled water.
+
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
 ✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
