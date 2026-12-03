@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "Agent C current-rules collection \u2014 25 new formulations plus 29 explicit v6 replacements",
-  "rules_source": "Issue #1 #User UPDATE 2026-12-03T14:02:39Z",
+  "rules_source": "Issue #1 #User UPDATE 2026-12-03T14:02:39Z plus ingredient decisions 2026-12-03T18:14:54Z; produce update pending",
   "clinical_status": "Pending Agent E audit; project assumptions are not patient-specific clinical clearance",
   "limits_g": {
     "meal": "3",
@@ -7375,7 +7375,7 @@
     },
     {
       "id": "C7-N3",
-      "name": "Ginger-peanut rice-noodle egg-white snack bowl",
+      "name": "Ginger rice-noodle egg-white snack bowl (no peanuts)",
       "kind": "snack",
       "category": "snack",
       "course": "snack",
@@ -7440,25 +7440,6 @@
             "protein_g": "0.93",
             "fiber_g": "2.8",
             "sodium_mg": "69"
-          }
-        },
-        {
-          "ndb_no": "16390",
-          "grams": "0.7",
-          "label": "Commercially DRY-ROASTED unsalted peanuts, weighed finely crushed; no peanut butter",
-          "usda_description": "Peanuts, all types, dry-roasted, without salt",
-          "produce_route": "other-assumed-allowed",
-          "double_check": [
-            "roasted-peanut-allergy-scale"
-          ],
-          "per_100g": {
-            "fat_g": "49.66",
-            "saturated_fat_g": "7.723",
-            "cholesterol_mg": "0",
-            "kcal": "587",
-            "protein_g": "24.35",
-            "fiber_g": "8.4",
-            "sodium_mg": "6"
           }
         },
         {
@@ -7552,18 +7533,17 @@
         }
       ],
       "steps": [
-        "Use a scale resolving at least 0.1 g to weigh 0.7 g commercially dry-roasted, unsalted peanuts; do not estimate a handful or swap in peanut butter. Finely crush on clean equipment. Scrub/peel ginger and scrub carrot before grating both.",
+        "Scrub/peel ginger and scrub carrot before grating both. No peanuts, nuts, nut butter or nut garnish are included under the 18:14:54 user decisions.",
         "Cook ALL 25 g DRY rice noodles fully per package in EXTRA potable preparation water, then drain that water, retaining all noodles. No oil or seasoning packet.",
-        "Simmer ALL measured carrot, ginger, roasted peanut crumbs, shoyu, vinegar, sugar and the listed 60 g water until carrot is tender. Stir in all measured pasteurized egg whites and cook the egg throughout to at least 160\u00b0F (71\u00b0C), checked with a thermometer.",
-        "Fold in ALL prepared noodles and heat through. Eat the whole bowl including all sauce as ONE snack; no added sesame oil, peanut garnish or herbs. If accurate tiny-weight measurement is unavailable, choose another recipe rather than guessing. Follow the shared prompt serving/refrigeration/leftover guidance."
+        "Simmer ALL measured carrot, ginger, shoyu, vinegar, sugar and the listed 60 g water until carrot is tender. Stir in all measured pasteurized egg whites and cook the egg throughout to at least 160\u00b0F (71\u00b0C), checked with a thermometer.",
+        "Fold in ALL prepared noodles and heat through. Eat the whole bowl including all sauce as ONE snack; no added sesame oil, peanut garnish or herbs. Follow the shared prompt serving/refrigeration/leftover guidance."
       ],
       "synthesis": "E11 requested distinct non-yogurt/non-peach/non-apple snacks; C synthesis of A/B bean, noodle and exact-gram seasoning techniques. Checked against E approved index at 1c8d4a6 before drafting.",
       "approx_minutes": 25,
-      "note": "Peanut allergy, packaged roasted-nut handling, small scale weights and soy/wheat are on the user double-check list. Not Thai peanut sauce by ordinary portions: only 0.7 g nuts is counted. This deliberately small noodle/egg portion is a snack, not a complete meal.",
+      "note": "User 18:14:54 prohibits nuts; the previous 0.7 g peanut portion is REMOVED, not moved to a double-check list. All other measured ingredients unchanged. This deliberately small noodle/egg portion is a snack, not a complete meal. Pending E re-audit; produce decisions forthcoming.",
       "double_check": [
         "pasteurized-cooked-egg-whites",
         "peeled-onion-garlic-ginger",
-        "roasted-peanut-allergy-scale",
         "soy-wheat-condiment"
       ]
     },
@@ -7954,7 +7934,7 @@
     {
       "id": "pasteurized-dairy-cultures",
       "items": "Pasteurized skim milk, plain skim yogurt and nonfat Greek yogurt",
-      "why": "Assumed allowed, including cultured products. Confirm chosen pasteurized product, live-culture policy, refrigeration and personal tolerance; do not silently replace nonfat with 1%/whole dairy."
+      "why": "User explicitly approved fat-free yogurt at 18:14:54. Pasteurization, chosen product, refrigeration, individual allergy/tolerance and oncology handling still matter; do not silently replace nonfat with 1%/whole dairy. This is no longer an unanswered ingredient-permission question."
     },
     {
       "id": "pasteurized-cooked-egg-whites",
@@ -7982,11 +7962,6 @@
       "why": "Whole pears are washed/rubbed before coring and oranges are washed before peeling; use clean intact fruit, no deli/pre-cut segments. These accepted produce forms are not permission for berries/melons. Personal symptoms and clinical food handling still matter."
     },
     {
-      "id": "roasted-peanut-allergy-scale",
-      "items": "Commercially dry-roasted unsalted peanuts in a 0.7 g measured portion",
-      "why": "Assumed allowed under the new rules, but confirm peanut allergy and care-team nut restrictions. Use a sealed commercial roasted product, reheat in the dish, and a 0.1 g-resolution scale. No raw bulk-bin nuts or larger uncounted garnish. Generic fat values do not guarantee a product."
-    },
-    {
       "id": "popcorn-product-mouth-symptoms",
       "items": "Plain air-popped unsalted popcorn",
       "why": "Assumed allowed; confirm dry crunchy food is appropriate with mouth sores, swallowing/chewing difficulty or any low-residue instruction. No oil-popped/microwave butter product substitution. Weigh after popping and discard hard kernels."
@@ -7999,7 +7974,7 @@
     {
       "id": "pacific-cod-raw-fish",
       "items": "Raw Pacific cod, 15019, cooked through to 145\u00b0F (63\u00b0C)",
-      "why": "Assumed allowed within the fat budget; confirm fish allergy, species/current product fat and individual oncology raw-fish handling/cooking requirements. Keep raw fish separate and cook with a thermometer; previously frozen does not mean safe to eat raw. Dietary cholesterol and product variation still matter."
+      "why": "Fish explicitly approved by user at 18:14:54; seafood/shellfish not approved. Confirm fish allergy, species/current product fat and individual oncology handling. Keep raw fish separate and cook to thermometer145\u00b0F; not raw fish approval. Dietary cholesterol and product variation remain relevant."
     }
   ],
   "source_threads": [
