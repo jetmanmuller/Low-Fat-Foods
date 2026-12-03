@@ -298,7 +298,8 @@ def apply(r, I):
 CHOL_GROUPS = {"05": "poultry", "07": "processed meat", "10": "pork", "13": "beef", "15": "fish / shellfish",
                "17": "lamb, veal or game"}
 _SAT_PAT = re.compile(r"\bbutter\b|\blard\b|\bcream\b|cheese|coconut|palm|egg, whole|egg, yolk|whole egg", re.I)
-_SAT_SKIP = ("fat free", "nonfat", "fat-free", "cream of tartar", "cream of rice", "cream of wheat", "fruit butter")
+_SAT_SKIP = ("fat free", "nonfat", "fat-free", "cream of tartar", "cream of rice", "cream of wheat", "fruit butter",
+             "cream style", "cream-style")   # C53: cream-style corn is corn, not dairy
 
 
 def check_items(r, usda):

@@ -855,8 +855,8 @@ def care_team_questions(approved):
            "question. It doesn't replace pasteurization, safe storage, thermometer checks, ingredient weights or the per-meal fat "
            "limit, and these questions are not the whole list: the detailed rows below (thin egg-white coating, "
            "home-squeezed lime, pretzels and mouth sores, capers and others) still apply.", "",
-           "**Already answered by you (#User, 2026-12-03 18:14Z):** approved: fat-free cottage cheese, cream cheese and "
-           "yogurt; honey; fish; jarred salsa; tuna canned in water; cooked meat (beef, chicken, pork and others). Not allowed: "
+           "**Already answered by you (#User, 2026-12-03 18:14Z):** approved: fat-free cottage cheese, fat-free cream cheese and "
+           "fat-free yogurt; honey; fish; jarred salsa; tuna canned in water; cooked meat (beef, chicken, pork and others). Not allowed: "
            "seafood other than fish, nuts, sauerkraut, whole eggs (egg whites or egg substitute only), and deli meat other than "
            "low-fat chicken or turkey. The 13 pages that conflicted were changed (shellfish → cod, nuts removed, whole egg → "
            "egg whites, sauerkraut → braised cabbage, ham and Canadian bacon → low-fat deli turkey) and recounted. Produce "

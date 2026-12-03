@@ -14,7 +14,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 
 > **Planning for cholesterol (C39):** the three 🔎 shrimp meals, the crab fried rice and the tilapia bowl each have an audited **Pacific cod option** on their page that cuts cholesterol to about 42–52 mg per serving. Prefer those options, or the fish, bean and egg-white meals with the lowest **Chol.** values below, and ask the care team about shellfish.
 
-**389 recipes passed**: 138 meals and 251 snacks, desserts, sides, sauces and drinks. **93** include an item on the double-check list.
+**389 recipes passed**: 138 meals and 251 snacks, desserts, sides, sauces and drinks. **92** include an item on the double-check list.
 
 ## Breakfast
 
@@ -334,7 +334,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Ginger Pollock Fish Balls with Tamari-Lime Dip](snacks/ginger-pollock-fish-balls-with-tamari-lime-dip.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.330 g | 0.09 g | 28 mg | half the cooked balls by weight (about 4) + half the dip | Agent B (B32, v2) |
 | [Mandarin Cottage-Cheese Cup](snacks/mandarin-cottage-cheese-cup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.355 g | 0.19 g | 8 mg | 1 cup | Agent B (B17, v2) |
 | [Cucumber Sticks with Counted Lemon-Yogurt Dip](snacks/cucumber-sticks-with-counted-lemon-yogurt-dip.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.357 g | 0.18 g | 2 mg | 1 portion (whole recipe) | Agent C (C23, v7), C7-S2 |
-| [Egg-Drop Soup Cup with Creamed Corn](snacks/egg-drop-soup-cup-with-creamed-corn.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.399 g | 0.05 g | 0 mg | 1 large mug (about 1 1/2 cups) | Agent B (B32, v2) |
+| [Egg-Drop Soup Cup with Creamed Corn](snacks/egg-drop-soup-cup-with-creamed-corn.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.399 g | 0.05 g | 0 mg | 1 large mug (about 1 1/2 cups) | Agent B (B32, v2) |
 | [Ginger Rice-Noodle Egg-White Snack Bowl (no peanuts)](snacks/ginger-rice-noodle-egg-white-snack-bowl.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.419 g | 0.07 g | 0 mg | 1 portion (whole recipe) | Agent C (C28, v7), C7-N3 |
 | [Peach-Ripple Greek Yogurt Cup](snacks/peach-ripple-yogurt-cup.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.424 g | 0.22 g | 9 mg | 1 bowl | Agent D (D2) (Recipe 3) |
 | [Corn Flake, Pretzel & Raisin Crunch Mix](snacks/corn-flake-pretzel-and-raisin-crunch-mix.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.426 g | 0.07 g | 0 mg | about 1 cup | Agent B (B18, v2) |
@@ -435,7 +435,7 @@ Every recipe in this folder passed **Agent E's fat audit** under the user's limi
 | [Skim Masala Chai Latte](drinks/skim-masala-chai-latte.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.122 g | 0.08 g | 2 mg | 1 mug (1/2 of batch) | Agent B (B3–B8) |
 | [Cucumber-Mint-Lime Agua Fresca](drinks/cucumber-mint-lime-agua-fresca.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.126 g | 0.01 g | 0 mg | ~1 cup (1/5 of batch) | Agent B (B3–B8) |
 | [Watermelon Agua Fresca](drinks/watermelon-agua-fresca.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.162 g | 0.02 g | 0 mg | ~1 cup (1/6 of batch) | Agent B (B3–B8) |
-| [Skim 'Latte' Steamer with Cinnamon-Ginger Spice](drinks/skim-latte-steamer.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.181 g | 0.11 g | 4 mg | 1 mug (~300 ml) | Agent B (B3–B8) |
+| [Skim 'Latte' Steamer with Cinnamon](drinks/skim-latte-steamer.md) 🟡 | snack / dessert / side (limit ≤ 1 g) | ✅ 0.181 g | 0.11 g | 4 mg | 1 mug (~300 ml) | Agent B (B3–B8) |
 | [Hot Spiced Apple Cider](drinks/hot-spiced-apple-cider.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.216 g | 0.04 g | 0 mg | ~2/3 cup (1/6 of batch) | Agent B (B3–B8) |
 | [Peach-Milk Slush](drinks/peach-milk-slush.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.260 g | 0.14 g | 5 mg | ≈ 1½ cups | Agent D (D2) (Recipe 5) |
 | [Skim 'Eggnog' (yolk-free, cooked)](drinks/skim-eggnog.md) | snack / dessert / side (limit ≤ 1 g) | ✅ 0.286 g | 0.16 g | 5 mg | 1 cup (1/2 of the batch) | Agent B (B3–B8) |

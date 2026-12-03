@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.399 g total fat** per serving · saturated fat 0.05 g · cholesterol 0.0 mg
 
-**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
+**Food rules:** ✅ every ingredient is allowed under the user's rules.
 
 | | |
 |---|---|
@@ -21,7 +21,7 @@
 
 - 3/4 cup reduced-sodium chicken broth (180 g)
 - 1/2 cup water (part of the soup) (120 g)
-- 1/4 cup canned cream-style corn (60 g) 🟡
+- 1/4 cup canned cream-style corn (60 g)
 - 2 large egg whites (pasteurized) (66 g)
 - 2 tsp cornstarch (6 g)
 - 1 Tbsp cold water (15 g)
@@ -46,9 +46,7 @@
 
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
-🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
-
-- 1/4 cup canned cream-style corn (60 g) — saturated fat / cholesterol source (USDA: Corn, sweet, yellow, canned, cream style, regular pack)
+✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried spices and tap water) still apply.
 
 Handling:
 
