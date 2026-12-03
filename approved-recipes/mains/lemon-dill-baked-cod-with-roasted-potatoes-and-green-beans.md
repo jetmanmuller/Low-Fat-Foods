@@ -33,12 +33,12 @@
 ## Method
 
 1. Scrub the produce under running water with a clean brush. Cut the potato into 1-inch cubes, toss with the paprika, garlic powder and half the salt, and roast on parchment at 425 °F for 30–35 min, turning once.
-2. For the last 15 min, put the cod on a parchment-lined pan. Pour on the lemon juice and sprinkle with the dill, pepper and the rest of the salt. Bake at 425 °F for 12–15 min, until it flakes and reaches 145 °F.
+2. For the last 15 min, put the cod on a second, separate parchment-lined pan, kept away from the potatoes; use clean tools after touching the raw fish (A124). Pour on the lemon juice and sprinkle with the dill, pepper and the rest of the salt. Bake at 425 °F for 12–15 min, until it flakes and reaches 145 °F.
 3. Heat the drained green beans in a small pan with 2 Tbsp of the water, then plate everything together.
 
 ## Notes
 
-- Proposer's double-check notes: fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky
+- Proposer's double-check notes: fish: cholesterol (fish is user-approved; shellfish is not allowed); cook to 145 °F, opaque and flaky
 
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
@@ -51,6 +51,7 @@ Handling:
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 

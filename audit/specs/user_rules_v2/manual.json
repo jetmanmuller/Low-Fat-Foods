@@ -243,6 +243,12 @@
  "oven-fish-and-chips-with-peas-and-yogurt-tartar-sauce": {
   "check": [
    "The thin egg-white coating on the fish can't be probed to 160 °F with a thermometer (D56/B23). 'Dry and crisp, no wet egg white' is only a cooking cue. The fish itself is checked to 145 °F. Allowed under 'all other ingredients are ok', but please confirm."
+  ],
+  "step_edits": [
+   [
+    "Bake on parchment for the last 12–15 min,",
+    "Bake it on a second, separate parchment-lined pan, kept away from the potatoes, for the last 12–15 min (use clean tools after touching the raw fish and egg; A124),"
+   ]
   ]
  },
  "garlic-shrimp-marinara-spaghetti": {
@@ -985,6 +991,19 @@
    [
     "Boil the peeled sweet potatoes 20 min, then mash",
     "Scrub and peel the sweet potatoes, boil them 20 min and drain. Weigh 800 g of the cooked flesh (any extra is not part of this recipe; C52), then mash it"
+   ]
+  ]
+ },
+ "angel-food-cake-with-peaches-and-vanilla-yogurt-cream": {
+  "relabel": {
+   "18088": "50 g plain angel food cake (1/12 of a cake)"
+  }
+ },
+ "lemon-dill-baked-cod-with-roasted-potatoes-and-green-beans": {
+  "step_edits": [
+   [
+    "For the last 15 min, put the cod on a parchment-lined pan.",
+    "For the last 15 min, put the cod on a second, separate parchment-lined pan, kept away from the potatoes; use clean tools after touching the raw fish (A124)."
    ]
   ]
  }

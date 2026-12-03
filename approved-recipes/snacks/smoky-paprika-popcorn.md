@@ -40,6 +40,7 @@
 Handling:
 
 - **Storage:** eat it promptly. Keep the dry ingredients sealed and dry, and follow the care team's rules for packaged snacks. No shelf-life claim is made.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 

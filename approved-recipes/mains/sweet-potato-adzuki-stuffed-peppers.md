@@ -25,7 +25,7 @@
 - 1/2 cup salsa (130 g)
 - 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (15 g)
 - 1/2 tsp garlic powder (1.6 g)
-- 1/4 cup plain yogurt (61 g)
+- 1/4 cup plain nonfat (skim) yogurt (61 g)
 - 0.8 g (about 1.25 tsp) dried cilantro (coriander leaf)
 
 ## Method
@@ -39,7 +39,7 @@
 ## Label checks (when shopping)
 
 - **1/2 cup salsa (130 g)** — jarred salsa, 0 g fat, no oil in ingredient list
-- **1/4 cup plain yogurt (61 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **1/4 cup plain nonfat (skim) yogurt (61 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
 - **Ingredient list (v3, D82):** for 1/2 cup salsa (130 g), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Auditor changes vs. the submitted version
@@ -59,6 +59,7 @@ Handling:
 - **Cooked grains, beans, potatoes:** cook fresh; chill leftovers within 2 hours (1 hour above 90 °F); use within 2 days; reheat once to 165 °F.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -70,7 +71,7 @@ Handling:
 | 1/2 cup salsa (130 g) | 130.0 | Sauce, salsa, ready-to-serve (`06164`) | 0.17 | 0.221 |
 | 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) (15 g) | 15.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.035 |
 | 1/2 tsp garlic powder (1.6 g) | 1.6 | Spices, garlic powder (`02020`) | 0.73 | 0.012 |
-| 1/4 cup plain yogurt (61 g) | 61.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.110 |
+| 1/4 cup plain nonfat (skim) yogurt (61 g) | 61.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.110 |
 | 0.8 g (about 1.25 tsp) dried cilantro (coriander leaf) | 0.8 | Spices, coriander leaf, dried (`02012`) | 4.78 | 0.038 |
 | **Whole batch** | **968** | | | **1.506** |
 | **Per serving (÷ 4)** | **≈ 242** raw input | | | **0.377** |

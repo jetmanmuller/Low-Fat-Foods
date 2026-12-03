@@ -15,12 +15,12 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 cup pasteurized carton orange juice (not fresh-squeezed) (248 g) (57%), 1/2 cup plain yogurt (122 g) (42%), 1/2 tsp vanilla extract (2.1 g) (0%) |
+| **Biggest fat contributors** | 1 cup pasteurized carton orange juice (not fresh-squeezed) (248 g) (57%), 1/2 cup plain nonfat (skim) yogurt (122 g) (42%), 1/2 tsp vanilla extract (2.1 g) (0%) |
 
 ## Ingredients
 
 - 1 cup pasteurized carton orange juice (not fresh-squeezed) (248 g)
-- 1/2 cup plain yogurt (122 g)
+- 1/2 cup plain nonfat (skim) yogurt (122 g)
 - 2 tsp honey (14 g)
 - 1/2 tsp vanilla extract (2.1 g)
 
@@ -32,7 +32,7 @@
 
 ## Label checks (when shopping)
 
-- **1/2 cup plain yogurt (122 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **1/2 cup plain nonfat (skim) yogurt (122 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
 
 ## Auditor changes vs. the submitted version
 
@@ -48,13 +48,14 @@ Handling:
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **No-cook dish:** assemble it right before eating and eat it right away. Don't leave it out more than 2 hours (1 hour above 90 °F). Refrigerate any leftovers at once and eat them within 1 day; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 cup pasteurized carton orange juice (not fresh-squeezed) (248 g) | 248.0 | Orange juice, chilled, includes from concentrate (`09209`) | 0.12 | 0.298 |
-| 1/2 cup plain yogurt (122 g) | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
+| 1/2 cup plain nonfat (skim) yogurt (122 g) | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
 | 2 tsp honey (14 g) | 14.0 | Honey (`19296`) | 0.00 | 0.000 |
 | 1/2 tsp vanilla extract (2.1 g) | 2.1 | Vanilla extract (`02050`) | 0.06 | 0.001 |
 | **Whole batch** | **386** | | | **0.518** |

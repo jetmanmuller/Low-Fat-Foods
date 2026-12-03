@@ -503,6 +503,8 @@ def load_specs():
             why = rules_v2.apply(r, I)
             for _ing in r.ingredients:
                 _ing.text = labels.tidy(_ing.text, _ing.ndb)
+            r.notes = [n.replace("fish or shellfish: cholesterol;", "fish: cholesterol (fish is user-approved; shellfish is not allowed);")
+                       for n in ([r.notes] if isinstance(r.notes, str) else r.notes)]
             for _ndb, _txt in rules_v2.overlay().get(_orig_slug, {}).get("relabel", {}).items():
                 _hit = [i for i in r.ingredients if i.ndb == _ndb]
                 if not _hit:
@@ -748,6 +750,9 @@ def render_recipe(r: Recipe):
                 "or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried "
                 "spices and tap water) still apply." + extra, ""]
     out += ["Handling:", ""] + [f"- {x}" for x in nfs.handling_lines(r)] + [f"- {rules_v2.leftovers(r)}"]
+    out += ["- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, "
+            "nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, "
+            "so recheck when you buy a new brand or package."]
     out += ["", "## Fat audit (USDA SR28, line by line)", "", ingredient_table(r), "", DISCLAIMER, ""]
     return "\n".join(out)
 

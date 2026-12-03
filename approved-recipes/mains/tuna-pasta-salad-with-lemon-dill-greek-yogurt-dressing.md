@@ -51,7 +51,7 @@
 
 ## Notes
 
-- Proposer's double-check notes: fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky · nonfat Greek yogurt: live cultures (same question)
+- Proposer's double-check notes: fish: cholesterol (fish is user-approved; shellfish is not allowed); cook to 145 °F, opaque and flaky · nonfat Greek yogurt: live cultures (same question)
 - Tuna fat varies by brand (A55/A63/A112): StarKist chunk light in water lists 0.5 g fat per drained 113 g, while the premium chunk light lists 1 g. Labels are rounded: under FDA rounding, a '1 g per 113 g' label means about 0.75 to under 1.25 g, or under about 1.11 g per 100 g. The audit uses the SR28 average of 0.96 g/100 g. The portion was reduced so that, in an illustrative sensitivity scenario at 1.33 g/100 g tuna with every other ingredient held at its generic estimate, the plate still comes in under 3 g. That scenario is not a guaranteed upper bound for a real can or a real plate. For a strict total, use the brand's unrounded data (ask the maker) and recompute.
 
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
@@ -65,6 +65,7 @@ Handling:
 - **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 

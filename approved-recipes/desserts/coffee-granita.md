@@ -38,6 +38,7 @@ Handling:
 
 - **Coffee:** brew it through a paper filter (drip or pour-over). Unfiltered coffee (French press, boiled, Turkish, espresso-style) keeps coffee oils that can raise LDL cholesterol, decaf included (D62). This is on the double-check list.
 - **No-cook dish:** assemble it right before eating and eat it right away. Don't leave it out more than 2 hours (1 hour above 90 °F). Refrigerate any leftovers at once and eat them within 1 day; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 

@@ -43,6 +43,7 @@
 Handling:
 
 - **Storage:** keep the blend in a clean, dry, airtight jar made only from sealed commercial spices, and use a clean dry spoon. Add it before cooking where you can. Follow the care team's rules for dried spices. No shelf-life claim is made.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 

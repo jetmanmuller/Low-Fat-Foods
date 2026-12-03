@@ -23,7 +23,7 @@
 - 1 cup diced celery (101 g) 🟡
 - 1/4 cup minced onions (40 g)
 - 1/2 cup fat-free sour cream (115 g) 🟡
-- 1/4 cup plain yogurt (61 g)
+- 1/4 cup plain nonfat (skim) yogurt (61 g)
 - 1 tsp prepared mustard (5 g)
 - 1 Tbsp cider vinegar (15 g)
 - 0.4 g (about 0.5 tsp) dried dill
@@ -39,7 +39,7 @@
 ## Label checks (when shopping)
 
 - **1/2 cup fat-free sour cream (115 g)** — fat-free sour cream, 0 g fat (prefer brands without 'cream' in the ingredient list)
-- **1/4 cup plain yogurt (61 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **1/4 cup plain nonfat (skim) yogurt (61 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
 - **1 tsp prepared mustard (5 g)** — prepared yellow mustard (mustard seed is fatty — measure it)
 
 ## Auditor changes vs. the submitted version
@@ -59,6 +59,7 @@ Handling:
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -68,7 +69,7 @@ Handling:
 | 1 cup diced celery (101 g) | 101.0 | Celery, raw (`11143`) | 0.17 | 0.172 |
 | 1/4 cup minced onions (40 g) | 40.0 | Onions, raw (`11282`) | 0.10 | 0.040 |
 | 1/2 cup fat-free sour cream (115 g) | 115.0 | Sour cream, fat free (`01180`) | 0.00 | 0.000 |
-| 1/4 cup plain yogurt (61 g) | 61.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.110 |
+| 1/4 cup plain nonfat (skim) yogurt (61 g) | 61.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.110 |
 | 1 tsp prepared mustard (5 g) | 5 | Mustard, prepared, yellow (`02046`) | 3.34 | 0.167 |
 | 1 Tbsp cider vinegar (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 0.4 g (about 0.5 tsp) dried dill | 0.4 | Spices, dill weed, dried (`02017`) | 4.36 | 0.017 |

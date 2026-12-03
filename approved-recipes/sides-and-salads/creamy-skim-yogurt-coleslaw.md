@@ -15,13 +15,13 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 4 cups shredded cabbage (356 g) (49%), 1/2 cup plain yogurt (122 g) (30%), 1/2 cup shredded carrots (64 g) (21%) |
+| **Biggest fat contributors** | 4 cups shredded cabbage (356 g) (49%), 1/2 cup plain nonfat (skim) yogurt (122 g) (30%), 1/2 cup shredded carrots (64 g) (21%) |
 
 ## Ingredients
 
 - 4 cups shredded cabbage (356 g) 🟡
 - 1/2 cup shredded carrots (64 g)
-- 1/2 cup plain yogurt (122 g)
+- 1/2 cup plain nonfat (skim) yogurt (122 g)
 - 1 Tbsp cider vinegar (15 g)
 - 2 tsp granulated sugar (8 g)
 - 1/4 tsp table salt (1.5 g)
@@ -35,7 +35,7 @@
 
 ## Label checks (when shopping)
 
-- **1/2 cup plain yogurt (122 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **1/2 cup plain nonfat (skim) yogurt (122 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
 
 ## Auditor changes vs. the submitted version
 
@@ -54,6 +54,7 @@ Handling:
 - **Cabbage (A103):** throw away the outer leaves, separate the leaves (or quarter the head and fan the layers apart), and rinse each leaf under running water, rubbing it with clean hands, before cutting. Whether this counts as 'easy to scrub' is a question on the double-check list. Rinsing lowers germs but doesn't remove them all, and the cabbage is cooked in every recipe.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -61,7 +62,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 4 cups shredded cabbage (356 g) | 356.0 | Cabbage, raw (`11109`) | 0.10 | 0.356 |
 | 1/2 cup shredded carrots (64 g) | 64.0 | Carrots, raw (`11124`) | 0.24 | 0.154 |
-| 1/2 cup plain yogurt (122 g) | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
+| 1/2 cup plain nonfat (skim) yogurt (122 g) | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
 | 1 Tbsp cider vinegar (15 g) | 15.0 | Vinegar, cider (`02048`) | 0.00 | 0.000 |
 | 2 tsp granulated sugar (8 g) | 8 | Sugars, granulated (`19335`) | 0.00 | 0.000 |
 | 1/4 tsp table salt (1.5 g) | 1.5 | Salt, table (`02047`) | 0.00 | 0.000 |

@@ -46,6 +46,7 @@ Handling:
 - **Citrus zest:** the zest is the fruit's outer skin, so scrub the whole lemon or orange under running water with a clean brush and dry it before zesting (B26). Use an unbruised fruit.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Storage (D61):** home-oven-dried zest is not a tested shelf-stable product. Make a small batch, keep it in a clean, dry, airtight jar in the fridge, and use it within 2 days, or ask the care team about longer storage. Add the blend to food before cooking where you can. No shelf-life claim is made.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 

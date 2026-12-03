@@ -27,7 +27,7 @@
 - 1 Tbsp fresh ginger (6 g)
 - 1 tsp curry powder (2 g)
 - 1 cup tap water (240 g)
-- 1/2 cup plain yogurt (122 g)
+- 1/2 cup plain nonfat (skim) yogurt (122 g)
 - 1/2 tsp table salt (3 g)
 
 ## Method
@@ -41,7 +41,7 @@
 ## Label checks (when shopping)
 
 - **1 can (10 oz) tomatoes (283 g)** — canned tomatoes with green chilies, 0 g fat, no oil
-- **1/2 cup plain yogurt (122 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **1/2 cup plain nonfat (skim) yogurt (122 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
 
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
@@ -55,6 +55,7 @@ Handling:
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
@@ -68,7 +69,7 @@ Handling:
 | 1 Tbsp fresh ginger (6 g) | 6 | Ginger root, raw (`11216`) | 0.75 | 0.045 |
 | 1 tsp curry powder (2 g) | 2 | Spices, curry powder (`02015`) | 14.01 | 0.280 |
 | 1 cup tap water (240 g) | 240.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
-| 1/2 cup plain yogurt (122 g) | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
+| 1/2 cup plain nonfat (skim) yogurt (122 g) | 122.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.220 |
 | 1/2 tsp table salt (3 g) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | **Whole batch** | **1622** | | | **2.001** |
 | **Per serving (÷ 6)** | **≈ 270** raw input | | | **0.334** |

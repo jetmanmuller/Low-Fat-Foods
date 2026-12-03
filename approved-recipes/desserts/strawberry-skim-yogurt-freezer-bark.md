@@ -15,11 +15,11 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 cup plain yogurt (245 g) (69%), 76 g canned strawberries (31%) |
+| **Biggest fat contributors** | 1 cup plain nonfat (skim) yogurt (245 g) (69%), 76 g canned strawberries (31%) |
 
 ## Ingredients
 
-- 1 cup plain yogurt (245 g)
+- 1 cup plain nonfat (skim) yogurt (245 g)
 - 1 Tbsp honey (21 g)
 - 76 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained)
 
@@ -32,7 +32,7 @@
 
 ## Label checks (when shopping)
 
-- **1 cup plain yogurt (245 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
+- **1 cup plain nonfat (skim) yogurt (245 g)** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)
 
 ## Auditor changes vs. the submitted version
 
@@ -48,12 +48,13 @@ Handling:
 - **Honey:** this recipe was audited with commercially pasteurized honey (check the label). Whether raw or unpasteurized honey is acceptable is a question for the care team (it is on the user's double-check list), so use pasteurized honey unless they say otherwise.
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 cup plain yogurt (245 g) | 245.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.441 |
+| 1 cup plain nonfat (skim) yogurt (245 g) | 245.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.441 |
 | 1 Tbsp honey (21 g) | 21.0 | Honey (`19296`) | 0.00 | 0.000 |
 | 76 g canned strawberries, weighed WITH their syrup (fruit and syrup are used together; not drained) | 76.0 | Strawberries, canned, heavy syrup pack, solids and liquids (`09317`) | 0.26 | 0.198 |
 | **Whole batch** | **342** | | | **0.639** |

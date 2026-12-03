@@ -19,7 +19,7 @@
 
 ## Ingredients
 
-- 2 cups vanilla ice cream (284 g) 🟡
+- 2 cups fat-free vanilla ice cream (284 g) 🟡
 - 1 cup crushed canned pineapple in juice (249 g)
 - 2 tsp brown sugar (9 g)
 - 1/2 Tbsp grated fresh ginger (3 g)
@@ -36,9 +36,9 @@
 
 ## Label checks (when shopping)
 
-- **2 cups vanilla ice cream (284 g)** — fat-free vanilla ice cream: label 0 g fat; ingredients start with skim/nonfat milk; no cream, oil or mono- and diglycerides
+- **2 cups fat-free vanilla ice cream (284 g)** — fat-free vanilla ice cream: label 0 g fat; ingredients start with skim/nonfat milk; no cream, oil or mono- and diglycerides
 - **1 cup crushed canned pineapple in juice (249 g)** — pineapple packed in 100% juice, 0 g fat
-- **Ingredient list (v3, D82):** for 2 cups vanilla ice cream (284 g), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
+- **Ingredient list (v3, D82):** for 2 cups fat-free vanilla ice cream (284 g), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Auditor changes vs. the submitted version
 
@@ -48,19 +48,20 @@
 
 🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
 
-- 2 cups vanilla ice cream (284 g) — other ingredient: fat-free ice cream — sealed, commercially packaged hard ice cream only (never soft-serve); fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption, not a guaranteed maximum; real products vary)
+- 2 cups fat-free vanilla ice cream (284 g) — other ingredient: fat-free ice cream — sealed, commercially packaged hard ice cream only (never soft-serve); fat is screened with a 0.5 g/100 g sensitivity allowance because a 0 g label is rounded (an assumption, not a guaranteed maximum; real products vary)
 
 Handling:
 
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 2 cups vanilla ice cream (284 g) | 284.0 | Ice creams, vanilla, fat free (`19867`) | 0.00 | 0.000 |
+| 2 cups fat-free vanilla ice cream (284 g) | 284.0 | Ice creams, vanilla, fat free (`19867`) | 0.00 | 0.000 |
 | 1 cup crushed canned pineapple in juice (249 g) | 249.0 | Pineapple, canned, juice pack, solids and liquids (`09268`) | 0.08 | 0.199 |
 | 2 tsp brown sugar (9 g) | 9 | Sugars, brown (`19334`) | 0.00 | 0.000 |
 | 1/2 Tbsp grated fresh ginger (3 g) | 3 | Ginger root, raw (`11216`) | 0.75 | 0.022 |

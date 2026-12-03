@@ -170,5 +170,10 @@ def tidy(text: str, ndb: str = "") -> str:
         if old in out:
             # A121: match whole words only, so "apple juice" never fires inside "pineapple juice".
             out = re.sub(r"(?<![A-Za-z])" + re.escape(old), lambda _m, n=new: n, out)
+    # D83: say "nonfat" / "fat-free" on the line itself for the user-approved fat-free products.
+    if ndb == "01118" and "plain yogurt" in out and "nonfat" not in out and "skim" not in out:
+        out = out.replace("plain yogurt", "plain nonfat (skim) yogurt")
+    if ndb == "19867" and "fat-free" not in out and "fat free" not in out:
+        out = out.replace("vanilla ice cream", "fat-free vanilla ice cream")
     out = re.sub(r"\s{2,}", " ", out).replace(" ,", ",").replace(" )", ")").strip()
     return out

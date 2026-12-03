@@ -15,11 +15,11 @@
 | **Proposed by** | Agent B (B17, v2) |
 | **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/c308268/research/data/agent-B-v2-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 1/2 Tbsp nonfat Greek yogurt (40 g) (46%), 1/12 of a cake (50 g) (44%), 1/2 cup canned peaches (120 g) (11%) |
+| **Biggest fat contributors** | 2 1/2 Tbsp nonfat Greek yogurt (40 g) (46%), 50 g plain angel food cake (1/12 of a cake) (44%), 1/2 cup canned peaches (120 g) (11%) |
 
 ## Ingredients
 
-- 1/12 of a cake (50 g)
+- 50 g plain angel food cake (1/12 of a cake)
 - 1/2 cup canned peaches (120 g)
 - 2 1/2 Tbsp nonfat Greek yogurt (40 g)
 - 1 tsp granulated sugar (4 g)
@@ -31,9 +31,9 @@
 
 ## Label checks (when shopping)
 
-- **1/12 of a cake (50 g)** — angel food mix whose ingredient list has no oil/shortening
+- **50 g plain angel food cake (1/12 of a cake)** — angel food mix whose ingredient list has no oil/shortening
 - **1/2 cup canned peaches (120 g)** — peaches packed in 100% juice, 0 g fat
-- **Ingredient list (v3, D82):** for 1/12 of a cake (50 g), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
+- **Ingredient list (v3, D82):** for 50 g plain angel food cake (1/12 of a cake), read the full ingredient list as well as the fat line. It must contain **no whole egg or yolk** (egg whites or egg substitute are fine), **no nuts or peanuts** and **no shellfish**, per your 18:14Z decisions. Many products are fine (for example, plain dry pasta is usually egg-free and angel food cake uses egg whites), but recipes vary by brand. If a product fails, choose another brand.
 
 ## Notes
 
@@ -47,12 +47,13 @@ Handling:
 
 - **Dairy:** buy only if the label says pasteurized (or made from pasteurized milk); sealed, within date, kept at ≤ 40 °F. Ask the care team about live-culture yogurt (policies differ).
 - **No-cook dish:** assemble it right before eating and eat it right away. Don't leave it out more than 2 hours (1 hour above 90 °F). Refrigerate any leftovers at once and eat them within 1 day; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1/12 of a cake (50 g) | 50.0 | Cake, angelfood, dry mix, prepared (`18088`) | 0.30 | 0.150 |
+| 50 g plain angel food cake (1/12 of a cake) | 50.0 | Cake, angelfood, dry mix, prepared (`18088`) | 0.30 | 0.150 |
 | 1/2 cup canned peaches (120 g) | 120.0 | Peaches, canned, juice pack, solids and liquids (`09238`) | 0.03 | 0.036 |
 | 2 1/2 Tbsp nonfat Greek yogurt (40 g) | 40.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.156 |
 | 1 tsp granulated sugar (4 g) | 4 | Sugars, granulated (`19335`) | 0.00 | 0.000 |

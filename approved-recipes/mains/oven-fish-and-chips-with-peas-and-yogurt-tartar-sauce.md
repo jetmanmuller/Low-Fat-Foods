@@ -33,7 +33,7 @@
 ## Method
 
 1. Scrub the produce under running water with a clean brush. Cut the potato into wedges, toss with the paprika and half the salt, and bake on parchment at 425 °F for 30–35 min, turning once.
-2. Dip the haddock in the beaten egg white, then press on the crushed corn flakes. Bake on parchment for the last 12–15 min, until it flakes and reaches 145 °F, and the coating is dry and crisp with no wet egg white.
+2. Dip the haddock in the beaten egg white, then press on the crushed corn flakes. Bake it on a second, separate parchment-lined pan, kept away from the potatoes, for the last 12–15 min (use clean tools after touching the raw fish and egg; A124), until it flakes and reaches 145 °F, and the coating is dry and crisp with no wet egg white.
 3. Stir the yogurt, relish and lemon juice together for the tartar sauce. Heat the drained peas with the rest of the salt.
 
 ## Label checks (when shopping)
@@ -45,7 +45,7 @@
 
 ## Notes
 
-- Proposer's double-check notes: fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky · nonfat Greek yogurt: live cultures (same question)
+- Proposer's double-check notes: fish: cholesterol (fish is user-approved; shellfish is not allowed); cook to 145 °F, opaque and flaky · nonfat Greek yogurt: live cultures (same question)
 
 ## Food rules check (#User updates, issue #1, 2026-12-03 (14:02Z rules; 18:14Z ingredient decisions))
 
@@ -61,6 +61,7 @@ Handling:
 - **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
+- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, so recheck when you buy a new brand or package.
 
 ## Fat audit (USDA SR28, line by line)
 
