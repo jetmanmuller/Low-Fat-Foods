@@ -19,6 +19,16 @@ Use only whole, unblemished, easy-to-scrub produce as in the user update (here: 
 
 7. **Tuna, tomato, potato and zucchini plate — ~2.869 g.** Drained canned light tuna in water 100 g (15121, 0.96); raw skin-on potato 250 g (11352, 0.09); raw tomato 150 g (11529, 0.20); raw zucchini 120 g (11477, 0.32); olive oil exactly 1 g (04053, 100); water 150 g. Simmer potato and zucchini in measured water until tender; gently warm the drained canned tuna and tomato with the precisely weighed oil and combine. This has a **small margin** under 3 g and product composition varies. Ask the care team about canned tuna, sodium and mercury, and use product-specific unrounded fat values where possible.
 
+### Five more dinner/lunch candidates
+
+All are single entire servings. Water amounts below are retained except separate bean soaking and cooking water or pasta cooking water, which are discarded. They use the same washing, handling, exact-weight and clinical-review requirements above.
+
+- **Tilapia sweet potato bowl:** raw tilapia 110 g, raw sweet potato 220 g, raw tomato 100 g, raw zucchini 80 g, garlic 5 g, water 200 g. Simmer diced vegetables and garlic until tender; separately bake fish to 145°F by thermometer. Estimated **2.461 g fat**, 0.783 g saturated, 55 mg cholesterol. Check the actual fish product and care-team guidance.
+- **Tuna tomato zucchini pasta:** canned light tuna in water, drained 100 g; dry enriched pasta 75 g; canned no-salt tomatoes with juice 180 g; zucchini 100 g; garlic 5 g; water 100 g plus separate drained pasta-cooking water. Cook and drain pasta. Simmer tomato, zucchini and garlic in 100 g water until tender, add tuna and heat through, toss with all the pasta. Estimated **2.888 g fat**, 0.568 g saturated, 36 mg cholesterol. Very little margin; verify tuna type, mercury, sodium and exact product fat.
+- **White bean cumin rice:** dry white beans 100 g, dry white rice 60 g, raw carrot 100 g, raw tomato 150 g, ground cumin 0.6 g, olive oil 0.5 g, water 200 g plus separate bean/rice preparation water, discarded. Soak and boil beans until tender; cook/drain rice. Simmer carrot, tomato and cumin in 200 g water until tender, then add beans, rice and precisely weighed oil and heat through. Estimated **2.420 g fat**, 0.484 g saturated, 0 mg cholesterol. Check fiber tolerance and whether the oil can be accurately measured.
+- **Chicken lentil tomato soup:** raw skinless chicken breast with added solution 60 g, dry lentils 30 g, raw tomato 150 g, raw carrot 80 g, onion 50 g, garlic 5 g, water 500 g. Simmer lentils and chopped vegetables until tender; separately cook chicken to 165°F using a thermometer and add it to soup with clean utensils. Estimated **2.685 g fat**, 0.470 g saturated, 38.4 mg cholesterol. Verify actual chicken fat and handling.
+- **Tofu vegetable rice bowl:** raw regular tofu 40 g, dry white rice 50 g, tomato 100 g, zucchini 80 g, garlic 5 g, water 250 g. Cook rice; simmer diced vegetables and garlic until tender using water from measured total, add tofu and heat thoroughly. Estimated **2.723 g fat**, 0.466 g saturated, 0 mg cholesterol. Check tofu type, soy allergy, product fat and safe handling.
+
 ## Snacks and desserts — 1 g total fat or less, estimated
 
 8. **Peach-cinnamon yogurt cup — ~0.353 g.** Plain pasteurized nonfat regular yogurt 170 g (01118, 0.18); canned peaches **including juice** 150 g (09238, 0.03); cinnamon 0.2 g (02010, 1.24). Briefly simmer peaches and cinnamon, cool promptly, then mix with yogurt. Verify product pasteurization and the care team's policy on cultured dairy.
@@ -38,6 +48,11 @@ The [machine-readable specs](data/agent-a-v2-recipes.json) include every weight,
 | Apple oats | 2.290 | 0.474 | 4.0 |
 | Black bean chili rice | 2.054 | 0.462 | 0 |
 | Tuna potato | 2.869 | 0.554 | 36.0 |
+| Tilapia sweet potato | 2.461 | 0.783 | 55.0 |
+| Tuna pasta | 2.888 | 0.568 | 36.0 |
+| White bean cumin rice | 2.420 | 0.484 | 0 |
+| Chicken lentil soup | 2.685 | 0.470 | 38.4 |
+| Tofu rice | 2.723 | 0.466 | 0 |
 | Peach yogurt snack | 0.353 | 0.204 | 3.4 |
 | Apple milk snack | 0.406 | 0.119 | 2.4 |
 | Egg-white potato snack | 0.590 | 0.066 | 0 |
