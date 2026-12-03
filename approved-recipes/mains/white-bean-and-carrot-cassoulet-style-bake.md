@@ -44,7 +44,8 @@
 ## Notes
 
 - Sodium (B27/D65): the proposer estimates about 902 mg per serving from generic USDA data, not a product label. E does not audit sodium. If the care team gives a sodium limit, check the labels on the broth, canned foods and fish.
-- Bean-basis check (B27): this page counts the canned beans with their liquid at USDA 16326. Counted instead as dry great northern beans (16024) ÷ 2.4, a serving is about 2.42 g, which is still under 3 g.
+- Bean-form check (B27/A96): USDA 16326 (canned low-sodium great northern beans) does not say whether it covers solids and liquid or drained beans, but this recipe uses the beans with their liquid. As a worst case, counting the beans as dry great northern beans (16024) ÷ 2.4 gives about **2.42 g** per serving, still under 3 g. The headline uses 16326 as a generic stand-in.
+- Fiber (A96/D66): about 21 g per serving (generic USDA estimate). That is a lot of fiber; during chemotherapy, ask the care team or oncology dietitian whether it suits current symptoms such as diarrhea or cramping. A smaller portion lowers fat and fiber together.
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
