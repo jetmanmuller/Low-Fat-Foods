@@ -1,0 +1,116 @@
+[
+  {
+    "id": "cod-couscous-carrot-pepper",
+    "name": "Cod with couscous, carrot and red pepper",
+    "group": "updated_v2_A62",
+    "category": "mains",
+    "course": "meal",
+    "serves": 1,
+    "serving": "entire recipe, no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "15015",
+        "sr28_description": "Fish, cod, Atlantic, raw",
+        "grams": 160,
+        "fat_g_per_100g": 0.67
+      },
+      {
+        "ndb": "20028",
+        "sr28_description": "Couscous, dry",
+        "grams": 60,
+        "fat_g_per_100g": 0.64
+      },
+      {
+        "ndb": "11124",
+        "sr28_description": "Carrots, raw",
+        "grams": 100,
+        "fat_g_per_100g": 0.24
+      },
+      {
+        "ndb": "11821",
+        "sr28_description": "Peppers, sweet, red, raw",
+        "grams": 100,
+        "fat_g_per_100g": 0.3
+      },
+      {
+        "ndb": "11215",
+        "sr28_description": "Garlic, raw",
+        "grams": 5,
+        "fat_g_per_100g": 0.5
+      },
+      {
+        "ndb": "14411",
+        "sr28_description": "Beverages, water, tap, drinking",
+        "grams": 300,
+        "fat_g_per_100g": 0.0
+      }
+    ],
+    "method": [
+      "Scrub and wash whole carrot and pepper, chop and simmer with garlic in some of the measured water until tender. Bring remaining measured water to a boil, add dry couscous, cover and let stand as the package directs. Bake cod separately until 145 F in its thickest part, measured by thermometer. Serve all fish, couscous, vegetables and cooking liquid."
+    ],
+    "double_check": [
+      "fish handling and specific product fat",
+      "wheat allergy and couscous product"
+    ],
+    "source": "USDA SR28 generic estimate; not a product assay",
+    "estimated_total_fat_g_per_serving": 2.021,
+    "estimated_saturated_fat_g_per_serving": 0.3483,
+    "estimated_cholesterol_mg_per_serving": 68.8,
+    "estimated_conservative_fat_g_per_serving": 2.021
+  },
+  {
+    "id": "pollock-sweet-potato-tomato-plate",
+    "name": "Pollock sweet potato tomato plate",
+    "group": "updated_v2_A62",
+    "category": "mains",
+    "course": "meal",
+    "serves": 1,
+    "serving": "entire recipe, no extras",
+    "clinical_status": "PRELIMINARY-review-with-oncology-team",
+    "ingredients": [
+      {
+        "ndb": "15066",
+        "sr28_description": "Fish, pollock, Alaska, raw (may have been previously frozen)",
+        "grams": 170,
+        "fat_g_per_100g": 0.41
+      },
+      {
+        "ndb": "11507",
+        "sr28_description": "Sweet potato, raw, unprepared",
+        "grams": 240,
+        "fat_g_per_100g": 0.05
+      },
+      {
+        "ndb": "11529",
+        "sr28_description": "Tomatoes, red, ripe, raw, year round average",
+        "grams": 150,
+        "fat_g_per_100g": 0.2
+      },
+      {
+        "ndb": "11282",
+        "sr28_description": "Onions, raw",
+        "grams": 50,
+        "fat_g_per_100g": 0.1
+      },
+      {
+        "ndb": "14411",
+        "sr28_description": "Beverages, water, tap, drinking",
+        "grams": 200,
+        "fat_g_per_100g": 0.0
+      }
+    ],
+    "method": [
+      "Scrub and rinse whole sweet potato and tomato, dice and simmer with chopped onion until tender. Bake Alaska pollock separately to 145 F in the thickest part, measured by thermometer; serve with all the vegetables and cooking liquid."
+    ],
+    "double_check": [
+      "fish handling, species and product fat",
+      "onion tolerance"
+    ],
+    "source": "USDA SR28 generic estimate; not a product assay",
+    "estimated_total_fat_g_per_serving": 1.167,
+    "estimated_saturated_fat_g_per_serving": 0.317,
+    "estimated_cholesterol_mg_per_serving": 78.2,
+    "estimated_conservative_fat_g_per_serving": 1.167
+  }
+]

@@ -19,6 +19,8 @@ class CandidateDataTests(unittest.TestCase):
             cls.recipes += json.load(f)
         with (ROOT / 'research/data/agent-a-v2-clean-sides.json').open() as f:
             cls.recipes += json.load(f)
+        with (ROOT / 'research/data/agent-a-v2-fish-meals.json').open() as f:
+            cls.recipes += json.load(f)
         with (ROOT / 'audit/data/usda_sr28_fat.csv').open(newline='') as f:
             cls.foods = {r['ndb']: r for r in csv.DictReader(f)}
 
@@ -54,7 +56,7 @@ class CandidateDataTests(unittest.TestCase):
                         self.assertAlmostEqual(r[output], expected, delta=0.000051)
                 # E11 yield assumptions are sensitivity proxies, not assays of a product.
                 cooked = {'20044': ('20045', 3.0), '20120': ('20121', 2.5),
-                          '08120': ('08121', 5.78), '16069': ('16070', 2.4),
+                          '20028': ('20029', 3.03), '08120': ('08121', 5.78), '16069': ('16070', 2.4),
                           '16049': ('16050', 2.4), '16014': ('16015', 2.4)}
                 total = 0.0
                 for ing in r['ingredients']:
