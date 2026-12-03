@@ -54,6 +54,7 @@
       "double_check": [
         "Pasteurized skim milk; cocoa powder may vary in fat; use a matching product."
       ],
+      "screened_fat_per_serving_g": 0.3728,
       "estimates_per_serving": {
         "fat_g": 0.3728,
         "saturated_fat_g": 0.2291,
@@ -76,7 +77,7 @@
         },
         {
           "ndb": "08120",
-          "grams": 24,
+          "grams": 18,
           "description": "Cereals, oats, regular and quick, not fortified, dry",
           "fat_g_per_100g": 6.52,
           "saturated_fat_g_per_100g": 1.11,
@@ -84,7 +85,7 @@
         },
         {
           "ndb": "12063",
-          "grams": 2,
+          "grams": 1.5,
           "description": "Nuts, almonds, dry roasted, without salt added",
           "fat_g_per_100g": 52.54,
           "saturated_fat_g_per_100g": 4.092,
@@ -119,9 +120,10 @@
       "double_check": [
         "Dry-roasted almonds and their safe storage/handling; nut allergy. Oats and nut products vary in fat; use matching products."
       ],
+      "screened_fat_per_serving_g": 0.763927,
       "estimates_per_serving": {
-        "fat_g": 0.82545,
-        "saturated_fat_g": 0.11549125,
+        "fat_g": 0.661975,
+        "saturated_fat_g": 0.09372625,
         "cholesterol_mg": 0.0
       }
     },
@@ -184,6 +186,7 @@
       "double_check": [
         "Whole egg/yolk contains cholesterol; ask whether its small allocated quantity fits the treatment plan. Pasteurized egg product and safe handling of egg and raw flour."
       ],
+      "screened_fat_per_serving_g": 0.69385,
       "estimates_per_serving": {
         "fat_g": 0.69385,
         "saturated_fat_g": 0.21764875,
@@ -241,6 +244,7 @@
       "double_check": [
         "Live-culture yogurt, despite pasteurized milk: confirm with oncology team; use a refrigerated, intact labeled product."
       ],
+      "screened_fat_per_serving_g": 0.522,
       "estimates_per_serving": {
         "fat_g": 0.522,
         "saturated_fat_g": 0.304,
@@ -290,6 +294,7 @@
       "double_check": [
         "Verify canned pineapple is juice-packed, use fruit plus juice as weighed; check oats and safe storage."
       ],
+      "screened_fat_per_serving_g": 0.592686,
       "estimates_per_serving": {
         "fat_g": 0.45675,
         "saturated_fat_g": 0.07183125,
@@ -347,6 +352,7 @@
       "double_check": [
         "Pasteurized egg whites and dairy; egg allergy. Check thermometer use for each portion."
       ],
+      "screened_fat_per_serving_g": 0.567,
       "estimates_per_serving": {
         "fat_g": 0.567,
         "saturated_fat_g": 0.2594,
@@ -404,6 +410,7 @@
       "double_check": [
         "Dry-roasted almonds and their safe storage/handling; nut allergy."
       ],
+      "screened_fat_per_serving_g": 0.6729,
       "estimates_per_serving": {
         "fat_g": 0.6729,
         "saturated_fat_g": 0.06495,
@@ -453,6 +460,7 @@
       "double_check": [
         "Pasteurized skim milk; cocoa powder may vary in fat; milk allergy."
       ],
+      "screened_fat_per_serving_g": 0.5716,
       "estimates_per_serving": {
         "fat_g": 0.5716,
         "saturated_fat_g": 0.3542,

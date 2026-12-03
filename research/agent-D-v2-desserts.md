@@ -6,11 +6,11 @@ No fresh or frozen hard-to-scrub produce is used. Wash and scrub unblemished who
 
 All amounts are the full batch as purchased or specified edible portions; divide all components equally. Saturated fat and cholesterol are estimates, not treatment targets. Add-ons or changes require recalculation. The egg cake has especially small servings; neither these treats nor their protein content constitute a full nutritional plan.
 
-Sources: [USDA SR28 dataset](https://github.com/maxsu/USDA-SR28), nutrient 204 (total fat), 606 (saturated fat), 601 (cholesterol); canned fruit includes its packing liquid, oats and flour are weighed dry. Numeric inputs and unrounded sums are recorded in the accompanying `agent-D-v2-desserts.json`.
+Sources: [USDA SR28 dataset](https://github.com/maxsu/USDA-SR28), nutrient 204 (total fat), 606 (saturated fat), 601 (cholesterol); canned fruit includes its packing liquid, oats and flour are weighed dry. For dry oats the extra screen uses the larger of the dry proxy and cooked oats at assumed 5.78× yield; this is a sensitivity comparison, not a claim that baked oats absorb that amount. Numeric inputs and unrounded sums are recorded in the accompanying `agent-D-v2-desserts.json`.
 
 ## D-v2-01 — Dark cocoa vanilla pudding
 
-**Yield:** 4 equal servings; snack/dessert. **Estimated per serving:** 0.3728 g total fat; 0.2291 g saturated fat; 2.40 mg cholesterol.
+**Yield:** 4 equal servings; snack/dessert. **Screened fat per serving:** 0.3728 g (as-input 0.3728 g); **estimated** 0.2291 g saturated fat; 2.40 mg cholesterol.
 
 **Ingredients (total batch)**
 
@@ -26,13 +26,13 @@ Sources: [USDA SR28 dataset](https://github.com/maxsu/USDA-SR28), nutrient 204 (
 
 ## D-v2-02 — Apple, oat and almond crisp
 
-**Yield:** 4 equal servings; snack/dessert. **Estimated per serving:** 0.8255 g total fat; 0.1155 g saturated fat; 0.00 mg cholesterol.
+**Yield:** 4 equal servings; snack/dessert. **Screened fat per serving:** 0.7639 g (as-input 0.6620 g); **estimated** 0.0937 g saturated fat; 0.00 mg cholesterol.
 
 **Ingredients (total batch)**
 
 - 400 g Apples, raw, with skin (SR28 09003; 0.17 g fat/100 g)
-- 24 g Cereals, oats, regular and quick, not fortified, dry (SR28 08120; 6.52 g fat/100 g)
-- 2 g Nuts, almonds, dry roasted, without salt added (SR28 12063; 52.54 g fat/100 g)
+- 18 g Cereals, oats, regular and quick, not fortified, dry (SR28 08120; 6.52 g fat/100 g)
+- 1.5 g Nuts, almonds, dry roasted, without salt added (SR28 12063; 52.54 g fat/100 g)
 - 0.5 g Spices, cinnamon, ground (SR28 02010; 1.24 g fat/100 g)
 - 10 g Sugars, granulated (SR28 19335; 0.0 g fat/100 g)
 - 80 g Beverages, water, tap, drinking (SR28 14411; 0.0 g fat/100 g)
@@ -43,7 +43,7 @@ Sources: [USDA SR28 dataset](https://github.com/maxsu/USDA-SR28), nutrient 204 (
 
 ## D-v2-03 — Small vanilla celebration cake with one whole egg
 
-**Yield:** 8 equal servings; snack/dessert. **Estimated per serving:** 0.6938 g total fat; 0.2176 g saturated fat; 23.55 mg cholesterol.
+**Yield:** 8 equal servings; snack/dessert. **Screened fat per serving:** 0.6938 g (as-input 0.6938 g); **estimated** 0.2176 g saturated fat; 23.55 mg cholesterol.
 
 **Ingredients (total batch)**
 
@@ -60,7 +60,7 @@ Sources: [USDA SR28 dataset](https://github.com/maxsu/USDA-SR28), nutrient 204 (
 
 ## D-v2-04 — Chocolate pumpkin yogurt swirl
 
-**Yield:** 4 equal servings; snack/dessert. **Estimated per serving:** 0.5220 g total fat; 0.3040 g saturated fat; 1.20 mg cholesterol.
+**Yield:** 4 equal servings; snack/dessert. **Screened fat per serving:** 0.5220 g (as-input 0.5220 g); **estimated** 0.3040 g saturated fat; 1.20 mg cholesterol.
 
 **Ingredients (total batch)**
 
@@ -76,7 +76,7 @@ Sources: [USDA SR28 dataset](https://github.com/maxsu/USDA-SR28), nutrient 204 (
 
 ## D-v2-05 — Pineapple-oat crumble cups
 
-**Yield:** 4 equal servings; snack/dessert. **Estimated per serving:** 0.4567 g total fat; 0.0718 g saturated fat; 0.00 mg cholesterol.
+**Yield:** 4 equal servings; snack/dessert. **Screened fat per serving:** 0.5927 g (as-input 0.4567 g); **estimated** 0.0718 g saturated fat; 0.00 mg cholesterol.
 
 **Ingredients (total batch)**
 
@@ -91,7 +91,7 @@ Sources: [USDA SR28 dataset](https://github.com/maxsu/USDA-SR28), nutrient 204 (
 
 ## D-v2-06 — Chocolate banana baked custard
 
-**Yield:** 4 equal servings; snack/dessert. **Estimated per serving:** 0.5670 g total fat; 0.2594 g saturated fat; 1.50 mg cholesterol.
+**Yield:** 4 equal servings; snack/dessert. **Screened fat per serving:** 0.5670 g (as-input 0.5670 g); **estimated** 0.2594 g saturated fat; 1.50 mg cholesterol.
 
 **Ingredients (total batch)**
 
@@ -107,7 +107,7 @@ Sources: [USDA SR28 dataset](https://github.com/maxsu/USDA-SR28), nutrient 204 (
 
 ## D-v2-07 — Warm almond-ginger pears
 
-**Yield:** 4 equal servings; snack/dessert. **Estimated per serving:** 0.6729 g total fat; 0.0649 g saturated fat; 0.00 mg cholesterol.
+**Yield:** 4 equal servings; snack/dessert. **Screened fat per serving:** 0.6729 g (as-input 0.6729 g); **estimated** 0.0649 g saturated fat; 0.00 mg cholesterol.
 
 **Ingredients (total batch)**
 
@@ -123,7 +123,7 @@ Sources: [USDA SR28 dataset](https://github.com/maxsu/USDA-SR28), nutrient 204 (
 
 ## D-v2-08 — Single-serve cocoa vanilla milk
 
-**Yield:** 1 equal serving; snack/dessert. **Estimated per serving:** 0.5716 g total fat; 0.3542 g saturated fat; 4.00 mg cholesterol.
+**Yield:** 1 equal serving; snack/dessert. **Screened fat per serving:** 0.5716 g (as-input 0.5716 g); **estimated** 0.3542 g saturated fat; 4.00 mg cholesterol.
 
 **Ingredients (total batch)**
 

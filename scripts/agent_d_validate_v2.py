@@ -23,5 +23,8 @@ for recipe in recipes:
         value = sum(Decimal(str(i['grams'])) * Decimal(str(i[field])) / 100 for i in recipe['ingredients']) / servings
         assert abs(value - Decimal(str(recipe['estimates_per_serving'][result]))) < Decimal('0.000000001')
         if result == 'fat_g':
-            assert value <= 1
+            oats = sum(Decimal(str(i['grams'])) for i in recipe['ingredients'] if i['ndb'] == '08120')
+            screened = value + oats * (Decimal('1.52') * Decimal('5.78') - Decimal('6.52')) / 100 / servings
+            assert abs(screened - Decimal(str(recipe['screened_fat_per_serving_g']))) < Decimal('0.000000001')
+            assert screened <= 1
 print(f'{len(recipes)} snack/dessert math checks passed; no independent nutrient or safety verification')
