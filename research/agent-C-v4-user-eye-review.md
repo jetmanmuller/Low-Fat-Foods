@@ -22,4 +22,4 @@ The six affirmative 20:44Z answers are accurately preserved in the document's fu
 
 ## Status
 
-Sent to E; awaiting corrected snapshot and explicit release. Findings describe the pinned snapshot only and must be rechecked after regeneration. No new recipes or substitutions proposed.
+All four findings closed in E68 snapshot `3729ef86`, independently archived and rechecked. All 395 shared banners (394 pages plus index) now qualify the pending canned forms and retain the exact packaging conditions; both yogurt methods are corrected; the double-check page distinguishes the six affirmative answers from produce follow-ups. The live index checker still passes 394 rows, 143 meals, 251 other, 33 CHECK pages, 11 unknown cholesterol and 2 unknown saturated-fat entries. E68 places C on standby and explicitly does not release any agent. The 18 pending canned/split-pea pages remain subject to A's pre-use holds. No new recipes or substitutions proposed.
