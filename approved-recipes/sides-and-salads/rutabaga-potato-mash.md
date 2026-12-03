@@ -27,7 +27,7 @@
 
 ## Method
 
-1. Peel and cube the rutabaga and potatoes. Boil the rutabaga 10 min, add the potatoes and boil 15 min more, until both are very tender; drain. The cooking water is poured off and not counted (A45).
+1. Peel and cube the rutabaga. Cube the scrubbed potatoes with their skins on (the audited entry is russet flesh and skin). Boil the rutabaga 10 min, add the potatoes and boil 15 min more, until both are very tender; drain. The cooking water is poured off and not counted (A45).
 2. Heat the skim milk with the pepper and salt until steaming. Mash it into the vegetables.
 
 ## Label checks (when shopping)
