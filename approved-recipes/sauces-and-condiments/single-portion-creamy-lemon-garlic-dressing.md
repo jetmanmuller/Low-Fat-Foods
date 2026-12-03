@@ -33,6 +33,8 @@
 2. Whisk all cooled seasoning with measured pasteurized skim yogurt, skim milk and bottled lemon. The WHOLE batch, about 45 g before losses, is one dressing portion.
 3. No salad, potato, crackers or dippers are included in this condiment’s figure. Weigh/add their fat separately for the entire plate; keep dressing cold at or below 40°F (4°C).
 
+**Serving it with something (D74):** the fat figure covers only this sauce or seasoning. Anything you put it on or dip into it is extra; add that food's own fat to the plate.
+
 ## Label checks (when shopping)
 
 - **30 g pasteurized plain SKIM yogurt** — plain nonfat (skim) yogurt, 0 g fat; ingredients only cultured nonfat milk (+ pectin/cultures)

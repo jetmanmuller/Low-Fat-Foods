@@ -799,7 +799,7 @@ RECIPES = [
             I("ketchup share: brown sugar (4.5 g)", "19334", 4.5),
         ],
         steps=["Cut the russets into 1/2-inch sticks. Soak 30 min, dry very well, and toss with salt, garlic powder and paprika.", "Bake on parchment at 425 °F for 35–40 min, flipping once, until crisp. There is no oil or spray.", "Serve with 2 Tbsp of B's quick homemade ketchup (its ingredients are prorated below)."],
-        notes="The 2 Tbsp ketchup is the prorated share of B's Quick Homemade Ketchup and is counted.",
+        notes="The quick ketchup here is its own three-ingredient sauce (tomato paste, vinegar, brown sugar), all counted; it is not the full Homemade Ketchup recipe (A108).",
     ),
     Recipe(
         slug="garlic-potato-cauliflower-mash", title="Garlic Potato-Cauliflower Mash (no butter)",

@@ -36,10 +36,12 @@
 
 1. Whisk yogurt, sour cream and buttermilk-style tang (lemon + vinegar) together.
 2. Simmer the garlic powder, onion powder, chives, dill, parsley and salt with the 30 g (2 Tbsp) water in a small pan for 1 minute; cool in the fridge, then stir it in.
-3. Thin with skim milk for dressing, or leave thick as a veggie dip. Keep refrigerated and use within 2 days. Serve as a dip only with cooked vegetables, unless the care team allows washed raw produce.
+3. Stir in exactly the listed 30 g skim milk; extra milk would need a new count (D74). Keep refrigerated and use within 2 days. Serve as a dip only with cooked vegetables, unless the care team allows washed raw produce. Whatever you dip is extra and needs its own count (D74).
 4. Measured dried herbs replace store ranch packets, which often contain oil or buttermilk solids.
 
 **How to portion (A82):** this makes 10 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/10 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 10 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
+
+**Serving it with something (D74):** the fat figure covers only this sauce or seasoning. Anything you put it on or dip into it is extra; add that food's own fat to the plate.
 
 ## Label checks (when shopping)
 

@@ -34,6 +34,8 @@
 
 **How to portion (A82/D59/A90):** this makes 6 servings of marinade. Divide the mixed marinade into 6 equal portions BEFORE it touches any vegetables; one portion is one serving, and the fat figures cover the marinade only. The vegetables are not included: count them separately toward the plate. Keep unused portions covered in the fridge, and throw away any marinade that has touched raw vegetables.
 
+**Serving it with something (D74):** the fat figure covers only this sauce or seasoning. Anything you put it on or dip into it is extra; add that food's own fat to the plate.
+
 ## Auditor changes vs. the submitted version
 
 - Neutropenia: “2 Tbsp lemon juice, raw (30 g)” → bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (USDA `09153`); fat recomputed.

@@ -63,6 +63,14 @@
    [
     "Fresh herbs replace the dried dill/parsley seed mixes in store ranch packets (packet mixes often contain oil/buttermilk solids).",
     "Measured dried herbs replace store ranch packets, which often contain oil or buttermilk solids."
+   ],
+   [
+    "Thin with skim milk for dressing, or leave thick as a veggie dip.",
+    "Stir in exactly the listed 30 g skim milk; extra milk would need a new count (D74)."
+   ],
+   [
+    "Serve as a dip only with cooked vegetables, unless the care team allows washed raw produce.",
+    "Serve as a dip only with cooked vegetables, unless the care team allows washed raw produce. Whatever you dip is extra and needs its own count (D74)."
    ]
   ]
  },
@@ -399,8 +407,19 @@
   ]
  },
  "fat-free-layered-bean-dip": {
-  "notes": [
-   "**Dippers are not in the fat figure (E42):** count them separately toward the 1 g snack limit. About ½ cup (60 g) steamed carrot sticks adds 0.14 g (USDA 11124), and ½ cup (50 g) steamed green beans adds 0.11 g (11052; green beans are on the double-check list). One serving of dip plus ½ cup of carrot sticks is still under 1 g."
+  "notes": [],
+  "add_ingredients": [
+   [
+    "480 g carrot sticks for dipping (60 g per serving)",
+    "11124",
+    480
+   ]
+  ],
+  "step_edits": [
+   [
+    "Serve with steamed, chilled carrot and green-bean sticks. Raw dippers only if the care team allows washed raw produce; never raw bell pepper.",
+    "Serve each portion with 60 g carrot sticks (counted in the audit). Scrub and peel the carrots, steam them over boiling water for 4–5 min (the water is poured off and not counted), then chill. Any other dipper is extra and needs its own count (A107)."
+   ]
   ]
  },
  "fresh-strawberry-lemonade": {
@@ -408,5 +427,66 @@
  },
  "pineapple-strawberry-yogurt-cup": {
   "flavor": "Pineapple's acidity plus honey makes plain yogurt taste like dessert, and the canned strawberries bring their own syrup."
+ },
+ "cucumber-chips-with-ranch": {
+  "text": [
+   [
+    "ranch: yogurt share (17 g)",
+    "1 Tbsp plain nonfat yogurt (17 g)"
+   ],
+   [
+    "ranch: sour cream share (6 g)",
+    "1 tsp fat-free sour cream (6 g)"
+   ],
+   [
+    "ranch: seasoning share onion powder (0.25 g)",
+    "pinch onion powder (0.25 g)"
+   ]
+  ],
+  "step_edits": [
+   [
+    "and serve with 2 Tbsp of the Skim-Yogurt Ranch above. That is the yogurt and sour-cream portion of one serving.",
+    ". Stir the yogurt, sour cream and onion powder together into a quick dip (about 1½ Tbsp) and serve it with the cucumber. This is its own three-ingredient dip, not the full Skim-Yogurt Ranch recipe (A107/D74)."
+   ]
+  ],
+  "title": "Cucumber 'Chips' with Quick Yogurt-Onion Dip"
+ },
+ "no-oil-oven-fries-ketchup": {
+  "text": [
+   [
+    "ketchup share: tomato paste canned, paste (42 g)",
+    "2 Tbsp + 2 tsp no-salt-added tomato paste (42 g)"
+   ],
+   [
+    "ketchup share: vinegar (11 g)",
+    "2 tsp vinegar (11 g)"
+   ],
+   [
+    "ketchup share: brown sugar (4.5 g)",
+    "1 tsp brown sugar (4.5 g)"
+   ]
+  ],
+  "step_edits": [
+   [
+    "Serve with 2 Tbsp of B's quick homemade ketchup (its ingredients are prorated below).",
+    "Stir the tomato paste, vinegar and brown sugar into a quick ketchup and split it evenly between the 2 servings. This is its own three-ingredient ketchup, not the full Homemade Ketchup recipe (A108)."
+   ]
+  ]
+ },
+ "lemon-dill-yogurt-dressing": {
+  "step_edits": [
+   [
+    "thin with more skim milk as needed.",
+    "use exactly the listed 30 g skim milk; extra milk would need a new count (D74)."
+   ]
+  ]
+ },
+ "basil-tomatoes-over-rice": {
+  "text": [
+   [
+    "1 tsp dried basil (or 1/4 cup chopped fresh)",
+    "1 tsp dried basil"
+   ]
+  ]
  }
 }

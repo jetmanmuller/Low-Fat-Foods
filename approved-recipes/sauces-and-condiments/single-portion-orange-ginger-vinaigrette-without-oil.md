@@ -32,6 +32,8 @@
 2. Combine measured pasteurized orange juice, vinegar, sugar and ginger in a small pan. Stir in slurry and bring to a boil, stirring until starch thickens and ginger is heated through. Cool promptly using clean covered equipment.
 3. The entire batch, about 50 g before losses, is ONE dressing portion. No produce or dippers are counted; add them to calculate the whole plate. Keep at or below 40°F (4°C); not shelf-stable or home-canned.
 
+**Serving it with something (D74):** the fat figure covers only this sauce or seasoning. Anything you put it on or dip into it is extra; add that food's own fat to the plate.
+
 ## Notes
 
 - Proposer's double-check notes: Peeled onion, peeled garlic and scrubbed/peeled fresh ginger

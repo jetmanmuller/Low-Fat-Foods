@@ -120,7 +120,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.22 | 0.050 | Beans, snap, green, raw | `11052` | 4 |
 | 0.23 | 0.026 | Lime juice, canned or bottled, unsweetened | `09161` | 52 |
 | 0.24 | 0.145 | Yogurt, Greek, nonfat, plain, CHOBANI | `01314` | 2 |
-| 0.24 | 0.037 | Carrots, raw | `11124` | 53 |
+| 0.24 | 0.037 | Carrots, raw | `11124` | 54 |
 | 0.25 | 0.065 | Okra, frozen, unprepared | `11280` | 1 |
 | 0.25 | 0.034 | Tomatoes, red, ripe, canned, packed in tomato juice | `11531` | 7 |
 | 0.25 | 0.034 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added | `11885` | 32 |

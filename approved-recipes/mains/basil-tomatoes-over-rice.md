@@ -15,13 +15,13 @@
 | **Proposed by** | Agent C (C2) (Recipe 3) — auditor-revised |
 | **Original source** | https://diabetesfoodhub.org/recipes/basil-tomatoes |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 2 cups cooked long-grain white rice (62%), 2 medium ripe tomatoes (34%), 1 tsp dried basil (or 1/4 cup chopped fresh) (2%) |
+| **Biggest fat contributors** | 2 cups cooked long-grain white rice (62%), 2 medium ripe tomatoes (34%), 1 tsp dried basil (2%) |
 
 ## Ingredients
 
 - 2 medium ripe tomatoes, diced
 - 1 tsp chopped garlic
-- 1 tsp dried basil (or 1/4 cup chopped fresh)
+- 1 tsp dried basil
 - 1/8 tsp black pepper
 - 1/2 tsp salt (optional)
 - 2 cups cooked long-grain white rice
@@ -59,7 +59,7 @@ Handling:
 |---|---:|---|---:|---:|
 | 2 medium ripe tomatoes, diced | 246.0 | Tomatoes, red, ripe, raw, year round average (`11529`) | 0.20 | 0.492 |
 | 1 tsp chopped garlic | 2.8 | Garlic, raw (`11215`) | 0.50 | 0.014 |
-| 1 tsp dried basil (or 1/4 cup chopped fresh) | 0.7 | Spices, basil, dried (`02003`) | 4.07 | 0.028 |
+| 1 tsp dried basil | 0.7 | Spices, basil, dried (`02003`) | 4.07 | 0.028 |
 | 1/8 tsp black pepper | 0.29 | Spices, pepper, black (`02030`) | 3.26 | 0.009 |
 | 1/2 tsp salt (optional) | 3 | Salt, table (`02047`) | 0.00 | 0.000 |
 | 2 cups cooked long-grain white rice | 316.0 | Rice, white, long-grain, regular, enriched, cooked (`20045`) | 0.28 | 0.885 |

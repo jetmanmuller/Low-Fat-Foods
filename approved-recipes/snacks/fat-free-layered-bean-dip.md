@@ -2,20 +2,20 @@
 
 > 🍽️ **Food rules (#User update, issue #1, 2026-12-03).** Limits: **≤ 3 g fat per meal** and **≤ 1 g fat per snack, dessert, side, sauce or drink**. Produce must be easy to scrub clean, or canned. Canned fruit and vegetables and pasteurized juice are OK, and all other ingredients are assumed OK. Items E thinks may still be disallowed are marked 🟡 and collected in [`audit/USER_DOUBLE_CHECK.md`](../../audit/USER_DOUBLE_CHECK.md) for the user to confirm. Fat values are USDA SR28 estimates, not lab assays. This is not medical advice; the person's care team has the final say.
 
-**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.340 g total fat** per serving · saturated fat 0.07 g · cholesterol 0.7 mg
+**Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.484 g total fat** per serving · saturated fat 0.09 g · cholesterol 0.7 mg
 
 **Food rules:** 🟡 allowed, but 3 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
 | **Category** | Snacks — counts as a snack / dessert / side (limit ≤ 1 g) |
-| **Servings** | 8 — ≈ ⅓ cup dip (1/8 of the batch) |
+| **Servings** | 8 — 1/8 of the dip (about ⅓ cup) + 60 g carrot sticks |
 | **One serving is** | 1/8 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
-| **Fat budget left** | 0.65 g (estimate, rounded down) of this snack / dessert / side's 1 g |
+| **Fat budget left** | 0.51 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B2) |
 | **Original source** | `research/agent-B-recipes-computed.md` (branch `arena/481f69e4-low-fat-foods`) |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 can (16 oz / 445 g) fat-free refried beans (74%), 1/2 cup plain nonfat Greek yogurt (16%), 1/2 cup salsa (8%) |
+| **Biggest fat contributors** | 1 can (16 oz / 445 g) fat-free refried beans (52%), 480 g carrot sticks for dipping (60 g per serving) (30%), 1/2 cup plain nonfat Greek yogurt (11%) |
 
 ## Ingredients
 
@@ -24,11 +24,12 @@
 - 1/2 cup plain nonfat Greek yogurt 🟡
 - 2 Tbsp sliced scallions 🟡
 - 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed)
+- 480 g carrot sticks for dipping (60 g per serving)
 
 ## Method
 
 1. Warm the beans and scallions in a covered pan (or microwave) for 2–3 minutes, until steaming, then spread in a small dish. Stir lime into the yogurt and spread on top.
-2. Top with the salsa (jarred, shelf-stable only). Serve with steamed, chilled carrot and green-bean sticks. Raw dippers only if the care team allows washed raw produce; never raw bell pepper.
+2. Top with the salsa (jarred, shelf-stable only). Serve each portion with 60 g carrot sticks (counted in the audit). Scrub and peel the carrots, steam them over boiling water for 4–5 min (the water is poured off and not counted), then chill. Any other dipper is extra and needs its own count (A107).
 
 **How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 8 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
 
@@ -42,11 +43,7 @@
 - Fat audit: no fat changes needed (passed as submitted). The later food-rule changes are listed below.
 - Neutropenia: “1 Tbsp lime juice” → bottled lime juice (commercially pasteurized — not fresh-squeezed) (USDA `09161`); fat recomputed.
 - Neutropenia: Method changed so that produce, herbs, spices and finishers are cooked (see Method).
-
-## Notes
-
-- Dippers are extra: ½ cup jicama sticks adds 0.06 g; ½ cup cucumber 0.06 g.
-- **Dippers are not in the fat figure (E42):** count them separately toward the 1 g snack limit. About ½ cup (60 g) steamed carrot sticks adds 0.14 g (USDA 11124), and ½ cup (50 g) steamed green beans adds 0.11 g (11052; green beans are on the double-check list). One serving of dip plus ½ cup of carrot sticks is still under 1 g.
+- User rules v2: added “480 g carrot sticks for dipping (60 g per serving)” (USDA `11124`).
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
@@ -73,8 +70,9 @@ Handling:
 | 1/2 cup plain nonfat Greek yogurt | 113.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.441 |
 | 2 Tbsp sliced scallions | 12.0 | Onions, spring or scallions (includes tops and bulb), raw (`11291`) | 0.19 | 0.023 |
 | 1 Tbsp bottled lime juice (commercially pasteurized — not fresh-squeezed) | 15.0 | Lime juice, canned or bottled, unsweetened (`09161`) | 0.23 | 0.035 |
-| **Whole batch** | **715** | | | **2.722** |
-| **Per serving (÷ 8)** | **≈ 89** raw input | | | **0.340** |
+| 480 g carrot sticks for dipping (60 g per serving) | 480.0 | Carrots, raw (`11124`) | 0.24 | 1.152 |
+| **Whole batch** | **1195** | | | **3.873** |
+| **Per serving (÷ 8)** | **≈ 149** raw input | | | **0.484** |
 
 *Grams are raw or dry input weights as weighed before cooking, not finished portion weights (D61).*
 

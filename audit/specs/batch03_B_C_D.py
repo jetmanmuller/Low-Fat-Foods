@@ -295,7 +295,7 @@ RECIPES = [
         ],
         steps=["Spread the beans in a small dish. Stir lime into the yogurt and spread on top.",
                "Top with salsa and scallions. Serve with raw jicama, cucumber and bell-pepper sticks (not chips)."],
-        notes=["Dippers are extra: ½ cup jicama sticks adds 0.06 g; ½ cup cucumber 0.06 g."],
+        notes=[],
         changes=["None — passed as submitted."],
     ),
     Recipe(

@@ -561,6 +561,9 @@ SERVING_OVERRIDES = {
     "adzuki-bean-rice-bowl-pico": "1/4 of the batch: divide the beans, the rice and the pico each into 4 equal parts",
     "egg-white-garden-scramble": "1 plate (the whole recipe)",
     "smoky-split-pea-and-potato-soup-with-whole-wheat-pita": "1/2 of the cooked soup by weight + 1/2 pita (32 g) on the side",
+    "cucumber-chips-with-ranch": "1 cup cucumber + the quick yogurt-onion dip (about 1½ Tbsp)",
+    "no-oil-oven-fries-ketchup": "1/2 of the fries + 1/2 of the quick ketchup",
+    "fat-free-layered-bean-dip": "1/8 of the dip (about ⅓ cup) + 60 g carrot sticks",
     "balsamic-citrus-vegetable-marinade": "1/6 of the mixed marinade (about 1 Tbsp, not a measured yield); the vegetables are counted separately",
 }
 
@@ -687,6 +690,9 @@ def render_recipe(r: Recipe):
                     "evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by "
                     f"{r.servings} on its own rather than weighing them together (A102). Cup and count amounts are approximate. "
                     "Eating two portions doubles the fat."]
+    if r.category == "sauces-and-condiments":
+        out += ["", "**Serving it with something (D74):** the fat figure covers only this sauce or seasoning. Anything you put it "
+                    "on or dip into it is extra; add that food's own fat to the plate."]
     if r.flavor:
         out += ["", "## Why it tastes good with so little fat", "", r.flavor]
     label_lines = [f"- **{ing.text.split(',')[0]}** — {ing.label or DEFAULT_LABELS[ing.ndb]}" for ing in r.ingredients
