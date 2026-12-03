@@ -626,6 +626,9 @@ DISCLAIMER = (
 
 
 PORTION_OVERRIDES = {
+    "fat-free-layered-bean-dip": (
+        "**How to portion (A116):** this makes 8 servings. Don't stir the layers together: cut or spoon out 1/8 of the dip, keeping the layers even. "
+        "Weigh the steamed carrots separately and serve 1/8 of them by weight. Eating two portions doubles the fat."),
     "ginger-pollock-fish-balls-with-tamari-lime-dip": (
         "**How to portion (D78/D79):** this makes 2 servings. Divide the cooked fish balls into 2 equal shares by weight "
         "(about 4 balls each) and the simmered dip into 2 equal shares by weight, keeping them separate. Eating both portions doubles the fat."),

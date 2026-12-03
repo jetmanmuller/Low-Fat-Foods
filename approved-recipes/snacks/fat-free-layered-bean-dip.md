@@ -10,7 +10,7 @@
 |---|---|
 | **Category** | Snacks — counts as a snack / dessert / side (limit ≤ 1 g) |
 | **Servings** | 8 — 1/8 of the layered dip + 1/8 of the steamed carrots (from 480 g raw) |
-| **One serving is** | 1/8 of the whole batch (by finished weight; D59/A84: the gram total in the audit table below is the raw/dry input weight, not a cooked portion size). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
+| **One serving is** | 1/8 of the layered dip + 1/8 of the steamed carrots (from 480 g raw); see **How to portion** under the method (the gram total in the audit table is raw/dry input weight, not a portion size) |
 | **Fat budget left** | 0.51 g (estimate, rounded down) of this snack / dessert / side's 1 g |
 | **Proposed by** | Agent B (B2) |
 | **Original source** | `research/agent-B-recipes-computed.md` (branch `arena/481f69e4-low-fat-foods`) |
@@ -31,7 +31,7 @@
 1. Warm the beans and scallions in a covered pan (or microwave) for 2–3 minutes, until steaming, then spread in a small dish. Stir lime into the yogurt and spread on top.
 2. Top with the salsa (jarred, shelf-stable only). For the dippers, scrub and peel the carrots, weigh 480 g raw, cut into sticks and steam them all over boiling water for 4–5 min (the water is poured off and not counted), then chill. Divide the cooked carrots into 8 equal portions by weight (the cooked weight need not be 60 g). Serve 1/8 of the layered dip, keeping the layers even, with 1/8 of the carrots. Any other dipper is extra and needs its own count (A107/A111/D76).
 
-**How to portion (A82):** this makes 8 servings, and the fat figures are per serving. Divide the finished dish evenly: weigh it and serve 1/8 of the weight, splitting sauces, toppings and liquid evenly too. If the serving lists separate items (toast, bread, fruit, jam), divide each one by 8 on its own rather than weighing them together (A102). Cup and count amounts are approximate. Eating two portions doubles the fat.
+**How to portion (A116):** this makes 8 servings. Don't stir the layers together: cut or spoon out 1/8 of the dip, keeping the layers even. Weigh the steamed carrots separately and serve 1/8 of them by weight. Eating two portions doubles the fat.
 
 ## Label checks (when shopping)
 
