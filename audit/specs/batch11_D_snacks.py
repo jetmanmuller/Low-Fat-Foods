@@ -1,11 +1,11 @@
-"""Auto-imported from Agent D (D39/D40/D43, v2) JSON (https://github.com/jetmanmuller/Low-Fat-Foods/blob/82de555/research/agent-D-v2-savory-snacks.json) by audit/tools/import_swarm_json.py,
+"""Auto-imported from Agent D (D39/D40/D43/D49, v2) JSON (https://github.com/jetmanmuller/Low-Fat-Foods/blob/c8e8ee3/research/agent-D-v2-savory-snacks.json) by audit/tools/import_swarm_json.py,
 then reviewed by Agent E. Fat values are re-derived from USDA by the engine."""
 
 RECIPES = [
     Recipe(
         slug="smoky-paprika-popcorn", title="Smoky Paprika Popcorn",
         category="snacks", servings=1, serving_desc="1 portion (whole recipe)",
-        origin="Agent D (D39/D40/D43, v2), D-v2-S1", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/82de555/research/agent-D-v2-savory-snacks.json",
+        origin="Agent D (D39/D40/D43/D49, v2), D-v2-S1", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/c8e8ee3/research/agent-D-v2-savory-snacks.json",
         ingredients=[
             I("15 g air-popped popcorn, unsalted (weighed popped)", "19806", 15),
             I("0.5 g paprika", "02028", 0.5),
@@ -18,7 +18,7 @@ RECIPES = [
     Recipe(
         slug="warm-paprika-chickpea-bites", title="Warm Paprika Chickpea Bites",
         category="snacks", servings=4, serving_desc="1/4 of the recipe",
-        origin="Agent D (D39/D40/D43, v2), D-v2-S2", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/82de555/research/agent-D-v2-savory-snacks.json",
+        origin="Agent D (D39/D40/D43/D49, v2), D-v2-S2", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/c8e8ee3/research/agent-D-v2-savory-snacks.json",
         ingredients=[
             I("100 g canned chickpeas, drained (weighed after draining)", "16358", 100),
             I("0.5 g paprika", "02028", 0.5),
@@ -32,7 +32,7 @@ RECIPES = [
     Recipe(
         slug="sweet-pepper-and-warm-corn-cups", title="Sweet Pepper and Warm Corn Cups",
         category="snacks", servings=2, serving_desc="1/2 of the recipe",
-        origin="Agent D (D39/D40/D43, v2), D-v2-S3", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/82de555/research/agent-D-v2-savory-snacks.json",
+        origin="Agent D (D39/D40/D43/D49, v2), D-v2-S3", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/c8e8ee3/research/agent-D-v2-savory-snacks.json",
         ingredients=[
             I("100 g canned whole-kernel corn, drained (weighed after draining)", "11172", 100),
             I("80 g red bell pepper", "11821", 80),
@@ -46,7 +46,7 @@ RECIPES = [
     Recipe(
         slug="warm-pumpkin-couscous-dessert-cups", title="Warm Pumpkin Couscous Dessert Cups",
         category="desserts", servings=2, serving_desc="1/2 of the recipe",
-        origin="Agent D (D39/D40/D43, v2), D-v2-S4", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/82de555/research/agent-D-v2-savory-snacks.json",
+        origin="Agent D (D39/D40/D43/D49, v2), D-v2-S4", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/c8e8ee3/research/agent-D-v2-savory-snacks.json",
         ingredients=[
             I("35 g couscous, dry", "20028", 35),
             I("120 g canned pumpkin, no salt", "11424", 120),
@@ -62,7 +62,7 @@ RECIPES = [
     Recipe(
         slug="warm-cocoa-orange-cup", title="Warm Cocoa-Orange Cup",
         category="desserts", servings=1, serving_desc="1 portion (whole recipe)",
-        origin="Agent D (D39/D40/D43, v2), D-v2-S5", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/82de555/research/agent-D-v2-savory-snacks.json",
+        origin="Agent D (D39/D40/D43/D49, v2), D-v2-S5", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/c8e8ee3/research/agent-D-v2-savory-snacks.json",
         ingredients=[
             I("180 g peeled orange segments (from a scrubbed whole orange)", "09200", 180),
             I("3 g unsweetened cocoa powder", "19165", 3),
@@ -71,6 +71,20 @@ RECIPES = [
         ],
         steps=["Wash whole unblemished orange under running water before peeling. Weigh 180 g peeled orange flesh, removing any seeds. Whisk cocoa and sugar into the measured water and bring to a simmer; add the orange segments and gently heat through. Serve the whole measured portion warm."],
         notes=["Proposer's double-check notes: Citrus and cocoa can irritate mouth sores; ask the oncology team. Cocoa fat varies by brand. Ask about safe handling of whole oranges and commercially packaged cocoa."],
+        course="snack",
+    ),
+    Recipe(
+        slug="baked-pears-with-cocoa-prune-sauce", title="Baked Pears with Cocoa-Prune Sauce",
+        category="desserts", servings=2, serving_desc="1/2 of the recipe",
+        origin="Agent D (D39/D40/D43/D49, v2), D-v2-S6", source_url="https://github.com/jetmanmuller/Low-Fat-Foods/blob/c8e8ee3/research/agent-D-v2-savory-snacks.json",
+        ingredients=[
+            I("300 g pear, cored (edible weight)", "09252", 300),
+            I("40 g pitted dried prunes (sealed package)", "09291", 40),
+            I("3 g unsweetened cocoa powder", "19165", 3),
+            I("120 g water", "14411", 120),
+        ],
+        steps=["Scrub whole unblemished pears under running water, then halve and core; weigh 300 g edible pear. Place pear halves cut-side down in a covered dish and bake at 350°F until tender. Separately simmer commercially packaged pitted dried prunes in the measured water until soft, then mash them; whisk in cocoa and bring the sauce to a simmer. Divide the pear and all sauce evenly into two portions; serve warm."],
+        notes=["Proposer's double-check notes: Packaged dried prunes and cocoa: check with the care team for the person’s neutropenia policy and safe storage. Verify the cocoa product’s fat content; prune pits must be removed. Cocoa may irritate mouth sores."],
         course="snack",
     ),
 ]
