@@ -318,6 +318,18 @@
  "skim-latte-steamer": {
   "notes": [
    "Coffee (D62): this recipe specifies **paper-filtered drip or pour-over coffee**. The fat figure uses USDA 14209 (brewed coffee, brewing method not stated) as a generic stand-in (A95). Unfiltered coffee (French press, boiled, Turkish, and espresso-style) keeps coffee oils (cafestol) that can raise LDL cholesterol with regular use, and decaf is not exempt. Caffeine, heat and acidity can also bother mouth sores; ask the care team about coffee and caffeine."
+  ],
+  "text": [
+   [
+    "1/4 tsp spice blend cinnamon, ground (0.4 g)",
+    "1/4 tsp ground cinnamon (0.4 g)"
+   ]
+  ],
+  "step_edits": [
+   [
+    "1/4 tsp of the spice blend",
+    "the 1/4 tsp ground cinnamon"
+   ]
   ]
  },
  "iced-citrus-black-tea-cooler": {
@@ -579,6 +591,64 @@
    [
     "Divide the dip into 2 equal portions and serve with 4 balls each.",
     "Divide the dip into 2 equal portions by weight. Divide the cooked balls into 2 equal portions by weight (about 4 balls each), separately from the dip."
+   ]
+  ]
+ },
+ "maple-cinnamon-breakfast-sweet-potato": {
+  "step_edits": [
+   [
+    "Bake the sweet potato and split it. Dust the cut flesh with the cinnamon and bake 5 more minutes,",
+    "Scrub and bake the sweet potato until tender, split it and weigh out 150 g of the cooked flesh into a small baking dish (any extra flesh is not part of this recipe; C47). Dust it with the cinnamon and bake 5 more minutes,"
+   ]
+  ],
+  "text": [
+   [
+    "1 medium, flesh sweet potato, cooked (150 g)",
+    "150 g baked sweet potato flesh, weighed after baking (from 1 medium sweet potato)"
+   ]
+  ]
+ },
+ "tzatziki-style-cucumber-yogurt-sauce": {
+  "text": [
+   [
+    "1/2 large, grated & squeezed cucumber, washed and peeled (150 g)",
+    "1/2 large cucumber, washed and peeled, weighed before grating (150 g), then grated and squeezed"
+   ]
+  ],
+  "step_edits": [
+   [
+    "Wash the whole cucumber under running water, peel it, grate it, salt it and squeeze it dry in a clean towel.",
+    "Wash the whole cucumber under running water, peel it and weigh 150 g. Grate it, salt it and squeeze it dry in a clean towel. Use all of the squeezed pulp; the fat count is for the full 150 g, and no credit is taken for the liquid squeezed out (C47)."
+   ]
+  ]
+ },
+ "peach-banana-yogurt-smoothie": {
+  "text": [
+   [
+    "1/2 cup ice water, tap (60 g)",
+    "60 g ice or cold tap water (about 1/4 cup)"
+   ]
+  ],
+  "step_edits": [
+   [
+    "yogurt and ice until smooth",
+    "yogurt and the 60 g ice or water until smooth"
+   ]
+  ]
+ },
+ "turkey-and-rice-stuffed-green-peppers": {
+  "step_edits": [
+   [
+    "half the tomatoes and the oregano.",
+    "half the tomatoes, the oregano and the salt (C47)."
+   ]
+  ]
+ },
+ "salsa-stuffed-baked-potato": {
+  "step_edits": [
+   [
+    "spoon ½ cup salsa over it.",
+    "spoon 1/4 of all the cooked salsa over it (divide the salsa by weight; C47)."
    ]
   ]
  }

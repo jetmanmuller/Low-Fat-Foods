@@ -22,11 +22,11 @@
 - 3/4 cup skim milk (183 g)
 - 1/2 cup brewed coffee (120 g) 🟡
 - 1/2 Tbsp syrups, maple (10 g)
-- 1/4 tsp spice blend cinnamon, ground (0.4 g)
+- 1/4 tsp ground cinnamon (0.4 g)
 
 ## Method
 
-1. Heat the skim milk with the maple syrup and 1/4 tsp of the spice blend until steaming, and froth it with a whisk. Add the brewed coffee.
+1. Heat the skim milk with the maple syrup and the 1/4 tsp ground cinnamon until steaming, and froth it with a whisk. Add the brewed coffee.
 2. Don't swap in 'fat-free' creamer: it isn't in this audited version, and many brands contain oil, so it would need a new fat count.
 
 ## Label checks (when shopping)
@@ -60,7 +60,7 @@ Handling:
 | 3/4 cup skim milk (183 g) | 183.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.146 |
 | 1/2 cup brewed coffee (120 g) | 120.0 | Beverages, coffee, brewed, prepared with tap water (`14209`) | 0.02 | 0.024 |
 | 1/2 Tbsp syrups, maple (10 g) | 10.0 | Syrups, maple (`19353`) | 0.06 | 0.006 |
-| 1/4 tsp spice blend cinnamon, ground (0.4 g) | 0.4 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.005 |
+| 1/4 tsp ground cinnamon (0.4 g) | 0.4 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.005 |
 | **Whole batch** | **313** | | | **0.181** |
 | **Per serving (÷ 1)** | **≈ 313** raw input | | | **0.181** |
 

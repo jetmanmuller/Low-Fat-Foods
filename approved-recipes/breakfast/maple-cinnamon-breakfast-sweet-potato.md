@@ -15,18 +15,18 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 medium (65%), 1/4 cup yogurt (32%), 1/2 Tbsp syrups (2%) |
+| **Biggest fat contributors** | 150 g baked sweet potato flesh (65%), 1/4 cup yogurt (32%), 1/2 Tbsp syrups (2%) |
 
 ## Ingredients
 
-- 1 medium, flesh sweet potato, cooked (150 g)
+- 150 g baked sweet potato flesh, weighed after baking (from 1 medium sweet potato)
 - 1/4 cup yogurt, plain (61 g) 🟡
 - 1/2 Tbsp syrups, maple (10 g)
 - 1/8 tsp cinnamon, ground (0.3 g)
 
 ## Method
 
-1. Bake the sweet potato and split it. Dust the cut flesh with the cinnamon and bake 5 more minutes, then top with the skim yogurt and maple syrup.
+1. Scrub and bake the sweet potato until tender, split it and weigh out 150 g of the cooked flesh into a small baking dish (any extra flesh is not part of this recipe; C47). Dust it with the cinnamon and bake 5 more minutes, then top with the skim yogurt and maple syrup.
 
 ## Label checks (when shopping)
 
@@ -52,7 +52,7 @@ Handling:
 
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
-| 1 medium, flesh sweet potato, cooked (150 g) | 150.0 | Sweet potato, cooked, baked in skin, flesh, without salt (`11508`) | 0.15 | 0.225 |
+| 150 g baked sweet potato flesh, weighed after baking (from 1 medium sweet potato) | 150.0 | Sweet potato, cooked, baked in skin, flesh, without salt (`11508`) | 0.15 | 0.225 |
 | 1/4 cup yogurt, plain (61 g) | 61.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.110 |
 | 1/2 Tbsp syrups, maple (10 g) | 10.0 | Syrups, maple (`19353`) | 0.06 | 0.006 |
 | 1/8 tsp cinnamon, ground (0.3 g) | 0.3 | Spices, cinnamon, ground (`02010`) | 1.24 | 0.004 |

@@ -23,11 +23,11 @@
 - 1/2 banana (60 g)
 - 1/2 cup milk, nonfat (120 g)
 - 1/4 cup nonfat Greek yogurt (60 g) 🟡
-- 1/2 cup ice water, tap (60 g)
+- 60 g ice or cold tap water (about 1/4 cup)
 
 ## Method
 
-1. Blend the peaches with their juice, the peeled banana, skim milk, yogurt and ice until smooth.
+1. Blend the peaches with their juice, the peeled banana, skim milk, yogurt and the 60 g ice or water until smooth.
 
 ## Label checks (when shopping)
 
@@ -59,7 +59,7 @@ Handling:
 | 1/2 banana (60 g) | 60.0 | Bananas, raw (`09040`) | 0.33 | 0.198 |
 | 1/2 cup milk, nonfat (120 g) | 120.0 | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (`01085`) | 0.08 | 0.096 |
 | 1/4 cup nonfat Greek yogurt (60 g) | 60.0 | Yogurt, Greek, plain, nonfat (`01256`) | 0.39 | 0.234 |
-| 1/2 cup ice water, tap (60 g) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
+| 60 g ice or cold tap water (about 1/4 cup) | 60.0 | Beverages, water, tap, municipal (`14429`) | 0.00 | 0.000 |
 | **Whole batch** | **420** | | | **0.564** |
 | **Per serving (÷ 1)** | **≈ 420** raw input | | | **0.564** |
 

@@ -15,12 +15,12 @@
 | **Proposed by** | Agent B (B3–B8) |
 | **Original source** | research/data/agent-B-recipes.json @ 034fe2b, branch arena/481f69e4-low-fat-foods |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
-| **Biggest fat contributors** | 1 cup plain skim yogurt (245 g) (59%), 1/2 large (32%), 0.4 g (about 0.75 tsp) dried mint (spearmint) (3%) |
+| **Biggest fat contributors** | 1 cup plain skim yogurt (245 g) (59%), 1/2 large cucumber (32%), 0.4 g (about 0.75 tsp) dried mint (spearmint) (3%) |
 
 ## Ingredients
 
 - 1 cup plain skim yogurt (245 g) 🟡
-- 1/2 large, grated & squeezed cucumber, washed and peeled (150 g)
+- 1/2 large cucumber, washed and peeled, weighed before grating (150 g), then grated and squeezed
 - 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g)
 - 1 clove garlic, raw (3 g)
 - 0.4 g (about 0.5 tsp) dried dill
@@ -30,7 +30,7 @@
 
 ## Method
 
-1. Wash the whole cucumber under running water, peel it, grate it, salt it and squeeze it dry in a clean towel.
+1. Wash the whole cucumber under running water, peel it and weigh 150 g. Grate it, salt it and squeeze it dry in a clean towel. Use all of the squeezed pulp; the fat count is for the full 150 g, and no credit is taken for the liquid squeezed out (C47).
 2. Simmer the garlic, dill and mint with the lemon juice and the 15 g (1 Tbsp) water in a small pan for 1 minute; cool. Stir it and the cucumber into the yogurt. Chill 30 min and use the same day.
 3. There is no olive oil drizzle. Use it on baked potatoes, as a dip, or on bean patties.
 
@@ -70,7 +70,7 @@ Handling:
 | Ingredient (as you measure it) | Grams in batch | USDA SR28 match (NDB) | Fat g/100 g | Fat in batch (g) |
 |---|---:|---|---:|---:|
 | 1 cup plain skim yogurt (245 g) | 245.0 | Yogurt, plain, skim milk, 13 grams protein per 8 ounce (`01118`) | 0.18 | 0.441 |
-| 1/2 large, grated & squeezed cucumber, washed and peeled (150 g) | 150.0 | Cucumber, peeled, raw (`11206`) | 0.16 | 0.240 |
+| 1/2 large cucumber, washed and peeled, weighed before grating (150 g), then grated and squeezed | 150.0 | Cucumber, peeled, raw (`11206`) | 0.16 | 0.240 |
 | 1 Tbsp bottled lemon juice (commercially pasteurized, from concentrate — not fresh-squeezed) (15 g) | 15.0 | Lemon juice from concentrate, canned or bottled (`09153`) | 0.07 | 0.011 |
 | 1 clove garlic, raw (3 g) | 3 | Garlic, raw (`11215`) | 0.50 | 0.015 |
 | 0.4 g (about 0.5 tsp) dried dill | 0.4 | Spices, dill weed, dried (`02017`) | 4.36 | 0.017 |
