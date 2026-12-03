@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.135 g total fat** per serving · saturated fat 0.02 g · cholesterol 0.0 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 2 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -19,8 +19,8 @@
 
 ## Ingredients
 
-- 6 prunes plums, dried (prunes) (60 g)
-- 8 halves apricots, dried (60 g)
+- 6 prunes plums, dried (prunes) (60 g) 🟡
+- 8 halves apricots, dried (60 g) 🟡
 - 1 cup water, tap (240 g)
 - 1 Tbsp sugars, granulated (12 g)
 - 1/8 tsp cinnamon, ground (0.3 g)
@@ -33,13 +33,15 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 6 prunes plums, dried (prunes) (60 g) — other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
+- 8 halves apricots, dried (60 g) — other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
 
 Handling:
 
 - **Juice:** buy only juice labelled pasteurized, or shelf-stable canned or bottled juice, sealed and within date (refrigerate after opening). Never fresh-squeezed, unpasteurized, or fresh cider. Citrus can sting mouth sores; grapefruit interacts with some drugs.
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
-- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 
 ## Fat audit (USDA SR28, line by line)

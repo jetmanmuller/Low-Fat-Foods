@@ -13,7 +13,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.00 | 0.000 | Soup, chicken broth, less/reduced sodium, ready to serve | `06183` | 6 |
 | 0.00 | 0.002 | Beverages, tea, black, brewed, prepared with tap water | `14355` | 2 |
 | 0.00 | 0.000 | Beverages, water, bottled, PERRIER | `14384` | 2 |
-| 0.00 | 0.000 | Beverages, water, tap, drinking | `14411` | 154 |
+| 0.00 | 0.000 | Beverages, water, tap, drinking | `14411` | 156 |
 | 0.00 | 0.000 | Beverages, water, tap, municipal | `14429` | 72 |
 | 0.00 | 0.000 | Leavening agents, baking powder, double-acting, straight phosphate | `18370` | 2 |
 | 0.00 | 0.000 | Leavening agents, baking soda | `18372` | 1 |
@@ -21,7 +21,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.00 | 0.000 | Gelatin desserts, dry mix, reduced calorie, with aspartame | `19175` | 2 |
 | 0.00 | 0.000 | Honey | `19296` | 19 |
 | 0.00 | 0.000 | Sugars, brown | `19334` | 17 |
-| 0.00 | 0.000 | Sugars, granulated | `19335` | 61 |
+| 0.00 | 0.000 | Sugars, granulated | `19335` | 62 |
 | 0.00 | 0.000 | Sugars, powdered | `19336` | 1 |
 | 0.00 | 0.000 | Ice creams, vanilla, fat free | `19867` | 3 |
 | 0.00 | 0.000 | Cheese, mozzarella, nonfat | `42304` | 9 |
@@ -53,7 +53,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.10 | 0.008 | Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity) | `09019` | 3 |
 | 0.10 | 0.034 | Cabbage, raw | `11109` | 15 |
 | 0.10 | 0.013 | Kohlrabi, raw | `11241` | 1 |
-| 0.10 | 0.042 | Onions, raw | `11282` | 111 |
+| 0.10 | 0.042 | Onions, raw | `11282` | 112 |
 | 0.10 | 0.010 | Peppers, hot chili, green, canned, pods, excluding seeds, solids and liquids | `11329` | 2 |
 | 0.10 | 0.026 | Potatoes, white, flesh and skin, raw | `11354` | 6 |
 | 0.10 | 0.026 | Potatoes, boiled, cooked in skin, flesh, without salt | `11365` | 1 |
@@ -69,7 +69,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.10 | 0.070 | Gelatins, dry powder, unsweetened | `19177` | 2 |
 | 0.10 | 0.018 | Molasses | `19304` | 2 |
 | 0.11 | 0.037 | Cucumber, with peel, raw | `11205` | 19 |
-| 0.12 | 0.015 | Oranges, raw, all commercial varieties | `09200` | 7 |
+| 0.12 | 0.015 | Oranges, raw, all commercial varieties | `09200` | 8 |
 | 0.12 | 0.014 | Orange juice, chilled, includes from concentrate | `09209` | 9 |
 | 0.12 | 0.009 | Pineapple, raw, all varieties | `09266` | 4 |
 | 0.12 | 0.008 | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid | `09273` | 4 |
@@ -118,10 +118,10 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.22 | 0.050 | Beans, snap, green, raw | `11052` | 4 |
 | 0.23 | 0.026 | Lime juice, canned or bottled, unsweetened | `09161` | 50 |
 | 0.24 | 0.145 | Yogurt, Greek, nonfat, plain, CHOBANI | `01314` | 2 |
-| 0.24 | 0.037 | Carrots, raw | `11124` | 47 |
+| 0.24 | 0.037 | Carrots, raw | `11124` | 48 |
 | 0.25 | 0.065 | Okra, frozen, unprepared | `11280` | 1 |
 | 0.25 | 0.034 | Tomatoes, red, ripe, canned, packed in tomato juice | `11531` | 4 |
-| 0.25 | 0.034 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added | `11885` | 29 |
+| 0.25 | 0.034 | Tomatoes, red, ripe, canned, packed in tomato juice, no salt added | `11885` | 30 |
 | 0.26 | 0.014 | Strawberries, canned, heavy syrup pack, solids and liquids | `09317` | 14 |
 | 0.27 | 0.049 | Peas, green, frozen, cooked, boiled, drained, without salt | `11313` | 3 |
 | 0.28 | 0.146 | Pumpkin, canned, without salt | `11424` | 5 |
@@ -186,7 +186,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 0.74 | 0.201 | Crustaceans, crab, blue, canned | `15141` | 1 |
 | 0.75 | 0.203 | Ginger root, raw | `11216` | 37 |
 | 0.76 | 0.106 | Sauce, ready-to-serve, pepper, TABASCO | `06169` | 3 |
-| 0.77 | 0.077 | Corn, sweet, yellow, canned, brine pack, regular pack, solids and liquids | `11170` | 2 |
+| 0.77 | 0.077 | Corn, sweet, yellow, canned, brine pack, regular pack, solids and liquids | `11170` | 3 |
 | 0.77 | 0.077 | Corn, sweet, yellow, canned, no salt added, solids and liquids | `11771` | 4 |
 | 0.85 | 0.219 | Beans, white, mature seeds, raw | `16049` | 2 |
 | 0.86 | 0.233 | Capers, canned | `02054` | 1 |
@@ -202,7 +202,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 1.04 | 0.219 | Spices, onion powder | `02026` | 12 |
 | 1.04 | 0.000 | Bread, french or vienna, whole wheat | `28318` | 1 |
 | 1.05 | 0.150 | Semolina, enriched | `20066` | 1 |
-| 1.06 | 0.154 | Lentils, raw | `16069` | 5 |
+| 1.06 | 0.154 | Lentils, raw | `16069` | 6 |
 | 1.09 | 0.088 | Cranberries, dried, sweetened | `09079` | 2 |
 | 1.22 | 0.245 | Corn, sweet, yellow, canned, whole kernel, drained solids | `11172` | 1 |
 | 1.24 | 0.345 | Spices, cinnamon, ground | `02010` | 60 |
@@ -256,7 +256,7 @@ Every USDA SR28 food used in at least one **approved** recipe, ranked from leane
 | 9.51 | 3.126 | Egg, whole, raw, fresh | `01123` | 2 |
 | 12.89 | 2.140 | Spices, paprika | `02028` | 23 |
 | 13.00 | 3.952 | Spices, cloves, ground | `02011` | 1 |
-| 13.70 | 8.070 | Cocoa, dry powder, unsweetened | `19165` | 5 |
+| 13.70 | 8.070 | Cocoa, dry powder, unsweetened | `19165` | 6 |
 | 14.01 | 1.648 | Spices, curry powder | `02015` | 1 |
 | 14.28 | 2.462 | Spices, chili powder | `02009` | 8 |
 | 15.22 | 7.371 | Spices, rosemary, dried | `02036` | 2 |

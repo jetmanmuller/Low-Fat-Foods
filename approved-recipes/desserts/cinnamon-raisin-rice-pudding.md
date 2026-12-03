@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.223 g total fat** per serving · saturated fat 0.10 g · cholesterol 2.4 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 | | |
 |---|---|
@@ -22,7 +22,7 @@
 - ~1 3/4 cups cooked rice, white (300 g)
 - 3 cups milk, nonfat (732 g)
 - 1/4 cup sugars, granulated (50 g)
-- 1/4 cup raisins, seedless (36 g)
+- 1/4 cup raisins, seedless (36 g) 🟡
 - 1/2 tsp cinnamon, ground (1.3 g)
 - 1 tsp vanilla extract (4.2 g)
 
@@ -41,7 +41,9 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- 1/4 cup raisins, seedless (36 g) — other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish
 
 Handling:
 

@@ -55,3 +55,8 @@ ndb,description,rule,reason
 16390,"Peanuts, all types, dry-roasted, without salt",CHECK,other ingredient: peanuts — some neutropenic diets restrict nuts and peanuts; roasted shelled packaged; peanut allergy
 07977,"Ham, smoked, extra lean, low sodium",CHECK,other ingredient: cured/deli-style ham — cholesterol and sodium; some neutropenic diets restrict deli or cured meats even when heated
 15141,"Crustaceans, crab, blue, canned",CHECK,other ingredient: canned crab — cholesterol (about 90 mg per 100 g) and high sodium
+19806,"Snacks, popcorn, air-popped (Unsalted)",CHECK,"other ingredient: popcorn — some care teams restrict it during treatment (hulls, mouth sores, swallowing)"
+19034,"Snacks, popcorn, air-popped",CHECK,"other ingredient: popcorn — some care teams restrict it during treatment (hulls, mouth sores, swallowing)"
+09298,"Raisins, seedless",CHECK,"other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish"
+09291,"Plums, dried (prunes), uncooked",CHECK,"other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish"
+09032,"Apricots, dried, sulfured, uncooked",CHECK,"other ingredient: dried fruit — some neutropenic diets limit dried fruit unless it is cooked or baked into the dish"

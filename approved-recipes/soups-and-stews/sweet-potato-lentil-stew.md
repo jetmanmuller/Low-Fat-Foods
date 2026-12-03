@@ -56,7 +56,7 @@ Sweet potato (only 0.05 g fat/100 g) makes this filling; lime juice keeps it fro
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
+✅ No item on the user's double-check list. All produce is easy to scrub clean, peeled, or canned.
 
 Handling:
 

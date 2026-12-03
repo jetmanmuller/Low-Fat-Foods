@@ -50,7 +50,7 @@ Hominy gives the chewy corn character of pozole; cumin and lime carry the flavor
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
+✅ No item on the user's double-check list. All produce is easy to scrub clean, peeled, or canned.
 
 Handling:
 

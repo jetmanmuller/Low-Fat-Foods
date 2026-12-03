@@ -57,7 +57,7 @@ Paprika gives a smoky note (it is 13 g fat/100 g, so it is limited to ½ tsp).
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
+✅ No item on the user's double-check list. All produce is easy to scrub clean, peeled, or canned.
 
 Handling:
 

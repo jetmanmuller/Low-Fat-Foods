@@ -4,7 +4,7 @@
 
 **Fat:** ✅ **PASS** (≤ 1 g fat per snack/side serving) — estimated **0.821 g total fat** per serving · saturated fat 0.12 g · cholesterol 0.0 mg
 
-**Food rules:** ✅ every ingredient is allowed under the user's rules.
+**Food rules:** 🟡 allowed, but 1 item(s) are on the user's double-check list (see below).
 
 > ⚠️ **Near the limit** (0.821 of 1 g). Measure portions and add nothing extra.
 
@@ -21,7 +21,7 @@
 
 ## Ingredients
 
-- ~2 1/2 cups popped snacks, popcorn (18 g)
+- ~2 1/2 cups popped snacks, popcorn (18 g) 🟡
 - 1 tsp sugars, granulated (4 g)
 - 1/8 tsp cinnamon, ground (0.3 g)
 - pinch salt, table (0.3 g)
@@ -33,12 +33,13 @@
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
+🟡 **On the user's double-check list** (assumed allowed until the user says otherwise):
+
+- ~2 1/2 cups popped snacks, popcorn (18 g) — other ingredient: popcorn — some care teams restrict it during treatment (hulls, mouth sores, swallowing)
 
 Handling:
 
 - **Water and ice:** some centers require boiled or bottled water; follow the care team.
-- **Fresh produce:** choose whole, unbruised produce (no pre-cut or deli produce); scrub it under running water before peeling or cutting; use clean boards and knives.
 - **Leftovers:** refrigerate within 2 hours (1 hour above 90 °F); eat within 2 days; reheat once until steaming, to 165 °F, with soups and sauces brought to a boil. Single servings are best eaten right away; frozen treats stay frozen.
 
 ## Fat audit (USDA SR28, line by line)

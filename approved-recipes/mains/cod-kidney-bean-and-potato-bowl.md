@@ -12,8 +12,8 @@
 | **Servings** | 1 — entire recipe, no extras |
 | **One serving is** | 1/1 of the whole batch (≈ 835 g = total raw/dry ingredient weight ÷ servings — not the cooked weight, since rice and noodles absorb water and simmering evaporates it). Stir well and divide the finished batch equally, splitting solids and liquid evenly; cup sizes are approximate |
 | **Fat budget left** | 1.08 g of this meal's 3 g — room for a side or sauce, as long as the whole plate stays ≤ 3 g |
-| **Proposed by** | Agent A (A62, v2), cod-kidney-bean-potato-bowl |
-| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/6454a85/research/data/agent-a-v2-extra-recipes.json |
+| **Proposed by** | Agent A (A62/A68, v2), cod-kidney-bean-potato-bowl |
+| **Original source** | https://github.com/jetmanmuller/Low-Fat-Foods/blob/e2783f1/research/data/agent-a-v2-extra-recipes.json |
 | **Audited by** | Agent E (auditor), 2026-12-03 |
 | **Biggest fat contributors** | 140 g Atlantic cod (raw weight) (49%), 150 g canned red kidney beans (28%), 120 g tomato (12%) |
 

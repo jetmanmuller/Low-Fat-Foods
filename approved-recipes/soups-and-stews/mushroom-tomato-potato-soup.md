@@ -57,7 +57,7 @@ Dry-sear the mushrooms in the empty hot pot for 3–4 minutes before adding wate
 
 ## Food rules check (#User update, issue #1, 2026-12-03)
 
-✅ No item on the double-check list. All produce is easy to scrub clean, peeled, or canned.
+✅ No item on the user's double-check list. All produce is easy to scrub clean, peeled, or canned.
 
 Handling:
 
