@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "title": "Agent C current-rules collection \u2014 20 new formulations plus 29 explicit v6 replacements",
+  "title": "Agent C current-rules collection \u2014 23 new formulations plus 29 explicit v6 replacements",
   "rules_source": "Issue #1 #User UPDATE 2026-12-03T14:02:39Z",
   "clinical_status": "Pending Agent E audit; project assumptions are not patient-specific clinical clearance",
   "limits_g": {
@@ -7107,6 +7107,465 @@
         "whole-pear-orange-handling"
       ],
       "course": "snack"
+    },
+    {
+      "id": "C7-N1",
+      "name": "Two-bean lemon hummus with counted cucumber dippers",
+      "kind": "snack",
+      "category": "snack",
+      "course": "snack",
+      "servings": 1,
+      "clinical_status": "Pending independent E audit; not patient-specific clinical clearance",
+      "ingredients": [
+        {
+          "ndb_no": "16359",
+          "grams": "20",
+          "label": "Canned chickpeas, DRAINED and RINSED solids",
+          "usda_description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained, rinsed in tap water",
+          "produce_route": "commercial-canned",
+          "double_check": [],
+          "per_100g": {
+            "fat_g": "2.47",
+            "saturated_fat_g": "0.213",
+            "cholesterol_mg": "0",
+            "kcal": "138",
+            "protein_g": "7.04",
+            "fiber_g": "6.3",
+            "sodium_mg": "212"
+          }
+        },
+        {
+          "ndb_no": "16051",
+          "grams": "50",
+          "label": "Commercially canned WHITE beans, SOLIDS AND PACKING LIQUID; NOT drained",
+          "usda_description": "Beans, white, mature seeds, canned",
+          "produce_route": "commercial-canned",
+          "double_check": [
+            "canned-white-bean-whole-pack"
+          ],
+          "per_100g": {
+            "fat_g": "0.29",
+            "saturated_fat_g": "0.074",
+            "cholesterol_mg": "0",
+            "kcal": "114",
+            "protein_g": "7.26",
+            "fiber_g": "4.8",
+            "sodium_mg": "340"
+          }
+        },
+        {
+          "ndb_no": "11205",
+          "grams": "100",
+          "label": "Whole cucumber WITH peel, RAW",
+          "usda_description": "Cucumber, with peel, raw",
+          "produce_route": "scrub-clean-whole",
+          "double_check": [],
+          "per_100g": {
+            "fat_g": "0.11",
+            "saturated_fat_g": "0.037",
+            "cholesterol_mg": "0",
+            "kcal": "15",
+            "protein_g": "0.65",
+            "fiber_g": "0.5",
+            "sodium_mg": "2"
+          }
+        },
+        {
+          "ndb_no": "09153",
+          "grams": "10",
+          "label": "Pasteurized bottled lemon juice",
+          "usda_description": "Lemon juice from concentrate, canned or bottled",
+          "produce_route": "pasteurized-juice",
+          "double_check": [],
+          "per_100g": {
+            "fat_g": "0.07",
+            "saturated_fat_g": "0.027",
+            "cholesterol_mg": "0",
+            "kcal": "17",
+            "protein_g": "0.45",
+            "fiber_g": "0.7",
+            "sodium_mg": "24"
+          }
+        },
+        {
+          "ndb_no": "11215",
+          "grams": "2",
+          "label": "Peeled garlic, RAW",
+          "usda_description": "Garlic, raw",
+          "produce_route": "firm-peeled-produce-double-check",
+          "double_check": [
+            "peeled-onion-garlic-ginger"
+          ],
+          "per_100g": {
+            "fat_g": "0.50",
+            "saturated_fat_g": "0.089",
+            "cholesterol_mg": "0",
+            "kcal": "149",
+            "protein_g": "6.36",
+            "fiber_g": "2.1",
+            "sodium_mg": "17"
+          }
+        },
+        {
+          "ndb_no": "02014",
+          "grams": "0.2",
+          "label": "Ground cumin",
+          "usda_description": "Spices, cumin seed",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [
+            "packaged-dried-herbs-spices"
+          ],
+          "per_100g": {
+            "fat_g": "22.27",
+            "saturated_fat_g": "1.535",
+            "cholesterol_mg": "0",
+            "kcal": "375",
+            "protein_g": "17.81",
+            "fiber_g": "10.5",
+            "sodium_mg": "168"
+          }
+        },
+        {
+          "ndb_no": "02028",
+          "grams": "0.2",
+          "label": "Paprika",
+          "usda_description": "Spices, paprika",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [
+            "packaged-dried-herbs-spices"
+          ],
+          "per_100g": {
+            "fat_g": "12.89",
+            "saturated_fat_g": "2.140",
+            "cholesterol_mg": "0",
+            "kcal": "282",
+            "protein_g": "14.14",
+            "fiber_g": "34.9",
+            "sodium_mg": "68"
+          }
+        },
+        {
+          "ndb_no": "14411",
+          "grams": "15",
+          "label": "Potable water retained in dip",
+          "usda_description": "Beverages, water, tap, drinking",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [],
+          "per_100g": {
+            "fat_g": "0.00",
+            "saturated_fat_g": "0.000",
+            "cholesterol_mg": "0",
+            "kcal": "0",
+            "protein_g": "0.00",
+            "fiber_g": "0.0",
+            "sodium_mg": "4"
+          }
+        }
+      ],
+      "steps": [
+        "Scrub whole cucumber before cutting 100 g edible sticks. Peel/rinse garlic. Use intact commercial cans; drain/rinse chickpeas and weigh 20 g SOLIDS. Stir the white beans gently in their can or clean bowl and weigh a representative 50 g mixture of beans AND their own packing liquid; do NOT drain that separate ingredient.",
+        "Simmer all measured white-bean mixture, chickpeas, garlic, cumin, paprika and water until garlic is tender. Add measured pasteurized bottled lemon and heat through. Mash/blend the ENTIRE dip with clean utensils; no tahini, oil or raw herb garnish.",
+        "Serve ALL dip with ALL cucumber sticks as ONE snack, warm or cooled promptly under refrigeration. Keep at or below 40\u00b0F (4\u00b0C) if held; do not discard measured dip liquid. No crackers or pita are included. Follow the shared time/refrigeration/leftover guidance."
+      ],
+      "synthesis": "E11 requested distinct non-yogurt/non-peach/non-apple snacks; C synthesis of A/B bean, noodle and exact-gram seasoning techniques. Checked against E approved index at 1c8d4a6 before drafting.",
+      "approx_minutes": 15,
+      "note": "This is a small chickpea/white-bean dip, not a complete meal or a claim that ordinary full-tahini hummus fits this amount. Canned-white-bean source 16051 is as-packed, not a drained-solids proxy. Product sodium and fat vary.",
+      "double_check": [
+        "canned-white-bean-whole-pack",
+        "packaged-dried-herbs-spices",
+        "peeled-onion-garlic-ginger"
+      ]
+    },
+    {
+      "id": "C7-N2",
+      "name": "Lime-paprika air-popped popcorn snack",
+      "kind": "snack",
+      "category": "snack",
+      "course": "snack",
+      "servings": 1,
+      "clinical_status": "Pending independent E audit; not patient-specific clinical clearance",
+      "ingredients": [
+        {
+          "ndb_no": "19806",
+          "grams": "16",
+          "label": "Plain UNSALTED air-popped popcorn, weighed AFTER popping; no unpopped kernels",
+          "usda_description": "Snacks, popcorn, air-popped (Unsalted)",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [
+            "popcorn-product-mouth-symptoms"
+          ],
+          "per_100g": {
+            "fat_g": "4.20",
+            "saturated_fat_g": "0.570",
+            "cholesterol_mg": "0",
+            "kcal": "382",
+            "protein_g": "12.00",
+            "fiber_g": "15.1",
+            "sodium_mg": "4"
+          }
+        },
+        {
+          "ndb_no": "09161",
+          "grams": "3",
+          "label": "Pasteurized bottled lime juice",
+          "usda_description": "Lime juice, canned or bottled, unsweetened",
+          "produce_route": "pasteurized-juice",
+          "double_check": [],
+          "per_100g": {
+            "fat_g": "0.23",
+            "saturated_fat_g": "0.026",
+            "cholesterol_mg": "0",
+            "kcal": "21",
+            "protein_g": "0.25",
+            "fiber_g": "0.4",
+            "sodium_mg": "16"
+          }
+        },
+        {
+          "ndb_no": "02028",
+          "grams": "0.2",
+          "label": "Paprika",
+          "usda_description": "Spices, paprika",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [
+            "packaged-dried-herbs-spices"
+          ],
+          "per_100g": {
+            "fat_g": "12.89",
+            "saturated_fat_g": "2.140",
+            "cholesterol_mg": "0",
+            "kcal": "282",
+            "protein_g": "14.14",
+            "fiber_g": "34.9",
+            "sodium_mg": "68"
+          }
+        },
+        {
+          "ndb_no": "02020",
+          "grams": "0.2",
+          "label": "Garlic powder",
+          "usda_description": "Spices, garlic powder",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [
+            "packaged-dried-herbs-spices"
+          ],
+          "per_100g": {
+            "fat_g": "0.73",
+            "saturated_fat_g": "0.249",
+            "cholesterol_mg": "0",
+            "kcal": "331",
+            "protein_g": "16.55",
+            "fiber_g": "9.0",
+            "sodium_mg": "60"
+          }
+        }
+      ],
+      "steps": [
+        "Air-pop plain kernels in a clean air popper according to manufacturer instructions, with NO oil, spray, butter or seasoning packet. Remove hard/unpopped kernels, then weigh exactly 16 g POPPED popcorn. Extra popcorn is not included.",
+        "Stir ALL measured pasteurized bottled lime with paprika and garlic powder. Drizzle over the weighed popcorn while tossing thoroughly in a clean bowl so all counted seasoning stays with this portion.",
+        "Spread on a clean parchment-lined tray and bake at 250\u00b0F (121\u00b0C), stirring as needed until dry/crisp, roughly 8\u201315 minutes; texture/timing untested. Use no added spray. Eat the whole tray as one snack; do not add salt, butter or cheese. This is NOT a validated shelf-stable snack or microbial kill step."
+      ],
+      "synthesis": "E11 requested distinct non-yogurt/non-peach/non-apple snacks; C synthesis of A/B bean, noodle and exact-gram seasoning techniques. Checked against E approved index at 1c8d4a6 before drafting.",
+      "approx_minutes": 20,
+      "note": "Double-check popcorn/dry crunchy food with the care team for mouth sores, chewing/swallowing difficulty or low-residue restrictions. Air-popped unsalted 19806 is not microwave butter popcorn or oil-popped corn. Weigh cooked popped food; generic portions are not brand assays.",
+      "double_check": [
+        "packaged-dried-herbs-spices",
+        "popcorn-product-mouth-symptoms"
+      ]
+    },
+    {
+      "id": "C7-N3",
+      "name": "Ginger-peanut rice-noodle egg-white snack bowl",
+      "kind": "snack",
+      "category": "snack",
+      "course": "snack",
+      "servings": 1,
+      "clinical_status": "Pending independent E audit; not patient-specific clinical clearance",
+      "ingredients": [
+        {
+          "ndb_no": "20133",
+          "grams": "25",
+          "label": "Plain egg-free rice noodles, DRY",
+          "usda_description": "Rice noodles, dry",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [],
+          "per_100g": {
+            "fat_g": "0.56",
+            "saturated_fat_g": "0.153",
+            "cholesterol_mg": "0",
+            "kcal": "364",
+            "protein_g": "5.95",
+            "fiber_g": "1.6",
+            "sodium_mg": "182"
+          },
+          "cooked_sensitivity": {
+            "ndb_no": "20134",
+            "usda_description": "Rice noodles, cooked",
+            "fat_g_per_100g": "0.20",
+            "assumed_cooked_grams_per_dry_gram": "2.4",
+            "note": "Sensitivity assumption, not a measured yield."
+          }
+        },
+        {
+          "ndb_no": "01124",
+          "grams": "60",
+          "label": "Verified pasteurized egg whites, BEFORE cooking",
+          "usda_description": "Egg, white, raw, fresh",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [
+            "pasteurized-cooked-egg-whites"
+          ],
+          "per_100g": {
+            "fat_g": "0.17",
+            "saturated_fat_g": "0.000",
+            "cholesterol_mg": "0",
+            "kcal": "52",
+            "protein_g": "10.90",
+            "fiber_g": "0.0",
+            "sodium_mg": "166"
+          }
+        },
+        {
+          "ndb_no": "11124",
+          "grams": "60",
+          "label": "Whole carrot, RAW",
+          "usda_description": "Carrots, raw",
+          "produce_route": "scrub-clean-whole",
+          "double_check": [],
+          "per_100g": {
+            "fat_g": "0.24",
+            "saturated_fat_g": "0.037",
+            "cholesterol_mg": "0",
+            "kcal": "41",
+            "protein_g": "0.93",
+            "fiber_g": "2.8",
+            "sodium_mg": "69"
+          }
+        },
+        {
+          "ndb_no": "16390",
+          "grams": "0.7",
+          "label": "Commercially DRY-ROASTED unsalted peanuts, weighed finely crushed; no peanut butter",
+          "usda_description": "Peanuts, all types, dry-roasted, without salt",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [
+            "roasted-peanut-allergy-scale"
+          ],
+          "per_100g": {
+            "fat_g": "49.66",
+            "saturated_fat_g": "7.723",
+            "cholesterol_mg": "0",
+            "kcal": "587",
+            "protein_g": "24.35",
+            "fiber_g": "8.4",
+            "sodium_mg": "6"
+          }
+        },
+        {
+          "ndb_no": "11216",
+          "grams": "2",
+          "label": "Scrubbed/peeled ginger, RAW",
+          "usda_description": "Ginger root, raw",
+          "produce_route": "firm-peeled-produce-double-check",
+          "double_check": [
+            "peeled-onion-garlic-ginger"
+          ],
+          "per_100g": {
+            "fat_g": "0.75",
+            "saturated_fat_g": "0.203",
+            "cholesterol_mg": "0",
+            "kcal": "80",
+            "protein_g": "1.82",
+            "fiber_g": "2.0",
+            "sodium_mg": "13"
+          }
+        },
+        {
+          "ndb_no": "16424",
+          "grams": "6",
+          "label": "Low-sodium shoyu soy sauce, no sesame oil",
+          "usda_description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [
+            "soy-wheat-condiment"
+          ],
+          "per_100g": {
+            "fat_g": "0.30",
+            "saturated_fat_g": "0.035",
+            "cholesterol_mg": "0",
+            "kcal": "57",
+            "protein_g": "9.05",
+            "fiber_g": "0.7",
+            "sodium_mg": "3598"
+          }
+        },
+        {
+          "ndb_no": "02048",
+          "grams": "6",
+          "label": "Cider vinegar",
+          "usda_description": "Vinegar, cider",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [],
+          "per_100g": {
+            "fat_g": "0.00",
+            "saturated_fat_g": "0.000",
+            "cholesterol_mg": "0",
+            "kcal": "21",
+            "protein_g": "0.00",
+            "fiber_g": "0.0",
+            "sodium_mg": "5"
+          }
+        },
+        {
+          "ndb_no": "19335",
+          "grams": "2",
+          "label": "White sugar",
+          "usda_description": "Sugars, granulated",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [],
+          "per_100g": {
+            "fat_g": "0.00",
+            "saturated_fat_g": "0.000",
+            "cholesterol_mg": "0",
+            "kcal": "387",
+            "protein_g": "0.00",
+            "fiber_g": "0.0",
+            "sodium_mg": "1"
+          }
+        },
+        {
+          "ndb_no": "14411",
+          "grams": "60",
+          "label": "Potable water retained in sauce",
+          "usda_description": "Beverages, water, tap, drinking",
+          "produce_route": "other-assumed-allowed",
+          "double_check": [],
+          "per_100g": {
+            "fat_g": "0.00",
+            "saturated_fat_g": "0.000",
+            "cholesterol_mg": "0",
+            "kcal": "0",
+            "protein_g": "0.00",
+            "fiber_g": "0.0",
+            "sodium_mg": "4"
+          }
+        }
+      ],
+      "steps": [
+        "Use a scale resolving at least 0.1 g to weigh 0.7 g commercially dry-roasted, unsalted peanuts; do not estimate a handful or swap in peanut butter. Finely crush on clean equipment. Scrub/peel ginger and scrub carrot before grating both.",
+        "Cook ALL 25 g DRY rice noodles fully per package in EXTRA potable preparation water, then drain that water, retaining all noodles. No oil or seasoning packet.",
+        "Simmer ALL measured carrot, ginger, roasted peanut crumbs, shoyu, vinegar, sugar and the listed 60 g water until carrot is tender. Stir in all measured pasteurized egg whites and cook the egg throughout to at least 160\u00b0F (71\u00b0C), checked with a thermometer.",
+        "Fold in ALL prepared noodles and heat through. Eat the whole bowl including all sauce as ONE snack; no added sesame oil, peanut garnish or herbs. If accurate tiny-weight measurement is unavailable, choose another recipe rather than guessing. Follow the shared prompt serving/refrigeration/leftover guidance."
+      ],
+      "synthesis": "E11 requested distinct non-yogurt/non-peach/non-apple snacks; C synthesis of A/B bean, noodle and exact-gram seasoning techniques. Checked against E approved index at 1c8d4a6 before drafting.",
+      "approx_minutes": 25,
+      "note": "Peanut allergy, packaged roasted-nut handling, small scale weights and soy/wheat are on the user double-check list. Not Thai peanut sauce by ordinary portions: only 0.7 g nuts is counted. This deliberately small noodle/egg portion is a snack, not a complete meal.",
+      "double_check": [
+        "pasteurized-cooked-egg-whites",
+        "peeled-onion-garlic-ginger",
+        "roasted-peanut-allergy-scale",
+        "soy-wheat-condiment"
+      ]
     }
   ],
   "double_check": [
@@ -7144,6 +7603,21 @@
       "id": "whole-pear-orange-handling",
       "items": "Whole pear and whole orange handling",
       "why": "Whole pears are washed/rubbed before coring and oranges are washed before peeling; use clean intact fruit, no deli/pre-cut segments. These accepted produce forms are not permission for berries/melons. Personal symptoms and clinical food handling still matter."
+    },
+    {
+      "id": "roasted-peanut-allergy-scale",
+      "items": "Commercially dry-roasted unsalted peanuts in a 0.7 g measured portion",
+      "why": "Assumed allowed under the new rules, but confirm peanut allergy and care-team nut restrictions. Use a sealed commercial roasted product, reheat in the dish, and a 0.1 g-resolution scale. No raw bulk-bin nuts or larger uncounted garnish. Generic fat values do not guarantee a product."
+    },
+    {
+      "id": "popcorn-product-mouth-symptoms",
+      "items": "Plain air-popped unsalted popcorn",
+      "why": "Assumed allowed; confirm dry crunchy food is appropriate with mouth sores, swallowing/chewing difficulty or any low-residue instruction. No oil-popped/microwave butter product substitution. Weigh after popping and discard hard kernels."
+    },
+    {
+      "id": "canned-white-bean-whole-pack",
+      "items": "Canned white beans weighed WITH their packing liquid",
+      "why": "Source 16051 is canned as packed, not drained. Use a representative bean/liquid mixture; current beans/products vary in fat/sodium and should be checked. This state must not be silently replaced by drained beans."
     }
   ],
   "source_threads": [

@@ -4,7 +4,7 @@
 
 ## Current Agent C submission
 
-- [Current-rules recipes and nutrient estimates](recipes/agent-C-v7-current-rules.md): 20 new formulations—10 meals, four snacks/desserts, six raw-produce salads/dressings—plus **29 explicit replacements** for the older v6 formulations. Revisions are not counted as 29 wholly new recipe concepts.
+- [Current-rules recipes and nutrient estimates](recipes/agent-C-v7-current-rules.md): 23 new formulations—10 meals, seven snacks/desserts, six raw-produce salads/dressings—plus **29 explicit replacements** for the older v6 formulations. Revisions are not counted as 29 wholly new recipe concepts.
 - [Exact ingredient states, grams, USDA values, methods and double-check lists](recipes/agent-C-v7-current-rules.json).
 - [Clinical/food-safety source review](recipes/agent-C-neutropenia-review.md): historical review context; current produce/ingredient scope is defined by the new user rules above, not its old blanket bans.
 

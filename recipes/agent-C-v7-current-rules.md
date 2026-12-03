@@ -1,4 +1,4 @@
-# Agent C current-rules collection — 20 new formulations plus 29 explicit v6 replacements
+# Agent C current-rules collection — 23 new formulations plus 29 explicit v6 replacements
 
 > **Current project rules: ≤3 g total fat per whole meal; ≤1 g per snack, dessert, side, drink or condiment.** These replace the original zero-fat request and the earlier <0.50 g project screen. This is a new, untested recipe synthesis, **pending Agent E audit**, not a claim of literal zero fat, FDA fat-free certification or patient-specific clinical clearance.
 
@@ -11,9 +11,9 @@
 - Pasteurized bottled juices and commercially canned produce are allowed as stated. Other ingredients are assumed allowed under the update; uncertain items are used and listed below for double-check, not silently banned. This does not authorize unpasteurized products or raw eggs: dairy is pasteurized and egg dishes are fully cooked in these recipes.
 - All ingredient weights are **edible input weights in grams**, with DRY, RAW, DRAINED or WITH PACKING LIQUID states explicit. Cook the entire listed dry starch/legume amount; do not substitute a cooked weight. Drain only where stated. Numeric nutrient estimates use the stated ingredient basis, not rounded Nutrition Facts zeros.
 - Fat sensitivity: compare the actual dry-input estimate against a cooked-food proxy at explicitly assumed yields (pasta/couscous 2.5, rice 3.0, lentils/rice noodles 2.4 g cooked per g dry) and count the higher contribution for screening. These are sensitivity assumptions, not measured brand yields; other nutrients stay on the dry-input basis. The JSON records each comparison NDB/value. Canned-drained solids are matched directly, not converted using a dry-bean yield.
-- This collection has 20 new formulations (10 meals, 4 snacks/desserts, 6 salads/dressings) and 29 explicitly mapped revisions of the older v6 drafts, NOT 49 independently distinct recipe concepts. V6 revisions retain small component portions and use the 1 g side/snack limit rather than inflating them into complete meals. The originals remain historical.
+- This collection has 23 new formulations (10 meals, 7 snacks/desserts, 6 salads/dressings) and 29 explicitly mapped revisions of the older v6 drafts, NOT 52 independently distinct recipe concepts. V6 revisions retain small component portions and use the 1 g side/snack limit rather than inflating them into complete meals. The originals remain historical.
 - All recipes yield **one whole serving**. The meal amount includes its sauce, dippers, vegetables and any stated accompaniment. Extra food or a dessert eaten as part of the meal must be added before comparing with 3 g. The separate 1 g snack/dessert limit does not make it a free meal add-on.
-- These versions use no oil/spray, butter, yolk or uncounted garnish by design, not because every prior blanket ingredient ban remains active. No food is labeled inherently forbidden for high LDL just because it contains fat.
+- These versions use no oil/spray, butter, yolk or uncounted garnish by design; C7-N3 includes a counted 0.7 g roasted-peanut portion, not because every prior blanket ingredient ban remains active. No food is labeled inherently forbidden for high LDL just because it contains fat.
 - Approximate calories/protein help distinguish a meal from a small component; they are not a tailored oncology meal plan. Cancer treatment may require extra energy/protein. The treating clinician/dietitian should balance cholesterol, symptoms and nutrition; citrus may irritate mouth sores and allergens are product-specific.
 
 ## Whole-recipe summary
@@ -69,18 +69,24 @@
 | C7-V6-S2 | Rosemary-paprika sweet-potato wedges | side | 0.171 | ≤1 | 174 | 3.2 |
 | C7-V6-S3 | Warm apple-lime cup with dried mint | snack | 0.199 | ≤1 | 54 | 0.3 |
 | C7-V6-S4 | Orange-carrot ginger puree | side | 0.291 | ≤1 | 88 | 1.8 |
+| C7-N1 | Two-bean lemon hummus with counted cucumber dippers | snack | 0.836 | ≤1 | 106 | 5.9 |
+| C7-N2 | Lime-paprika air-popped popcorn snack | snack | 0.706 | ≤1 | 63 | 2.0 |
+| C7-N3 | Ginger-peanut rice-noodle egg-white snack bowl | snack | 0.767 | ≤1 | 165 | 9.3 |
 
 ## Ingredients for you to double-check
 
 All are **assumed allowed for recipe development**, as requested. This list asks for confirmation; it does not impose new blanket prohibitions. Pasteurization, current labels, allergies, oral symptoms and individual oncology instructions still matter.
 
-- **Peeled onion, peeled garlic and scrubbed/peeled fresh ginger:** Firm peeled produce is assumed usable here; confirm the care team accepts peeling/cleaning these under the scrub-clean rule. They are cooked except the explicitly raw onion in C7-R1; confirm tolerance and the care team’s handling instructions. Used in C7-M1, C7-M2, C7-M3, C7-M4, C7-M5, C7-M6, C7-M10, C7-R1, C7-R3, C7-R6, C7-V6-B1r, C7-V6-D2r, C7-V6-D3r, C7-V6-D4r, C7-V6-D5r, C7-V6-M1, C7-V6-M2, C7-V6-M4, C7-V6-M5, C7-V6-G3, C7-V6-G4, C7-V6-G6, C7-V6-P2, C7-V6-Q1, C7-V6-Q2, C7-V6-Q3, C7-V6-S4.
+- **Peeled onion, peeled garlic and scrubbed/peeled fresh ginger:** Firm peeled produce is assumed usable here; confirm the care team accepts peeling/cleaning these under the scrub-clean rule. They are cooked except the explicitly raw onion in C7-R1; confirm tolerance and the care team’s handling instructions. Used in C7-M1, C7-M2, C7-M3, C7-M4, C7-M5, C7-M6, C7-M10, C7-R1, C7-R3, C7-R6, C7-V6-B1r, C7-V6-D2r, C7-V6-D3r, C7-V6-D4r, C7-V6-D5r, C7-V6-M1, C7-V6-M2, C7-V6-M4, C7-V6-M5, C7-V6-G3, C7-V6-G4, C7-V6-G6, C7-V6-P2, C7-V6-Q1, C7-V6-Q2, C7-V6-Q3, C7-V6-S4, C7-N1, C7-N3.
 - **Pasteurized skim milk, plain skim yogurt and nonfat Greek yogurt:** Assumed allowed, including cultured products. Confirm chosen pasteurized product, live-culture policy, refrigeration and personal tolerance; do not silently replace nonfat with 1%/whole dairy. Used in C7-M3, C7-M5, C7-M7, C7-M8, C7-M9, C7-M10, C7-S1, C7-S2, C7-S3, C7-R2, C7-R5, C7-V6-B2r, C7-V6-B3r, C7-V6-D1r, C7-V6-D2r, C7-V6-M3, C7-V6-G1, C7-V6-G2, C7-V6-P3, C7-V6-Q3.
-- **Pasteurized egg whites:** Assumed allowed ONLY fully cooked in these recipes; confirm package and thermometer practice. Fresh-egg-white USDA 0.17 g/100 g is the conservative project proxy, not proof every carton matches. Used in C7-M1, C7-M3, C7-M4, C7-M10, C7-V6-B1r, C7-V6-D4r, C7-V6-M1, C7-V6-M2, C7-V6-M4, C7-V6-Q1, C7-V6-Q2.
-- **Packaged DRIED basil, parsley, dill, mint, thyme, rosemary, cumin, paprika, cinnamon, garlic/onion powders and black pepper:** Assumed allowed as other ingredients under the update. All are heated in the method. Fresh leafy herbs are NOT substituted; confirm any care-team spice restrictions. Used in C7-M1, C7-M2, C7-M3, C7-M5, C7-M6, C7-M7, C7-M9, C7-M10, C7-S1, C7-S2, C7-S3, C7-S4, C7-R1, C7-R2, C7-R3, C7-R4, C7-R5, C7-V6-B1r, C7-V6-B2r, C7-V6-D1r, C7-V6-D2r, C7-V6-D4r, C7-V6-D5r, C7-V6-M1, C7-V6-M3, C7-V6-M4, C7-V6-G1, C7-V6-G2, C7-V6-G3, C7-V6-G4, C7-V6-G5, C7-V6-G6, C7-V6-P1, C7-V6-P2, C7-V6-P3, C7-V6-Q1, C7-V6-Q3, C7-V6-S1, C7-V6-S2, C7-V6-S3.
-- **Low-sodium shoyu (soy sauce), without sesame oil:** Assumed allowed under the new scope; confirm soy/wheat allergy or medication/sodium restrictions and the current product ingredients. Used in C7-M4.
+- **Pasteurized egg whites:** Assumed allowed ONLY fully cooked in these recipes; confirm package and thermometer practice. Fresh-egg-white USDA 0.17 g/100 g is the conservative project proxy, not proof every carton matches. Used in C7-M1, C7-M3, C7-M4, C7-M10, C7-V6-B1r, C7-V6-D4r, C7-V6-M1, C7-V6-M2, C7-V6-M4, C7-V6-Q1, C7-V6-Q2, C7-N3.
+- **Packaged DRIED basil, parsley, dill, mint, thyme, rosemary, cumin, paprika, cinnamon, garlic/onion powders and black pepper:** Assumed allowed as other ingredients under the update. All are heated in the method. Fresh leafy herbs are NOT substituted; confirm any care-team spice restrictions. Used in C7-M1, C7-M2, C7-M3, C7-M5, C7-M6, C7-M7, C7-M9, C7-M10, C7-S1, C7-S2, C7-S3, C7-S4, C7-R1, C7-R2, C7-R3, C7-R4, C7-R5, C7-V6-B1r, C7-V6-B2r, C7-V6-D1r, C7-V6-D2r, C7-V6-D4r, C7-V6-D5r, C7-V6-M1, C7-V6-M3, C7-V6-M4, C7-V6-G1, C7-V6-G2, C7-V6-G3, C7-V6-G4, C7-V6-G5, C7-V6-G6, C7-V6-P1, C7-V6-P2, C7-V6-P3, C7-V6-Q1, C7-V6-Q3, C7-V6-S1, C7-V6-S2, C7-V6-S3, C7-N1, C7-N2.
+- **Low-sodium shoyu (soy sauce), without sesame oil:** Assumed allowed under the new scope; confirm soy/wheat allergy or medication/sodium restrictions and the current product ingredients. Used in C7-M4, C7-N3.
 - **Plain packaged cornflakes:** Assumed allowed ready-to-eat cereal. Verify the current product label; calculation uses the specific generic SR28 Kellogg original entry, not Rice Krispies/granola. Used in C7-M8.
 - **Whole pear and whole orange handling:** Whole pears are washed/rubbed before coring and oranges are washed before peeling; use clean intact fruit, no deli/pre-cut segments. These accepted produce forms are not permission for berries/melons. Personal symptoms and clinical food handling still matter. Used in C7-V6-G1, C7-V6-G5, C7-V6-P1, C7-V6-S4.
+- **Commercially dry-roasted unsalted peanuts in a 0.7 g measured portion:** Assumed allowed under the new rules, but confirm peanut allergy and care-team nut restrictions. Use a sealed commercial roasted product, reheat in the dish, and a 0.1 g-resolution scale. No raw bulk-bin nuts or larger uncounted garnish. Generic fat values do not guarantee a product. Used in C7-N3.
+- **Plain air-popped unsalted popcorn:** Assumed allowed; confirm dry crunchy food is appropriate with mouth sores, swallowing/chewing difficulty or any low-residue instruction. No oil-popped/microwave butter product substitution. Weigh after popping and discard hard kernels. Used in C7-N2.
+- **Canned white beans weighed WITH their packing liquid:** Source 16051 is canned as packed, not drained. Use a representative bean/liquid mixture; current beans/products vary in fat/sodium and should be checked. This state must not be silently replaced by drained beans. Used in C7-N1.
 
 ## Food preparation and handling assumptions
 
@@ -1380,6 +1386,86 @@ The updated scrub-clean/canned assumptions guide this project but are not eviden
 **A/B synthesis:** Revision of C-S4-N from C v6; original A ingredient research + B portion/state corrections. This is a new weighed formulation, not a retroactive approval of v6.
 
 **Note:** Replaces C-S4-N. Changes: same weighed formulation; current-rules state/handling clarification. All original v6 files stay historical.
+
+## C7-N1 — Two-bean lemon hummus with counted cucumber dippers
+
+**Category:** snack · **Yield:** 1 whole serving · **Approximate preparation/cooking:** 15 min (equipment and package directions vary).
+
+| Ingredient / exact state | Input g | SR28 NDB | Fat g/100 g | Screened fat contribution g |
+|---|---:|---|---:|---:|
+| Canned chickpeas, DRAINED and RINSED solids | 20 | 16359 | 2.47 | 0.49400 |
+| Commercially canned WHITE beans, SOLIDS AND PACKING LIQUID; NOT drained | 50 | 16051 | 0.29 | 0.14500 |
+| Whole cucumber WITH peel, RAW | 100 | 11205 | 0.11 | 0.11000 |
+| Pasteurized bottled lemon juice | 10 | 09153 | 0.07 | 0.00700 |
+| Peeled garlic, RAW | 2 | 11215 | 0.50 | 0.01000 |
+| Ground cumin | 0.2 | 02014 | 22.27 | 0.04454 |
+| Paprika | 0.2 | 02028 | 12.89 | 0.02578 |
+| Potable water retained in dip | 15 | 14411 | 0.00 | 0.00000 |
+
+**Whole-serving estimates:** **0.83632 g screened total fat** (limit ≤1 g; actual-input database sum 0.83632 g). Other nutrients on the actual input basis: 0.128 g saturated fat; 0.0 mg cholesterol; 106 kcal; 5.9 g protein; 4.4 g fiber; 218 mg sodium. Values are generic estimates; sodium/brands in particular vary. Unknown fields stay unknown, not zero.
+
+**Method**
+
+1. Scrub whole cucumber before cutting 100 g edible sticks. Peel/rinse garlic. Use intact commercial cans; drain/rinse chickpeas and weigh 20 g SOLIDS. Stir the white beans gently in their can or clean bowl and weigh a representative 50 g mixture of beans AND their own packing liquid; do NOT drain that separate ingredient.
+2. Simmer all measured white-bean mixture, chickpeas, garlic, cumin, paprika and water until garlic is tender. Add measured pasteurized bottled lemon and heat through. Mash/blend the ENTIRE dip with clean utensils; no tahini, oil or raw herb garnish.
+3. Serve ALL dip with ALL cucumber sticks as ONE snack, warm or cooled promptly under refrigeration. Keep at or below 40°F (4°C) if held; do not discard measured dip liquid. No crackers or pita are included. Follow the shared time/refrigeration/leftover guidance.
+
+**A/B synthesis:** E11 requested distinct non-yogurt/non-peach/non-apple snacks; C synthesis of A/B bean, noodle and exact-gram seasoning techniques. Checked against E approved index at 1c8d4a6 before drafting.
+
+**Note:** This is a small chickpea/white-bean dip, not a complete meal or a claim that ordinary full-tahini hummus fits this amount. Canned-white-bean source 16051 is as-packed, not a drained-solids proxy. Product sodium and fat vary.
+
+## C7-N2 — Lime-paprika air-popped popcorn snack
+
+**Category:** snack · **Yield:** 1 whole serving · **Approximate preparation/cooking:** 20 min (equipment and package directions vary).
+
+| Ingredient / exact state | Input g | SR28 NDB | Fat g/100 g | Screened fat contribution g |
+|---|---:|---|---:|---:|
+| Plain UNSALTED air-popped popcorn, weighed AFTER popping; no unpopped kernels | 16 | 19806 | 4.20 | 0.67200 |
+| Pasteurized bottled lime juice | 3 | 09161 | 0.23 | 0.00690 |
+| Paprika | 0.2 | 02028 | 12.89 | 0.02578 |
+| Garlic powder | 0.2 | 02020 | 0.73 | 0.00146 |
+
+**Whole-serving estimates:** **0.70614 g screened total fat** (limit ≤1 g; actual-input database sum 0.70614 g). Other nutrients on the actual input basis: 0.097 g saturated fat; 0.0 mg cholesterol; 63 kcal; 2.0 g protein; 2.5 g fiber; 1 mg sodium. Values are generic estimates; sodium/brands in particular vary. Unknown fields stay unknown, not zero.
+
+**Method**
+
+1. Air-pop plain kernels in a clean air popper according to manufacturer instructions, with NO oil, spray, butter or seasoning packet. Remove hard/unpopped kernels, then weigh exactly 16 g POPPED popcorn. Extra popcorn is not included.
+2. Stir ALL measured pasteurized bottled lime with paprika and garlic powder. Drizzle over the weighed popcorn while tossing thoroughly in a clean bowl so all counted seasoning stays with this portion.
+3. Spread on a clean parchment-lined tray and bake at 250°F (121°C), stirring as needed until dry/crisp, roughly 8–15 minutes; texture/timing untested. Use no added spray. Eat the whole tray as one snack; do not add salt, butter or cheese. This is NOT a validated shelf-stable snack or microbial kill step.
+
+**A/B synthesis:** E11 requested distinct non-yogurt/non-peach/non-apple snacks; C synthesis of A/B bean, noodle and exact-gram seasoning techniques. Checked against E approved index at 1c8d4a6 before drafting.
+
+**Note:** Double-check popcorn/dry crunchy food with the care team for mouth sores, chewing/swallowing difficulty or low-residue restrictions. Air-popped unsalted 19806 is not microwave butter popcorn or oil-popped corn. Weigh cooked popped food; generic portions are not brand assays.
+
+## C7-N3 — Ginger-peanut rice-noodle egg-white snack bowl
+
+**Category:** snack · **Yield:** 1 whole serving · **Approximate preparation/cooking:** 25 min (equipment and package directions vary).
+
+| Ingredient / exact state | Input g | SR28 NDB | Fat g/100 g | Screened fat contribution g |
+|---|---:|---|---:|---:|
+| Plain egg-free rice noodles, DRY | 25 | 20133 | 0.56 | 0.14000 |
+| Verified pasteurized egg whites, BEFORE cooking | 60 | 01124 | 0.17 | 0.10200 |
+| Whole carrot, RAW | 60 | 11124 | 0.24 | 0.14400 |
+| Commercially DRY-ROASTED unsalted peanuts, weighed finely crushed; no peanut butter | 0.7 | 16390 | 49.66 | 0.34762 |
+| Scrubbed/peeled ginger, RAW | 2 | 11216 | 0.75 | 0.01500 |
+| Low-sodium shoyu soy sauce, no sesame oil | 6 | 16424 | 0.30 | 0.01800 |
+| Cider vinegar | 6 | 02048 | 0.00 | 0.00000 |
+| White sugar | 2 | 19335 | 0.00 | 0.00000 |
+| Potable water retained in sauce | 60 | 14411 | 0.00 | 0.00000 |
+- Screening cross-check for NDB 20133: max(input density, cooked NDB 20134 at 0.20 g fat/100 g × assumed cooked/dry yield 2.4). The table's contribution is the higher estimate, not necessarily the adjacent input-density product.
+
+**Whole-serving estimates:** **0.76662 g screened total fat** (limit ≤1 g; actual-input database sum 0.76662 g). Other nutrients on the actual input basis: 0.121 g saturated fat; 0.0 mg cholesterol; 165 kcal; 9.3 g protein; 2.2 g fiber; 405 mg sodium. Values are generic estimates; sodium/brands in particular vary. Unknown fields stay unknown, not zero.
+
+**Method**
+
+1. Use a scale resolving at least 0.1 g to weigh 0.7 g commercially dry-roasted, unsalted peanuts; do not estimate a handful or swap in peanut butter. Finely crush on clean equipment. Scrub/peel ginger and scrub carrot before grating both.
+2. Cook ALL 25 g DRY rice noodles fully per package in EXTRA potable preparation water, then drain that water, retaining all noodles. No oil or seasoning packet.
+3. Simmer ALL measured carrot, ginger, roasted peanut crumbs, shoyu, vinegar, sugar and the listed 60 g water until carrot is tender. Stir in all measured pasteurized egg whites and cook the egg throughout to at least 160°F (71°C), checked with a thermometer.
+4. Fold in ALL prepared noodles and heat through. Eat the whole bowl including all sauce as ONE snack; no added sesame oil, peanut garnish or herbs. If accurate tiny-weight measurement is unavailable, choose another recipe rather than guessing. Follow the shared prompt serving/refrigeration/leftover guidance.
+
+**A/B synthesis:** E11 requested distinct non-yogurt/non-peach/non-apple snacks; C synthesis of A/B bean, noodle and exact-gram seasoning techniques. Checked against E approved index at 1c8d4a6 before drafting.
+
+**Note:** Peanut allergy, packaged roasted-nut handling, small scale weights and soy/wheat are on the user double-check list. Not Thai peanut sauce by ordinary portions: only 0.7 g nuts is counted. This deliberately small noodle/egg portion is a snack, not a complete meal.
 
 ## Whole-meal combination examples
 

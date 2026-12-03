@@ -59,6 +59,22 @@ class CurrentRulesTests(unittest.TestCase):
             self.assertLessEqual(current.calculate(recipe)['fat_g'], Decimal('1'))
             self.assertFalse(banned & {i['ndb_no'] for i in recipe['ingredients']})
 
+    def test_three_distinct_new_savory_snacks(self):
+        recipes = [r for r in self.data['recipes'] if r['id'].startswith('C7-N')]
+        self.assertEqual(len(recipes), 3)
+        banned_variation_bases = {'09003', '09238', '01118', '01256'}
+        for recipe in recipes:
+            self.assertEqual(recipe['course'], 'snack')
+            self.assertTrue(current.calculate(recipe)['passes'])
+            self.assertFalse(banned_variation_bases & {i['ndb_no'] for i in recipe['ingredients']})
+        peanut = next(i for r in recipes for i in r['ingredients'] if i['ndb_no'] == '16390')
+        self.assertIn('without salt', peanut['usda_description'])
+        self.assertEqual(peanut['grams'], '0.7')
+        popcorn = next(i for r in recipes for i in r['ingredients'] if i['ndb_no'] == '19806')
+        self.assertIn('AFTER popping', popcorn['label'])
+        white = next(i for r in recipes for i in r['ingredients'] if i['ndb_no'] == '16051')
+        self.assertIn('NOT drained', white['label'])
+
     def test_dried_labels_cannot_use_fresh_source_description(self):
         ingredient = copy.deepcopy(self.data['recipes'][0]['ingredients'][0])
         ingredient['ndb_no'] = '02066'
