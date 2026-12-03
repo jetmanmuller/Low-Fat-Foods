@@ -29,6 +29,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from agent_b_recipe_fat_calc import load_nutrients, slug  # noqa: E402
 from agent_b_v2_recipes import V2 as _V2  # noqa: E402
 from agent_b_v2_breakfasts import BREAKFASTS  # noqa: E402
+from agent_b_v2_batch2 import BATCH2  # noqa: E402
 from agent_b_v2_rules import (BORDERLINE, DOUBLE_CHECK, MEAL_MAX_G, NOT, SCRUB, SNACK_MAX_G, SWAPS,  # noqa: E402
                               COOKED_TO_DRY, DRY_TO_COOKED, double_check_note, produce_class)
 
@@ -49,7 +50,8 @@ def _category(r):
     return "soups-and-stews" if any(w in r["name"] for w in ("Soup", "Chili")) else "mains"
 
 
-V2 = [dict(r, category=_category(r)) for r in BREAKFASTS + _V2]
+V2 = ([dict(r, category=_category(r), batch="B17") for r in BREAKFASTS + _V2]
+      + [dict(r, category=_category(r), batch="B18") for r in BATCH2])
 UPDATE = "#User UPDATE, issue #1, 2026-12-03T14:02:39Z"
 
 
@@ -392,7 +394,7 @@ def main() -> None:
     by_desc, nut = load_nutrients()
     recs = recipes_v2(by_desc, nut)
     (RES / "agent-B-v2-meals-and-snacks.md").write_text(render_recipes(recs))
-    spec = [{"course": "meal" if r["kind"] == "meal" else "snack", "category": r["category"], "kind": r["kind"], "name": r["name"], "serves": r["serves"], "serving": r["serving"],
+    spec = [{"course": "meal" if r["kind"] == "meal" else "snack", "category": r["category"], "batch": r["batch"], "kind": r["kind"], "name": r["name"], "serves": r["serves"], "serving": r["serving"],
              "fat_g_per_serving": round(r["per"]["fat"], 3), "fat_g_screened": round(r["per"]["screened"], 3), "limit_g": r["limit"],
              "per_serving": {k: round(v, 2) for k, v in r["per"].items()},
              "double_check": [t for _n, t in r["border"] + r["dc"]],

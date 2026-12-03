@@ -12,20 +12,24 @@ These are B's candidates. Every recipe that uses one still meets the fat limits.
 | cocoa powder (19165) | 13.7 % fat, so it is portioned carefully; its fat is mostly stearic acid, but it counts in full | Frozen Banana-Cocoa 'Nice Cream', Skim Hot Cocoa |
 | fat-free cream cheese (01186) | soft cheese; must be pasteurized | Egg-White & Tomato Breakfast Bagel with a Pear, Rice Cakes with Fat-Free Cream Cheese & Jam |
 | fat-free ice cream (19867) | must be a sealed commercial carton, not soft-serve | Fat-Free Banana Split, Warm Cinnamon Baked Pear with Fat-Free Ice Cream |
-| fat-free sour cream (01180) | pasteurized cultured dairy | Black Bean & Sweet Potato Corn-Tortilla Tacos, Chicken & White Bean Chili, Loaded Baked Potato Dinner |
+| fat-free sour cream (01180) | pasteurized cultured dairy | Black Bean & Sweet Potato Corn-Tortilla Tacos, Chicken & White Bean Chili, Loaded Baked Potato Dinner, Baked Cod Tacos with Cucumber-Tomato Salsa |
 | fish or shellfish (15015) | cholesterol; cook to 145 °F, opaque and flaky | Lemon-Dill Baked Cod with Roasted Potatoes & Green Beans |
 | fish or shellfish (15121) | cholesterol; cook to 145 °F, opaque and flaky | Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing |
-| fish or shellfish (15066) | cholesterol; cook to 145 °F, opaque and flaky | Blackened Pollock with Rice & Sweet Corn |
-| fish or shellfish (15033) | cholesterol; cook to 145 °F, opaque and flaky | Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce |
+| fish or shellfish (15066) | cholesterol; cook to 145 °F, opaque and flaky | Blackened Pollock with Rice & Sweet Corn, Alaska Pollock & Sweet Corn Chowder (meal bowl) |
+| fish or shellfish (15033) | cholesterol; cook to 145 °F, opaque and flaky | Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce, Mediterranean Haddock with Tomatoes, Capers & Red Potatoes |
+| fish or shellfish (15019) | cholesterol; cook to 145 °F, opaque and flaky | Baked Cod Tacos with Cucumber-Tomato Salsa, Lemon-Pepper Pacific Cod with Couscous & Maple Carrots |
+| fish or shellfish (15141) | cholesterol; cook to 145 °F, opaque and flaky | Crab & Pea 'Fried' Rice (no oil) |
 | honey (19296) | raw or unpasteurized honey is often restricted with low white-cell counts; buy commercial pasteurized | Greek Yogurt Parfait with Mandarins & Grape-Nuts, Pretzels with Honey-Mustard Yogurt Dip |
-| jarred salsa (06164) | shelf-stable only, not refrigerated fresh salsa | Egg-White, Potato & Black Bean Breakfast Tacos, Chicken Fajita Rice Bowl, Black Bean & Sweet Potato Corn-Tortilla Tacos, Loaded Baked Potato Dinner, Baked Corn-Tortilla Chips with Salsa |
+| jarred salsa (06164) | shelf-stable only, not refrigerated fresh salsa | Egg-White, Potato & Black Bean Breakfast Tacos, Chicken Fajita Rice Bowl, Black Bean & Sweet Potato Corn-Tortilla Tacos, Loaded Baked Potato Dinner, Baked Corn-Tortilla Chips with Salsa, Black Bean Dip with Carrot, Cucumber & Pepper Sticks |
 | nonfat Greek yogurt (01256) | live cultures (same question) | Apple-Raisin Oat Porridge with Greek Yogurt, Whole-Wheat Egg-White Pancakes with Greek Yogurt & Pears, Greek Yogurt Parfait with Mandarins & Grape-Nuts, Tuna Pasta Salad with Lemon-Dill Greek Yogurt Dressing, Oven 'Fish & Chips' with Peas and Yogurt Tartar Sauce, Pretzels with Honey-Mustard Yogurt Dip, Apple Slices with Maple-Cinnamon Yogurt Dip, Angel Food Cake with Peaches & Vanilla Yogurt Cream, Peach-Banana Yogurt Smoothie |
 | nonfat cottage cheese (01014) | soft cheese; must be pasteurized | Cottage Cheese & Pineapple Whole-Wheat Toast with Skim Milk, Mandarin Cottage-Cheese Cup |
-| nonfat mozzarella (42304) | a fresh, soft-style cheese; must be pasteurized | Potato & Pepper Egg-White Frittata (one whole egg) with Whole-Wheat Toast, Egg-White, Potato & Black Bean Breakfast Tacos, Canadian Bacon & Egg-White English Muffin with an Orange, Savory Grits Bowl with Egg Whites, Tomato & Green Chiles, Veggie Egg-White Omelet with English Muffin, Jam & an Orange, Black Bean & Sweet Potato Corn-Tortilla Tacos, Lentil Bolognese Spaghetti, Loaded Baked Potato Dinner |
+| nonfat mozzarella (42304) | a fresh, soft-style cheese; must be pasteurized | Potato & Pepper Egg-White Frittata (one whole egg) with Whole-Wheat Toast, Egg-White, Potato & Black Bean Breakfast Tacos, Canadian Bacon & Egg-White English Muffin with an Orange, Savory Grits Bowl with Egg Whites, Tomato & Green Chiles, Veggie Egg-White Omelet with English Muffin, Jam & an Orange, Black Bean & Sweet Potato Corn-Tortilla Tacos, Lentil Bolognese Spaghetti, Loaded Baked Potato Dinner, Turkey & Rice Stuffed Green Peppers |
 | pork (10060) | cholesterol; cook to 145 °F with a 3-minute rest (cured pork: heat to 165 °F) | Pork Tenderloin with Cinnamon Apples & Roasted Red Potatoes |
 | poultry (05062) | cholesterol; cook to 165 °F | Ginger Chicken Rice Congee, Chicken Fajita Rice Bowl, Chicken & White Bean Chili, Chicken Noodle Soup |
 | poultry (05710) | cholesterol; cook to 165 °F | Turkey & Red Potato Breakfast Hash with Egg Whites, Turkey Breast & Sweet Potato Sheet-Pan Supper |
-| raisins (dried fruit) (09298) | raisins (dried fruit) | Apple-Raisin Oat Porridge with Greek Yogurt |
+| poultry (05662) | cholesterol; cook to 165 °F | Turkey & Rice Stuffed Green Peppers |
+| processed meat (deli or cured) (07977) | sodium and processing; heat until steaming (165 °F) | Cajun Red Beans & Rice with Lean Smoked Ham |
+| raisins (dried fruit) (09298) | raisins (dried fruit) | Apple-Raisin Oat Porridge with Greek Yogurt, Corn Flake, Pretzel & Raisin Crunch Mix |
 | scallions (11291) | leafy tops are hard to scrub | Ginger Chicken Rice Congee |
 | scallops (15172) | shellfish; cook until opaque (145 °F) | Ginger Scallop & Vegetable Rice (no oil) |
 | shrimp (15149) | about 126 mg cholesterol per 100 g raw (high for very high cholesterol); cook to 145 °F, opaque | Garlic Shrimp Marinara Spaghetti |

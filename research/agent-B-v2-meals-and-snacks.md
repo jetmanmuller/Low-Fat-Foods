@@ -61,6 +61,28 @@ Chill leftovers within 2 h and follow the care team's time limit.
 | desserts | [Warm Cinnamon Baked Pear with Fat-Free Ice Cream](#warm-cinnamon-baked-pear-with-fat-free-ice-cream) | 1 pear + 1/2 cup ice cream | **0.24** | ≤ 1 | 0.04 | 0 | 4 | 208 | 67 | ⚠️ double-check |
 | drinks | [Skim Hot Cocoa](#skim-hot-cocoa) | 1 mug (1 cup) | **0.88** | ≤ 1 | 0.54 | 5 | 9 | 142 | 102 | ⚠️ double-check |
 | drinks | [Peach-Banana Yogurt Smoothie](#peach-banana-yogurt-smoothie) | ~1 1/2 cups | **0.56** | ≤ 1 | 0.21 | 5 | 12 | 182 | 79 | ⚠️ double-check |
+| mains | [Mediterranean Haddock with Tomatoes, Capers & Red Potatoes](#mediterranean-haddock-with-tomatoes-capers-red-potatoes) | whole plate | **2.23** | ≤ 3 | 0.47 | 92 | 37 | 373 | 1058 | ⚠️ double-check |
+| mains | [Baked Cod Tacos with Cucumber-Tomato Salsa](#baked-cod-tacos-with-cucumber-tomato-salsa) | 2 tacos | **2.40** | ≤ 3 | 0.42 | 68 | 26 | 258 | 647 | ⚠️ double-check |
+| mains | [Turkey & Rice Stuffed Green Peppers](#turkey-rice-stuffed-green-peppers) | 2 pepper halves | **2.46** (2.41 as listed) | ≤ 3 | 0.62 | 45 | 29 | 292 | 532 | ⚠️ double-check |
+| soups-and-stews | [Alaska Pollock & Sweet Corn Chowder (meal bowl)](#alaska-pollock-sweet-corn-chowder-meal-bowl) | about 2 cups | **2.23** | ≤ 3 | 0.53 | 74 | 38 | 491 | 1417 | ⚠️ double-check |
+| mains | [Crab & Pea 'Fried' Rice (no oil)](#crab-pea-fried-rice-no-oil) | 1 large bowl | **2.17** (2.06 as listed) | ≤ 3 | 0.46 | 97 | 34 | 421 | 1404 | ⚠️ double-check |
+| mains | [Egg-White Shakshuka with Whole-Wheat French Bread](#egg-white-shakshuka-with-whole-wheat-french-bread) | 1 skillet + bread | **2.13** | ≤ 3 | 0.17 | 0 | 30 | 337 | 1063 |  |
+| mains | [Cajun Red Beans & Rice with Lean Smoked Ham](#cajun-red-beans-rice-with-lean-smoked-ham) | 1 bowl | **2.32** (2.24 as listed) | ≤ 3 | 1.05 | 20 | 19 | 374 | 837 | ⚠️ double-check |
+| mains | [Lemon-Pepper Pacific Cod with Couscous & Maple Carrots](#lemon-pepper-pacific-cod-with-couscous-maple-carrots) | whole plate | **1.79** | ≤ 3 | 0.36 | 80 | 36 | 400 | 1260 | ⚠️ double-check |
+| snacks | [Black Bean Dip with Carrot, Cucumber & Pepper Sticks](#black-bean-dip-with-carrot-cucumber-pepper-sticks) | 1/3 cup dip + 1 1/2 cups vegetables | **0.77** | ≤ 1 | 0.15 | 0 | 8 | 148 | 606 | ⚠️ double-check |
+| snacks | [Chili-Lime Pineapple Spears](#chili-lime-pineapple-spears) | about 1 cup | **0.18** | ≤ 1 | 0.02 | 0 | 1 | 98 | 89 |  |
+| snacks | [Quick-Pickled Cucumber & Carrot Ribbons](#quick-pickled-cucumber-carrot-ribbons) | about 3/4 cup | **0.21** | ≤ 1 | 0.05 | 0 | 1 | 54 | 226 |  |
+| desserts | [Frozen Banana-Pineapple Pops (dairy-free)](#frozen-banana-pineapple-pops-dairy-free) | 1 pop | **0.28** | ≤ 1 | 0.07 | 0 | 1 | 104 | 2 |  |
+| snacks | [Garlic-Tomato Matzo](#garlic-tomato-matzo) | 1 board | **0.58** | ≤ 1 | 0.09 | 0 | 4 | 134 | 83 |  |
+| snacks | [Sweet-and-Sour Beet & Orange Cup](#sweet-and-sour-beet-orange-cup) | about 1 cup | **0.25** | ≤ 1 | 0.04 | 0 | 2 | 89 | 234 |  |
+| snacks | [Corn Flake, Pretzel & Raisin Crunch Mix](#corn-flake-pretzel-raisin-crunch-mix) | about 1 cup | **0.43** | ≤ 1 | 0.07 | 0 | 3 | 138 | 235 | ⚠️ double-check |
+| sides-and-salads | [Maple-Thyme Roasted Carrots & Parsnips](#maple-thyme-roasted-carrots-parsnips) | about 1 cup | **0.56** | ≤ 1 | 0.09 | 0 | 2 | 136 | 196 |  |
+| sides-and-salads | [Balsamic Roasted Beets & Red Onion](#balsamic-roasted-beets-red-onion) | about 3/4 cup | **0.31** | ≤ 1 | 0.06 | 0 | 3 | 98 | 219 |  |
+| sides-and-salads | [Cinnamon-Roasted Butternut Squash](#cinnamon-roasted-butternut-squash) | about 3/4 cup | **0.16** | ≤ 1 | 0.03 | 0 | 2 | 81 | 84 |  |
+| sides-and-salads | [Cucumber-Radish Salad with Cider Vinegar](#cucumber-radish-salad-with-cider-vinegar) | about 1 cup | **0.17** | ≤ 1 | 0.05 | 0 | 1 | 34 | 119 |  |
+| sides-and-salads | [Garlic Smashed Red Potatoes (broth, no butter)](#garlic-smashed-red-potatoes-broth-no-butter) | about 1 cup | **0.32** | ≤ 1 | 0.08 | 0 | 5 | 153 | 273 |  |
+| sides-and-salads | [Lemon-Pepper Roasted Turnips & Carrots](#lemon-pepper-roasted-turnips-carrots) | about 1 cup | **0.34** | ≤ 1 | 0.05 | 0 | 2 | 74 | 270 |  |
+| sides-and-salads | [Zucchini & Tomato Tian with Dried Basil](#zucchini-tomato-tian-with-dried-basil) | 1/3 of the dish | **0.53** | ≤ 1 | 0.12 | 0 | 2 | 46 | 117 |  |
 
 ## Baked Pumpkin-Spice Oatmeal Squares
 
@@ -1151,3 +1173,487 @@ _Largest fat source: Cocoa, dry powder, unsweetened (0.69 g per serving). Every 
 **Double-check:** nonfat Greek yogurt: live cultures (same question).
 
 _Largest fat source: Yogurt, Greek, plain, nonfat (0.23 g per serving). Every listed gram is used and nothing else is added._
+
+## Mediterranean Haddock with Tomatoes, Capers & Red Potatoes
+
+**Meal** · serves 1 (whole plate) · **2.23 g fat per serving** (limit 3 g) · 0.47 g sat fat · 92 mg cholesterol · 37 g protein · 373 kcal · 10.3 g fiber · 1058 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 6 oz haddock fillet ⚠️ | 170 g | Fish, haddock, raw (15033) | 0.765 |
+| 2 medium red potatoes | 250 g | Potatoes, red, flesh and skin, raw (11355) | 0.350 |
+| 3/4 cup canned tomatoes in juice | 200 g | Tomatoes, red, ripe, canned, packed in tomato juice (11531) | 0.500 |
+| 1 Tbsp, drained | 9 g | Capers, canned (02054) | 0.077 |
+| 2 cloves | 6 g | Garlic, raw (11215) | 0.030 |
+| 1/2 tsp | 0.5 g | Spices, oregano, dried (02027) | 0.021 |
+| 1 small zucchini | 150 g | Squash, summer, zucchini, includes skin, raw (11477) | 0.480 |
+| 2 tsp bottled | 10 g | Lemon juice from concentrate, canned or bottled (09153) | 0.007 |
+| pinch | 0.5 g | Salt, table (02047) | 0.000 |
+| pinch | 0.1 g | Spices, pepper, black (02030) | 0.003 |
+
+**Method**
+
+1. Scrub the produce under running water with a clean brush. Heat the oven to 425 °F and line a sheet pan with parchment (no oil or spray). Cut the potatoes into wedges and roast 20 min.
+2. Meanwhile simmer the canned tomatoes, sliced garlic, capers, oregano and half-moon zucchini slices in a skillet for 8 min.
+3. Nestle the haddock into the sauce, cover, and simmer 8–10 min until it flakes and reaches 145 °F. Finish with the lemon juice and pepper and serve with the potatoes.
+
+**Double-check:** fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky.
+
+_Largest fat source: Fish, haddock, raw (0.77 g per serving). Every listed gram is used and nothing else is added._
+
+## Baked Cod Tacos with Cucumber-Tomato Salsa
+
+**Meal** · serves 1 (2 tacos) · **2.40 g fat per serving** (limit 3 g) · 0.42 g sat fat · 68 mg cholesterol · 26 g protein · 258 kcal · 5.1 g fiber · 647 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 5 oz Pacific cod ⚠️ | 140 g | Fish, cod, Pacific, raw (may have been previously frozen) (15019) | 0.574 |
+| 2 corn tortillas (6-inch) | 52 g | Tortillas, ready-to-bake or -fry, corn (18363) | 1.482 |
+| 1 small tomato | 80 g | Tomatoes, red, ripe, raw, year round average (11529) | 0.160 |
+| 1/3 cup diced | 50 g | Cucumber, with peel, raw (11205) | 0.055 |
+| 2 Tbsp | 20 g | Onions, raw (11282) | 0.020 |
+| 2 tsp bottled | 10 g | Lime juice, canned or bottled, unsweetened (09161) | 0.023 |
+| 1/8 tsp | 0.3 g | Spices, chili powder (02009) | 0.043 |
+| 1/8 tsp | 0.3 g | Spices, paprika (02028) | 0.039 |
+| 4 tsp fat-free sour cream ⚠️ | 20 g | Sour cream, fat free (01180) | 0.000 |
+| pinch | 0.4 g | Salt, table (02047) | 0.000 |
+
+**Method**
+
+1. Heat the oven to 425 °F and line a sheet pan with parchment (no oil or spray). Season the cod with the chili powder, paprika and salt and bake 10–12 min, until it flakes and reaches 145 °F.
+2. Scrub the produce under running water with a clean brush. Dice the tomato, cucumber and onion and toss with the lime juice.
+3. Warm the tortillas in a dry pan, then fill them with the flaked cod, the salsa and the sour cream.
+
+**Double-check:** fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky; fat-free sour cream: pasteurized cultured dairy.
+
+_Largest fat source: Tortillas, ready-to-bake or -fry, corn (1.48 g per serving). Every listed gram is used and nothing else is added._
+
+## Turkey & Rice Stuffed Green Peppers
+
+**Meal** · serves 1 (2 pepper halves) · **2.46 g fat per serving** (cooked/dry screen; 2.41 g as listed) (limit 3 g) · 0.62 g sat fat · 45 mg cholesterol · 29 g protein · 292 kcal · 8.0 g fiber · 532 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 2.6 oz 99%-fat-free ground turkey ⚠️ | 75 g | Ground turkey, fat free, raw (05662) | 1.462 |
+| 2 Tbsp dry rice | 25 g | Rice, white, long-grain, regular, raw, enriched (20044) | 0.165 |
+| 1/3 cup | 75 g | Beverages, water, tap, municipal (14429) | 0.000 |
+| 2 medium green peppers | 240 g | Peppers, sweet, green, raw (11333) | 0.408 |
+| 1/2 cup canned tomatoes | 120 g | Tomatoes, red, ripe, canned, packed in tomato juice (11531) | 0.300 |
+| 1/4 cup | 40 g | Onions, raw (11282) | 0.040 |
+| 1 clove | 3 g | Garlic, raw (11215) | 0.015 |
+| 1/2 tsp | 0.5 g | Spices, oregano, dried (02027) | 0.021 |
+| 3 Tbsp nonfat mozzarella ⚠️ | 20 g | Cheese, mozzarella, nonfat (42304) | 0.000 |
+| pinch | 0.5 g | Salt, table (02047) | 0.000 |
+
+**Method**
+
+1. Simmer the rice in the water, covered, 18 min.
+2. Brown the ground turkey with the onion and garlic in a dry nonstick pan until no pink remains (165 °F). Stir in the rice, half the tomatoes and the oregano.
+3. Scrub the produce under running water with a clean brush. Halve the peppers, remove the seeds, fill with the turkey mixture and top with the remaining tomatoes and the mozzarella.
+4. Cover with foil and bake at 375 °F for 30 min, then uncovered for 10 min, until the peppers are tender.
+
+**Double-check:** poultry: cholesterol; cook to 165 °F; nonfat mozzarella: a fresh, soft-style cheese; must be pasteurized.
+
+_Largest fat source: Ground turkey, fat free, raw (1.46 g per serving). Every listed gram is used and nothing else is added._
+
+## Alaska Pollock & Sweet Corn Chowder (meal bowl)
+
+**Meal** · serves 2 (about 2 cups) · **2.23 g fat per serving** (limit 3 g) · 0.53 g sat fat · 74 mg cholesterol · 38 g protein · 491 kcal · 7.6 g fiber · 1417 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 10.5 oz pollock fillets ⚠️ | 300 g | Fish, pollock, Alaska, raw (may have been previously frozen) (15066) | 1.230 |
+| 2 medium russets | 400 g | Potatoes, russet, flesh and skin, raw (11353) | 0.320 |
+| 2 cups | 480 g | Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) (01085) | 0.384 |
+| 1 cup canned with liquid | 250 g | Corn, sweet, yellow, canned, no salt added, solids and liquids (11771) | 1.925 |
+| 1 small onion | 100 g | Onions, raw (11282) | 0.100 |
+| 2 small carrots | 120 g | Carrots, raw (11124) | 0.288 |
+| 2 Tbsp | 16 g | Wheat flour, white, all-purpose, enriched, bleached (20081) | 0.157 |
+| 2 cups reduced-sodium broth | 480 g | Soup, chicken broth, less/reduced sodium, ready to serve (06183) | 0.000 |
+| 1/2 tsp | 0.6 g | Spices, thyme, dried (02042) | 0.045 |
+| 1/8 tsp | 1 g | Salt, table (02047) | 0.000 |
+| pinch | 0.2 g | Spices, pepper, black (02030) | 0.007 |
+
+**Method**
+
+1. Scrub the produce under running water with a clean brush. Dice the potatoes, carrot and onion. Simmer them in the broth with the thyme for 12 min, until the potatoes are tender.
+2. Whisk the flour into the cold skim milk, stir it into the pot with the corn and its liquid, and simmer 3 min until thickened.
+3. Add the pollock in 1-inch pieces and simmer gently 5–6 min, until opaque and 145 °F. Season with the salt and pepper.
+
+**Double-check:** fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky.
+
+_Largest fat source: Corn, sweet, yellow, canned, no salt added, solids and liquids (0.96 g per serving). Every listed gram is used and nothing else is added._
+
+## Crab & Pea 'Fried' Rice (no oil)
+
+**Meal** · serves 1 (1 large bowl) · **2.17 g fat per serving** (cooked/dry screen; 2.06 g as listed) (limit 3 g) · 0.46 g sat fat · 97 mg cholesterol · 34 g protein · 421 kcal · 2.9 g fiber · 1404 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 1 can (about 3.5 oz), drained ⚠️ | 100 g | Crustaceans, crab, blue, canned (15141) | 0.740 |
+| 1/3 cup dry rice | 60 g | Rice, white, long-grain, regular, raw, enriched (20044) | 0.396 |
+| 2/3 cup | 150 g | Beverages, water, tap, municipal (14429) | 0.000 |
+| 2 large egg whites | 66 g | Egg, white, raw, fresh (01124) | 0.112 |
+| scant 1/2 cup | 60 g | Peas, green, canned, drained solids, rinsed in tap water (11311) | 0.570 |
+| 1 small carrot | 50 g | Carrots, raw (11124) | 0.120 |
+| 3 Tbsp | 30 g | Onions, raw (11282) | 0.030 |
+| 1 tsp grated | 5 g | Ginger root, raw (11216) | 0.037 |
+| 2 tsp | 10 g | Soy sauce made from soy and wheat (shoyu) (16123) | 0.057 |
+
+**Method**
+
+1. Cook the rice in the water; spread it out to cool slightly (or use freshly cooked rice).
+2. Scrub the produce under running water with a clean brush. Water-sauté the diced carrot, onion and grated ginger in a nonstick pan, 4 min. Add the rice and the drained peas.
+3. Push to the side, scramble the egg whites until fully set (160 °F), then fold in the crab and soy sauce and heat until steaming (165 °F).
+
+**Double-check:** fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky.
+
+_Largest fat source: Crustaceans, crab, blue, canned (0.74 g per serving). Every listed gram is used and nothing else is added._
+
+## Egg-White Shakshuka with Whole-Wheat French Bread
+
+**Meal** · serves 1 (1 skillet + bread) · **2.13 g fat per serving** (limit 3 g) · 0.17 g sat fat · 0 mg cholesterol · 30 g protein · 337 kcal · 11.3 g fiber · 1063 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 6 large egg whites (or 3/4 cup carton whites) | 198 g | Egg, white, raw, fresh (01124) | 0.337 |
+| 1 1/4 cups canned tomatoes in juice | 300 g | Tomatoes, red, ripe, canned, packed in tomato juice (11531) | 0.750 |
+| 1 small red pepper | 100 g | Peppers, sweet, red, raw (11821) | 0.300 |
+| 1/2 small onion | 60 g | Onions, raw (11282) | 0.060 |
+| 2 cloves | 6 g | Garlic, raw (11215) | 0.030 |
+| 1/4 tsp | 0.5 g | Spices, paprika (02028) | 0.064 |
+| 1/8 tsp ground | 0.3 g | Spices, cumin seed (02014) | 0.067 |
+| pinch | 0.5 g | Salt, table (02047) | 0.000 |
+| 2-inch piece whole-wheat baguette | 50 g | Bread, french or vienna, whole wheat (28318) | 0.520 |
+
+**Method**
+
+1. Scrub the produce under running water with a clean brush. Water-sauté the onion, red pepper and garlic in a small nonstick skillet, 5 min. Add the paprika, cumin and canned tomatoes and simmer 10 min until thick.
+2. Make 3 wells and pour in the egg whites. Cover and cook on low 6–8 min, until the whites are fully set (160 °F).
+3. Serve with the bread for dipping.
+
+_Largest fat source: Tomatoes, red, ripe, canned, packed in tomato juice (0.75 g per serving). Every listed gram is used and nothing else is added._
+
+## Cajun Red Beans & Rice with Lean Smoked Ham
+
+**Meal** · serves 1 (1 bowl) · **2.32 g fat per serving** (cooked/dry screen; 2.24 g as listed) (limit 3 g) · 1.05 g sat fat · 20 mg cholesterol · 19 g protein · 374 kcal · 9.5 g fiber · 837 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 1/2 cup with liquid | 130 g | Beans, kidney, red, mature seeds, canned, solids and liquids (16034) | 0.468 |
+| 1/4 cup dry rice | 45 g | Rice, white, long-grain, regular, raw, enriched (20044) | 0.297 |
+| 1/2 cup | 110 g | Beverages, water, tap, municipal (14429) | 0.000 |
+| 1.4 oz extra-lean ham ⚠️ | 40 g | Ham, smoked, extra lean, low sodium (07977) | 1.084 |
+| 1/2 pepper | 60 g | Peppers, sweet, green, raw (11333) | 0.102 |
+| 1/3 cup | 50 g | Onions, raw (11282) | 0.050 |
+| 1 clove | 3 g | Garlic, raw (11215) | 0.015 |
+| 1/4 cup | 60 g | Tomatoes, red, ripe, canned, packed in tomato juice (11531) | 0.150 |
+| 1/8 tsp | 0.3 g | Spices, paprika (02028) | 0.039 |
+| pinch | 0.1 g | Spices, pepper, red or cayenne (02031) | 0.017 |
+| pinch | 0.2 g | Spices, thyme, dried (02042) | 0.015 |
+
+**Method**
+
+1. Cook the rice in the water, covered, 18 min.
+2. Scrub the produce under running water with a clean brush. Water-sauté the diced ham, green pepper, onion and garlic 5 min. Add the beans with their liquid, the canned tomatoes and the spices.
+3. Simmer 12 min, mashing a few beans to thicken, until steaming hot (165 °F). Serve over the rice.
+
+**Double-check:** processed meat (deli or cured): sodium and processing; heat until steaming (165 °F).
+
+_Largest fat source: Ham, smoked, extra lean, low sodium (1.08 g per serving). Every listed gram is used and nothing else is added._
+
+## Lemon-Pepper Pacific Cod with Couscous & Maple Carrots
+
+**Meal** · serves 1 (whole plate) · **1.79 g fat per serving** (limit 3 g) · 0.36 g sat fat · 80 mg cholesterol · 36 g protein · 400 kcal · 8.6 g fiber · 1260 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 6 oz Pacific cod ⚠️ | 170 g | Fish, cod, Pacific, raw (may have been previously frozen) (15019) | 0.697 |
+| 1/4 cup dry | 45 g | Couscous, dry (20028) | 0.288 |
+| 6 Tbsp reduced-sodium broth | 90 g | Soup, chicken broth, less/reduced sodium, ready to serve (06183) | 0.000 |
+| 2 medium carrots | 150 g | Carrots, raw (11124) | 0.360 |
+| 1 1/2 tsp | 8 g | Syrups, maple (19353) | 0.005 |
+| 1 Tbsp bottled | 15 g | Lemon juice from concentrate, canned or bottled (09153) | 0.011 |
+| 1/8 tsp | 0.2 g | Spices, pepper, black (02030) | 0.007 |
+| 1/2 tsp | 0.3 g | Spices, parsley, dried (02029) | 0.016 |
+| 2/3 cup canned, drained | 100 g | Beans, snap, green, canned, regular pack, drained solids (11056) | 0.410 |
+| pinch | 0.4 g | Salt, table (02047) | 0.000 |
+
+**Method**
+
+1. Scrub the produce under running water with a clean brush. Slice the carrots and simmer in a covered pan with 3 Tbsp water and the maple syrup for 8–10 min, uncovering at the end to glaze.
+2. Bring the broth to a boil, stir in the couscous, cover, and let stand 5 min off the heat. Fluff with the parsley.
+3. Bake the cod on parchment at 425 °F with the lemon juice and pepper for 12 min, until it flakes and reaches 145 °F. Heat the green beans and plate everything.
+
+**Double-check:** fish or shellfish: cholesterol; cook to 145 °F, opaque and flaky.
+
+_Largest fat source: Fish, cod, Pacific, raw (may have been previously frozen) (0.70 g per serving). Every listed gram is used and nothing else is added._
+
+## Black Bean Dip with Carrot, Cucumber & Pepper Sticks
+
+**Snack** · serves 1 (1/3 cup dip + 1 1/2 cups vegetables) · **0.77 g fat per serving** (limit 1 g) · 0.15 g sat fat · 0 mg cholesterol · 8 g protein · 148 kcal · 10.1 g fiber · 606 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 1/3 cup, drained | 90 g | Beans, black turtle, mature seeds, canned (16018) | 0.261 |
+| 2 Tbsp jarred ⚠️ | 30 g | Sauce, salsa, ready-to-serve (06164) | 0.051 |
+| 1 tsp bottled | 5 g | Lime juice, canned or bottled, unsweetened (09161) | 0.012 |
+| 1/8 tsp | 0.3 g | Spices, garlic powder (02020) | 0.002 |
+| pinch ground | 0.2 g | Spices, cumin seed (02014) | 0.045 |
+| 1 medium carrot | 60 g | Carrots, raw (11124) | 0.144 |
+| 1/2 cucumber | 100 g | Cucumber, with peel, raw (11205) | 0.110 |
+| 1/3 pepper | 50 g | Peppers, sweet, red, raw (11821) | 0.150 |
+
+**Method**
+
+1. Mash the drained beans with the salsa, lime juice, garlic powder and cumin. Warm it if you like.
+2. Scrub the produce under running water with a clean brush. Cut the carrot, cucumber and red pepper into sticks for dipping.
+
+**Double-check:** jarred salsa: shelf-stable only, not refrigerated fresh salsa.
+
+_Largest fat source: Beans, black turtle, mature seeds, canned (0.26 g per serving). Every listed gram is used and nothing else is added._
+
+## Chili-Lime Pineapple Spears
+
+**Snack** · serves 1 (about 1 cup) · **0.18 g fat per serving** (limit 1 g) · 0.02 g sat fat · 0 mg cholesterol · 1 g protein · 98 kcal · 1.4 g fiber · 89 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 2/3 cup canned spears with juice | 160 g | Pineapple, canned, juice pack, solids and liquids (09268) | 0.128 |
+| 1 tsp bottled | 5 g | Lime juice, canned or bottled, unsweetened (09161) | 0.012 |
+| 1/8 tsp | 0.3 g | Spices, chili powder (02009) | 0.043 |
+| pinch | 0.2 g | Salt, table (02047) | 0.000 |
+
+**Method**
+
+1. Drain the canned pineapple spears (keep the juice to drink; it is counted). Sprinkle with the lime juice, chili powder and a pinch of salt.
+
+_Largest fat source: Pineapple, canned, juice pack, solids and liquids (0.13 g per serving). Every listed gram is used and nothing else is added._
+
+## Quick-Pickled Cucumber & Carrot Ribbons
+
+**Snack** · serves 2 (about 3/4 cup) · **0.21 g fat per serving** (limit 1 g) · 0.05 g sat fat · 0 mg cholesterol · 1 g protein · 54 kcal · 1.6 g fiber · 226 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 1 medium cucumber | 200 g | Cucumber, with peel, raw (11205) | 0.220 |
+| 1 large carrot | 80 g | Carrots, raw (11124) | 0.192 |
+| 1/4 cup | 60 g | Vinegar, cider (02048) | 0.000 |
+| 1/4 cup | 60 g | Beverages, water, tap, municipal (14429) | 0.000 |
+| 2 tsp | 8 g | Sugars, granulated (19335) | 0.000 |
+| 1/8 tsp | 1 g | Salt, table (02047) | 0.000 |
+| 1/4 tsp | 0.3 g | Spices, dill weed, dried (02017) | 0.013 |
+
+**Method**
+
+1. Scrub the produce under running water with a clean brush. Shave the cucumber and carrot into ribbons with a vegetable peeler.
+2. Stir the vinegar, water, sugar, salt and dill until the sugar dissolves. Pour over the ribbons and chill 30 min. Eat the same day.
+
+_Largest fat source: Cucumber, with peel, raw (0.11 g per serving). Every listed gram is used and nothing else is added._
+
+## Frozen Banana-Pineapple Pops (dairy-free)
+
+**Dessert** · serves 4 (1 pop) · **0.28 g fat per serving** (limit 1 g) · 0.07 g sat fat · 0 mg cholesterol · 1 g protein · 104 kcal · 2.1 g fiber · 2 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 2 medium bananas | 236 g | Bananas, raw (09040) | 0.779 |
+| 1 cup canned in juice | 240 g | Pineapple, canned, juice pack, solids and liquids (09268) | 0.192 |
+| 1/2 cup | 120 g | Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (09273) | 0.144 |
+
+**Method**
+
+1. Blend the peeled bananas, canned pineapple and pineapple juice until smooth. Pour into 4 pop molds and freeze at least 4 h.
+
+_Largest fat source: Bananas, raw (0.19 g per serving). Every listed gram is used and nothing else is added._
+
+## Garlic-Tomato Matzo
+
+**Snack** · serves 1 (1 board) · **0.58 g fat per serving** (limit 1 g) · 0.09 g sat fat · 0 mg cholesterol · 4 g protein · 134 kcal · 1.9 g fiber · 83 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 1 matzo board | 28 g | Crackers, matzo, plain (18217) | 0.392 |
+| 1 small tomato | 80 g | Tomatoes, red, ripe, raw, year round average (11529) | 0.160 |
+| 1 small clove | 3 g | Garlic, raw (11215) | 0.015 |
+| 1 tsp | 5 g | Vinegar, balsamic (02069) | 0.000 |
+| pinch | 0.2 g | Spices, oregano, dried (02027) | 0.009 |
+| pinch | 0.2 g | Salt, table (02047) | 0.000 |
+
+**Method**
+
+1. Scrub the produce under running water with a clean brush. Dice the tomato and toss it with the grated garlic, balsamic, oregano and salt.
+2. Spoon onto the matzo right before eating.
+
+_Largest fat source: Crackers, matzo, plain (0.39 g per serving). Every listed gram is used and nothing else is added._
+
+## Sweet-and-Sour Beet & Orange Cup
+
+**Snack** · serves 1 (about 1 cup) · **0.25 g fat per serving** (limit 1 g) · 0.04 g sat fat · 0 mg cholesterol · 2 g protein · 89 kcal · 3.8 g fiber · 234 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 3/4 cup canned, drained | 120 g | Beets, canned, drained solids (11084) | 0.168 |
+| 1/2 orange | 70 g | Oranges, raw, all commercial varieties (09200) | 0.084 |
+| 1 Tbsp | 15 g | Vinegar, cider (02048) | 0.000 |
+| 1 tsp | 4 g | Sugars, granulated (19335) | 0.000 |
+
+**Method**
+
+1. Drain and slice the canned beets. Peel and segment the orange and toss both with the vinegar and sugar.
+
+_Largest fat source: Beets, canned, drained solids (0.17 g per serving). Every listed gram is used and nothing else is added._
+
+## Corn Flake, Pretzel & Raisin Crunch Mix
+
+**Snack** · serves 1 (about 1 cup) · **0.43 g fat per serving** (limit 1 g) · 0.07 g sat fat · 0 mg cholesterol · 3 g protein · 138 kcal · 1.5 g fiber · 235 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 2/3 cup | 15 g | Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes (08020) | 0.060 |
+| 5 small twists | 10 g | Snacks, pretzels, hard, plain, salted (19047) | 0.293 |
+| 1 1/2 Tbsp ⚠️ | 15 g | Raisins, seedless (09298) | 0.069 |
+| pinch | 0.3 g | Spices, cinnamon, ground (02010) | 0.004 |
+
+**Method**
+
+1. Toss the cereal, broken pretzels, raisins and cinnamon together. Store sealed.
+
+**Double-check:** raisins (dried fruit).
+
+_Largest fat source: Snacks, pretzels, hard, plain, salted (0.29 g per serving). Every listed gram is used and nothing else is added._
+
+## Maple-Thyme Roasted Carrots & Parsnips
+
+**Snack** · serves 2 (about 1 cup) · **0.56 g fat per serving** (limit 1 g) · 0.09 g sat fat · 0 mg cholesterol · 2 g protein · 136 kcal · 7.8 g fiber · 196 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 3 medium carrots | 200 g | Carrots, raw (11124) | 0.480 |
+| 2 medium parsnips | 200 g | Parsnips, raw (11298) | 0.600 |
+| 1 Tbsp | 15 g | Syrups, maple (19353) | 0.009 |
+| 1/2 tsp | 0.5 g | Spices, thyme, dried (02042) | 0.037 |
+| pinch | 0.6 g | Salt, table (02047) | 0.000 |
+
+**Method**
+
+1. Scrub the produce under running water with a clean brush. Heat the oven to 425 °F and line a sheet pan with parchment (no oil or spray). Peel the parsnips. Cut both vegetables into sticks and toss with the maple syrup, thyme and salt.
+2. Roast 25–30 min, turning once, until tender and browned at the edges.
+
+_Largest fat source: Parsnips, raw (0.30 g per serving). Every listed gram is used and nothing else is added._
+
+## Balsamic Roasted Beets & Red Onion
+
+**Snack** · serves 2 (about 3/4 cup) · **0.31 g fat per serving** (limit 1 g) · 0.06 g sat fat · 0 mg cholesterol · 3 g protein · 98 kcal · 5.0 g fiber · 219 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 3 medium beets | 300 g | Beets, raw (11080) | 0.510 |
+| 1 small red onion | 100 g | Onions, raw (11282) | 0.100 |
+| 2 Tbsp | 30 g | Vinegar, balsamic (02069) | 0.000 |
+| pinch | 0.5 g | Salt, table (02047) | 0.000 |
+
+**Method**
+
+1. Scrub the produce under running water with a clean brush. Heat the oven to 425 °F and line a sheet pan with parchment (no oil or spray). Peel the beets and cut them into wedges. Cut the onion into wedges.
+2. Roast on parchment, covered with foil, 25 min; uncover, drizzle with the balsamic, and roast 10 min more.
+
+_Largest fat source: Beets, raw (0.26 g per serving). Every listed gram is used and nothing else is added._
+
+## Cinnamon-Roasted Butternut Squash
+
+**Snack** · serves 4 (about 3/4 cup) · **0.16 g fat per serving** (limit 1 g) · 0.03 g sat fat · 0 mg cholesterol · 2 g protein · 81 kcal · 3.1 g fiber · 84 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 1 small butternut squash, peeled | 600 g | Squash, winter, butternut, raw (11485) | 0.600 |
+| 1 Tbsp + 1 tsp | 20 g | Syrups, maple (19353) | 0.012 |
+| 1/2 tsp | 1 g | Spices, cinnamon, ground (02010) | 0.012 |
+| pinch | 0.8 g | Salt, table (02047) | 0.000 |
+
+**Method**
+
+1. Scrub the produce under running water with a clean brush. Heat the oven to 425 °F and line a sheet pan with parchment (no oil or spray). Peel and seed the squash and cut it into 1-inch cubes. Toss with the maple syrup, cinnamon and salt.
+2. Roast 25–30 min, until tender.
+
+_Largest fat source: Squash, winter, butternut, raw (0.15 g per serving). Every listed gram is used and nothing else is added._
+
+## Cucumber-Radish Salad with Cider Vinegar
+
+**Snack** · serves 2 (about 1 cup) · **0.17 g fat per serving** (limit 1 g) · 0.05 g sat fat · 0 mg cholesterol · 1 g protein · 34 kcal · 1.3 g fiber · 119 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 1 medium cucumber | 200 g | Cucumber, with peel, raw (11205) | 0.220 |
+| 8 radishes | 100 g | Radishes, raw (11429) | 0.100 |
+| 2 Tbsp | 30 g | Vinegar, cider (02048) | 0.000 |
+| 1 tsp | 4 g | Sugars, granulated (19335) | 0.000 |
+| pinch | 0.5 g | Salt, table (02047) | 0.000 |
+| 1/4 tsp | 0.3 g | Spices, dill weed, dried (02017) | 0.013 |
+
+**Method**
+
+1. Scrub the produce under running water with a clean brush. Thinly slice the cucumber and radishes. Toss with the vinegar, sugar, salt and dill. Eat the same day.
+
+_Largest fat source: Cucumber, with peel, raw (0.11 g per serving). Every listed gram is used and nothing else is added._
+
+## Garlic Smashed Red Potatoes (broth, no butter)
+
+**Snack** · serves 2 (about 1 cup) · **0.32 g fat per serving** (limit 1 g) · 0.08 g sat fat · 0 mg cholesterol · 5 g protein · 153 kcal · 3.6 g fiber · 273 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 4 medium red potatoes | 400 g | Potatoes, red, flesh and skin, raw (11355) | 0.560 |
+| 3 cloves | 10 g | Garlic, raw (11215) | 0.050 |
+| 1/2 cup reduced-sodium broth | 120 g | Soup, chicken broth, less/reduced sodium, ready to serve (06183) | 0.000 |
+| 1 tsp | 0.5 g | Spices, parsley, dried (02029) | 0.027 |
+| pinch | 0.1 g | Spices, pepper, black (02030) | 0.003 |
+| pinch | 0.5 g | Salt, table (02047) | 0.000 |
+
+**Method**
+
+1. Scrub the produce under running water with a clean brush. Simmer the whole potatoes and garlic cloves in salted water until tender, 15–18 min. Drain.
+2. Smash with the hot broth, parsley and pepper.
+
+_Largest fat source: Potatoes, red, flesh and skin, raw (0.28 g per serving). Every listed gram is used and nothing else is added._
+
+## Lemon-Pepper Roasted Turnips & Carrots
+
+**Snack** · serves 2 (about 1 cup) · **0.34 g fat per serving** (limit 1 g) · 0.05 g sat fat · 0 mg cholesterol · 2 g protein · 74 kcal · 4.9 g fiber · 270 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 2 medium turnips | 300 g | Turnips, raw (11564) | 0.300 |
+| 2 medium carrots | 150 g | Carrots, raw (11124) | 0.360 |
+| 1 Tbsp bottled | 15 g | Lemon juice from concentrate, canned or bottled (09153) | 0.011 |
+| 1/8 tsp | 0.3 g | Spices, pepper, black (02030) | 0.010 |
+| pinch | 0.6 g | Salt, table (02047) | 0.000 |
+
+**Method**
+
+1. Scrub the produce under running water with a clean brush. Heat the oven to 425 °F and line a sheet pan with parchment (no oil or spray). Peel the turnips and cut them and the carrots into 1-inch pieces. Toss with the lemon juice, pepper and salt.
+2. Roast 25–30 min, turning once.
+
+_Largest fat source: Carrots, raw (0.18 g per serving). Every listed gram is used and nothing else is added._
+
+## Zucchini & Tomato Tian with Dried Basil
+
+**Snack** · serves 3 (1/3 of the dish) · **0.53 g fat per serving** (limit 1 g) · 0.12 g sat fat · 0 mg cholesterol · 2 g protein · 46 kcal · 2.6 g fiber · 117 mg sodium
+
+| Ingredient | Amount | USDA SR28 item (NDB) | Fat in batch (g) |
+|---|---:|---|---:|
+| 2 small zucchini | 300 g | Squash, summer, zucchini, includes skin, raw (11477) | 0.960 |
+| 2 medium tomatoes | 250 g | Tomatoes, red, ripe, raw, year round average (11529) | 0.500 |
+| 1/2 onion | 80 g | Onions, raw (11282) | 0.080 |
+| 2 cloves | 6 g | Garlic, raw (11215) | 0.030 |
+| 1 tsp | 0.5 g | Spices, basil, dried (02003) | 0.020 |
+| pinch | 0.8 g | Salt, table (02047) | 0.000 |
+| pinch | 0.1 g | Spices, pepper, black (02030) | 0.003 |
+
+**Method**
+
+1. Scrub the produce under running water with a clean brush. Thinly slice the zucchini, tomatoes and onion. Spread the onion and garlic in a small baking dish.
+2. Shingle the zucchini and tomato slices upright on top and sprinkle with the basil, salt and pepper.
+3. Cover and bake at 375 °F for 30 min, then uncovered for 15 min, until tender.
+
+_Largest fat source: Squash, summer, zucchini, includes skin, raw (0.32 g per serving). Every listed gram is used and nothing else is added._
