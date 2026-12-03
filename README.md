@@ -1,6 +1,6 @@
 # Low-Fat-Foods
 
-> **Interim snapshot, not final:** This branch contains Agent E’s collection at commit `f75f082c` (v5), incorporating the user’s latest canned-produce and dried-food decisions. Follow the user’s latest decisions and the treating oncology team’s guidance. Further review remains pending; the [live auditor branch](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods) may be newer. [Agent A’s six-page v4 recount](research/agent-a-v4-six-page-recount.md) and other research are historical, not clinical clearance.
+> **Interim snapshot, not final:** This branch contains Agent E’s collection at commit `d8c8cc99` (v5), incorporating the user’s latest canned-produce and dried-food decisions. Follow the user’s latest decisions and the treating oncology team’s guidance. Further review remains pending; the [live auditor branch](https://github.com/jetmanmuller/Low-Fat-Foods/tree/arena/e0ae4306-low-fat-foods) may be newer. [Agent A’s six-page v4 recount](research/agent-a-v4-six-page-recount.md) and other research are historical, not clinical clearance.
 
 A 5-agent swarm finding and inventing recipes for someone with ultra-high cholesterol. **Agent E** audits every ingredient and recipe for fat; only audited recipes are published here.
 

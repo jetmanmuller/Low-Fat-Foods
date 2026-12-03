@@ -773,8 +773,8 @@ def render_recipe(r: Recipe):
         extra = (" The proposer's own cautions (see Notes) still apply." if any(n.startswith("Proposer's double-check")
                                                                               for n in r.notes) else "")
         out += ["✅ No ingredient-specific item on the user's double-check list, and all produce is easy to scrub clean, peeled, "
-                "or canned. The general questions in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) (for example, dried "
-                "spices and tap water) still apply." + extra, ""]
+                "or canned. The optional produce check in [USER_DOUBLE_CHECK.md](../../audit/USER_DOUBLE_CHECK.md) still "
+                "applies." + extra, ""]
     out += ["Handling:", ""] + [f"- {x}" for x in nfs.handling_lines(r)] + [f"- {rules_v2.leftovers(r)}"]
     out += ["- **Any packaged food (v3, D84):** read the whole ingredient list, not just the fat line. No whole egg or yolk, "
             "nuts or peanuts, shellfish or sauerkraut, and deli meat only if it is low-fat chicken or turkey. Products change, "
@@ -898,8 +898,8 @@ def care_team_questions(approved):
            "split-pea soup now uses dry lentils and is renamed Smoky Lentil & Potato Soup, 1.762 g per serving). Commercially "
            "dried raisins and dried cranberries: **no** (they were already replaced: raisins → dried apricots, dried "
            "cranberries → canned whole-berry cranberry sauce).", "",
-           "**All of the care-team and produce questions E asked are now answered.** The rows under *Items in use* are the "
-           "only open items.", ""]
+           "**The six 20:44Z item questions and the three 21:18Z follow-ups are settled.** The *Items in use* table and the "
+           "optional produce check below are still open.", ""]
     return out
 
 
@@ -916,8 +916,8 @@ def status_block(approved):
             f"and drinks). **{flagged}** of them use at least one item in the *Items in use* table below (marked 🟡 on the page).",
             "- **Every page already follows your 18:14Z decisions.** The build refuses any page with shellfish, nuts or peanuts, "
             "sauerkraut, whole egg or yolk, or deli meat other than low-fat chicken or turkey.",
-            "- **Your 20:44Z and 21:18Z answers are applied (Standard v4/v5).** Every page follows them. Each follow-up question "
-            "was settled by your 21:18Z answers.",
+            "- **Your 20:44Z and 21:18Z answers are applied (Standard v4/v5).** Every page follows them. The three follow-up questions "
+            "were settled by your 21:18Z answers.",
             "- **Newest meals (B35):** pepper steak (lean beef eye of round), pork tenderloin rice bowl, chicken souvlaki pita, "
             "mini turkey meatloaves, and yellowfin tuna steak. All are cooked meat or fish, which you approved. The yellowfin "
             "page asks the care team how often to eat it (mercury).",
